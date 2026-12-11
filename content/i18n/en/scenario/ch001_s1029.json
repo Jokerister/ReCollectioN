@@ -1,0 +1,1322 @@
+{
+ "16": {
+  "t": "…………",
+  "c": "Felt"
+ },
+ "28": {
+  "t": "…………",
+  "c": "Elsa"
+ },
+ "79": {
+  "t": "――――",
+  "c": "Subaru"
+ },
+ "92": {
+  "t": "――――",
+  "c": "Subaru"
+ },
+ "102": {
+  "t": "――――。",
+  "c": "Silver-haired Girl"
+ },
+ "168": {
+  "t": "――？",
+  "c": "Satella"
+ },
+ "194": {
+  "t": "……！？",
+  "c": "Satella"
+ },
+ "225": {
+  "t": "――――。",
+  "c": "Old Man Rom"
+ },
+ "227": {
+  "t": "――――。",
+  "c": "Felt"
+ },
+ "230": {
+  "t": "――――。",
+  "c": "Subaru"
+ },
+ "250": {
+  "t": "――――。",
+  "c": "Subaru"
+ },
+ "22617": {
+  "t": "――――。",
+  "c": "Subaru"
+ },
+ "18509": {
+  "t": "――――。",
+  "c": "Satella"
+ },
+ "1": {
+  "t": "Subaru found himself competing for the insignia against a black-clad woman who called herself Elsa. Unaccustomed to negotiations, Subaru decided to trust Old Man Rom's appraisal..."
+ },
+ "2": {
+  "t": "—Loot House, Evening"
+ },
+ "3": {
+  "t": "So, how much are you offering?",
+  "c": "Elsa",
+  "b": [
+   [
+    "Verify",
+    "According to Felt, you were offering ten holy gold coins, right, Elsa?"
+   ],
+   [
+    "Announce",
+    "Truth be told, I'm not offering money."
+   ]
+  ]
+ },
+ "4": {
+  "t": "I see. I doubt it's an amount you can just easily produce, though?",
+  "c": "Elsa"
+ },
+ "5": {
+  "t": "What I'm offering is this 'Metia.' According to the giant old man over there, it's guaranteed to be worth at least twenty holy gold coins.",
+  "c": "Subaru"
+ },
+ "6": {
+  "t": "Compared to your offer, I think mine is overwhelmingly better. Could you just give up?",
+  "c": "Subaru"
+ },
+ "7": {
+  "t": "A 'Metia'... How interesting. To think you'd bring something like that out.",
+  "c": "Elsa"
+ },
+ "8": {
+  "t": "Actually, my client gave me a bit of extra money. I was considering adding a little more to my offer.",
+  "c": "Elsa",
+  "b": [
+   [
+    "Be wary",
+    "Don't tell me, you're going to raise the stakes!?"
+   ],
+   [
+    "Be optimistic",
+    "Well, that's normal, I guess. But surely you can't double the amount, right?"
+   ]
+  ]
+ },
+ "9": {
+  "t": "Fufu... No, that's not it.",
+  "c": "Elsa"
+ },
+ "10": {
+  "t": "This is all the holy gold coins my employer gave me. I'm afraid it might be a bit tight?",
+  "c": "Elsa"
+ },
+ "11": {
+  "t": "...Exactly twenty coins.",
+  "c": "Old Man Rom",
+  "b": [
+   [
+    "Be pessimistic",
+    "Eh? Old Man Rom, don't tell me...?"
+   ],
+   [
+    "Be optimistic",
+    "If that's the limit, it might be tough! ...You're better off!"
+   ]
+  ]
+ },
+ "12": {
+  "t": "You're a man, don't go making such a pathetic face.",
+  "c": "Old Man Rom"
+ },
+ "13": {
+  "t": "This 'Metia' is worth at least twenty holy gold coins. In my professional opinion, this negotiation leans in this kid's favor.",
+  "c": "Old Man Rom"
+ },
+ "14": {
+  "t": "I'm sorry for you and your employer, but you'll have to put those coins back in your bag and head home.",
+  "c": "Old Man Rom"
+ },
+ "15": {
+  "t": "Yes!",
+  "c": "Subaru"
+ },
+ "17": {
+  "t": "W-what's with that look! It's fine, right, just a little victory pose! I was just happy!",
+  "c": "Subaru"
+ },
+ "18": {
+  "t": "I didn't say anything. Celebrate all you want. As long as I get paid, I'm happy.",
+  "c": "Felt"
+ },
+ "19": {
+  "t": "Well then, the negotiation is over. It's a shame, but I'll be taking my leave.",
+  "c": "Elsa"
+ },
+ "20": {
+  "t": "Ah, sorry about that, Elsa. You're probably going to get scolded for this, aren't you...",
+  "c": "Subaru"
+ },
+ "21": {
+  "t": "It can't be helped. It's the employer's fault for thinking they could get away with paying so little.",
+  "c": "Elsa"
+ },
+ "22": {
+  "t": "Subaru won the negotiation against Elsa, who offered twenty holy gold coins, and earned the right to buy the insignia. As for Subaru, Elsa..."
+ },
+ "23": {
+  "t": "—Inside the Loot House, Evening"
+ },
+ "24": {
+  "t": "Come to think of it, the 'employer'... does that mean you were just hired to do this, Elsa?",
+  "c": "Subaru"
+ },
+ "25": {
+  "t": "I suppose so. The one who wants it is the employer. ...Are you perhaps in the same line of work?",
+  "c": "Elsa",
+  "b": [
+   [
+    "Joke",
+    "If I'm in the same line of work as you, that means I'm unemployed!"
+   ],
+   [
+    "Warn",
+    "Not really, but let me give you some advice. You should cut ties with an employer who makes you steal other people's things."
+   ]
+  ]
+ },
+ "26": {
+  "t": "Hmm, unemployed... And yet, I wonder why you have such an expensive item?",
+  "c": "Elsa"
+ },
+ "27": {
+  "t": "M-my story doesn't matter, does it...",
+  "c": "Subaru"
+ },
+ "29": {
+  "t": "Anyway, the negotiation is over. We're closing up shop for the day.",
+  "c": "Old Man Rom",
+  "b": [
+   [
+    "Agree",
+    "Yeah! Thanks for mediating, old man!"
+   ],
+   [
+    "Object",
+    "Huh? Didn't you just open the shop?"
+   ]
+  ]
+ },
+ "30": {
+  "t": "I don't need your thanks. Now, off you go, get out of here.",
+  "c": "Old Man Rom"
+ },
+ "31": {
+  "t": "Well then, the negotiation had an unfortunate result, but I will take my leave now.",
+  "c": "Elsa"
+ },
+ "32": {
+  "t": "I really am sorry, Elsa.",
+  "c": "Subaru"
+ },
+ "33": {
+  "t": "Usually, if you have twenty holy gold coins, you don't lose a bid like that...",
+  "c": "Old Man Rom"
+ },
+ "34": {
+  "t": "Well, my luck was just in top form! Has my era finally arrived?",
+  "c": "Felt"
+ },
+ "35": {
+  "t": "...Come to think of it, what are you going to do once you get that insignia?",
+  "c": "Elsa",
+  "b": [
+   [
+    "State reason",
+    "Ah, I'm going to find the original owner and return it."
+   ],
+   [
+    "Don't state reason",
+    "Does buying stolen goods require a valid reason? Even you can't say anything when asked about your employer, right?"
+   ]
+  ]
+ },
+ "36": {
+  "t": "...I see. So that's how it is.",
+  "c": "Elsa"
+ },
+ "37": {
+  "t": "—The moment Subaru said he wanted to return the insignia to its original owner, the atmosphere around Elsa changed completely."
+ },
+ "38": {
+  "t": "—Inside the Loot House, Evening"
+ },
+ "40": {
+  "t": "...Eh?",
+  "c": "Subaru"
+ },
+ "41": {
+  "t": "Dodge!",
+  "c": "Felt",
+  "b": [
+   [
+    "Be surprised",
+    "Eh...!?"
+   ],
+   [
+    "Obey",
+    "O-okay!"
+   ]
+  ]
+ },
+ "42": {
+  "t": "—A kukri knife!?",
+  "c": "Subaru"
+ },
+ "43": {
+  "t": "Are you kidding me! What do you think you're doing!",
+  "c": "Felt"
+ },
+ "44": {
+  "t": "Oh my. You dodged it. But there won't be a next time.",
+  "c": "Elsa"
+ },
+ "45": {
+  "t": "Guh, nooooooo—!!",
+  "c": "Old Man Rom"
+ },
+ "46": {
+  "t": "Lovely. —Let's enjoy this.",
+  "c": "Elsa"
+ },
+ "47": {
+  "t": "W-what is she... This little girl, she's not normal!",
+  "c": "Old Man Rom"
+ },
+ "48": {
+  "t": "It's my first time killing a giant. But this is the end.",
+  "c": "Elsa"
+ },
+ "49": {
+  "t": "Kid! Take Felt and run! At least let me take her down with me...!",
+  "c": "Old Man Rom",
+  "b": [
+   [
+    "Warn",
+    "Old man! Stop it! Let's run together!"
+   ],
+   [
+    "Encourage",
+    "Don't say such dangerous things like taking her down with you! If you die, Felt will...!"
+   ]
+  ]
+ },
+ "50": {
+  "t": "Why aren't you leaving, kid! Ugh, guaaaaaah!!",
+  "c": "Old Man Rom"
+ },
+ "51": {
+  "t": "Old Man Rom...!!",
+  "c": "Felt"
+ },
+ "52": {
+  "t": "You...!! How dare you do this...!!",
+  "c": "Felt"
+ },
+ "53": {
+  "t": "Oh, you're the brave one, aren't you? It might hurt if you resist, though...",
+  "c": "Elsa"
+ },
+ "162": {
+  "t": "Besides, based on what you said earlier, it seemed like you were waiting for me here...",
+  "c": "Satella"
+ },
+ "163": {
+  "t": "W-wait a second! I know it looks suspicious, but it's a misunderstanding!",
+  "c": "Subaru"
+ },
+ "164": {
+  "t": "I just wanted to help you because you were in trouble... That's the only reason I was looking for you!",
+  "c": "Subaru"
+ },
+ "165": {
+  "t": "I told you, I don't understand! Why would you help me?",
+  "c": "Satella",
+  "b": [
+   [
+    "Forget it for now",
+    "Alright, let's start over. Let's redo this from the beginning."
+   ],
+   [
+    "Even if you don't remember",
+    "You might not remember, but you saved me! That's why..."
+   ]
+  ]
+ },
+ "166": {
+  "t": "So, what is it?",
+  "c": "Satella"
+ },
+ "167": {
+  "t": "Simple! I have something I want to give you!",
+  "c": "Subaru"
+ },
+ "169": {
+  "t": "--Loot House, Evening"
+ },
+ "170": {
+  "t": "Hmm...",
+  "c": "Old Man Rom"
+ },
+ "171": {
+  "t": "What's with the long face? Did you get bad karma for serving customers watered-down milk and now you've got a stomach ache?",
+  "c": "Felt"
+ },
+ "172": {
+  "t": "It's nothing like that!",
+  "c": "Old Man Rom"
+ },
+ "173": {
+  "t": "...Is this about that guy from earlier?",
+  "c": "Felt"
+ },
+ "174": {
+  "t": "Aye. That insignia... it's an item your client expected to trade for twenty holy gold coins.",
+  "c": "Old Man Rom"
+ },
+ "175": {
+  "t": "If you just show up and say you found such a high-value item, you'll only end up being treated with suspicion.",
+  "c": "Old Man Rom"
+ },
+ "176": {
+  "t": "Yeah, that makes sense. They don't seem to have a close relationship, so that would be weird.",
+  "c": "Felt"
+ },
+ "177": {
+  "t": "Even if you find the owner of the insignia, they won't easily agree to a deal. They might be in the middle of a heated argument right now.",
+  "c": "Old Man Rom"
+ },
+ "178": {
+  "t": "Depending on the situation, they might even be in danger, being accused of something they didn't do...",
+  "c": "Old Man Rom"
+ },
+ "179": {
+  "t": "Hmm... but even if that's true, it's got nothing to do with us, right?",
+  "c": "Felt"
+ },
+ "180": {
+  "t": "And, changing the subject, that woman named Elsa...",
+  "c": "Old Man Rom"
+ },
+ "181": {
+  "t": "Even after she left the shop, I can't shake this strange feeling of unease...",
+  "c": "Old Man Rom"
+ },
+ "182": {
+  "t": "W-what's with that sudden change of tone...! Don't tell me that's your type!?",
+  "c": "Felt"
+ },
+ "183": {
+  "t": "That's not what I meant! I'm saying she wasn't a normal customer.",
+  "c": "Old Man Rom"
+ },
+ "184": {
+  "t": "If that boy hadn't been there, we might not have gotten out of this safely.",
+  "c": "Old Man Rom"
+ },
+ "185": {
+  "t": "Hey, hey, isn't that why I had Old Man Rom there to watch over things?",
+  "c": "Felt"
+ },
+ "186": {
+  "t": "Perhaps I'm overthinking it. But in my experience, I have a strong feeling that this won't end simply.",
+  "c": "Old Man Rom"
+ },
+ "187": {
+  "t": "Thanks to that guy, huh...",
+  "c": "Felt"
+ },
+ "188": {
+  "t": "Ugh, fine. I feel like I owe him one, and it's annoying, so I'll go check on him.",
+  "c": "Felt"
+ },
+ "189": {
+  "t": "Oh, thank you. I'm counting on you.",
+  "c": "Old Man Rom"
+ },
+ "190": {
+  "t": "Yeah, leave it to me. I'll be back in a bit.",
+  "c": "Felt"
+ },
+ "191": {
+  "t": "--Slum Entrance, Evening"
+ },
+ "192": {
+  "t": "Something you want to give... to me?",
+  "c": "Satella"
+ },
+ "193": {
+  "t": "Yeah. This!",
+  "c": "Subaru"
+ },
+ "195": {
+  "t": "You were in trouble because you lost this, right?",
+  "c": "Subaru"
+ },
+ "196": {
+  "t": "How did you get this?",
+  "c": "Satella",
+  "b": [
+   [
+    "Highlight the process",
+    "Well... it's a long story. Anyway, it was a real struggle to get it!"
+   ],
+   [
+    "Highlight the motive",
+    "It's just my own selfish feeling, but I really wanted to return it to you."
+   ]
+  ]
+ },
+ "197": {
+  "t": "'Struggle'? You mean you obtained it somehow? But how did you get it?",
+  "c": "Satella"
+ },
+ "198": {
+  "t": "No, that's not what I mean. What is your goal? What did you want, and why did you approach me?",
+  "c": "Satella"
+ },
+ "199": {
+  "t": "No, no, don't be so guarded! I just want to keep my promise.",
+  "c": "Subaru"
+ },
+ "200": {
+  "t": "You probably don't know, but I made a promise to myself! ...To save you!",
+  "c": "Subaru"
+ },
+ "201": {
+  "t": "That's all there is to it! Believe me, Satella!",
+  "c": "Subaru"
+ },
+ "202": {
+  "t": "--Satella",
+  "c": "Satella"
+ },
+ "203": {
+  "t": "Why do you call me by that name?",
+  "c": "Satella",
+  "b": [
+   [
+    "Surprised",
+    "Eh? Because that's your name, right? Isn't that obvious?"
+   ],
+   [
+    "Confirm",
+    "You were the one who introduced yourself that way, weren't you?"
+   ]
+  ]
+ },
+ "204": {
+  "t": "Because I'm... silver-haired and a half-elf? That's just too cruel!",
+  "c": "Satella?"
+ },
+ "205": {
+  "t": "I wish you would just talk to me properly... Instead, you just keep messing around!",
+  "c": "Silver-haired Girl"
+ },
+ "206": {
+  "t": "I don't know what you're thinking. But that insignia is important to me, give it back!",
+  "c": "Silver-haired Girl"
+ },
+ "207": {
+  "t": "I-I'll give it back, I'm giving it back. I'm returning it, but... damn it, what is going on!?",
+  "c": "Subaru"
+ },
+ "208": {
+  "t": "What did I do wrong? If I made you angry, I'll apologize...",
+  "c": "Subaru"
+ },
+ "209": {
+  "t": "It's not about apologizing, I want to have a proper conversation—",
+  "c": "Silver-haired Girl"
+ },
+ "210": {
+  "t": "--Tch, you idiot!",
+  "c": "???"
+ },
+ "211": {
+  "t": "Hey! Over here!",
+  "c": "Felt"
+ },
+ "212": {
+  "t": "Felt!? Why are you here... Whoa!",
+  "c": "Subaru"
+ },
+ "213": {
+  "t": "Geez, don't go and let exactly what Old Man Rom said happen!",
+  "c": "Felt"
+ },
+ "54": {
+  "t": "You're going to kill me even if I don't fight back, aren't you! ...Hey, mister, I'm sorry. I got you dragged into this.",
+  "c": "Felt"
+ },
+ "55": {
+  "t": "I, I am...",
+  "c": "Subaru"
+ },
+ "57": {
+  "t": "—'Divine Protection of Wind'. Oh, how lovely. You are loved by the world, aren't you?",
+  "c": "Elsa"
+ },
+ "58": {
+  "t": "...I'm envious.",
+  "c": "Elsa"
+ },
+ "59": {
+  "t": "Gah...!",
+  "c": "Felt"
+ },
+ "60": {
+  "t": "—Ah.",
+  "c": "Subaru"
+ },
+ "61": {
+  "t": "(Both of them, they fell... They aren't moving at all...)"
+ },
+ "62": {
+  "t": "Felt... Old Man Rom... Ah, ah...",
+  "c": "Subaru"
+ },
+ "63": {
+  "t": "The old man and the girl have fallen, yet you do not move. Have you given up?",
+  "c": "Elsa",
+  "b": [
+   [
+    "To yourself",
+    "I... Is this all I am? I just stood there and watched as Felt and Old Man Rom were taken down...!"
+   ],
+   [
+    "To Elsa",
+    "...I haven't known them for long. We only talked for a little bit. But even so...!"
+   ]
+  ]
+ },
+ "64": {
+  "t": "Ah, you're finally standing. You're slow and boring, but that's not bad.",
+  "c": "Elsa"
+ },
+ "65": {
+  "t": "Yeah, it's too late for that. But I won't forgive you.",
+  "c": "Subaru"
+ },
+ "66": {
+  "t": "Wryyyyyyyy!!",
+  "c": "Subaru"
+ },
+ "67": {
+  "t": "Gah!",
+  "c": "Subaru"
+ },
+ "68": {
+  "t": "An amateur as I saw, your movements are sloppy. No Divine Protection, no skill, and I thought you might at least have some wit, but none of that either...",
+  "c": "Elsa"
+ },
+ "69": {
+  "t": "Shut up... I've got pride, you know...",
+  "c": "Subaru"
+ },
+ "70": {
+  "t": "I'll give you credit for your exceptional backbone.",
+  "c": "Elsa"
+ },
+ "71": {
+  "t": "If you had done that sooner, maybe things would have been a little different for these two...",
+  "c": "Elsa"
+ },
+ "72": {
+  "t": "—!!",
+  "c": "Subaru"
+ },
+ "73": {
+  "t": "Let's bring this to an end. I'll let you meet the angels.",
+  "c": "Elsa",
+  "b": [
+   [
+    "Steel yourself",
+    "After all this, I can't back down now. You think I'll let you end it so easily?!"
+   ],
+   [
+    "Launch a surprise attack",
+    "—! It should hit your gut... so!! Wryyyyyyyy!!"
+   ]
+  ]
+ },
+ "74": {
+  "t": "My kick... it landed...!!",
+  "c": "Subaru"
+ },
+ "75": {
+  "t": "Ah, I really felt that one.",
+  "c": "Elsa"
+ },
+ "76": {
+  "t": "—Huh?",
+  "c": "Subaru"
+ },
+ "77": {
+  "t": "I opened up your stomach as we passed each other. I'm quite good at this, you see.",
+  "c": "Elsa"
+ },
+ "78": {
+  "t": "Ah... ah... G-gah, guh... agh...!",
+  "c": "Subaru"
+ },
+ "80": {
+  "t": "Ugh... k-ah... ahhh...!",
+  "c": "Subaru"
+ },
+ "81": {
+  "t": "Ah, I knew it. I thought your intestines would be a very beautiful color.",
+  "c": "Elsa"
+ },
+ "82": {
+  "t": "Auu... uaa...",
+  "c": "Subaru"
+ },
+ "83": {
+  "t": "(It hurts, it hurts, it hurts, it hurts—)",
+  "c": "Subaru"
+ },
+ "84": {
+  "t": "Does it hurt?",
+  "c": "Elsa"
+ },
+ "85": {
+  "t": "(It hurts... no, does it not hurt?)",
+  "c": "Subaru"
+ },
+ "86": {
+  "t": "Are you suffering? Is it painful? Is it sad?",
+  "c": "Elsa"
+ },
+ "87": {
+  "t": "Do you want to die?",
+  "c": "Elsa"
+ },
+ "89": {
+  "t": "(...Ah, I died.)",
+  "c": "Subaru"
+ },
+ "90": {
+  "t": "—In front of the Appa shop, daytime."
+ },
+ "91": {
+  "t": "What's wrong, kid? You suddenly look so vacant.",
+  "c": "Appa Shopkeeper"
+ },
+ "93": {
+  "t": "Hey, kid? Are you okay?",
+  "c": "Appa Shopkeeper"
+ },
+ "94": {
+  "t": "I don't... I don't understand anything anymore...",
+  "c": "Subaru"
+ },
+ "95": {
+  "t": "Hii...!",
+  "c": "Subaru"
+ },
+ "96": {
+  "t": "Are you alright, kid? You don't have to pay. Here, take this. Water and an appa.",
+  "c": "Appa Shopkeeper"
+ },
+ "97": {
+  "t": "(What in the world, what happened...)",
+  "c": "Subaru"
+ },
+ "99": {
+  "t": "Sa—",
+  "c": "Subaru"
+ },
+ "100": {
+  "t": "Wait, wait... wait... please, wait...",
+  "c": "Subaru"
+ },
+ "101": {
+  "t": "Wait, Satella—!",
+  "c": "Subaru"
+ },
+ "103": {
+  "t": "Don't ignore me. It was my fault for disappearing and not listening to you.",
+  "c": "Subaru"
+ },
+ "104": {
+  "t": "But I was desperate too. I even went to the loot house after that. But I couldn't find you...",
+  "c": "Subaru"
+ },
+ "105": {
+  "t": "I'm sorry for only thinking about myself. ...But I'm glad you're safe, Satella.",
+  "c": "Subaru"
+ },
+ "107": {
+  "t": "I don't know who you are, but what do you mean by calling someone by the name of the 'Witch of Envy'!?",
+  "c": "Silver-haired Girl"
+ },
+ "108": {
+  "t": "What in the world.",
+  "c": "Subaru"
+ },
+ "110": {
+  "t": "...I see. You're right.",
+  "c": "Elsa"
+ },
+ "111": {
+  "t": "—Thanks to Old Man Rom's mediation, Subaru managed to win the negotiation with Elsa by playing his trump card, the 'Metia'."
+ },
+ "268": {
+  "t": "It's not just left and right, it's front and back too, right? That sounds rough, mister.",
+  "c": "Felt"
+ },
+ "269": {
+  "t": "Well, you just have to live strongly. Paths will open up for you no matter what.",
+  "c": "Old Man Rom"
+ },
+ "270": {
+  "t": "I'm just here to pay back what I owe, that's all!",
+  "c": "Felt"
+ },
+ "271": {
+  "t": "Don't make up such strange accusations!",
+  "c": "Satella?"
+ },
+ "272": {
+  "t": "That would be a huge help, but... I don't have any reason to be treated like that...",
+  "c": "Satella"
+ },
+ "273": {
+  "t": "From the very beginning...?",
+  "c": "Satella"
+ },
+ "274": {
+  "t": "Me, Puck? Where did you see me?",
+  "c": "Satella"
+ },
+ "275": {
+  "t": "A joke? An impossible scenario? I really have no idea what you're talking about!",
+  "c": "Satella"
+ },
+ "276": {
+  "t": "Are you two actually acquaintances? Is this guy some kind of dangerous person?",
+  "c": "Felt"
+ },
+ "277": {
+  "t": "You're being quite cautious. The negotiations were going smoothly from start to finish. There shouldn't be any problem.",
+  "c": "Old Man Rom"
+ },
+ "278": {
+  "t": "Augh... ugh...",
+  "c": "Subaru"
+ },
+ "279": {
+  "t": "Ah, you're finally standing. But you're completely hopeless.",
+  "c": "Elsa"
+ },
+ "280": {
+  "t": "Yeah, I know how hopeless I am. Even now, my body is shaking. But that's exactly why I can't forgive myself.",
+  "c": "Subaru"
+ },
+ "281": {
+  "t": "Do you think I'd let you run away together! G-gahhh!!",
+  "c": "Old Man Rom"
+ },
+ "282": {
+  "t": "Ugh—!? Wh-what are you...",
+  "c": "Subaru"
+ },
+ "283": {
+  "t": "Idiot! Are you trying to die?!",
+  "c": "Felt"
+ },
+ "284": {
+  "t": "You're a stubborn one... I told you I'm tired.",
+  "c": "Old Man Rom"
+ },
+ "285": {
+  "t": "You're a good kid, aren't you? You don't even know that true malice exists in this world. That's the look on your face.",
+  "c": "Elsa"
+ },
+ "286": {
+  "t": "Kid... you've got more guts than I thought.",
+  "c": "Old Man Rom"
+ },
+ "287": {
+  "t": "No. I can pay exactly twenty holy gold coins.",
+  "c": "Elsa"
+ },
+ "288": {
+  "t": "What is the meaning of this? Doesn't that mean we're past the point of negotiation?",
+  "c": "Elsa"
+ },
+ "214": {
+  "t": "That girl...!",
+  "c": "Silver-haired Girl"
+ },
+ "215": {
+  "t": "I knew it, you were with the thief! I'm definitely not letting you get away!",
+  "c": "Silver-haired Girl"
+ },
+ "216": {
+  "t": "I'm not wasting my time with someone who won't listen! Come on, let's run, bro!",
+  "c": "Felt",
+  "b": [
+   [
+    "Say to Satella (?)",
+    "W-wait! I'm not a thief!"
+   ],
+   [
+    "Ask Felt",
+    "Why are you helping me out anyway!?"
+   ]
+  ]
+ },
+ "217": {
+  "t": "You're too stubborn. She's not going to listen to you, let's go!",
+  "c": "Felt"
+ },
+ "218": {
+  "t": "Stop right there. I'll actually hit you this time!",
+  "c": "Silver-haired Girl"
+ },
+ "219": {
+  "t": "Whoa!?",
+  "c": "Subaru"
+ },
+ "220": {
+  "t": "Hey, if you don't run fast, you're gonna get beaten to a pulp!",
+  "c": "Felt"
+ },
+ "221": {
+  "t": "D-dammit! How did it end up like this—!",
+  "c": "Subaru"
+ },
+ "222": {
+  "t": "—Subaru is at a loss, having failed to return the insignia to the girl. Seeing him still in the same state after a night has passed, Felt finally speaks up."
+ },
+ "223": {
+  "t": "—Loot House, Daytime"
+ },
+ "224": {
+  "t": "T-things have gotten horribly complicated...",
+  "c": "Subaru"
+ },
+ "226": {
+  "t": "What on earth am I supposed to do...",
+  "c": "Subaru"
+ },
+ "228": {
+  "t": "Haaaaah...",
+  "c": "Subaru"
+ },
+ "229": {
+  "t": "Ugh, you're annoying! How long do you intend to loiter here!",
+  "c": "Old Man Rom"
+ },
+ "231": {
+  "t": "Don't make such a gloomy face. It's not your fault that she's so unreasonable.",
+  "c": "Felt"
+ },
+ "232": {
+  "t": "That's easy for you to say, but this is a huge problem for me...",
+  "c": "Subaru"
+ },
+ "233": {
+  "t": "I've lost sight of my life's greatest purpose. What am I supposed to do from here on out...",
+  "c": "Subaru"
+ },
+ "234": {
+  "t": "Geez, what a pathetic guy...",
+  "c": "Felt"
+ },
+ "235": {
+  "t": "Felt's right. A young man shouldn't be moping around after just one or two failures.",
+  "c": "Old Man Rom",
+  "b": [
+   [
+    "Lost Purpose",
+    "I've lost my goal and I'm penniless. What can I do with nowhere to go?"
+   ],
+   [
+    "Clueless",
+    "I don't know left from right in this place, what am I supposed to do...?"
+   ]
+  ]
+ },
+ "236": {
+  "t": "Who knows? Not my business. Well, live strong.",
+  "c": "Felt"
+ },
+ "237": {
+  "t": "That's right. Regardless, you have to keep living. If you do, a path will open up on its own.",
+  "c": "Old Man Rom"
+ },
+ "238": {
+  "t": "Is that all you two have to say!? Isn't the world a bit too cold to me?",
+  "c": "Subaru"
+ },
+ "239": {
+  "t": "Well, it wouldn't be right to just abandon you now. Besides, there's the matter of Felt's client.",
+  "c": "Old Man Rom"
+ },
+ "240": {
+  "t": "You mean Elsa?",
+  "c": "Subaru"
+ },
+ "241": {
+  "t": "That was a strange woman. At my age, she still gave me the chills.",
+  "c": "Old Man Rom"
+ },
+ "242": {
+  "t": "What is it, Old Man Rom, are you going to tell him?",
+  "c": "Felt"
+ },
+ "243": {
+  "t": "—? What are you talking about?",
+  "c": "Subaru"
+ },
+ "244": {
+  "t": "Nothing, just a vague premonition. If you hadn't been there, who knows what that woman would have done.",
+  "c": "Old Man Rom"
+ },
+ "245": {
+  "t": "You mean you felt something off about Elsa?",
+  "c": "Subaru"
+ },
+ "246": {
+  "t": "When you've been in this business for as long as I have... the way she looked at us didn't seem normal.",
+  "c": "Old Man Rom"
+ },
+ "247": {
+  "t": "Whether it was force or some other means... things might have turned violent.",
+  "c": "Old Man Rom"
+ },
+ "248": {
+  "t": "Well, since Old Man Rom says so, it must have been dangerous.",
+  "c": "Felt"
+ },
+ "249": {
+  "t": "Huh, is that so...",
+  "c": "Subaru"
+ },
+ "251": {
+  "t": "Y-yeah, that! That's the proposal I was thinking of, yeah.",
+  "c": "Subaru"
+ },
+ "252": {
+  "t": "Huh?",
+  "c": "Felt"
+ },
+ "253": {
+  "t": "In other words, the hero who kept you two safe, Subaru Natsuki! I was hoping you'd hear a request from someone like me...",
+  "c": "Subaru"
+ },
+ "254": {
+  "t": "You're incredibly shameless, bro...",
+  "c": "Felt"
+ },
+ "255": {
+  "t": "Well, I figured that's what you were getting at. I'll hear you out.",
+  "c": "Old Man Rom",
+  "b": [
+   [
+    "Let me stay",
+    "Then, can you let me stay here? Of course, I won't ask for it for free!"
+   ],
+   [
+    "Let me work",
+    "Straight up! I want you to let me work here."
+   ]
+  ]
+ },
+ "256": {
+  "t": "You say it's not for free, but didn't you say you're penniless?",
+  "c": "Felt"
+ },
+ "257": {
+  "t": "On top of that, you don't know left from right. I bet you can't even read or write, right?",
+  "c": "Old Man Rom"
+ },
+ "258": {
+  "t": "I get it! But listen. It's pathetic, but I can't survive on my own.",
+  "c": "Subaru"
+ },
+ "259": {
+  "t": "I'll do cleaning, laundry, anything! Treat me like a servant and hide me for a while!",
+  "c": "Subaru"
+ },
+ "260": {
+  "t": "A servant, that's humble of you. It would be convenient to have a lackey, but...",
+  "c": "Old Man Rom"
+ },
+ "261": {
+  "t": "Felt, what do you think?",
+  "c": "Old Man Rom"
+ },
+ "262": {
+  "t": "Returning stolen goods to their owner... this isn't a world where that kind of half-baked stuff works.",
+  "c": "Felt"
+ },
+ "263": {
+  "t": "If you still want to be our ally after that, bro, you're completely out of your mind.",
+  "c": "Felt"
+ },
+ "264": {
+  "t": "Ha... haha... I think so too.",
+  "c": "Subaru"
+ },
+ "265": {
+  "t": "I thought I came to another world, but instead of being a cheat-powered hero, I'm penniless and living day-to-day... oh, the misery.",
+  "c": "Subaru"
+ },
+ "266": {
+  "t": "Work? Bro, do you even know what you're saying?",
+  "c": "Felt"
+ },
+ "267": {
+  "t": "This is a loot house. If you work here, you'll be involved in crime one way or another.",
+  "c": "Old Man Rom"
+ },
+ "112": {
+  "t": "—Loot House, Evening"
+ },
+ "113": {
+  "t": "I never thought I'd end up negotiating with a 'Metia' as my opponent.",
+  "c": "Elsa"
+ },
+ "114": {
+  "t": "My bad, Elsa. Your employer is going to be angry, right?",
+  "c": "Subaru"
+ },
+ "115": {
+  "t": "It was just a lack of preparation on my part. It is nothing for you to worry about.",
+  "c": "Elsa"
+ },
+ "116": {
+  "t": "That's right, bro. We negotiated properly and got this thing fair and square.",
+  "c": "Felt"
+ },
+ "117": {
+  "t": "Well, it is stolen goods, though. Funny coming from the one who stole it.",
+  "c": "Subaru"
+ },
+ "118": {
+  "t": "Then, I shall take my leave. ...I have a feeling I might meet you somewhere again.",
+  "c": "Elsa"
+ },
+ "119": {
+  "t": "I'm honored to hear that from a beauty. See you again, Elsa!",
+  "c": "Subaru"
+ },
+ "120": {
+  "t": "Phew, I'm absolutely exhausted...",
+  "c": "Subaru"
+ },
+ "121": {
+  "t": "What's wrong, bro? You're looking pathetic. Where'd that bravado from earlier go?",
+  "c": "Felt",
+  "b": [
+   [
+    "Feel relieved",
+    "After all, it was my first time negotiating an auction. I can finally let my guard down."
+   ],
+   [
+    "Feel worried",
+    "Hmm... if she's like that, it means Elsa is satisfied, right? I don't want to buy any unnecessary grudges over the insignia."
+   ]
+  ]
+ },
+ "122": {
+  "t": "Even so, you were quite composed. Even with a 'Metia' involved, that was a truly impressive negotiation.",
+  "c": "Old Man Rom"
+ },
+ "123": {
+  "t": "If a pro in the business says that, it must be true! Thanks, Old Man Rom!",
+  "c": "Subaru"
+ },
+ "124": {
+  "t": "I only provided the place for Felt's sake.",
+  "c": "Old Man Rom"
+ },
+ "125": {
+  "t": "Well then... Here you go, it's yours now.",
+  "c": "Felt"
+ },
+ "126": {
+  "t": "Ohh! So this is the legendary treasure all of humanity has been searching for, the silver-haired girl's insignia!",
+  "c": "Subaru"
+ },
+ "127": {
+  "t": "You're being dramatic... Besides, the only other person who wants it is the employer of that lady from before.",
+  "c": "Felt"
+ },
+ "128": {
+  "t": "So, kid. What do you intend to do now?",
+  "c": "Old Man Rom"
+ },
+ "129": {
+  "t": "What do I intend to do? That's already decided.",
+  "c": "Subaru"
+ },
+ "130": {
+  "t": "I'm planning to return this to its original owner.",
+  "c": "Subaru"
+ },
+ "131": {
+  "t": "...Huh?",
+  "c": "Felt"
+ },
+ "132": {
+  "t": "To do that, I first have to find that silver-haired beauty!",
+  "c": "Subaru"
+ },
+ "133": {
+  "t": "Wait, hold on! You went through all the trouble of stealing it, and then bought it yourself, just to return it to the owner!?",
+  "c": "Felt"
+ },
+ "134": {
+  "t": "Yeah, that's my goal. That's why I've been searching for the insignia.",
+  "c": "Subaru"
+ },
+ "135": {
+  "t": "...Are you, by any chance, related to the lady who had it, bro...?",
+  "c": "Felt",
+  "b": [
+   [
+    "No",
+    "No, I just know she's a super beautiful silver-haired girl... and, well, I guess I know her name."
+   ],
+   [
+    "Exaggerate",
+    "Oh yeah! A chance encounter in this crowded capital! Though for some reason, I can't find hide nor hair of her right now..."
+   ]
+  ]
+ },
+ "136": {
+  "t": "So you barely know her at all.",
+  "c": "Felt"
+ },
+ "137": {
+  "t": "That's a trivial issue when it comes to explaining the relationship between me and that girl!",
+  "c": "Subaru"
+ },
+ "138": {
+  "t": "Haa... Well, if you're saying you don't intend to sell us out, then fine.",
+  "c": "Felt"
+ },
+ "139": {
+  "t": "Ah, is that what you're worried about? I went through all this trouble to get the insignia back. I'm not going to pull a stunt like that now.",
+  "c": "Subaru"
+ },
+ "140": {
+  "t": "Hmm... Well, I suppose that's true.",
+  "c": "Old Man Rom"
+ },
+ "141": {
+  "t": "It seems this insignia is something very important to her.",
+  "c": "Subaru"
+ },
+ "142": {
+  "t": "So, I'm going to go find her. And I'm going to do it at top speed!",
+  "c": "Subaru"
+ },
+ "143": {
+  "t": "Hey, wait!",
+  "c": "Felt"
+ },
+ "144": {
+  "t": "You two, thanks for everything! I'm grateful! Live strong!",
+  "c": "Subaru"
+ },
+ "145": {
+  "t": "What's with him? Such a restless guy.",
+  "c": "Felt"
+ },
+ "146": {
+  "t": "Good grief, finally it'll be quiet around here...",
+  "c": "Old Man Rom"
+ },
+ "147": {
+  "t": "—Subaru had successfully obtained the insignia. With his heart pounding, he searched for Satella, eager to finally return it to her."
+ },
+ "148": {
+  "t": "—Slum entrance, evening."
+ },
+ "149": {
+  "t": "—! You there! I finally found you!",
+  "c": "Subaru"
+ },
+ "150": {
+  "t": "Eh—?",
+  "c": "Satella"
+ },
+ "151": {
+  "t": "I knew it, you'd be here! I figured if I waited, you'd eventually show up!",
+  "c": "Subaru"
+ },
+ "152": {
+  "t": "In other words, it's fate that brought us together!",
+  "c": "Subaru"
+ },
+ "153": {
+  "t": "Um... you are talking to me, right?",
+  "c": "Satella"
+ },
+ "154": {
+  "t": "Of course! Right now, I don't see anyone else but you. I've been looking for you this whole time, you know?",
+  "c": "Subaru"
+ },
+ "155": {
+  "t": "—Who are you?",
+  "c": "Satella",
+  "b": [
+   [
+    "Joke about it",
+    "Come on, stop joking. That setup is a bit of a stretch. I remember everything perfectly!"
+   ],
+   [
+    "Be genuinely surprised",
+    "Wait, you don't remember? You're kidding, right? It was that time in the alleyway when you saved me..."
+   ]
+  ]
+ },
+ "156": {
+  "t": "I saved you...? I have no memory of that...",
+  "c": "Satella"
+ },
+ "157": {
+  "t": "You forgot that we met? N-no, there's no way that's possible...!",
+  "c": "Subaru"
+ },
+ "158": {
+  "t": "Ha, haha. Stop with the jokes.",
+  "c": "Subaru"
+ },
+ "159": {
+  "t": "...Right, Puck! Puck hasn't forgotten me, has he?",
+  "c": "Subaru"
+ },
+ "160": {
+  "t": "Puck? How do you know about Puck...?",
+  "c": "Satella",
+  "b": [
+   [
+    "Go along with the situation",
+    "That's obviously because you were the one who summoned Puck..."
+   ],
+   [
+    "Talk about the past",
+    "How do I know? We're close enough that I've even had my head in Puck's lap!"
+   ]
+  ]
+ },
+ "161": {
+  "t": "...What you're saying makes less and less sense.",
+  "c": "Satella"
+ }
+}

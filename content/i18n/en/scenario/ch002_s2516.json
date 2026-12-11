@@ -1,0 +1,540 @@
+{
+ "20605": {
+  "t": "――――",
+  "c": "Rem"
+ },
+ "61835": {
+  "t": "…………",
+  "c": "Muraosa"
+ },
+ "62818": {
+  "t": "――",
+  "c": "Subaru"
+ },
+ "69331": {
+  "t": "……",
+  "c": "Rem"
+ },
+ "40454": {
+  "t": "……",
+  "c": "puppy"
+ },
+ "1": {
+  "t": "――Encouraged by Emilia, Subaru feels embarrassed but heads to Beatrice to get clues about the curse-user."
+ },
+ "2": {
+  "t": "――Forbidden Library, Roswaal Manor - Night"
+ },
+ "3": {
+  "t": "Crying my eyes out in front of the girl I like, face all snot and tears, and then falling asleep...",
+  "c": "Subaru"
+ },
+ "4": {
+  "t": "...What kind of shameful display is that? No, I'm just pathetic...",
+  "c": "Subaru"
+ },
+ "5": {
+  "t": "…You barge into someone's room late at night, and that's the first thing you have to say, in fact?",
+  "c": "Beatrice"
+ },
+ "6": {
+  "t": "Don't be like that, Betty. We're close, aren't we?",
+  "c": "Subaru"
+ },
+ "7": {
+  "t": "What kind of relationship do you think you and Betty have... wait. What did you just call me, I suppose?",
+  "c": "Beatrice"
+ },
+ "8": {
+  "t": "Oh, 'Betty'. I think nicknames are essential for showing closeness.",
+  "c": "Subaru"
+ },
+ "9": {
+  "t": "So, I'm going to call you Betty. It's the greatest proof of affection I can offer you!",
+  "c": "Subaru"
+ },
+ "10": {
+  "t": "What is with that pushy goodwill! It's not just creepy, it's nauseating, in fact!",
+  "c": "Beatrice"
+ },
+ "11": {
+  "t": "Don't be so cold, Betty.",
+  "c": "Subaru"
+ },
+ "12": {
+  "t": "...Actually, I'm backed into a corner and desperate.",
+  "c": "Subaru"
+ },
+ "13": {
+  "t": "To be blunt, I need your help. It's about the curse.",
+  "c": "Subaru"
+ },
+ "14": {
+  "t": "I already told you that a curse that has been activated cannot be undone, I suppose.",
+  "c": "Beatrice"
+ },
+ "15": {
+  "t": "I heard that, yeah.",
+  "c": "Subaru",
+  "b": [
+   [
+    "Deal with it before activation",
+    "Then, is it possible to notice the spell before the curse activates?"
+   ],
+   [
+    "Avoid the curse",
+    "In the first place, is there no way to avoid getting cursed at all?"
+   ]
+  ]
+ },
+ "16": {
+  "t": "If it's a spell before it activates, it is possible to find it, I suppose.",
+  "c": "Beatrice"
+ },
+ "17": {
+  "t": "Really...! By the way, how do you cast a curse?",
+  "c": "Subaru"
+ },
+ "18": {
+  "t": "It changes depending on the content, but there is a rule that must absolutely be followed in curse magic, I suppose.",
+  "c": "Beatrice"
+ },
+ "19": {
+  "t": "A rule that must be followed?",
+  "c": "Subaru"
+ },
+ "20": {
+  "t": "Contact with the target of the curse. That is an essential condition, in fact.",
+  "c": "Beatrice"
+ },
+ "21": {
+  "t": "Contact is an essential condition...",
+  "c": "Subaru"
+ },
+ "22": {
+  "t": "The only people I've had contact with, aside from everyone at the mansion, are the people in Arlam Village.",
+  "c": "Subaru"
+ },
+ "23": {
+  "t": "...So the pattern is: get the curse spell in the village, it activates that night at the mansion, and then I die...",
+  "c": "Subaru"
+ },
+ "24": {
+  "t": "If that's the case, it makes sense that Ram was targeted by the curse-user last time.",
+  "c": "Subaru"
+ },
+ "25": {
+  "t": "I don't know what the trigger was, but the target shifted to Ram who was with me, and I managed to avoid being cursed...",
+  "c": "Subaru"
+ },
+ "26": {
+  "t": "...It connects. It all connects. I've finally caught the tail, damn it!",
+  "c": "Subaru"
+ },
+ "27": {
+  "t": "You're asking for someone's cooperation, yet what is with that attitude, I suppose?",
+  "c": "Beatrice"
+ },
+ "28": {
+  "t": "If what I said was useful, I think there is something you should say to Betty, in fact.",
+  "c": "Beatrice"
+ },
+ "29": {
+  "t": "Ah, you're right!",
+  "c": "Subaru"
+ },
+ "30": {
+  "t": "Subaru excitedly scooped Beatrice up into his arms."
+ },
+ "31": {
+  "t": "You saved me, thanks to you I can see the light! I love you, Betty!",
+  "c": "Subaru"
+ },
+ "32": {
+  "t": "Wha—!? Let... let me down, I suppose!",
+  "c": "Beatrice"
+ },
+ "33": {
+  "t": "Wha—!?",
+  "c": "Subaru"
+ },
+ "34": {
+  "t": "――Entrance Hall, Roswaal Manor - Morning"
+ },
+ "35": {
+  "t": "So, well, a lot has happened, but from today on, I'm turning over a new leaf as the new me!",
+  "c": "Subaru"
+ },
+ "36": {
+  "t": "The lap pillow, that is.",
+  "c": "Rem"
+ },
+ "37": {
+  "t": "The lap pillow, indeed.",
+  "c": "Ram"
+ },
+ "38": {
+  "t": "Eh...!? Wait, does everyone know?",
+  "c": "Subaru",
+  "b": [
+   [
+    "To Rem",
+    "Um, Rem?"
+   ],
+   [
+    "To Ram",
+    "That, Ram?"
+   ]
+  ]
+ },
+ "39": {
+  "t": "Yes.",
+  "c": "Rem"
+ },
+ "40": {
+  "t": "Don't look at me with such gentle eyes!",
+  "c": "Subaru"
+ },
+ "41": {
+  "t": "Yaaawn... Good morning, Subaru.",
+  "c": "Emilia"
+ },
+ "42": {
+  "t": "Emilia-tan!?",
+  "c": "Subaru"
+ },
+ "43": {
+  "t": "Um, somehow I feel a bit embarrassed. ...Are you feeling okay?",
+  "c": "Emilia"
+ },
+ "44": {
+  "t": "I was in danger until I heard your voice just now, Emilia-tan, but I'm okay now.",
+  "c": "Subaru"
+ },
+ "45": {
+  "t": "Um... well, sorry for everything...",
+  "c": "Subaru"
+ },
+ "46": {
+  "t": "...No, thank you for everything.",
+  "c": "Subaru"
+ },
+ "47": {
+  "t": "No, you're welcome.",
+  "c": "Emilia"
+ },
+ "48": {
+  "t": "――Kitchen, Roswaal Manor - Morning"
+ },
+ "49": {
+  "t": "Well then, shall we start our morning work, Subaru-kun?",
+  "c": "Rem"
+ },
+ "50": {
+  "t": "We should start our morning chores soon, Barusu.",
+  "c": "Ram"
+ },
+ "51": {
+  "t": "I have a request before that.",
+  "c": "Subaru"
+ },
+ "52": {
+  "t": "The lap pillow, is it?",
+  "c": "Rem"
+ },
+ "53": {
+  "t": "The lap pillow, indeed.",
+  "c": "Ram"
+ },
+ "54": {
+  "t": "I'm not that shameless!",
+  "c": "Subaru"
+ },
+ "55": {
+  "t": "Actually, I want to try going to the village. It's nearby, right? Do you have any plans to go shopping?",
+  "c": "Subaru"
+ },
+ "56": {
+  "t": "Let's see, we are running low on spices, so I was thinking of going to the village tomorrow, but...",
+  "c": "Rem"
+ },
+ "57": {
+  "t": "Then how about moving that schedule to today? If we're going to run out, sooner is better.",
+  "c": "Subaru"
+ },
+ "58": {
+  "t": "That sounds fine, I suppose.",
+  "c": "Ram"
+ },
+ "59": {
+  "t": "Sister?",
+  "c": "Rem"
+ },
+ "60": {
+  "t": "We have to go shopping eventually, and there's no urgent business.",
+  "c": "Ram"
+ },
+ "61": {
+  "t": "And we have Barusu here to carry the luggage.",
+  "c": "Ram"
+ },
+ "62": {
+  "t": "If Sister says so.",
+  "c": "Rem"
+ },
+ "63": {
+  "t": "All right!",
+  "c": "Subaru"
+ },
+ "64": {
+  "t": "However, Ram will be coming along too. It's what they call 'flowers on both sides', Barusu.",
+  "c": "Ram"
+ },
+ "65": {
+  "t": "...I hope those flowers aren't poisonous...",
+  "c": "Subaru"
+ },
+ "66": {
+  "t": "---Having regained his footing, Subaru gathers clues about the warlock and begins a full-scale investigation into the threat targeting Roswaal's mansion..."
+ },
+ "67": {
+  "t": "---Arlam Village Square - Day"
+ },
+ "68": {
+  "t": "Alright, time for the grand finale. Swing your arms wide. Cross them in front and take a nice, deep breath. Breathe in~, breathe out~, breathe in~, breathe out~",
+  "c": "Subaru"
+ },
+ "69": {
+  "t": "We came by to see if your free time was finally over, and what do you know.",
+  "c": "Ram"
+ },
+ "70": {
+  "t": "It certainly seems lively.",
+  "c": "Rem"
+ },
+ "71": {
+  "t": "Now, for the last part... Victory!",
+  "c": "Subaru"
+ },
+ "72": {
+  "t": "---Victory!!!",
+  "c": "villagers"
+ },
+ "73": {
+  "t": "Yay!",
+  "c": "children"
+ },
+ "74": {
+  "t": "Good work, everyone!",
+  "c": "Subaru"
+ },
+ "75": {
+  "t": "Subaru wipes the sweat from his forehead and high-fives the chatting villagers."
+ },
+ "76": {
+  "t": "Man, my arm swings were razor-sharp today~",
+  "c": "Subaru"
+ },
+ "77": {
+  "t": "Yeah!",
+  "c": "Youth group leader"
+ },
+ "78": {
+  "t": "Huh---!?",
+  "c": "Subaru"
+ },
+ "79": {
+  "t": "I'm feeling younger by the second. Heh-heh-heh.",
+  "c": "rejuvenating hag"
+ },
+ "80": {
+  "t": "The village chief pats Subaru on the shoulder and nods with a look of satisfaction."
+ },
+ "81": {
+  "t": "Ah, no, the pleasure is all mine...",
+  "c": "Subaru"
+ },
+ "82": {
+  "t": "Phew, got everyone touched now.",
+  "c": "Subaru"
+ },
+ "83": {
+  "t": "Barusu, what kind of sideshow act is this?",
+  "c": "Ram"
+ },
+ "84": {
+  "t": "Ah, Ram, Rem. It's radio calisthenics.",
+  "c": "Subaru"
+ },
+ "85": {
+  "t": "I mean, the fact that everyone from kids to the elderly can enjoy it together is the secret to its enduring popularity!",
+  "c": "Subaru"
+ },
+ "86": {
+  "t": "I wouldn't know.",
+  "c": "Ram"
+ },
+ "87": {
+  "t": "Ram-chi, so cold.",
+  "c": "Mild"
+ },
+ "88": {
+  "t": "Ram-chi, how cruel.",
+  "c": "Dine"
+ },
+ "89": {
+  "t": "Ram-chi, scary.",
+  "c": "Lucas"
+ },
+ "90": {
+  "t": "...Did you teach these kids to call me that?",
+  "c": "Ram"
+ },
+ "91": {
+  "t": "Teach 'em? More like, you know, trying to spread some friendliness?",
+  "c": "Subaru"
+ },
+ "92": {
+  "t": "Ram doesn't mind, but Rem---",
+  "c": "Ram"
+ },
+ "93": {
+  "t": "Rem-rin?",
+  "c": "Mild"
+ },
+ "94": {
+  "t": "Rem-rin?",
+  "c": "Dine"
+ },
+ "95": {
+  "t": "Rem-rin-rin?",
+  "c": "Lucas"
+ },
+ "96": {
+  "t": "So, have you thoroughly enjoyed the village to your heart's content?",
+  "c": "Ram"
+ },
+ "97": {
+  "t": "As for that, absolutely nailed it. The village chief patted my shoulder right at the very end, so that's a complete set!",
+  "c": "Subaru"
+ },
+ "98": {
+  "t": "Um...",
+  "c": "Meili"
+ },
+ "99": {
+  "t": "Hm, what's up? Got something you want to say?",
+  "c": "Subaru"
+ },
+ "100": {
+  "t": "Um, well... over there.",
+  "c": "Meili"
+ },
+ "101": {
+  "t": "Over there?",
+  "c": "Subaru"
+ },
+ "102": {
+  "t": "---Why don't you do whatever you want for a little longer?",
+  "c": "Ram"
+ },
+ "103": {
+  "t": "If sister says so.",
+  "c": "Rem"
+ },
+ "104": {
+  "t": "Right, I'm indebted to you, seniors!",
+  "c": "Subaru"
+ },
+ "105": {
+  "t": "---Outskirts of Arlam Village - Day"
+ },
+ "106": {
+  "t": "Grrr...!",
+  "c": "puppy"
+ },
+ "107": {
+  "t": "Come to think of it, this event happens too, huh.",
+  "c": "Subaru"
+ },
+ "108": {
+  "t": "Hiss---!",
+  "c": "puppy"
+ },
+ "109": {
+  "t": "Figures it'd end up like this...",
+  "c": "Subaru"
+ },
+ "110": {
+  "t": "She's usually so quiet, too.",
+  "c": "Petra"
+ },
+ "111": {
+  "t": "She's only mad at Subaru~",
+  "c": "Mild"
+ },
+ "112": {
+  "t": "What'd you do, Subaru~?",
+  "c": "Lucas"
+ },
+ "113": {
+  "t": "That's what I wanna know! For this to happen three times, we must just not get along.",
+  "c": "Subaru"
+ },
+ "114": {
+  "t": "Oh, perfect chance. Pardon me then.",
+  "c": "Subaru"
+ },
+ "115": {
+  "t": "Heh-heh-heh, the texture I've been longing for. Not bad, pretty good for a stray.",
+  "c": "Subaru"
+ },
+ "116": {
+  "t": "Oh, there's a bald spot on the top of its head. Is that a scar? Where'd it bump---",
+  "c": "Subaru"
+ },
+ "117": {
+  "t": "Bite!",
+  "c": "puppy"
+ },
+ "118": {
+  "t": "Aiya~. The wound is in almost the exact same spot... did you time leap or something?",
+  "c": "Subaru"
+ },
+ "119": {
+  "t": "That's what you get for getting cocky~",
+  "c": "Lucas"
+ },
+ "120": {
+  "t": "Well, after getting touched that much~",
+  "c": "Mild"
+ },
+ "121": {
+  "t": "Besides, this one's a girl, you know.",
+  "c": "Petra"
+ },
+ "122": {
+  "t": "I feel like the point is shifting slightly... wait, is nobody gonna worry about me? I'm gonna cry.",
+  "c": "Subaru"
+ },
+ "123": {
+  "t": "Ahahaha",
+  "c": "children"
+ },
+ "124": {
+  "t": "Hah!",
+  "c": "Ram"
+ },
+ "125": {
+  "t": "That contemptuous gaze, like looking at garbage!",
+  "c": "Subaru"
+ },
+ "126": {
+  "t": "It's not like it's impossible to watch out and dodge it, I suppose.",
+  "c": "Beatrice"
+ },
+ "39481": {
+  "t": "Grrr...!",
+  "c": "puppy"
+ }
+}

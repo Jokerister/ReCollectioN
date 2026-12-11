@@ -1,0 +1,765 @@
+{
+ "112": {
+  "t": "……",
+  "c": "Subaru"
+ },
+ "105": {
+  "t": "Ferri-chan is a knight, after all. If I find a strange person in town, I have to check them out.",
+  "c": "Cat-eared Girl"
+ },
+ "106": {
+  "t": "That's harsh! Am I really that strange?",
+  "c": "Subaru"
+ },
+ "107": {
+  "t": "...You're really alright, right?",
+  "c": "Ferri-chan"
+ },
+ "108": {
+  "t": "I, Subaru Natsuki, swear to the heavens that I haven't done anything bad!",
+  "c": "Subaru"
+ },
+ "109": {
+  "t": "You're definitely a strange one, but I guess you're not a suspicious one...",
+  "c": "Ferri-chan"
+ },
+ "110": {
+  "t": "Well, that's fine then. Don't do anything too suspicious. See ya.",
+  "c": "Ferri-chan"
+ },
+ "111": {
+  "t": "Yeah, sorry for making you worry!",
+  "c": "Subaru"
+ },
+ "113": {
+  "t": "Ferri-chan, was it? That cat-eared girl. To think she's a knight... you really can't judge a book by its cover.",
+  "c": "Subaru"
+ },
+ "114": {
+  "t": "Well, that's got nothing to do with me. Anyway, I'd better get back quickly!",
+  "c": "Subaru"
+ },
+ "115": {
+  "t": "—Subaru and the silver-haired girl wander the town looking for the person who stole the insignia. But they find no leads, and they are exhausted both physically and mentally..."
+ },
+ "116": {
+  "t": "—Main Street of the Royal Capital, Daytime"
+ },
+ "117": {
+  "t": "I talked a big game earlier, but isn't this city way too big to find something in?",
+  "c": "Subaru"
+ },
+ "118": {
+  "t": "Well, this is the Royal Capital of the Kingdom of Lugunica. It's only natural that it's big and crowded, isn't it?",
+  "c": "Silver-haired Girl"
+ },
+ "119": {
+  "t": "...Wait, you didn't even know where you were? Um...",
+  "c": "Silver-haired Girl"
+ },
+ "120": {
+  "t": "Come to think of it, we haven't even exchanged names yet. Should we introduce ourselves?",
+  "c": "Talking Kitten"
+ },
+ "121": {
+  "t": "Now that you mention it, you're right. In that case, let me go first!",
+  "c": "Subaru"
+ },
+ "122": {
+  "t": "My name is Subaru Natsuki! Ignorant, foolish, and eternally penniless! Nice to meet you!",
+  "c": "Subaru"
+ },
+ "123": {
+  "t": "Just hearing that makes it sound like you're in a desperate situation. Yeah, and I'm Puck. Nice to meet you too.",
+  "c": "Talking Kitten"
+ },
+ "124": {
+  "t": "It's really rare to see someone interact with a spirit so casually. And speaking of rare, not just your name, but your black hair and black eyes too...",
+  "c": "Silver-haired Girl"
+ },
+ "125": {
+  "t": "Also, I've never seen clothes like yours, but they're well-made... Where did you come from?",
+  "c": "Silver-haired Girl",
+  "b": [
+   [
+    "Answer with a cliché",
+    "Following the pattern, I'd say a small island nation in the east."
+   ],
+   [
+    "Answer honestly",
+    "I'm a traveler, and I just happened to end up here."
+   ]
+  ]
+ },
+ "126": {
+  "t": "I knew it, you were a traveler. Still...",
+  "c": "Silver-haired Girl"
+ },
+ "127": {
+  "t": "You don't know where you are, you have no money, you can't read the language, and you have no one to rely on.",
+  "c": "Silver-haired Girl"
+ },
+ "128": {
+  "t": "Could it be that you're in an even more dangerous position than I am...? Um, Subaru, was it?",
+  "c": "Silver-haired Girl"
+ },
+ "129": {
+  "t": "Oh? Oh, yes, that's my name.",
+  "c": "Subaru"
+ },
+ "130": {
+  "t": "Setting that aside, looking at you now, it seems like you've trained your body quite a bit, Subaru.",
+  "c": "Puck"
+ },
+ "131": {
+  "t": "But your muscles don't look like they were built from work. Subaru, you must come from a very good family, right?",
+  "c": "Silver-haired Girl"
+ },
+ "132": {
+  "t": "Your fingers are like this too, they're so beautiful. These aren't the hands of someone living an ordinary life.",
+  "c": "Silver-haired Girl",
+  "b": [
+   [
+    "Tease her",
+    "Whoa, hey, wait... Being touched like that makes my heart race..."
+   ],
+   [
+    "Be humble",
+    "No, I really come from an ordinary middle-class family..."
+   ]
+  ]
+ },
+ "133": {
+  "t": "An ordinary, middle-class family... Really? Then I must have misjudged again...",
+  "c": "Silver-haired Girl"
+ },
+ "134": {
+  "t": "Ah, don't be so down. It's not like you said anything bad.",
+  "c": "Subaru"
+ },
+ "135": {
+  "t": "Oh, come to think of it, I heard your pet cat's name, but I haven't heard yours yet.",
+  "c": "Subaru"
+ },
+ "136": {
+  "t": "My name?",
+  "c": "Silver-haired Girl"
+ },
+ "137": {
+  "t": "Yeah.",
+  "c": "Subaru"
+ },
+ "138": {
+  "t": "I am—",
+  "c": "Silver-haired Girl"
+ },
+ "139": {
+  "t": "—Satella.",
+  "c": "Silver-haired Girl"
+ },
+ "140": {
+  "t": "Oh?",
+  "c": "Subaru"
+ },
+ "141": {
+  "t": "I don't have a family name. You can call me Satella.",
+  "c": "Satella"
+ },
+ "142": {
+  "t": "I see, Satella. —Yeah! That's a great name!",
+  "c": "Subaru"
+ },
+ "143": {
+  "t": "Eh...?",
+  "c": "Satella"
+ },
+ "144": {
+  "t": "You have poor taste...",
+  "c": "Puck"
+ },
+ "145": {
+  "t": "Is something wrong?",
+  "c": "Subaru"
+ },
+ "146": {
+  "t": "No, it's just... I was a little surprised.",
+  "c": "Satella"
+ },
+ "147": {
+  "t": "Eh? Did I say something surprising?",
+  "c": "Subaru"
+ },
+ "148": {
+  "t": "Don't worry about it, it's fine. It's, um, nothing important.",
+  "c": "Satella"
+ },
+ "150": {
+  "t": "I see... Well then, let's resume our search!",
+  "c": "Subaru"
+ },
+ "151": {
+  "t": "Yes, let's do that.",
+  "c": "Satella"
+ },
+ "152": {
+  "t": "—? Just by touching my hand, what a strange boy.",
+  "c": "Silver-haired Girl"
+ },
+ "153": {
+  "t": "Looking at the world map, Lugunica is the easternmost country, so there's nothing east of this country...",
+  "c": "Silver-haired Girl"
+ },
+ "154": {
+  "t": "No way, seriously!? Then this is the edge of the east!? Zipang!?",
+  "c": "Subaru"
+ },
+ "155": {
+  "t": "Shocked...? I don't really get it, but sorry for doubting you.",
+  "c": "Cat-eared Girl"
+ },
+ "156": {
+  "t": "W-why would you have such a dangerous thing! ...Just kidding, it just seems like a slightly unusual item.",
+  "c": "Cat-eared Girl"
+ },
+ "157": {
+  "t": "Um... it looked like you just fell, though...?",
+  "c": "Silver-haired Girl"
+ },
+ "158": {
+  "t": "Ugh... I look so pathetic...",
+  "c": "Subaru"
+ },
+ "159": {
+  "t": "But, yes, I understand. You mean you can't read, right?",
+  "c": "Silver-haired Girl"
+ },
+ "160": {
+  "t": "Looking for something? Sorry, but try asking someone else!",
+  "c": "Demi-human Customer"
+ },
+ "161": {
+  "t": "Looking for someone? I'd love to hear the details, but I'm busy right now. If you go to the guard station, the guards should be able to help you.",
+  "c": "Well-dressed Man"
+ },
+ "162": {
+  "t": "Hey, wait a second... Come on, you could at least stop for a moment.",
+  "c": "Subaru"
+ },
+ "163": {
+  "t": "Oh... when you put it that way... But why? I said that was part of the compensation...",
+  "c": "Silver-haired Girl"
+ },
+ "164": {
+  "t": "You're very pushy, aren't you... But I don't think \"maybe\" is very reliable...",
+  "c": "Silver-haired Girl"
+ },
+ "165": {
+  "t": "Ah, I phrased that wrong. Sorry. I swear, without a single lie, by heaven and earth, I saw the culprit's face.",
+  "c": "Subaru"
+ },
+ "166": {
+  "t": "...Oh, that is...",
+  "c": "Silver-haired Girl"
+ },
+ "167": {
+  "t": "Hmm, so you heard me. But your wounds are healed, aren't they? By the way, I didn't say anything, you know.",
+  "c": "Talking Kitten"
+ },
+ "168": {
+  "t": "Meow, that's a cold reaction.",
+  "c": "Talking Kitten"
+ },
+ "169": {
+  "t": "Puck, are you done?",
+  "c": "Silver-haired Girl"
+ },
+ "1": {
+  "t": "—After the silver-haired girl and the kitten repelled the thugs, Subaru fainted from relief. And now, as he finally regains consciousness..."
+ },
+ "2": {
+  "t": "—Back alley of the Royal Capital, daytime"
+ },
+ "3": {
+  "t": "Ah, you're awake?",
+  "c": "???"
+ },
+ "4": {
+  "t": "...Is this... a lap pillow...? I thought a beautiful girl would be less hairy than this... Wait, no way that's true!",
+  "c": "Subaru"
+ },
+ "5": {
+  "t": "It's a classy gesture to let you spend your time happily until you wake up.",
+  "c": "Talking Kitten"
+ },
+ "6": {
+  "t": "The kitten from before... no, a big cat...?",
+  "c": "Subaru",
+  "b": [
+   [
+    "Disappointed it's a cat",
+    "...For starters, stop that annoying falsetto. It's impossible to mistake a cat for a heroine."
+   ],
+   [
+    "Maybe a cat is fine",
+    "...Oh, this is actually... Wow, this is pure bliss. What is this pleasure? I can understand why someone would want to love a cat until it goes bald."
+   ]
+  ]
+ },
+ "7": {
+  "t": "Heh, when you're this happy, it makes it worth the trouble of growing to this size.",
+  "c": "Talking Kitten"
+ },
+ "8": {
+  "t": "Puck, are you done yet?",
+  "c": "Silver-haired Girl"
+ },
+ "9": {
+  "t": "Uh, you are... Right, I was saved by you...",
+  "c": "Subaru"
+ },
+ "10": {
+  "t": "Sorry about that. It seems you stayed with me until I woke up...",
+  "c": "Subaru"
+ },
+ "11": {
+  "t": "Don't get the wrong idea. I just had something I wanted to ask you. Healing your wounds was all for that purpose.",
+  "c": "Silver-haired Girl"
+ },
+ "12": {
+  "t": "So, you'll have to make it up to me accordingly.",
+  "c": "Silver-haired Girl",
+  "b": [
+   [
+    "Think about it",
+    "Isn't that... just a normal request while trying to act like you're doing me a huge favor?"
+   ],
+   [
+    "Get depressed",
+    "I see... well, yeah, that makes sense. Before I passed out, I heard you say, 'I definitely won't save you'..."
+   ]
+  ]
+ },
+ "13": {
+  "t": "That's not true. It's a one-sided order.",
+  "c": "Silver-haired Girl"
+ },
+ "14": {
+  "t": "You say that, but what's the reality of it? Partner, Mr. Puck?",
+  "c": "Subaru"
+ },
+ "15": {
+  "t": "Fufu. You've got a sharp eye, kid.",
+  "c": "Talking Kitten"
+ },
+ "17": {
+  "t": "Puck! Anyway, we're in a hurry! Answer the question.",
+  "c": "Silver-haired Girl"
+ },
+ "18": {
+  "t": "Do you know anything about the stolen insignia? It has a gem in the center and is about the size of a palm...",
+  "c": "Silver-haired Girl"
+ },
+ "19": {
+  "t": "Huh, deja vu? I'm sorry, but I don't think I have any leads.",
+  "c": "Subaru"
+ },
+ "20": {
+  "t": "I see. Then it can't be helped.",
+  "c": "Silver-haired Girl"
+ },
+ "21": {
+  "t": "She was supposed to be busy looking for her stolen insignia, yet she saved him. Subaru couldn't answer the girl's question..."
+ },
+ "22": {
+  "t": "—Back alley of the Royal Capital, daytime"
+ },
+ "23": {
+  "t": "I'm really sorry that I caused you trouble with my treatment and have no leads to offer.",
+  "c": "Subaru"
+ },
+ "24": {
+  "t": "You don't need to apologize.",
+  "c": "Silver-haired Girl"
+ },
+ "25": {
+  "t": "You gave me the information that you don't know anything, right? I've already received my payment for the treatment.",
+  "c": "Silver-haired Girl"
+ },
+ "26": {
+  "t": "Well, I'm in a hurry, so I'll be going. This isn't out of worry, but a warning: it's dangerous to enter such deserted alleys alone.",
+  "c": "Silver-haired Girl"
+ },
+ "27": {
+  "t": "Next time you find yourself in a similar situation, I have no reason to save you. So, don't expect it.",
+  "c": "Silver-haired Girl"
+ },
+ "28": {
+  "t": "...Uh...",
+  "c": "Subaru"
+ },
+ "29": {
+  "t": "Sorry about that. She's not very honest, our girl. Please don't think poorly of her.",
+  "c": "Talking Kitten"
+ },
+ "30": {
+  "t": "Not very honest... that's an understatement.",
+  "c": "Subaru"
+ },
+ "31": {
+  "t": "She had something precious stolen and was in a hurry, yet she still saved me...",
+  "c": "Subaru"
+ },
+ "32": {
+  "t": "And on top of that, to keep me from feeling indebted to a stranger, she gave such a clumsy excuse...",
+  "c": "Subaru"
+ },
+ "33": {
+  "t": "Living like that is just a huge loss for her!",
+  "c": "Subaru"
+ },
+ "34": {
+  "t": "—Commercial district of the Royal Capital, daytime"
+ },
+ "35": {
+  "t": "Hey! Wait up!",
+  "c": "Subaru"
+ },
+ "36": {
+  "t": "What? I'm telling you, I can only spare a little more time for you.",
+  "c": "Silver-haired Girl"
+ },
+ "37": {
+  "t": "You're showing some kindness there, aren't you!? More importantly, it's something precious, right? Let me help you.",
+  "c": "Subaru"
+ },
+ "38": {
+  "t": "But you said you didn't know anything...",
+  "c": "Silver-haired Girl",
+  "b": [
+   [
+    "Assert moderately",
+    "Uh... well, that's true. But two heads are better than one, right? Besides, I think I saw the culprit's face!"
+   ],
+   [
+    "Assert strongly",
+    "Sure, I don't know the thief's name or where they're from, but at least I remember their face! I'll recognize them if I see them again!"
+   ]
+  ]
+ },
+ "39": {
+  "t": "You remember their face... Is that true? Can I trust you?",
+  "c": "Silver-haired Girl"
+ },
+ "40": {
+  "t": "It's the absolute truth, as clear as the fact that I'm penniless.",
+  "c": "Subaru"
+ },
+ "41": {
+  "t": "—What a strange person. I'm telling you, I really can't give you any reward.",
+  "c": "Silver-haired Girl"
+ },
+ "42": {
+  "t": "Don't worry, I don't need a reward. If anything, I want to thank you. That's why I want to help.",
+  "c": "Subaru"
+ },
+ "43": {
+  "t": "I haven't done anything to be thanked for. I told you, I've already received my payment for the injury.",
+  "c": "Silver-haired Girl",
+  "b": [
+   [
+    "Push with emotion",
+    "I want to help you for my own sake too!"
+   ],
+   [
+    "Push with logic",
+    "No, no, I owe you more than that! The payment for the wound is one thing, but saving me from those thugs is another!"
+   ]
+  ]
+ },
+ "44": {
+  "t": "For... your own sake? What you're saying makes no sense... Why would you go that far?",
+  "c": "Silver-haired Girl"
+ },
+ "45": {
+  "t": "Well, my purpose. ...Let's see... Yeah! One good deed a day!",
+  "c": "Subaru"
+ },
+ "46": {
+  "t": "One good deed a day?",
+  "c": "Silver-haired Girl"
+ },
+ "47": {
+  "t": "Yes, do one good thing a day. Then, when you die, you go to heaven. And there, you can enjoy the dream life of eating and sleeping.",
+  "c": "Subaru"
+ },
+ "48": {
+  "t": "So I'm helping you for my own selfish gain.",
+  "c": "Subaru"
+ },
+ "49": {
+  "t": "He's talking about this kid, but I don't feel any malice, so I think it's fine to accept it.",
+  "c": "Talking Kitten"
+ },
+ "50": {
+  "t": "...I understand. But really, I can't give you any reward.",
+  "c": "Silver-haired Girl"
+ },
+ "51": {
+  "t": "Yeah, I really want to thank you too. It's fine. Leave it to me!",
+  "c": "Subaru"
+ },
+ "52": {
+  "t": "Geez... So, what do you intend to do first?",
+  "c": "Silver-haired Girl",
+  "b": [
+   [
+    "To the street",
+    "Let's ask as many people as possible on the busy street."
+   ],
+   [
+    "To the tavern",
+    "Let's go somewhere like a tavern where information gathers."
+   ]
+  ]
+ },
+ "53": {
+  "t": "Ask around... Yeah, that makes sense. All right, let's head to the main street.",
+  "c": "Silver-haired Girl"
+ },
+ "54": {
+  "t": "—The only clue to finding the stolen insignia is the appearance of the culprit Subaru saw. Relying on few leads, Subaru and the others begin their search, but..."
+ },
+ "55": {
+  "t": "—Main Street of the Royal Capital, Daytime"
+ },
+ "56": {
+  "t": "Well, finding the culprit is fine and all, but that kid earlier seemed to have higher evasion stats than attack power.",
+  "c": "Subaru"
+ },
+ "57": {
+  "t": "Judging by that, they're probably younger than me, so someone around their age or younger might know something.",
+  "c": "Subaru"
+ },
+ "58": {
+  "t": "I guess I should ask a young guy.",
+  "c": "Subaru",
+  "b": [
+   [
+    "Flashy guy",
+    "Excuse me, do you have a moment?"
+   ],
+   [
+    "Well-dressed guy",
+    "Excuse me, I'm looking for someone..."
+   ]
+  ]
+ },
+ "59": {
+  "t": "Hmm? Are you talking to me? What's up, kid?",
+  "c": "Flashily Dressed Man"
+ },
+ "60": {
+  "t": "Actually, I'm looking for someone. Short blonde hair, about up to my chin. They have a snaggletooth as a charm point. Do you know them?",
+  "c": "Subaru"
+ },
+ "62": {
+  "t": "Nah, doesn't ring a bell. But with someone that small, it's gonna be tough to find them in this crowd, ain't it?",
+  "c": "Flashily Dressed Man"
+ },
+ "63": {
+  "t": "—Ugh, no good, let's take a break! There are too many people on the main street, it's impossible. People really don't remember faces as well as you'd think.",
+  "c": "Subaru"
+ },
+ "64": {
+  "t": "I see, that's difficult... Then, shall we try changing locations?",
+  "c": "Silver-haired Girl"
+ },
+ "65": {
+  "t": "Yeah. Let's try that fairly wide road over there, or maybe around the corner at the intersection.",
+  "c": "Subaru"
+ },
+ "66": {
+  "t": "Yes, let's do that.",
+  "c": "Silver-haired Girl"
+ },
+ "68": {
+  "t": "Hmm, I suppose you could hear some suspicious information in a tavern, but...",
+  "c": "Talking Kitten"
+ },
+ "69": {
+  "t": "If you're going to take my girl to a place like that, you'll have to act as a human shield against thugs, I suppose.",
+  "c": "Talking Kitten"
+ },
+ "70": {
+  "t": "—The only clue to finding the stolen insignia is Subaru's memory. The two begin their search, but since Subaru can understand the language but cannot read the text..."
+ },
+ "71": {
+  "t": "—Street Corner of the Royal Capital, Daytime"
+ },
+ "72": {
+  "t": "(W-what should I do?)",
+  "c": "Subaru"
+ },
+ "73": {
+  "t": "What's wrong? Weren't you looking for a tavern?",
+  "c": "Talking Kitten"
+ },
+ "74": {
+  "t": "Huh? Oh, y-yeah, that's right.",
+  "c": "Subaru"
+ },
+ "75": {
+  "t": "(I can't read the text, so I can't even read the signs.)",
+  "c": "Subaru"
+ },
+ "76": {
+  "t": "Huh? Could it be that you can't read?",
+  "c": "Talking Kitten"
+ },
+ "77": {
+  "t": "N-no, that's not it at all!",
+  "c": "Subaru"
+ },
+ "78": {
+  "t": "Uh... Found it, found it! That mark on the sign is definitely a tavern!",
+  "c": "Subaru"
+ },
+ "79": {
+  "t": "Excuse me!",
+  "c": "Subaru"
+ },
+ "80": {
+  "t": "This is a shop for demi-humans. Can't you read the sign out front?",
+  "c": "Demi-human Customer",
+  "b": [
+   [
+    "Apologize and leave",
+    "S-sorry, I didn't mean any harm."
+   ],
+   [
+    "Push through",
+    "Ah, sorry, my bad, excuse me. But while I'm at it, can I ask you something? I'm looking for someone..."
+   ]
+  ]
+ },
+ "81": {
+  "t": "If you understand, get out of here—!!",
+  "c": "Demi-human Customer"
+ },
+ "83": {
+  "t": "Ah, watch out! That's a canal—",
+  "c": "Silver-haired Girl"
+ },
+ "84": {
+  "t": "Glub, glub, glub...",
+  "c": "Subaru"
+ },
+ "85": {
+  "t": "To be so surprised that you lose your balance and fall into a canal... You have a talent for being a clown, I suppose.",
+  "c": "Talking Kitten",
+  "b": [
+   [
+    "Worry about the luggage",
+    "Whoa, even my bags are soaking wet!"
+   ],
+   [
+    "Play it off",
+    "I just felt like going for a swim..."
+   ]
+  ]
+ },
+ "86": {
+  "t": "Was there anything in your luggage that shouldn't get wet?",
+  "c": "Silver-haired Girl"
+ },
+ "87": {
+  "t": "No, it should be fine. But I'd like to dry my clothes and bags a bit.",
+  "c": "Subaru"
+ },
+ "88": {
+  "t": "Yeah, that would be better. In that case, I'll go ask around nearby while you do that.",
+  "c": "Silver-haired Girl"
+ },
+ "89": {
+  "t": "—Subaru fell into the canal and his convenience store bag got wet, but it seems the contents are safe. Subaru breathed a sigh of relief, but..."
+ },
+ "90": {
+  "t": "—Street Corner of the Royal Capital, Daytime"
+ },
+ "91": {
+  "t": "Water... didn't get in. That was close, that was close.",
+  "c": "Subaru"
+ },
+ "92": {
+  "t": "Hmm~? Didn't I just hear a strange sound I'm not used to?",
+  "c": "Cat-eared Girl"
+ },
+ "93": {
+  "t": "Oh! Those fluffy ears! A tail of just the right length! A cat-eared beast-girl has appeared!",
+  "c": "Subaru"
+ },
+ "94": {
+  "t": "Geez... what's with that overreaction? Cat ears aren't exactly rare in the Royal Capital, you know.",
+  "c": "Cat-eared Girl"
+ },
+ "95": {
+  "t": "T-t-that's right, my bad. It's normal here. Sorry, sorry, don't mind me.",
+  "c": "Subaru"
+ },
+ "96": {
+  "t": "Stare~",
+  "c": "Cat-eared Girl"
+ },
+ "97": {
+  "t": "Oh, what is it?",
+  "c": "Subaru"
+ },
+ "98": {
+  "t": "That thing you have, I've never seen it before, but it's not dangerous, is it?",
+  "c": "Cat-eared Girl",
+  "b": [
+   [
+    "Answer honestly",
+    "Sure is. What's inside is just food."
+   ],
+   [
+    "Scare her",
+    "Actually, if you give it a shock, it goes BOOM! ...What would you do if it exploded?"
+   ]
+  ]
+ },
+ "99": {
+  "t": "Hmm, it's strange though. I've never seen a bag made of that material in the Royal Capital.",
+  "c": "Cat-eared Girl"
+ },
+ "100": {
+  "t": "Well, yeah. This is something I brought from my hometown... it's special, you could say. I don't think you'll see it around here.",
+  "c": "Subaru"
+ },
+ "101": {
+  "t": "Special, huh~. Is it that rare?",
+  "c": "Cat-eared Girl"
+ },
+ "102": {
+  "t": "You bet! It's light and durable, and on top of that, it repels water even in sudden rain. Believe it or not, it's a convenient and excellent item.",
+  "c": "Subaru"
+ },
+ "103": {
+  "t": "I see. Between the clothes you're wearing and your belongings, it was so unusual that I was a little worried, but it doesn't seem to be a problem. I'm relieved.",
+  "c": "Cat-eared Girl",
+  "b": [
+   [
+    "Complain a little",
+    "I know I have a mean look in my eyes, but being treated like a dangerous person is a shock."
+   ],
+   [
+    "Brag",
+    "Leave it to me! I'm a perfectly ordinary citizen!"
+   ]
+  ]
+ },
+ "104": {
+  "t": "The fact that you insist on being an ordinary citizen makes you even more suspicious... but oh well.",
+  "c": "Cat-eared Girl"
+ }
+}

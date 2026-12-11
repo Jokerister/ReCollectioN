@@ -1,0 +1,573 @@
+{
+ "75": {
+  "t": "――！？",
+  "c": "Felt"
+ },
+ "16611": {
+  "t": "――――",
+  "c": "Subaru"
+ },
+ "70755": {
+  "t": "――――",
+  "c": "Julius"
+ },
+ "55320": {
+  "t": "――――",
+  "c": "Emilia"
+ },
+ "88955": {
+  "t": "――――",
+  "c": "Subaru"
+ },
+ "16046": {
+  "t": "――――",
+  "c": "Old Man Rom"
+ },
+ "66854": {
+  "t": "――――",
+  "c": "Old Man Rom"
+ },
+ "1": {
+  "t": "――Emilia's splendid speech had changed the atmosphere in the hall dramatically. But what froze that atmosphere was Subaru's declaration that he was a knight."
+ },
+ "2": {
+  "t": "――The Throne Room, daytime"
+ },
+ "3": {
+  "t": "Hmm, a 'knight,' you say...",
+  "c": "Sage Miklotov"
+ },
+ "4": {
+  "t": "Ahh, he is a somewhat ignorant child, you seeee.",
+  "c": "Roswaal"
+ },
+ "5": {
+  "t": "Forgive my interruption in the middle of this. However, there is something I simply must ask him.",
+  "c": "Julius"
+ },
+ "6": {
+  "t": "If you truly intend to call yourself Lady Emilia's knight.",
+  "c": "Julius"
+ },
+ "7": {
+  "t": "...And just what do you mean by that?",
+  "c": "Subaru"
+ },
+ "8": {
+  "t": "You declared just now that you are a knight. Presumptuously, in this very hall where the entire Royal Guard of the Kingdom of Lugunica has assembled.",
+  "c": "Julius"
+ },
+ "10": {
+  "t": "Th-that was some seriously synchronized movement. Did you practice your asses off for today or something?",
+  "c": "Subaru"
+ },
+ "11": {
+  "t": "Indeed. In order to make known the prestige of the Kingdom, we keep our awareness and resolve high every day.",
+  "c": "Julius"
+ },
+ "12": {
+  "t": "Do you possess a resolve equal to that?",
+  "c": "Julius"
+ },
+ "13": {
+  "t": "I...",
+  "c": "Subaru"
+ },
+ "14": {
+  "t": "I want to make Lady Emilia the king. No—I will make her king!",
+  "c": "Subaru"
+ },
+ "15": {
+  "t": "And you believe you have the resolve to do so, and the power to make it happen?",
+  "c": "Julius"
+ },
+ "16": {
+  "t": "Resolve ain't some grand thing, and I know I'm lacking in strength. But—",
+  "c": "Subaru"
+ },
+ "17": {
+  "t": "I'm going to make Emilia the king. Her wish—I'll make it come true.",
+  "c": "Subaru"
+ },
+ "18": {
+  "t": "Don't you yourself think that's an awfully arrogant answer?",
+  "c": "Julius"
+ },
+ "19": {
+  "t": "Earlier you said you knew you lacked power. But what do you hope to accomplish by proclaiming that?",
+  "c": "Julius"
+ },
+ "20": {
+  "t": "Being weak is something to be ashamed of, not something to boast about.",
+  "c": "Julius"
+ },
+ "21": {
+  "t": "Did you strive to earn the right to stand in this place? Did you train hard enough to make a mockery of the Royal Guard's very way of being?",
+  "c": "Julius"
+ },
+ "22": {
+  "t": "Tch... Even so—",
+  "c": "Subaru"
+ },
+ "23": {
+  "t": "Even so, I'm going to make Emilia king...!",
+  "c": "Subaru"
+ },
+ "24": {
+  "t": "I don't understand. After being denied this thoroughly, why do you still insist on standing here?",
+  "c": "Julius"
+ },
+ "25": {
+  "t": "That's because she—",
+  "c": "Subaru"
+ },
+ "26": {
+  "t": "I see.",
+  "c": "Julius"
+ },
+ "27": {
+  "t": "I understand your reason for standing there. But—",
+  "c": "Julius"
+ },
+ "28": {
+  "t": "Even so, I cannot bring myself to acknowledge you as a 'knight.'",
+  "c": "Julius"
+ },
+ "29": {
+  "t": "What...!",
+  "c": "Subaru"
+ },
+ "30": {
+  "t": "Look behind you.",
+  "c": "Julius"
+ },
+ "31": {
+  "t": "Behind me?",
+  "c": "Subaru",
+  "b": [
+   [
+    "Turn around",
+    "――――"
+   ],
+   [
+    "Don't turn around",
+    "――！"
+   ]
+  ]
+ },
+ "32": {
+  "t": "Emilia...",
+  "c": "Subaru"
+ },
+ "33": {
+  "t": "Why—why, Emilia...?",
+  "c": "Subaru"
+ },
+ "34": {
+  "t": "I did this for you... Why are you making that face?",
+  "c": "Subaru"
+ },
+ "35": {
+  "t": "A 'knight' does not make the one he wishes to stand beside wear such a face.",
+  "c": "Julius"
+ },
+ "36": {
+  "t": "Are knights really that great? You're just chosen by birth, aren't you?!",
+  "c": "Subaru"
+ },
+ "38": {
+  "t": "Do you understand what kind of face Lady Emilia is making right now?",
+  "c": "Julius"
+ },
+ "39": {
+  "t": "Emilia is...!?",
+  "c": "Subaru"
+ },
+ "40": {
+  "t": "(...No. I can't turn around.)",
+  "c": "Subaru"
+ },
+ "41": {
+  "t": "(Why...? I stood up for Emilia's sake and gave them a piece of my mind. And yet—)",
+  "c": "Subaru"
+ },
+ "42": {
+  "t": "(Now I can't even look her in the face...)",
+  "c": "Subaru"
+ },
+ "43": {
+  "t": "Don't go acting all cool just because of your family name—",
+  "c": "Subaru"
+ },
+ "44": {
+  "t": "—Natsuki Subaru.",
+  "c": "Julius"
+ },
+ "45": {
+  "t": "That is not beautiful.",
+  "c": "Julius"
+ },
+ "46": {
+  "t": "That's enough, Subaru.",
+  "c": "Emilia"
+ },
+ "47": {
+  "t": "—Emilia.",
+  "c": "Subaru"
+ },
+ "48": {
+  "t": "I apologize for taking up your valuable time. I will have him withdraw at once.",
+  "c": "Emilia"
+ },
+ "49": {
+  "t": "I... I was just...",
+  "c": "Subaru"
+ },
+ "50": {
+  "t": "Lady Emilia.",
+  "c": "Sage Miklotov"
+ },
+ "51": {
+  "t": "At the very least, he has shown everyone that you are not an existence to be feared by the world.",
+  "c": "Sage Miklotov"
+ },
+ "52": {
+  "t": "You have a fine retainer.",
+  "c": "Sage Miklotov"
+ },
+ "53": {
+  "t": "Subaru is—",
+  "c": "Emilia"
+ },
+ "54": {
+  "t": "He is not my servant, or anything of the sort.",
+  "c": "Emilia"
+ },
+ "55": {
+  "t": "Master Natsuki Subaru. You are to leave the room.",
+  "c": "Knight Captain Marcos"
+ },
+ "56": {
+  "t": "Subaru is driven out of the Throne Room."
+ },
+ "57": {
+  "t": "But beyond the doors, another incident was about to unfold, taking advantage of the commotion."
+ },
+ "58": {
+  "t": "――Under the floor of the Throne Room, daytime"
+ },
+ "60": {
+  "t": "Koff, koff—what the heck...?",
+  "c": "Felt"
+ },
+ "61": {
+  "t": "Felt, over here!",
+  "c": "Old Man Rom"
+ },
+ "62": {
+  "t": "Old Man Rom!",
+  "c": "Felt"
+ },
+ "63": {
+  "t": "—No.",
+  "c": "Reinhard"
+ },
+ "64": {
+  "t": "Sorry, but I can't let you go over there.",
+  "c": "Reinhard"
+ },
+ "65": {
+  "t": "Grr...",
+  "c": "Old Man Rom"
+ },
+ "66": {
+  "t": "I know not who you are, but having trespassed into the royal palace, you cannot escape the death penalty.",
+  "c": "Knight Captain Marcos"
+ },
+ "67": {
+  "t": "Stop it! Let go of Old Man Rom!",
+  "c": "Felt"
+ },
+ "68": {
+  "t": "Unfortunately, I cannot comply.",
+  "c": "Knight Captain Marcos"
+ },
+ "69": {
+  "t": "Lady Felt herself has publicly declared that she has no intention of participating in the Royal Selection.",
+  "c": "Knight Captain Marcos"
+ },
+ "70": {
+  "t": "There is no reason for us knights to obey Lady Felt's orders.",
+  "c": "Knight Captain Marcos"
+ },
+ "71": {
+  "t": "Then what must Felt do in order to save the old man—"
+ },
+ "72": {
+  "t": "Oh, oh, I get it. Fine, fine. ...You really piss me off, you know that?",
+  "c": "Felt"
+ },
+ "73": {
+  "t": "...Heh, got it. In that case—",
+  "c": "Felt"
+ },
+ "74": {
+  "t": "—That's it, Felt! Hurry up and save me!",
+  "c": "Old Man Rom"
+ },
+ "76": {
+  "t": "Save me! I don't want to die. Have you forgotten? When you were in trouble in the slums, I helped you!",
+  "c": "Old Man Rom"
+ },
+ "77": {
+  "t": "Time and time again! Repay that debt now! Won't you repay it?! Hurry, hurry! Do something!",
+  "c": "Old Man Rom"
+ },
+ "78": {
+  "t": "Old Man Rom...",
+  "c": "Felt"
+ },
+ "79": {
+  "t": "...Did you see that pathetic display?",
+  "c": "knights"
+ },
+ "80": {
+  "t": "...And that groveling face is even worse. It kills any urge to pity him. 'Bold as a thief' fits him perfectly.",
+  "c": "knights"
+ },
+ "81": {
+  "t": "At the old man's miserable begging for his life... everyone in attendance began to murmur. But what silenced them all was..."
+ },
+ "82": {
+  "t": "Shut the hell up, you gutless bastards!!",
+  "c": "Felt"
+ },
+ "83": {
+  "t": "It was this shrill, foul-mouthed shout of anger."
+ },
+ "84": {
+  "t": "Hey, Old Man Rom, what was that just now? That was the most pathetic, shameful, worst kind of begging for your life. I hate that kinda thing.",
+  "c": "Felt"
+ },
+ "85": {
+  "t": "Us slum folk, sure, we're about as pitiful as it gets. Every last one of us, me included, has a rotten core.",
+  "c": "Felt"
+ },
+ "86": {
+  "t": "But still... even so, we've managed to hold on to at least a little pride, haven't we?",
+  "c": "Felt"
+ },
+ "87": {
+  "t": "Wanting to survive so badly you shamelessly suck up and wag your tail... I wouldn't even call that living. So—",
+  "c": "Felt"
+ },
+ "88": {
+  "t": "I ain't saving you.",
+  "c": "Felt"
+ },
+ "89": {
+  "t": "Felt...",
+  "c": "Old Man Rom"
+ },
+ "90": {
+  "t": "I am terribly sorry for causing a commotion. I shall remove this one at once—",
+  "c": "Knight Captain Marcos"
+ },
+ "91": {
+  "t": "And so, well, I was waiting for someone to jump the gun.",
+  "c": "Felt"
+ },
+ "92": {
+  "t": "Felt's words suddenly cut off Marcos, who had been about to withdraw from the hall. For once, he looked taken aback and fell silent."
+ },
+ "93": {
+  "t": "Felt shattered that stony look, flashed a pleased grin, and spun around in the dumbfounded hall."
+ },
+ "94": {
+  "t": "Captain, let go of him.",
+  "c": "Felt"
+ },
+ "95": {
+  "t": "As I told you, the reason I obey Lady Felt's commands is...",
+  "c": "Knight Captain Marcos"
+ },
+ "96": {
+  "t": "You said it was because I didn't wanna join this Royal Selection thing, right? Then it's easy.",
+  "c": "Felt"
+ },
+ "97": {
+  "t": "I'll do it—the Royal Selection! I just gotta aim to be king, right!",
+  "c": "Felt"
+ },
+ "98": {
+  "t": "W-what are you saying, Felt...!",
+  "c": "Old Man Rom"
+ },
+ "99": {
+  "t": "What a pathetic act, you old geezer. We've known each other long enough that I know plenty about you. For example—",
+  "c": "Felt"
+ },
+ "100": {
+  "t": "When Old Man Rom tells a lie, the swirl on his head starts spinning backward.",
+  "c": "Felt"
+ },
+ "101": {
+  "t": "That's a lie!?",
+  "c": "Old Man Rom"
+ },
+ "102": {
+  "t": "Old Man Rom turned pale and rubbed his head with his shackled hands. Seeing that, Felt flashed a mean grin—"
+ },
+ "103": {
+  "t": "Yeah, it was a lie. And you've got the most ridiculous look on your face. Man, I'm awful.",
+  "c": "Felt"
+ },
+ "104": {
+  "t": "So that's how it is—let Old Man Rom go right now. That old man is my family. Treat him with respect.",
+  "c": "Felt"
+ },
+ "105": {
+  "t": "By your command.",
+  "c": "knights"
+ },
+ "106": {
+  "t": "Felt... I'm sorry, I...",
+  "c": "Old Man Rom"
+ },
+ "107": {
+  "t": "You were trying to make it so I wouldn't have to stand in this place, right? But—",
+  "c": "Felt"
+ },
+ "108": {
+  "t": "I could never do something that shameless—abandoning family would make me worse than scum. See you later, Old Man Rom.",
+  "c": "Felt"
+ },
+ "109": {
+  "t": "M-my cause of defeat is...",
+  "c": "Old Man Rom"
+ },
+ "110": {
+  "t": "I raised her too well—!!",
+  "c": "Old Man Rom"
+ },
+ "111": {
+  "t": "Hey, Reinhard. Is all this going exactly as you planned, too?",
+  "c": "Felt"
+ },
+ "112": {
+  "t": "Not at all.",
+  "c": "Reinhard"
+ },
+ "113": {
+  "t": "It is more than that—it is the guidance of fate.",
+  "c": "Reinhard"
+ },
+ "114": {
+  "t": "Ha! So you're a slave to fate?",
+  "c": "Felt"
+ },
+ "115": {
+  "t": "No. From now on, I am Lady Felt's knight.",
+  "c": "Reinhard"
+ },
+ "116": {
+  "t": "Then fine. I'm gonna work you to the bone.",
+  "c": "Felt"
+ },
+ "117": {
+  "t": "Then, Lady Felt, Knight Reinhard. May I take it that you both intend to participate in the Royal Selection?",
+  "c": "Sage Miklotov"
+ },
+ "118": {
+  "t": "Yeah, fine. But let me say just this!",
+  "c": "Felt"
+ },
+ "119": {
+  "t": "I hate nobles.",
+  "c": "Felt"
+ },
+ "120": {
+  "t": "I hate knights.",
+  "c": "Felt"
+ },
+ "121": {
+  "t": "I hate the kingdom.",
+  "c": "Felt"
+ },
+ "122": {
+  "t": "I hate everything. So I'm thinking I'll smash it all to pieces.",
+  "c": "Felt"
+ },
+ "123": {
+  "t": "How's that?",
+  "c": "Felt"
+ },
+ "124": {
+  "t": "W-what are you saying—!?",
+  "c": "thin civil servant"
+ },
+ "125": {
+  "t": "(Murmurs...)",
+  "c": "civil servants"
+ },
+ "126": {
+  "t": "(Murmur murmur...)",
+  "c": "Knights"
+ },
+ "127": {
+  "t": "Once I'm king, I'll smash everything to pieces!",
+  "c": "Felt"
+ },
+ "128": {
+  "t": "I'm gonna knock every last one of you down and make this country breathe a little easier!",
+  "c": "Felt"
+ },
+ "129": {
+  "t": "Knight Reinhard, your liege is quite a fierce one.",
+  "c": "Sage Miklotov"
+ },
+ "130": {
+  "t": "In time, Lady Felt's words will reach everyone.",
+  "c": "Reinhard"
+ },
+ "131": {
+  "t": "In any case, this time all the candidates are assembled.",
+  "c": "Sage Miklotov"
+ },
+ "132": {
+  "t": "Now, the Royal Selection begins!",
+  "c": "Sage Miklotov"
+ },
+ "47913": {
+  "t": "—Ah.",
+  "c": "Subaru"
+ },
+ "17153": {
+  "t": "—!",
+  "c": "Subaru"
+ },
+ "59468": {
+  "t": "Ugh...",
+  "c": "Subaru"
+ },
+ "59976": {
+  "t": "Ngh...",
+  "c": "Subaru"
+ },
+ "11462": {
+  "t": "—Ah.",
+  "c": "Subaru"
+ },
+ "19133": {
+  "t": "—!!",
+  "c": "Felt"
+ },
+ "73626": {
+  "t": "—Ah...",
+  "c": "Old Man Rom"
+ },
+ "48554": {
+  "t": "Hoh...",
+  "c": "Sage Miklotov"
+ }
+}

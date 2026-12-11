@@ -1,0 +1,388 @@
+{
+ "27202": {
+  "t": "…………",
+  "c": "Hetaro"
+ },
+ "1": {
+  "t": "Subaru has secured the cooperation of the prison boss. However, he still lacks what he needs to break out. Subaru racks his brain, but..."
+ },
+ "2": {
+  "t": "Gilmore Prison - Visiting Room - Daytime"
+ },
+ "3": {
+  "t": "A jailbreak?",
+  "c": "Ram"
+ },
+ "4": {
+  "t": "Yeah. I think it's the only way to survive this moment.",
+  "c": "Subaru"
+ },
+ "5": {
+  "t": "I see... It's a bold move, but I think your judgment is sound.",
+  "c": "Ram",
+  "b": [
+   [
+    "Rejoice",
+    "Hearing you say that, when you're usually so sharp-tongued, gives me confidence."
+   ],
+   [
+    "Worry",
+    "Hmm, I think so too, but..."
+   ]
+  ]
+ },
+ "6": {
+  "t": "You don't look very happy for someone saying that. The plan is moving along well, isn't it?",
+  "c": "Ram"
+ },
+ "7": {
+  "t": "Yeah... I'm trying everything I can think of, but I'm wondering if there's anything else I can do...",
+  "c": "Subaru"
+ },
+ "8": {
+  "t": "(Last time, I got caught by the guards way too early...)",
+  "c": "Subaru"
+ },
+ "9": {
+  "t": "(Even if I manage to get outside the walls, I'll probably be in plain sight of the watchtowers.)",
+  "c": "Subaru"
+ },
+ "10": {
+  "t": "(It's impossible not to be seen. In that case, should I create some other distraction, like I did with the radio calisthenics...?)",
+  "c": "Subaru"
+ },
+ "11": {
+  "t": "But man... how would I even do that...",
+  "c": "Subaru"
+ },
+ "12": {
+  "t": "There is nothing more unpleasant than someone talking to themselves and answering their own questions.",
+  "c": "Ram"
+ },
+ "13": {
+  "t": "If you have nothing to ask or request of Ram, may I return?",
+  "c": "Ram"
+ },
+ "14": {
+  "t": "Yeah, sorry for holding you up. Give my regards to Emilia-tan—hm?",
+  "c": "Subaru"
+ },
+ "15": {
+  "t": "Wait, Emilia-tan... That's it...!",
+  "c": "Subaru"
+ },
+ "16": {
+  "t": "It might not be so bad if this were to be my final farewell to Barusu—",
+  "c": "Ram"
+ },
+ "17": {
+  "t": "Whoa, whoa, wait a second! My gray cells just had a spark of genius!",
+  "c": "Subaru"
+ },
+ "18": {
+  "t": "I see... So you've managed to scrape together a shallow idea, then.",
+  "c": "Ram"
+ },
+ "19": {
+  "t": "Exactly as you say. Can I count on you?",
+  "c": "Subaru"
+ },
+ "20": {
+  "t": "Well... I'll try to negotiate it. Though, I'm sure they'll agree immediately.",
+  "c": "Ram"
+ },
+ "21": {
+  "t": "It's weird for me to say this, but please, don't push yourself too hard.",
+  "c": "Subaru"
+ },
+ "22": {
+  "t": "Indeed. Ram will be the one to judge that without mercy.",
+  "c": "Ram"
+ },
+ "23": {
+  "t": "Haha... I don't know if that's reassuring or unsettling...",
+  "c": "Subaru"
+ },
+ "24": {
+  "t": "Subaru and the others steadily prepare for their jailbreak."
+ },
+ "25": {
+  "t": "Gilmore Prison - Cafeteria - Night"
+ },
+ "26": {
+  "t": "Otto, how did the digging go today?",
+  "c": "Subaru"
+ },
+ "27": {
+  "t": "Yes, according to the moles helping us, it seems to be going well.",
+  "c": "Otto"
+ },
+ "28": {
+  "t": "Thanks to Natsuki-san securing the manpower, we've been able to dispose of the excavated soil without any issues.",
+  "c": "Otto"
+ },
+ "29": {
+  "t": "That's not just thanks to me, but to you too, old man.",
+  "c": "Subaru"
+ },
+ "30": {
+  "t": "Don't be modest. You're the one who negotiated it, Natsuki-san.",
+  "c": "Otto"
+ },
+ "31": {
+  "t": "Tibby and the others are cooperating, so that's handled too. But to think of using soap to make a mold... that was clever.",
+  "c": "Otto"
+ },
+ "32": {
+  "t": "I'm just grateful for the teachings of the great predecessors. Now, what about persuading the Water Dragon...?",
+  "c": "Subaru"
+ },
+ "33": {
+  "t": "Ah, about that. Actually, I made an interesting discovery using the rats' information network.",
+  "c": "Otto"
+ },
+ "34": {
+  "t": "Is it going to be useful?",
+  "c": "Subaru"
+ },
+ "35": {
+  "t": "Yes. Actually, when they were investigating the sewage pipes, the rats saw something.",
+  "c": "Otto"
+ },
+ "36": {
+  "t": "Saw something? What?",
+  "c": "Subaru"
+ },
+ "37": {
+  "t": "A Water Dragon.",
+  "c": "Otto"
+ },
+ "38": {
+  "t": "Are you serious?! Does that thing live in the sewage pipes too?",
+  "c": "Subaru"
+ },
+ "39": {
+  "t": "No, they didn't see it in the pipes, but in an area past them.",
+  "c": "Otto"
+ },
+ "40": {
+  "t": "And from what I heard, it doesn't seem to be the Water Dragon you were talking about.",
+  "c": "Otto"
+ },
+ "41": {
+  "t": "Huh? Then what? Does that mean there are two Water Dragons here?",
+  "c": "Subaru"
+ },
+ "42": {
+  "t": "That's right. But it seems that Water Dragon is a child, and it's being kept in a cage.",
+  "c": "Otto"
+ },
+ "43": {
+  "t": "A baby Water Dragon... Could it be the child of the one in the lake?",
+  "c": "Subaru"
+ },
+ "44": {
+  "t": "Yes, likely. They must have captured it to make the parent dragon obey them.",
+  "c": "Otto"
+ },
+ "45": {
+  "t": "So it's not a hostage, but a 'dragon-stage'?",
+  "c": "Subaru"
+ },
+ "46": {
+  "t": "Wait a minute. That means if we can save the child, we might be able to do something about the parent, right?",
+  "c": "Subaru"
+ },
+ "47": {
+  "t": "That might be true, but how do you intend to save it? The baby dragon is locked in a cage, you know?",
+  "c": "Otto"
+ },
+ "48": {
+  "t": "Hmm, you're right. For example—",
+  "c": "Subaru",
+  "b": [
+   [
+    "Get the key",
+    "Can we somehow get our hands on the key?"
+   ],
+   [
+    "Break the lock",
+    "Can we somehow break the lock?"
+   ]
+  ]
+ },
+ "49": {
+  "t": "Do you have any idea where it might be?",
+  "c": "Otto"
+ },
+ "50": {
+  "t": "Both involve a key, so I'm betting it's somewhere near the cell keys.",
+  "c": "Subaru"
+ },
+ "51": {
+  "t": "I see. It's worth looking for.",
+  "c": "Otto"
+ },
+ "52": {
+  "t": "Anyway, let's go with the plan of saving the baby dragon first and then negotiating with the parent.",
+  "c": "Otto"
+ },
+ "53": {
+  "t": "Yeah... The problem is where that baby dragon is being held.",
+  "c": "Subaru"
+ },
+ "54": {
+  "t": "Ah, that's all set. I've already looked into it.",
+  "c": "Otto"
+ },
+ "55": {
+  "t": "You're quick. As expected of you, Otto!",
+  "c": "Subaru"
+ },
+ "56": {
+  "t": "Hehe, business is always about reading two or three steps ahead!",
+  "c": "Otto"
+ },
+ "57": {
+  "t": "It's a wonder you aren't a millionaire with how well you handle things.",
+  "c": "Subaru"
+ },
+ "58": {
+  "t": "Please don't say that... I'm already self-conscious about my lack of luck.",
+  "c": "Otto"
+ },
+ "59": {
+  "t": "If I didn't have bad luck, I wouldn't have been locked up in a place like this to begin with.",
+  "c": "Otto"
+ },
+ "60": {
+  "t": "Well, I guess that's true.",
+  "c": "Subaru"
+ },
+ "61": {
+  "t": "So? Where is the baby dragon being held?",
+  "c": "Subaru"
+ },
+ "62": {
+  "t": "That is...",
+  "c": "Otto"
+ },
+ "63": {
+  "t": "Gilmore Prison - Exercise Yard - Daytime"
+ },
+ "64": {
+  "t": "Bending exercises.",
+  "c": "Subaru"
+ },
+ "65": {
+  "t": "One, two, three, four—",
+  "c": "Otto"
+ },
+ "66": {
+  "t": "Two, two, three, four—",
+  "c": "Ricardo"
+ },
+ "67": {
+  "t": "Hey, why are those guys leaning backward like that?",
+  "c": "Godorov"
+ },
+ "68": {
+  "t": "Well, they've been working in the same position, maybe their backs are hurting?",
+  "c": "skinny prison guard"
+ },
+ "69": {
+  "t": "Honestly, they don't train regularly, so they give up at the slightest thing.",
+  "c": "Godorov"
+ },
+ "70": {
+  "t": "Ouch, ouch! R-Ricardo-san, no, no! I can't bend that far!",
+  "c": "Otto"
+ },
+ "71": {
+  "t": "Hey, hey, Ricardo, are you trying to fold Otto in half?",
+  "c": "Subaru"
+ },
+ "72": {
+  "t": "Oh, sorry, sorry! I thought you could go a bit further.",
+  "c": "Ricardo"
+ },
+ "73": {
+  "t": "What do you mean 'a bit further'! My body isn't that flexible!",
+  "c": "Otto"
+ },
+ "74": {
+  "t": "Besides, radio calisthenics isn't even that kind of exercise...",
+  "c": "Subaru"
+ },
+ "75": {
+  "t": "They're playing around together... What should we do? Should I go warn them?",
+  "c": "skinny prison guard"
+ },
+ "76": {
+  "t": "Leave them be. Let them enjoy their limited freedom while they can.",
+  "c": "Godorov"
+ },
+ "77": {
+  "t": "Because soon enough, they won't even be able to laugh.",
+  "c": "Godorov"
+ },
+ "78": {
+  "t": "—Underground Drainage Pipe / Day"
+ },
+ "79": {
+  "t": "We did it! It connects to the drainage pipe...!",
+  "c": "Hetaro"
+ },
+ "80": {
+  "t": "We finally made it—gofk!",
+  "c": "Tivey"
+ },
+ "81": {
+  "t": "Th-This stinks way more than I expected.",
+  "c": "Tivey"
+ },
+ "82": {
+  "t": "With this cloth we prepared just in case...",
+  "c": "Hetaro"
+ },
+ "83": {
+  "t": "Um, it's better than nothing, right...?",
+  "c": "Hetaro"
+ },
+ "84": {
+  "t": "Rather, if we don't tell ourselves it's better than nothing, we won't survive this.",
+  "c": "Tivey"
+ },
+ "85": {
+  "t": "Anyway, let's head back and let the Captain and the others know...",
+  "c": "Hetaro"
+ },
+ "86": {
+  "t": "That's right. If we don't get back before roll call, all our hard work goes down the drain.",
+  "c": "Tivey"
+ },
+ "87": {
+  "t": "Do you think Big Sis will praise me if things go well...?",
+  "c": "Hetaro"
+ },
+ "88": {
+  "t": "I'm just worried she'll think it's fun and demand to get locked up in a cell herself...",
+  "c": "Tivey"
+ },
+ "89": {
+  "t": "If it were that easy to break, wouldn't the parent dragon have broken it ages ago?",
+  "c": "Otto"
+ },
+ "90": {
+  "t": "When you put it that way, I guess you're right. Should we look for the key the conventional way instead?",
+  "c": "Subaru"
+ },
+ "91": {
+  "t": "Is this prison life getting to you, or is Barusu showing a rare streak of cowardice? Is there something you're worried about with the plan?",
+  "c": "Ram"
+ },
+ "92": {
+  "t": "Hehe... How's it going with the spare cell keys?",
+  "c": "Subaru"
+ }
+}

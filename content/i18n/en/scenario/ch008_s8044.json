@@ -1,0 +1,729 @@
+{
+ "51264": {
+  "t": "――――",
+  "c": "Rem"
+ },
+ "47730": {
+  "t": "――――",
+  "c": "Emilia"
+ },
+ "21331": {
+  "t": "――――",
+  "c": "Wilhelm"
+ },
+ "87479": {
+  "t": "――――",
+  "c": "Subaru"
+ },
+ "78322": {
+  "t": "――――",
+  "c": "Wilhelm"
+ },
+ "72552": {
+  "t": "――――",
+  "c": "Wilhelm"
+ },
+ "86836": {
+  "t": "――！",
+  "c": "Subaru"
+ },
+ "41478": {
+  "t": "――――",
+  "c": "Subaru"
+ },
+ "1": {
+  "t": "――On the way to Rem, Subaru examines the letter he found in the warehouse..."
+ },
+ "2": {
+  "t": "――Lobos Highlands Forest - Night"
+ },
+ "3": {
+  "t": "On the way to the cave where Rem is hiding."
+ },
+ "4": {
+  "t": "Making sure they were far enough from the fort and that no other human presence remained, Subaru opened the letter he had acquired in the warehouse."
+ },
+ "5": {
+  "t": "Subaru, what are you looking at?",
+  "c": "Emilia"
+ },
+ "6": {
+  "t": "Nah, just a letter I kind of snuck out of the warehouse earlier...",
+  "c": "Subaru"
+ },
+ "7": {
+  "t": "Relying on the moonlight, he tried to trace the characters written on the old paper, but as expected, Subaru couldn't read the contents."
+ },
+ "8": {
+  "t": "You secretly brought a letter with you? I wonder if the person meant to receive it is worried right now...",
+  "c": "Emilia"
+ },
+ "9": {
+  "t": "Well, considering it was hidden in a place like that, I kinda doubt there was an intended recipient, but...",
+  "c": "Subaru"
+ },
+ "10": {
+  "t": "――Lord Subaru, might I also take a look at that letter?",
+  "c": "Wilhelm"
+ },
+ "11": {
+  "t": "By all means. Honestly, I couldn't make heads or tails of what it says, so I was just about to ask you to read it for me, Wilhelm-san.",
+  "c": "Subaru"
+ },
+ "12": {
+  "t": "Taking the letter Subaru offers, Wilhelm lets his eyes scan over it."
+ },
+ "13": {
+  "t": "Wilhelm's expression, illuminated by the moonlight, visibly clouded over."
+ },
+ "14": {
+  "t": "This is――",
+  "c": "Wilhelm"
+ },
+ "15": {
+  "t": "Did you figure something out?",
+  "c": "Subaru"
+ },
+ "16": {
+  "t": "This is... something meant to convey Royal Army intelligence to the demi-human alliance.",
+  "c": "Wilhelm"
+ },
+ "17": {
+  "t": "To think there was a spy like this among the Royal Army in the Lobos Highlands...!",
+  "c": "Wilhelm"
+ },
+ "18": {
+  "t": "Eh? W-Wait a second. A spy, how――",
+  "c": "Subaru"
+ },
+ "19": {
+  "t": "You said this letter was found in the warehouse at the summit fort, didn't you?",
+  "c": "Wilhelm"
+ },
+ "20": {
+  "t": "Y-Yeah―― wait, no way.",
+  "c": "Subaru"
+ },
+ "21": {
+  "t": "A fort that the Royal Army and the demi-human alliance shared while repeatedly seizing it from each other... Exchanging information there would have been easy.",
+  "c": "Wilhelm"
+ },
+ "22": {
+  "t": "Logically speaking, it makes sense. It's a ridiculously simple story."
+ },
+ "23": {
+  "t": "However, it's so simple that it's almost anticlimactic. Is it really okay for there to be a battlefield where espionage is carried out so easily?"
+ },
+ "24": {
+  "t": "Umm... So you mean someone within the Royal Army was leaking our side's information to the enemy?",
+  "c": "Emilia"
+ },
+ "25": {
+  "t": "Yes, that is precisely what this letter implies.",
+  "c": "Wilhelm"
+ },
+ "26": {
+  "t": "What is recorded here are things like the possibility of a surprise attack, or the locations of traps set up by the Royal Army in case the fort was captured by the demi-human alliance.",
+  "c": "Wilhelm"
+ },
+ "27": {
+  "t": "We were just in a fort we took from the Royal Army, but were there any traps set up?",
+  "c": "Subaru"
+ },
+ "28": {
+  "t": "Well, since Tarkos-san launched a surprise attack earlier, the Royal Army probably didn't have the luxury of setting traps, right?",
+  "c": "Emilia"
+ },
+ "29": {
+  "t": "Ah, now that you mention it, that's true.",
+  "c": "Subaru"
+ },
+ "30": {
+  "t": "――――Hmm.",
+  "c": "Wilhelm"
+ },
+ "31": {
+  "t": "Wilhelm-san, did you notice something else?",
+  "c": "Subaru"
+ },
+ "32": {
+  "t": "Right here, written in a different handwriting from the rest... what on earth is '3.8 Knight' supposed to mean...",
+  "c": "Wilhelm"
+ },
+ "33": {
+  "t": "Some kind of code or cipher, maybe?",
+  "c": "Subaru"
+ },
+ "34": {
+  "t": "Most likely... Also, I only just realized, but the contents of the letter are somewhat unnatural.",
+  "c": "Wilhelm"
+ },
+ "35": {
+  "t": "This information wouldn't be enough to annihilate the Royal Army...",
+  "c": "Wilhelm"
+ },
+ "36": {
+  "t": "If it were about routes of advance and dates of attack... or perhaps the deployment and numbers of personnel garrisoning the fort, that would make sense, but...",
+  "c": "Wilhelm"
+ },
+ "37": {
+  "t": "For something passed along through acts of espionage, the contents are pretty lame, huh――",
+  "c": "Subaru"
+ },
+ "38": {
+  "t": "Spy?",
+  "c": "Emilia"
+ },
+ "39": {
+  "t": "Uhm, I guess you could call it clandestine activity?",
+  "c": "Subaru"
+ },
+ "40": {
+  "t": "Regardless, to have even something like this reproduced... The 'Phantasm Manuscript' is truly a terrifying thing.",
+  "c": "Wilhelm"
+ },
+ "41": {
+  "t": "If this is a world created by Tarkos and the others, I wonder if it can generate things we don't even know about.",
+  "c": "Emilia"
+ },
+ "42": {
+  "t": "It seems pretty likely those two know something about this.",
+  "c": "Subaru"
+ },
+ "43": {
+  "t": "――Though it is a bit difficult to accept.",
+  "c": "Wilhelm"
+ },
+ "44": {
+  "t": "――Ah, sorry.",
+  "c": "Subaru"
+ },
+ "45": {
+  "t": "Wilhelm had mentioned that he once shared a battlefield with Tarkos."
+ },
+ "46": {
+  "t": "It's only natural he'd feel unpleasant hearing a comrade-in-arms spoken of that way."
+ },
+ "47": {
+  "t": "Well, let's think more about this letter later.",
+  "c": "Subaru"
+ },
+ "48": {
+  "t": "Moving through the moonlight-pierced forest, Subaru and the others approached the cave where Rem was hiding."
+ },
+ "49": {
+  "t": "Subaru, is Rem really in a place like this?",
+  "c": "Emilia"
+ },
+ "50": {
+  "t": "Well, just watch. Give it another minute—",
+  "c": "Subaru"
+ },
+ "51": {
+  "t": "——Subaru-kun!",
+  "c": "???"
+ },
+ "52": {
+  "t": "From beyond the darkness, Rem's voice rang out."
+ },
+ "53": {
+  "t": "——Rem!?",
+  "c": "Emilia"
+ },
+ "54": {
+  "t": "Subaru-kun, Subaru-kun, Subaru-kun! It really is Subaru-kun! This isn't a dream! This isn't an illusion! Subaru-kun, Subaru-kun!",
+  "c": "Rem"
+ },
+ "55": {
+  "t": "Gah—!",
+  "c": "Subaru"
+ },
+ "56": {
+  "t": "Running from deep within the forest, Rem leaped onto Subaru and knocked him down."
+ },
+ "57": {
+  "t": "Haha... I figured the moment I got close, Rem would recognize me just by my smell—",
+  "c": "Subaru"
+ },
+ "58": {
+  "t": "Subaru-kun, Subaru-kun! You really came for me! Subaru-kun never breaks a promise!!",
+  "c": "Rem"
+ },
+ "59": {
+  "t": "Agh, you smell so bad now because of Rem!",
+  "c": "Rem"
+ },
+ "60": {
+  "t": "Way to phrase it!?",
+  "c": "Subaru"
+ },
+ "61": {
+  "t": "Straddling Subaru, Rem stroked his face, rubbed her cheek against his chest, and thoroughly relished having him back after two days."
+ },
+ "62": {
+  "t": "Rem really was here...",
+  "c": "Emilia"
+ },
+ "63": {
+  "t": "As expected of Lord Subaru. I wonder what kind of magic you used—",
+  "c": "Wilhelm"
+ },
+ "64": {
+  "t": "You two, before you're impressed, save me—",
+  "c": "Subaru"
+ },
+ "65": {
+  "t": "Subaru-kuuuun!!",
+  "c": "Rem"
+ },
+ "66": {
+  "t": "——Having reunited with Rem while gathering Wilhelm's insights about the letter, Subaru closes in on the core of the Battle of the Robus Highlands..."
+ },
+ "67": {
+  "t": "——Cave near the summit of the Robus Highlands · Night"
+ },
+ "68": {
+  "t": "——You calmed down?",
+  "c": "Subaru"
+ },
+ "69": {
+  "t": "Yes! Rem believed that Subaru-kun would come for her!",
+  "c": "Rem"
+ },
+ "70": {
+  "t": "That's mildly— no, clearly not the conversation we should be having!",
+  "c": "Subaru"
+ },
+ "71": {
+  "t": "It's fine. Rem is just relieved to see Subaru.",
+  "c": "Emilia"
+ },
+ "72": {
+  "t": "——Yes!",
+  "c": "Rem"
+ },
+ "73": {
+  "t": "Well, I was a bit late coming to pick you up, so I'm just glad you're safe and well, but still...",
+  "c": "Subaru"
+ },
+ "74": {
+  "t": "For now, we should share information regarding this situation.",
+  "c": "Wilhelm"
+ },
+ "75": {
+  "t": "——So that's how it is, are you okay, Rem?",
+  "c": "Subaru"
+ },
+ "76": {
+  "t": "——Yes! With Subaru-kun by her side, Rem is invincible!",
+  "c": "Rem"
+ },
+ "77": {
+  "t": "This really isn't the time to nod with a beaming smile...",
+  "c": "Subaru"
+ },
+ "78": {
+  "t": "At any rate, Subaru's party and Rem shared the information they had gathered about the current situation."
+ },
+ "79": {
+  "t": "The \"Protagonist\" has got to be one of those two, and I think it's Tarko.",
+  "c": "Subaru"
+ },
+ "80": {
+  "t": "Madara, the Replicator, roaming about. The mysterious man who appears at the fort every morning."
+ },
+ "81": {
+  "t": "There are still plenty of things we don't know, but they all seem to converge on those two."
+ },
+ "82": {
+  "t": "Tarko is—",
+  "c": "Wilhelm"
+ },
+ "83": {
+  "t": "Hearing Subaru's prediction, Wilhelm crossed his arms and groaned."
+ },
+ "84": {
+  "t": "Wilhelm still trusted Tarko, after all."
+ },
+ "85": {
+  "t": "However, precisely because of that, Subaru had to confirm it with Wilhelm."
+ },
+ "86": {
+  "t": "——Wilhelm-san, what happened during the 6th Battle of the Robus Highlands?",
+  "c": "Subaru"
+ },
+ "87": {
+  "t": "Wilhelm-san, in the evening when I asked Melio which battle it was and he said it was the 6th,",
+  "c": "Subaru"
+ },
+ "88": {
+  "t": "you had that grim look on your face.",
+  "c": "Subaru"
+ },
+ "89": {
+  "t": "Come to think of it, earlier today when you first told us about the battle of the Robus Highlands, you mentioned the 6th was the most intense...",
+  "c": "Emilia"
+ },
+ "90": {
+  "t": "It's a bit hard to bring up, but earlier when I went to fetch this antidote, Tarko said something.",
+  "c": "Subaru"
+ },
+ "91": {
+  "t": "That the \"Sword Demon\" Wilhelm is a traitor.",
+  "c": "Subaru"
+ },
+ "92": {
+  "t": "Is that... so?",
+  "c": "Wilhelm"
+ },
+ "93": {
+  "t": "A traitor...?",
+  "c": "Emilia"
+ },
+ "94": {
+  "t": "Honestly, I don't believe it. I'm sure it's just a misunderstanding on Tarko's part.",
+  "c": "Subaru"
+ },
+ "95": {
+  "t": "But the hatred Tarko is harboring is extraordinary.",
+  "c": "Subaru"
+ },
+ "96": {
+  "t": "I can't help feeling like there's some kind of key to ending this war hidden in all that—",
+  "c": "Subaru"
+ },
+ "97": {
+  "t": "Subaru couldn't help but cut his words short."
+ },
+ "98": {
+  "t": "With a grim expression, Wilhelm let out a deep sigh."
+ },
+ "99": {
+  "t": "Those eyes pleaded that Tarko's words were by no means a lie."
+ },
+ "100": {
+  "t": "Wilhelm, san...?",
+  "c": "Subaru"
+ },
+ "101": {
+  "t": "It is true that in my youth, I committed an irrevocable mistake.",
+  "c": "Wilhelm"
+ },
+ "102": {
+  "t": "I cannot offer a single counterargument even if Tarko brands me a traitor.",
+  "c": "Wilhelm"
+ },
+ "103": {
+  "t": "——What... happened?",
+  "c": "Emilia"
+ },
+ "104": {
+  "t": "I was supposed to participate in the 6th Battle of the Robus Highlands.",
+  "c": "Wilhelm"
+ },
+ "105": {
+  "t": "However, around that time, I abandoned the army without leave for entirely selfish reasons.",
+  "c": "Wilhelm"
+ },
+ "106": {
+  "t": "It's in \"In Praise of the Sword Demon\"...",
+  "c": "Emilia"
+ },
+ "107": {
+  "t": "\"The Sword Demon,\" having learned the true identity of the \"Sword Saint,\" broke military regulations and vanished...",
+  "c": "Rem"
+ },
+ "108": {
+  "t": "To take the sword from the Sword Saint, and train to become stronger than her.",
+  "c": "Rem"
+ },
+ "109": {
+  "t": "Though the songs phrase it with pretty words and dress it up as something noble,",
+  "c": "Wilhelm"
+ },
+ "110": {
+  "t": "what I did was nothing less than a violation of military law.",
+  "c": "Wilhelm"
+ },
+ "111": {
+  "t": "I abandoned my duty to protect my fellow citizens and comrades, and chose a single woman.",
+  "c": "Wilhelm"
+ },
+ "112": {
+  "t": "Wilhelm-san...",
+  "c": "Subaru"
+ },
+ "113": {
+  "t": "I knew nothing of the orders dispatching me to the Lobos Highlands. Nor did I know that Talco was there, fighting on that battlefield.",
+  "c": "Wilhelm"
+ },
+ "114": {
+  "t": "I could no longer think of anything other than Theresia and the sword...!",
+  "c": "Wilhelm"
+ },
+ "115": {
+  "t": "I only found out after uniting with Theresia, living in peace, and hearing bards in taverns singing 'The Sword Demon's Love Song'.",
+  "c": "Wilhelm"
+ },
+ "117": {
+  "t": "Upon learning that the hero of the Lobos Highlands, known as the 'Dog Demon', had gone missing, I searched through the remaining records of the Lobos Highlands.",
+  "c": "Wilhelm"
+ },
+ "118": {
+  "t": "So that's why Wilhelm-san knew the geography of the Lobos Highlands so well.",
+  "c": "Emilia"
+ },
+ "119": {
+  "t": "It was all too late. No matter what measures I took to stop that battle, the war was already over.",
+  "c": "Wilhelm"
+ },
+ "120": {
+  "t": "My past self should have known what that decision meant—",
+  "c": "Wilhelm"
+ },
+ "121": {
+  "t": "And yet...",
+  "c": "Wilhelm"
+ },
+ "122": {
+  "t": "To think that Talco, despairing in the aftermath of the war, is trapped in such a nightmare...!",
+  "c": "Wilhelm"
+ },
+ "123": {
+  "t": "Wilhelm's heavy voice echoes through the cave."
+ },
+ "124": {
+  "t": "――Wilhelm-san. There's no use regretting the past.",
+  "c": "Subaru"
+ },
+ "125": {
+  "t": "We have to think about what we can do right now...",
+  "c": "Subaru"
+ },
+ "126": {
+  "t": "――Subaru-dono. You may despise me for this.",
+  "c": "Wilhelm"
+ },
+ "127": {
+  "t": "W-Why would you say something like that—",
+  "c": "Subaru"
+ },
+ "128": {
+  "t": "I do not regret it. Even now, I do not.",
+  "c": "Wilhelm"
+ },
+ "129": {
+  "t": "Even if I were to go back forty years with my current memories and be forced to make the same choice once more,",
+  "c": "Wilhelm"
+ },
+ "130": {
+  "t": "I am certain I would make the same choice again.",
+  "c": "Wilhelm"
+ },
+ "131": {
+  "t": "Instead of the lives of my comrades or the people swept up in the flames of war, I would choose to lift the destiny placed upon Theresia.",
+  "c": "Wilhelm"
+ },
+ "132": {
+  "t": "If that is the case, Talco's anger is entirely justified.",
+  "c": "Wilhelm"
+ },
+ "133": {
+  "t": "For I betrayed the Kingdom's army... and my comrades, to choose Theresia.",
+  "c": "Wilhelm"
+ },
+ "134": {
+  "t": "――Wilhelm-san. Thank you for telling me.",
+  "c": "Subaru"
+ },
+ "135": {
+  "t": "――Subaru-dono.",
+  "c": "Wilhelm"
+ },
+ "136": {
+  "t": "I understand your circumstances, Wilhelm-san. I won't say anything about it.",
+  "c": "Subaru"
+ },
+ "138": {
+  "t": "Probably, this matter is yours alone, Wilhelm-san, and not something I should stick my nose into.",
+  "c": "Subaru"
+ },
+ "139": {
+  "t": "The only thing I can say is that even now, Wilhelm-san is an amazingly cool swordsman I deeply respect.",
+  "c": "Subaru"
+ },
+ "140": {
+  "t": "Because normally, nobody could bare their weaknesses like this to a brat the age of their own grandchild.",
+  "c": "Subaru"
+ },
+ "141": {
+  "t": "If it were me, I'd definitely try to act tough and put up a front.",
+  "c": "Subaru"
+ },
+ "142": {
+  "t": "I can totally understand that.",
+  "c": "Emilia"
+ },
+ "143": {
+  "t": "Yes. But Subaru-kun is someone who always gets back up, even when he's complaining!",
+  "c": "Rem"
+ },
+ "144": {
+  "t": "You're mixing things up!",
+  "c": "Subaru"
+ },
+ "145": {
+  "t": "Anyway! I think what Wilhelm-san told us was immensely important.",
+  "c": "Subaru"
+ },
+ "146": {
+  "t": "Wilhelm-san, who was called the 'Sword Demon', and Talco, who was likewise called the 'Dog Demon'.",
+  "c": "Subaru"
+ },
+ "147": {
+  "t": "Even though she suffered direct, tangible harm from Wilhelm-san's breach of military law,",
+  "c": "Subaru"
+ },
+ "148": {
+  "t": "while Wilhelm-san ended up being sung about in songs by bards,",
+  "c": "Subaru"
+ },
+ "149": {
+  "t": "Talco was met with a grim aftermath just for having demi-human blood...",
+  "c": "Subaru"
+ },
+ "150": {
+  "t": "She has every reason to fixate on Wilhelm-san.",
+  "c": "Subaru"
+ },
+ "151": {
+  "t": "I wonder what we should do to put an end to Talco-san's war...",
+  "c": "Emilia"
+ },
+ "152": {
+  "t": "Could it be that she's hoping to settle things with Wilhelm-sama once and for all?",
+  "c": "Rem"
+ },
+ "153": {
+  "t": "That's no doubt true, but... I really don't want to see that.",
+  "c": "Subaru"
+ },
+ "154": {
+  "t": "They had already witnessed the battle between Wilhelm and Talco. If the two of them fought, it was hard to imagine either would escape unharmed."
+ },
+ "155": {
+  "t": "I think this is a terribly difficult problem.",
+  "c": "Emilia"
+ },
+ "156": {
+  "t": "I wish it were like that \"spy\" in the letter earlier, where the bad guy was clearly obvious...",
+  "c": "Emilia"
+ },
+ "157": {
+  "t": "War is the kind of hell where you can't even say for sure that a spy is purely evil... Though I feel like this letter might still come in handy somehow...",
+  "c": "Subaru"
+ },
+ "158": {
+  "t": "Subaru pulled out the letter he had tucked into his pocket. Just then—"
+ },
+ "159": {
+  "t": "――Subaru-kun!",
+  "c": "Rem"
+ },
+ "160": {
+  "t": "Eh?",
+  "c": "Subaru"
+ },
+ "161": {
+  "t": "――Hah!",
+  "c": "Rem"
+ },
+ "162": {
+  "t": "――Ugh!",
+  "c": "???"
+ },
+ "163": {
+  "t": "Rem unleashes her magic, and a voice echoes from the empty air."
+ },
+ "164": {
+  "t": "With a metallic clink, Subaru looks over to see something gleaming on the rocky cave floor. It's a knife."
+ },
+ "165": {
+  "t": "Subaru frantically looks around, but besides Emilia and the others, there's no sign of anyone else."
+ },
+ "166": {
+  "t": "A knife came out of nowhere?",
+  "c": "Emilia"
+ },
+ "167": {
+  "t": "No, that's wrong. Someone is here, even if we can't see them. They were aiming that knife at Subaru-kun from behind.",
+  "c": "Rem"
+ },
+ "168": {
+  "t": "Footsteps—",
+  "c": "Wilhelm"
+ },
+ "169": {
+  "t": "Wilhelm abruptly dashes out of the cave."
+ },
+ "170": {
+  "t": "Subaru and the others hurried after him, stepping outside the cave."
+ },
+ "171": {
+  "t": "It appears they mean to flee, but there is too much grass around here. We cannot act rashly.",
+  "c": "Wilhelm"
+ },
+ "172": {
+  "t": "Emilia-tan, make it foggy!",
+  "c": "Subaru"
+ },
+ "173": {
+  "t": "Fog?",
+  "c": "Emilia"
+ },
+ "174": {
+  "t": "Lower the temperature around this whole area. Then the water vapor in the air will turn into fog, and even an invisible person will show up—that's the plan.",
+  "c": "Subaru"
+ },
+ "175": {
+  "t": "--I don't really get it, but I just need to make it cold around here, right?",
+  "c": "Emilia"
+ },
+ "176": {
+  "t": "--Haah!",
+  "c": "Emilia"
+ },
+ "177": {
+  "t": "The moment Emilia used her magic, a dense fog enveloped the forest."
+ },
+ "178": {
+  "t": "--Guh! There!",
+  "c": "Wilhelm"
+ },
+ "179": {
+  "t": "Wilhelm spotted a disturbance in the fog and seized the hidden figure."
+ },
+ "180": {
+  "t": "Gah, ugh!",
+  "c": "???"
+ },
+ "181": {
+  "t": "You are...?!",
+  "c": "Subaru"
+ },
+ "182": {
+  "t": "Subaru's eyes widened as he looked at the figure pinned down by Wilhelm."
+ },
+ "183": {
+  "t": "Tch--",
+  "c": "Meleo"
+ },
+ "184": {
+  "t": "Meleo-san...!",
+  "c": "Emilia"
+ },
+ "37612": {
+  "t": "--Guh!",
+  "c": "Subaru"
+ }
+}

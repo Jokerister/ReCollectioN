@@ -1,0 +1,958 @@
+{
+ "74": {
+  "t": "――――",
+  "c": "Traveler"
+ },
+ "75": {
+  "t": "――――",
+  "c": "Demi-human Traveler"
+ },
+ "77": {
+  "t": "――――",
+  "c": "Felt"
+ },
+ "104": {
+  "t": "――――",
+  "c": "Felt"
+ },
+ "126": {
+  "t": "――――。",
+  "c": "Felt"
+ },
+ "197": {
+  "t": "――――。",
+  "c": "Felt"
+ },
+ "208": {
+  "t": "――――。",
+  "c": "Red-haired Knight"
+ },
+ "215": {
+  "t": "――――",
+  "c": "Red-haired Knight"
+ },
+ "75517": {
+  "t": "――――",
+  "c": "Red-haired Knight"
+ },
+ "105": {
+  "t": "……What, a demi-human? You've caused me unnecessary trouble.",
+  "c": "Watchman"
+ },
+ "106": {
+  "t": "Alright, everything's fine with everyone. Thanks for your cooperation. You may take the dragon carriage out.",
+  "c": "Watchman"
+ },
+ "108": {
+  "t": "—Thanks.",
+  "c": "Felt"
+ },
+ "109": {
+  "t": "—We made it, huh? \"Everything's fine,\" my foot. My heart nearly stopped...",
+  "c": "Subaru"
+ },
+ "110": {
+  "t": "My bad! But it's not my fault, is it?",
+  "c": "Felt"
+ },
+ "111": {
+  "t": "I didn't think I'd survive that, though...",
+  "c": "Subaru"
+ },
+ "112": {
+  "t": "Well, anyway, I'm glad we managed to get through safely.",
+  "c": "Felt",
+  "b": [
+   [
+    "Be satisfied",
+    "What do you think of the cat-ear master plan? Glad you wore them, right?"
+   ],
+   [
+    "Be dissatisfied",
+    "What was that about \"just talking to the coachman\"? They were doing a full-blown inspection."
+   ]
+  ]
+ },
+ "113": {
+  "t": "I'm telling you, the fact that these things are useful means we're in a hell of a tight spot.",
+  "c": "Felt"
+ },
+ "114": {
+  "t": "Well, it's safe to say we can't let our guard down from here on out either.",
+  "c": "Subaru"
+ },
+ "115": {
+  "t": "It's not like dangerous things happen every second. For now, let's just pray there aren't any more checkpoints.",
+  "c": "Felt"
+ },
+ "116": {
+  "t": "Haha... I agree with that.",
+  "c": "Subaru"
+ },
+ "117": {
+  "t": "—Having cleared the checkpoint and switching dragon carriages, Subaru and Felt arrived at a port town far from the royal capital."
+ },
+ "118": {
+  "t": "—Main street of the port town, daytime."
+ },
+ "119": {
+  "t": "—Finally, I'm free!",
+  "c": "Subaru"
+ },
+ "120": {
+  "t": "I'm finally off that carriage. My whole body aches.",
+  "c": "Subaru"
+ },
+ "121": {
+  "t": "I'm relieved to finally take off this musty cloak.",
+  "c": "Felt"
+ },
+ "122": {
+  "t": "In the city, wearing something like that would just make us stand out more.",
+  "c": "Subaru"
+ },
+ "123": {
+  "t": "But it really gave off the vibe of a tourist, so we managed to avoid suspicion, right?",
+  "c": "Subaru"
+ },
+ "124": {
+  "t": "You say that like it's a great achievement, but this was stolen goods from Old Man Rom's place, right? I have a memory of stealing it.",
+  "c": "Felt"
+ },
+ "125": {
+  "t": "Skill saves the day... or so they say. It's not exactly a skill to be proud of, but we can't be picky right now.",
+  "c": "Subaru"
+ },
+ "127": {
+  "t": "Felt?",
+  "c": "Subaru"
+ },
+ "128": {
+  "t": "…I always intended to get out of the slums someday. But not like this.",
+  "c": "Felt"
+ },
+ "129": {
+  "t": "I meant to be with Old Man Rom, so why did it end up like this…",
+  "c": "Felt"
+ },
+ "130": {
+  "t": "I hope Old Man Rom is okay. I hope he didn't get into a fight with the knight who was chasing me.",
+  "c": "Felt"
+ },
+ "131": {
+  "t": "Felt…",
+  "c": "Subaru"
+ },
+ "132": {
+  "t": "Worrying won't help. Old Man Rom will handle it.",
+  "c": "Subaru"
+ },
+ "133": {
+  "t": "Didn't Old Man Rom say so too? Things will cool down after a while. Then you can just go back.",
+  "c": "Subaru"
+ },
+ "134": {
+  "t": "…Sorry for dragging you into this, big brother.",
+  "c": "Felt"
+ },
+ "135": {
+  "t": "Eh…?",
+  "c": "Subaru"
+ },
+ "136": {
+  "t": "You don't have to stick with me anymore. Let's part ways here.",
+  "c": "Felt",
+  "b": [
+   [
+    "Be surprised",
+    "—!? What are you saying, Felt?"
+   ],
+   [
+    "Be angry",
+    "…Are you serious about that?"
+   ]
+  ]
+ },
+ "137": {
+  "t": "What's with that look? It's obvious, right? This had nothing to do with you from the start.",
+  "c": "Felt"
+ },
+ "138": {
+  "t": "No way that's happening! I was asked by Old Man Rom, too!",
+  "c": "Subaru"
+ },
+ "139": {
+  "t": "That might be true. But we've escaped this far. That's enough to repay the debt of a meal and a night's stay.",
+  "c": "Felt"
+ },
+ "140": {
+  "t": "That… That's for me to decide.",
+  "c": "Subaru"
+ },
+ "141": {
+  "t": "Even if you hate it, I'm going to stick with you until I decide I've paid back the debt in full!",
+  "c": "Subaru"
+ },
+ "142": {
+  "t": "—Ha.",
+  "c": "Felt"
+ },
+ "143": {
+  "t": "Sigh… fine, whatever. Do what you want.",
+  "c": "Felt"
+ },
+ "144": {
+  "t": "Ugh…!",
+  "c": "Felt"
+ },
+ "145": {
+  "t": "Hehe. Somehow, arguing made me hungry.",
+  "c": "Subaru"
+ },
+ "146": {
+  "t": "Wait here, I'll go buy something from that shop!",
+  "c": "Subaru"
+ },
+ "147": {
+  "t": "Oh, okay…",
+  "c": "Felt"
+ },
+ "148": {
+  "t": "…Good grief. He doesn't even think that I might run away.",
+  "c": "Felt"
+ },
+ "149": {
+  "t": "Sorry to keep you waiting! Here, this one's for you, Felt.",
+  "c": "Subaru"
+ },
+ "150": {
+  "t": "What, again with the half? You're a stingy guy, aren't you?",
+  "c": "Felt"
+ },
+ "151": {
+  "t": "We might need money later. We have to save a little.",
+  "c": "Subaru"
+ },
+ "152": {
+  "t": "Hmm. So you do have a brain that thinks about the future, after all.",
+  "c": "Felt"
+ },
+ "153": {
+  "t": "What do you mean \"after all\"! I do!",
+  "c": "Subaru"
+ },
+ "154": {
+  "t": "Oh, wow! This appa is bigger than the ones in the capital!",
+  "c": "Felt"
+ },
+ "155": {
+  "t": "Listen to me!",
+  "c": "Subaru"
+ },
+ "156": {
+  "t": "—Subaru thinks about hiding in the port town he reached. Meanwhile, Felt cannot hide her confusion about leaving the capital for the first time…"
+ },
+ "157": {
+  "t": "—Near the port of the port town, daytime"
+ },
+ "158": {
+  "t": "Well, that takes care of the hunger. Now I need to decide what to do next.",
+  "c": "Subaru"
+ },
+ "159": {
+  "t": "Hm? Ah... yeah...",
+  "c": "Felt"
+ },
+ "160": {
+  "t": "First things first, we need a place to stay. Can't afford anything too fancy, but if it's too cheap, we won't be safe either.",
+  "c": "Subaru"
+ },
+ "161": {
+  "t": "Well, I guess so...",
+  "c": "Felt"
+ },
+ "162": {
+  "t": "Hey, why are you so spaced out? Pull yourself together a bit.",
+  "c": "Subaru"
+ },
+ "163": {
+  "t": "Still thinking about Old Man Rom? I get that you're worried, but...",
+  "c": "Subaru"
+ },
+ "164": {
+  "t": "That's part of it. But it's not just that.",
+  "c": "Felt"
+ },
+ "165": {
+  "t": "I told you before, didn't I? I've been working my whole life just to get out of the slums.",
+  "c": "Felt"
+ },
+ "166": {
+  "t": "And now that I've actually made it out, what happens? I don't have a clue what to do or where to go.",
+  "c": "Felt"
+ },
+ "167": {
+  "t": "Man, this is ridiculous... Was I really only capable of this much? I feel so pathetic.",
+  "c": "Felt"
+ },
+ "168": {
+  "t": "Felt...",
+  "c": "Subaru"
+ },
+ "169": {
+  "t": "I can't say I don't understand how you feel. But we're being hunted right now. We have no choice but to keep running and hiding.",
+  "c": "Subaru"
+ },
+ "170": {
+  "t": "Focus on what's right in front of you for now. Just consider this escape from the slums a... false start. It doesn't count.",
+  "c": "Subaru"
+ },
+ "171": {
+  "t": "A... false start?",
+  "c": "Felt"
+ },
+ "172": {
+  "t": "It means it doesn't count toward the total. Or think of it as a dress rehearsal before the real thing.",
+  "c": "Subaru"
+ },
+ "173": {
+  "t": "Think of it as a scouting mission for when you and Old Man Rom finally leave the slums for real.",
+  "c": "Subaru"
+ },
+ "174": {
+  "t": "...A scouting mission, huh? Haha, hahahahaha!",
+  "c": "Felt"
+ },
+ "175": {
+  "t": "W-what? Did I say something weird?",
+  "c": "Subaru"
+ },
+ "176": {
+  "t": "Hey, give me a break. It's not like you ever say anything normal, brother.",
+  "c": "Felt"
+ },
+ "177": {
+  "t": "How bad is my reputation usually!?",
+  "c": "Subaru"
+ },
+ "178": {
+  "t": "Ah, that was a good laugh. Man, you really are... hm?",
+  "c": "Felt"
+ },
+ "179": {
+  "t": "W-what is that...!?",
+  "c": "Felt"
+ },
+ "180": {
+  "t": "—! What's wrong!? Don't tell me our pursuers are...",
+  "c": "Subaru"
+ },
+ "181": {
+  "t": "T-that thing behind the building... Something huge is moving...",
+  "c": "Felt"
+ },
+ "182": {
+  "t": "—Wait, what is it? It's just a ship. It's pretty big, sure, but it's not that rare, is it?",
+  "c": "Subaru"
+ },
+ "183": {
+  "t": "A ship? You're calling that a ship? It's nothing like the ones on the river in the capital!",
+  "c": "Felt"
+ },
+ "184": {
+  "t": "Calling that a ship... Hey! Let's go take a look!",
+  "c": "Felt"
+ },
+ "185": {
+  "t": "Huh? O-oh! Alright! I get it, stop pulling on me!",
+  "c": "Subaru"
+ },
+ "186": {
+  "t": "—Port, daytime"
+ },
+ "187": {
+  "t": "Whoa! What is this!",
+  "c": "Felt"
+ },
+ "188": {
+  "t": "Something this huge, it really floats on the water...!",
+  "c": "Felt"
+ },
+ "189": {
+  "t": "How does it work? Magic? Or is there something else to it? Amazing! Incredible! It's huge!",
+  "c": "Felt"
+ },
+ "190": {
+  "t": "Heh heh.",
+  "c": "Subaru"
+ },
+ "191": {
+  "t": "—!? W-what! Don't smirk at me!",
+  "c": "Felt"
+ },
+ "192": {
+  "t": "I can't help it! It's my first time seeing something like this!",
+  "c": "Felt"
+ },
+ "193": {
+  "t": "I told you already. This is my first time leaving the capital. So, this is all new to me.",
+  "c": "Felt"
+ },
+ "194": {
+  "t": "I didn't say anything. ...But, I think that's fine.",
+  "c": "Subaru"
+ },
+ "195": {
+  "t": "It's way better than moping around or getting stuck because you don't know what to do.",
+  "c": "Subaru"
+ },
+ "196": {
+  "t": "You look much better with that sparkle in your eyes.",
+  "c": "Subaru"
+ },
+ "198": {
+  "t": "...Sparkle? Couldn't you have phrased that better? Is that how you talk to a maiden of flowers?",
+  "c": "Felt"
+ },
+ "199": {
+  "t": "Flowers? Maiden? Where?",
+  "c": "Subaru"
+ },
+ "200": {
+  "t": "Drop dead! Ugh, fine. Like you said, brother, I'll think positively!",
+  "c": "Felt"
+ },
+ "201": {
+  "t": "This is a scouting mission for the future. Thanks to that, I won't have to worry about looking like a fool in front of Old Man Rom for getting excited over a big ship.",
+  "c": "Felt"
+ },
+ "202": {
+  "t": "That's the spirit, right?",
+  "c": "Felt",
+  "b": [
+   [
+    "Affirm",
+    "Yeah, that's right."
+   ],
+   [
+    "Deny",
+    "No, the world is still full of surprises."
+   ]
+  ]
+ },
+ "203": {
+  "t": "But I bet there are still tons of amazing things out there in the world.",
+  "c": "Felt"
+ },
+ "204": {
+  "t": "Can't just stand here. Let's go see more stuff!",
+  "c": "Felt"
+ },
+ "205": {
+  "t": "Yeah, alright. ...Wait a second, Felt! Don't rush so much!",
+  "c": "Subaru"
+ },
+ "206": {
+  "t": "You're the one who told me to cheer up, right? Take responsibility for what you say!",
+  "c": "Felt"
+ },
+ "207": {
+  "t": "I suppose that's true, but—",
+  "c": "Subaru"
+ },
+ "51": {
+  "t": "It's not much, but here's some travel money. Don't worry about paying me back, just use what you need.",
+  "c": "Old Man Rom"
+ },
+ "52": {
+  "t": "What is this money...? I can't just take this...!",
+  "c": "Felt"
+ },
+ "53": {
+  "t": "Then I'll hold onto it for you. It doesn't look like this is the time to be shy.",
+  "c": "Subaru"
+ },
+ "54": {
+  "t": "Kid, I'm counting on you this time. I'm leaving Felt in your hands instead of mine.",
+  "c": "Old Man Rom"
+ },
+ "55": {
+  "t": "I messed up big time yesterday. I'll do it right this time to make up for it.",
+  "c": "Subaru"
+ },
+ "56": {
+  "t": "Old Man Rom... What on earth did I even do?",
+  "c": "Felt"
+ },
+ "57": {
+  "t": "You didn't do anything wrong. Neither did the kid, or anyone else...",
+  "c": "Old Man Rom"
+ },
+ "58": {
+  "t": "Old Man Rom...",
+  "c": "Felt"
+ },
+ "59": {
+  "t": "...Please, bear with it, Felt. There's no other way.",
+  "c": "Old Man Rom"
+ },
+ "60": {
+  "t": "...I don't get it. I don't understand anything at all!",
+  "c": "Felt"
+ },
+ "61": {
+  "t": "—Damn it all!",
+  "c": "Felt"
+ },
+ "62": {
+  "t": "Felt, it's about time...",
+  "c": "Subaru"
+ },
+ "63": {
+  "t": "I know! Ugh, damn it! Fine, I've made up my mind, I'll do it!",
+  "c": "Felt"
+ },
+ "64": {
+  "t": "But listen, I'm definitely coming back! So remember that, Old Man Rom!",
+  "c": "Felt"
+ },
+ "65": {
+  "t": "When I get back, you're going to tell me everything, every last detail!",
+  "c": "Felt"
+ },
+ "66": {
+  "t": "...Yeah, I understand. To make sure that happens, just focus on getting away safely.",
+  "c": "Old Man Rom"
+ },
+ "67": {
+  "t": "You got it!",
+  "c": "Felt"
+ },
+ "68": {
+  "t": "That's the spirit... Old Man Rom, I'm going to grab whatever might be useful from the shop!",
+  "c": "Subaru"
+ },
+ "69": {
+  "t": "Go ahead. Just don't take more than you can carry.",
+  "c": "Old Man Rom"
+ },
+ "70": {
+  "t": "Alright... Let's go, big brother!",
+  "c": "Felt"
+ },
+ "71": {
+  "t": "Yeah! Exodus!",
+  "c": "Subaru"
+ },
+ "72": {
+  "t": "—To escape the search, Subaru and Felt left the capital. The dragon carriage they were riding in approached the checkpoint."
+ },
+ "73": {
+  "t": "—Inside the dragon carriage, daytime"
+ },
+ "76": {
+  "t": "(Managed to sneak into the carriage somehow... If this were a calm trip, I'd be excited about my first time in a dragon carriage, but...)",
+  "c": "Subaru"
+ },
+ "78": {
+  "t": "(In the middle of a getaway with a companion, I don't have the luxury for that... Anyway, for now—)",
+  "c": "Subaru"
+ },
+ "79": {
+  "t": "...Hey, big brother. How long do I have to keep wearing this? It smells like mold and it's driving me crazy.",
+  "c": "Felt"
+ },
+ "80": {
+  "t": "Smells like mold, you say... Just put up with it. Do you realize you're a wanted person?",
+  "c": "Subaru"
+ },
+ "81": {
+  "t": "They were acting like you were some major criminal. As long as that's the case, keep it on until we're outside the capital... No, until we're even further away.",
+  "c": "Subaru"
+ },
+ "82": {
+  "t": "Tch, that's a long way off. Why did I have to end up in this mess...",
+  "c": "Felt"
+ },
+ "83": {
+  "t": "That's my question too. In the end, Old Man Rom didn't tell us everything...",
+  "c": "Subaru"
+ },
+ "84": {
+  "t": "...I wonder if Old Man Rom is okay.",
+  "c": "Felt"
+ },
+ "85": {
+  "t": "Even if they search the loot house from top to bottom, you're not there. I doubt Old Man Rom is in any danger.",
+  "c": "Subaru"
+ },
+ "86": {
+  "t": "I hope you're right...",
+  "c": "Felt"
+ },
+ "87": {
+  "t": "—? What's wrong? The carriage is slowing down... Are we stopping somewhere?",
+  "c": "Subaru"
+ },
+ "88": {
+  "t": "Somewhere...? Ah, looks like we've reached the checkpoint.",
+  "c": "Felt"
+ },
+ "89": {
+  "t": "A checkpoint? There's something like that? Is that going to be okay?",
+  "c": "Subaru"
+ },
+ "90": {
+  "t": "Don't freak out, big brother. This carriage is heading to a destination within the kingdom. It won't be anything too serious.",
+  "c": "Felt"
+ },
+ "91": {
+  "t": "They'll just talk to the driver, they won't check the identities of the passengers...",
+  "c": "Felt"
+ },
+ "92": {
+  "t": "...No, are you sure? It's getting noisy outside...",
+  "c": "Subaru"
+ },
+ "93": {
+  "t": "—Everyone, get off the carriage! Line up!",
+  "c": "Watchman"
+ },
+ "94": {
+  "t": "Hey, hey, hey...!?",
+  "c": "Subaru"
+ },
+ "95": {
+  "t": "What is this...",
+  "c": "Felt"
+ },
+ "96": {
+  "t": "—Alright, that's everyone.",
+  "c": "Watchman"
+ },
+ "97": {
+  "t": "We received orders from the capital this morning. Wanted posters are circulating, so everyone, line up and let us see your faces!",
+  "c": "Watchman"
+ },
+ "98": {
+  "t": "—Oh no!?",
+  "c": "Subaru"
+ },
+ "99": {
+  "t": "Alright, alright. Alright, next. Alright, next... Hmm?",
+  "c": "Watchman"
+ },
+ "100": {
+  "t": "...What about you? I can't confirm your identity like that, show me your face properly.",
+  "c": "Watchman"
+ },
+ "101": {
+  "t": "—!",
+  "c": "Felt"
+ },
+ "102": {
+  "t": "Hurry up! We don't have all day. Don't tell me you're the one from the wanted poster...",
+  "c": "Watchman"
+ },
+ "103": {
+  "t": "Alright, alright. Here—",
+  "c": "Felt"
+ },
+ "1": {
+  "t": "—For some reason, Subaru and the others were approached by a knight in the shopping district. As the night passed, it seemed like a normal day was about to begin, but..."
+ },
+ "2": {
+  "t": "—Loot House, Morning"
+ },
+ "3": {
+  "t": "Another day, another annoyingly clear sky! I'm determined to do my best, but...",
+  "c": "Subaru"
+ },
+ "4": {
+  "t": "(It's because of what happened yesterday. I hope my bad premonition doesn't come true.)",
+  "c": "Subaru"
+ },
+ "5": {
+  "t": "You're full of energy for this early in the morning. Are you that bored?",
+  "c": "Old Man Rom",
+  "b": [
+   [
+    "Insist",
+    "Hey, what are you looking at? I was just showing off how hard I'm working."
+   ],
+   [
+    "Deny",
+    "No way, I'm not bored at all. I'm busy being chased by work every day in a workplace with just a giant old man."
+   ]
+  ]
+ },
+ "6": {
+  "t": "Was that what you were muttering to the sky? It was so creepy I hesitated to even call out to you.",
+  "c": "Old Man Rom"
+ },
+ "7": {
+  "t": "Come to think of it, there was that necklace Felt brought in yesterday. Don't forget to polish that too.",
+  "c": "Old Man Rom"
+ },
+ "8": {
+  "t": "I finished that last night. But honestly, Old Man Rom, you're too soft on Felt, trying to sell it for even a little bit more.",
+  "c": "Subaru"
+ },
+ "9": {
+  "t": "Hmph. Say what you want.",
+  "c": "Old Man Rom"
+ },
+ "10": {
+  "t": "Yeah, yeah. In that case, I'll go organize the junk in this box today.",
+  "c": "Subaru"
+ },
+ "11": {
+  "t": "Junk, you say? Don't be an idiot, they're all fine goods. Handle them with more care than your own life!",
+  "c": "Old Man Rom"
+ },
+ "12": {
+  "t": "Is my life light, or is this stuff heavy...? But wait, what is this? It's filthy. Is this a rag or something?",
+  "c": "Subaru"
+ },
+ "13": {
+  "t": "Fool, that's a high-quality leather cloak. It's perfect for keeping out the wind and rain.",
+  "c": "Old Man Rom"
+ },
+ "14": {
+  "t": "And this is... no way, you're kidding, right!?",
+  "c": "Subaru"
+ },
+ "15": {
+  "t": "C-cat ear headband!? Is there a demand for cat ears here too!?",
+  "c": "Subaru"
+ },
+ "16": {
+  "t": "Demand...? I don't know what you're so surprised about, but it's a bit of a rarity. Once you put it on, look, you can't tell the difference from a demi-human.",
+  "c": "Old Man Rom"
+ },
+ "17": {
+  "t": "Hey, old man! Think about your age! Who benefits from Old Man Rom wearing cat ears? Think about it! Are you an idiot? Are you an idiot!!",
+  "c": "Subaru"
+ },
+ "18": {
+  "t": "W-why are you so angry...? There's no need to go that far.",
+  "c": "Old Man Rom"
+ },
+ "19": {
+  "t": "—Old Man Rom, are you there!?",
+  "c": "Felt"
+ },
+ "20": {
+  "t": "Oh! Felt, just in time! My eyes were just tainted by Old Man Rom. You'll do. Put this on and purify them.",
+  "c": "Subaru"
+ },
+ "21": {
+  "t": "Huh? What's this, demi-human ears? Ugh, now's not the time for that!",
+  "c": "Felt"
+ },
+ "22": {
+  "t": "Calm down, Felt. You're in such a rush, what happened?",
+  "c": "Old Man Rom"
+ },
+ "23": {
+  "t": "What happened, you ask...? Look at this!",
+  "c": "Felt"
+ },
+ "24": {
+  "t": "Huh? What is this? A wanted poster... for Felt!?",
+  "c": "Subaru"
+ },
+ "25": {
+  "t": "These are everywhere...! Not just in the slums! They're plastered all over the capital!",
+  "c": "Felt"
+ },
+ "26": {
+  "t": "A wanted poster for Felt? Could it be—",
+  "c": "Old Man Rom"
+ },
+ "27": {
+  "t": "—? Old Man Rom, do you know something?",
+  "c": "Felt"
+ },
+ "28": {
+  "t": "...Kid, do you remember what I told you before?",
+  "c": "Old Man Rom"
+ },
+ "29": {
+  "t": "What you told me before...? Don't tell me, the insignia...?",
+  "c": "Subaru"
+ },
+ "30": {
+  "t": "That's right. Where is it now?",
+  "c": "Old Man Rom"
+ },
+ "31": {
+  "t": "The insignia? Oh, that, I still have it, don't I?",
+  "c": "Felt"
+ },
+ "32": {
+  "t": "As I thought...",
+  "c": "Old Man Rom"
+ },
+ "33": {
+  "t": "W-what is it! Is this something bad?",
+  "c": "Felt"
+ },
+ "34": {
+  "t": "Guh... I'm sorry, Old Man Rom. Even though you warned me, I messed up.",
+  "c": "Subaru"
+ },
+ "35": {
+  "t": "Actually, yesterday in the shopping district—",
+  "c": "Subaru"
+ },
+ "36": {
+  "t": "...I see. So that's what happened.",
+  "c": "Old Man Rom"
+ },
+ "37": {
+  "t": "Your timing was bad. It's not just your fault. Don't worry about it too much.",
+  "c": "Old Man Rom",
+  "b": [
+   [
+    "Surprised",
+    "Even though I was warned, I never thought it would turn into such a big deal..."
+   ],
+   [
+    "Doubt",
+    "Even so, it happened yesterday. Isn't the response a bit too fast, no matter how you look at it?"
+   ]
+  ]
+ },
+ "38": {
+  "t": "I told you, don't worry about it. I'm also responsible for not being firm enough with you.",
+  "c": "Old Man Rom"
+ },
+ "39": {
+  "t": "Hey, what's going on! Why are you two talking behind my back!",
+  "c": "Felt"
+ },
+ "40": {
+  "t": "—There's no other way now.",
+  "c": "Old Man Rom"
+ },
+ "41": {
+  "t": "Felt. Pack your bags immediately and leave the slums.",
+  "c": "Old Man Rom"
+ },
+ "42": {
+  "t": "...Huh!?",
+  "c": "Felt"
+ },
+ "43": {
+  "t": "The guards will be here soon. It'll be too late once that happens. Get out of the capital while you still can.",
+  "c": "Old Man Rom"
+ },
+ "44": {
+  "t": "Y-you're joking, right. Why do I have to run away? I can't accept this...",
+  "c": "Felt"
+ },
+ "45": {
+  "t": "I'd like to go with you, but I'm too conspicuous. So...",
+  "c": "Old Man Rom"
+ },
+ "46": {
+  "t": "—Eh?",
+  "c": "Subaru"
+ },
+ "47": {
+  "t": "Kid, go with Felt. Can I leave it to you?",
+  "c": "Old Man Rom"
+ },
+ "48": {
+  "t": "M-me...? Well, it was my mistake too. If I can make up for it...",
+  "c": "Subaru"
+ },
+ "49": {
+  "t": "Hey, don't decide things on your own! You're dragging the guy into this too, explain it to me properly!!",
+  "c": "Felt"
+ },
+ "50": {
+  "t": "There's no time to explain in detail. Just hang in there until things cool down.",
+  "c": "Old Man Rom"
+ },
+ "209": {
+  "t": "—!? Tch! Over here, mister!",
+  "c": "Felt"
+ },
+ "210": {
+  "t": "Huh!? W-what's with the sudden...",
+  "c": "Subaru"
+ },
+ "211": {
+  "t": "—Port town alley, daytime"
+ },
+ "212": {
+  "t": "Hey, Felt! What are you suddenly— Mmph!",
+  "c": "Subaru"
+ },
+ "213": {
+  "t": "Shh! Keep quiet. Got it? Don't make a sound.",
+  "c": "Felt"
+ },
+ "214": {
+  "t": "Take a look over there. Just don't stick your head out too far.",
+  "c": "Felt"
+ },
+ "216": {
+  "t": "That getup...! Don't tell me a knight came all the way out here...?",
+  "c": "Subaru"
+ },
+ "217": {
+  "t": "Yeah, looks like it. How diligent of them.",
+  "c": "Felt"
+ },
+ "218": {
+  "t": "And to make matters worse, that redhead is famous even in the capital.",
+  "c": "Felt"
+ },
+ "219": {
+  "t": "Probably the guy they call the 'Sword Saint'.",
+  "c": "Felt"
+ },
+ "220": {
+  "t": "A-a 'Sword Saint'... That title sounds dangerous just hearing it.",
+  "c": "Subaru"
+ },
+ "221": {
+  "t": "Is that a wanted poster of you he's holding...? So much for the theory that he was just here on other business.",
+  "c": "Subaru"
+ },
+ "222": {
+  "t": "I went through all the trouble of running away from the capital, and now I'm up against the 'Sword Saint'...?",
+  "c": "Felt"
+ },
+ "223": {
+  "t": "Damn it! What did I even do to deserve this?!",
+  "c": "Felt"
+ },
+ "224": {
+  "t": "Well, bring it on. If you want to surprise me, I'm ready for anything.",
+  "c": "Felt"
+ },
+ "225": {
+  "t": "Obviously. There's no need for you to get involved any further, mister.",
+  "c": "Felt"
+ },
+ "226": {
+  "t": "How should I know...? Anyway, we can't let our guard down.",
+  "c": "Felt"
+ },
+ "227": {
+  "t": "Well, considering the scale of the situation, it's not surprising at all.",
+  "c": "Old Man Rom"
+ },
+ "228": {
+  "t": "You make it sound like I'm working you to the bone, but if you don't like it, you're free to leave.",
+  "c": "Old Man Rom"
+ },
+ "12596": {
+  "t": "Huh? A big thing...?",
+  "c": "Subaru"
+ }
+}

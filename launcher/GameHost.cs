@@ -1,0 +1,71 @@
+using System.Net;
+using Microsoft.AspNetCore.Builder;
+using Microsoft.AspNetCore.Hosting;
+using Microsoft.AspNetCore.StaticFiles;
+using Microsoft.Extensions.FileProviders;
+using Microsoft.Extensions.Logging;
+
+namespace ReZeroSetup;
+
+internal sealed class GameHost : IAsyncDisposable
+{
+    private const int Port = 52953;
+    internal static readonly Uri Home = new($"http://127.0.0.1:{Port}/");
+    private readonly WebApplication server;
+    private readonly PhysicalFileProvider[] files;
+
+    private GameHost(WebApplication server, PhysicalFileProvider[] files)
+    {
+        this.server = server;
+        this.files = files;
+    }
+
+    internal static bool IsGameUrl(string value) => Uri.TryCreate(value, UriKind.Absolute, out var uri) &&
+        uri.Scheme == Home.Scheme && uri.Host == Home.Host && uri.Port == Port;
+
+    internal static async Task<GameHost> StartAsync(string addOn, string baseAssets, CancellationToken token)
+    {
+        var dist = Path.Combine(addOn, "viewer", "dist");
+        var builder = WebApplication.CreateSlimBuilder(new WebApplicationOptions { Args = [], ContentRootPath = dist });
+        builder.Logging.ClearProviders();
+        builder.WebHost.ConfigureKestrel(options => options.Listen(IPAddress.Loopback, Port));
+        var server = builder.Build();
+        var files = new[]
+        {
+            new PhysicalFileProvider(dist),
+            new PhysicalFileProvider(Path.Combine(addOn, "Update")),
+            new PhysicalFileProvider(baseAssets),
+        };
+        var host = new GameHost(server, files);
+        try
+        {
+            var types = new FileExtensionContentTypeProvider();
+            types.Mappings[".fnt"] = "application/xml";
+            types.Mappings[".moc3"] = "application/octet-stream";
+            server.UseDefaultFiles(new DefaultFilesOptions { FileProvider = files[0] });
+            foreach (var provider in files)
+            {
+                server.UseStaticFiles(new StaticFileOptions
+                {
+                    FileProvider = provider,
+                    ContentTypeProvider = types,
+                    ServeUnknownFileTypes = true,
+                    OnPrepareResponse = context => context.Context.Response.Headers.CacheControl = "no-cache",
+                });
+            }
+            await server.StartAsync(token);
+            return host;
+        }
+        catch
+        {
+            await host.DisposeAsync();
+            throw;
+        }
+    }
+
+    public async ValueTask DisposeAsync()
+    {
+        try { await server.DisposeAsync(); }
+        finally { foreach (var provider in files) provider.Dispose(); }
+    }
+}

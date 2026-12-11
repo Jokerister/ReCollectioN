@@ -1,0 +1,727 @@
+{
+ "27198": {
+  "t": "――――。",
+  "c": "Subaru"
+ },
+ "38268": {
+  "t": "――――。",
+  "c": "Cell Boss"
+ },
+ "68145": {
+  "t": "――――。",
+  "c": "Subaru"
+ },
+ "91": {
+  "t": "…It’s not exactly a request I can easily accept, but since it’s coming from you, Natsuki-san.",
+  "c": "Otto"
+ },
+ "92": {
+  "t": "Besides, given the circumstances, I suppose I have little choice.",
+  "c": "Otto"
+ },
+ "93": {
+  "t": "Understood. Leave it to me.",
+  "c": "Otto"
+ },
+ "94": {
+  "t": "Otto…! I knew you’d say that!",
+  "c": "Subaru"
+ },
+ "95": {
+  "t": "Honestly, life is never boring when I’m with you, Natsuki-san.",
+  "c": "Otto"
+ },
+ "96": {
+  "t": "That sounded like something a total badass would say. You’re starting to look like a guy I can really rely on.",
+  "c": "Subaru"
+ },
+ "97": {
+  "t": "Instead of 'starting to look like,' couldn't you at least say you 'already think so'!?",
+  "c": "Otto"
+ },
+ "98": {
+  "t": "Alright, first, let's go see Ricardo and the others.",
+  "c": "Subaru"
+ },
+ "99": {
+  "t": "—To propose the jailbreak, Subaru heads over to where Ricardo is."
+ },
+ "100": {
+  "t": "—Gilmore Prison Exercise Yard, Daytime"
+ },
+ "101": {
+  "t": "Ricardo, I need you to listen to me. This is really important.",
+  "c": "Subaru"
+ },
+ "102": {
+  "t": "Oh, hey there, kid. I don't mind, but don't you go stoppin' your work, ya hear? It's a pain if we get noticed!",
+  "c": "Ricardo"
+ },
+ "103": {
+  "t": "I know, I know. I can't even look you in the eye, but please, just listen.",
+  "c": "Subaru"
+ },
+ "104": {
+  "t": "So? What's this talk about?",
+  "c": "Ricardo"
+ },
+ "105": {
+  "t": "Our current situation... if things keep going like this, we're definitely screwed.",
+  "c": "Subaru"
+ },
+ "106": {
+  "t": "We don't have much time left.",
+  "c": "Subaru"
+ },
+ "107": {
+  "t": "Sounds like a heavy topic. And?",
+  "c": "Ricardo"
+ },
+ "108": {
+  "t": "I want you to help me break out of here.",
+  "c": "Subaru"
+ },
+ "109": {
+  "t": "Ho, a jailbreak, huh?",
+  "c": "Ricardo"
+ },
+ "110": {
+  "t": "You're not surprised... I was bracing myself for you to shout it out loud, knowing you.",
+  "c": "Subaru"
+ },
+ "111": {
+  "t": "Gahaha! Just lookin' at your face, I could kinda guess what was comin'!",
+  "c": "Ricardo"
+ },
+ "112": {
+  "t": "Hey, keep it down, keep it down!",
+  "c": "Subaru"
+ },
+ "113": {
+  "t": "Oh, sorry, sorry! Anyway, give me the details.",
+  "c": "Ricardo"
+ },
+ "114": {
+  "t": "I can't lend a hand if I don't know the situation, right?",
+  "c": "Ricardo"
+ },
+ "115": {
+  "t": "Ricardo... you're a lifesaver.",
+  "c": "Subaru"
+ },
+ "116": {
+  "t": "Where should I start... Right, have you ever heard the name Count Keor?",
+  "c": "Subaru"
+ },
+ "117": {
+  "t": "Count Keor? Hmm, sounds familiar, or maybe not...",
+  "c": "Ricardo"
+ },
+ "118": {
+  "t": "That's the name of the noble Otto and I are supposedly responsible for killing.",
+  "c": "Subaru"
+ },
+ "119": {
+  "t": "Oh, that's right! I remember the young lady mentionin' somethin' like that too.",
+  "c": "Ricardo"
+ },
+ "120": {
+  "t": "Anastasia-san is looking into it for us? That's a huge relief...",
+  "c": "Subaru"
+ },
+ "121": {
+  "t": "So, do you have any leads on the real culprit who framed you guys?",
+  "c": "Ricardo",
+  "b": [
+   [
+    "Give a rough idea",
+    "Well, I have a rough idea, at least."
+   ],
+   [
+    "Be precise",
+    "No, I don't have anything concrete yet."
+   ]
+  ]
+ },
+ "122": {
+  "t": "But stuck in this prison, I can't even move properly.",
+  "c": "Subaru"
+ },
+ "123": {
+  "t": "I see. But if you're talkin' about a jailbreak now...",
+  "c": "Ricardo"
+ },
+ "124": {
+  "t": "That means the guy who threw you in here isn't just gonna leave you be, right?",
+  "c": "Ricardo"
+ },
+ "125": {
+  "t": "And to escape that guy, you've got no choice but to break out, is that it?",
+  "c": "Ricardo"
+ },
+ "126": {
+  "t": "Exactly! You're quick on the uptake, that helps a lot!",
+  "c": "Subaru"
+ },
+ "127": {
+  "t": "Got it. If that's the case, I'll lend you my strength!",
+  "c": "Ricardo"
+ },
+ "128": {
+  "t": "I owe you one... Anyway, we can't get started without gathering our allies!",
+  "c": "Subaru"
+ },
+ "129": {
+  "t": "While I'm at it, do you have any hunches about the culprit behind Count Keor's murder? I think it might have something to do with this prison.",
+  "c": "Subaru"
+ },
+ "130": {
+  "t": "Have you ever heard anything like that while you were with Anastasia-san—",
+  "c": "Subaru"
+ },
+ "131": {
+  "t": "Sorry, kid... no matter how big my ears are, that kind of political stuff just doesn't stick in my head!",
+  "c": "Ricardo"
+ },
+ "132": {
+  "t": "I see... Well, I can't really talk either...",
+  "c": "Subaru"
+ },
+ "133": {
+  "t": "That's why you should ask the young lady about that.",
+  "c": "Ricardo"
+ },
+ "134": {
+  "t": "No, I mean, if I could ask Anastasia-san, that would be the most reassuring thing ever, but how exactly—",
+  "c": "Subaru"
+ },
+ "135": {
+  "t": "I'll pass the word along during tomorrow's visit.",
+  "c": "Ricardo"
+ },
+ "136": {
+  "t": "The young lady was lookin' into things because she thought it smelled fishy, so she might know somethin'.",
+  "c": "Ricardo"
+ },
+ "137": {
+  "t": "Really? That's a huge help. Please, I'm counting on you!",
+  "c": "Subaru"
+ },
+ "138": {
+  "t": "No problem, no problem. In exchange, I'm leavin' the brain work to you guys!",
+  "c": "Ricardo"
+ },
+ "139": {
+  "t": "If you need some muscle, just call on me anytime!",
+  "c": "Ricardo"
+ },
+ "140": {
+  "t": "Yeah, I'm counting on you, Ricardo!",
+  "c": "Subaru"
+ },
+ "142": {
+  "t": "He's definitely not a bad guy. He's been in prison for a long time, so maybe I can get some hints from him.",
+  "c": "Subaru"
+ },
+ "143": {
+  "t": "I wish I had more information. It's hard to gather anything more while stuck in this prison.",
+  "c": "Subaru"
+ },
+ "144": {
+  "t": "—Deciding to consult the prison boss about the jailbreak first, Subaru waits for his chance."
+ },
+ "145": {
+  "t": "—Gilmore Prison Exercise Yard, Daytime"
+ },
+ "146": {
+  "t": "And then, the look on his face at that moment...",
+  "c": "bald prisoner"
+ },
+ "147": {
+  "t": "H-hey, don't go filling the boss's head with weird stuff.",
+  "c": "skinny prisoner"
+ },
+ "148": {
+  "t": "What's the harm? So, did that confession go well?",
+  "c": "Cell Boss"
+ },
+ "149": {
+  "t": "T-that's—,",
+  "c": "skinny prisoner"
+ },
+ "150": {
+  "t": "…No good. There are always people around, I can't talk about a jailbreak like this.",
+  "c": "Subaru"
+ },
+ "151": {
+  "t": "I guess I'll wait for night. I'll ask him casually when it's just the two of us.",
+  "c": "Subaru"
+ },
+ "152": {
+  "t": "—Subaru's Cell, Nighttime"
+ },
+ "153": {
+  "t": "A jailbreak, you say?",
+  "c": "Cell Boss"
+ },
+ "154": {
+  "t": "Yeah. Has anything like that happened in the past? In a prison, you'd think there'd be one or two attempts, right?",
+  "c": "Subaru"
+ },
+ "155": {
+  "t": "…What do you intend to do with that kind of information?",
+  "c": "Cell Boss"
+ },
+ "156": {
+  "t": "Just simple curiosity. It's just some small talk for a guy stuck in prison, isn't it?",
+  "c": "Subaru"
+ },
+ "157": {
+  "t": "(That was a bit of a stretch, huh? Still, I can't just come out and say 'Let's break out!' to him.)",
+  "c": "Subaru"
+ },
+ "158": {
+  "t": "(If I accidentally earn his resentment and he rats me out to the guards, it'll be a disaster. I have to be careful with the old man—)",
+  "c": "Subaru"
+ },
+ "159": {
+  "t": "…There have been others who planned a jailbreak. But not a single one has succeeded.",
+  "c": "Cell Boss"
+ },
+ "160": {
+  "t": "—! Is that so?",
+  "c": "Subaru"
+ },
+ "161": {
+  "t": "This is Gilmore Prison. The prime real estate of hell where criminals end up. It's wishful thinking to try and get out of here.",
+  "c": "Cell Boss"
+ },
+ "162": {
+  "t": "Once you understand that, stop with the foolish ideas. I am the prison boss. I don't show mercy to those who disturb the order of the prison.",
+  "c": "Cell Boss"
+ },
+ "163": {
+  "t": "Ugh...",
+  "c": "Subaru"
+ },
+ "164": {
+  "t": "You understand?",
+  "c": "Cell Boss"
+ },
+ "165": {
+  "t": "…I don't know what you're talking about. I just wanted some small talk.",
+  "c": "Subaru"
+ },
+ "166": {
+  "t": "Hmph... Go to sleep already. We have work tomorrow too.",
+  "c": "Cell Boss"
+ },
+ "167": {
+  "t": "(So my intentions were obvious after all... But he didn't immediately report me. The old man isn't on the enemy's side, is he?)",
+  "c": "Subaru"
+ },
+ "168": {
+  "t": "Last time, he had that cryptic conversation with the warden. I want to find out the truth behind that, but...",
+  "c": "Subaru"
+ },
+ "169": {
+  "t": "I'm still not prepared enough. In that case—,",
+  "c": "Subaru"
+ },
+ "170": {
+  "t": "Please, bring me some useful information. I'm counting on you, Nee-sama—",
+  "c": "Subaru"
+ },
+ "1": {
+  "t": "――A sudden, unilateral massacre. With no time to organize his chaotic thoughts, the fourth loop begins."
+ },
+ "2": {
+  "t": "――Gilmored Prison Visitor's Room - Daytime"
+ },
+ "3": {
+  "t": "――I heard out of nowhere that Subaru got arrested, and it gave me such a huge shock.",
+  "c": "Emilia"
+ },
+ "4": {
+  "t": "No matter what anyone says, I believe Subaru didn't do something like this!",
+  "c": "Emilia"
+ },
+ "5": {
+  "t": "He's back—he realizes this. In an instant, his thoughts explode, his memories turn white, Natsuki Subaru is reconstructed, and he grasps the end."
+ },
+ "6": {
+  "t": "At the same time, he realizes that in the end, his brow was pierced and he died without even feeling a sharp pain――,"
+ },
+ "7": {
+  "t": "Subaru……?",
+  "c": "Emilia"
+ },
+ "8": {
+  "t": "What is the matter? Does your head hurt?",
+  "c": "Rem"
+ },
+ "9": {
+  "t": "Her voice won't reach his head. As if everything is spilling out from the hole opened in his brow."
+ },
+ "10": {
+  "t": "Only the anger welling up with time begins to dominate Natsuki Subaru――,"
+ },
+ "11": {
+  "t": "Damn it……! What the hell is this……?! Are you kidding me……!",
+  "c": "Subaru"
+ },
+ "12": {
+  "t": "Recalling the events that transpired, anger leaks out. And only after saying it aloud does he finally notice the uneasy looks on the faces of the two in front of him."
+ },
+ "13": {
+  "t": "I'm sorry, Subaru. Did I say something strange?",
+  "c": "Emilia"
+ },
+ "14": {
+  "t": "Ah……",
+  "c": "Subaru"
+ },
+ "15": {
+  "t": "No, no, that's not it…… I wasn't mad at Emilia-tan just now, it was at someone else entirely……",
+  "c": "Subaru"
+ },
+ "16": {
+  "t": "Someone else, you say? Something must have happened around here after all.",
+  "c": "Rem"
+ },
+ "17": {
+  "t": "――. Sorry, give me a moment. I want to gather my thoughts……",
+  "c": "Subaru"
+ },
+ "18": {
+  "t": "Leaving the two waiting, he falls into thought. What is recalled is the 'death' immediately preceding it—and the terrifying night events connected to it."
+ },
+ "19": {
+  "t": "Gyaaaaaaaah!",
+  "c": "???"
+ },
+ "20": {
+  "t": "St-St-Stop, stooop――!",
+  "c": "???"
+ },
+ "21": {
+  "t": "(I honestly thought the enemy's target was me. That's not entirely wrong either. The warden and the guards were both coming after me.)",
+  "c": "Subaru"
+ },
+ "22": {
+  "t": "(――But that wasn't all. The screams I heard back then weren't acting or threats.)",
+  "c": "Subaru"
+ },
+ "23": {
+  "t": "(The prisoners in this prison were being killed. ――And they were being wiped out completely!)",
+  "c": "Subaru"
+ },
+ "24": {
+  "t": "(Why did something like that happen?! I don't understand anything, truly nothing at all.)",
+  "c": "Subaru"
+ },
+ "25": {
+  "t": "(If there's only one thing I can say, it's that this isn't a problem that can be dealt with just inside these walls――!)",
+  "c": "Subaru"
+ },
+ "26": {
+  "t": "――Sorry for making you wait. There's something I want to ask of you. Will you listen?",
+  "c": "Subaru"
+ },
+ "27": {
+  "t": "――And so, that's how it is. It seems Otto and I were framed by the culprit who finds that moderate noble to be a nuisance.",
+  "c": "Subaru"
+ },
+ "28": {
+  "t": "To think such a thing happened...",
+  "c": "Rem"
+ },
+ "29": {
+  "t": "So, the culprit is also acquainted with people related to this prison, and they're trying to cheat to utterly crush Subaru and the others...",
+  "c": "Emilia"
+ },
+ "30": {
+  "t": "Your phrasing has gotten a little cute, but yeah, that's basically it.",
+  "c": "Subaru"
+ },
+ "31": {
+  "t": "Speaking of Count Keol, he is a major figure among the conservatives. Since many people would benefit from his passing, investigating might turn up something...",
+  "c": "Rem"
+ },
+ "32": {
+  "t": "Right! I'd like to ask you to do just that. If Roswaal can keep a lid on whoever might pull off a stupid stunt like this...",
+  "c": "Subaru"
+ },
+ "33": {
+  "t": "Subaru will be able to get out of here too, making it a complete victory!",
+  "c": "Emilia"
+ },
+ "34": {
+  "t": "That's the idea.",
+  "c": "Subaru"
+ },
+ "35": {
+  "t": "However, the responsibility is heavy. ......I will do my absolute best.",
+  "c": "Rem"
+ },
+ "36": {
+  "t": "Yeah, I'm counting on you. I'm relying on Emilia-tan and the others. I'll struggle as hard as I can on the inside. ――To survive.",
+  "c": "Subaru"
+ },
+ "37": {
+  "t": "――Subaru once again asked Emilia and the others to investigate the true culprit. He searches for and accumulates the information necessary to survive."
+ },
+ "38": {
+  "t": "――Gilmored Prison Corridor - Daytime"
+ },
+ "39": {
+  "t": "Now then, I've asked the two of them to search for the true culprit, but...",
+  "c": "Subaru"
+ },
+ "40": {
+  "t": "With just that much to go on, how far can they narrow it down?",
+  "c": "Subaru"
+ },
+ "41": {
+  "t": "Even if they could narrow it down, there's no guarantee we can easily catch someone with this much power...",
+  "c": "Subaru"
+ },
+ "42": {
+  "t": "If I dilly-dally, another massive massacre is going to start in the meantime...",
+  "c": "Subaru"
+ },
+ "43": {
+  "t": "If things go like before, the time limit is six days including today. What I can do in those six days is――,",
+  "c": "Subaru"
+ },
+ "44": {
+  "t": "――Prison break, huh.",
+  "c": "Subaru"
+ },
+ "45": {
+  "t": "……That's really all I've got, huh. If I stay in prison, I'll get killed. Then my only option is to break out of here.",
+  "c": "Subaru"
+ },
+ "46": {
+  "t": "Even so, to think that after being thrown into a prison in another world, I'd end up plotting a jailbreak...",
+  "c": "Subaru"
+ },
+ "47": {
+  "t": "You never know what life has in store…… But planning is fine and all, how the hell am I supposed to break out……?",
+  "c": "Subaru"
+ },
+ "48": {
+  "t": "Anyway, should I try consulting someone?",
+  "c": "Subaru",
+  "b": [
+   [
+    "Rely on a friend",
+    "It's gotta be Otto or Ricardo and the others, right?"
+   ],
+   [
+    "Rely on the boss of the cell block",
+    "How about the old man? He protected me at the very end last time..."
+   ]
+  ]
+ },
+ "49": {
+  "t": "That's right, if I'm going to consult someone first……",
+  "c": "Subaru"
+ },
+ "50": {
+  "t": "――Should he first discuss the prison break with Otto or with Ricardo and the others?"
+ },
+ "51": {
+  "t": "――Gilmored Prison Corridor - Daytime"
+ },
+ "52": {
+  "t": "Now then, if I'm going to bring up the prison break first, which one would be better……",
+  "c": "Subaru",
+  "b": [
+   [
+    "Otto",
+    "When it comes to someone whose sly wits might come in handy here, it's gotta be Otto after all."
+   ],
+   [
+    "Ricardo and the others",
+    "When you need someone reliable in times like this, is it really Ricardo and the gang?"
+   ]
+  ]
+ },
+ "53": {
+  "t": "Alright, let's consult Otto first.",
+  "c": "Subaru"
+ },
+ "54": {
+  "t": "――To bring up the jailbreak, Subaru comes to see Otto."
+ },
+ "55": {
+  "t": "――Gilmored Prison Exercise Yard - Daytime"
+ },
+ "56": {
+  "t": "Otto, you got a second? I've got an important matter to discuss.",
+  "c": "Subaru"
+ },
+ "57": {
+  "t": "Eh, Natsuki-san? That's fine, but I'm working right now, you know?",
+  "c": "Otto"
+ },
+ "58": {
+  "t": "I know. That's why we'll talk while we work.",
+  "c": "Subaru"
+ },
+ "59": {
+  "t": "Understood. So, what is it? Making such a formal deal out of an important talk.",
+  "c": "Otto"
+ },
+ "60": {
+  "t": "I'll put it bluntly. Otto, let's break out of prison.",
+  "c": "Subaru"
+ },
+ "61": {
+  "t": "A jailbreak. Let's escape from here.",
+  "c": "Subaru"
+ },
+ "62": {
+  "t": "A-A-A jailbreak!!?",
+  "c": "Otto"
+ },
+ "63": {
+  "t": "Whoah! Your reaction is way too loud! Keep your voice down a bit.",
+  "c": "Subaru"
+ },
+ "64": {
+  "t": "S-Sorry! But anyone would raise their voice if they were told something like that out of nowhere!",
+  "c": "Otto"
+ },
+ "65": {
+  "t": "Besides, you said we were going to wait for Margrave Mathers' intervention, so why the sudden change?",
+  "c": "Otto"
+ },
+ "66": {
+  "t": "Here's the thing. That corpse we found, it seems he was a noble named Count Keol.",
+  "c": "Subaru"
+ },
+ "67": {
+  "t": "Seemingly... What on earth are you saying at this stage? You heard the victim's name during that terrible trial too, didn't you, Natsuki-san?",
+  "c": "Otto",
+  "b": [
+   [
+    "Offer an excuse",
+    "No, with everything that happened, I didn't have the room to keep something like that in mind..."
+   ],
+   [
+    "Praise him",
+    "As expected of Otto... You were actually listening properly."
+   ]
+  ]
+ },
+ "68": {
+  "t": "Well, I understand how you feel, though.",
+  "c": "Otto"
+ },
+ "69": {
+  "t": "Can we get back on topic?",
+  "c": "Subaru"
+ },
+ "70": {
+  "t": "You sound like the kind of person who signs contracts without reading them properly, Natsuki-san……",
+  "c": "Otto"
+ },
+ "71": {
+  "t": "Can we get back on topic?",
+  "c": "Subaru"
+ },
+ "72": {
+  "t": "Ah, that's right. Um, was it about Count Keol?",
+  "c": "Otto"
+ },
+ "73": {
+  "t": "Contrary to his rumored personality, Count Keol had a lot of enemies, you see……",
+  "c": "Otto"
+ },
+ "74": {
+  "t": "So we've completely been dragged into a political struggle, haven't we?",
+  "c": "Otto"
+ },
+ "75": {
+  "t": "You already figured out that much……? No, is it just that I'm way too out of the loop……?",
+  "c": "Subaru"
+ },
+ "76": {
+  "t": "Anyway, the other party is probably a big shot, we got thrown into prison, and we can't even move properly!",
+  "c": "Subaru"
+ },
+ "77": {
+  "t": "On top of that, it seems the enemy is using the guards to plot our silencing……",
+  "c": "Subaru"
+ },
+ "78": {
+  "t": "Si-Silencing them?!!",
+  "c": "Otto"
+ },
+ "79": {
+  "t": "No, I'm telling you, your reactions are way too loud every damn time! Keep your voice down!",
+  "c": "Subaru"
+ },
+ "80": {
+  "t": "S-Sorry. I couldn't hide my agitation.",
+  "c": "Otto"
+ },
+ "81": {
+  "t": "Still, plotting to silence us, no matter how you look at it...",
+  "c": "Otto"
+ },
+ "82": {
+  "t": "That's info from my maid. Word is that kind of move is underway.",
+  "c": "Subaru"
+ },
+ "83": {
+  "t": "I see, so you've thoroughly checked the background.",
+  "c": "Otto"
+ },
+ "84": {
+  "t": "……If that's the case, this isn't the time to be taking it easy. This is no laughing matter at all……",
+  "c": "Otto"
+ },
+ "85": {
+  "t": "Yeah, it's not funny by even a single millimeter. I think a prison break is probably the only way for us to survive……",
+  "c": "Subaru"
+ },
+ "86": {
+  "t": "And so, you're consulting me?",
+  "c": "Otto"
+ },
+ "87": {
+  "t": "Otto, you were talking to the rats earlier, right?",
+  "c": "Subaru"
+ },
+ "88": {
+  "t": "I was figuring maybe you could squeeze some info out of those rats about a spot where we could bust out.",
+  "c": "Subaru"
+ },
+ "89": {
+  "t": "That…… might not be entirely impossible, however—",
+  "c": "Otto"
+ },
+ "90": {
+  "t": "If there's a chance, please ask them. We don't have time to spare either. We have to take action as soon as possible.",
+  "c": "Subaru"
+ },
+ "25594": {
+  "t": "――Ah.",
+  "c": "Subaru"
+ },
+ "57031": {
+  "t": "――Gh!",
+  "c": "Subaru"
+ },
+ "84070": {
+  "t": "…………Huh?",
+  "c": "Otto"
+ },
+ "86938": {
+  "t": "――Hm?",
+  "c": "Subaru"
+ }
+}

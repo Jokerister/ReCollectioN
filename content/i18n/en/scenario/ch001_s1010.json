@@ -1,0 +1,1151 @@
+{
+ "12": {
+  "t": "――！",
+  "c": "Green-haired Girl"
+ },
+ "20": {
+  "t": "！？　…………",
+  "c": "Green-haired Girl"
+ },
+ "118": {
+  "t": "…………",
+  "c": "Subaru"
+ },
+ "131": {
+  "t": "――！",
+  "c": "Subaru"
+ },
+ "132": {
+  "t": "…………",
+  "c": "Satella"
+ },
+ "26063": {
+  "t": "――――。",
+  "c": "Subaru"
+ },
+ "70042": {
+  "t": "――？",
+  "c": "Subaru"
+ },
+ "34756": {
+  "t": "――？",
+  "c": "Satella"
+ },
+ "1": {
+  "t": "—With their introductions finished, Subaru and Satella resume their search. While they struggle to make progress, Satella notices a little girl..."
+ },
+ "2": {
+  "t": "—Royal Capital Commercial District, Daytime"
+ },
+ "3": {
+  "t": "Hey, Subaru. Don't you think that girl over there is lost?",
+  "c": "Satella"
+ },
+ "4": {
+  "t": "Lost...? Ah, you're right. Though, we're currently in the middle of searching for something ourselves...",
+  "c": "Subaru"
+ },
+ "5": {
+  "t": "What if she goes somewhere else while we're talking about this? We have to go talk to her...",
+  "c": "Satella",
+  "b": [
+   [
+    "Confirm understanding",
+    "That kindness is a great virtue, and though I'm one to talk since you saved me, do you realize the situation we're in?"
+   ],
+   [
+    "Explain the situation",
+    "I get it, but right now, the gap between us and the culprit is only widening. If we waste more time here, we might not be able to get the insignia back."
+   ]
+  ]
+ },
+ "6": {
+  "t": "Yeah... I know. I know, but...",
+  "c": "Satella"
+ },
+ "7": {
+  "t": "In that case—",
+  "c": "Subaru"
+ },
+ "8": {
+  "t": "But that girl is crying right now. Don't you agree, Subaru?",
+  "c": "Satella"
+ },
+ "9": {
+  "t": "If you say you can't deal with this, that's fine too.",
+  "c": "Satella",
+  "b": [
+   [
+    "Persuade",
+    "That's not what I meant..."
+   ],
+   [
+    "Agree",
+    "Alright, alright! I'll go along with it."
+   ]
+  ]
+ },
+ "10": {
+  "t": "Thanks for this, Subaru... Wait, what? You'll go along with it...?",
+  "c": "Satella"
+ },
+ "11": {
+  "t": "I mean exactly what I said. ...Didn't I tell you? I'm helping because I want to help.",
+  "c": "Subaru"
+ },
+ "13": {
+  "t": "I'm sorry it's not the person you were looking for, okay?",
+  "c": "Satella"
+ },
+ "14": {
+  "t": "Hey, what's wrong? Where are your mom or dad? Aren't they with you?",
+  "c": "Satella"
+ },
+ "15": {
+  "t": "Uuuh... ugh... ueh... eh...",
+  "c": "Green-haired Girl"
+ },
+ "16": {
+  "t": "Um, well, please don't cry? Big sister isn't going to do anything to you.",
+  "c": "Satella",
+  "b": [
+   [
+    "Show a coin",
+    "Behold, what I have pulled out here is a single coin!"
+   ],
+   [
+    "Show a snack",
+    "First, we need to get her to calm down. In times like this... this is the answer!"
+   ]
+  ]
+ },
+ "17": {
+  "t": "Eh? Wait, Subaru, what are you...",
+  "c": "Satella"
+ },
+ "18": {
+  "t": "Now then, can you see this coin in my right hand? Alright, now if I squeeze it tight in my hand like this...",
+  "c": "Subaru"
+ },
+ "19": {
+  "t": "...Oh, how mysterious! The coin has disappeared! Now, where could it have gone?",
+  "c": "Subaru"
+ },
+ "21": {
+  "t": "...Yes, the vanished coin was right here.",
+  "c": "Subaru"
+ },
+ "22": {
+  "t": "Whoa...",
+  "c": "Green-haired Girl"
+ },
+ "23": {
+  "t": "She stopped crying...",
+  "c": "Satella"
+ },
+ "24": {
+  "t": "I'll give it to you as a present. It's valuable, so take good care of it.",
+  "c": "Subaru"
+ },
+ "25": {
+  "t": "Thank you!",
+  "c": "Green-haired Girl"
+ },
+ "26": {
+  "t": "Hey, Subaru... How did you do that just now?",
+  "c": "Satella"
+ },
+ "27": {
+  "t": "Oh, you're curious, huh? Well, once we safely get the insignia back, I'll reveal the trick to you.",
+  "c": "Subaru"
+ },
+ "28": {
+  "t": "Ah! Mommy!",
+  "c": "Green-haired Girl"
+ },
+ "29": {
+  "t": "...Looks like she was found.",
+  "c": "Subaru"
+ },
+ "30": {
+  "t": "Yeah. I'm glad...",
+  "c": "Satella"
+ },
+ "31": {
+  "t": "Well then, let's resume our inquiries.",
+  "c": "Subaru"
+ },
+ "32": {
+  "t": "Yes, let's go.",
+  "c": "Satella"
+ },
+ "33": {
+  "t": "Hey, Subaru.",
+  "c": "Satella"
+ },
+ "34": {
+  "t": "Hm?",
+  "c": "Subaru"
+ },
+ "35": {
+  "t": "Thank you for what you did for that girl.",
+  "c": "Satella"
+ },
+ "36": {
+  "t": "N-no, it was nothing special...",
+  "c": "Subaru"
+ },
+ "37": {
+  "t": "That's not true. It's not something anyone could do.",
+  "c": "Satella"
+ },
+ "38": {
+  "t": "Y-you think so? In that case, well, yeah.",
+  "c": "Subaru"
+ },
+ "39": {
+  "t": "Yes. So thank you.",
+  "c": "Satella"
+ },
+ "40": {
+  "t": "O-oh! Come on, let's go quickly!",
+  "c": "Subaru"
+ },
+ "41": {
+  "t": "Hehe. Yes, let's go.",
+  "c": "Satella"
+ },
+ "42": {
+  "t": "The lost girl"
+ },
+ "43": {
+  "t": "Um, well, please don't cry? Big sister isn't going to do anything to you.",
+  "c": "Satella"
+ },
+ "44": {
+  "t": "What is this...? It's weird, I've never seen it before...",
+  "c": "Green-haired Girl"
+ },
+ "45": {
+  "t": "It's a rare snack you won't find just anywhere! It's delicious, you know?",
+  "c": "Subaru"
+ },
+ "46": {
+  "t": "...It has a strange taste... But it's good!",
+  "c": "Green-haired Girl"
+ },
+ "47": {
+  "t": "She stopped crying...!",
+  "c": "Satella"
+ },
+ "48": {
+  "t": "Good, good. Sweets are a surefire way to handle kids.",
+  "c": "Subaru"
+ },
+ "49": {
+  "t": "Ah! Mommy!",
+  "c": "Green-haired Girl"
+ },
+ "50": {
+  "t": "...Looks like she was found.",
+  "c": "Subaru"
+ },
+ "51": {
+  "t": "Yeah. I'm glad...",
+  "c": "Satella"
+ },
+ "52": {
+  "t": "Then, let's resume our inquiries. I'll go over there, so you take this area.",
+  "c": "Subaru"
+ },
+ "53": {
+  "t": "I understand. Hey, Subaru...",
+  "c": "Satella"
+ },
+ "54": {
+  "t": "Hm?",
+  "c": "Subaru"
+ },
+ "55": {
+  "t": "Thank you for that child. It was a huge help.",
+  "c": "Satella"
+ },
+ "56": {
+  "t": "I-I didn't really do much...",
+  "c": "Subaru"
+ },
+ "57": {
+  "t": "Even so, thank you. Well then, take care, Subaru.",
+  "c": "Satella"
+ },
+ "58": {
+  "t": "—After giving the lost girl a corn potage snack, Subaru parts ways with Satella and begins asking around on the main street. But then, someone appears before him..."
+ },
+ "59": {
+  "t": "—Main Street of the Royal Capital, Daytime"
+ },
+ "60": {
+  "t": "Sniff, sniff. That smells so yummy! Mister, what is that, what is that?",
+  "c": "Kitten-like Girl"
+ },
+ "61": {
+  "t": "Oh? Well, aren't you a cat-eared girl straight out of a fantasy.",
+  "c": "Subaru"
+ },
+ "62": {
+  "t": "This is corn potage... though you probably wouldn't know what that is.",
+  "c": "Subaru"
+ },
+ "63": {
+  "t": "Corn... pota...?",
+  "c": "Kitten-like Girl"
+ },
+ "64": {
+  "t": "Close! It's corn potage. C-o-r-n P-o-t-a-g-e.",
+  "c": "Subaru"
+ },
+ "65": {
+  "t": "Kuku-ru! Kuku-ru!",
+  "c": "Kitten-like Girl"
+ },
+ "66": {
+  "t": "No, well, that's fine too.",
+  "c": "Subaru"
+ },
+ "67": {
+  "t": "Mister, Mimi wants that! Is it okay?",
+  "c": "Kitten-like Girl",
+  "b": [
+   [
+    "Sure",
+    "Alright, alright. But just a little, okay? This stuff is a rare find around here."
+   ],
+   [
+    "Refuse",
+    "Sorry, but I can't. This is my precious emergency food, after all."
+   ]
+  ]
+ },
+ "68": {
+  "t": "Whoa! Mister, you're a super great guy! Mimi is super impressed!",
+  "c": "Mimi"
+ },
+ "69": {
+  "t": "Even if you praise me, all I've got is corn potage.",
+  "c": "Subaru"
+ },
+ "70": {
+  "t": "Yay! Nom nom nom nom!",
+  "c": "Mimi"
+ },
+ "71": {
+  "t": "So good! This is so good! Super-duper tasty! It's a truly fresh flavor!",
+  "c": "Mimi"
+ },
+ "72": {
+  "t": "Hahaha, it makes me a little happy that you like it that much.",
+  "c": "Subaru"
+ },
+ "73": {
+  "t": "Mimi wants more corn potage. Can I have some more?",
+  "c": "Mimi"
+ },
+ "74": {
+  "t": "Wait, wait, I said just a little, didn't I? If you eat any more, it'll be all gone.",
+  "c": "Subaru"
+ },
+ "75": {
+  "t": "Ugh, please, somehow... If it's money, the Young Miss will...",
+  "c": "Mimi"
+ },
+ "76": {
+  "t": "Young Miss! She's not here!",
+  "c": "Mimi"
+ },
+ "77": {
+  "t": "Sorry, but it's not about the money. No, wait, if I can trade it for money, maybe that's an option?",
+  "c": "Subaru"
+ },
+ "79": {
+  "t": "By the way, you said 'Young Miss'? Is that person your guardian or something? Doesn't look like you're together.",
+  "c": "Subaru"
+ },
+ "80": {
+  "t": "Guardian? Young Miss is Young Miss, you know?",
+  "c": "Mimi"
+ },
+ "81": {
+  "t": "No, that's not what I meant... Where is the Young Miss? Did you get separated?",
+  "c": "Subaru"
+ },
+ "82": {
+  "t": "Hmm?",
+  "c": "Mimi"
+ },
+ "83": {
+  "t": "Hey, hey, are you a lost little kitten? I'm not a police dog, you know?",
+  "c": "Subaru"
+ },
+ "84": {
+  "t": "—Oh? Oh! There you are! Finally found you!",
+  "c": "???"
+ },
+ "85": {
+  "t": "You made me search so hard! Finally found you, Mimi!",
+  "c": "Large Dog Demi-human"
+ },
+ "86": {
+  "t": "What the!? That's a loud voice, hey!",
+  "c": "Subaru"
+ },
+ "87": {
+  "t": "Uh, so, it's safe to assume you're an acquaintance of Mimi's, right?",
+  "c": "Subaru"
+ },
+ "88": {
+  "t": "Um, sorry to ask, but... you wouldn't happen to be the 'Young Miss', would you?",
+  "c": "Subaru"
+ },
+ "90": {
+  "t": "As if! Where on me do you see a Young Miss? Do I look like I have that kind of cute face?",
+  "c": "Large Dog Demi-human"
+ },
+ "91": {
+  "t": "Right. Sorry, this kid said she was with the Young Miss, so I was just grasping at straws...",
+  "c": "Subaru"
+ },
+ "92": {
+  "t": "If your judgment is that bad, kid, you shouldn't be gambling. Sure, the Young Miss is one of our own, though!",
+  "c": "Large Dog Demi-human"
+ },
+ "93": {
+  "t": "I see, I see... So, just to confirm, you're this kid's guardian, right?",
+  "c": "Subaru"
+ },
+ "94": {
+  "t": "Yeah, that's right, that's right! That's no problem at all.",
+  "c": "Large Dog Demi-human"
+ },
+ "95": {
+  "t": "By the way, kid, you weren't doing anything bad to Mimi, were you?",
+  "c": "Large Dog Demi-human",
+  "b": [
+   [
+    "She's cute, but",
+    "She's certainly cute like a kitten, but I was just feeding her."
+   ],
+   [
+    "She's a rare find, but",
+    "She's certainly a rare find for a fluff-lover, but I wouldn't do anything without her permission."
+   ]
+  ]
+ },
+ "96": {
+  "t": "I don't really get your logic, but it doesn't seem like you approached her with malicious intent.",
+  "c": "Large Dog Demi-human"
+ },
+ "97": {
+  "t": "Well, even if you tried to do something to Mimi, if it's you, she'd just counterattack. She's that skilled!",
+  "c": "Large Dog Demi-human"
+ },
+ "98": {
+  "t": "Hahaha, you're joking. A cute little cat-girl like this?",
+  "c": "Subaru"
+ },
+ "99": {
+  "t": "Gahahaha!",
+  "c": "Large Dog Demi-human"
+ },
+ "100": {
+  "t": "Ahahahaha!",
+  "c": "Subaru"
+ },
+ "101": {
+  "t": "Wait, seriously?",
+  "c": "Subaru"
+ },
+ "102": {
+  "t": "Why would I joke about that? Well, if it were you, you'd be in the afterlife in two seconds.",
+  "c": "Large Dog Demi-human"
+ },
+ "103": {
+  "t": "Oh, two seconds, two seconds! Mister, you did your best!",
+  "c": "Mimi"
+ },
+ "104": {
+  "t": "This fantasy world is super scary!",
+  "c": "Subaru"
+ },
+ "209": {
+  "t": "So you're the one who got robbed. Sorry, but I don't know anything about that.",
+  "c": "Appa Shopkeeper"
+ },
+ "210": {
+  "t": "No, thank you. Maybe I'll find a clue if I go to the slums. ...Let's go.",
+  "c": "Satella"
+ },
+ "211": {
+  "t": "...Miss, I don't know what was stolen from you, but it's for your own good to give up on getting it back.",
+  "c": "Appa Shopkeeper"
+ },
+ "212": {
+  "t": "Is it... a dangerous place? Thank you for the warning. But I can't just give up.",
+  "c": "Satella"
+ },
+ "213": {
+  "t": "No... I don't even know where they live. Sorry I couldn't be of much help.",
+  "c": "Appa Shopkeeper"
+ },
+ "214": {
+  "t": "I see, that's enough of a description. Oh, wait a second, was it a man or a woman?",
+  "c": "Appa Shopkeeper"
+ },
+ "215": {
+  "t": "My bad, that's important. It's a girl.",
+  "c": "Subaru"
+ },
+ "216": {
+  "t": "Cut it out. You're making me blush. \"Not what you'd expect from my looks\" is a bit much, though!",
+  "c": "Appa Shopkeeper"
+ },
+ "217": {
+  "t": "It's a pity about this time, but I'd be grateful if you didn't let this discourage you from relying on me. I'm sure I'll be able to help you next time.",
+  "c": "Julius"
+ },
+ "218": {
+  "t": "I apologize, but I cannot show you the confiscated items without a good reason.",
+  "c": "Julius"
+ },
+ "219": {
+  "t": "Hm? Who's that?",
+  "c": "Subaru"
+ },
+ "220": {
+  "t": "That's not all... Don't you know what it looks like?",
+  "c": "Guard"
+ },
+ "221": {
+  "t": "There's a high chance we'll find a witness. That's right, let's go back to the scene.",
+  "c": "Satella"
+ },
+ "222": {
+  "t": "Because, if I were to get you involved in something like this...",
+  "c": "Satella"
+ },
+ "223": {
+  "t": "I thought we were done with that topic!? Ah, well, how about this: helping me look for the insignia will count as an advance for tomorrow!",
+  "c": "Subaru"
+ },
+ "224": {
+  "t": "Is that supposed to be a compliment?",
+  "c": "Satella"
+ },
+ "225": {
+  "t": "That sounded really unpleasant, somehow.",
+  "c": "Satella"
+ },
+ "226": {
+  "t": "Oh, so that's how it was. Well, then, nothing we can do about it!",
+  "c": "Ricardo"
+ },
+ "227": {
+  "t": "Feeding her, you say! Well, it's the most effective method for Mimi, that's for sure!",
+  "c": "Large Dog Demi-human"
+ },
+ "228": {
+  "t": "Eh, I want, I want! I super-duper want it. No?",
+  "c": "Mimi"
+ },
+ "229": {
+  "t": "Geez, you're impossible... Just a little bit, okay?",
+  "c": "Subaru"
+ },
+ "230": {
+  "t": "A girl like a kitten."
+ },
+ "231": {
+  "t": "A girl like a kitten."
+ },
+ "232": {
+  "t": "What is this...? It's weird, I've never seen it before...",
+  "c": "Green-haired Girl"
+ },
+ "233": {
+  "t": "It's a rare snack you won't find just anywhere! It's delicious, you know?",
+  "c": "Subaru"
+ },
+ "234": {
+  "t": "...It's a strange taste... But it's good!",
+  "c": "Green-haired Girl"
+ },
+ "235": {
+  "t": "She stopped crying...!",
+  "c": "Satella"
+ },
+ "236": {
+  "t": "There, there, sweets are a surefire way to handle kids.",
+  "c": "Subaru"
+ },
+ "237": {
+  "t": "Ah! Mommy!",
+  "c": "Green-haired Girl"
+ },
+ "238": {
+  "t": "...Looks like she was found.",
+  "c": "Subaru"
+ },
+ "239": {
+  "t": "Yeah. I'm glad...",
+  "c": "Satella"
+ },
+ "240": {
+  "t": "Well then, let's resume our inquiries. I'll go over there, so you take care of this area.",
+  "c": "Subaru"
+ },
+ "241": {
+  "t": "Understood. Hey, Subaru...",
+  "c": "Satella"
+ },
+ "242": {
+  "t": "Hm?",
+  "c": "Subaru"
+ },
+ "243": {
+  "t": "Thank you for that girl. You really helped me out.",
+  "c": "Satella"
+ },
+ "244": {
+  "t": "I-it wasn't anything special...",
+  "c": "Subaru"
+ },
+ "245": {
+  "t": "Still, thank you. Well then, take care, Subaru.",
+  "c": "Satella"
+ },
+ "246": {
+  "t": "Yeah, I know. Thanks for everything up to here, Subaru.",
+  "c": "Satella"
+ },
+ "247": {
+  "t": "I'll try to manage on my own from here. ...After I take care of that girl.",
+  "c": "Satella"
+ },
+ "248": {
+  "t": "That might be true... But...",
+  "c": "Satella"
+ },
+ "249": {
+  "t": "Wait, hold on. Running around without a plan won't lead to good results.",
+  "c": "Subaru"
+ },
+ "250": {
+  "t": "I can't. I'm sorry. ...For one thing, I have circumstances that prevent me from relying on the guards. I can't tell you why, though...",
+  "c": "Satella"
+ },
+ "251": {
+  "t": "I see... Ah, but, if I go alone without mentioning you, and just ask for information about the culprit, that should be fine, right?",
+  "c": "Subaru"
+ },
+ "252": {
+  "t": "Alright, then I'm going to head to the guard station or something similar, so you wait here.",
+  "c": "Subaru"
+ },
+ "253": {
+  "t": "Eh!? W-wait a second, Subaru!",
+  "c": "Satella"
+ },
+ "159": {
+  "t": "That's a sudden and vague question... So, where exactly was this stolen item of yours taken from?",
+  "c": "Guard",
+  "b": [
+   [
+    "In as much detail as possible",
+    "Well... it's a very important item, the kind where if I lose it, the event gets stuck, and it was stolen on the main street..."
+   ],
+   [
+    "By feeling",
+    "You know, that thing! It's shiny and looks super important!"
+   ]
+  ]
+ },
+ "160": {
+  "t": "Hmm, I don't know what you're talking about... Give me something more concrete.",
+  "c": "Guard"
+ },
+ "161": {
+  "t": "What's wrong? Did something happen?",
+  "c": "Purple-haired Knight"
+ },
+ "162": {
+  "t": "Hm? Who are you?",
+  "c": "Subaru"
+ },
+ "163": {
+  "t": "Ah, Lord Julius! No, there's no need to trouble a knight like yourself...!",
+  "c": "Guard"
+ },
+ "164": {
+  "t": "Status doesn't matter much when it comes to lending a hand to a citizen in need.",
+  "c": "Julius"
+ },
+ "165": {
+  "t": "Whoa, a handsome guy appeared...!",
+  "c": "Subaru"
+ },
+ "166": {
+  "t": "I couldn't help but overhear, but it seems you're looking for something?",
+  "c": "Julius",
+  "b": [
+   [
+    "I want you to show me",
+    "Yeah, something important was stolen. Since this is the guard station, I was hoping you could show me the confiscated items."
+   ],
+   [
+    "I want your cooperation",
+    "Guards are supposed to be on the side of the citizens, right? Actually, I want to get back something important. Won't you help me?"
+   ]
+  ]
+ },
+ "167": {
+  "t": "I see. But in a situation where it's unclear what that important item even is...",
+  "c": "Julius"
+ },
+ "168": {
+  "t": "Regardless, if you can't even tell me the name or features of the item, it's difficult to cooperate even if I wanted to.",
+  "c": "Julius"
+ },
+ "169": {
+  "t": "I know that sounds weak, but I really am in trouble. Can't you somehow find a way to help me?",
+  "c": "Subaru"
+ },
+ "170": {
+  "t": "It seems you are being truthful, but formal procedures are required for official action. I'm afraid I cannot cooperate.",
+  "c": "Julius",
+  "b": [
+   [
+    "Give up",
+    "Well, that's normal, I guess... Sorry for taking up your time."
+   ],
+   [
+    "Back down",
+    "Honestly, I'd like to push further, but I understand your position. Sorry for taking up your time."
+   ]
+  ]
+ },
+ "171": {
+  "t": "I apologize, but I hope you can understand. If there is anything else we can do, we will not hesitate to help.",
+  "c": "Julius"
+ },
+ "172": {
+  "t": "Well, it was a long shot anyway. Let's hurry back to Satella.",
+  "c": "Subaru"
+ },
+ "173": {
+  "t": "Obtained the key for Chapter 1: 'Encounter in the Alley'."
+ },
+ "174": {
+  "t": "――When Subaru and the others returned to the scene of the theft, it was near that appa shop."
+ },
+ "175": {
+  "t": "――In front of the Appa Shop, Daytime"
+ },
+ "176": {
+  "t": "To think the scene was here... I really am fated to be in this place.",
+  "c": "Subaru"
+ },
+ "177": {
+  "t": "What now? I thought you were a customer, but it's you again, you penniless brat.",
+  "c": "Appa Shopkeeper"
+ },
+ "178": {
+  "t": "Is that any way to treat people? This time, look, I've brought you a potential regular customer!",
+  "c": "Subaru"
+ },
+ "179": {
+  "t": "Um, Subaru? You're getting your hopes up for nothing...",
+  "c": "Satella"
+ },
+ "180": {
+  "t": "I don't have any money either, you know?",
+  "c": "Satella"
+ },
+ "181": {
+  "t": "Eh! Wait, really?",
+  "c": "Subaru"
+ },
+ "182": {
+  "t": "So? What did you want to say, kid, now that there are two penniless people here?",
+  "c": "Appa Shopkeeper"
+ },
+ "183": {
+  "t": "Actually, I was looking for someone, and I was wondering if I could ask you a few questions?",
+  "c": "Subaru"
+ },
+ "184": {
+  "t": "I'm telling you, I don't have time for penniless bums! Get lost! Go on, get out!",
+  "c": "Appa Shopkeeper"
+ },
+ "185": {
+  "t": "Ah! Big brother...!",
+  "c": "Green-haired Girl"
+ },
+ "186": {
+  "t": "Thank you for earlier...",
+  "c": "Girl's Mother"
+ },
+ "187": {
+  "t": "Oh? The lost girl and her mother from earlier! Why are you here again? There's nothing but narrow-minded, scary-looking guys here.",
+  "c": "Subaru"
+ },
+ "188": {
+  "t": "Hehe. This is my husband's shop, so we just stopped by.",
+  "c": "Girl's Mother"
+ },
+ "189": {
+  "t": "Husband?",
+  "c": "Subaru"
+ },
+ "190": {
+  "t": "Hehe~",
+  "c": "Green-haired Girl"
+ },
+ "191": {
+  "t": "Oh, there, there~",
+  "c": "Appa Shopkeeper"
+ },
+ "192": {
+  "t": "Hey, do you know these two penniless bums?",
+  "c": "Appa Shopkeeper"
+ },
+ "193": {
+  "t": "Honey, don't be rude. These people are the ones who found our child when she was lost.",
+  "c": "Girl's Mother"
+ },
+ "194": {
+  "t": "Big sister, here...",
+  "c": "Green-haired Girl"
+ },
+ "195": {
+  "t": "Please accept it. It seems she wants to thank you in her own way.",
+  "c": "Girl's Mother"
+ },
+ "196": {
+  "t": "...Thank you. I'm very, very happy.",
+  "c": "Satella"
+ },
+ "197": {
+  "t": "...I'm sorry. You're my daughter's benefactor. I want to thank you. Ask me anything.",
+  "c": "Appa Shopkeeper",
+  "b": [
+   [
+    "Be assertive",
+    "Hmm. Your attitude is quite different from before, isn't it?"
+   ],
+   [
+    "Be modest",
+    "Old man... you don't look like it, but you're actually quite honorable!"
+   ]
+  ]
+ },
+ "198": {
+  "t": "Between a penniless bum and a benefactor, my attitude changes! But your arrogance hasn't changed at all!",
+  "c": "Appa Shopkeeper"
+ },
+ "199": {
+  "t": "Hehe. See? Everything comes around, and it worked out for us, didn't it?",
+  "c": "Satella"
+ },
+ "200": {
+  "t": "Yeah. Well, all's well that ends well. Old man, like I said before, we're looking for someone.",
+  "c": "Subaru"
+ },
+ "201": {
+  "t": "Looking for someone... But in this vast capital, searching for a person is a difficult task, you know?",
+  "c": "Appa Shopkeeper"
+ },
+ "202": {
+  "t": "Yeah, I'm painfully aware of that.",
+  "c": "Subaru"
+ },
+ "203": {
+  "t": "So, what kind of person is it? Any features?",
+  "c": "Appa Shopkeeper",
+  "b": [
+   [
+    "While organizing",
+    "Short blonde hair, probably younger than this girl, and quite small. Also, she's fast!"
+   ],
+   [
+    "Show a portrait",
+    "Features... well, I tried drawing a portrait, it looks like this. Oh, the hair is blonde. And it's a girl."
+   ]
+  ]
+ },
+ "204": {
+  "t": "...That's a terrible drawing. How am I supposed to know it's blonde hair from this! Anything else?",
+  "c": "Appa Shopkeeper"
+ },
+ "205": {
+  "t": "I tried my best... Well, let's see, she's about as tall as my chin, and she's fast!",
+  "c": "Subaru"
+ },
+ "206": {
+  "t": "...Maybe it's that girl, Felt. She's famous in the slums for being quick.",
+  "c": "Appa Shopkeeper",
+  "b": [
+   [
+    "The name is important",
+    "Felt. So that's her name!"
+   ],
+   [
+    "I also want to know where she lives",
+    "You know her! Do you happen to know where she lives too?"
+   ]
+  ]
+ },
+ "207": {
+  "t": "Yeah. If you're looking for her, I assume something was stolen from you, right?",
+  "c": "Appa Shopkeeper"
+ },
+ "208": {
+  "t": "Yes, that's right. So, if you know where she lives...",
+  "c": "Satella"
+ },
+ "105": {
+  "t": "Besides, Mimi! You were told by the young lady not to wander off on your own, weren't you?",
+  "c": "Large Dog Demi-human"
+ },
+ "106": {
+  "t": "Oh? Mimi didn't do anything wrong! Actually, the Captain wandered off on his own! Shame on you!",
+  "c": "Mimi"
+ },
+ "107": {
+  "t": "And this big brother is a super nice guy! He gave Mimi an appa!",
+  "c": "Mimi"
+ },
+ "108": {
+  "t": "What the... Mimi, you're letting a total stranger feed you? You really are hopeless.",
+  "c": "Large Dog Demi-human"
+ },
+ "109": {
+  "t": "Sorry about that, brother. Looks like my Mimi caused you some trouble.",
+  "c": "Large Dog Demi-human"
+ },
+ "110": {
+  "t": "I'm Ricardo. How about it, brother? Do you have any plans? How about I treat you to a meal as thanks for taking care of Mimi?",
+  "c": "Ricardo",
+  "b": [
+   [
+    "In a hurry",
+    "No, sorry, but I'll pass. I'm in a bit of a hurry right now."
+   ],
+   [
+    "In the middle of something",
+    "I appreciate the offer, but I'm right in the middle of searching for someone. Sorry."
+   ]
+  ]
+ },
+ "111": {
+  "t": "I see, that can't be helped then. It feels wrong to just leave it at that, though.",
+  "c": "Ricardo"
+ },
+ "112": {
+  "t": "Well then, brother. Come on, Mimi, say thank you.",
+  "c": "Ricardo"
+ },
+ "113": {
+  "t": "Big brother, thanks for the appa. It was super delicious!",
+  "c": "Mimi"
+ },
+ "114": {
+  "t": "Losing time helping a lost child, Subaru and Satella, exhausted from their inquiries, decide to take a short break in the park..."
+ },
+ "115": {
+  "t": "――Royal Capital Park, Daytime"
+ },
+ "116": {
+  "t": "So, we solved the lost child problem, but how does the lady explain the fact that we took a huge detour?",
+  "c": "Subaru"
+ },
+ "117": {
+  "t": "It's simple. Now we can continue our search with peace of mind, right?",
+  "c": "Satella"
+ },
+ "119": {
+  "t": "Even if we had recovered the insignia, I would have surely regretted it if I had just abandoned that child.",
+  "c": "Satella"
+ },
+ "120": {
+  "t": "We helped that child, and we can still recover the item... see? Isn't that the best outcome?",
+  "c": "Satella",
+  "b": [
+   [
+    "Understand",
+    "I give up, I need to change my way of thinking. You're incredibly greedy, aren't you?"
+   ],
+   [
+    "Self-deprecate",
+    "True, at least now I don't have to say, 'I abandoned a lost girl, but the insignia is safe, so all's well that ends well!'"
+   ]
+  ]
+ },
+ "121": {
+  "t": "More importantly... why did you help? You were against it, Subaru.",
+  "c": "Satella"
+ },
+ "122": {
+  "t": "No deep reason. Like I said, one good deed a day.",
+  "c": "Subaru"
+ },
+ "123": {
+  "t": "Then, since you were able to help the girl, isn't your good deed for today already done?",
+  "c": "Satella",
+  "b": [
+   [
+    "Read between the lines",
+    "That's a bit too logical! No, no, are you trying to avoid having me help you look for the insignia again?"
+   ],
+   [
+    "Make an excuse",
+    "No, look, it's fine to do good things more than once a day. That one counts as an advance for tomorrow!"
+   ]
+  ]
+ },
+ "124": {
+  "t": "Isn't that drifting further and further away from the original goal...",
+  "c": "Satella"
+ },
+ "125": {
+  "t": "It all adds up, so it's fine!",
+  "c": "Subaru"
+ },
+ "126": {
+  "t": "I see. Subaru... you have a personality that makes you lose out a lot, don't you?",
+  "c": "Satella"
+ },
+ "127": {
+  "t": "I don't want to hear that from anyone but you!",
+  "c": "Subaru"
+ },
+ "128": {
+  "t": "You're not a bad person, are you...",
+  "c": "Satella"
+ },
+ "129": {
+  "t": "Why are you treating me like a kid? I don't think there's that much of an age gap between us.",
+  "c": "Subaru"
+ },
+ "130": {
+  "t": "I don't think that guess is reliable. ...Because I'm a half-elf.",
+  "c": "Satella"
+ },
+ "133": {
+  "t": "...I see. No wonder I thought you were cute. It's a given that elves are beautiful.",
+  "c": "Subaru"
+ },
+ "134": {
+  "t": "Eh...",
+  "c": "Satella"
+ },
+ "135": {
+  "t": "...Hm? What's wrong?",
+  "c": "Subaru"
+ },
+ "136": {
+  "t": "What do you mean 'what's wrong'... Um, look, I'm a half-elf...",
+  "c": "Satella"
+ },
+ "137": {
+  "t": "I heard you?",
+  "c": "Subaru"
+ },
+ "138": {
+  "t": "――Ah.",
+  "c": "Satella"
+ },
+ "140": {
+  "t": "Ouch... It doesn't hurt, but what was that for?!",
+  "c": "Subaru"
+ },
+ "141": {
+  "t": "I just wanted to give shape to an unbearable ticklish feeling.",
+  "c": "Puck"
+ },
+ "142": {
+  "t": "The person getting hit isn't going to be convinced by a reason like that. But you were squishy, so I'll forgive you.",
+  "c": "Subaru"
+ },
+ "143": {
+  "t": "I didn't hit you out of anger, either. If anything, it's the opposite.",
+  "c": "Puck"
+ },
+ "144": {
+  "t": "...Geez! You blockhead, Subaru!",
+  "c": "Satella"
+ },
+ "145": {
+  "t": "I haven't heard 'blockhead' in a while. And why am I being insulted?",
+  "c": "Subaru"
+ },
+ "146": {
+  "t": "Hmph, I don't know. Anyway, we have to continue the search.",
+  "c": "Satella"
+ },
+ "147": {
+  "t": "Ah, wait a second. Moving around without a plan won't lead to good results.",
+  "c": "Subaru"
+ },
+ "148": {
+  "t": "By the scene, do you mean where the insignia was stolen? I don't have time to go a hundred times...",
+  "c": "Satella"
+ },
+ "149": {
+  "t": "A hundred times just means it's important. It also means you should go as many times as needed... Anyway, we need information now, right?",
+  "c": "Subaru"
+ },
+ "150": {
+  "t": "I understand that, but... what will we do if we go back to the scene?",
+  "c": "Satella",
+  "b": [
+   [
+    "Inquiries",
+    "The reason we can't find witnesses is because the thief's escape route isn't clear. But if we ask around at the scene..."
+   ],
+   [
+    "Searching for traces",
+    "That's something we won't know until we see the scene. I hope the thief left some kind of clue."
+   ]
+  ]
+ },
+ "151": {
+  "t": "It might not be a clue, but... we're stuck anyway. Yeah, let's go back to the scene once.",
+  "c": "Satella"
+ },
+ "152": {
+  "t": "Ah, wait a second. Moving around without a plan won't lead to good results.",
+  "c": "Subaru"
+ },
+ "153": {
+  "t": "It's no good. I'm sorry... For starters, there are circumstances where I can't rely on the guards. I can't tell you why, though...",
+  "c": "Satella"
+ },
+ "154": {
+  "t": "I see... Ah, but, if I go alone without mentioning you, and just ask for information about the thief, that should be fine, right?",
+  "c": "Subaru"
+ },
+ "155": {
+  "t": "Alright, then I'll go to the guard station, so you wait here.",
+  "c": "Subaru"
+ },
+ "156": {
+  "t": "Eh!? Wait, wait a second, Subaru!",
+  "c": "Satella"
+ },
+ "157": {
+  "t": "――When dealing with an incident, go to the police box. Keeping modern common sense in mind, Subaru visited the guard station to ask for information..."
+ },
+ "158": {
+  "t": "Um, excuse me. I've been robbed, has anything stolen been reported?",
+  "c": "Subaru"
+ }
+}

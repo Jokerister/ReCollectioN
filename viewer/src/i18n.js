@@ -1,0 +1,204 @@
+// Non-destructive runtime i18n helper (ja / en / ru).
+// Base Japanese data files and scenario scripts stay untouched; translations are loaded
+// from /i18n/<lang>/ui.json, /i18n/<lang>/data.json, and /i18n/<lang>/scenario/<file>.
+
+export const LANGS = ['ja', 'en', 'ru'];
+export const LANG_LABELS = { ja: '日本語', en: 'English', ru: 'Русский' };
+
+const SETTINGS_KEY = 'rezelos.settings';
+const CJK_RE = /[\u3040-\u309F\u30A0-\u30FF\u4E00-\u9FFF]/;
+const CYR_RE = /[\u0400-\u04FF]/;
+
+export const hasCJK = s => CJK_RE.test(String(s || ''));
+export const hasCyrillic = s => CYR_RE.test(String(s || ''));
+
+function validLang(l) {
+  return LANGS.includes(l) ? l : 'en';
+}
+
+function readSavedLang() {
+  try {
+    const q = typeof location !== 'undefined' ? new URLSearchParams(location.search).get('lang')?.toLowerCase() : null;
+    if (q && LANGS.includes(q)) {
+      if (typeof localStorage !== 'undefined') {
+        const prev = JSON.parse(localStorage.getItem(SETTINGS_KEY) || '{}');
+        localStorage.setItem(SETTINGS_KEY, JSON.stringify({ ...prev, lang: q }));
+      }
+      return q;
+    }
+    const raw = typeof localStorage !== 'undefined' ? localStorage.getItem(SETTINGS_KEY) : null;
+    const obj = raw ? JSON.parse(raw) : {};
+    return validLang(obj?.lang);
+  } catch {
+    return 'en';
+  }
+}
+
+let currentLang = readSavedLang();
+let baseText = {};
+let initPromise = null;
+const uiCache = new Map();
+const dataCache = new Map();
+const scenarioCache = new Map();
+const listeners = new Set();
+
+export function getLang() {
+  return currentLang;
+}
+
+export function onLangChange(fn) {
+  listeners.add(fn);
+  return () => listeners.delete(fn);
+}
+
+async function fetchJson(url) {
+  try {
+    const r = await fetch(url);
+    return r.ok ? await r.json() : null;
+  } catch {
+    return null;
+  }
+}
+
+async function ensureLangLoaded(lang) {
+  if (lang === 'ja') return;
+  if (!uiCache.has(lang) || !dataCache.has(lang)) {
+    const [ui, data] = await Promise.all([
+      uiCache.has(lang) ? uiCache.get(lang) : fetchJson(`/i18n/${lang}/ui.json`),
+      dataCache.has(lang) ? dataCache.get(lang) : fetchJson(`/i18n/${lang}/data.json`),
+    ]);
+    uiCache.set(lang, ui || {});
+    dataCache.set(lang, data || { speakers: {}, strings: {} });
+  }
+}
+
+export function initI18n() {
+  if (!initPromise) {
+    initPromise = (async () => {
+      const [base, jaUi] = await Promise.all([
+        fetchJson('/ui/text.json'),
+        fetchJson('/i18n/ja/ui.json'),
+      ]);
+      baseText = { ...(base || {}), ...(jaUi || {}) };
+      const lang = currentLang;
+      await ensureLangLoaded(lang);
+      if (typeof document !== 'undefined') document.documentElement.lang = lang;
+    })();
+  }
+  return initPromise;
+}
+
+export async function setLang(nextLang) {
+  const lang = validLang(nextLang);
+  await ensureLangLoaded(lang);
+  if (currentLang === lang) return lang;
+  currentLang = lang;
+  try {
+    if (typeof localStorage !== 'undefined') {
+      const prev = JSON.parse(localStorage.getItem(SETTINGS_KEY) || '{}');
+      localStorage.setItem(SETTINGS_KEY, JSON.stringify({ ...prev, lang }));
+    }
+  } catch { /* private window or quota */ }
+  if (typeof document !== 'undefined') document.documentElement.lang = lang;
+  for (const fn of [...listeners]) {
+    try { await fn(lang); } catch (e) { console.error('onLangChange error', e); }
+  }
+  return lang;
+}
+
+export function t(key, ...args) {
+  const lang = getLang();
+  const s = (lang !== 'ja' ? uiCache.get(lang)?.[key] : undefined) ?? baseText[key];
+  if (s == null) return key;
+  return String(s).replace(/\{(\d+)\}/g, (_, i) => args[+i] ?? '');
+}
+
+export function hasText(key) {
+  const lang = getLang();
+  return (lang !== 'ja' && uiCache.get(lang) && key in uiCache.get(lang)) || key in baseText;
+}
+
+const cleanKey = s => String(s || '').replace(/\[♪\]/g, '').trim();
+
+export function tr(jpStr) {
+  if (jpStr == null || jpStr === '') return '';
+  const lang = getLang();
+  const raw = String(jpStr);
+  if (lang === 'ja') return raw;
+  const strings = dataCache.get(lang)?.strings;
+  if (!strings) return raw;
+  if (raw in strings) return strings[raw];
+  const cleaned = cleanKey(raw);
+  if (cleaned in strings) return strings[cleaned];
+  const noNl = cleaned.replace(/\n/g, '');
+  if (noNl in strings) return strings[noNl];
+  const normWs = cleaned.replace(/\s+/g, ' ');
+  if (normWs in strings) return strings[normWs];
+  return raw;
+}
+
+export function trSpeaker(jpName) {
+  if (!jpName) return '';
+  const lang = getLang();
+  if (jpName === '???' || jpName === '？？？') return lang === 'ja' ? '？？？' : '???';
+  if (lang === 'ja') return jpName;
+  const data = dataCache.get(lang);
+  if (data?.speakers && jpName in data.speakers) return data.speakers[jpName];
+  const cleaned = cleanKey(jpName);
+  if (data?.speakers && cleaned in data.speakers) return data.speakers[cleaned];
+  return tr(jpName);
+}
+
+export function trRoute(route) {
+  if (!route) return '';
+  const lang = getLang();
+  if (lang === 'ja') return route;
+  if (route === '本編') return t('shell_main_route');
+  if (route === '本編ルート') return t('shell_main_route_full');
+  const translated = tr(route);
+  if (translated !== route) return translated;
+  if (route.startsWith('本編：')) {
+    const rest = route.slice(3);
+    const ver = rest.match(/^(.+?)([Vv]er\.?)$/);
+    if (ver) return `${t('shell_main_route')}: ${trSpeaker(ver[1].trim())} ${t('shell_ver_suffix')}`;
+    return `${t('shell_main_route')}: ${tr(rest)}`;
+  }
+  if (route.startsWith('IFルート：')) {
+    return `${t('shell_if_route_prefix')}${trSpeaker(route.slice(6))}`;
+  }
+  return route;
+}
+
+export async function loadScenarioOverlay(file) {
+  const lang = getLang();
+  if (lang === 'ja' || !file) return {};
+  const key = `${lang}/${file}`;
+  if (!scenarioCache.has(key)) {
+    scenarioCache.set(key, fetchJson(`/i18n/${lang}/scenario/${file}`).then(d => d || {}));
+  }
+  return scenarioCache.get(key);
+}
+
+export function trLine(line, overlay) {
+  if (!line) return { text: '', speaker: '', branches: [] };
+  const lang = getLang();
+  if (lang === 'ja') {
+    return {
+      text: line.msg_text || '',
+      speaker: line.msg_character === '???' ? '？？？' : (line.msg_character || ''),
+      branches: (line.branch_list || []).map(b => ({
+        subject: b.msg_quote_subject || '',
+        quote: b.msg_quote || '',
+      })),
+    };
+  }
+  const ov = overlay?.[String(line.scenario_id)];
+  const rawSpeaker = line.msg_character || '';
+  const speaker = ov?.c ?? trSpeaker(rawSpeaker);
+  const text = ov?.t ?? tr(line.msg_text || '');
+  const branches = (line.branch_list || []).map((b, i) => ({
+    subject: ov?.b?.[i]?.[0] || tr(b.msg_quote_subject || ''),
+    quote: ov?.b?.[i]?.[1] || tr(b.msg_quote || ''),
+  }));
+  return { text, speaker, branches };
+}

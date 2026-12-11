@@ -1,0 +1,865 @@
+{
+ "69": {
+  "t": "――――。",
+  "c": "Woman in Black"
+ },
+ "81": {
+  "t": "――――。",
+  "c": "Ram"
+ },
+ "86": {
+  "t": "――――。",
+  "c": "Ram"
+ },
+ "144": {
+  "t": "――？",
+  "c": "Elsa"
+ },
+ "208": {
+  "t": "――――。",
+  "c": "Silver-haired Girl"
+ },
+ "217": {
+  "t": "――――。",
+  "c": "Subaru"
+ },
+ "48348": {
+  "t": "――――。",
+  "c": "Subaru"
+ },
+ "1": {
+  "t": "—While waiting with Ram at the loot house, Felt eventually appears. However, she doesn't remember Subaru."
+ },
+ "2": {
+  "t": "—Loot House, Evening"
+ },
+ "3": {
+  "t": "...It's already evening. Old man! Isn't Felt coming yet?",
+  "c": "Subaru"
+ },
+ "4": {
+  "t": "Don't be so impatient. Waiting time always feels long, you know.",
+  "c": "Giant Old Man"
+ },
+ "5": {
+  "t": "I know, but... If we don't hurry, Ram will reach her limit before I do. If Ram goes on a rampage, there's no stopping her.",
+  "c": "Subaru"
+ },
+ "6": {
+  "t": "That is a very unpleasant remark. My fragile heart has been deeply wounded.",
+  "c": "Ram"
+ },
+ "7": {
+  "t": "I won't forgive you.",
+  "c": "Ram"
+ },
+ "8": {
+  "t": "...That sounds serious and it's super scary.",
+  "c": "Subaru"
+ },
+ "9": {
+  "t": "...Hm, it seems she's arrived. Wait a moment.",
+  "c": "Giant Old Man"
+ },
+ "10": {
+  "t": "—Oh, she's here.",
+  "c": "Subaru"
+ },
+ "11": {
+  "t": "The moment of truth regarding the validity of Barusu's claims is finally upon us. Are you ready to say goodbye to your tongue?",
+  "c": "Ram"
+ },
+ "12": {
+  "t": "Is that a 'liars get their tongues cut out' kind of thing...? I'm not ready! That's scary!",
+  "c": "Subaru"
+ },
+ "13": {
+  "t": "I see. Then you had better make sure you don't mess up.",
+  "c": "Ram"
+ },
+ "14": {
+  "t": "Ugh, I'm exhausted. Man, they were so persistent.",
+  "c": "Blonde Girl"
+ },
+ "15": {
+  "t": "But at least I can finally take a breather... Wait, huh? Who are you guys?",
+  "c": "Blonde Girl"
+ },
+ "16": {
+  "t": "Old Man Rom! There are strangers here! I told you to keep people out!",
+  "c": "Blonde Girl"
+ },
+ "17": {
+  "t": "Sorry, sorry, Felt. But these two are your customers.",
+  "c": "Old Man Rom"
+ },
+ "18": {
+  "t": "My customers?",
+  "c": "Felt"
+ },
+ "19": {
+  "t": "Apparently, they have business regarding the item you stole. An insignia, was it?",
+  "c": "Old Man Rom"
+ },
+ "20": {
+  "t": "...Heh. You're pretty well-informed. Fine, I'll hear you out.",
+  "c": "Felt"
+ },
+ "21": {
+  "t": "Yo, guys. You said you had business with me?",
+  "c": "Felt"
+ },
+ "22": {
+  "t": "Yeah, that's right. You're Felt, right?",
+  "c": "Subaru"
+ },
+ "23": {
+  "t": "That's me. I've got the item you're looking for.",
+  "c": "Felt"
+ },
+ "25": {
+  "t": "—? What is it? Is there something on my face?",
+  "c": "Felt"
+ },
+ "26": {
+  "t": "No, it's just... don't you recognize me?",
+  "c": "Subaru"
+ },
+ "27": {
+  "t": "You? ...Nah, never seen you. Have we met somewhere?",
+  "c": "Felt"
+ },
+ "28": {
+  "t": "I'm not exactly free, so unless we had some really shocking encounter, I wouldn't remember you.",
+  "c": "Felt"
+ },
+ "29": {
+  "t": "Well, naturally. Barusu has such a generic face.",
+  "c": "Ram"
+ },
+ "30": {
+  "t": "I don't really want to hear that, but this is the first time I've been told my sharp eyes are 'generic'.",
+  "c": "Subaru"
+ },
+ "31": {
+  "t": "That's right, that was a lie. The sharpness of Barusu's eyes is so grand it deserves a place in history.",
+  "c": "Ram"
+ },
+ "32": {
+  "t": "What kind of eyes deserve a place in history?!",
+  "c": "Subaru"
+ },
+ "33": {
+  "t": "Hey, wait a second, you two. Don't leave me behind while you're having your own fun. You have business with me, right?",
+  "c": "Felt"
+ },
+ "34": {
+  "t": "For now, it's about my item. This is a commissioned job, but... for starters, how much are you offering?",
+  "c": "Felt"
+ },
+ "35": {
+  "t": "I appreciate you getting straight to the point. But...",
+  "c": "Subaru",
+  "b": [
+   [
+    "I have the goods",
+    "Actually, I don't have any money. So, the only condition I can offer is a trade."
+   ],
+   [
+    "I have no money",
+    "If you're thinking of ripping me off, it's useless. I'm penniless and proud."
+   ]
+  ]
+ },
+ "36": {
+  "t": "A trade? Hey, hey, you think I'd go for that?",
+  "c": "Felt"
+ },
+ "37": {
+  "t": "I understand your frustration with Barusu, but let's try to talk this out peacefully for now.",
+  "c": "Ram"
+ },
+ "38": {
+  "t": "...I've been wondering for a while, is this guy's maid?",
+  "c": "Felt"
+ },
+ "39": {
+  "t": "Don't say such disgusting things. I'll knock you down.",
+  "c": "Ram"
+ },
+ "40": {
+  "t": "What happened to the peaceful discussion!?",
+  "c": "Subaru"
+ },
+ "41": {
+  "t": "True, I admit I lost my composure. Barusu, go ahead and apologize.",
+  "c": "Ram"
+ },
+ "42": {
+  "t": "Ah, I'm sorry for my incompetence... Why me?!",
+  "c": "Subaru"
+ },
+ "43": {
+  "t": "Who asked you to do a comedy routine? Man, you guys are throwing me off.",
+  "c": "Felt"
+ },
+ "44": {
+  "t": "Don't lump me in with him.",
+  "c": "Ram"
+ },
+ "45": {
+  "t": "Hey, you should fire this rude maid already.",
+  "c": "Felt"
+ },
+ "46": {
+  "t": "I'll review the employment terms later. More importantly...",
+  "c": "Subaru"
+ },
+ "47": {
+  "t": "Ah, the insignia, right? Here, take it.",
+  "c": "Felt"
+ },
+ "48": {
+  "t": "So this is it... I've never seen the real thing before. Let me see it closer.",
+  "c": "Subaru"
+ },
+ "49": {
+  "t": "Are you stupid? If you snatch it, that wouldn't even be funny.",
+  "c": "Felt"
+ },
+ "50": {
+  "t": "If you want to look at it closely, you'll have to buy it from me. However...",
+  "c": "Felt"
+ },
+ "51": {
+  "t": "However?",
+  "c": "Ram"
+ },
+ "156": {
+  "t": "You're one to talk. Fix that look in your eyes before you say anything.",
+  "c": "Ram"
+ },
+ "157": {
+  "t": "It's not my features, it's my complexion! ...Ah, damn it, I had almost forgotten. Now that I remember, my legs are starting to hurt...!",
+  "c": "Subaru"
+ },
+ "158": {
+  "t": "Well, still, we won. With this—",
+  "c": "Subaru"
+ },
+ "159": {
+  "t": "—Ah.",
+  "c": "Ram"
+ },
+ "160": {
+  "t": "...Ram?",
+  "c": "Subaru"
+ },
+ "161": {
+  "t": "What a shame. But that last attack really made me feel something.",
+  "c": "Elsa"
+ },
+ "162": {
+  "t": "What...!?",
+  "c": "Subaru"
+ },
+ "163": {
+  "t": "As expected, it's best to be prepared. I'm glad I wore this.",
+  "c": "Elsa"
+ },
+ "164": {
+  "t": "...!",
+  "c": "Ram"
+ },
+ "165": {
+  "t": "Ram—!! You bastard, how are you still in one piece...!?",
+  "c": "Subaru"
+ },
+ "166": {
+  "t": "It's simple. My cloak had a spell woven into it to ward off magic just once.",
+  "c": "Elsa"
+ },
+ "167": {
+  "t": "Thanks to that, I was saved.",
+  "c": "Elsa"
+ },
+ "168": {
+  "t": "—Su...",
+  "c": "Ram"
+ },
+ "169": {
+  "t": "—? What is it? If you have something to say...",
+  "c": "Elsa"
+ },
+ "170": {
+  "t": "Run... away... Su... baru...",
+  "c": "Ram"
+ },
+ "171": {
+  "t": "—Wonderful.",
+  "c": "Elsa"
+ },
+ "172": {
+  "t": "Ra, Ram...",
+  "c": "Subaru"
+ },
+ "173": {
+  "t": "Even in a situation like this, you're still worried about your friend.",
+  "c": "Elsa"
+ },
+ "174": {
+  "t": "It's wonderful. That's exactly why it's such a shame.",
+  "c": "Elsa"
+ },
+ "175": {
+  "t": "Even if this girl tries so hard, you, the one she's protecting, can't even stand up.",
+  "c": "Elsa"
+ },
+ "176": {
+  "t": "Guh, ku...!",
+  "c": "Subaru"
+ },
+ "177": {
+  "t": "It's truly a shame. But there's no need to be sad.",
+  "c": "Elsa"
+ },
+ "178": {
+  "t": "I'll send both you and her to the same place soon enough.",
+  "c": "Elsa"
+ },
+ "179": {
+  "t": "Guh, giiaaaaa—!!",
+  "c": "Subaru"
+ },
+ "180": {
+  "t": "(Blood, blood!? My blood...!? Ah... ahhh... blood, the blood... i, it won't stop... uaaaa...)",
+  "c": "Subaru"
+ },
+ "181": {
+  "t": "Having your stomach opened while you're still alive... How is it? This is the one thing I'm good at.",
+  "c": "Elsa"
+ },
+ "182": {
+  "t": "(Bad, bad, bad, bad... What is this... so much blood... It hurts... the pain...!)",
+  "c": "Subaru"
+ },
+ "183": {
+  "t": "Ah, just as I thought... I always felt your intestines were a very beautiful color.",
+  "c": "Elsa"
+ },
+ "184": {
+  "t": "(It hurts, it hurts, it hurts, it hurts—)",
+  "c": "Subaru"
+ },
+ "185": {
+  "t": "Does it hurt?",
+  "c": "Elsa"
+ },
+ "186": {
+  "t": "(It hurts... no, does it not hurt?)",
+  "c": "Subaru"
+ },
+ "187": {
+  "t": "Are you suffering? Is it painful? Are you sad?",
+  "c": "Elsa"
+ },
+ "188": {
+  "t": "Do you want to die?",
+  "c": "Elsa"
+ },
+ "189": {
+  "t": "(Die? Did I die? Am I still alive? When will I die? When will I die—?)",
+  "c": "Subaru"
+ },
+ "190": {
+  "t": "Slowly, slowly, slowly...",
+  "c": "Elsa"
+ },
+ "191": {
+  "t": "(Scary scary scary scary scary scary scary scary scary scary scary scary scary scary scary scary scary scary scary scary scary scary scary scary scary scary scary—)",
+  "c": "Subaru"
+ },
+ "192": {
+  "t": "That's right, slowly, the warmth fades away...",
+  "c": "Elsa"
+ },
+ "193": {
+  "t": "Die die die die die die die die die die die die die die die die die die die die die die die die die die die die",
+  "c": "Subaru"
+ },
+ "194": {
+  "t": "Slowly, it becomes cold...",
+  "c": "Elsa"
+ },
+ "195": {
+  "t": "Su... baru...",
+  "c": "Ram"
+ },
+ "196": {
+  "t": "Ra—.",
+  "c": "Subaru"
+ },
+ "197": {
+  "t": "(...Ah, I died.)",
+  "c": "Subaru"
+ },
+ "198": {
+  "t": "—In front of the fruit shop, daytime"
+ },
+ "199": {
+  "t": "Hey, kid? You okay?",
+  "c": "Appa Shopkeeper"
+ },
+ "200": {
+  "t": "I don't... I don't understand anything anymore...",
+  "c": "Subaru"
+ },
+ "201": {
+  "t": "Hi...!",
+  "c": "Subaru"
+ },
+ "202": {
+  "t": "Are you alright, kid? I don't need your money. Just, here. Take some water and an appa.",
+  "c": "Appa Shopkeeper"
+ },
+ "203": {
+  "t": "(What on earth, how did, what...)",
+  "c": "Subaru"
+ },
+ "205": {
+  "t": "W—",
+  "c": "Subaru"
+ },
+ "206": {
+  "t": "Wait, wait... wait... please, wait...",
+  "c": "Subaru"
+ },
+ "105": {
+  "t": "—You blocked the path with wind magic? A lovely way to buy time, isn't it?",
+  "c": "Woman in Black"
+ },
+ "106": {
+  "t": "Now! Go!",
+  "c": "Ram"
+ },
+ "107": {
+  "t": "Damn it! What the hell is going on?!",
+  "c": "Felt"
+ },
+ "108": {
+  "t": "Felt! This is no time for that! Leave it to the girl and run!",
+  "c": "Old Man Rom"
+ },
+ "109": {
+  "t": "Damn it...! You bastards, I'll never forget this!",
+  "c": "Felt"
+ },
+ "110": {
+  "t": "Ram! What about you?!",
+  "c": "Subaru"
+ },
+ "111": {
+  "t": "If everyone runs, who will hold that woman back?",
+  "c": "Ram"
+ },
+ "112": {
+  "t": "B-but even so...",
+  "c": "Subaru"
+ },
+ "113": {
+  "t": "—You're kind. No, you're naive. Perhaps you're just green?",
+  "c": "Woman in Black"
+ },
+ "114": {
+  "t": "Either way, time's up.",
+  "c": "Woman in Black"
+ },
+ "115": {
+  "t": "—Gah! Aaaaaah!!",
+  "c": "Subaru"
+ },
+ "116": {
+  "t": "Barusu!? To slice through the wind... what a trick!",
+  "c": "Ram"
+ },
+ "117": {
+  "t": "The knife the woman threw grazed Subaru's leg, and blood sprayed out."
+ },
+ "118": {
+  "t": "Agony seared his brain. It hurts, it hurts, it hurts, it hurts, it hurts, it hurts, it hurts—!"
+ },
+ "119": {
+  "t": "Oh my, I was aiming for the center of your stomach. You deflected it with wind, didn't you?",
+  "c": "Woman in Black"
+ },
+ "120": {
+  "t": "How skillful. But I wonder how much longer you'll last?",
+  "c": "Woman in Black"
+ },
+ "121": {
+  "t": "How detestable...!",
+  "c": "Ram"
+ },
+ "122": {
+  "t": "Don't be so cold. It's a rare opportunity. Let's enjoy ourselves, shall we?",
+  "c": "Woman in Black"
+ },
+ "123": {
+  "t": "—Regrettably, I must decline!",
+  "c": "Ram"
+ },
+ "124": {
+  "t": "I see, that's a shame.",
+  "c": "Woman in Black"
+ },
+ "125": {
+  "t": "Come at me, woman in black.",
+  "c": "Ram"
+ },
+ "126": {
+  "t": "—I am Elsa. Elsa Granhiert.",
+  "c": "Woman in Black"
+ },
+ "127": {
+  "t": "I'll let you meet the angels.",
+  "c": "Elsa"
+ },
+ "128": {
+  "t": "—Ram fights back while barely dodging the woman in black's attacks. Subaru, who can only watch the battle, is..."
+ },
+ "129": {
+  "t": "—Loot House, Night"
+ },
+ "130": {
+  "t": "Fufu, how wonderful. But I wonder how much longer you can keep dancing?",
+  "c": "Elsa"
+ },
+ "131": {
+  "t": "Ugh!",
+  "c": "Ram"
+ },
+ "132": {
+  "t": "Ra... m...",
+  "c": "Subaru"
+ },
+ "133": {
+  "t": "(My leg, my leg hurts... it feels like it's burning. What on earth should I do...!?)",
+  "c": "Subaru"
+ },
+ "134": {
+  "t": "Haa, haa...",
+  "c": "Ram"
+ },
+ "135": {
+  "t": "(Ram doesn't look like she's in top form either... I can't just lie here holding my leg and crying about the pain...!)",
+  "c": "Subaru"
+ },
+ "136": {
+  "t": "Is there something, anything...?",
+  "c": "Subaru"
+ },
+ "137": {
+  "t": "Is there anything I can do...!",
+  "c": "Subaru"
+ },
+ "138": {
+  "t": "—This is...",
+  "c": "Subaru"
+ },
+ "139": {
+  "t": "Guh... ah!",
+  "c": "Ram"
+ },
+ "140": {
+  "t": "Looks like you've reached your limit. But you did well, you did.",
+  "c": "Elsa"
+ },
+ "141": {
+  "t": "At the very least, let me enjoy myself with your entrails, which are even more vivid than your hair color, before the end!",
+  "c": "Elsa"
+ },
+ "142": {
+  "t": "—Guh!",
+  "c": "Ram"
+ },
+ "143": {
+  "t": "Hey...! Look over hereeee!!",
+  "c": "Subaru"
+ },
+ "145": {
+  "t": "Say cheese—!!",
+  "c": "Subaru"
+ },
+ "146": {
+  "t": "—Wh, what!?",
+  "c": "Elsa"
+ },
+ "147": {
+  "t": "Ram, now!",
+  "c": "Subaru"
+ },
+ "148": {
+  "t": "Well done, Barusu!",
+  "c": "Ram"
+ },
+ "149": {
+  "t": "Eat this! Haaaaa!",
+  "c": "Ram"
+ },
+ "150": {
+  "t": "—Gah!",
+  "c": "Elsa"
+ },
+ "151": {
+  "t": "Haa, haa...",
+  "c": "Ram"
+ },
+ "152": {
+  "t": "A-amazing... The building was blown half away...",
+  "c": "Subaru"
+ },
+ "153": {
+  "t": "My trump card... That should finish it for good.",
+  "c": "Ram"
+ },
+ "154": {
+  "t": "Ram!?",
+  "c": "Subaru"
+ },
+ "155": {
+  "t": "H-hey, you look terrible. Are you alright!?",
+  "c": "Subaru"
+ },
+ "207": {
+  "t": "Wait, Satella!",
+  "c": "Subaru"
+ },
+ "209": {
+  "t": "Don't ignore me. It was my fault for disappearing and not listening to you.",
+  "c": "Subaru"
+ },
+ "210": {
+  "t": "But I was desperate too. I even went to the loot house after that, but I couldn't find you...",
+  "c": "Subaru"
+ },
+ "211": {
+  "t": "I'm sorry for only thinking about myself... But I'm just glad you're safe, Satella.",
+  "c": "Subaru"
+ },
+ "212": {
+  "t": "You... what is the meaning of this?",
+  "c": "Silver-haired Girl"
+ },
+ "213": {
+  "t": "...Huh?",
+  "c": "Subaru"
+ },
+ "214": {
+  "t": "I don't know who you are, but calling someone by the name of the 'Witch of Envy'—what do you think you're doing!?",
+  "c": "Silver-haired Girl"
+ },
+ "215": {
+  "t": "—. —. —What on earth is happening?",
+  "c": "Subaru"
+ },
+ "216": {
+  "t": "Then we can't talk, can we! Are you messing with me, you bastard!?",
+  "c": "Felt"
+ },
+ "52": {
+  "t": "There's another buyer for this. I'm going to compare the offers and decide which one is better.",
+  "c": "Felt"
+ },
+ "53": {
+  "t": "--Felt's condition was a direct negotiation with the client who requested the theft. Subaru tries to start negotiations with the client who appeared at the loot house, but...--"
+ },
+ "54": {
+  "t": "--Loot House, Evening--"
+ },
+ "55": {
+  "t": "The client for the theft, huh? Honestly, this doesn't sound like it'll be easy...",
+  "c": "Subaru"
+ },
+ "56": {
+  "t": "That's for you to handle, not me. It's almost time for the appointment, so...",
+  "c": "Felt"
+ },
+ "57": {
+  "t": "Felt, what's the password?",
+  "c": "Old Man Rom"
+ },
+ "58": {
+  "t": "Ah, I wasn't told. It's probably my client, I'll go check.",
+  "c": "Felt"
+ },
+ "59": {
+  "t": "...Finally, the opponent appears. I'm getting nervous.",
+  "c": "Subaru"
+ },
+ "60": {
+  "t": "--Barusu, be careful.",
+  "c": "Ram"
+ },
+ "61": {
+  "t": "Huh?",
+  "c": "Subaru"
+ },
+ "62": {
+  "t": "Unlike the carefree Barusu, those who want the insignia have their own reasons.",
+  "c": "Ram"
+ },
+ "63": {
+  "t": "So, keep your guard up.",
+  "c": "Ram"
+ },
+ "64": {
+  "t": "Ram... Right, can I even ask? What's the story behind that insignia anyway--",
+  "c": "Subaru"
+ },
+ "65": {
+  "t": "--Sorry to keep you waiting, guys.",
+  "c": "Felt"
+ },
+ "66": {
+  "t": "It was my client after all. Come on in.",
+  "c": "Felt"
+ },
+ "67": {
+  "t": "...We'll talk later.",
+  "c": "Ram"
+ },
+ "68": {
+  "t": "Yeah. So, that's the opponent...",
+  "c": "Subaru"
+ },
+ "70": {
+  "t": "She's a huge beauty... but she definitely has a strange aura about her.",
+  "c": "Subaru"
+ },
+ "71": {
+  "t": "--? It's a bit unsettling to be stared at so intently.",
+  "c": "Woman in Black"
+ },
+ "72": {
+  "t": "Ah, oh, sorry, my bad. You're just so beautiful, I couldn't help but stare...",
+  "c": "Subaru"
+ },
+ "73": {
+  "t": "Oh, you're quite the charmer. Still... I feel like there are too many outsiders here. What is the meaning of this?",
+  "c": "Woman in Black"
+ },
+ "74": {
+  "t": "I'd be in trouble if you stiffed me. It's just the wisdom of the weak, you know?",
+  "c": "Felt"
+ },
+ "75": {
+  "t": "Also, those two over there are your competitors.",
+  "c": "Felt"
+ },
+ "76": {
+  "t": "Competitors?",
+  "c": "Woman in Black"
+ },
+ "77": {
+  "t": "Just like you, they're after the insignia. So, I'm planning to sell it to whoever offers the highest price.",
+  "c": "Felt"
+ },
+ "78": {
+  "t": "I see. You have quite the personality. I don't dislike it.",
+  "c": "Woman in Black"
+ },
+ "79": {
+  "t": "Sorry for the sudden intrusion. Because of that, we're going to join the negotiation table too.",
+  "c": "Subaru"
+ },
+ "80": {
+  "t": "Is that so? --And that includes the maid over there?",
+  "c": "Woman in Black"
+ },
+ "82": {
+  "t": "Yeah, that's the plan. Unless you have a problem with that...",
+  "c": "Subaru"
+ },
+ "83": {
+  "t": "--You.",
+  "c": "Woman in Black"
+ },
+ "84": {
+  "t": "...What?",
+  "c": "Ram"
+ },
+ "85": {
+  "t": "Good eyes. You're wary of me. And besides--",
+  "c": "Woman in Black"
+ },
+ "87": {
+  "t": "--And besides, you're not hiding your hostility.",
+  "c": "Woman in Black"
+ },
+ "88": {
+  "t": "--! Get down!!",
+  "c": "Ram"
+ },
+ "89": {
+  "t": "Whoa!? What, what, what is it!?",
+  "c": "Subaru"
+ },
+ "90": {
+  "t": "W-what was that all of a sudden!?",
+  "c": "Felt"
+ },
+ "91": {
+  "t": "I told you. Get down and stay back.",
+  "c": "Ram"
+ },
+ "92": {
+  "t": "Ra, Ram...?",
+  "c": "Subaru"
+ },
+ "93": {
+  "t": "That was quite sudden... But you made the right choice.",
+  "c": "Woman in Black"
+ },
+ "94": {
+  "t": "If you had been a second later, I would have been the one to strike first.",
+  "c": "Woman in Black"
+ },
+ "95": {
+  "t": "W-w-what are you...",
+  "c": "Subaru"
+ },
+ "96": {
+  "t": "Well. To put it simply, there's no need for us to negotiate anymore.",
+  "c": "Woman in Black"
+ },
+ "97": {
+  "t": "--The players were gathered, and the negotiations were about to begin. At that moment, the battle between the woman in black and Ram had already started.--"
+ },
+ "98": {
+  "t": "--Loot House, Evening--"
+ },
+ "99": {
+  "t": "Looks like a troublesome opponent...",
+  "c": "Ram"
+ },
+ "100": {
+  "t": "Indeed. You seem quite skilled for a mere maid, but...",
+  "c": "Woman in Black"
+ },
+ "101": {
+  "t": "I don't think you can beat me.",
+  "c": "Woman in Black"
+ },
+ "102": {
+  "t": "Ra, Ram...",
+  "c": "Subaru"
+ },
+ "103": {
+  "t": "...I'll try to create an opening. Run while you can!",
+  "c": "Ram"
+ },
+ "104": {
+  "t": "This is...",
+  "c": "Woman in Black"
+ }
+}

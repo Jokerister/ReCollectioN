@@ -1,0 +1,677 @@
+{
+ "73768": {
+  "t": "――――",
+  "c": "Beatrice"
+ },
+ "24657": {
+  "t": "――――",
+  "c": "Elsa"
+ },
+ "71074": {
+  "t": "――――",
+  "c": "Beatrice"
+ },
+ "15145": {
+  "t": "――――",
+  "c": "Subaru"
+ },
+ "30252": {
+  "t": "――――",
+  "c": "Ferris"
+ },
+ "39176": {
+  "t": "――――",
+  "c": "Subaru"
+ },
+ "52213": {
+  "t": "――――",
+  "c": "Subaru"
+ },
+ "26607": {
+  "t": "――――",
+  "c": "Subaru"
+ },
+ "75184": {
+  "t": "――――",
+  "c": "Ferris"
+ },
+ "58917": {
+  "t": "――――",
+  "c": "Subaru"
+ },
+ "12042": {
+  "t": "――――",
+  "c": "Beatrice"
+ },
+ "22719": {
+  "t": "――――",
+  "c": "Subaru"
+ },
+ "78356": {
+  "t": "――――",
+  "c": "Beatrice"
+ },
+ "32765": {
+  "t": "――――",
+  "c": "Elsa"
+ },
+ "31100": {
+  "t": "――――",
+  "c": "Subaru"
+ },
+ "40074": {
+  "t": "――――",
+  "c": "Subaru"
+ },
+ "1": {
+  "t": "――In the Riverk domain, after repelling Magira's attack, Subaru and the others hear out Mimi, who had suddenly arrived to help."
+ },
+ "2": {
+  "t": "――The forest in the Riverk domain, night."
+ },
+ "3": {
+  "t": "Our stuff's fine too, so we'd better rest here tonight like we planned.",
+  "c": "Subaru"
+ },
+ "4": {
+  "t": "Subaru-kun, there's a wound on your right hand.",
+  "c": "Ferris"
+ },
+ "5": {
+  "t": "Huh?",
+  "c": "Subaru"
+ },
+ "6": {
+  "t": "He only noticed after it was pointed out. There's a scrape on the back of his right hand."
+ },
+ "7": {
+  "t": "Let me see it. I'll heal it for you.",
+  "c": "Ferris"
+ },
+ "8": {
+  "t": "――No, it's fine. A scratch like this heals up fast even if you leave it alone.",
+  "c": "Subaru"
+ },
+ "9": {
+  "t": "Don't hold back. Even a little cut like that could turn into something serious if dirt gets in.",
+  "c": "Ferris"
+ },
+ "10": {
+  "t": "You don't want your right hand matching your left, do you?",
+  "c": "Ferris"
+ },
+ "11": {
+  "t": "――Got it. I'm counting on you.",
+  "c": "Subaru"
+ },
+ "12": {
+  "t": "Thanks. So then――",
+  "c": "Subaru"
+ },
+ "14": {
+  "t": "Mmm! This Appa is super yummy!",
+  "c": "Mimi"
+ },
+ "15": {
+  "t": "So, uh, could you tell me a bit more about yourself?",
+  "c": "Subaru"
+ },
+ "16": {
+  "t": "It seeps right into your five organs and six whatchamacallits!",
+  "c": "Mimi"
+ },
+ "17": {
+  "t": "The phrase is 'five organs and six bowels,' you know.",
+  "c": "Subaru"
+ },
+ "18": {
+  "t": "Yeah, yeah! That one!",
+  "c": "Mimi"
+ },
+ "19": {
+  "t": "Hm? By the way, Big Bro, were you saying something?",
+  "c": "Mimi"
+ },
+ "20": {
+  "t": "You seem to be quite the big shot.",
+  "c": "Elsa"
+ },
+ "21": {
+  "t": "Mimi, that name...",
+  "c": "Ferris"
+ },
+ "22": {
+  "t": "It kinda rings a bell. Weren't you with 'Iron Fang'?",
+  "c": "Ferris"
+ },
+ "23": {
+  "t": "Iron Fang! Mimi used to be there! Mimi's super important, right after the Boss!",
+  "c": "Mimi"
+ },
+ "24": {
+  "t": "Second to the boss...? You mean vice commander?",
+  "c": "Subaru"
+ },
+ "25": {
+  "t": "Fufu, no wonder. That explains your skill from earlier.",
+  "c": "Elsa"
+ },
+ "26": {
+  "t": "Big Bro, more Appa! Got any more? Lots more?",
+  "c": "Mimi",
+  "b": [
+   [
+    "Hesitate",
+    "No, any more than this—"
+   ],
+   [
+    "Share",
+    "If you're okay with my share."
+   ]
+  ]
+ },
+ "27": {
+  "t": "I split it with Patrasche, so there's only half left.",
+  "c": "Subaru"
+ },
+ "28": {
+  "t": "Mimi's a 'shushou'—a champion—so she can tough it out with half!",
+  "c": "Mimi"
+ },
+ "29": {
+  "t": "That's not what 'admirable' means, okay?",
+  "c": "Subaru"
+ },
+ "30": {
+  "t": "Nom nom nom nom... Hm?",
+  "c": "Mimi"
+ },
+ "31": {
+  "t": "Never mind... So, why are you here?",
+  "c": "Subaru"
+ },
+ "32": {
+  "t": "Mimi is a wandering mercenary! Ally of justice! Call her and she'll rush anywhere!",
+  "c": "Mimi"
+ },
+ "33": {
+  "t": "Guess it was just a coincidence. She doesn't seem two-faced, so I think we can trust her.",
+  "c": "Ferris"
+ },
+ "34": {
+  "t": "Yeah.",
+  "c": "Subaru"
+ },
+ "35": {
+  "t": "Mimi, let me fill you in. We're currently headed to Count Riverk's estate.",
+  "c": "Subaru"
+ },
+ "36": {
+  "t": "Running into you here must be fate. First, I want to hire you to escort us there.",
+  "c": "Subaru"
+ },
+ "37": {
+  "t": "Riverk, mansion...?",
+  "c": "Mimi"
+ },
+ "38": {
+  "t": "Ah! Ohh, that place!",
+  "c": "Mimi"
+ },
+ "39": {
+  "t": "There are tons of Mabeasts, and it's got a super dangerous vibe!",
+  "c": "Mimi"
+ },
+ "40": {
+  "t": "Which of us is more dangerous, I wonder?",
+  "c": "Elsa"
+ },
+ "41": {
+  "t": "Definitely you, Big Sis!",
+  "c": "Mimi"
+ },
+ "42": {
+  "t": "I see. How disappointing.",
+  "c": "Elsa"
+ },
+ "43": {
+  "t": "Why are you Big Bros going there?",
+  "c": "Mimi"
+ },
+ "44": {
+  "t": "It's revenge—Subaru-kun's, you know.",
+  "c": "Ferris"
+ },
+ "45": {
+  "t": "Hey――",
+  "c": "Subaru"
+ },
+ "46": {
+  "t": "It's not like it's a secret, right?",
+  "c": "Ferris"
+ },
+ "47": {
+  "t": "I heard an Archbishop of the Witch Cult killed someone precious to him.",
+  "c": "Ferris"
+ },
+ "48": {
+  "t": "Whoa! The Witch Cult! Those guys are super evil!",
+  "c": "Mimi"
+ },
+ "49": {
+  "t": "Mimi's siblings got taken out by the Witch Cult too.",
+  "c": "Mimi"
+ },
+ "50": {
+  "t": "But Mimi's already done with her revenge!",
+  "c": "Mimi"
+ },
+ "51": {
+  "t": "Revenge is, like, super good! It feels crazy refreshing!",
+  "c": "Mimi",
+  "b": [
+   [
+    "Doubt",
+    "It's not... a lie, right?"
+   ],
+   [
+    "Be impressed",
+    "So you're a senior in revenge. You really can't judge people by their looks."
+   ]
+  ]
+ },
+ "52": {
+  "t": "Refreshing, huh... That's nice. Having all your worries gone, I mean.",
+  "c": "Ferris"
+ },
+ "53": {
+  "t": "Yep yep! Nothing good comes from worrying!",
+  "c": "Mimi"
+ },
+ "54": {
+  "t": "――Hey, Mimi. So you were chasing Witch Cult members too, huh.",
+  "c": "Subaru"
+ },
+ "55": {
+  "t": "Do you know anything about a guy named Petelgeuse?",
+  "c": "Subaru"
+ },
+ "56": {
+  "t": "Hmm? Let's see... Ah!",
+  "c": "Mimi"
+ },
+ "57": {
+  "t": "I know the name at least! But he wasn't Mimi's enemy.",
+  "c": "Mimi"
+ },
+ "58": {
+  "t": "I see...",
+  "c": "Subaru"
+ },
+ "59": {
+  "t": "Big Bro, Mimi will help you get your revenge too!",
+  "c": "Mimi"
+ },
+ "60": {
+  "t": "We'll rip him to shreds! Evil never wins in this world!",
+  "c": "Mimi"
+ },
+ "61": {
+  "t": "Subaru clasped the small hand Mimi held out."
+ },
+ "62": {
+  "t": "Yeah... That's right. I'm counting on you, Mimi.",
+  "c": "Subaru"
+ },
+ "63": {
+  "t": "Beatrice watches the two of them from a short distance away, her eyes hollow."
+ },
+ "64": {
+  "t": "Night deepened, and the group went to sleep to prepare for tomorrow."
+ },
+ "65": {
+  "t": "Having successfully gained a powerful ally in Mimi, Subaru and his group arrive at Count Libeck's mansion in search of the 'Spirit Killer.'"
+ },
+ "66": {
+  "t": "—Libeck Residence, Night"
+ },
+ "67": {
+  "t": "We're finally here...",
+  "c": "Subaru"
+ },
+ "68": {
+  "t": "Subaru and the others had set out in the morning, intending to arrive by noon, but even on the way here they encountered repeated attacks by Mabeasts."
+ },
+ "69": {
+  "t": "So we ended up arriving at night after all, huh.",
+  "c": "Ferris"
+ },
+ "70": {
+  "t": "Now that we've come this far, day or night doesn't matter. Let's go.",
+  "c": "Subaru"
+ },
+ "71": {
+  "t": "Ooh!",
+  "c": "Mimi"
+ },
+ "72": {
+  "t": "—Shaa!",
+  "c": "Majira and others"
+ },
+ "73": {
+  "t": "What a greeting right off the bat!",
+  "c": "Subaru"
+ },
+ "74": {
+  "t": "Elsa, who had been behind Subaru, darted out like an arrow and sliced open the belly of a monkey-type Mabeast."
+ },
+ "75": {
+  "t": "—Gugyaaah!",
+  "c": "Majira and others"
+ },
+ "76": {
+  "t": "Really, I've grown quite tired of opening these children's bellies.",
+  "c": "Elsa"
+ },
+ "77": {
+  "t": "Gaaaaaah!",
+  "c": "Boss Majira"
+ },
+ "78": {
+  "t": "Then how about that one over there?",
+  "c": "Subaru"
+ },
+ "79": {
+  "t": "That one doesn't entice me anymore either.",
+  "c": "Elsa"
+ },
+ "80": {
+  "t": "Big sis! It's a showdown between you and Mimi! A contest to see who takes one down first!",
+  "c": "Mimi"
+ },
+ "81": {
+  "t": "Oh my, that's piqued my interest a bit.",
+  "c": "Elsa"
+ },
+ "82": {
+  "t": "Gaaaaaah!",
+  "c": "Boss Majira"
+ },
+ "83": {
+  "t": "Elsa and Mimi charge at Boss Majira and launch a fierce assault."
+ },
+ "84": {
+  "t": "Dodoon!",
+  "c": "Mimi"
+ },
+ "85": {
+  "t": "Gugaaaaah!",
+  "c": "Boss Majira"
+ },
+ "86": {
+  "t": "Faced with Elsa's vicious blade and Mimi's magic, the giant Mabeast could not last even a few seconds."
+ },
+ "87": {
+  "t": "Win! Mimi wins! Mimi's the winner now!",
+  "c": "Mimi"
+ },
+ "88": {
+  "t": "Oh? But I'm sure I was faster, no?",
+  "c": "Elsa"
+ },
+ "89": {
+  "t": "Objection! Mister, who won that one?",
+  "c": "Mimi"
+ },
+ "90": {
+  "t": "—Quit fooling around.",
+  "c": "Subaru"
+ },
+ "91": {
+  "t": "Honestly, the two were moving so fast that Subaru's eyes couldn't follow them."
+ },
+ "92": {
+  "t": "Faced with the two displaying strength on another level, Subaru felt daunted."
+ },
+ "93": {
+  "t": "Keta."
+ },
+ "94": {
+  "t": "Keta keta keta, keta keta keta. Keta keta keta, keta keta keta."
+ },
+ "95": {
+  "t": "That laughter echoes again."
+ },
+ "96": {
+  "t": "You're still 'Sloth,' DESU!",
+  "c": "Petelgeuse"
+ },
+ "97": {
+  "t": "If only he'd had strength like Elsa's or Mimi's, would he not have lost that day?"
+ },
+ "98": {
+  "t": "Even if he'd been distracted by a 'Fingertip's' possession and let him escape, maybe he wouldn't have needed such a roundabout path."
+ },
+ "99": {
+  "t": "I have to hurry. If I waste time in a place like this, that man will disappear again."
+ },
+ "100": {
+  "t": "Keta keta keta keta keta keta keta keta keta keta Keta keta keta keta keta keta keta keta keta keta Keta keta keta keta keta keta keta keta keta keta"
+ },
+ "101": {
+  "t": "With a quiet yell, Subaru silenced the derisive laughter echoing in his mind."
+ },
+ "102": {
+  "t": "Lamenting his own powerlessness now wouldn't get him anywhere."
+ },
+ "103": {
+  "t": "That's right... I don't have power like them. That's why I'm here.",
+  "c": "Subaru"
+ },
+ "104": {
+  "t": "The thing Subaru sought lay somewhere he could never reach unless he acknowledged that."
+ },
+ "105": {
+  "t": "Taming his impatience, blending hatred and hope together, and turning them into strength solely to keep moving forward."
+ },
+ "106": {
+  "t": "With this many vicious Mabeasts swarming around, it wouldn't be strange for something to match them to be here...",
+  "c": "Subaru"
+ },
+ "107": {
+  "t": "The 'Spirit Killer' is here.",
+  "c": "Subaru"
+ },
+ "108": {
+  "t": "I'll get the means to kill Petelgeuse here...!",
+  "c": "Subaru"
+ },
+ "109": {
+  "t": "Subaru-kun, you're mumbling away, and it's honestly creeping me out.",
+  "c": "Ferris"
+ },
+ "110": {
+  "t": "Mister, your face is all whiiite. Are you okay?",
+  "c": "Mimi"
+ },
+ "111": {
+  "t": "If you're feeling unwell, you should rest. It'd be a problem if you pushed yourself and died.",
+  "c": "Ferris"
+ },
+ "112": {
+  "t": "I'm fine. Just thinking about getting a weapon that can kill that guy makes me tremble with anticipation.",
+  "c": "Subaru"
+ },
+ "113": {
+  "t": "Let's keep going. There's no reason to dawdle in a place like this.",
+  "c": "Subaru"
+ },
+ "114": {
+  "t": "With Elsa and Mimi around, the Mabeasts nesting in the mansion were no match."
+ },
+ "116": {
+  "t": "Subaru and the others carefully explored the Libeck mansion and discovered a hidden staircase behind the bookshelf in the study."
+ },
+ "117": {
+  "t": "Guided by the light of Lagmite ore, the group descended step by step down the staircase leading into the dark depths."
+ },
+ "118": {
+  "t": "—Libeck Residence Treasure Vault, Night"
+ },
+ "119": {
+  "t": "This place is...",
+  "c": "Ferris"
+ },
+ "120": {
+  "t": "It looks like we've arrived at our destination.",
+  "c": "Elsa"
+ },
+ "121": {
+  "t": "Whoa, treasure, treasure!",
+  "c": "Mimi"
+ },
+ "122": {
+  "t": "So the 'Spirit Killer' is here... Is there a sword that can kill that guy?",
+  "c": "Subaru"
+ },
+ "123": {
+  "t": "With excitement, Subaru stepped among the treasures and began searching for a sword that looked the part."
+ },
+ "124": {
+  "t": "Where is it? Where's the 'Spirit Killer'...?!",
+  "c": "Subaru"
+ },
+ "125": {
+  "t": "Wait, Subaru-kun, isn't that a bit careless? There might be traps set up.",
+  "c": "Ferris"
+ },
+ "126": {
+  "t": "That worry doesn't seem necessary.",
+  "c": "Elsa"
+ },
+ "127": {
+  "t": "Huh?",
+  "c": "Ferris"
+ },
+ "128": {
+  "t": "At least the armor here is just a hollow fake. It's worth no more than a decoration.",
+  "c": "Elsa"
+ },
+ "129": {
+  "t": "Elsa brought her blade down on the full-body armor displayed in a corner of the treasure vault."
+ },
+ "130": {
+  "t": "The gold plating on the armor's surface peeled away, and the glass beads set into it shattered."
+ },
+ "131": {
+  "t": "That woman is right, I suppose. Everything here is nothing but junk.",
+  "c": "Beatrice"
+ },
+ "132": {
+  "t": "The only thing that even gives off a mana trace is that box lying over there, I suppose.",
+  "c": "Beatrice"
+ },
+ "133": {
+  "t": "If you look closely, even the paintings on display here look like fake souvenirs, huh.",
+  "c": "Ferris"
+ },
+ "134": {
+  "t": "That can't be—",
+  "c": "Subaru"
+ },
+ "135": {
+  "t": "No, but then there might be a 'Spirit Killer' inside this box!",
+  "c": "Subaru"
+ },
+ "136": {
+  "t": "Subaru threw open the treasure chest Beatrice had indicated was giving off a mana trace."
+ },
+ "137": {
+  "t": "Inside were about a dozen magic stones."
+ },
+ "138": {
+  "t": "Oh my, these are quite valuable. They'd fetch a decent price if sold.",
+  "c": "Elsa"
+ },
+ "139": {
+  "t": "A fire magic stone, an earth magic stone... This is a Magic Engraving Crystal. That one over there is a 'Night Ward' that can be used as a flare.",
+  "c": "Ferris"
+ },
+ "140": {
+  "t": "Hm? There's something under the magic stones.",
+  "c": "Ferris"
+ },
+ "141": {
+  "t": "Ferris's fingertips picked up a small, flute-like object made of metal."
+ },
+ "142": {
+  "t": "It seems to be some kind of Meteor, doesn't it?",
+  "c": "Elsa"
+ },
+ "143": {
+  "t": "The 'Calling Flute'... It's the culprit that turned this whole area into a Mabeast nest, I suppose.",
+  "c": "Beatrice"
+ },
+ "144": {
+  "t": "When Beatrice held her hand over the 'Calling Flute,' the Meteor split cleanly in two."
+ },
+ "145": {
+  "t": "Count Revbarc was a fool, you know.",
+  "c": "Ferris"
+ },
+ "146": {
+  "t": "He tried to protect what he should have, even if it meant killing the vassals and subjects who'd supported him all along,",
+  "c": "Ferris"
+ },
+ "147": {
+  "t": "and it turned out to be nothing but a pile of junk.",
+  "c": "Ferris"
+ },
+ "148": {
+  "t": "That's the fate of a man who lost sight of what he ought to protect and ran wild with it.",
+  "c": "Beatrice"
+ },
+ "149": {
+  "t": "Bound by disappointment, Subaru dropped to both knees on the spot."
+ },
+ "150": {
+  "t": "That's so cool! Seigi's on my side, and he never lies!",
+  "c": "Mimi"
+ },
+ "151": {
+  "t": "Judging by what you demonstrated earlier, he is indeed credible.",
+  "c": "Beatrice"
+ },
+ "152": {
+  "t": "Well... I suppose that's true.",
+  "c": "Subaru"
+ },
+ "154": {
+  "t": "You may have some of my share of the food.",
+  "c": "Elsa"
+ },
+ "155": {
+  "t": "Whoa! Big Sis Elsa is so generous!",
+  "c": "Mimi"
+ },
+ "156": {
+  "t": "What can you do... There doesn't seem to be anywhere to find more food from here on out, so eat it all while it's fresh.",
+  "c": "Subaru"
+ },
+ "49049": {
+  "t": "Mimi...",
+  "c": "Subaru"
+ },
+ "55229": {
+  "t": "Shh—",
+  "c": "Elsa"
+ },
+ "14636": {
+  "t": "—Mm!",
+  "c": "Subaru"
+ },
+ "81168": {
+  "t": "—Be quiet.",
+  "c": "Subaru"
+ }
+}

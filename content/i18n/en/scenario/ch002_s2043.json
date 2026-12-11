@@ -1,0 +1,456 @@
+{
+ "32544": {
+  "t": "――――",
+  "c": "Subaru"
+ },
+ "23479": {
+  "t": "――！",
+  "c": "Emilia"
+ },
+ "79659": {
+  "t": "――――",
+  "c": "Subaru"
+ },
+ "79973": {
+  "t": "――――。",
+  "c": "Subaru"
+ },
+ "1": {
+  "t": "Consumed by terror, Subaru developed a high fever and collapsed, leaving him to be nursed back to health by Ram and the others."
+ },
+ "2": {
+  "t": "Emilia's Room - Daytime"
+ },
+ "3": {
+  "t": "Ngh, ah... huh?",
+  "c": "Subaru"
+ },
+ "4": {
+  "t": "Oh, Subaru! You're awake?",
+  "c": "Emilia"
+ },
+ "5": {
+  "t": "Emilia? Where am I...",
+  "c": "Subaru"
+ },
+ "6": {
+  "t": "Wait, that's right... I was being sheltered by Emilia, and then...",
+  "c": "Subaru"
+ },
+ "7": {
+  "t": "My body felt so heavy, and I had the chills...",
+  "c": "Subaru"
+ },
+ "8": {
+  "t": "That's right. You had a fever and were bedridden, Subaru.",
+  "c": "Emilia"
+ },
+ "9": {
+  "t": "Is that so... I feel like I remember that a little bit.",
+  "c": "Subaru"
+ },
+ "10": {
+  "t": "What's wrong? You're staring at your own hand.",
+  "c": "Emilia"
+ },
+ "11": {
+  "t": "No, it's just...",
+  "c": "Subaru"
+ },
+ "12": {
+  "t": "(When I was delirious in my dream, I felt like someone was holding my hand...)",
+  "c": "Subaru",
+  "b": [
+   [
+    "Straightforwardly",
+    "Emilia-tan, by any chance, were you holding my hand?"
+   ],
+   [
+    "Indirectly",
+    "Well, my hand feels kind of strange... like there's still some warmth left in it?"
+   ]
+  ]
+ },
+ "13": {
+  "t": "Subaru's hand? No, I wasn't holding it...",
+  "c": "Emilia"
+ },
+ "14": {
+  "t": "Why did you think that?",
+  "c": "Emilia"
+ },
+ "15": {
+  "t": "No, it might just be my imagination, but I had a feeling...",
+  "c": "Subaru"
+ },
+ "16": {
+  "t": "Ah! Um, well, I don't think that happened, you know?",
+  "c": "Emilia"
+ },
+ "17": {
+  "t": "—? Emilia-tan, are you hiding something?",
+  "c": "Subaru"
+ },
+ "18": {
+  "t": "Um, it's not that I'm hiding anything, but it's just hard to talk to you about it, Subaru...",
+  "c": "Emilia"
+ },
+ "19": {
+  "t": "Hard to talk to me? That means... ah.",
+  "c": "Subaru"
+ },
+ "20": {
+  "t": "(If I was delirious with a fever, that means someone was nursing me... If that person wasn't Emilia...)",
+  "c": "Subaru"
+ },
+ "21": {
+  "t": "Emilia... Could it be that Ram and the others were here?",
+  "c": "Subaru"
+ },
+ "22": {
+  "t": "They were, weren't they?",
+  "c": "Subaru"
+ },
+ "23": {
+  "t": "N-no, not at all. I was the one nursing you with all my might...",
+  "c": "Emilia"
+ },
+ "24": {
+  "t": "Sensing Subaru's fear, Emilia desperately tried to cover it up."
+ },
+ "25": {
+  "t": "However, it was a clumsy lie. She was so honest to the core that it made it hard to believe she was even a royal candidate."
+ },
+ "26": {
+  "t": "However—"
+ },
+ "27": {
+  "t": "Ugh, guh...",
+  "c": "Subaru"
+ },
+ "28": {
+  "t": "—The moment he realized Ram and Rem had been there, Subaru's heart ached violently. Cold sweat broke out all over his body, and his face turned pale."
+ },
+ "29": {
+  "t": "S-Subaru... I'm sorry. I just, on my own...",
+  "c": "Emilia"
+ },
+ "30": {
+  "t": "N-no... it's not your fault, Emilia. I'm the one who got sick on my own. Even without that, you've done so much for me.",
+  "c": "Subaru"
+ },
+ "31": {
+  "t": "(Besides, fortunately, I'm still alive... I wasn't killed right away...)",
+  "c": "Subaru"
+ },
+ "32": {
+  "t": "(But, even if those two were nursing me because Emilia asked them to...)",
+  "c": "Subaru"
+ },
+ "33": {
+  "t": "This sensation in my hand... Was it just a convenient dream brought on by my fever...?",
+  "c": "Subaru"
+ },
+ "34": {
+  "t": "Subaru, are you okay?",
+  "c": "Emilia"
+ },
+ "35": {
+  "t": "Yeah... somehow, I'm getting by, I guess?",
+  "c": "Subaru"
+ },
+ "36": {
+  "t": "I see... Oh, right, Subaru. Do you have an appetite? I'll have them prepare something easy to digest.",
+  "c": "Emilia"
+ },
+ "37": {
+  "t": "Huh? Ah, now that you mention it, I guess I am a little hungry?",
+  "c": "Subaru"
+ },
+ "38": {
+  "t": "Okay, then wait here.",
+  "c": "Emilia"
+ },
+ "39": {
+  "t": "Sorry to keep you waiting, Subaru.",
+  "c": "Emilia"
+ },
+ "40": {
+  "t": "Ah, thanks. ...Wait, huh?",
+  "c": "Subaru"
+ },
+ "41": {
+  "t": "What's wrong?",
+  "c": "Emilia"
+ },
+ "42": {
+  "t": "No, I can't seem to use the spoon...",
+  "c": "Subaru"
+ },
+ "43": {
+  "t": "Damn it, come on, there!",
+  "c": "Subaru"
+ },
+ "44": {
+  "t": "That's strange. There's no strength in my hand...",
+  "c": "Subaru"
+ },
+ "45": {
+  "t": "You're still recovering, so don't push yourself.",
+  "c": "Emilia"
+ },
+ "46": {
+  "t": "Ugh, how embarrassing.",
+  "c": "Subaru"
+ },
+ "47": {
+  "t": "Here, let me have it. Okay, say 'ah'.",
+  "c": "Emilia"
+ },
+ "48": {
+  "t": "Huh?",
+  "c": "Subaru"
+ },
+ "49": {
+  "t": "What's wrong? You're making a funny face.",
+  "c": "Emilia"
+ },
+ "50": {
+  "t": "My face is naturally like this... Wait, no, no, no, hold on! Emilia-tan, what are you doing?",
+  "c": "Subaru"
+ },
+ "51": {
+  "t": "What do you mean what am I doing? I'm trying to feed you, aren't I?",
+  "c": "Emilia"
+ },
+ "52": {
+  "t": "I can see that!",
+  "c": "Subaru"
+ },
+ "53": {
+  "t": "The problem is the method!",
+  "c": "Subaru"
+ },
+ "54": {
+  "t": "Okay, say 'ah'.",
+  "c": "Emilia"
+ },
+ "55": {
+  "t": "You're not hesitant at all! Usually, in these situations, a bit of bashfulness is important...",
+  "c": "Subaru"
+ },
+ "56": {
+  "t": "I don't really know what you're trying to say, but you're a patient, so don't worry about unnecessary things.",
+  "c": "Emilia"
+ },
+ "57": {
+  "t": "Come on, open your mouth properly? Okay, say 'ah'!",
+  "c": "Emilia"
+ },
+ "58": {
+  "t": "O-okay...",
+  "c": "Subaru",
+  "b": [
+   [
+    "Boldly",
+    "Ah!"
+   ],
+   [
+    "Hesitantly",
+    "A-ah..."
+   ]
+  ]
+ },
+ "59": {
+  "t": "Here you go.",
+  "c": "Emilia"
+ },
+ "60": {
+  "t": "Ah.",
+  "c": "Emilia"
+ },
+ "61": {
+  "t": "Geez, open your mouth properly!",
+  "c": "Emilia"
+ },
+ "62": {
+  "t": "Ah.",
+  "c": "Emilia"
+ },
+ "63": {
+  "t": "Ngh... *chew chew*...",
+  "c": "Subaru"
+ },
+ "64": {
+  "t": "Is it good?",
+  "c": "Emilia"
+ },
+ "65": {
+  "t": "...I-it's good.",
+  "c": "Subaru"
+ },
+ "66": {
+  "t": "I see, I'm glad. There's still plenty left, so eat up, okay?",
+  "c": "Emilia"
+ },
+ "67": {
+  "t": "Oh, but you're still recovering, so maybe eating too much at once would be hard on your stomach?",
+  "c": "Emilia"
+ },
+ "68": {
+  "t": "Oh, sorry. Okay, say 'ah'.",
+  "c": "Emilia"
+ },
+ "69": {
+  "t": "Emilia-tan, can I ask you something?",
+  "c": "Subaru"
+ },
+ "70": {
+  "t": "Eh? What is it?",
+  "c": "Emilia"
+ },
+ "71": {
+  "t": "Why go this far for me?",
+  "c": "Subaru"
+ },
+ "72": {
+  "t": "I mean, even if you don't think about it too hard, aren't I basically a suspicious person?",
+  "c": "Subaru"
+ },
+ "73": {
+  "t": "For a guy like that, why is Emilia-tan doing all this?",
+  "c": "Subaru"
+ },
+ "74": {
+  "t": "Umm, if you ask me why, I'm not really sure...",
+  "c": "Emilia"
+ },
+ "75": {
+  "t": "Subaru is my benefactor, and Subaru is in a reeeal bind right now...",
+  "c": "Emilia"
+ },
+ "76": {
+  "t": "No, that's not it. What is it, I can't put it into words well.",
+  "c": "Emilia"
+ },
+ "77": {
+  "t": "If Subaru is suffering, and there's something I can do to help, then I want to do it.",
+  "c": "Emilia"
+ },
+ "78": {
+  "t": "Is that... a strange thing to do?",
+  "c": "Emilia"
+ },
+ "79": {
+  "t": "Subaru?",
+  "c": "Emilia"
+ },
+ "80": {
+  "t": "...Ah, yeah, no. Sorry, it's nothing. No, it's not nothing. Not at all.",
+  "c": "Subaru"
+ },
+ "81": {
+  "t": "Jeez, which is it?",
+  "c": "Emilia"
+ },
+ "82": {
+  "t": "Ahaha, sorry sorry...",
+  "c": "Subaru"
+ },
+ "83": {
+  "t": "(...Yeah, that's right.)",
+  "c": "Subaru"
+ },
+ "84": {
+  "t": "(This girl is just that kind of person. No matter how many times I redo this...)",
+  "c": "Subaru"
+ },
+ "85": {
+  "t": "Emilia-tan... Thank you.",
+  "c": "Subaru"
+ },
+ "86": {
+  "t": "You're welcome... Huh? What was that thank you for just now?",
+  "c": "Emilia"
+ },
+ "87": {
+  "t": "Just thanking you for feeding me, for starters?",
+  "c": "Subaru"
+ },
+ "88": {
+  "t": "Fufu, it's not a big deal. But hearing someone say 'thank you' makes me reeeal happy.",
+  "c": "Emilia"
+ },
+ "89": {
+  "t": "I just said what was on my mind.",
+  "c": "Subaru"
+ },
+ "90": {
+  "t": "Whoa, I'm getting a little sleepy...",
+  "c": "Subaru"
+ },
+ "91": {
+  "t": "Then let's rest properly. You still need to take it easy.",
+  "c": "Emilia"
+ },
+ "92": {
+  "t": "Yeah, you're right. Man, I kind of wanted to talk a bit longer though.",
+  "c": "Subaru"
+ },
+ "93": {
+  "t": "We can talk anytime. As long as Subaru gets better, right?",
+  "c": "Emilia"
+ },
+ "94": {
+  "t": "That's true.",
+  "c": "Subaru"
+ },
+ "95": {
+  "t": "Yeah. So for now, get some rest. Next time you wake up, be back to your energetic self, okay?",
+  "c": "Emilia"
+ },
+ "96": {
+  "t": "Got... it.",
+  "c": "Subaru"
+ },
+ "97": {
+  "t": "Sleep well, Subaru.",
+  "c": "Emilia"
+ },
+ "98": {
+  "t": "(That's right... Just a little more. If I can just spend that much time without incident...)",
+  "c": "Subaru"
+ },
+ "99": {
+  "t": "(Just that would be enough. Please, God, whoever you are...)",
+  "c": "Subaru"
+ },
+ "100": {
+  "t": "(Just let me and Emilia, like this――)",
+  "c": "Subaru"
+ },
+ "101": {
+  "t": "Let us spend our days in peace...",
+  "c": "Subaru"
+ },
+ "102": {
+  "t": "Is it feeling numb or something? Oh no! Let me see!",
+  "c": "Emilia"
+ },
+ "103": {
+  "t": "No no no! It's not like that!",
+  "c": "Subaru"
+ },
+ "104": {
+  "t": "It felt like someone was holding my hand, so I thought maybe it was Emilia-tan.",
+  "c": "Subaru"
+ },
+ "105": {
+  "t": "Oh, is that all. You gave me such a huge scare.",
+  "c": "Emilia"
+ },
+ "106": {
+  "t": "Though, that wasn't me, it was... Ah! Um, I didn't mean it like that...",
+  "c": "Emilia"
+ }
+}

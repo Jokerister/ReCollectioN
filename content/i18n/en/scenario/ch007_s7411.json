@@ -1,0 +1,432 @@
+{
+ "1": {
+  "t": "――Following Anastasia, Subaru and the others head to the practice grounds. Waiting for them there is..."
+ },
+ "2": {
+  "t": "――Wasteland on the outskirts of the Royal Capital - Daytime"
+ },
+ "3": {
+  "t": "Hey, come on in, step right up! Get your freshly baked daiskiyaki right here!",
+  "c": "beastman"
+ },
+ "4": {
+  "t": "We've got freshly squeezed raw Appa juice! Going cheap today!",
+  "c": "another beastman"
+ },
+ "5": {
+  "t": "Is this... the practice ground?",
+  "c": "Emilia",
+  "b": [
+   [
+    "Surprise",
+    "This looks like a festival venue no matter how you look at it!"
+   ],
+   [
+    "Joy",
+    "Oh, looks like things are getting lively!"
+   ]
+  ]
+ },
+ "6": {
+  "t": "Ah, r-right... Somehow, it looks suuuuper fun.",
+  "c": "Emilia"
+ },
+ "7": {
+  "t": "Still, it's nothing like the atmosphere of a mock battle I was imagining, so I'm a little surprised.",
+  "c": "Emilia"
+ },
+ "8": {
+  "t": "A match between the \"Finest Knight\" and a \"Great Spirit\" isn't something you get to see every day, ya know? Don't you think it'd be a waste not to turn it into a festival?",
+  "c": "Anastasia"
+ },
+ "9": {
+  "t": "Business-savvy much, or what...",
+  "c": "Subaru"
+ },
+ "10": {
+  "t": "If you spot a golden opportunity to make a buck, you seize it. That's the Kararagi way.",
+  "c": "Anastasia"
+ },
+ "11": {
+  "t": "Though, since it was all so sudden, we were short-handed for setting up the stalls. That's why the \"Iron Fang\" is pitching in too.",
+  "c": "Anastasia"
+ },
+ "13": {
+  "t": "Wait, the \"Iron Fang\"? What's that?",
+  "c": "Subaru"
+ },
+ "14": {
+  "t": "A mercenary group employed by our trading company.",
+  "c": "Anastasia"
+ },
+ "15": {
+  "t": "So that's why a bunch of buff beastmen who don't look like merchants at all are running the food stalls.",
+  "c": "Subaru"
+ },
+ "16": {
+  "t": "I thought muscle-bound shopkeepers were just the default for this world, considering that fruit vendor was the same...",
+  "c": "Subaru"
+ },
+ "18": {
+  "t": "Milady, it's about to start! Since we went out of our way to prepare prime seats, you'll miss out big time if you don't watch from up close!",
+  "c": "Large Dog Demi-human"
+ },
+ "19": {
+  "t": "Whoa, talk about loud!",
+  "c": "Subaru"
+ },
+ "20": {
+  "t": "W-whoa, seriously. And he's huuuge.",
+  "c": "Emilia"
+ },
+ "21": {
+  "t": "Honestly, Ricardo. Shouting out of nowhere like that is just gonna startle our guests.",
+  "c": "Anastasia"
+ },
+ "22": {
+  "t": "Hm? Oh, my bad, my bad! Hey there, buddy and missy!",
+  "c": "Ricardo"
+ },
+ "23": {
+  "t": "I'm on the payroll as a mercenary working for the boss lady, so since you're her guests, we'll probably be seeing a lot of each other!",
+  "c": "Ricardo"
+ },
+ "24": {
+  "t": "Well, lookin' forward to workin' with ya! Gahahahahahaha!",
+  "c": "Ricardo"
+ },
+ "25": {
+  "t": "Let go of my hand! Grabbing my head and shaking it around like that is no way to say hello when we just met, you know!",
+  "c": "Subaru"
+ },
+ "26": {
+  "t": "Nice to meet you, Ricardo... sir?",
+  "c": "Emilia"
+ },
+ "27": {
+  "t": "You bet, nice meetin' ya, folks! Make the most of it and enjoy yourselves today!",
+  "c": "Ricardo"
+ },
+ "28": {
+  "t": "Well then, Milady! Mimi and I've got prep to take care of, so I'll head on ahead!",
+  "c": "Ricardo"
+ },
+ "29": {
+  "t": "That guy was unusually lively... But those \"prime seats\" he mentioned are for Puck and Julius's mock battle, right?",
+  "c": "Subaru"
+ },
+ "30": {
+  "t": "Spot on. It's the main event of the day, after all.",
+  "c": "Anastasia"
+ },
+ "31": {
+  "t": "Just watching the match wouldn't earn a single coin, y'know. Wouldn't that be a waste?",
+  "c": "Anastasia"
+ },
+ "32": {
+  "t": "Urgh, I hate to say this, but... is that actually gonna work as a show?",
+  "c": "Subaru"
+ },
+ "33": {
+  "t": "Oh? And what's that supposed to mean?",
+  "c": "Anastasia"
+ },
+ "34": {
+  "t": "Well, my buddy Puck might look all cute and fluffy, but he packs a serious punch. Can that knight Julius even keep up?",
+  "c": "Subaru"
+ },
+ "35": {
+  "t": "Hmm, who knows? But if you're that curious, Natsuki-kun, why don't you and the others watch from the prime seats?",
+  "c": "Anastasia"
+ },
+ "37": {
+  "t": "Really? Thank you, Anastasia!",
+  "c": "Emilia"
+ },
+ "38": {
+  "t": "Don't sweat it. I'll make sure to charge you properly for the seat reservation, though.",
+  "c": "Anastasia"
+ },
+ "39": {
+  "t": "――Wait, you're charging us money?!",
+  "c": "Subaru"
+ },
+ "40": {
+  "t": "My, what a put-together young lady. Your master's quite something, aren't they?",
+  "c": "Puck"
+ },
+ "41": {
+  "t": "I never thought I'd end up fighting in front of such a huge crowd either.",
+  "c": "Puck"
+ },
+ "42": {
+  "t": "Indeed. Beneath her flower-like fragility lies a core as sturdy as a grand tree――",
+  "c": "Julius"
+ },
+ "43": {
+  "t": "That is the person I look up to as my master, Lady Anastasia Hoshin.",
+  "c": "Julius"
+ },
+ "44": {
+  "t": "Though, when I heard she intended to make an event of this scale out of it, even I was surprised.",
+  "c": "Julius"
+ },
+ "45": {
+  "t": "She is simply someone whose vision effortlessly transcends the limits of my own imagination.",
+  "c": "Julius"
+ },
+ "46": {
+  "t": "Well, look at you, tossing out such smooth, elegant compliments.",
+  "c": "Puck"
+ },
+ "47": {
+  "t": "I've been wondering... Is this act of yours meant to charm me, by any chance?",
+  "c": "Puck"
+ },
+ "48": {
+  "t": "Putting on a face like you're the soul of courtesy―― isn't it a bit indecent, not to mention rather rude to a spirit who already has a contractor?",
+  "c": "Puck"
+ },
+ "49": {
+  "t": "Pardon my rudeness. Even the \"Divine Protection of Spirits-Allurement\" I possess fails to grant me immunity from such reproaches at a time like this.",
+  "c": "Julius"
+ },
+ "50": {
+  "t": "I sincerely apologize. I was well aware that acting discourteously toward a Great Spirit was inappropriate,",
+  "c": "Julius"
+ },
+ "51": {
+  "t": "and yet, I trust that a Great Spirit of your caliber will find this a minor enough grievance. I beg your forgiveness.",
+  "c": "Julius"
+ },
+ "52": {
+  "t": "You sure know how to flatter. You really are a spirit charmer, aren't you?",
+  "c": "Puck"
+ },
+ "53": {
+  "t": "――I shall take that as a compliment.",
+  "c": "Julius"
+ },
+ "54": {
+  "t": "Though I fully intend to borrow your strength for this upcoming battle――",
+  "c": "Julius"
+ },
+ "55": {
+  "t": "――Having been ordered by my master to \"unleash my full power,\" there is only one thing I must do.",
+  "c": "Julius"
+ },
+ "56": {
+  "t": "I, Julius Juukulius, shall put on a performance worthy of Anastasia-sama's foremost knight.",
+  "c": "Julius"
+ },
+ "57": {
+  "t": "--The battle between Julius and Puck is about to begin. Julius, facing this with a desperate resolve..."
+ },
+ "58": {
+  "t": "--Wilderness on the outskirts of the capital - Day"
+ },
+ "59": {
+  "t": "Puck's barrage of ice shards endlessly assaults Julius."
+ },
+ "60": {
+  "t": "An attack that would be impossible for an ordinary person even to track, the finest knight continued to dodge with minimal movement."
+ },
+ "61": {
+  "t": "I see, are you predicting my movements through the lesser spirit you contracted with?",
+  "c": "Puck"
+ },
+ "62": {
+  "t": "The lesser spirits are doing their best too, but you couldn't do this unless you truly trusted spirits yourself, right?",
+  "c": "Puck"
+ },
+ "63": {
+  "t": "Not bad. I'd say that's a great cooperation.",
+  "c": "Puck"
+ },
+ "64": {
+  "t": "I am honored by your praise. But—!",
+  "c": "Julius"
+ },
+ "65": {
+  "t": "A sharp lunge. A flash of a sword wrapped in rainbow radiance reaches Puck—!"
+ },
+ "67": {
+  "t": "Whoa-ho, what a heavy blow! Julius, who had been purely on the defensive, has turned to the offensive for the first time!",
+  "c": "Ricardo"
+ },
+ "68": {
+  "t": "Julius would probably want to keep up this counter-offensive from here, but his opponent is a Great Spirit! It won't go that easily, huh!",
+  "c": "Ricardo"
+ },
+ "69": {
+  "t": "What do you think about that! Mimi the commentator! Tell 'em!",
+  "c": "Ricardo"
+ },
+ "70": {
+  "t": "I'm Mimi the commentator! Whoa, Julius's attack got blocked! Ice is flying WHOOSH—!!",
+  "c": "Mimi"
+ },
+ "71": {
+  "t": "...Aren't you both just doing play-by-plays! Is this a miscast or what!?",
+  "c": "Subaru"
+ },
+ "72": {
+  "t": "That's also part of big sis's cute side, you know...",
+  "c": "Hetaro"
+ },
+ "73": {
+  "t": "Besides, commenting on a battle between those two requires recognizing the mana flying about, so it's not that easy, easy.",
+  "c": "Tivey"
+ },
+ "74": {
+  "t": "Hetaro and Tivey, right? Aren't you two better suited for commentary than your big sis?",
+  "c": "Subaru"
+ },
+ "75": {
+  "t": "Tivey aside, that job is way too much for Hetaro!",
+  "c": "Ricardo"
+ },
+ "76": {
+  "t": "Don't the commentators go heckling the audience!",
+  "c": "Subaru"
+ },
+ "77": {
+  "t": "Still, recognizing mana... If someone like me looked, I wouldn't have a clue what's happening anyway...",
+  "c": "Subaru"
+ },
+ "78": {
+  "t": "Though I can tell that this Julius guy is pretty capable.",
+  "c": "Subaru"
+ },
+ "79": {
+  "t": "Julius has contracted with multiple lesser spirits, allowing him to use various magic.",
+  "c": "Tivey"
+ },
+ "80": {
+  "t": "Through his connection with the lesser spirits, I think he's also reading the Great Spirit's movements.",
+  "c": "Tivey"
+ },
+ "82": {
+  "t": "Heh, so he's like a magic swordsman. Doesn't that sort of thing make you a jack of all trades, master of none?",
+  "c": "Subaru"
+ },
+ "83": {
+  "t": "Not at all.",
+  "c": "Anastasia"
+ },
+ "84": {
+  "t": "Emilia-san said so too, right? Julius is the 'Finest Knight.'",
+  "c": "Anastasia"
+ },
+ "85": {
+  "t": "Not getting carried away by your own moves, and nailing it when it counts. That's how it's done.",
+  "c": "Anastasia"
+ },
+ "86": {
+  "t": "Julius's full-power strike is blocked by an ice wall."
+ },
+ "87": {
+  "t": "Even after having his all-out attack blocked, the knight's graceful demeanor did not waver."
+ },
+ "88": {
+  "t": "—That is quite a thick wall.",
+  "c": "Julius"
+ },
+ "89": {
+  "t": "My, I'd say that was a pretty good hit, wouldn't you? Personally, I'd give you a passing grade.",
+  "c": "Puck"
+ },
+ "90": {
+  "t": "No, Great Spirit, even in the middle of battle, something just crossed my mind—",
+  "c": "Julius"
+ },
+ "91": {
+  "t": "Might we chat for a moment?",
+  "c": "Julius"
+ },
+ "92": {
+  "t": "Oh, you've got room to spare. What is it, what is it~?",
+  "c": "Puck"
+ },
+ "93": {
+  "t": "Of course, faced with such a gap in strength, there could be no room for leisure."
+ },
+ "94": {
+  "t": "Yet Julius kept chatting casually while batting away all the incoming ice shards."
+ },
+ "95": {
+  "t": "It is a tale passed down from the days of my grandfather, who once belonged to the Royal Guard.",
+  "c": "Julius"
+ },
+ "96": {
+  "t": "Several decades ago, near the border with the Gusteko Holy Kingdom, my grandfather and his companions were left stranded in a fierce blizzard.",
+  "c": "Julius"
+ },
+ "97": {
+  "t": "Uh-huh, uh-huh.",
+  "c": "Puck"
+ },
+ "98": {
+  "t": "As comrades fell one by one, before he knew it, grandfather had wandered deep into the forest.",
+  "c": "Julius"
+ },
+ "99": {
+  "t": "In the snowstorm that obscured even visibility, Puck's eyes narrowed slightly."
+ },
+ "100": {
+  "t": "I am told that what saved my grandfather and his companions was an apparition of the forest. The illusion said this to them:",
+  "c": "Julius"
+ },
+ "101": {
+  "t": "«I will not forgive anyone who makes a disturbance near my beloved daughter»—",
+  "c": "Julius"
+ },
+ "102": {
+  "t": "Before they knew it, grandfather and the others found themselves standing on an unfamiliar plain.",
+  "c": "Julius"
+ },
+ "103": {
+  "t": "I see, is that a ghost story?",
+  "c": "Puck"
+ },
+ "104": {
+  "t": "This story of my grandfather's was never taken seriously by anyone,",
+  "c": "Julius"
+ },
+ "105": {
+  "t": "but ever since I was a child, I suspected that this apparition might actually be a spirit. It is one of the reasons I aspired to become a spirit arts user.",
+  "c": "Julius"
+ },
+ "106": {
+  "t": "While crossing swords with the Great Spirit, I strangely recalled that very memory. That is the gist of it.",
+  "c": "Julius"
+ },
+ "107": {
+  "t": "My, that was quite a fascinating tale.",
+  "c": "Puck"
+ },
+ "108": {
+  "t": "Well, I've lived a long time, you see~. Something similar might have happened somewhere, but I don't remember it well.",
+  "c": "Puck"
+ },
+ "109": {
+  "t": "Indeed, and for me, it has no greater meaning than something that simply crossed my mind.",
+  "c": "Julius"
+ },
+ "110": {
+  "t": "Well then, we've burned through a good amount of mana, and I suppose you're reaching your limit as well?",
+  "c": "Puck"
+ },
+ "111": {
+  "t": "Shall we settle this with the next blow—!",
+  "c": "Puck"
+ },
+ "112": {
+  "t": "There are so many stalls out and about... Doesn't really feel like we're about to fight.",
+  "c": "Emilia"
+ },
+ "113": {
+  "t": "Somehow, everyone looks like they're having fun.",
+  "c": "Emilia"
+ }
+}

@@ -1,0 +1,931 @@
+{
+ "61153": {
+  "t": "――――。",
+  "c": "Subaru"
+ },
+ "45115": {
+  "t": "――――。",
+  "c": "Subaru"
+ },
+ "1": {
+  "t": "Subaru, drained of his stamina by Roswaal's flight magic, arrives at the mansion of the first noble, Marquis Ravenkill, after taking a few breaks."
+ },
+ "2": {
+  "t": "Entrance hall of Marquis Ravenkill's mansion - Day"
+ },
+ "3": {
+  "t": "F-finally, we're here...",
+  "c": "Subaru"
+ },
+ "4": {
+  "t": "Subaru-kun, the person we are about to meet is Marquis Ravenkill-aaah.",
+  "c": "Roswaal"
+ },
+ "5": {
+  "t": "He's a bit of an eccentric who earned his current status through business acumen and wealth-eeeh.",
+  "c": "Roswaal"
+ },
+ "6": {
+  "t": "He's not one to fuss over manners or etiquette, and he's a reasonable person, so...",
+  "c": "Roswaal"
+ },
+ "7": {
+  "t": "I think he's perfect for your first job-aaah.",
+  "c": "Roswaal"
+ },
+ "8": {
+  "t": "For real? That's a relief. Honestly, I'm not really cut out for all that stiff, formal stuff.",
+  "c": "Subaru"
+ },
+ "9": {
+  "t": "Alright, if that's the case, bring it on, Marquis Ravenkill!",
+  "c": "Subaru"
+ },
+ "10": {
+  "t": "I'll earn some serious points and make sure I give Emilia-tan all the support she needs!",
+  "c": "Subaru"
+ },
+ "11": {
+  "t": "Oh my, long time no see, Margrave Mathers――",
+  "c": "???"
+ },
+ "12": {
+  "t": "Oh, here we go...!",
+  "c": "Subaru"
+ },
+ "13": {
+  "t": "――Oh, Rosy-chan!",
+  "c": "???"
+ },
+ "14": {
+  "t": "It has been a long time, Marquis Ravenkill-aaah.",
+  "c": "Roswaal"
+ },
+ "15": {
+  "t": "Oh, come on! I've told you so many times to call me Ravi!",
+  "c": "Ravenkill"
+ },
+ "16": {
+  "t": "O-oh, my apologies, Ravi-chan.",
+  "c": "Roswaal"
+ },
+ "17": {
+  "t": "R-Rosy and Ravi...? Man, this vibe is way more intense than I expected.",
+  "c": "Subaru"
+ },
+ "18": {
+  "t": "Oh my, what's this? A cute boy! Is this your first time here!?",
+  "c": "Ravenkill"
+ },
+ "19": {
+  "t": "O-oh, hello...",
+  "c": "Subaru"
+ },
+ "20": {
+  "t": "(M-man, the perfume is suffocating...! I've gotta make sure it doesn't show on my face!)",
+  "c": "Subaru"
+ },
+ "21": {
+  "t": "This is Natsuki Subaru-kun, whom I hired the other day.",
+  "c": "Roswaal"
+ },
+ "22": {
+  "t": "He's still in the middle of training. He might be a bit clumsy, but I hope you can overlook it if he makes any mistakes.",
+  "c": "Roswaal"
+ },
+ "23": {
+  "t": "Oh, my. I haven't seen you in a while, and now you're getting your hands on a boy like this...",
+  "c": "Ravenkill"
+ },
+ "24": {
+  "t": "Even with me around, you're quite the handful, aren't you, Rosy-chan?",
+  "c": "Ravenkill"
+ },
+ "25": {
+  "t": "O-oh, well, that's...",
+  "c": "Subaru"
+ },
+ "26": {
+  "t": "Oh, but looking closer, he's actually quite cute. Maybe even more to my taste than those twins!",
+  "c": "Ravenkill"
+ },
+ "27": {
+  "t": "Eek!?",
+  "c": "Subaru"
+ },
+ "28": {
+  "t": "As the Marquis strokes his shoulder, a chill runs through Subaru's entire body."
+ },
+ "29": {
+  "t": "I'd be troubled if you started marking my servant as your own. Subaru-kun belongs to me, after all-aaah.",
+  "c": "Roswaal"
+ },
+ "30": {
+  "t": "R-Roz-chi...!",
+  "c": "Subaru"
+ },
+ "31": {
+  "t": "What a shame, I'm jealous. But if that's the case, I won't lay a finger on him, I pro-mise.",
+  "c": "Ravenkill"
+ },
+ "32": {
+  "t": "Nice to meet you, Subie-chan!",
+  "c": "Ravenkill"
+ },
+ "33": {
+  "t": "Subie...!? N-no, yes! Nice to meet you too!",
+  "c": "Subaru"
+ },
+ "34": {
+  "t": "A-anyway, let's leave the pleasantries at that and start talking business, shall we?",
+  "c": "Roswaal"
+ },
+ "35": {
+  "t": "It's going to be a complicated discussion, so would you mind waiting outside, Subaru-kun-aaah?",
+  "c": "Roswaal"
+ },
+ "36": {
+  "t": "Oh, don't be like that! I wouldn't treat a guest who came all this way so poorly!",
+  "c": "Ravenkill"
+ },
+ "37": {
+  "t": "I'll have my servants in the guest room take care of you, hand and foot and waist.",
+  "c": "Ravenkill",
+  "b": [
+   [
+    "Frightened",
+    "(W-waist...!? W-what are they going to do to me? It's scary, but would it be rude to refuse here...!?)"
+   ],
+   [
+    "Refuse",
+    "N-no, thank you! It's more than I deserve to be treated like a guest when I'm just an apprentice servant..."
+   ]
+  ]
+ },
+ "38": {
+  "t": "Oh, my. It was just a little joke. Don't be so scared. I won't eat you.",
+  "c": "Ravenkill"
+ },
+ "39": {
+  "t": "No, but, um...!",
+  "c": "Subaru"
+ },
+ "40": {
+  "t": "Oh, you don't have to worry about that.",
+  "c": "Ravenkill"
+ },
+ "41": {
+  "t": "Since you and I are friends, Subie-chan, there's absolutely no need to be so formal!",
+  "c": "Ravenkill"
+ },
+ "42": {
+  "t": "No, but, um...!",
+  "c": "Subaru"
+ },
+ "43": {
+  "t": "Ravi-chan, it seems Subaru-kun got a bit motion-sick from my flight magic on the way here-aaah.",
+  "c": "Roswaal"
+ },
+ "44": {
+  "t": "He seems nervous about his first job, so would you mind if he took a break outside-aaah?",
+  "c": "Roswaal"
+ },
+ "45": {
+  "t": "Roz-chi...!",
+  "c": "Subaru"
+ },
+ "46": {
+  "t": "Oh, is that so? That's a shame, but I suppose it can't be helped.",
+  "c": "Ravenkill"
+ },
+ "47": {
+  "t": "T-thank you for your consideration... Then, I'll be waiting outside.",
+  "c": "Subaru"
+ },
+ "48": {
+  "t": "Garden of Marquis Ravenkill's mansion - Day"
+ },
+ "49": {
+  "t": "Phew... so that's what a noble is like.",
+  "c": "Subaru"
+ },
+ "50": {
+  "t": "Between Roz-chi and the Marquis, do you really have to be such a character to survive in high society...?",
+  "c": "Subaru"
+ },
+ "51": {
+  "t": "I can't exactly say I handled it well... but I guess I have no choice but to get used to it.",
+  "c": "Subaru"
+ },
+ "52": {
+  "t": "This is for my sake... and for Emilia-tan's.",
+  "c": "Subaru"
+ },
+ "53": {
+  "t": "Still, for now, let's just breathe in the fresh air and refresh myself...",
+  "c": "Subaru"
+ },
+ "54": {
+  "t": "About thirty minutes later by Subaru's estimation, Roswaal finished his talk and left the mansion."
+ },
+ "55": {
+  "t": "Yo, Subaru-kun. Sorry to keep you waiting-aaah.",
+  "c": "Roswaal"
+ },
+ "56": {
+  "t": "Oh, you're done already? Did the talk go well?",
+  "c": "Subaru"
+ },
+ "57": {
+  "t": "Yes, I was able to secure support for Lady Emilia without any issues-aaah.",
+  "c": "Roswaal"
+ },
+ "58": {
+  "t": "This is all thanks to you coming along with me-aaah.",
+  "c": "Roswaal"
+ },
+ "59": {
+  "t": "Eh? I didn't really do anything, though...",
+  "c": "Subaru"
+ },
+ "60": {
+  "t": "The Marquis will be calling for you soon, so perhaps that will be your time to shine, won't it-aaah?",
+  "c": "Roswaal"
+ },
+ "61": {
+  "t": "A call!? Wait, what do you mean by that! I feel like that's not a joke!",
+  "c": "Subaru"
+ },
+ "62": {
+  "t": "Oh, it's just for a little help with changing clothes. I'm sure he'll be gentle-aaah.",
+  "c": "Roswaal"
+ },
+ "63": {
+  "t": "Everything about that sounds like a red flag! What's going to happen to me!?",
+  "c": "Subaru"
+ },
+ "64": {
+  "t": "Just kidding, it's a joke-aaah.",
+  "c": "Roswaal"
+ },
+ "65": {
+  "t": "Even though Marquis Ravenkill is an important supporter,",
+  "c": "Roswaal"
+ },
+ "66": {
+  "t": "I'm not heartless enough to sacrifice a cute servant just for her sake-aaah.",
+  "c": "Roswaal"
+ },
+ "67": {
+  "t": "T-thank you... That aside—",
+  "c": "Subaru",
+  "b": [
+   [
+    "'Sacrifice'?",
+    "So it really is a sacrifice..."
+   ],
+   [
+    "'Her'?",
+    "So it's a 'her', huh."
+   ]
+  ]
+ },
+ "68": {
+  "t": "There are all sorts of stories about her, would you like to know them-aaah?",
+  "c": "Roswaal"
+ },
+ "69": {
+  "t": "I'll pass.",
+  "c": "Roswaal"
+ },
+ "70": {
+  "t": "A-anyway, this isn't the time to be chatting away-aaah.",
+  "c": "Roswaal"
+ },
+ "71": {
+  "t": "Let's head off to the next supporter's place, shall we-aaah?",
+  "c": "Roswaal"
+ },
+ "72": {
+  "t": "Wait, we're going to another one?",
+  "c": "Subaru"
+ },
+ "73": {
+  "t": "We can't afford to be slow and fall behind the other camps-aaah.",
+  "c": "Roswaal"
+ },
+ "74": {
+  "t": "I'd like to visit at least five places today-aaah.",
+  "c": "Roswaal"
+ },
+ "75": {
+  "t": "Come now, jump into my arms-aaah.",
+  "c": "Roswaal"
+ },
+ "76": {
+  "t": "Uh... please go easy on me.",
+  "c": "Subaru"
+ },
+ "149": {
+  "t": "Heh heh... two guys, alone in a hot spring inn, wearing yukatas.",
+  "c": "Subaru"
+ },
+ "150": {
+  "t": "In times like these, talking about the girls we like is the classic thing to do!",
+  "c": "Subaru"
+ },
+ "151": {
+  "t": "For me, personally—",
+  "c": "Subaru"
+ },
+ "152": {
+  "t": "I already know, so you don't have to saaaay it.",
+  "c": "Roswaal"
+ },
+ "153": {
+  "t": "Ugh...! Come on, don't be such a buzzkill.",
+  "c": "Subaru"
+ },
+ "154": {
+  "t": "Isn't it exciting precisely because you're revealing something you usually keep hidden in your heart, I wonder?",
+  "c": "Roswaal"
+ },
+ "155": {
+  "t": "Guh, that's a sound argument I can't even refute...",
+  "c": "Subaru"
+ },
+ "156": {
+  "t": "The things you truly desire are not so easily spoken aloud, you knooow.",
+  "c": "Roswaal"
+ },
+ "157": {
+  "t": "Whoa, that sounded pretty mature!",
+  "c": "Subaru"
+ },
+ "158": {
+  "t": "I'm super interested in your love life now, Roz-chi. Does that clown makeup hide some bittersweet first love memories—",
+  "c": "Subaru"
+ },
+ "159": {
+  "t": "—There's noooothing of the sort packed in there, though.",
+  "c": "Roswaal"
+ },
+ "160": {
+  "t": "There isn't...",
+  "c": "Subaru"
+ },
+ "161": {
+  "t": "Fufu, are you really that interested in hearing about my love life?",
+  "c": "Roswaal"
+ },
+ "162": {
+  "t": "Well, yeah! It's the love life of the great noble Roswaal! As a fellow man, I'd love to use your legendary romantic history as a reference!",
+  "c": "Subaru"
+ },
+ "163": {
+  "t": "Oh my... however, I might not be able to meet your expectations in that regard, I'm afraiiid.",
+  "c": "Roswaal"
+ },
+ "164": {
+  "t": "Oh?",
+  "c": "Subaru"
+ },
+ "165": {
+  "t": "Because, for me, the passion that burns my heart has been directed at only one person, just the once, you seeee.",
+  "c": "Roswaal"
+ },
+ "166": {
+  "t": "Whoa! Only one person! One true love! That's great, that's great, it's getting exciting! Tell me that story!",
+  "c": "Subaru"
+ },
+ "167": {
+  "t": "Hmm... I suppose so. Once in a while, talking about such things is not so baaad.",
+  "c": "Roswaal"
+ },
+ "168": {
+  "t": "...My meeting with that woman was back when I was still a foolish and weak child.",
+  "c": "Roswaal"
+ },
+ "169": {
+  "t": "It is no exaggeration to say that meeting her changed my life. The world was completely transformed.",
+  "c": "Roswaal"
+ },
+ "170": {
+  "t": "Until then, I hadn't paid any mind to the color of the sky, the scent of the wind, the sunlight, or the heartbeat of the world, but that matters not.",
+  "c": "Roswaal"
+ },
+ "171": {
+  "t": "The idea that I had been left behind by the world was my own misunderstanding; I was the one who had turned my back on the world.",
+  "c": "Roswaal"
+ },
+ "172": {
+  "t": "She was the one who taught me that. I can say without exaggeration that she is my savior.",
+  "c": "Roswaal"
+ },
+ "173": {
+  "t": "Subaru-kun? Oh my, I seem to have gotten a bit too lost in the moment. Talking about things that make no sense...",
+  "c": "Roswaal"
+ },
+ "174": {
+  "t": "—No, I get it. I really do.",
+  "c": "Subaru"
+ },
+ "175": {
+  "t": "Oh?",
+  "c": "Roswaal"
+ },
+ "176": {
+  "t": "She's your savior, and she changed your world, right? I totally get that feeling! I really do!",
+  "c": "Subaru"
+ },
+ "177": {
+  "t": "That's right, the catalyst came from her. So, I just want to find a way to repay what I was given... that's exactly it!",
+  "c": "Subaru"
+ },
+ "178": {
+  "t": "Ah. S-sorry, I got carried away too. But I really felt like I understood.",
+  "c": "Subaru"
+ },
+ "179": {
+  "t": "Hey, Roz-chi. That person is—",
+  "c": "Subaru"
+ },
+ "180": {
+  "t": "It is not wise to ask such tactless questiooons.",
+  "c": "Roswaal"
+ },
+ "181": {
+  "t": "—Yeah, you're right. Uh, well... thanks for telling me.",
+  "c": "Subaru"
+ },
+ "182": {
+  "t": "If you're fine with a story like that, I'm always... well, I suppose that wouldn't be the case, would it?",
+  "c": "Roswaal"
+ },
+ "183": {
+  "t": "Even I find it a bit baffling why I am telling you all of this.",
+  "c": "Roswaal"
+ },
+ "184": {
+  "t": "(What is this... he was speaking in his usual joking tone, but there was a certain intensity, or maybe a sense of pressure to it.)",
+  "c": "Subaru"
+ },
+ "185": {
+  "t": "(Roswaal really does love that person...)",
+  "c": "Subaru"
+ },
+ "186": {
+  "t": "As Subaru watches Roswaal's profile while he speaks of his beloved, a girl's face appears in his own mind."
+ },
+ "187": {
+  "t": "(Emilia...)",
+  "c": "Subaru"
+ },
+ "188": {
+  "t": "—I can't afford to lose either.",
+  "c": "Subaru"
+ },
+ "189": {
+  "t": "Hm? Did you say something?",
+  "c": "Roswaal"
+ },
+ "190": {
+  "t": "No, it's just, listening to your story, I realized I need to steel my own resolve as well.",
+  "c": "Subaru"
+ },
+ "191": {
+  "t": "Ohooo, and what might that mean?",
+  "c": "Roswaal"
+ },
+ "192": {
+  "t": "It means I want to be someone who can help Emilia-tan.",
+  "c": "Subaru"
+ },
+ "193": {
+  "t": "Subaru, who had been thrown into another world, at a loss, and exposed to unavoidable violence, remembers the hand Emilia reached out to him."
+ },
+ "194": {
+  "t": "He renews his determination, realizing he is here now because he wants to be the strength for the Emilia who saved him back then."
+ },
+ "195": {
+  "t": "Honestly, the idea of becoming the King of the country hadn't really clicked for me yet, but...",
+  "c": "Subaru"
+ },
+ "196": {
+  "t": "Even so, if that is Emilia's wish, I'll support her with everything I've got!",
+  "c": "Subaru"
+ },
+ "197": {
+  "t": "I don't care about her race or her hair color, and if there are some lame obstacles like that, then all the more reason!",
+  "c": "Subaru"
+ },
+ "198": {
+  "t": "Fufu... as I said, the path is a steeeep one.",
+  "c": "Roswaal"
+ },
+ "199": {
+  "t": "Someone who walked an easy path to become King, versus someone who walked a steep path to become King.",
+  "c": "Subaru"
+ },
+ "200": {
+  "t": "If it were me, I'd definitely think the latter is more suited to be King!",
+  "c": "Subaru"
+ },
+ "201": {
+  "t": "Bring on the handicaps! That's exactly why there's a way of thinking that says they should be the one to become King, right?",
+  "c": "Subaru"
+ },
+ "202": {
+  "t": "You say some quite interesting things. But, what will you do concretely?",
+  "c": "Roswaal"
+ },
+ "203": {
+  "t": "That, I don't know yet, but...",
+  "c": "Subaru"
+ },
+ "204": {
+  "t": "From my perspective as a commoner, I feel like laying the groundwork is what's important.",
+  "c": "Subaru"
+ },
+ "205": {
+  "t": "I mean, it's important to go around and greet the influential nobles who might support her, but...",
+  "c": "Subaru"
+ },
+ "206": {
+  "t": "More like, from the perspective of the common folk, or maybe some grassroots movement at the local level...",
+  "c": "Subaru"
+ },
+ "207": {
+  "t": "—Ohooo.",
+  "c": "Roswaal"
+ },
+ "208": {
+  "t": "—Ah, no, sorry. I didn't mean that you're neglecting that sort of thing, Roz-chi.",
+  "c": "Subaru"
+ },
+ "209": {
+  "t": "It's just, when I thought about what kind of King I would want to support...",
+  "c": "Subaru"
+ },
+ "210": {
+  "t": "I realized I'd want someone who cares about us commoners, someone I can feel close to.",
+  "c": "Subaru"
+ },
+ "211": {
+  "t": "I see, I seeee. That is certainly an important perspective.",
+  "c": "Roswaal"
+ },
+ "212": {
+  "t": "Whether noble or commoner, to win people's trust, one must use their own feet to get out there.",
+  "c": "Roswaal"
+ },
+ "213": {
+  "t": "I just remembered that lately, I've been leaving the visits to the village near the mansion entirely to Ram and Rem.",
+  "c": "Roswaal"
+ },
+ "214": {
+  "t": "There's a village near the mansion? In that case, let's go together next time!",
+  "c": "Subaru"
+ },
+ "215": {
+  "t": "Believe it or not, for some reason, kids and old folks tend to like me.",
+  "c": "Subaru"
+ },
+ "216": {
+  "t": "Thaaat is a reassuring story. Perhaps I shall accompany you, if only to introduce the new servant, I suppose.",
+  "c": "Roswaal"
+ },
+ "217": {
+  "t": "Subaru and Roswaal exchange a promise. The night at the inn slowly deepened."
+ },
+ "218": {
+  "t": "No.",
+  "c": "Roswaal"
+ },
+ "219": {
+  "t": "It's just that you might want to be prepared for various things, I suppose.",
+  "c": "Roswaal"
+ },
+ "77": {
+  "t": "Gnnnghhhhh guuuugggghhh gaaaaahhhhhhhh~ts!",
+  "c": "Subaru"
+ },
+ "78": {
+  "t": "Afterward, Subaru and Roswaal went around greeting nobles who could potentially support Emilia, progressing reasonably smoothly..."
+ },
+ "79": {
+  "t": "――Having safely finished their rounds of greetings, Roswaal and Subaru washed away their fatigue by soaking in a nearby hot spring recommended by the final supporter they visited."
+ },
+ "80": {
+  "t": "――Hot Spring Inn Large Bath - Night"
+ },
+ "81": {
+  "t": "Splash――"
+ },
+ "82": {
+  "t": "Phew, paradise... A hot spring after finishing a hard day's work is the absolute best.",
+  "c": "Subaru"
+ },
+ "83": {
+  "t": "Subaru-kun, do try to remember that this is still part of your wo~ork.",
+  "c": "Roswaal"
+ },
+ "84": {
+  "t": "I know, I know. Baron Zaldoftein's goal is to turn this hot spring into a major tourist spot, so he wants us to spread the word about how great it is, right?",
+  "c": "Subaru"
+ },
+ "85": {
+  "t": "And in exchange, we get the Baron's backing... I'd say it's a win-win kind of deal.",
+  "c": "Subaru"
+ },
+ "86": {
+  "t": "Well, we haven't actually made any formal promises just ye~et, though.",
+  "c": "Roswaal"
+ },
+ "87": {
+  "t": "Huh, seriously?",
+  "c": "Subaru"
+ },
+ "88": {
+  "t": "After all, you've always had to wait outside during the actual discussions, haven't you~u?",
+  "c": "Roswaal"
+ },
+ "89": {
+  "t": "Other than the Marquess of Ravunkill, I've really only offered greetings so fa~ar. We aren't at the stage where we show our hands to one another just ye~et.",
+  "c": "Roswaal"
+ },
+ "90": {
+  "t": "I see... Political talk really is a huge pain in the neck, huh.",
+  "c": "Subaru"
+ },
+ "91": {
+  "t": "In matters like these, it's all about procedure, procedure, and more procedu~ure. There are no shortcuts to be found, you kno~ow.",
+  "c": "Roswaal"
+ },
+ "92": {
+  "t": "Procedure, huh... Got it. I'll take notes!",
+  "c": "Subaru"
+ },
+ "93": {
+  "t": "Fufu, thaaat's the spirit.",
+  "c": "Roswaal"
+ },
+ "94": {
+  "t": "But hey, doesn't that mean kicking back and enjoying this hot spring goes against all that procedure?",
+  "c": "Subaru"
+ },
+ "95": {
+  "t": "You understand quite wel~ell, don't you?",
+  "c": "Roswaal"
+ },
+ "96": {
+  "t": "Our path ahead is a treacherous one. We cannot hope to defeat the other camps using only straightforward method~ods.",
+  "c": "Roswaal"
+ },
+ "97": {
+  "t": "We must do things like this—taking the initiative to curry favor—if we are to succeed, you kno~ow.",
+  "c": "Roswaal"
+ },
+ "98": {
+  "t": "Is Emilia-tan's standing... really that bad?",
+  "c": "Subaru"
+ },
+ "99": {
+  "t": "The other candidates already possess powerful foundations,",
+  "c": "Roswaal"
+ },
+ "100": {
+  "t": "and on top of that, Lady Emilia is a half-elf.",
+  "c": "Roswaal"
+ },
+ "101": {
+  "t": "As things stand, if Emilia-sama were to win the Royal Selection, it would be quite the upset, wouldn't it~it?",
+  "c": "Roswaal",
+  "b": [
+   [
+    "Get serious",
+    "Is it really that dire..."
+   ],
+   [
+    "Get cheerful",
+    "A man always bets on the long shot! The bigger the giant-killing, the more fired up I get!"
+   ]
+  ]
+ },
+ "102": {
+  "t": "My~y, describing it merely like that might still be a bit too lukewarm.",
+  "c": "Roswaal"
+ },
+ "103": {
+  "t": "Basically, she's dead last in the predictions as a hopeless longshot... That's no joke.",
+  "c": "Subaru"
+ },
+ "104": {
+  "t": "Still, rival candidates aside, why on earth is being a half-elf such a huge problem?",
+  "c": "Subaru"
+ },
+ "105": {
+  "t": "Huuu-m――",
+  "c": "Roswaal"
+ },
+ "106": {
+  "t": "Subaru caught a glimpse of a deeply rooted problem in Roswaal's evasive silence."
+ },
+ "107": {
+  "t": "A racial issue, huh...",
+  "c": "Subaru"
+ },
+ "108": {
+  "t": "And on top of that, she happens to possess silver hair and purple-blue eye~es.",
+  "c": "Roswaal"
+ },
+ "109": {
+  "t": "...I have no idea what any of that means.",
+  "c": "Subaru"
+ },
+ "110": {
+  "t": "Though it was just a greeting tour, I finally get why Emilia-tan herself wasn't brought along.",
+  "c": "Subaru"
+ },
+ "111": {
+  "t": "And that she's facing an insanely brutal fight...",
+  "c": "Subaru"
+ },
+ "112": {
+  "t": "It's a problem Lady Emilia will inevitably have to face before long, too.",
+  "c": "Roswaal"
+ },
+ "113": {
+  "t": "Ho~owever, we can lay the groundwork in advance to soften the blow of the expected shock.",
+  "c": "Roswaal"
+ },
+ "114": {
+  "t": "So it's all about staying a step ahead in that regard, too?",
+  "c": "Subaru"
+ },
+ "115": {
+  "t": "――Ros-chi, you're really putting a lot of thought into this for Emilia-tan's sake.",
+  "c": "Subaru"
+ },
+ "116": {
+  "t": "I'm actually kind of moved. I'll study harder and do my best, so let me help support Emilia-tan too!",
+  "c": "Subaru"
+ },
+ "117": {
+  "t": "That is certainly the plan, of cours~e. I have high expectations for you as well, Subaru-kun.",
+  "c": "Roswaal"
+ },
+ "118": {
+  "t": "Expectations... Man, somehow this really gets me motivated.",
+  "c": "Subaru"
+ },
+ "119": {
+  "t": "If that's settled, this is no time to be lounging in the hot spring! Let's get back to the mansion already!",
+  "c": "Subaru"
+ },
+ "120": {
+  "t": "Subaru excitedly leaps out of the tub with a splash."
+ },
+ "121": {
+  "t": "It seems you've already forgotten the purpose of our visit here, haven't you~u?",
+  "c": "Roswaal"
+ },
+ "122": {
+  "t": "And besides, if you stand up that abruptly from a hot bath――",
+  "c": "Roswaal"
+ },
+ "123": {
+  "t": "Huh――?",
+  "c": "Subaru"
+ },
+ "124": {
+  "t": "Suddenly, Subaru's vision goes pitch black."
+ },
+ "125": {
+  "t": "You're feeling faint... Ah, I suppose I was a bit too lat~ate, was I?",
+  "c": "Roswaal"
+ },
+ "126": {
+  "t": "Ah, crap...",
+  "c": "Subaru"
+ },
+ "127": {
+  "t": "Overcome by sudden weakness, Subaru collapses. A dull thud echoes in his head as his consciousness sinks to the bottom of the darkness."
+ },
+ "128": {
+  "t": "――Subaru collapsed in the large bath and hit his head. When he opened his eyes, he found himself..."
+ },
+ "129": {
+  "t": "――Hot Spring Inn Room - Night"
+ },
+ "130": {
+  "t": "...An unfamiliar ceiling.",
+  "c": "Subaru"
+ },
+ "131": {
+  "t": "Oh-my~y, it seems you've woken up.",
+  "c": "Roswaal"
+ },
+ "132": {
+  "t": "Ros-chi... Right. We were soaking in the hot spring together... Huh, where is this?",
+  "c": "Subaru"
+ },
+ "133": {
+  "t": "It's an inn near the hot spring. It seems you hit your head quite hard.",
+  "c": "Roswaal"
+ },
+ "134": {
+  "t": "I've done what I could to treat you, but how are you feeling no~ow?",
+  "c": "Roswaal"
+ },
+ "135": {
+  "t": "Yeah, I'm fine... Man, I'm really sorry. Even when things are busy, I've gone and dragged you down again.",
+  "c": "Subaru"
+ },
+ "136": {
+  "t": "As if it wasn't bad enough that today was literally all about Ros-chi carrying me through everything, this is honestly pathetic and depressing.",
+  "c": "Subaru"
+ },
+ "137": {
+  "t": "Think nothing of it. I've decided we'll stay here for the night, so you should rest up.",
+  "c": "Roswaal"
+ },
+ "138": {
+  "t": "For everything you've done... But won't Emilia-tan and the others worry if we don't head back?",
+  "c": "Subaru"
+ },
+ "139": {
+  "t": "At least you should go back, Ros-chi...",
+  "c": "Subaru"
+ },
+ "140": {
+  "t": "Then you have nothing to worr~ry about. I used the communication mirror at the inn to inform Ram of the situation.",
+  "c": "Roswaal",
+  "b": [
+   [
+    "Communication mirror?",
+    "A communication mirror...?"
+   ],
+   [
+    "About Ram",
+    "You were able to talk to Ram? Wait, don't tell me... was she mad at me?"
+   ]
+  ]
+ },
+ "141": {
+  "t": "It is a convenient 'Metia' that allows people to speak even when they are far apar~art.",
+  "c": "Roswaal"
+ },
+ "142": {
+  "t": "More importantly, you might want to prepare yourself for what's to come once we return to the mansion, you kno~ow.",
+  "c": "Roswaal"
+ },
+ "143": {
+  "t": "Ram, huh... She's definitely pissed.",
+  "c": "Subaru"
+ },
+ "144": {
+  "t": "Whoa man... I'm starting to get a little scared to go back.",
+  "c": "Subaru"
+ },
+ "145": {
+  "t": "Shall we make sure to build up the energy needed to face that terror, then~en?",
+  "c": "Roswaal"
+ },
+ "146": {
+  "t": "You said it... Turn misfortune into a blessing. Since it's a rare opportunity, let's deepen our bond as men.",
+  "c": "Subaru"
+ },
+ "147": {
+  "t": "Camaraderie between men... that has a rather intriguing ring to it, doesn't it~it?",
+  "c": "Roswaal"
+ },
+ "148": {
+  "t": "And just what sort of things do you intend for us to do?",
+  "c": "Roswaal"
+ },
+ "220": {
+  "t": "You're full of spirit. Not everyone can be that optimistic, you knooow.",
+  "c": "Roswaal"
+ },
+ "221": {
+  "t": "Nah, well, it's just a bluff, though...",
+  "c": "Subaru"
+ },
+ "222": {
+  "t": "Any maiden worth her salt has one or two, nay, five or six secrets she's keeping, you knooow.",
+  "c": "Roswaal"
+ },
+ "223": {
+  "t": "It's the mark of a wise man not to dig too deeeep into them.",
+  "c": "Roswaal"
+ },
+ "224": {
+  "t": "I'll take that advice to heart...!",
+  "c": "Subaru"
+ },
+ "59849": {
+  "t": "...Heh.",
+  "c": "Roswaal"
+ }
+}

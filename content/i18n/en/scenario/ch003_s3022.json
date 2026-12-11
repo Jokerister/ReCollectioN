@@ -1,0 +1,421 @@
+{
+ "38114": {
+  "t": "――！",
+  "c": "Subaru"
+ },
+ "31446": {
+  "t": "――――",
+  "c": "Cell Boss"
+ },
+ "1": {
+  "t": "--With his guard up against the prison boss, time passes until Subaru reaches the seventh day where he died previously."
+ },
+ "2": {
+  "t": "--Gilmore Prison Visiting Room - Day"
+ },
+ "3": {
+  "t": "Those prisoner clothes suit you well. I suppose this feels like you've finally found your forever home?",
+  "c": "Ram"
+ },
+ "4": {
+  "t": "This isn't really a laughing matter, so how about skipping the snark?",
+  "c": "Subaru"
+ },
+ "5": {
+  "t": "......Still, this is a bit of a surprise. Never expected Ram to come visit me.",
+  "c": "Subaru"
+ },
+ "6": {
+  "t": "(This didn't happen last time... Did something change...?)",
+  "c": "Subaru"
+ },
+ "7": {
+  "t": "Rem mentioned that every time Barusu goes to visit, he insists on his innocence, so I was just a little curious.",
+  "c": "Ram"
+ },
+ "8": {
+  "t": "Besides, Rem is currently attending to Lady Emilia and unable to move around.",
+  "c": "Ram"
+ },
+ "9": {
+  "t": "Did something happen to Emilia!?",
+  "c": "Subaru"
+ },
+ "10": {
+  "t": "Idiot. If something had happened to Lady Emilia, I wouldn't be in a place like this.",
+  "c": "Ram"
+ },
+ "11": {
+  "t": "Ah, well, I guess that's true...",
+  "c": "Subaru"
+ },
+ "12": {
+  "t": "It is true, however, that there are some suspicious movements in the Royal Capital.",
+  "c": "Ram"
+ },
+ "13": {
+  "t": "Suspicious... Ricardo and the others also said Anastasia-san mentioned something like that.",
+  "c": "Subaru"
+ },
+ "14": {
+  "t": "That's also part of why the reinvestigation into Barusu's case isn't progressing.",
+  "c": "Ram"
+ },
+ "15": {
+  "t": "I see... It's not totally clear, but they're on high alert, huh...",
+  "c": "Subaru"
+ },
+ "16": {
+  "t": "It feels like we're constantly playing catch-up. Isn't there anything Barusu himself has noticed?",
+  "c": "Ram"
+ },
+ "17": {
+  "t": "(She figured out my SOS and thought she might find out something... As expected of Big Sis!)",
+  "c": "Subaru"
+ },
+ "18": {
+  "t": "(But...)",
+  "c": "Subaru"
+ },
+ "19": {
+  "t": "I also think this is a weird situation. But I have no idea what it actually is.",
+  "c": "Subaru"
+ },
+ "20": {
+  "t": "How dense.",
+  "c": "Ram",
+  "b": [
+   [
+    "Be sarcastic",
+    "Hold back the urge to say 'We're both clueless, aren't we...!'"
+   ],
+   [
+    "Get depressed",
+    "Can you blame me...? I'm already overwhelmed living in an unfamiliar prison..."
+   ]
+  ]
+ },
+ "21": {
+  "t": "You're saying it out loud, which means you aren't holding it back at all.",
+  "c": "Ram"
+ },
+ "22": {
+  "t": "Ha!",
+  "c": "Ram"
+ },
+ "23": {
+  "t": "Well, whatever. I knew expecting anything from Barusu would be a waste of time.",
+  "c": "Ram"
+ },
+ "24": {
+  "t": "Anyway, as I explained, it's going to take a little longer to get Barusu out of here, so prepare yourself.",
+  "c": "Ram"
+ },
+ "25": {
+  "t": "Got it... Anyway, thanks for coming.",
+  "c": "Subaru"
+ },
+ "26": {
+  "t": "And about the snack Rem made for you to take out――",
+  "c": "Ram"
+ },
+ "27": {
+  "t": "Oh, you brought some today too! You're always so good to me...",
+  "c": "Subaru"
+ },
+ "28": {
+  "t": "Ram got hungry on the way here and ate it, so there's none left for Barusu.",
+  "c": "Ram"
+ },
+ "29": {
+  "t": "Are you an oni!? No wait, you literally are an oni!",
+  "c": "Subaru"
+ },
+ "30": {
+  "t": "--Aside from Ram visiting, things are no different from last time, with no real leads to speak of. Subaru simply tries to focus on surviving."
+ },
+ "31": {
+  "t": "--Subaru's Cell - Night"
+ },
+ "32": {
+  "t": "(The seventh night... Last time, this was when I got thrown into the isolation cell and killed...)",
+  "c": "Subaru"
+ },
+ "33": {
+  "t": "(I still have no clue why I was killed, or who the culprit was...)",
+  "c": "Subaru"
+ },
+ "34": {
+  "t": "Calm down... Given how things are now, the old man is nearby, and there's another prisoner in the next cell.",
+  "c": "Subaru"
+ },
+ "35": {
+  "t": "The culprit shouldn't be able to pull anything too blatant...",
+  "c": "Subaru"
+ },
+ "36": {
+  "t": "Just stay in the corner and keep a low profile so I don't get thrown in the isolation cell...",
+  "c": "Subaru"
+ },
+ "37": {
+  "t": "Is that a patrolling guard? Crap, our eyes met...",
+  "c": "Subaru"
+ },
+ "38": {
+  "t": "What's wrong, 459... Cowering in the corner like that, do you have a stomachache?",
+  "c": "fat guard",
+  "b": [
+   [
+    "Be energetic",
+    "No, no, I'm totally fine! Healthy as a horse, yes sir!"
+   ],
+   [
+    "Act natural",
+    "Huh? No, it's nothing like that."
+   ]
+  ]
+ },
+ "39": {
+  "t": "You don't look like you've got genuine energy to me. Get over here. I'll examine you.",
+  "c": "fat guard"
+ },
+ "40": {
+  "t": "Really? Get over here for a second. I'm going to check.",
+  "c": "fat guard"
+ },
+ "41": {
+  "t": "Eh...?",
+  "c": "Subaru"
+ },
+ "42": {
+  "t": "Hurry up!",
+  "c": "fat guard"
+ },
+ "43": {
+  "t": "W-Alright, alright already!",
+  "c": "Subaru"
+ },
+ "44": {
+  "t": "(What's this? Why are they being so forceful? Dammit, I can't fight back, but...)",
+  "c": "Subaru"
+ },
+ "45": {
+  "t": "...Can't sleep well? You look terrible.",
+  "c": "fat guard"
+ },
+ "46": {
+  "t": "I was born with this face... C-Can I go now?",
+  "c": "Subaru"
+ },
+ "47": {
+  "t": "No, you can't. You can't sleep well sharing a cell with 231, right? I'll prepare a special solitary cell for you.",
+  "c": "fat guard"
+ },
+ "48": {
+  "t": "Hah!?- W-Wait a second! Th-That means...",
+  "c": "Subaru"
+ },
+ "49": {
+  "t": "No need to be shy! Now out you go.",
+  "c": "fat guard"
+ },
+ "50": {
+  "t": "N-No, wait! C-Come on, let me off!",
+  "c": "Subaru"
+ },
+ "51": {
+  "t": "Let you off what? I'm telling you I'm going to guide you to a cozy room.",
+  "c": "fat guard"
+ },
+ "52": {
+  "t": "H-Hey, you're just watching! You could help me out, you know!",
+  "c": "Subaru"
+ },
+ "53": {
+  "t": "Hahahahaha! That guy knows his place. He doesn't interfere with what we do.",
+  "c": "fat guard"
+ },
+ "54": {
+  "t": "Consider yourself unlucky and just accept it.",
+  "c": "Cell Boss"
+ },
+ "55": {
+  "t": "Wh...!",
+  "c": "Subaru"
+ },
+ "56": {
+  "t": "Prisoners need to be made an example of. And we guards need to blow off some steam. You get that, right?",
+  "c": "fat guard"
+ },
+ "57": {
+  "t": "Y-You bastards...!",
+  "c": "Subaru"
+ },
+ "58": {
+  "t": "Just get out! Or should I render you immobile and carry you there?",
+  "c": "fat guard"
+ },
+ "59": {
+  "t": "--Gilmore Prison Isolation Cell - Night"
+ },
+ "60": {
+  "t": "Dammit! Why does it always end up like this...!",
+  "c": "Subaru"
+ },
+ "61": {
+  "t": "Did I do something? No, that's not it... They completely fabricated an excuse to throw me into the isolation cell...!",
+  "c": "Subaru"
+ },
+ "62": {
+  "t": "They talked about making an example of me, but that's not it. This whole sequence is rigged...!",
+  "c": "Subaru"
+ },
+ "63": {
+  "t": "Just like last time, I've been thrown into the isolation cell. At this rate, I'm...!",
+  "c": "Subaru"
+ },
+ "64": {
+  "t": "If I get tossed into a place like this, I'm completely a trapped rat...!",
+  "c": "Subaru"
+ },
+ "65": {
+  "t": "Isn't there anything? Any way to turn this around...!",
+  "c": "Subaru"
+ },
+ "66": {
+  "t": "Y-You're the one from back then...!",
+  "c": "Subaru"
+ },
+ "67": {
+  "t": "Guh...!? G-Gaaaaaaah...!",
+  "c": "Subaru"
+ },
+ "68": {
+  "t": "This is bad...! At this rate, I won't be able to move soon, and then again...!",
+  "c": "Subaru"
+ },
+ "69": {
+  "t": "Before the electricity from the collar completely paralyzed him, Subaru grabbed the iron bars fitted into the window frame of the isolation cell."
+ },
+ "70": {
+  "t": "When caught in a lightning strike, wearing metal increases your survival rate because the electricity tends to flow toward the metal."
+ },
+ "71": {
+  "t": "The trivia he half-remembered from an educational show when he was a kid came in handy. However, he wasn't granted even a split second to celebrate that."
+ },
+ "72": {
+  "t": "A-Aah, agah! Uaaaaaah!",
+  "c": "Subaru"
+ },
+ "73": {
+  "t": "(It hurts, it hurts...! Hurry up and end... Don't think, don't think about anything...!)",
+  "c": "Subaru"
+ },
+ "74": {
+  "t": "What does the burning smell rising from his entire body mean regarding what kind of state he is in right now?"
+ },
+ "75": {
+  "t": "He shuts down all thought, clenches his teeth with all his might, and endures."
+ },
+ "76": {
+  "t": "(It hurts, it hurts hurts hurts hurts hurts hurts hurts hurts hurts hurts hurts hurts hurts hurts hurts hurts!)",
+  "c": "Subaru"
+ },
+ "77": {
+  "t": "Aah, aaaaah! Uoek! U-Ueeek!",
+  "c": "Subaru"
+ },
+ "78": {
+  "t": "Tch, don't make a mess!",
+  "c": "???"
+ },
+ "79": {
+  "t": "Jeez, making me go through all this trouble... I'm busy tonight. Don't waste my time.",
+  "c": "fat guard"
+ },
+ "80": {
+  "t": "Ah...! Y-You... You...!",
+  "c": "Subaru"
+ },
+ "81": {
+  "t": "Heh, I don't know how you endured that, but you can't move properly anymore anyway.",
+  "c": "fat guard"
+ },
+ "82": {
+  "t": "Ha... Are you going to kill me... with that knife...?",
+  "c": "Subaru"
+ },
+ "83": {
+  "t": "Yep. No matter how hard you tried to endure, the outcome doesn't change. Talk about wasted effort.",
+  "c": "fat guard"
+ },
+ "84": {
+  "t": "W-What the hell did I ever do...!",
+  "c": "Subaru"
+ },
+ "85": {
+  "t": "You said unnecessary things and caused extra trouble, that's what.",
+  "c": "fat guard"
+ },
+ "86": {
+  "t": "Wh... Cut the cr――",
+  "c": "Subaru"
+ },
+ "87": {
+  "t": "Whipping his battered body, Subaru made one last desperate attempt at resistance."
+ },
+ "88": {
+  "t": "His all-out body slam failed to even throw the opponent off balance, and he felt a wave of heat in his numb abdomen."
+ },
+ "89": {
+  "t": "Gah...!",
+  "c": "Subaru"
+ },
+ "90": {
+  "t": "Honestly, I'd love to take my time and torture you more... but I'm busy tonight, so I'll put you out of your misery.",
+  "c": "fat guard"
+ },
+ "91": {
+  "t": "(Ah…… No, no, no, no……! I don't want to die, I don't want to die, I don't want to die, I don't want to die, I don't want to die, I don't want to die)",
+  "c": "Subaru"
+ },
+ "92": {
+  "t": "Don't cry. You're burnt to a crisp all over anyway, there's no way you're surviving this. Putting you out of your misery is a mercy.",
+  "c": "fat guard"
+ },
+ "93": {
+  "t": "Ghaaaahhh!",
+  "c": "Subaru"
+ },
+ "94": {
+  "t": "Aren't I just so kind?",
+  "c": "fat guard"
+ },
+ "95": {
+  "t": "Ah, ah……!",
+  "c": "Subaru"
+ },
+ "96": {
+  "t": "With a knife driven straight into his heart, Subaru's body, covered in blood and vomit, stopped moving."
+ },
+ "97": {
+  "t": "Say it. Say you think I'm kind.",
+  "c": "fat guard"
+ },
+ "98": {
+  "t": "I honestly thought... no, I was certain Barusu had a criminal record.",
+  "c": "Ram"
+ },
+ "99": {
+  "t": "Where on earth does a bundle of pure benevolence like me look like I'd have one?!",
+  "c": "Subaru"
+ },
+ "74534": {
+  "t": "――Gh!",
+  "c": "Subaru"
+ },
+ "30225": {
+  "t": "――Ah.",
+  "c": "Subaru"
+ }
+}

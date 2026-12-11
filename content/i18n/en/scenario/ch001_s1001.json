@@ -1,0 +1,585 @@
+{
+ "11": {
+  "t": "……………",
+  "c": "Subaru"
+ },
+ "31": {
+  "t": "――――",
+  "c": "Appa Shopkeeper"
+ },
+ "34": {
+  "t": "――――",
+  "c": "Appa Shopkeeper"
+ },
+ "69": {
+  "t": "――――",
+  "c": "Thugs"
+ },
+ "74": {
+  "t": "――――",
+  "c": "Thugs"
+ },
+ "78": {
+  "t": "――！",
+  "c": "Thugs"
+ },
+ "86": {
+  "t": "――！",
+  "c": "Thugs"
+ },
+ "92": {
+  "t": "……！",
+  "c": "Thugs"
+ },
+ "115": {
+  "t": "……………",
+  "c": "Subaru"
+ },
+ "119": {
+  "t": "――。",
+  "c": "Pink-haired Girl"
+ },
+ "1": {
+  "t": "――Suddenly summoned to another world, Subaru looks around the town while comparing it to tropes of otherworld fiction, but..."
+ },
+ "2": {
+  "t": "――Capital Main Street - Day"
+ },
+ "3": {
+  "t": "Civilization is the standard medieval style, probably. A worldview with swords, magic, and plenty of adventure... Now then, what should I do from here?",
+  "c": "Subaru",
+  "b": [
+   [
+    "Explore",
+    "Let's check various places first!"
+   ],
+   [
+    "Inquire",
+    "No matter what, gathering information is a must!"
+   ]
+  ]
+ },
+ "4": {
+  "t": "From the looks of it, a world with plenty of demi-humans, and probably wars and adventures too.",
+  "c": "Subaru"
+ },
+ "5": {
+  "t": "And in this world, I am――",
+  "c": "Subaru"
+ },
+ "6": {
+  "t": "Whoa――!!",
+  "c": "Tripping Child"
+ },
+ "7": {
+  "t": "――Here it comes! This is probably my first magic activation event!! I'll save the kid and be the local hero!",
+  "c": "Subaru",
+  "b": [
+   [
+    "Move the child",
+    "Haaaaa――gh!"
+   ],
+   [
+    "Stop the dragon carriage",
+    "Stop――gh!"
+   ]
+  ]
+ },
+ "8": {
+  "t": "You damn fool――!!",
+  "c": "Dragon Carriage Driver"
+ },
+ "10": {
+  "t": "Oh――, well done!",
+  "c": "Passersby"
+ },
+ "13": {
+  "t": "Ah, ah~... Well, that's how it is, yeah. Magic... was that aiming a bit too high for now?",
+  "c": "Subaru"
+ },
+ "14": {
+  "t": "――In front of the Appa Shop - Day"
+ },
+ "15": {
+  "t": "Hey there, kid, you're dressed mighty strange. On a journey? What do you say, care to take a look?",
+  "c": "Appa Shopkeeper",
+  "b": [
+   [
+    "Look at the fruit",
+    "This color and shape, it's totally an apple! Does it taste bittersweet like first love here too?"
+   ],
+   [
+    "Look at the sign",
+    "I can understand the language, but I can't read what this says at all"
+   ]
+  ]
+ },
+ "16": {
+  "t": "First love?! Sayin' funny things, kid. That's an appa, an appa.",
+  "c": "Appa Shopkeeper"
+ },
+ "17": {
+  "t": "So, how about an appa?",
+  "c": "Appa Shopkeeper",
+  "b": [
+   [
+    "You can buy it",
+    "Oh, I'll buy it, I'll buy it! I only have 230 yen in loose change, but that should be enough, right?"
+   ],
+   [
+    "Yen won't work",
+    "Sorry, old man. As you can see, I'm a foreigner. Right now, I'm the world's most penniless pauper"
+   ]
+  ]
+ },
+ "18": {
+  "t": "The hell kind of country's money is this? You can't use garbage like this in the Kingdom of Lugunica!",
+  "c": "Appa Shopkeeper"
+ },
+ "19": {
+  "t": "The cold wind of a different society, if not a different world, cuts right through me... Couldn't you be just a little nicer?",
+  "c": "Subaru"
+ },
+ "21": {
+  "t": "――Led by the mysterious girl Shion, Subaru begins exploring the world inside his memories."
+ },
+ "22": {
+  "t": "――Capital Shopping District (Land of Reminiscence) - Day"
+ },
+ "23": {
+  "t": "This is the first place I stood when I came here. Subaru Natsuki, stepping into another world!",
+  "c": "Subaru"
+ },
+ "24": {
+  "t": "Yes. It seems to be a recreation of the capital based on Subaru-san's memories.",
+  "c": "Shion"
+ },
+ "25": {
+  "t": "I somehow recognize the line of shops. Over there is a beastman with animal ears, and over there is a knight in full armor! Whoa, a dragon is running down the street!",
+  "c": "Subaru"
+ },
+ "26": {
+  "t": "You're full of energy, aren't you...",
+  "c": "Shion"
+ },
+ "27": {
+  "t": "Well, duh, it's an otherworld summons!? The calmer I try to be, the more excited I get!",
+  "c": "Subaru"
+ },
+ "28": {
+  "t": "Now then, where is the beautiful summoning girl who summoned me!?",
+  "c": "Subaru"
+ },
+ "29": {
+  "t": "I'll use my hidden cheat skills to win battle after battle, dominate, and climb to the top!",
+  "c": "Subaru"
+ },
+ "30": {
+  "t": "I'm starting to worry that Subaru-san's spirit might completely shatter just from reliving his memories...!",
+  "c": "Shion"
+ },
+ "32": {
+  "t": "Ah, that apple... was it called an appa here? The old man selling them! I vaguely remember him!",
+  "c": "Subaru"
+ },
+ "33": {
+  "t": "Hey~!",
+  "c": "Subaru"
+ },
+ "35": {
+  "t": "What's with the gloomy silence... Isn't that a miserable lack of friendliness for a merchant?",
+  "c": "Subaru"
+ },
+ "36": {
+  "t": "Honestly, Subaru-san...",
+  "c": "Shion"
+ },
+ "37": {
+  "t": "Please don't go rushing off on your own.",
+  "c": "Shion"
+ },
+ "38": {
+  "t": "This person is basically just a background element created to recreate the capital, so they won't speak even if you talk to them.",
+  "c": "Shion"
+ },
+ "39": {
+  "t": "To put it in terms Subaru-san would understand, is he like an NPC mob?",
+  "c": "Shion"
+ },
+ "40": {
+  "t": "Huh, I see... Even so, don't mobs nowadays usually have a repertoire of a couple lines of conversation?",
+  "c": "Subaru"
+ },
+ "41": {
+  "t": "Who benefits from doing something that troublesome? Keeping development costs as low as possible is my creed!",
+  "c": "Shion"
+ },
+ "42": {
+  "t": "That's pretty harsh! This is a story about my memories, right!?",
+  "c": "Subaru"
+ },
+ "43": {
+  "t": "Putting that aside... Looking at this scenery, doesn't anything spark a light in your mind?",
+  "c": "Shion"
+ },
+ "44": {
+  "t": "A spark, huh...",
+  "c": "Subaru"
+ },
+ "45": {
+  "t": "――Ah!",
+  "c": "Subaru"
+ },
+ "46": {
+  "t": "Did it spark?!",
+  "c": "Shion"
+ },
+ "48": {
+  "t": "Found some money! This is money, right? No more being flat broke for me!",
+  "c": "Subaru"
+ },
+ "49": {
+  "t": "Haa... You still lack too many memories, so you really haven't shaken the feeling of having just been summoned to another world...",
+  "c": "Shion"
+ },
+ "50": {
+  "t": "Are you treating me like a problematic kid!?",
+  "c": "Subaru"
+ },
+ "51": {
+  "t": "Let's go look around some more. It seems highly likely that Subaru-san's memories are sealed away somewhere.",
+  "c": "Shion"
+ },
+ "52": {
+  "t": "Why? Who in their right mind would go out of their way to seal my memories?",
+  "c": "Subaru"
+ },
+ "53": {
+  "t": "I think if you re-experience those memories and take them back, the reason will naturally become clear.",
+  "c": "Shion"
+ },
+ "54": {
+  "t": "Analyzing this situation calmly only makes me more anxious...",
+  "c": "Subaru"
+ },
+ "55": {
+  "t": "You're being calm, yet you get excited and anxious... You have quite the extreme emotional swings, don't you...",
+  "c": "Shion"
+ },
+ "56": {
+  "t": "—Back Alleys of the Capital (Land of Reminiscence) - Daytime"
+ },
+ "57": {
+  "t": "They really went all out recreating even a back alley like this.",
+  "c": "Subaru"
+ },
+ "58": {
+  "t": "This world was created based on Subaru-san's memories, so it's only natural that it appears that way to you.",
+  "c": "Shion"
+ },
+ "59": {
+  "t": "I see, I suppose that makes sense...",
+  "c": "Subaru"
+ },
+ "60": {
+  "t": "Well, even so, only a handful of veteran illusionists can recreate things this elaborately! *Ahem*!",
+  "c": "Shion"
+ },
+ "61": {
+  "t": "Huh... But why go to all the trouble of building up a dream world like this?",
+  "c": "Subaru"
+ },
+ "62": {
+  "t": "Well, of course, to blur the line between dream and reality—",
+  "c": "Shion"
+ },
+ "63": {
+  "t": "—Hah!?",
+  "c": "Shion"
+ },
+ "64": {
+  "t": "Blur it, and then what? What the hell is an illusionist, anyway—",
+  "c": "Subaru"
+ },
+ "65": {
+  "t": "A-A-Ah! Subaru-san, please look ahead!",
+  "c": "Shion"
+ },
+ "66": {
+  "t": "Don't try to change the subject with such sheer brute force!?",
+  "c": "Subaru"
+ },
+ "67": {
+  "t": "I may be trying to deflect, but that suspicious-looking trio up ahead takes priority.",
+  "c": "Shion"
+ },
+ "68": {
+  "t": "A shady trio... they're just NPC mobs anyway, right?",
+  "c": "Subaru"
+ },
+ "70": {
+  "t": "Wait, you guys are...!",
+  "c": "Subaru"
+ },
+ "71": {
+  "t": "You remember us, Subaru-san!?",
+  "c": "Shion"
+ },
+ "72": {
+  "t": "It's right on the tip of my tongue... But looking at those faces is starting to piss me off...",
+  "c": "Subaru"
+ },
+ "73": {
+  "t": "It feels like I went through some awful experience, or maybe... yeah, I definitely did! I don't remember the specifics, though!",
+  "c": "Subaru"
+ },
+ "75": {
+  "t": "Are these guys just like other NPC mobs, total scarecrows...",
+  "c": "Subaru"
+ },
+ "76": {
+  "t": "Ah, Subaru-san—wait, no!",
+  "c": "Shion"
+ },
+ "77": {
+  "t": "Eh?",
+  "c": "Subaru"
+ },
+ "79": {
+  "t": "Whoa whoa!? That was close! What the hell is this guy...!",
+  "c": "Subaru"
+ },
+ "80": {
+  "t": "It seems these people have been \"falsified\".",
+  "c": "Shion"
+ },
+ "81": {
+  "t": "Falsified?",
+  "c": "Subaru"
+ },
+ "82": {
+  "t": "Someone must have set a trap to attack us the moment we arrived.",
+  "c": "Shion"
+ },
+ "83": {
+  "t": "A trap means I'm the one being targeted...!",
+  "c": "Subaru"
+ },
+ "84": {
+  "t": "I can't say for sure, but if the enemy can \"falsify\" things, this is a troublesome situation.",
+  "c": "Shion"
+ },
+ "85": {
+  "t": "Jeez... To have assassins sent straight into my head, the me before losing his memories must've been super popular!",
+  "c": "Subaru"
+ },
+ "87": {
+  "t": "—Hk!? Anyway, I just gotta smash these guys to pieces using the Reproducer's power like before, right?",
+  "c": "Subaru"
+ },
+ "89": {
+  "t": "Yes! No need to hold back! Let's blow 'em sky high!",
+  "c": "Shion"
+ },
+ "90": {
+  "t": "Count on you!",
+  "c": "Subaru"
+ },
+ "91": {
+  "t": "Haaaaaaahhhh!?",
+  "c": "Shion"
+ },
+ "93": {
+  "t": "Phew... We beat 'em... Glad they weren't a big deal...",
+  "c": "Subaru"
+ },
+ "94": {
+  "t": "Splendid! Let's keep this momentum going and get used to fighting Replicas as well.",
+  "c": "Shion"
+ },
+ "95": {
+  "t": "Man... The fact that I vaguely remember them means the guys we just fought were Replicas too, right?",
+  "c": "Subaru"
+ },
+ "96": {
+  "t": "Yes, exactly... However, their existence had been rewritten to attack Subaru-san.",
+  "c": "Shion"
+ },
+ "97": {
+  "t": "Among Illusionists, that's a technique known as 'Falsification'.",
+  "c": "Shion"
+ },
+ "98": {
+  "t": "Which means the one who set those guys on me is an Illusionist just like Shion.",
+  "c": "Subaru"
+ },
+ "99": {
+  "t": "――Yes, I believe that's the case.",
+  "c": "Shion"
+ },
+ "100": {
+  "t": "The culprit is likely nearby, so let's go find them.",
+  "c": "Shion"
+ },
+ "101": {
+  "t": "So you're saying someone else has slipped into my memory world... Just imagining it gives me the creeps.",
+  "c": "Subaru"
+ },
+ "102": {
+  "t": "――Got it. Let's catch this bastard right away.",
+  "c": "Subaru"
+ },
+ "103": {
+  "t": "You bet! As we repeat our shared experiences, the places we can smoothly push into will expand too!",
+  "c": "Shion"
+ },
+ "104": {
+  "t": "Awesome! So I just need to progress through 'Recollections (Story)' and 'Land of Reminiscence Exploration (Quests)', right?",
+  "c": "Subaru"
+ },
+ "105": {
+  "t": "That's right! Now then, let's head to the next memory!",
+  "c": "Shion"
+ },
+ "106": {
+  "t": "This is a possibility that could have been."
+ },
+ "107": {
+  "t": "Come on everyone, it's almost time for 'Magical Girl White Gloxinia' to start!",
+  "c": "White Gloxinia"
+ },
+ "108": {
+  "t": "Character Selection"
+ },
+ "109": {
+  "t": "Huh? Penniless? Sorry, but this is a business. If you're just window-shopping, beat it. Shoo, shoo!",
+  "c": "Appa Shopkeeper"
+ },
+ "110": {
+  "t": "An appa costs two copper coins. You're going to be fine if you can't even read something like that?",
+  "c": "Appa Shopkeeper"
+ },
+ "111": {
+  "t": "You idiots--!!",
+  "c": "Dragon Carriage Driver"
+ },
+ "112": {
+  "t": "Oh――, well done!",
+  "c": "Passersby"
+ },
+ "113": {
+  "t": "Watch out!",
+  "c": "Armored Passerby"
+ },
+ "114": {
+  "t": "Oh――, well done!",
+  "c": "Passersby"
+ },
+ "116": {
+  "t": "Even so, there are way too many people! I don't even know who to ask about anything!",
+  "c": "Subaru"
+ },
+ "117": {
+  "t": "――As Subaru looked around to gather information, a girl in distinctive clothing caught his eye."
+ },
+ "118": {
+  "t": "...Hm? That is...",
+  "c": "Subaru"
+ },
+ "120": {
+  "t": "No way... Maid outfits exist in this world too?",
+  "c": "Subaru"
+ },
+ "121": {
+  "t": "To me, a maid was the embodiment of modesty, but...",
+  "c": "Subaru"
+ },
+ "122": {
+  "t": "That's not bad either! Not bad at all!",
+  "c": "Subaru"
+ },
+ "123": {
+  "t": "...Just what do you mean by following me around with such lewd looks in your eyes?",
+  "c": "Pink-haired Girl",
+  "b": [
+   [
+    "apologize and deny",
+    "Oops, bad. But I'm not weird"
+   ],
+   [
+    "honestly admit",
+    "Sorry I missed it! I had no idea that there were maids in this world, so I just..."
+   ]
+  ]
+ },
+ "124": {
+  "t": "...A suspicious person never calls themselves suspicious. In other words, that's how it is.",
+  "c": "Pink-haired Girl"
+ },
+ "125": {
+  "t": "...Fine, I'll let you off. I don't have time to deal with idlers any longer. You beast, get lost immediately.",
+  "c": "Pink-haired Girl"
+ },
+ "126": {
+  "t": "A beast?! Isn't that going a bit too far!",
+  "c": "Subaru"
+ },
+ "127": {
+  "t": "Hah... How troublesome. Because that person got lost, I ended up having to talk to a pervert like you.",
+  "c": "Pink-haired Girl"
+ },
+ "128": {
+  "t": "After beast, now I'm a pervert?! ...Wait, did you just say she's lost?",
+  "c": "Subaru"
+ },
+ "129": {
+  "t": "So what if I did? It's none of your concern, pervert.",
+  "c": "Pink-haired Girl",
+  "b": [
+   [
+    "say you'll help",
+    "Wait, wait, I'll help you too!"
+   ],
+   [
+    "listen to physiognomy",
+    "What kind of person are you looking for?"
+   ]
+  ]
+ },
+ "130": {
+  "t": "As if I'd ask a creep like you for something like that.",
+  "c": "Pink-haired Girl"
+ },
+ "131": {
+  "t": "No need to be so prickly. When someone's in trouble, you help each other out—let's go with that spirit of mutual aid!",
+  "c": "Subaru"
+ },
+ "132": {
+  "t": "You're persistent. Get out of Ram's sight right now. Or would you rather be removed by force?",
+  "c": "Pink-haired Girl"
+ },
+ "133": {
+  "t": "O-Okay, I get it! My bad! So please don't make such a terrifying face.",
+  "c": "Subaru"
+ },
+ "134": {
+  "t": "Hah... Honestly, what a tiring person.",
+  "c": "Ram"
+ },
+ "135": {
+  "t": "Well then, Ram is in a hurry. I pray we never meet again.",
+  "c": "Ram"
+ },
+ "136": {
+  "t": "...And she's gone. Man, what a sharp-tongued maid with zero healing factor whatsoever...",
+  "c": "Subaru"
+ },
+ "137": {
+  "t": "As if I'd tell a first-time meeting pervert.",
+  "c": "Pink-haired Girl"
+ },
+ "138": {
+  "t": "Such strange phrasing. Even if you're lying, you don't seem malicious, but... It's unpleasant, so stop it.",
+  "c": "Pink-haired Girl"
+ }
+}

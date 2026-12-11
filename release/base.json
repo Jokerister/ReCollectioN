@@ -1,0 +1,17 @@
+{
+  "version": "1.1.0",
+  "parts": [
+    {
+      "name": "rezelos.7z.001",
+      "url": "https://github.com/Kumiko7/rezelos-port/releases/download/v1.1/rezelos.7z.001",
+      "size": 1992294400,
+      "sha256": "c60706d0c6e7f054247b62d14a660220f2bddbdfbc6037a0b0374d5d53ef44c0"
+    },
+    {
+      "name": "rezelos.7z.002",
+      "url": "https://github.com/Kumiko7/rezelos-port/releases/download/v1.1/rezelos.7z.002",
+      "size": 1035873020,
+      "sha256": "5a3159c1bcd003c5b5db628378b6b1fd9adeec1ed9aa67335ba1590278fa9aa3"
+    }
+  ]
+}

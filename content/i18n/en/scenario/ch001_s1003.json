@@ -1,0 +1,533 @@
+{
+ "14": {
+  "t": "……？",
+  "c": "Satella (?)"
+ },
+ "30": {
+  "t": "――――。",
+  "c": "Subaru"
+ },
+ "52": {
+  "t": "――――。",
+  "c": "Subaru"
+ },
+ "1": {
+  "t": "──Though he should have been killed by Elsa, Subaru wakes up again without a scratch. Stunned after being met with a cold glare from Satella, whom he reunited with, he is left utterly dazed, but..."
+ },
+ "2": {
+  "t": "──Capital Commercial District - Day"
+ },
+ "3": {
+  "t": "I'll ask you one more time. Why do you call me by the name of the \"Witch of Envy\"?",
+  "c": "Satella",
+  "b": [
+   [
+    "Bewildered",
+    "\"The Witch of Envy\"...? What is that...?"
+   ],
+   [
+    "Justify oneself",
+    "No, I mean... You told me to call you that..."
+   ]
+  ]
+ },
+ "4": {
+  "t": "Don't play dumb! I won't let you pretend you don't know.",
+  "c": "Satella"
+ },
+ "5": {
+  "t": "H-Hey... I was wrong, so I'm sor...",
+  "c": "Subaru"
+ },
+ "6": {
+  "t": "I don't know who put you up to this, but your sense of humor is awful. And playing along with it is just as bad.",
+  "c": "Satella"
+ },
+ "7": {
+  "t": "The symbol of taboo, the \"Witch of Envy.\" To call someone by a name so dreadful it's forbidden to even speak aloud...",
+  "c": "Satella (?)",
+  "b": [
+   [
+    "Deep in thought",
+    "Forbidden to speak aloud? Why would anyone use a name like that...?"
+   ],
+   [
+    "Ask again",
+    "Huh? Wait a second. Does that mean... Satella is a fake name? Then what is your real name..."
+   ]
+  ]
+ },
+ "8": {
+  "t": "How long do you intend to play dumb? I've had enough of this.",
+  "c": "Satella (?)"
+ },
+ "9": {
+  "t": "...If you have no business with me, I'm leaving. I have better things to do.",
+  "c": "Satella (?)"
+ },
+ "10": {
+  "t": "Ah...!",
+  "c": "Subaru"
+ },
+ "11": {
+  "t": "Hehe...!",
+  "c": "???"
+ },
+ "12": {
+  "t": "Felt...!",
+  "c": "Subaru"
+ },
+ "15": {
+  "t": "Ah! No way...!",
+  "c": "Satella (?)"
+ },
+ "16": {
+  "t": "...It's gone!",
+  "c": "Satella (?)"
+ },
+ "17": {
+  "t": "Stolen? Was this distraction meant for... Are you in on this too!?",
+  "c": "Satella (?)",
+  "b": [
+   [
+    "Deny",
+    "W-Wait! It's a misunderstanding!"
+   ],
+   [
+    "Confused",
+    "...Huh? Did she just get pickpocketed? What the hell is going on here?"
+   ]
+  ]
+ },
+ "18": {
+  "t": "I clearly heard you call that girl's name just now! If you're not partners, how do you know it!?",
+  "c": "Satella (?)"
+ },
+ "19": {
+  "t": "No, we can deal with that later, we have to chase her down!",
+  "c": "Satella (?)"
+ },
+ "20": {
+  "t": "Hey, wait a second! I am—",
+  "c": "Subaru"
+ },
+ "21": {
+  "t": "──To clear up the misunderstanding, Subaru gives chase to the silver-haired girl. Flustered and completely losing his composure, he rushes into a back alley, and..."
+ },
+ "22": {
+  "t": "──Capital Back Alleys - Day"
+ },
+ "23": {
+  "t": "Haaah... haaah...",
+  "c": "Subaru"
+ },
+ "24": {
+  "t": "Dammit...! Somebody... be nicer to me...! What kind of other-world summoning is this...!",
+  "c": "Subaru"
+ },
+ "25": {
+  "t": "The hell are you mumbling about?",
+  "c": "Short Thug"
+ },
+ "26": {
+  "t": "If you don't wanna get hurt, hand over what you've got.",
+  "c": "Scrawny Thug",
+  "b": [
+   [
+    "Despondent",
+    "...You've gotta be kidding me."
+   ],
+   [
+    "Irritated",
+    "Give me a break! There's a limit to how thick-headed you can be!"
+   ]
+  ]
+ },
+ "27": {
+  "t": "I get why you're scared, but if you just cooperate, you won't get hurt.",
+  "c": "Scrawny Thug"
+ },
+ "28": {
+  "t": "Get out of my way! There's somewhere I need to go!",
+  "c": "Subaru"
+ },
+ "29": {
+  "t": "──Huh?",
+  "c": "Subaru"
+ },
+ "31": {
+  "t": "Ah, crap, I did it...",
+  "c": "Scrawny Thug"
+ },
+ "32": {
+  "t": "Guaah... ghh...",
+  "c": "Subaru"
+ },
+ "33": {
+  "t": "Hey! You actually stabbed him!?",
+  "c": "Burly Thug"
+ },
+ "34": {
+  "t": "(You've gotta be kidding me... It hurts... It hurts...)",
+  "c": "Subaru"
+ },
+ "35": {
+  "t": "I-I didn't! He just walked right into it on his o—",
+  "c": "Scrawny Thug",
+  "b": [
+   [
+    "Agony",
+    "──Ugh..."
+   ],
+   [
+    "Ask for help",
+    "Somebody... help... me..."
+   ]
+  ]
+ },
+ "36": {
+  "t": "Agh, this is bad. His insides are wrecked, he's gonna die.",
+  "c": "Burly Thug"
+ },
+ "37": {
+  "t": "──Ngh?",
+  "c": "Subaru"
+ },
+ "38": {
+  "t": "(My... cup of instant soup... Old Man Rom should've eaten it... Why...?)",
+  "c": "Subaru"
+ },
+ "39": {
+  "t": "...anything, take... money...",
+  "c": "Short Thug"
+ },
+ "40": {
+  "t": "...Dammit! The guards are... coming!",
+  "c": "Burly Thug"
+ },
+ "41": {
+  "t": "...Let's get out of here! This is bad!",
+  "c": "Scrawny Thug"
+ },
+ "42": {
+  "t": "(It's cold, I can't put any strength into my body...)",
+  "c": "Subaru"
+ },
+ "43": {
+  "t": "(Am I going to die again? Without being able to do a damn thing, again...)",
+  "c": "Subaru"
+ },
+ "44": {
+  "t": "(Again? What do you mean, again? It's over if I die, so why?)",
+  "c": "Subaru"
+ },
+ "45": {
+  "t": "(No good. My head's not working at all. The blood is draining away, and I can't think.)",
+  "c": "Subaru"
+ },
+ "46": {
+  "t": "(At least, something...)",
+  "c": "Subaru"
+ },
+ "47": {
+  "t": "(At least? At least, what?)",
+  "c": "Subaru"
+ },
+ "48": {
+  "t": "(I don't know. But if I just die like this, that girl...)",
+  "c": "Subaru"
+ },
+ "49": {
+  "t": "(That girl... who was that again—?)",
+  "c": "Subaru"
+ },
+ "50": {
+  "t": "——Appa Shop Front - Day"
+ },
+ "51": {
+  "t": "Hey pal, you buying appas?",
+  "c": "Appa Shopkeeper"
+ },
+ "53": {
+  "t": "...Hey, old man. How many times have you seen this face of mine?",
+  "c": "Subaru"
+ },
+ "54": {
+  "t": "How many times? This is the first, obviously. So, pal, you buying appas?",
+  "c": "Appa Shopkeeper"
+ },
+ "55": {
+  "t": "Sorry, but I'm completely, utterly broke!",
+  "c": "Subaru"
+ },
+ "56": {
+  "t": "Get lost, then!",
+  "c": "Appa Shopkeeper"
+ },
+ "57": {
+  "t": "Jeez, you're a hot-headed old man no matter when I meet you...",
+  "c": "Subaru"
+ },
+ "58": {
+  "t": "...Seriously, no matter when I meet you, huh.",
+  "c": "Subaru"
+ },
+ "59": {
+  "t": "It'll be a pain if someone sees us. Hey, let's get out of here fast!",
+  "c": "Burly Thug"
+ },
+ "60": {
+  "t": "——Ambushed by three thugs in an alleyway and stabbed, Subaru regained consciousness to find himself in a bed in an unfamiliar mansion..."
+ },
+ "61": {
+  "t": "——Crusch's Mansion Guest Room - Day"
+ },
+ "62": {
+  "t": "...An unfamiliar ceiling.",
+  "c": "Subaru"
+ },
+ "63": {
+  "t": "Ah, finall〜y awake?",
+  "c": "???"
+ },
+ "64": {
+  "t": "You are... Wait,whoaaa!?",
+  "c": "Subaru"
+ },
+ "65": {
+  "t": "Whoa! A cat-eared beauty from top to bottom! A dreamy cat-eared beauty, for real! Is this the true value of another world?!",
+  "c": "Subaru"
+ },
+ "66": {
+  "t": "Ooh, flattery will get you nowhere. You're a strange kid, nya. Well, I don't hate it, though~",
+  "c": "Cat-eared Girl"
+ },
+ "67": {
+  "t": "So, how are you feeling? Anything weird going on, nya?",
+  "c": "Cat-eared Girl",
+  "b": [
+   [
+    "Where is this?",
+    "Feeling? Well, I'm feeling totally great... Wait, what? Where am I?! This isn't an alleyway..."
+   ],
+   [
+    "It’s a cat ear.”",
+    "Oh... No matter how many times I look, it's real... From the perspective of a top-tier fluff-lover, this floof level is supreme...!"
+   ]
+  ]
+ },
+ "68": {
+  "t": "Yup, yup, looks like you've got a handle on the situation. Not bad, not bad, looking good.",
+  "c": "Cat-eared Girl"
+ },
+ "69": {
+  "t": "That's right! I got stabbed in the alleyway... But there's no wound on my belly...",
+  "c": "Subaru"
+ },
+ "70": {
+  "t": "――It seems you have awakened.",
+  "c": "Androgynous Beauty"
+ },
+ "71": {
+  "t": "Ah...",
+  "c": "Subaru"
+ },
+ "72": {
+  "t": "The Lord Ferris found and treated you. I hear the wound was deep and your condition critical. I believe Ferris's treatment leaves nothing to worry about, but...",
+  "c": "Androgynous Beauty"
+ },
+ "73": {
+  "t": "Aww, Lady Crusch, you're praising me too much. If you say it so straight and cool, Ferri-chan's heart is totally melting~",
+  "c": "Cat-eared Girl",
+  "b": [
+   [
+    "Pay attention to “sama”",
+    "\"Lord\"? That means... Are you the master of that cat-eared kid over there?"
+   ],
+   [
+    "Beware of cat ears",
+    "Um, so that means the cat-eared... Ferris? The kid named Ferris saved me?"
+   ]
+  ]
+ },
+ "74": {
+  "t": "Your head seems clear enough. Still, calling me \"you\"... What a wonderfully refreshing way to be addressed.",
+  "c": "Crusch"
+ },
+ "75": {
+  "t": "Lady Crusch, Lady Crusch, is that really what you're focusing onee?",
+  "c": "Ferris"
+ },
+ "76": {
+  "t": "That means...",
+  "c": "Subaru"
+ },
+ "77": {
+  "t": "Yep, yep. Well, it was just a little whim and coincidence? Leave it to Ferri-chan and it's a breeze♪",
+  "c": "Ferris"
+ },
+ "78": {
+  "t": "That means...",
+  "c": "Subaru"
+ },
+ "79": {
+  "t": "Ferri-chan healed the wound on your belly with magic. And now you're recovering in a luxurious mansion.",
+  "c": "Ferris",
+  "b": [
+   [
+    "Marvel at Ferris",
+    "So you're a cat-eared magic user! That's amazing, that's way too many traits at once!"
+   ],
+   [
+    "thank the great people",
+    "I-I see... I should thank the big shot of this mansion later. Thank you for saving me."
+   ]
+  ]
+ },
+ "80": {
+  "t": "Mhm, yup yup. Well, now, moving right along—",
+  "c": "Ferris"
+ },
+ "81": {
+  "t": "I'm still a bit lost on the situation, but who's the beautiful big sister over there...?",
+  "c": "Subaru"
+ },
+ "82": {
+  "t": "Pardon my delayed introduction. I am Crusch Karsten. Head of the Karsten family and master of this mansion.",
+  "c": "Crusch"
+ },
+ "83": {
+  "t": "And this is Ferris, my knight. He possesses the finest healing magic skills in the kingdom. I welcome you to rest here temporarily and stay at our estate.",
+  "c": "Crusch"
+ },
+ "84": {
+  "t": "Whoa, that is way too much crazy info all at once! The big sister is Crusch-san, a duchess, the family head, and a beauty?!",
+  "c": "Subaru"
+ },
+ "85": {
+  "t": "Ahaha, you're totally confused! That's fine, go ahead and worry away. So, what's your name, hmm?",
+  "c": "Ferris"
+ },
+ "86": {
+  "t": "Ah... My name is Subaru Natsuki. Penniless and down on my luck, I guess?",
+  "c": "Subaru"
+ },
+ "87": {
+  "t": "You don't need to look so anxious, we're not gonna take your money or anything~ Oh, really",
+  "c": "Ferris"
+ },
+ "88": {
+  "t": "――Rescued by Ferris and with his wounds healing, Subaru thinks back on everything that's happened while lying in bed."
+ },
+ "89": {
+  "t": "――Crusch's Mansion - Guest Room, Night"
+ },
+ "90": {
+  "t": "(That girl... Satella... was that a fake name? It was a fake name, right... But why use a fake name...)",
+  "c": "Subaru"
+ },
+ "91": {
+  "t": "(And this wound on my stomach... The story is that the kid named Ferris healed it, but what about before that? What happened back at the loot house?)",
+  "c": "Subaru"
+ },
+ "92": {
+  "t": "(Was I just having a dream? No, for a dream, that was...)",
+  "c": "Subaru"
+ },
+ "93": {
+  "t": "(But if that's true, why am I still alive...?)",
+  "c": "Subaru"
+ },
+ "94": {
+  "t": "(A really nasty dream... Is that the only way to look at it...?)",
+  "c": "Subaru"
+ },
+ "95": {
+  "t": "Subaru-kyun, are you awake~?",
+  "c": "Ferris"
+ },
+ "96": {
+  "t": "Oh, it's Ferris. Yeah, I'm awake.",
+  "c": "Subaru"
+ },
+ "97": {
+  "t": "Just came to check on you... Mhm. You're looking pretty good, nya.",
+  "c": "Ferris"
+ },
+ "98": {
+  "t": "Yeah, the pain's pretty much gone. I can't thank Ferris enough.",
+  "c": "Subaru"
+ },
+ "99": {
+  "t": "Looks like I can move around now, is there anything I can help with? It feels awkward just crashing here.",
+  "c": "Subaru"
+ },
+ "100": {
+  "t": "No~ way. Your wound might be closed, but you're completely lacking blood. So stay put and behave yourself, okay?",
+  "c": "Ferris"
+ },
+ "101": {
+  "t": "Gguh, still a no, huh... I really feel totally fine, though...",
+  "c": "Subaru"
+ },
+ "102": {
+  "t": "Subaru Natsuki. Pardon the intrusion.",
+  "c": "Crusch"
+ },
+ "103": {
+  "t": "Lord Crusch, what brings you here?",
+  "c": "Ferris"
+ },
+ "104": {
+  "t": "Oh, Ferris is here too. Subaru Natsuki, how is your condition?",
+  "c": "Crusch"
+ },
+ "105": {
+  "t": "He was just asking if there was anything he could help with, and I was telling him to rest a bit longer, nya.",
+  "c": "Ferris"
+ },
+ "106": {
+  "t": "I see. Judging by your appearance, your recovery is progressing smoothly.",
+  "c": "Crusch"
+ },
+ "107": {
+  "t": "However, you aren't fully recovered yet, are you? Now is the time to rest your body.",
+  "c": "Crusch"
+ },
+ "108": {
+  "t": "If you wish to repay us, doing so later won't be too late, right?",
+  "c": "Crusch"
+ },
+ "109": {
+  "t": "Exactly. Besides, it'd be a hassle if you wandered around half-healed, so behave yourself until you're properly better, okay?",
+  "c": "Ferris"
+ },
+ "110": {
+  "t": "...Guess you're right. Got it.",
+  "c": "Subaru"
+ },
+ "111": {
+  "t": "Is that a compliment? Are you making fun of me? I can't really tell, nya.",
+  "c": "Ferris"
+ },
+ "112": {
+  "t": "You escape death and wake up, and that's the first thing you care about? Did I find a weird kid?",
+  "c": "Cat-eared Girl"
+ },
+ "113": {
+  "t": "What's with that attitude!?",
+  "c": "Short Thug"
+ },
+ "114": {
+  "t": "You're not accomplices in the theft...? But you know that girl's name? What is going on?",
+  "c": "Satella (?)"
+ },
+ "115": {
+  "t": "I don't know who put these ideas in your head, but I have no obligation to tell you my name.",
+  "c": "Satella (?)"
+ },
+ "116": {
+  "t": "! ...That means――",
+  "c": "Satella"
+ }
+}

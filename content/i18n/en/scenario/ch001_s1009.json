@@ -1,0 +1,559 @@
+{
+ "46": {
+  "t": "………………",
+  "c": "Plainly Dressed Man"
+ },
+ "52": {
+  "t": "…………",
+  "c": "Subaru & Satella"
+ },
+ "63": {
+  "t": "――――",
+  "c": "Satella"
+ },
+ "78": {
+  "t": "！！",
+  "c": "Subaru"
+ },
+ "91": {
+  "t": "――――！",
+  "c": "Subaru"
+ },
+ "105": {
+  "t": "――――",
+  "c": "Subaru"
+ },
+ "106": {
+  "t": "――――",
+  "c": "Subaru"
+ },
+ "1": {
+  "t": "Returning to the scene of the theft, Subaru and the others were lucky enough to have the appa shopkeeper tell them the culprit was a girl named Felt from the slums, so they headed there, but..."
+ },
+ "2": {
+  "t": "-- Slums, Evening"
+ },
+ "3": {
+  "t": "...So that's that. I came here just like the old guy told me to, but is this area considered the slums?",
+  "c": "Subaru"
+ },
+ "4": {
+  "t": "I'm sure it is. Just stepping off the main street, the atmosphere is already quite different.",
+  "c": "Satella"
+ },
+ "5": {
+  "t": "The air, the vibe, and probably the personalities of the people living here, too. Are you sure she's really in a place like this?",
+  "c": "Subaru"
+ },
+ "6": {
+  "t": "Whether you go forward or turn back, you should decide quickly. My time is almost up, you see.",
+  "c": "Puck"
+ },
+ "7": {
+  "t": "What's that? Time's up?",
+  "c": "Subaru"
+ },
+ "8": {
+  "t": "I may look this cute, but I'm a spirit, you know. Just being out here uses up quite a lot of mana.",
+  "c": "Puck"
+ },
+ "9": {
+  "t": "That's why I return to my crystal vessel at night to prepare for when the sun is out. Well, 9 to 5 is the ideal schedule, I suppose.",
+  "c": "Puck",
+  "b": [
+   [
+    "Sympathize",
+    "It sounds like being a spirit is surprisingly tough, even if you can do anything."
+   ],
+   [
+    "Tease",
+    "9 to 5? You sound like a civil servant."
+   ]
+  ]
+ },
+ "10": {
+  "t": "That stings. But I'd like you to forgive me for that. Spirits aren't omnipotent, after all.",
+  "c": "Puck"
+ },
+ "11": {
+  "t": "I'm sorry for pushing you, Puck. But I can't give up on the insignia... I think we have to keep going.",
+  "c": "Satella"
+ },
+ "12": {
+  "t": "I know. But I'm sorry. I've reached my limit...",
+  "c": "Puck",
+  "b": [
+   [
+    "Worry",
+    "The way you're fading out makes it look like you're dying."
+   ],
+   [
+    "Be honest",
+    "It makes me a bit uneasy to have you disappear..."
+   ]
+  ]
+ },
+ "13": {
+  "t": "I pushed my body to the limit to protect my only daughter from a man with such a nasty look in his eyes, you see.",
+  "c": "Puck"
+ },
+ "14": {
+  "t": "Alright, leave it to me after you're gone. I won't let any dangerous guys get near her.",
+  "c": "Subaru"
+ },
+ "15": {
+  "t": "Does that mean you're allowed to make me disappear before I actually fade away?",
+  "c": "Puck"
+ },
+ "16": {
+  "t": "No, it doesn't!",
+  "c": "Subaru"
+ },
+ "17": {
+  "t": "We'll do our best from here on out, so please get some rest, Puck.",
+  "c": "Satella"
+ },
+ "18": {
+  "t": "Don't do anything reckless, promise. If it comes to it, use your Od to summon me.",
+  "c": "Puck"
+ },
+ "19": {
+  "t": "I understand. I'm not a child, I can take care of myself.",
+  "c": "Satella"
+ },
+ "20": {
+  "t": "I wonder about that. My daughter is a bit unreliable in that regard, you see.",
+  "c": "Puck"
+ },
+ "21": {
+  "t": "...That's how it is, so I'm counting on you, Subaru.",
+  "c": "Puck",
+  "b": [
+   [
+    "Agree easily",
+    "Alright, leave it to me. Count on my sixth sense. If I judge it's 'dangerously dangerous', I'll pull us out immediately!"
+   ],
+   [
+    "Show resolve",
+    "Right, time for me to show you what I'm made of."
+   ]
+  ]
+ },
+ "22": {
+  "t": "I don't really understand half of what you're saying, but please do.",
+  "c": "Puck"
+ },
+ "23": {
+  "t": "Well then, good night. Take care.",
+  "c": "Puck"
+ },
+ "24": {
+  "t": "-- Since Puck had fallen asleep, Subaru and Satella continued searching for Felt on their own, but Satella stopped on the path along the river..."
+ },
+ "25": {
+  "t": "-- Slums, Evening"
+ },
+ "26": {
+  "t": "How are we supposed to find Felt from here...? Hm? Are you tired of walking?",
+  "c": "Subaru"
+ },
+ "27": {
+  "t": "No. ...I was thinking of asking the minor spirits around here about that girl named Felt.",
+  "c": "Satella",
+  "b": [
+   [
+    "Go along with it",
+    "Wow, as expected of a spirit arts user. You have spirit friends everywhere!"
+   ],
+   [
+    "Think and speak",
+    "Minor spirits? ...Does that mean they're different from spirits?"
+   ]
+  ]
+ },
+ "28": {
+  "t": "Hmm, they're a bit different from friends. I haven't made a contract with them, I can just talk to them a little.",
+  "c": "Satella"
+ },
+ "29": {
+  "t": "...Minor spirits are beings that haven't become full spirits yet.",
+  "c": "Satella"
+ },
+ "30": {
+  "t": "As time passes and they grow, gaining power and self-awareness, they become proper spirits like Puck.",
+  "c": "Satella"
+ },
+ "31": {
+  "t": "So... I'm going to ask them, so please, be quiet.",
+  "c": "Satella",
+  "b": [
+   [
+    "Be understanding",
+    "O-okay."
+   ],
+   [
+    "Be playful",
+    "Can I talk to them too?"
+   ]
+  ]
+ },
+ "32": {
+  "t": "You want to be friends with spirits? I'm happy to hear that, but it might be difficult right now. Please, don't get in the way and just wait.",
+  "c": "Satella"
+ },
+ "34": {
+  "t": "............ I see. Thank you.",
+  "c": "Satella"
+ },
+ "35": {
+  "t": "Subaru, I got some information.",
+  "c": "Satella",
+  "b": [
+   [
+    "Ask for results",
+    "...What did they say?"
+   ],
+   [
+    "Express impression",
+    "That was amazing! Were those fluffy things all minor spirits? I'm moved!"
+   ]
+  ]
+ },
+ "36": {
+  "t": "O-oh, really? But I'm glad you waited quietly. It would have been terrible if you were noisy while I was talking to them.",
+  "c": "Satella"
+ },
+ "37": {
+  "t": "Huh? Those sparkly things are dangerous? Is that a thing?",
+  "c": "Subaru"
+ },
+ "38": {
+  "t": "They're fine as long as they're under the control of a spirit arts user, but in the worst case, it could lead to a spirit's runaway... and boom.",
+  "c": "Satella"
+ },
+ "39": {
+  "t": "Spirits are scary! Wait, sorry, I got off track. So, what did those minor spirits say?",
+  "c": "Subaru"
+ },
+ "40": {
+  "t": "Hehe, it's good news.",
+  "c": "Satella"
+ },
+ "41": {
+  "t": "A girl matching Felt's description headed down that alleyway... We'll definitely be able to catch up.",
+  "c": "Satella"
+ },
+ "42": {
+  "t": "-- Deep in the slums, Night"
+ },
+ "43": {
+  "t": "It's getting more and more desolate...",
+  "c": "Satella"
+ },
+ "44": {
+  "t": "Does she really live in a place like this?",
+  "c": "Subaru"
+ },
+ "45": {
+  "t": "According to the minor spirits, she said she headed this way, but...",
+  "c": "Satella"
+ },
+ "47": {
+  "t": "Hey, buddy! Is Felt's house down this way?",
+  "c": "Subaru"
+ },
+ "48": {
+  "t": "Huh? Felt? The only thing ahead is Old Man Rom's loot house.",
+  "c": "Plainly Dressed Man"
+ },
+ "49": {
+  "t": "Loot house...?",
+  "c": "Subaru"
+ },
+ "50": {
+  "t": "A shop that deals in stolen goods... Haha. I see, did you guys get something stolen by Felt?",
+  "c": "Plainly Dressed Man"
+ },
+ "51": {
+  "t": "Well, try to negotiate and buy it back. Stay strong!",
+  "c": "Plainly Dressed Man"
+ },
+ "53": {
+  "t": "-- Having obtained information about the loot house where they might be able to retrieve the insignia, Subaru and the others decided to head there immediately, but..."
+ },
+ "54": {
+  "t": "—In front of the loot house, night"
+ },
+ "55": {
+  "t": "...Is this the place? There are no lights on, but there aren't any other buildings that look like it.",
+  "c": "Subaru"
+ },
+ "56": {
+  "t": "Why do we have to pay money to get back something that was stolen from us?",
+  "c": "Satella"
+ },
+ "57": {
+  "t": "Well, anyway, leave this to me. I'll try to negotiate something.",
+  "c": "Subaru"
+ },
+ "58": {
+  "t": "Understood. I'll leave it to you, Subaru.",
+  "c": "Satella",
+  "b": [
+   [
+    "Express surprise",
+    "I understand how you feel, but leave this to me... Wait, what!? Isn't that the classic setup for an argument!?"
+   ],
+   [
+    "Convey a wish",
+    "If you look at me with upturned eyes and say 'Do your best for me,' I'd be even more motivated, you know?"
+   ]
+  ]
+ },
+ "59": {
+  "t": "I couldn't say something so pushy. But... do your best.",
+  "c": "Satella"
+ },
+ "60": {
+  "t": "—Yeah, I will. I'm going in first, so you keep watch outside. I won't be back late, but feel free to eat dinner first.",
+  "c": "Subaru"
+ },
+ "61": {
+  "t": "Don't say such silly things. Be careful.",
+  "c": "Satella"
+ },
+ "62": {
+  "t": "Sure thing. And Satella, don't you dare come inside until I call for you, okay?",
+  "c": "Subaru"
+ },
+ "64": {
+  "t": "...What's wrong?",
+  "c": "Subaru"
+ },
+ "65": {
+  "t": "No... it's nothing. Once you get the insignia back, I'll apologize properly.",
+  "c": "Satella"
+ },
+ "66": {
+  "t": "I don't know what you're planning to apologize for, but I'd be happier with a 'thank you' than an 'I'm sorry'.",
+  "c": "Subaru"
+ },
+ "67": {
+  "t": "It would be even better if it came with a smile.",
+  "c": "Subaru"
+ },
+ "68": {
+  "t": "Dummy.",
+  "c": "Satella"
+ },
+ "69": {
+  "t": "—Inside the loot house, night"
+ },
+ "70": {
+  "t": "Excuse me...",
+  "c": "Subaru"
+ },
+ "71": {
+  "t": "Alright, let's see if a demon or a snake comes out. In fantasy, neither of those is a laughing matter...",
+  "c": "Subaru"
+ },
+ "72": {
+  "t": "But... are all these stolen goods? And why is there nobody here? Dealing in stolen goods and being this careless... that's just too much.",
+  "c": "Subaru"
+ },
+ "73": {
+  "t": "It's as dark in here as the business they run... Hm? Did I just step on something?",
+  "c": "Subaru"
+ },
+ "74": {
+  "t": "What is this? Liquid? It's strangely sticky, and it smells... or is that just the smell of the room?",
+  "c": "Subaru"
+ },
+ "75": {
+  "t": "Hii!",
+  "c": "Subaru"
+ },
+ "77": {
+  "t": "(A, an arm...? No, I must have seen it wrong...)",
+  "c": "Subaru"
+ },
+ "79": {
+  "t": "(It's an arm. Just an arm... why? Isn't it a prop?)",
+  "c": "Subaru"
+ },
+ "80": {
+  "t": "(If it's real, where is the owner of this arm?)",
+  "c": "Subaru"
+ },
+ "81": {
+  "t": "Ah... someone is in the back...",
+  "c": "Subaru"
+ },
+ "82": {
+  "t": "D-dead!?",
+  "c": "Subaru"
+ },
+ "83": {
+  "t": "—Ah, you've found me. Well, that can't be helped. Yes, it really can't be helped...",
+  "c": "???"
+ },
+ "84": {
+  "t": "Guhhh... ah, it's hot.",
+  "c": "Subaru"
+ },
+ "85": {
+  "t": "(This is bad... is all of this my blood?)",
+  "c": "Subaru"
+ },
+ "86": {
+  "t": "Gah.",
+  "c": "Subaru"
+ },
+ "87": {
+  "t": "(This is bad. This is seriously bad.)",
+  "c": "Subaru"
+ },
+ "88": {
+  "t": "...Subaru, what's wrong? Subaru?",
+  "c": "Satella"
+ },
+ "89": {
+  "t": "It's no good... run... quickly...",
+  "c": "Subaru"
+ },
+ "90": {
+  "t": "...!",
+  "c": "Satella"
+ },
+ "92": {
+  "t": "(Too slow, I'm not in time, I'm not strong enough. I, I have to do something—)",
+  "c": "Subaru"
+ },
+ "93": {
+  "t": "(Everything is my fault. Because of me, so—)",
+  "c": "Subaru"
+ },
+ "95": {
+  "t": "—In front of the fruit shop, day"
+ },
+ "96": {
+  "t": "What's the matter, kid? You suddenly look like you've lost your mind.",
+  "c": "Appa Shopkeeper"
+ },
+ "97": {
+  "t": "Huh—?",
+  "c": "Subaru"
+ },
+ "98": {
+  "t": "I'm talking about the appa, the appa. Kid, do you even have money?",
+  "c": "Appa Shopkeeper"
+ },
+ "99": {
+  "t": "Huh—?",
+  "c": "Subaru"
+ },
+ "100": {
+  "t": "Don't 'huh' me! The appa! Are you buying or not!?",
+  "c": "Appa Shopkeeper"
+ },
+ "101": {
+  "t": "No... I told you, I'm a penniless traveler.",
+  "c": "Subaru"
+ },
+ "102": {
+  "t": "Damn it! If you're just window shopping, get lost! I'm trying to run a business here. I don't have time for window shoppers.",
+  "c": "Appa Shopkeeper"
+ },
+ "103": {
+  "t": "...Eh? Eh? What's going on?",
+  "c": "Subaru"
+ },
+ "104": {
+  "t": "...Eh? Eh? What's going on?",
+  "c": "Subaru"
+ },
+ "108": {
+  "t": "Guhhh... ah, it's hot.",
+  "c": "Subaru"
+ },
+ "109": {
+  "t": "W-why are you so surprised?",
+  "c": "Satella"
+ },
+ "110": {
+  "t": "Because usually, this is the part where you say something like, 'Do you really think I'd leave it to a useless person like you?', and I get hurt but resolve myself to try again, right?",
+  "c": "Subaru"
+ },
+ "111": {
+  "t": "I wouldn't say something so mean. It would be a lie to say you haven't been a burden, but...",
+  "c": "Satella"
+ },
+ "112": {
+  "t": "So it's all a lie, then?",
+  "c": "Subaru"
+ },
+ "113": {
+  "t": "...But it's thanks to you, Subaru, that the lost child didn't have to cry. I don't think you're thoughtless, nor do I think you're a liar.",
+  "c": "Satella"
+ },
+ "114": {
+  "t": "That is...",
+  "c": "Subaru"
+ },
+ "115": {
+  "t": "So... I'll try to believe in you. With the mindset that if it goes well, it's a bonus.",
+  "c": "Satella"
+ },
+ "116": {
+  "t": "Heh, that gives me a hundred times more courage. Alright. I'll go take a look. I'll go in first, you keep watch outside.",
+  "c": "Subaru"
+ },
+ "117": {
+  "t": "Yeah, leave it to me. ...Subaru, be careful.",
+  "c": "Satella"
+ },
+ "118": {
+  "t": "I was worried because some time had passed, but it seems we're close to our destination. That's good news.",
+  "c": "Satella"
+ },
+ "119": {
+  "t": "Thank you. I need to focus, so...",
+  "c": "Satella"
+ },
+ "120": {
+  "t": "Subaru, you don't know much about things, so it's easy to misunderstand, but you're actually quite smart. That's right. Spirits and minor spirits are different existences.",
+  "c": "Satella"
+ },
+ "121": {
+  "t": "When you get all worked up like that, it makes me think twice about leaving you alone with my daughter.",
+  "c": "Puck"
+ },
+ "122": {
+  "t": "...? I don't really get it, but don't go thinking anything weird, okay, Subaru?",
+  "c": "Satella"
+ },
+ "123": {
+  "t": "Hey, hey, being alone with a girl is a situation I haven't been in since elementary school. There's no way I could do anything.",
+  "c": "Subaru"
+ },
+ "124": {
+  "t": "That sounds super lame, but it's also super convincing.",
+  "c": "Satella"
+ },
+ "125": {
+  "t": "That's right, it looks like it'll be fine this way.",
+  "c": "Puck"
+ },
+ "126": {
+  "t": "I'm worried about you being so faint-hearted.",
+  "c": "Puck"
+ },
+ "127": {
+  "t": "Subaru, it's okay even if Puck isn't here. You saw that I can use magic, right?",
+  "c": "Satella"
+ },
+ "128": {
+  "t": "Heh heh. To be so concerned about a spirit... Subaru, you really are strange.",
+  "c": "Puck"
+ }
+}

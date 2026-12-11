@@ -1,0 +1,411 @@
+{
+ "60393": {
+  "t": "――",
+  "c": "Subaru"
+ },
+ "57763": {
+  "t": "…………",
+  "c": "Hetaro"
+ },
+ "1": {
+  "t": "――Having secured the cooperation of the inmate boss, Subaru has what he needs. But breaking out still requires more. As he turns things over in his mind..."
+ },
+ "2": {
+  "t": "――Gilmore Prison - Visiting Room, Daytime"
+ },
+ "3": {
+  "t": "A breakout?",
+  "c": "Ram"
+ },
+ "4": {
+  "t": "Yeah. I figured it's the only way we're gonna survive this.",
+  "c": "Subaru"
+ },
+ "5": {
+  "t": "For someone scraping the bottom of an empty barrel, that's a remarkably sensible thought. A drastic method, though.",
+  "c": "Ram",
+  "b": [
+   [
+    "Give a wry smile",
+    "You're as sharp-tongued as ever. Couldn't you try praising me a little more honestly?"
+   ],
+   [
+    "Fall into thought",
+    "Well, we don't have any other options left. Still, man..."
+   ]
+  ]
+ },
+ "6": {
+  "t": "Ha!",
+  "c": "Ram"
+ },
+ "7": {
+  "t": "You're lacking your usual pep. Still mulling something over?",
+  "c": "Ram"
+ },
+ "8": {
+  "t": "It's a prison break we're talking about here. So yeah, I was just wondering if there's anything else we can do...",
+  "c": "Subaru"
+ },
+ "9": {
+  "t": "(Last time, the guards caught onto us way too early...)",
+  "c": "Subaru"
+ },
+ "10": {
+  "t": "(Even if we manage to crawl outside the walls, we'll probably be sitting ducks from the watchtowers.)",
+  "c": "Subaru"
+ },
+ "11": {
+  "t": "(Not getting caught... is impossible. In that case, should I create some kind of distraction like during radio calisthenics...?)",
+  "c": "Subaru"
+ },
+ "12": {
+  "t": "But man... how the hell am I supposed to pull that off...",
+  "c": "Subaru"
+ },
+ "13": {
+  "t": "There is nothing quite as unpleasant as someone talking to themselves and answering their own questions.",
+  "c": "Ram"
+ },
+ "14": {
+  "t": "If you have nothing to ask or request of Ram, I'll be taking my leave.",
+  "c": "Ram"
+ },
+ "15": {
+  "t": "Ah, sorry for holding you up. Give Emilia-tan my best—wait?",
+  "c": "Subaru"
+ },
+ "16": {
+  "t": "Oh, right, Emilia-tan... In that case...!",
+  "c": "Subaru"
+ },
+ "17": {
+  "t": "Parting from Barusu forever right here might not be such a bad thing after all—",
+  "c": "Ram"
+ },
+ "18": {
+  "t": "W-W-Wait a second! My little grey cells just had a brilliant flash of inspiration!",
+  "c": "Subaru"
+ },
+ "19": {
+  "t": "I see... You actually managed to squeeze out a half-baked idea.",
+  "c": "Ram"
+ },
+ "20": {
+  "t": "You said it. Think you can handle it for me?",
+  "c": "Subaru"
+ },
+ "21": {
+  "t": "Very well... I'll at least sound them out. Though I imagine the answer will be an immediate yes.",
+  "c": "Ram"
+ },
+ "22": {
+  "t": "I know I'm one to talk, but please don't push yourself too hard.",
+  "c": "Subaru"
+ },
+ "23": {
+  "t": "Naturally. Ram will be the one to judge that without any mercy.",
+  "c": "Ram"
+ },
+ "24": {
+  "t": "Haha... Should that make me feel secure or uneasy...?",
+  "c": "Subaru"
+ },
+ "25": {
+  "t": "――While once again using radio calisthenics to grab the guards' attention, Subaru and the others steadily push forward with their preparations for the escape."
+ },
+ "26": {
+  "t": "――Gilmore Prison - Exercise Yard, Daytime"
+ },
+ "27": {
+  "t": "Alright, next up is opening your arms from the front and circling them――",
+  "c": "Subaru"
+ },
+ "28": {
+  "t": "One, two, three, four――",
+  "c": "Ricardo"
+ },
+ "29": {
+  "t": "Five, six, seven, eight――",
+  "c": "bald prisoner"
+ },
+ "30": {
+  "t": "What on earth are those guys doing...?",
+  "c": "Godorov"
+ },
+ "31": {
+  "t": "W-Who knows――",
+  "c": "fat guard"
+ },
+ "32": {
+  "t": "――Gilmore Prison - Cafeteria, Nighttime"
+ },
+ "33": {
+  "t": "Tivey, do you have enough to eat? Want a bit of my bread?",
+  "c": "Hetaro"
+ },
+ "34": {
+  "t": "I'm fine, really. Big Brother, you have to eat properly too.",
+  "c": "Tivey"
+ },
+ "35": {
+  "t": "Ah, yeah...",
+  "c": "Hetaro"
+ },
+ "36": {
+  "t": "Good work, you two. How's everything going?",
+  "c": "Subaru"
+ },
+ "37": {
+  "t": "Y-Yes. It's going even smoother than we expected.",
+  "c": "Hetaro"
+ },
+ "38": {
+  "t": "At this rate, we'll have enough keys for everyone by the day of the escape.",
+  "c": "Tivey"
+ },
+ "39": {
+  "t": "My bad. Dumping all the annoying stuff like digging and copying keys onto you guys.",
+  "c": "Subaru"
+ },
+ "40": {
+  "t": "N-No, the Captain isn't really suited for this kind of detailed work anyway...",
+  "c": "Hetaro"
+ },
+ "41": {
+  "t": "I figure the Captain's time to shine starts once the breakout actually begins.",
+  "c": "Tivey"
+ },
+ "42": {
+  "t": "Man, if you'd just told me, I would've helped out too!",
+  "c": "Ricardo"
+ },
+ "43": {
+  "t": "Ah, Captain, good work.",
+  "c": "Hetaro"
+ },
+ "44": {
+  "t": "Nah, Ricardo, you stand out too much for better or worse. Keeping up the radio calisthenics is the best thing you can do for us.",
+  "c": "Subaru"
+ },
+ "45": {
+  "t": "Well, yeah... Moving your body is fine and all, but it leaves a fella a little unsatisfied.",
+  "c": "Ricardo"
+ },
+ "46": {
+  "t": "I'm sure it does for you, but... I'm counting on you.",
+  "c": "Subaru"
+ },
+ "47": {
+  "t": "Is there anything else we can help with right now?",
+  "c": "Tivey"
+ },
+ "48": {
+  "t": "Hmm... Otto's little rat squad still hasn't been able to find the keys to these collars...",
+  "c": "Subaru"
+ },
+ "49": {
+  "t": "(I don't have proof yet, but there's probably a weakness to these collars. If we hit that, we might somehow manage...)",
+  "c": "Subaru"
+ },
+ "50": {
+  "t": "Let's see, besides that...",
+  "c": "Subaru"
+ },
+ "51": {
+  "t": "Isn't it the ultimate theatrical touch? The excitement of being so close to escaping, instantly crushed into despair by a single move on our part...",
+  "c": "Godorov"
+ },
+ "52": {
+  "t": "A drawbridge, huh...",
+  "c": "Subaru"
+ },
+ "53": {
+  "t": "A drawbridge...? What're you talking about?",
+  "c": "Ricardo"
+ },
+ "54": {
+  "t": "Ah right, I forgot to mention the important stuff. Apparently, this prison is right in the dead center of a lake.",
+  "c": "Subaru"
+ },
+ "55": {
+  "t": "You're kidding!",
+  "c": "Ricardo"
+ },
+ "56": {
+  "t": "That is way too much of a bombshell to drop so casually!",
+  "c": "Tivey"
+ },
+ "57": {
+  "t": "O-Oh yeah, when we were brought here, we were blindfolded extra carefully...",
+  "c": "Hetaro"
+ },
+ "58": {
+  "t": "So you mean the problem is figuring out how we're gonna cross the lake?",
+  "c": "Ricardo",
+  "b": [
+   [
+    "That part's fine",
+    "There's a way. There's a bridge, so we can just use that."
+   ],
+   [
+    "More importantly...",
+    "No, we're good on that front since there's a bridge, but..."
+   ]
+  ]
+ },
+ "59": {
+  "t": "Well, I suppose that makes sense. They didn't use any boats or anything to transfer us, so a bridge makes sense.",
+  "c": "Ricardo"
+ },
+ "60": {
+  "t": "Right, but like I said? It seems to be a drawbridge. Meaning the second our breakout gets exposed, they'll just raise it and we're totally screwed.",
+  "c": "Subaru"
+ },
+ "61": {
+  "t": "Of course. If it's built in the middle of a lake specifically to prevent escapes, a drawbridge would make sense...",
+  "c": "Hetaro"
+ },
+ "62": {
+  "t": "Exactly. So if we're planning to cross that bridge, we need to figure out how to get past it.",
+  "c": "Subaru"
+ },
+ "63": {
+  "t": "Logically speaking, there should be some kind of mechanism somewhere to operate the drawbridge.",
+  "c": "Tivey"
+ },
+ "64": {
+  "t": "Once we know where it is, we just gotta figure out how to deal with it!",
+  "c": "Ricardo"
+ },
+ "65": {
+  "t": "You got it. I'll go check out some ideas I have.",
+  "c": "Subaru"
+ },
+ "66": {
+  "t": "Leave it to us, buddy!",
+  "c": "Ricardo"
+ },
+ "67": {
+  "t": "—Gilmore Prison Exercise Yard - Day"
+ },
+ "68": {
+  "t": "Swinging arms and twisting the body—",
+  "c": "Subaru"
+ },
+ "69": {
+  "t": "One, two, three, four—",
+  "c": "Otto"
+ },
+ "70": {
+  "t": "Two-two, three, four—",
+  "c": "Ricardo"
+ },
+ "71": {
+  "t": "What on earth are those guys twisting their bodies for?",
+  "c": "Godorov"
+ },
+ "72": {
+  "t": "W-Who knows...",
+  "c": "fat guard"
+ },
+ "73": {
+  "t": "Hmm?",
+  "c": "Godorov"
+ },
+ "74": {
+  "t": "Hyo! Heave-ho!",
+  "c": "Ricardo"
+ },
+ "75": {
+  "t": "Ricardo, this is a stretching exercise, you don't gotta put that much muscle into it!",
+  "c": "Subaru"
+ },
+ "76": {
+  "t": "No, no, my body's already fully warmed up, so I'm just adding a bit of my own training routine to it.",
+  "c": "Ricardo"
+ },
+ "77": {
+  "t": "Don't just make up your own interpretations and invent a new radio calisthenics routine...",
+  "c": "Subaru"
+ },
+ "78": {
+  "t": "That muscle definition...! They must have undergone some serious, rigorous training.",
+  "c": "Godorov"
+ },
+ "79": {
+  "t": "Y-Yeah...",
+  "c": "skinny prison guard"
+ },
+ "80": {
+  "t": "To think there'd be someone among the prisoners with a physique like that.",
+  "c": "Godorov"
+ },
+ "81": {
+  "t": "Still, it's a shame... No matter how much they train, pretty soon, well, you know?",
+  "c": "Godorov"
+ },
+ "82": {
+  "t": "Yes. As for that matter, everything is proceeding without a hitch.",
+  "c": "fat guard"
+ },
+ "83": {
+  "t": "—Underground Sewers - Day"
+ },
+ "84": {
+  "t": "We did it! We've connected to the sewer pipe...!",
+  "c": "Hetaro"
+ },
+ "85": {
+  "t": "We've finally made it—oof!",
+  "c": "Tivey"
+ },
+ "86": {
+  "t": "Th-This is way stinkier than we anticipated.",
+  "c": "Tivey"
+ },
+ "87": {
+  "t": "Let's use this cloth I brought just in case...",
+  "c": "Hetaro"
+ },
+ "88": {
+  "t": "Well, it's better than nothing, I suppose...?",
+  "c": "Hetaro"
+ },
+ "89": {
+  "t": "More like we have to tell ourselves it's better than nothing, or we won't survive this.",
+  "c": "Tivey"
+ },
+ "90": {
+  "t": "Anyway, let's go tell the Captain and the others...",
+  "c": "Hetaro"
+ },
+ "91": {
+  "t": "That's right. If we don't get back before roll call, all our hard work goes down the drain.",
+  "c": "Tivey"
+ },
+ "92": {
+  "t": "Do you think Big Sis will praise me if things go well...?",
+  "c": "Hetaro"
+ },
+ "93": {
+  "t": "I'm just worried she'll think it's fun and demand to get locked up in a cell herself...",
+  "c": "Tivey"
+ },
+ "94": {
+  "t": "Don't scare me like that, kid. Well then, can't we just use that?",
+  "c": "Ricardo"
+ },
+ "95": {
+  "t": "You say that, but your tone suggests you're still missing something, don't you?",
+  "c": "Ram"
+ },
+ "96": {
+  "t": "I just want to have as many backup plans ready as possible, just in case.",
+  "c": "Subaru"
+ },
+ "97": {
+  "t": "You are certainly cautious. Exactly what are you planning?",
+  "c": "Ram"
+ }
+}

@@ -1,0 +1,641 @@
+{
+ "72679": {
+  "t": "――――",
+  "c": "Beatrice"
+ },
+ "50028": {
+  "t": "――――",
+  "c": "Ferris"
+ },
+ "83620": {
+  "t": "――――",
+  "c": "Elsa"
+ },
+ "62405": {
+  "t": "――",
+  "c": "Patrasche"
+ },
+ "14198": {
+  "t": "――――",
+  "c": "Beatrice"
+ },
+ "34714": {
+  "t": "――――",
+  "c": "Beatrice"
+ },
+ "19705": {
+  "t": "――――",
+  "c": "Subaru"
+ },
+ "64080": {
+  "t": "――――",
+  "c": "Beatrice"
+ },
+ "76721": {
+  "t": "――――",
+  "c": "Beatrice"
+ },
+ "58797": {
+  "t": "――",
+  "c": "Patrasche"
+ },
+ "51521": {
+  "t": "――",
+  "c": "Patrasche"
+ },
+ "88170": {
+  "t": "――",
+  "c": "Patrasche"
+ },
+ "85979": {
+  "t": "――",
+  "c": "Patrasche"
+ },
+ "87747": {
+  "t": "――",
+  "c": "Patrasche"
+ },
+ "34387": {
+  "t": "――",
+  "c": "Patrasche"
+ },
+ "28914": {
+  "t": "――――",
+  "c": "Witch Cultist"
+ },
+ "45209": {
+  "t": "――！！",
+  "c": "Witch Cultist"
+ },
+ "51836": {
+  "t": "――――",
+  "c": "Witch Cultist"
+ },
+ "59010": {
+  "t": "――――",
+  "c": "Witch Cultist"
+ },
+ "77275": {
+  "t": "――――",
+  "c": "Witch Cultist"
+ },
+ "16788": {
+  "t": "――",
+  "c": "Witch Cultist"
+ },
+ "69053": {
+  "t": "――――",
+  "c": "Witch Cultist"
+ },
+ "77899": {
+  "t": "――――？",
+  "c": "Witch Cultist"
+ },
+ "65044": {
+  "t": "――――",
+  "c": "Witch Cultist"
+ },
+ "48932": {
+  "t": "――――",
+  "c": "Witch Cultist"
+ },
+ "1": {
+  "t": "――The party setting out to subdue Petelgeus. Inside the dragon carriage, Subaru shares the plan."
+ },
+ "2": {
+  "t": "――The road leading to the old village of Arlam. Morning."
+ },
+ "3": {
+  "t": "Hurry, hurry, hurry, move, move! We're off!",
+  "c": "Mimi"
+ },
+ "4": {
+  "t": "That dragon wouldn't let anyone but Subaru near it, yet he let Mimi-chan hold the reins.",
+  "c": "Ferris"
+ },
+ "5": {
+  "t": "He was still kinda cool about it, though.",
+  "c": "Subaru"
+ },
+ "6": {
+  "t": "Thanks to that, I can share the plan with everyone along the way. Let's make good use of this time.",
+  "c": "Subaru"
+ },
+ "7": {
+  "t": "Well, that child doesn't seem to pay much attention during strategy meetings anyway. Isn't this just perfect?",
+  "c": "Elsa",
+  "b": [
+   [
+    "Elsa, too",
+    "You can't talk about others when you're no better yourself, you know..."
+   ],
+   [
+    "About Mimi",
+    "Maybe. Her instincts are sharp, so what worries me is that she might be able to move without any of that anyway."
+   ]
+  ]
+ },
+ "8": {
+  "t": "I do what I have to do. I simply enjoy dancing with opponents who look like they'll be fun.",
+  "c": "Elsa"
+ },
+ "9": {
+  "t": "――That's exactly what worries me.",
+  "c": "Subaru"
+ },
+ "10": {
+  "t": "What I want to ask of you, Elsa, is to eliminate the Witch Cultists around Petelgeus along with Mimi.",
+  "c": "Subaru"
+ },
+ "11": {
+  "t": "In any case, wear them down. Make them desperate enough that Petelgeus comes charging out on his own.",
+  "c": "Subaru"
+ },
+ "12": {
+  "t": "What am I being asked to do?",
+  "c": "Ferris"
+ },
+ "13": {
+  "t": "Ferris, I'll have you provide backup for the two of them. Elsa and Mimi should be fine, but some of the Cultists are skilled fighters, after all.",
+  "c": "Subaru"
+ },
+ "14": {
+  "t": "――And what will you do?",
+  "c": "Beatrice"
+ },
+ "15": {
+  "t": "I'll take out Petelgeus when he comes out.",
+  "c": "Subaru"
+ },
+ "16": {
+  "t": "Normally, I think I should be providing backup for Subaru-kun, don't you think?",
+  "c": "Ferris"
+ },
+ "17": {
+  "t": "That's a fair point. But here, let me have my way.",
+  "c": "Subaru"
+ },
+ "18": {
+  "t": "I've worked out a strategy. We have a chance of winning.",
+  "c": "Subaru"
+ },
+ "19": {
+  "t": "I want to settle things with him one-on-one.",
+  "c": "Subaru"
+ },
+ "20": {
+  "t": "Beatrice, just you come with me.",
+  "c": "Subaru"
+ },
+ "21": {
+  "t": "When I kill the body he's currently possessing, I need you to set up a barrier to seal him inside.",
+  "c": "Subaru"
+ },
+ "22": {
+  "t": "I never said Betty could set up such a barrier.",
+  "c": "Beatrice"
+ },
+ "23": {
+  "t": "Sure you can, if it's you.",
+  "c": "Subaru"
+ },
+ "24": {
+  "t": "――I suppose there's no choice. I'll accept.",
+  "c": "Beatrice"
+ },
+ "25": {
+  "t": "……Huh?",
+  "c": "Ferris"
+ },
+ "52": {
+  "t": "It's just my own self-satisfaction, so don't worry about it. I just want to make sure I have no regrets.",
+  "c": "Subaru"
+ },
+ "53": {
+  "t": "Big bro, do your best not to die, okay!",
+  "c": "Mimi"
+ },
+ "54": {
+  "t": "Ah! You still haven't treated me to a hamburger! You can't die!",
+  "c": "Mimi"
+ },
+ "55": {
+  "t": "Come to think of it, I did promise that. Completely forgot.",
+  "c": "Subaru"
+ },
+ "56": {
+  "t": "Sure thing. Once we get back to the capital safely.",
+  "c": "Subaru"
+ },
+ "57": {
+  "t": "Ooh!",
+  "c": "Mimi"
+ },
+ "58": {
+  "t": "Beatrice.",
+  "c": "Subaru"
+ },
+ "59": {
+  "t": "The endgame's in your hands. I'm counting on you.",
+  "c": "Subaru"
+ },
+ "60": {
+  "t": "You, on the other hand, had better not forget your promise with Betty, I suppose.",
+  "c": "Beatrice"
+ },
+ "61": {
+  "t": "Yeah, of course.",
+  "c": "Subaru"
+ },
+ "62": {
+  "t": "Well then, we'll be going on ahead.",
+  "c": "Elsa"
+ },
+ "63": {
+  "t": "The three serving as the decoy—Elsa, Mimi, and Ferris—head deeper into the forest."
+ },
+ "64": {
+  "t": "Left behind at the scene are Subaru, Beatrice, and Patrasche—two people and one ground dragon."
+ },
+ "65": {
+  "t": "Patrasche, when the battle starts, you leave this place.",
+  "c": "Subaru"
+ },
+ "66": {
+  "t": "So you don't get caught up in the fighting, just in case.",
+  "c": "Subaru"
+ },
+ "67": {
+  "t": "As for where... yeah, Rom-ji's place. He'll definitely take care of you.",
+  "c": "Subaru"
+ },
+ "68": {
+  "t": "You can make it there on your own without getting lost, right? You're way smarter than me, after all.",
+  "c": "Subaru"
+ },
+ "69": {
+  "t": "Don't make that face. No matter what, you're my number one partner.",
+  "c": "Subaru"
+ },
+ "70": {
+  "t": "Thanks for everything up until now.",
+  "c": "Subaru"
+ },
+ "71": {
+  "t": "At her master's words, which evoke a final farewell, the ground dragon turns a look that seems to protest."
+ },
+ "72": {
+  "t": "No, that's not it. I'm not just sending you away. There's one important job I need to ask of you.",
+  "c": "Subaru"
+ },
+ "73": {
+  "t": "I'll explain it now. Listen up. It's a critical mission.",
+  "c": "Subaru"
+ },
+ "74": {
+  "t": "So that's how it is. It's an important job only you can do, right?",
+  "c": "Subaru"
+ },
+ "75": {
+  "t": "Will you take it on?",
+  "c": "Subaru"
+ },
+ "76": {
+  "t": "Hearing Subaru's request, the faithful ground dragon nodded."
+ },
+ "102": {
+  "t": "At that flawless command, the Sin Archbishop of Sloth was moved to tears."
+ },
+ "103": {
+  "t": "Ohh... what a diligent sight...!",
+  "c": "Petelgeuse"
+ },
+ "104": {
+  "t": "—Hehe.",
+  "c": "Elsa"
+ },
+ "105": {
+  "t": "A Witch Cultist's sword crossed with Elsa's blade."
+ },
+ "106": {
+  "t": "The clash of steel against steel echoed through the forest, and the two exchanged several blows—."
+ },
+ "107": {
+  "t": "—Hmph!",
+  "c": "Elsa"
+ },
+ "108": {
+  "t": "The cultist's sword shattered near the guard, and Elsa's vicious edge sank into the man's abdomen."
+ },
+ "109": {
+  "t": "As fresh blood spurted forth, the intestines caught on the blade's tip were dragged out through the wound."
+ },
+ "111": {
+  "t": "—Wonderful. You weren't bad, you know.",
+  "c": "Elsa"
+ },
+ "112": {
+  "t": "Elsa's excited voice no longer reached the ears of her opponent."
+ },
+ "113": {
+  "t": "—It seems you'll keep me entertained for a while longer.",
+  "c": "Elsa"
+ },
+ "115": {
+  "t": "Wooaah! Lots of black stuff! That's gross!",
+  "c": "Mimi"
+ },
+ "116": {
+  "t": "The cultists released their magic all at once. Mimi evaded it with an agile twist of her body and fled deep into the thicket."
+ },
+ "117": {
+  "t": "Oni-san, over here—!",
+  "c": "Mimi"
+ },
+ "118": {
+  "t": "Provoked by Mimi, the cultists headed into the thicket. However—"
+ },
+ "119": {
+  "t": "Suddenly, Mimi's small body vanished."
+ },
+ "120": {
+  "t": "The cultists searched for the beastfolk girl, then heard a young girl's voice overhead."
+ },
+ "121": {
+  "t": "Hisss—! Doooooom!",
+  "c": "Mimi"
+ },
+ "122": {
+  "t": "Leaping out from atop a tree branch, Mimi burned the cultists to ash with a massive fire spell."
+ },
+ "123": {
+  "t": "Seigi is gonna win!",
+  "c": "Mimi"
+ },
+ "124": {
+  "t": "However, one cultist suddenly rose to his feet and slashed at Mimi with the blade in his hand."
+ },
+ "125": {
+  "t": "—Owie! Uwaah!",
+  "c": "Mimi"
+ },
+ "126": {
+  "t": "—Hmph!?",
+  "c": "Witch Cultist"
+ },
+ "127": {
+  "t": "Mimi quickly counterattacked and took down her enemy, but then realized that the wound on her back was far more severe than she had expected."
+ },
+ "128": {
+  "t": "Ahh, this is kinda bad...?",
+  "c": "Mimi"
+ },
+ "77": {
+  "t": "――All right. I'm counting on you, partner.",
+  "c": "Subaru"
+ },
+ "78": {
+  "t": "Subaru patted Patrasche once, then walked toward Beatrice, who was waiting for him."
+ },
+ "79": {
+  "t": "――Wait here for me."
+ },
+ "80": {
+  "t": "Patrasche understood the meaning of the words his master always spoke before heading into battle—words that were absent this time."
+ },
+ "81": {
+  "t": "Patrasche cried out toward Subaru's retreating back, in a muffled voice so as not to alert the enemy."
+ },
+ "82": {
+  "t": "――I'll be waiting."
+ },
+ "83": {
+  "t": "――That he would fulfill his duty and keep waiting for Subaru's return."
+ },
+ "84": {
+  "t": "――The final showdown between Subaru and the others and Petelgeuse begins."
+ },
+ "85": {
+  "t": "――Forest near Old Arlam Village, midday"
+ },
+ "86": {
+  "t": "――Fufu.",
+  "c": "Elsa"
+ },
+ "87": {
+  "t": "――Hah!?",
+  "c": "Witch Cultist"
+ },
+ "88": {
+  "t": "――Sneaky special move! Boom!!",
+  "c": "Mimi"
+ },
+ "89": {
+  "t": "――Gyaah!?",
+  "c": "Witch Cultist"
+ },
+ "90": {
+  "t": "Elsa's blade and Mimi's magic. The two Witch Cultists perished before they could grasp what was happening to them."
+ },
+ "91": {
+  "t": "However, the explosion and death cries echoing through the forest alerted the other Witch Cultists to their presence."
+ },
+ "92": {
+  "t": "――Oh my? Just what in the world was that sound, DESU!?",
+  "c": "Petelgeuse"
+ },
+ "93": {
+  "t": "That sound was magic. Moreover, the faint death cry I heard belonged to the diligent left hand...",
+  "c": "Petelgeuse"
+ },
+ "94": {
+  "t": "Aah! ...That is to say. We are being attacked! Is that what this means, DESU!?",
+  "c": "Petelgeuse"
+ },
+ "95": {
+  "t": "Petelgeuse opened his Gospel, burying his face in it as he verified the writings within."
+ },
+ "96": {
+  "t": "Aah... aah! As I thought, it's not written! It's not written!",
+  "c": "Petelgeuse"
+ },
+ "97": {
+  "t": "A mysterious assailant standing in the midst of the trial, seeking to thwart it! This is truly a trial! It must be a trial, DESU!",
+  "c": "Petelgeuse"
+ },
+ "98": {
+  "t": "She is testing my—our love! We must repay her grace! To answer her love, diligently, love love love, YES!",
+  "c": "Petelgeuse"
+ },
+ "99": {
+  "t": "――Now, let us go, DESU! O diligent disciples of love!",
+  "c": "Petelgeuse"
+ },
+ "100": {
+  "t": "Loathe sloth, spit upon sloth, crush sloth, and diligently, diligently face the trial, DESU!",
+  "c": "Petelgeuse"
+ },
+ "101": {
+  "t": "The Witch Cultists followed Petelgeuse's instructions and set out to subjugate the assailants."
+ },
+ "26": {
+  "t": "What's with that?",
+  "c": "Subaru"
+ },
+ "27": {
+  "t": "Oh, no, it's nothing. I just found it unexpected that you'd honestly ask Beatrice-chan for help.",
+  "c": "Ferris"
+ },
+ "28": {
+  "t": "Tch.",
+  "c": "Subaru"
+ },
+ "29": {
+  "t": "Anyway, Beatrice-chan sets up the barrier, and then we use the Life Sword on the real body trapped inside it. Got it?",
+  "c": "Ferris"
+ },
+ "30": {
+  "t": "As I thought, the biggest obstacle is you defeating Petelgeus one-on-one.",
+  "c": "Elsa"
+ },
+ "31": {
+  "t": "Didn't I say I've got a strategy worked out? Just watch me do it...!",
+  "c": "Subaru"
+ },
+ "32": {
+  "t": "For that very purpose, I've lived these past twenty years.",
+  "c": "Subaru"
+ },
+ "33": {
+  "t": "—Forest near the old village of Arlam—Daytime"
+ },
+ "35": {
+  "t": "Footprints here! So many of them! And the smell of that creepy Jahauck!",
+  "c": "Mimi"
+ },
+ "36": {
+  "t": "Thanks, Mimi. Looks like Rom-douji's info was right after all.",
+  "c": "Subaru"
+ },
+ "37": {
+  "t": "The plan's just like we discussed. You all go ahead of us.",
+  "c": "Subaru"
+ },
+ "38": {
+  "t": "Big bro, Mimi wasn't listening!",
+  "c": "Mimi"
+ },
+ "39": {
+  "t": "Follow the scary big bro, and the second you find the bad guys, blow them away!",
+  "c": "Subaru"
+ },
+ "40": {
+  "t": "Yay! Simple and clear! Mimi totally understands!",
+  "c": "Mimi"
+ },
+ "41": {
+  "t": "Subaru looked at his four companions once more."
+ },
+ "42": {
+  "t": "Once the operation starts, everyone except Beatrice is to act on their own judgment.",
+  "c": "Subaru"
+ },
+ "43": {
+  "t": "Since this might be the last time we all see each other, let me say this first.",
+  "c": "Subaru"
+ },
+ "44": {
+  "t": "Thanks for sticking with me this far.",
+  "c": "Subaru"
+ },
+ "45": {
+  "t": "Hm?",
+  "c": "Mimi"
+ },
+ "46": {
+  "t": "Wait. I don't mind if Subaru-kun dies at this point, but before that, you had better keep your promise.",
+  "c": "Ferris"
+ },
+ "47": {
+  "t": "I'll keep my promise. I'm not exactly planning to go and die on purpose, either.",
+  "c": "Subaru"
+ },
+ "48": {
+  "t": "Besides, if we told you before the operation, you'd run off the second you could, wouldn't you?",
+  "c": "Subaru"
+ },
+ "49": {
+  "t": "—You know me well, don't you?",
+  "c": "Ferris"
+ },
+ "50": {
+  "t": "Fine. We've come this far, so I'll stick with you till the end.",
+  "c": "Ferris"
+ },
+ "51": {
+  "t": "You have no reason to thank me. I'm simply doing my job and taking payment for it.",
+  "c": "Elsa"
+ },
+ "129": {
+  "t": "Mimi-chan!",
+  "c": "Ferris"
+ },
+ "130": {
+  "t": "Oh?",
+  "c": "Mimi"
+ },
+ "131": {
+  "t": "Whoa! It hurts! But I can still fight! All better now!",
+  "c": "Mimi"
+ },
+ "132": {
+  "t": "Come on... don't get so careless, okay?",
+  "c": "Ferris"
+ },
+ "133": {
+  "t": "Oh! With this, I can get hurt as much as I want!",
+  "c": "Mimi"
+ },
+ "134": {
+  "t": "I wasn't listening...",
+  "c": "Ferris"
+ },
+ "135": {
+  "t": "More of them showed up! I'll beat you all up!",
+  "c": "Mimi"
+ },
+ "136": {
+  "t": "Mimi rushed toward the newly appeared Witch Cultists."
+ },
+ "137": {
+  "t": "As Ferris watched her go, what worried him was not Mimi."
+ },
+ "138": {
+  "t": "--Subaru-kun.",
+  "c": "Ferris"
+ },
+ "139": {
+  "t": "If you don't keep your promise, I won't let you off easy, okay?",
+  "c": "Ferris"
+ },
+ "140": {
+  "t": "Your body moves before you even have time to think, and it turns out to be the right thing to do. I'm jealous.",
+  "c": "Ferris"
+ },
+ "141": {
+  "t": "Ah... --Wait, we're getting off track. Let's have a strategy meeting.",
+  "c": "Subaru"
+ },
+ "48803": {
+  "t": "--Gah!",
+  "c": "Witch Cultist"
+ },
+ "70536": {
+  "t": "--?!",
+  "c": "Witch Cultist"
+ },
+ "25199": {
+  "t": "--!!",
+  "c": "Witch Cultist"
+ }
+}

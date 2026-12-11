@@ -1,0 +1,882 @@
+{
+ "34100": {
+  "t": "――――",
+  "c": "Ferris"
+ },
+ "55611": {
+  "t": "――――",
+  "c": "Beatrice"
+ },
+ "64938": {
+  "t": "――――",
+  "c": "Beatrice"
+ },
+ "74649": {
+  "t": "――――",
+  "c": "Subaru"
+ },
+ "33482": {
+  "t": "――――",
+  "c": "Subaru"
+ },
+ "77509": {
+  "t": "――――",
+  "c": "Subaru"
+ },
+ "38959": {
+  "t": "――――",
+  "c": "Beatrice"
+ },
+ "64801": {
+  "t": "――――",
+  "c": "Subaru"
+ },
+ "70902": {
+  "t": "――――",
+  "c": "Subaru"
+ },
+ "84435": {
+  "t": "――――",
+  "c": "Ferris"
+ },
+ "40386": {
+  "t": "――――",
+  "c": "Subaru"
+ },
+ "63766": {
+  "t": "――――",
+  "c": "Subaru"
+ },
+ "14974": {
+  "t": "――――",
+  "c": "Subaru"
+ },
+ "76432": {
+  "t": "――――",
+  "c": "Subaru"
+ },
+ "23637": {
+  "t": "――――",
+  "c": "Subaru"
+ },
+ "50023": {
+  "t": "――――",
+  "c": "Subaru"
+ },
+ "49452": {
+  "t": "――――",
+  "c": "Beatrice"
+ },
+ "31016": {
+  "t": "――――",
+  "c": "Beatrice"
+ },
+ "86732": {
+  "t": "――――",
+  "c": "Subaru"
+ },
+ "46054": {
+  "t": "――――",
+  "c": "Beatrice"
+ },
+ "1": {
+  "t": "—At last, Subaru and the others arrived at the treasure vault of the Riberk estate. However, all that was inside the vault was worthless junk..."
+ },
+ "2": {
+  "t": "—Riberk Manor's treasure vault, night"
+ },
+ "3": {
+  "t": "Damn it...",
+  "c": "Subaru"
+ },
+ "4": {
+  "t": "We came all this way, and it was a wasted trip after all...?",
+  "c": "Subaru",
+  "b": [
+   [
+    "Lash out",
+    "Damn it—!"
+   ],
+   [
+    "Hang my head",
+    "Why the hell...!"
+   ]
+  ]
+ },
+ "5": {
+  "t": "Stop it, Subaru-kun. Getting angry and taking it out on yourself won't change anything.",
+  "c": "Ferris"
+ },
+ "6": {
+  "t": "Shut up!! You're just worried because the thing you're after is inside my head!",
+  "c": "Subaru"
+ },
+ "7": {
+  "t": "What, taking it out on me?",
+  "c": "Ferris"
+ },
+ "8": {
+  "t": "That's right. Of course it is. If you think about it normally, there's no other reason to be worried about Subaru-kun.",
+  "c": "Ferris"
+ },
+ "9": {
+  "t": "I'd like you to be a little more aware of how you're treating me, Subaru-kun.",
+  "c": "Ferris"
+ },
+ "10": {
+  "t": "Nn! Here! Something's suspicious!",
+  "c": "Mimi"
+ },
+ "11": {
+  "t": "In the tense air, Mimi's somewhat goofy voice rang out."
+ },
+ "12": {
+  "t": "—Mimi?",
+  "c": "Subaru"
+ },
+ "13": {
+  "t": "Now that you mention it, she's been quiet all this time, hasn't she?",
+  "c": "Elsa"
+ },
+ "14": {
+  "t": "Mimi lifted one of the floor tiles she had been searching in the treasure vault."
+ },
+ "15": {
+  "t": "That's—",
+  "c": "Subaru"
+ },
+ "16": {
+  "t": "When the group peered inside, there was a treasure chest with talismans pasted on it."
+ },
+ "17": {
+  "t": "Got it—!",
+  "c": "Mimi"
+ },
+ "18": {
+  "t": "Mimi held the treasure chest overhead. Subaru took it and gently set it on the floor."
+ },
+ "19": {
+  "t": "These talismans are...",
+  "c": "Subaru"
+ },
+ "20": {
+  "t": "A magic circle for a barrier that cuts off the presence of mana, I suppose?",
+  "c": "Beatrice"
+ },
+ "21": {
+  "t": "It's meant to keep anyone from sensing what's inside this chest. How annoyingly clever, in fact.",
+  "c": "Beatrice"
+ },
+ "22": {
+  "t": "Beatrice muttered an incantation, negated the talismans' effect, and tore them off."
+ },
+ "23": {
+  "t": "Even Beatrice-chan didn't notice, so you did well to spot it, ne.",
+  "c": "Ferris"
+ },
+ "25": {
+  "t": "Ehehe! Mimi's sharp! Mimi's intuition is razor-sharp!",
+  "c": "Mimi"
+ },
+ "26": {
+  "t": "Anyway, I'm opening it...",
+  "c": "Subaru"
+ },
+ "27": {
+  "t": "Subaru nervously opened the treasure chest."
+ },
+ "28": {
+  "t": "Inside was a dagger wrapped in talismans from tip to pommel, as if bound in bandages."
+ },
+ "29": {
+  "t": "This is—",
+  "c": "Beatrice"
+ },
+ "30": {
+  "t": "Beatrice's voice rising slightly, she picked up the dagger from the chest."
+ },
+ "31": {
+  "t": "There's no mistake... It's the 'Life Sword,' in fact.",
+  "c": "Beatrice"
+ },
+ "32": {
+  "t": "Life Sword?",
+  "c": "Subaru"
+ },
+ "33": {
+  "t": "The Life Sword, Zeam...",
+  "c": "Ferris"
+ },
+ "34": {
+  "t": "It's one of the ten special swords renowned throughout the world—the 'Life Sword,' Zeam.",
+  "c": "Ferris"
+ },
+ "35": {
+  "t": "The 'Dragon Sword' Reid, worn by the 'Sword Saint,' is counted among them too, isn't it?",
+  "c": "Elsa"
+ },
+ "36": {
+  "t": "I see, so that's his...",
+  "c": "Subaru"
+ },
+ "37": {
+  "t": "It looks like it's sealed tightly, but it can be used, right?",
+  "c": "Subaru"
+ },
+ "38": {
+  "t": "There's no problem. If we tear off all these talismans, it's over, in fact.",
+  "c": "Beatrice"
+ },
+ "39": {
+  "t": "It's too much for you to handle, so wait a moment, I suppose.",
+  "c": "Beatrice"
+ },
+ "40": {
+  "t": "Beatrice began to undo the Life Sword's seal—just then—."
+ },
+ "41": {
+  "t": "—!? Little girl, look out—!",
+  "c": "Mimi"
+ },
+ "42": {
+  "t": "Mimi suddenly shoved Beatrice."
+ },
+ "43": {
+  "t": "—! What are you doing all of a sudden—",
+  "c": "Beatrice"
+ },
+ "44": {
+  "t": "Before Beatrice could finish speaking, a soul flame shot out from the treasure chest that had held the Life Sword."
+ },
+ "45": {
+  "t": "The soul flame passed through where she had been standing, wrapped itself in something like black mist, and took human form."
+ },
+ "46": {
+  "t": "Ooooh... oooooh, ooooooh...",
+  "c": "black figure"
+ },
+ "47": {
+  "t": "What the...? What the hell is that—",
+  "c": "Subaru"
+ },
+ "48": {
+  "t": "I won't... give it... I won't give it! Every treasure here is mine...!",
+  "c": "black figure"
+ },
+ "49": {
+  "t": "—It seems Count Riberk himself has made an appearance.",
+  "c": "Elsa"
+ },
+ "50": {
+  "t": "What do you mean? I don't believe in things like Hollows.",
+  "c": "Ferris"
+ },
+ "51": {
+  "t": "That's less a Hollow and more an evil spirit, I suppose.",
+  "c": "Beatrice"
+ },
+ "52": {
+  "t": "Most likely, he made a contract while still alive and kept only his grudge alive—a mass of obsession, I suppose.",
+  "c": "Beatrice"
+ },
+ "53": {
+  "t": "If you call that a Riberk Hollow, then it's not impossible to call it that, but in any case, it's nothing but foolish, in fact.",
+  "c": "Beatrice"
+ },
+ "54": {
+  "t": "Oooooooooohhh!",
+  "c": "reverb hollow"
+ },
+ "55": {
+  "t": "When the Riberk Hollow shouted, all the junk stored in the treasure vault rose into the air and attacked Subaru and the others."
+ },
+ "56": {
+  "t": "Poltergeist!?",
+  "c": "Subaru"
+ },
+ "57": {
+  "t": "He seems desperate not to let his treasures be taken.",
+  "c": "Elsa"
+ },
+ "59": {
+  "t": "Jeez! Mabeasts were already enough! Jeez!",
+  "c": "Ferris"
+ },
+ "60": {
+  "t": "You bastard! I'm not handing this over...! This—this sword is mine—!!",
+  "c": "Subaru"
+ },
+ "61": {
+  "t": "Taaah—!",
+  "c": "Mimi"
+ },
+ "62": {
+  "t": "Elsa and Mimi swiftly knocked down the flying furniture and furnishings one after another."
+ },
+ "63": {
+  "t": "Subaru also drew his sword and used his prosthetic left arm as a shield to protect Beatrice and Ferris."
+ },
+ "64": {
+  "t": "Hah!",
+  "c": "Subaru"
+ },
+ "65": {
+  "t": "He struck down plates, forks, knives, and other tableware flying at him one after another."
+ },
+ "66": {
+  "t": "Their speed wasn't that great, and even Subaru's reflexes could handle them, but there were many."
+ },
+ "67": {
+  "t": "To support Subaru, pitch-black arrows made of magic appeared above Beatrice's head."
+ },
+ "68": {
+  "t": "The moment he caught sight of them, a sharp voice burst from Subaru that surprised even himself."
+ },
+ "69": {
+  "t": "Beatrice, don't interfere!",
+  "c": "Subaru"
+ },
+ "70": {
+  "t": "Again!? Subaru-kun, what are you thinking in this situation!?",
+  "c": "Ferris"
+ },
+ "71": {
+  "t": "Subaru doesn't answer. At that moment, a knife pierced through his right side."
+ },
+ "72": {
+  "t": "—Guh!?",
+  "c": "Subaru"
+ },
+ "73": {
+  "t": "Subaru-kun!",
+  "c": "Ferris"
+ },
+ "74": {
+  "t": "Ferris immediately pulled out the knife and healed the wound with healing magic."
+ },
+ "75": {
+  "t": "Jeez, trying to look cool at this point, it's all too late! Don't be stupid!",
+  "c": "Ferris"
+ },
+ "76": {
+  "t": "It's not like I was trying to...",
+  "c": "Subaru"
+ },
+ "161": {
+  "t": "She's a kid inside and out, so she's a kid, right?",
+  "c": "Ferris"
+ },
+ "162": {
+  "t": "I'm not here for a Zen riddle. If you've got time to flap your mouth, put your hands to work.",
+  "c": "Subaru"
+ },
+ "163": {
+  "t": "Unable to just watch Mimi, who was liable to pick up any old junk, Elsa and Beatrice had joined in the search for magic stones too."
+ },
+ "164": {
+  "t": "Never mind that—come over here a moment.",
+  "c": "Ferris"
+ },
+ "165": {
+  "t": "Huh? Ah, wa—",
+  "c": "Subaru"
+ },
+ "166": {
+  "t": "What the heck, dragging me off to a place like this out of nowhere...",
+  "c": "Subaru"
+ },
+ "167": {
+  "t": "It's about Beatrice-chan.",
+  "c": "Ferris"
+ },
+ "168": {
+  "t": "What in the world are you thinking? Both back in the forest and just now.",
+  "c": "Ferris"
+ },
+ "170": {
+  "t": "I'd be in trouble if you went and died on me, Subaru-kun. Could you stop trying to look cool and rush off to your death?",
+  "c": "Ferris"
+ },
+ "171": {
+  "t": "It's not like I'm trying to look cool, or dying to get myself killed.",
+  "c": "Subaru"
+ },
+ "172": {
+  "t": "Then why?",
+  "c": "Ferris"
+ },
+ "174": {
+  "t": "I went out of my way to bring you somewhere Beatrice-chan isn't, so I'd like a proper answer.",
+  "c": "Ferris"
+ },
+ "175": {
+  "t": "That's—",
+  "c": "Subaru"
+ },
+ "176": {
+  "t": "Even I, still...",
+  "c": "Subaru"
+ },
+ "177": {
+  "t": "Huh? This isn't the time to be taking it easy, you know.",
+  "c": "Ferris"
+ },
+ "178": {
+  "t": "Think about it. These are your own feelings, aren't they?",
+  "c": "Ferris"
+ },
+ "179": {
+  "t": "I... am...",
+  "c": "Subaru"
+ },
+ "180": {
+  "t": "I'm here for revenge."
+ },
+ "181": {
+  "t": "To kill Petelgeuse. To avenge Rem."
+ },
+ "182": {
+  "t": "Everything else, I threw away. There's nothing left for me to lose—"
+ },
+ "183": {
+  "t": "You don't want Beatrice-chan to fight, do you?",
+  "c": "Ferris"
+ },
+ "184": {
+  "t": "Seeing Subaru falter, Ferris told him."
+ },
+ "185": {
+  "t": "Those words cleared Subaru's vision like lifting fog."
+ },
+ "186": {
+  "t": "That's right."
+ },
+ "187": {
+  "t": "For Subaru, who believed he had lost everything, Beatrice alone was his link to twenty years ago—"
+ },
+ "188": {
+  "t": "to the happy days back then."
+ },
+ "189": {
+  "t": "He doesn't want to expose Beatrice to danger. He wants Beatrice to stay safe."
+ },
+ "190": {
+  "t": "Once he became aware of it, it was hard to look away—"
+ },
+ "191": {
+  "t": "That impulse existed inside Subaru, strong and deeply rooted."
+ },
+ "192": {
+  "t": "Saying 'come with me,' saying 'lend me your strength'—",
+  "c": "Subaru"
+ },
+ "193": {
+  "t": "Hurting her so much, and yet not wanting her to get hurt—",
+  "c": "Subaru"
+ },
+ "194": {
+  "t": "I really am a selfish bastard.",
+  "c": "Subaru"
+ },
+ "195": {
+  "t": "—You're saying that now?",
+  "c": "Ferris"
+ },
+ "196": {
+  "t": "Yeah. Now, of all times...",
+  "c": "Subaru"
+ },
+ "197": {
+  "t": "It's always like this."
+ },
+ "198": {
+  "t": "Always, he notices what matters only after it's too late."
+ },
+ "199": {
+  "t": "Get it sorted out properly. What matters to you right now, Subaru-kun.",
+  "c": "Ferris"
+ },
+ "200": {
+  "t": "—It's too late.",
+  "c": "Subaru"
+ },
+ "201": {
+  "t": "I can't turn back anymore...",
+  "c": "Subaru"
+ },
+ "202": {
+  "t": "Gripping the Life-Sword Zeam at his hip, Subaru's lips trembled."
+ },
+ "203": {
+  "t": "—You really are a silly one, aren't you.",
+  "c": "Ferris"
+ },
+ "204": {
+  "t": "He didn't need to be told."
+ },
+ "205": {
+  "t": "If there's a hell crueler than this place, Subaru foresees that he'll fall into it."
+ },
+ "206": {
+  "t": "The day of Natsuki Subaru's atonement was drawing closer by the moment."
+ },
+ "207": {
+  "t": "Ooh! That's your Meiken? It's all sparkly and so cool!",
+  "c": "Mimi"
+ },
+ "208": {
+  "t": "Mister, just a little, just a little, let Mimi touch it too—!",
+  "c": "Mimi"
+ },
+ "209": {
+  "t": "From the looks of her, she'll be fine...",
+  "c": "Subaru"
+ },
+ "210": {
+  "t": "You should have come all this way knowing that possibility, I suppose.",
+  "c": "Beatrice"
+ },
+ "211": {
+  "t": "You've no choice but to accept it, in fact.",
+  "c": "Beatrice"
+ },
+ "212": {
+  "t": "Like hell I can! Do you have any idea how many days it took to get here...!",
+  "c": "Subaru"
+ },
+ "213": {
+  "t": "Even now, while I'm doing this, that bastard Petelgeuse is living it up!",
+  "c": "Subaru"
+ },
+ "214": {
+  "t": "If it stays like this, then I... for Rem...!",
+  "c": "Subaru"
+ },
+ "215": {
+  "t": "Oooooooooooh!",
+  "c": "reverb hollow"
+ },
+ "216": {
+  "t": "Oooooooooooh!",
+  "c": "reverb hollow"
+ },
+ "217": {
+  "t": "Oooooooooooh!",
+  "c": "reverb hollow"
+ },
+ "11184": {
+  "t": "—!!",
+  "c": "Subaru"
+ },
+ "77": {
+  "t": "Then why did he end up saying something like that?"
+ },
+ "78": {
+  "t": "Even Subaru himself can't see a clear answer—."
+ },
+ "79": {
+  "t": "Anyway, Subaru-kun, you're not as strong as those two, so don't go getting weirdly worked up!",
+  "c": "Ferris"
+ },
+ "80": {
+  "t": "Yeah, you've got that right. My bad—thanks for the save...",
+  "c": "Subaru"
+ },
+ "81": {
+  "t": "—Elsa, Mimi, I'm counting on you!",
+  "c": "Subaru"
+ },
+ "82": {
+  "t": "Believing those two can keep moving even amid this fierce assault, Subaru resolves to entrust it to them."
+ },
+ "83": {
+  "t": "Even if it's not a Hollow, slicing open that belly of its sounds fun to try—!",
+  "c": "Elsa"
+ },
+ "84": {
+  "t": "Slipping through the attacks unleashed by the Riverk Hollow, Elsa's wicked blade howls!"
+ },
+ "85": {
+  "t": "However, the strike that ran horizontally across the enemy's abdomen met no resistance."
+ },
+ "86": {
+  "t": "—It slipped through!?",
+  "c": "Elsa"
+ },
+ "87": {
+  "t": "Mimi's gonna chase the bad Hollow away! Taryaaah!",
+  "c": "Mimi"
+ },
+ "88": {
+  "t": "Mimi's fireball, too, only slightly distorted the flickering outline of the enemy; it had no effect."
+ },
+ "89": {
+  "t": "What do we dooo!? Mister, our attacks aren't hitting it at all!",
+  "c": "Mimi"
+ },
+ "90": {
+  "t": "So it's not just physical hits—magic doesn't work on it either?",
+  "c": "Subaru"
+ },
+ "91": {
+  "t": "No physical form, and it resists magic too... A troublesome opponent, I suppose.",
+  "c": "Beatrice"
+ },
+ "92": {
+  "t": "Damn, an enemy this much of a pain...",
+  "c": "Subaru"
+ },
+ "93": {
+  "t": "For now our objective's done, so how about we get out of here?",
+  "c": "Ferris"
+ },
+ "94": {
+  "t": "That thing is a lump of obsession, so there's a good chance it'll follow us wherever we go.",
+  "c": "Beatrice"
+ },
+ "95": {
+  "t": "If it turns into a war of attrition, we're the ones with bodies, so we'd be at a disadvantage, I suppose.",
+  "c": "Beatrice"
+ },
+ "96": {
+  "t": "Then what do we do—?",
+  "c": "Subaru"
+ },
+ "97": {
+  "t": "There is a way, in fact.",
+  "c": "Beatrice"
+ },
+ "98": {
+  "t": "Maybe Betty could lend you a hand, I suppose?",
+  "c": "Beatrice"
+ },
+ "101": {
+  "t": "—Lend me a hand.",
+  "c": "Subaru"
+ },
+ "102": {
+  "t": "It's not like I'm doing this out of spite or anything. I just—",
+  "c": "Subaru"
+ },
+ "103": {
+  "t": "I just—. The words after that won't come out."
+ },
+ "104": {
+  "t": "You two! This is no time to be taking things so easy!",
+  "c": "Ferris"
+ },
+ "105": {
+  "t": "Ferris's angry shout rings out, and Beatrice moves before Subaru."
+ },
+ "106": {
+  "t": "You'll use this.",
+  "c": "Beatrice"
+ },
+ "107": {
+  "t": "Beatrice hands Subaru the Life Sword with its curse seal peeled off."
+ },
+ "108": {
+  "t": "Just as its alias 'Spirit Killer' suggests, that sword should be able to finish that thing for sure, I suppose.",
+  "c": "Beatrice"
+ },
+ "109": {
+  "t": "—How do I use it?",
+  "c": "Subaru"
+ },
+ "110": {
+  "t": "Grip the sword and pour your mana into it. If you do, it should function as a sword that kills spirits, I suppose. Do it properly.",
+  "c": "Beatrice"
+ },
+ "111": {
+  "t": "Got it—before I use it on that thing, testing it once is a good idea.",
+  "c": "Subaru"
+ },
+ "112": {
+  "t": "Subaru glares at the Riverk Hollow. For now, Elsa and Mimi are fighting well and drawing the enemy's attacks."
+ },
+ "113": {
+  "t": "Beatrice's eyes peer into him as if testing Subaru."
+ },
+ "114": {
+  "t": "Elsa, Mimi! Sorry, but keep playing decoy!",
+  "c": "Subaru"
+ },
+ "115": {
+  "t": "Raising the unsealed Life Sword Zeam, Subaru shouts. Elsa and Mimi catch his intent and devote themselves to drawing the enemy's attacks."
+ },
+ "117": {
+  "t": "There it isssss!",
+  "c": "Subaru"
+ },
+ "118": {
+  "t": "Slipping through the gaps in the Riverk Hollow's attacks, Subaru dives into range of the Life Sword."
+ },
+ "119": {
+  "t": "I won't... give... I won't give it to you...! My... treasure...!",
+  "c": "reverb hollow"
+ },
+ "120": {
+  "t": "Sorry. I don't have the luxury of considering a dead man's convenience either.",
+  "c": "Subaru"
+ },
+ "121": {
+  "t": "Subaru thrusts the Life Sword gripped in his right hand into the Riverk Hollow's chest."
+ },
+ "122": {
+  "t": "There is a definite sensation against the foe that has no body, and the blade wrapped in faint light cleaves through the soul that is the enemy's core."
+ },
+ "123": {
+  "t": "Oh... Aaaaaaah!",
+  "c": "reverb hollow"
+ },
+ "124": {
+  "t": "Rest in peace. Not that I know any proper funeral words.",
+  "c": "Subaru"
+ },
+ "125": {
+  "t": "The treasures that had been flying around the treasury also fall to the ground, as if racing to be first."
+ },
+ "126": {
+  "t": "The Riverk Hollow vanished like smoke."
+ },
+ "127": {
+  "t": "—Subaru has defeated the Riverk Hollow and obtained the Life Sword Zeam. Ferris points out the feelings Subaru himself is turning away from."
+ },
+ "128": {
+  "t": "—The Riverk mansion's treasury, night."
+ },
+ "129": {
+  "t": "—It's over.",
+  "c": "Subaru",
+  "b": [
+   [
+    "Thanks for the decoy",
+    "You two really saved me. Sorry for making you be decoys."
+   ],
+   [
+    "Worry about injuries",
+    "Elsa, Mimi—you didn't get hurt or anything, did you?"
+   ]
+  ]
+ },
+ "130": {
+  "t": "Fufu... You stole the most delicious part, didn't you?",
+  "c": "Elsa"
+ },
+ "131": {
+  "t": "What did it feel like when you stabbed the Hollow?",
+  "c": "Elsa"
+ },
+ "132": {
+  "t": "That's the first thing you care about!?",
+  "c": "Subaru"
+ },
+ "133": {
+  "t": "Lots of stuff went zooming around, it was fun!",
+  "c": "Mimi"
+ },
+ "134": {
+  "t": "...You guys really do march to your own beat.",
+  "c": "Subaru"
+ },
+ "135": {
+  "t": "Beatrice, thanks too. If you hadn't been there, we'd have been in serious trouble.",
+  "c": "Subaru"
+ },
+ "137": {
+  "t": "A person planning revenge saying he has no luxury to take a dead man's circumstances into account—how ridiculous can you get, I suppose.",
+  "c": "Beatrice"
+ },
+ "138": {
+  "t": "Anyway, we got the Life Sword, so that means what we needed to do here is done?",
+  "c": "Ferris"
+ },
+ "139": {
+  "t": "Yeah... but there are probably still Mabeasts swarming outside, so we can't let our guard down.",
+  "c": "Subaru"
+ },
+ "140": {
+  "t": "Let's collect the magic stones from earlier and anything else that looks useful.",
+  "c": "Subaru"
+ },
+ "141": {
+  "t": "They got completely scattered around in that fight, I suppose.",
+  "c": "Beatrice"
+ },
+ "142": {
+  "t": "Seriously? Can we even find them?",
+  "c": "Subaru"
+ },
+ "143": {
+  "t": "No, before that—",
+  "c": "Subaru"
+ },
+ "144": {
+  "t": "—Hm?",
+  "c": "Mimi"
+ },
+ "145": {
+  "t": "Mimi, on the way here, you said you'd cooperate, but...",
+  "c": "Subaru"
+ },
+ "146": {
+  "t": "So we're good to keep the Hollow mercenaries employed, right?",
+  "c": "Subaru"
+ },
+ "147": {
+  "t": "Keep-em-ployed...?",
+  "c": "Mimi"
+ },
+ "148": {
+  "t": "So you're okay with coming along until we beat the Witch Cult members to a pulp?",
+  "c": "Subaru"
+ },
+ "149": {
+  "t": "Ooh! We'll beat up the bad guys! Mimi's on justice's side!",
+  "c": "Mimi"
+ },
+ "150": {
+  "t": "If you'll feed me until I'm full, Mimi will tag along for now!",
+  "c": "Mimi"
+ },
+ "151": {
+  "t": "All right, contract sealed... Though next time we can sit down and eat might not be until we get back to the royal capital.",
+  "c": "Subaru"
+ },
+ "152": {
+  "t": "The royal capital! That brings back memories—!",
+  "c": "Mimi"
+ },
+ "153": {
+  "t": "Mister, buy me a hamburger when we get there!",
+  "c": "Mimi"
+ },
+ "154": {
+  "t": "Yeah, hamburgers, once we've taken care of a bunch of preparations.",
+  "c": "Subaru"
+ },
+ "155": {
+  "t": "Yay!!",
+  "c": "Mimi"
+ },
+ "156": {
+  "t": "All right, then let's search for magic stones! The more other valuable stuff we find, the fancier our meals can be!",
+  "c": "Subaru"
+ },
+ "157": {
+  "t": "Ooh! For the sake of future full bellies—!",
+  "c": "Mimi"
+ },
+ "158": {
+  "t": "What's with that look?",
+  "c": "Subaru"
+ },
+ "159": {
+  "t": "You sure know how to get kids on board, don't you? No pangs of conscience?",
+  "c": "Ferris"
+ },
+ "160": {
+  "t": "I'm not being that heartless. Besides, she's not really as much of a kid as you make her out to be, is she?",
+  "c": "Subaru"
+ }
+}

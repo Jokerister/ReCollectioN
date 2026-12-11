@@ -1,0 +1,723 @@
+{
+ "16714": {
+  "t": "――！",
+  "c": "Petra"
+ },
+ "1": {
+  "t": "――Having gathered everything they need, Subaru and Petra finally prepare to start making the bride's outfit..."
+ },
+ "2": {
+  "t": "――Subaru's House / Evening"
+ },
+ "3": {
+  "t": "Well then, once I've had dinner, I'll come back.",
+  "c": "Petra"
+ },
+ "4": {
+  "t": "Yeah... Considering how many days we have left, we gotta get a move on early.",
+  "c": "Subaru"
+ },
+ "5": {
+  "t": "Still, will you be okay walking back after it gets dark?",
+  "c": "Subaru"
+ },
+ "6": {
+  "t": "I'll be fine! My mom and dad trust me completely!",
+  "c": "Petra"
+ },
+ "7": {
+  "t": "Ah, it's Subaru!",
+  "c": "Mild"
+ },
+ "8": {
+  "t": "Let's play tag!",
+  "c": "Dine"
+ },
+ "9": {
+  "t": "You're it, Subaru!",
+  "c": "Lucas"
+ },
+ "10": {
+  "t": "Whoa, hey, you guys! It's getting late today, so let's play tomorrow!",
+  "c": "Subaru"
+ },
+ "11": {
+  "t": "We wanna play at Subaru's place again!",
+  "c": "Mild"
+ },
+ "12": {
+  "t": "Can we come over tonight too?",
+  "c": "Dine"
+ },
+ "13": {
+  "t": "My ma said if it's at Subaru's, it's okay!",
+  "c": "Lucas"
+ },
+ "14": {
+  "t": "W-Wait, nighttime is no good!",
+  "c": "Petra"
+ },
+ "15": {
+  "t": "Eh...?",
+  "c": "Meina"
+ },
+ "16": {
+  "t": "How come Petra's saying that?",
+  "c": "Mild"
+ },
+ "17": {
+  "t": "Ah, t-that's, well...",
+  "c": "Petra"
+ },
+ "18": {
+  "t": "I know! Petra was at Subaru's place last night too!",
+  "c": "Lucas"
+ },
+ "19": {
+  "t": "Whaaaaaat!?",
+  "c": "Dine"
+ },
+ "20": {
+  "t": "T-That was just to bring Subaru some side dishes for dinner...",
+  "c": "Petra"
+ },
+ "21": {
+  "t": "Come to think of it, you two were together in the square earlier today, too.",
+  "c": "Meina"
+ },
+ "22": {
+  "t": "Could it be that you two...",
+  "c": "Meina"
+ },
+ "23": {
+  "t": "N-No! It's nothing like that! We just had a really important errand until a minute ago—",
+  "c": "Petra"
+ },
+ "24": {
+  "t": "An important errand? What kind?",
+  "c": "Mild"
+ },
+ "25": {
+  "t": "An important errand is just an important errand!",
+  "c": "Petra",
+  "b": [
+   [
+    "Ask for help",
+    "Hey Petra, wouldn't it be better to tell everyone and ask for their help?"
+   ],
+   [
+    "Explain honestly",
+    "Hey Petra, wouldn't it be better to just explain everything honestly to everyone?"
+   ]
+  ]
+ },
+ "26": {
+  "t": "No! The high-class fabric would definitely get dirty!",
+  "c": "Petra"
+ },
+ "27": {
+  "t": "Ah... Yeah, I can't really argue with that.",
+  "c": "Subaru"
+ },
+ "28": {
+  "t": "So you absolutely cannot tell anyone about this!",
+  "c": "Petra"
+ },
+ "29": {
+  "t": "What are you two whispering about over there?",
+  "c": "Lucas"
+ },
+ "30": {
+  "t": "Ooh, how cozy~!",
+  "c": "Mild"
+ },
+ "31": {
+  "t": "Jeez, you guys, knock it off!",
+  "c": "Subaru"
+ },
+ "32": {
+  "t": "Subaru landed a solid chop on Mild and Lucas as they egged them on."
+ },
+ "33": {
+  "t": "Ow!",
+  "c": "Mild"
+ },
+ "34": {
+  "t": "Subaru hit me! Even my dad's never hit me before!",
+  "c": "Lucas"
+ },
+ "35": {
+  "t": "Like hell he hasn't, at least when it comes to you!",
+  "c": "Subaru"
+ },
+ "36": {
+  "t": "Listen up, Petra's got a veeeeery important job to do on Old Lady Mild's orders.",
+  "c": "Subaru"
+ },
+ "37": {
+  "t": "If you get in her way, the old lady's gonna get pissed and come rip your precious little butts clean in half!",
+  "c": "Subaru"
+ },
+ "38": {
+  "t": "Y-Yikes!",
+  "c": "Dine"
+ },
+ "39": {
+  "t": "Th-That's terrifying!",
+  "c": "Lucas"
+ },
+ "40": {
+  "t": "That's right. If you don't want to go through a terrifying experience, stay home tonight and help your mom and dad.",
+  "c": "Subaru"
+ },
+ "41": {
+  "t": "O-T-H-E-R-W-I-S-E...!",
+  "c": "Subaru"
+ },
+ "42": {
+  "t": "Whoa, stop it!",
+  "c": "Dine"
+ },
+ "43": {
+  "t": "Crap, retreat!",
+  "c": "Mild"
+ },
+ "44": {
+  "t": "You'll pay for this!",
+  "c": "Lucas"
+ },
+ "45": {
+  "t": "Petra, are you okay?",
+  "c": "Meina"
+ },
+ "46": {
+  "t": "I'm fine, I'm fine. Honestly, they're all just such kids...",
+  "c": "Petra"
+ },
+ "47": {
+  "t": "Say... um, is there really nothing going on between you and Subaru...?",
+  "c": "Meina"
+ },
+ "48": {
+  "t": "W-No way! That's impossible!",
+  "c": "Petra"
+ },
+ "49": {
+  "t": "Not only does Subaru look scowling all the time, but he's short, and he totally lacks any kind of dependability—he's just not my type at all!",
+  "c": "Petra"
+ },
+ "50": {
+  "t": "I-I see...",
+  "c": "Meina"
+ },
+ "51": {
+  "t": "Did you really have to go that far?!",
+  "c": "Subaru"
+ },
+ "52": {
+  "t": "Phew... but somehow, I'm relieved. After all, Petra is the most mature one among us.",
+  "c": "Meina"
+ },
+ "53": {
+  "t": "Y-You think so?",
+  "c": "Petra"
+ },
+ "54": {
+  "t": "Yeah. Well, good luck with the village chief's work.",
+  "c": "Meina"
+ },
+ "55": {
+  "t": "Yeah, thanks.",
+  "c": "Petra"
+ },
+ "56": {
+  "t": "Phew...",
+  "c": "Petra"
+ },
+ "57": {
+  "t": "We made it through that safely.",
+  "c": "Subaru"
+ },
+ "58": {
+  "t": "Ah, um... thanks. For protecting me from everyone.",
+  "c": "Petra"
+ },
+ "59": {
+  "t": "Don't sweat it. Kids can be brutally innocent like that, huh.",
+  "c": "Subaru"
+ },
+ "60": {
+  "t": "A-And, you know, about you lacking dependability or having short legs... I don't actually think all that.",
+  "c": "Petra"
+ },
+ "61": {
+  "t": "Saying 'not all that' implies you still think it a little bit, doesn't it?!",
+  "c": "Subaru"
+ },
+ "62": {
+  "t": "Though, to be fair, I am pretty undependable and my legs are short...",
+  "c": "Subaru"
+ },
+ "63": {
+  "t": "I-I don't think it's anything to worry about that much.",
+  "c": "Petra"
+ },
+ "64": {
+  "t": "When we were about to get yelled at by the village chief, you stepped up and asked together with me, which made me think you're really reliable... and it made me happy...",
+  "c": "Petra"
+ },
+ "65": {
+  "t": "Well, you know, I did shell out a pretty penny, and I want to see Sera in her bridal dress too.",
+  "c": "Subaru"
+ },
+ "66": {
+  "t": "I'm not making this bridal outfit purely for big sis Sera's sake, you know...",
+  "c": "Petra"
+ },
+ "67": {
+  "t": "Eh?",
+  "c": "Subaru"
+ },
+ "68": {
+  "t": "Oh no, look at the time. I've gotta head home.",
+  "c": "Petra"
+ },
+ "69": {
+  "t": "See you later, Subaru! Catch you in a bit!",
+  "c": "Petra"
+ },
+ "70": {
+  "t": "Yeah, be careful on your way back!",
+  "c": "Subaru"
+ },
+ "71": {
+  "t": "Not just for big sis's sake, huh.",
+  "c": "Subaru"
+ },
+ "72": {
+  "t": "――Now that I think about it, neither am I.",
+  "c": "Subaru"
+ },
+ "73": {
+  "t": "—Subaru and Petra's work on the bridal gown begins in earnest."
+ },
+ "74": {
+  "t": "—Subaru's house, evening"
+ },
+ "75": {
+  "t": "Alright, then let's start by cutting the fabric...!",
+  "c": "Subaru"
+ },
+ "76": {
+  "t": "We can't afford any mistakes with the amount of fabric we have... Hold it steady for me...!",
+  "c": "Subaru"
+ },
+ "77": {
+  "t": "...O-okay!",
+  "c": "Petra"
+ },
+ "78": {
+  "t": "Here goes...!",
+  "c": "Subaru"
+ },
+ "79": {
+  "t": "—Alright, cut! Mission complete!",
+  "c": "Subaru"
+ },
+ "80": {
+  "t": "Good work, Subaru. I'll make the pattern over here.",
+  "c": "Petra"
+ },
+ "81": {
+  "t": "Sure thing, I'll sew the buttons on over here.",
+  "c": "Subaru"
+ },
+ "82": {
+  "t": "Oh, wait, I'll check where they go with you—",
+  "c": "Petra"
+ },
+ "83": {
+  "t": "Still though...",
+  "c": "Petra"
+ },
+ "84": {
+  "t": "It's still surprising to me that you're this good at sewing, Subaru...",
+  "c": "Petra"
+ },
+ "85": {
+  "t": "Is it?",
+  "c": "Subaru"
+ },
+ "86": {
+  "t": "Don't you think so yourself, looking at how you are?",
+  "c": "Petra"
+ },
+ "87": {
+  "t": "Listen, Petra. You shouldn't judge a book by its cover.",
+  "c": "Subaru"
+ },
+ "88": {
+  "t": "There are people in this world who look like angels but are actually incredibly strict maids, after all.",
+  "c": "Subaru"
+ },
+ "89": {
+  "t": "Roger that.",
+  "c": "Petra"
+ },
+ "90": {
+  "t": "Good.",
+  "c": "Subaru"
+ },
+ "91": {
+  "t": "Hehe... Master Subaru, I want to get good at sewing too.",
+  "c": "Petra"
+ },
+ "92": {
+  "t": "If it's something I can teach you, I'll teach you anything.",
+  "c": "Subaru"
+ },
+ "93": {
+  "t": "Well, I've got farm work during the day, so it'll have to be in the evening or at night.",
+  "c": "Subaru"
+ },
+ "94": {
+  "t": "...Oh, you're already tired, would that be a bother?",
+  "c": "Petra"
+ },
+ "95": {
+  "t": "Don't worry about that. I'm doing this because I want to.",
+  "c": "Subaru"
+ },
+ "96": {
+  "t": "—Why?",
+  "c": "Petra"
+ },
+ "97": {
+  "t": "Huh?",
+  "c": "Subaru"
+ },
+ "98": {
+  "t": "Why are you doing all this for me, Subaru?",
+  "c": "Petra"
+ },
+ "99": {
+  "t": "You bought the fabric, helped me ask the village chief... People don't usually go this far, do they?",
+  "c": "Petra",
+  "b": [
+   [
+    "For Petra",
+    "Maybe it's because you're working so hard, Petra..."
+   ],
+   [
+    "For Sera",
+    "Maybe it's because I want Sera-san to wear a beautiful gown."
+   ]
+  ]
+ },
+ "100": {
+  "t": "Does that mean it's for my sake?",
+  "c": "Petra"
+ },
+ "101": {
+  "t": "That's right. You were giving it your all when you came to ask me, weren't you?",
+  "c": "Subaru"
+ },
+ "102": {
+  "t": "When someone asks like that, I just end up wanting to help out.",
+  "c": "Subaru"
+ },
+ "103": {
+  "t": "Hmm...",
+  "c": "Petra"
+ },
+ "104": {
+  "t": "Like you said, Petra, a bridal gown is something special for a bride, right?",
+  "c": "Subaru"
+ },
+ "105": {
+  "t": "So, I figured I'd want to make it a beautiful gown and give her a good memory.",
+  "c": "Subaru"
+ },
+ "106": {
+  "t": "Hmm...",
+  "c": "Petra"
+ },
+ "107": {
+  "t": "You've got a look on your face like you're not convinced.",
+  "c": "Subaru"
+ },
+ "108": {
+  "t": "But, you only just met me and Sera-nee...",
+  "c": "Petra"
+ },
+ "109": {
+  "t": "You don't need a reason to be kind to someone just because you've only just met, do you?",
+  "c": "Subaru"
+ },
+ "110": {
+  "t": "I'm Natsuki Subaru, the lionhearted villager-in-training! My motto is 'One good deed a day'!",
+  "c": "Subaru"
+ },
+ "111": {
+  "t": "—Hmm.",
+  "c": "Petra"
+ },
+ "112": {
+  "t": "You know, I have a dream.",
+  "c": "Petra"
+ },
+ "113": {
+  "t": "Someday, I want to work making clothes in the Royal Capital.",
+  "c": "Petra"
+ },
+ "114": {
+  "t": "It's not a lie that I want Sera-nee, who took care of me since I was little, to wear a beautiful bridal gown, but...",
+  "c": "Petra"
+ },
+ "115": {
+  "t": "The strongest feeling is that I want to actually try making the bridal gown I have in my head.",
+  "c": "Petra"
+ },
+ "116": {
+  "t": "I'm... using you and Sera-nee for that.",
+  "c": "Petra"
+ },
+ "117": {
+  "t": "I see... so that's it.",
+  "c": "Subaru"
+ },
+ "118": {
+  "t": "A-are you mad? Are you disappointed?",
+  "c": "Petra"
+ },
+ "119": {
+  "t": "No way. It makes sense, and now I want to support your dream, Petra.",
+  "c": "Subaru"
+ },
+ "120": {
+  "t": "Fashion seems perfect for you. I'm sure everyone in the Royal Capital will want to wear your clothes.",
+  "c": "Subaru"
+ },
+ "121": {
+  "t": "D-do you think so...? Ehehe.",
+  "c": "Petra"
+ },
+ "122": {
+  "t": "Seeing you have a dream like that makes you shine a little, Petra.",
+  "c": "Subaru"
+ },
+ "123": {
+  "t": "I got fired from my job at the mansion, and I had no idea what I was supposed to do...",
+  "c": "Subaru"
+ },
+ "124": {
+  "t": "As long as I'm helping you with your hard work, I can forget about that feeling of being lost.",
+  "c": "Subaru"
+ },
+ "125": {
+  "t": "—I'm the same as you, Petra.",
+  "c": "Subaru"
+ },
+ "126": {
+  "t": "I'm not helping with this gown for Petra or Sera-san's sake, but for my own.",
+  "c": "Subaru"
+ },
+ "127": {
+  "t": "I see, we were the same... Oh, but, um... you know.",
+  "c": "Petra"
+ },
+ "128": {
+  "t": "I'm really glad you came to the village, Subaru.",
+  "c": "Petra"
+ },
+ "129": {
+  "t": "If you hadn't been here, I wouldn't have been able to take that first step.",
+  "c": "Petra"
+ },
+ "130": {
+  "t": "And thanks to you bringing this up, I haven't been wallowing in self-pity.",
+  "c": "Subaru"
+ },
+ "131": {
+  "t": "Maybe we're two of a kind.",
+  "c": "Subaru"
+ },
+ "132": {
+  "t": "Hehe, yeah.",
+  "c": "Petra"
+ },
+ "133": {
+  "t": "I made a promise to the old lady, so let's make the best bridal gown ever.",
+  "c": "Subaru"
+ },
+ "134": {
+  "t": "Yeah!",
+  "c": "Petra"
+ },
+ "135": {
+  "t": "—A few days after Subaru and Petra began the tailoring. The new bridal gown was finally finished."
+ },
+ "136": {
+  "t": "—Subaru's house, night"
+ },
+ "137": {
+  "t": "All that's left is to attach this flower ornament to the chest...",
+  "c": "Subaru"
+ },
+ "138": {
+  "t": "Wait, Subaru!",
+  "c": "Petra"
+ },
+ "139": {
+  "t": "What's wrong?",
+  "c": "Subaru"
+ },
+ "140": {
+  "t": "I want to do the last part!",
+  "c": "Petra"
+ },
+ "141": {
+  "t": "...Alright, go for it!",
+  "c": "Subaru"
+ },
+ "142": {
+  "t": "O-okay...!",
+  "c": "Petra"
+ },
+ "143": {
+  "t": "—Done. It's finished!",
+  "c": "Subaru"
+ },
+ "144": {
+  "t": "Yeah, we did it! Wow, it's really just like I imagined!",
+  "c": "Petra"
+ },
+ "145": {
+  "t": "Yeah! That's amazing! Anything is possible if you just give it a try!",
+  "c": "Subaru"
+ },
+ "146": {
+  "t": "Thank you, Subaru! I couldn't have made it this far without you!",
+  "c": "Petra"
+ },
+ "147": {
+  "t": "What are you talking about? You worked hard too, Petra! We made this together.",
+  "c": "Subaru"
+ },
+ "148": {
+  "t": "Yeah!",
+  "c": "Petra"
+ },
+ "149": {
+  "t": "But you know, even after all this trouble to make it, a bridal gown is only worn for one day. Thinking about that, it's kind of a waste...",
+  "c": "Subaru"
+ },
+ "150": {
+  "t": "If someone else in the village gets married after Sera-nee, they can wear it.",
+  "c": "Petra"
+ },
+ "151": {
+  "t": "I see, so that's what community is about... That means there might come a day when you wear it too, Petra.",
+  "c": "Subaru"
+ },
+ "152": {
+  "t": "I'm sure it'll look great on you.",
+  "c": "Subaru"
+ },
+ "153": {
+  "t": "D-do you think so...?",
+  "c": "Petra"
+ },
+ "154": {
+  "t": "Do you want to see me wearing this, Subaru?",
+  "c": "Petra"
+ },
+ "155": {
+  "t": "Yeah, you're still a kid now, but when you grow up, you're definitely going to be a beauty!",
+  "c": "Subaru"
+ },
+ "156": {
+  "t": "A child... Mou...!",
+  "c": "Petra"
+ },
+ "157": {
+  "t": "What's wrong? Puffing out your cheeks like that.",
+  "c": "Subaru"
+ },
+ "158": {
+  "t": "I don't know! Hmph!",
+  "c": "Petra"
+ },
+ "159": {
+  "t": "What's with the sudden bad mood...",
+  "c": "Subaru"
+ },
+ "160": {
+  "t": "Ah, right... Petra, you're heading to the capital to work in fashion, aren't you!",
+  "c": "Subaru"
+ },
+ "161": {
+  "t": "Once you properly achieve your dream, you won't have any chances to wear this, huh?",
+  "c": "Subaru"
+ },
+ "162": {
+  "t": "That's right.",
+  "c": "Petra"
+ },
+ "163": {
+  "t": "――Are you still mad? Did I say something totally off the mark?",
+  "c": "Subaru"
+ },
+ "164": {
+  "t": "Who knows.",
+  "c": "Petra"
+ },
+ "165": {
+  "t": "My bad, cheer up. It's a waste to be mad right when it's finally finished, you know.",
+  "c": "Subaru"
+ },
+ "166": {
+  "t": "*Huff*",
+  "c": "Petra"
+ },
+ "167": {
+  "t": "I'll grant any request you have, my lady.",
+  "c": "Subaru"
+ },
+ "168": {
+  "t": "Anything?",
+  "c": "Petra"
+ },
+ "169": {
+  "t": "Yeah, as long as it's something I can do.",
+  "c": "Subaru"
+ },
+ "170": {
+  "t": "In that case...",
+  "c": "Petra"
+ },
+ "171": {
+  "t": "If I'm able to open a shop in the capital, then... um...",
+  "c": "Petra"
+ },
+ "172": {
+  "t": "Subaru, together...",
+  "c": "Petra"
+ },
+ "173": {
+  "t": "Hm, your voice is a little too quiet, I can't hear you well--",
+  "c": "Subaru"
+ },
+ "174": {
+  "t": "N-It's nothing!",
+  "c": "Petra"
+ },
+ "175": {
+  "t": "If I told you honestly, you'd definitely come visit and mess up all the outfits and fabrics.",
+  "c": "Petra"
+ },
+ "67750": {
+  "t": "...Gulp.",
+  "c": "Petra"
+ }
+}

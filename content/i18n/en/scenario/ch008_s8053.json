@@ -1,0 +1,579 @@
+{
+ "25400": {
+  "t": "――――",
+  "c": "Emilia"
+ },
+ "56166": {
+  "t": "――――",
+  "c": "Wilhelm"
+ },
+ "50256": {
+  "t": "――――",
+  "c": "Meleo"
+ },
+ "61110": {
+  "t": "――――",
+  "c": "Meleo"
+ },
+ "34065": {
+  "t": "――――",
+  "c": "Wilhelm"
+ },
+ "69163": {
+  "t": "――――",
+  "c": "Meleo"
+ },
+ "39867": {
+  "t": "――――",
+  "c": "Meleo"
+ },
+ "16083": {
+  "t": "――――",
+  "c": "queen vespal"
+ },
+ "88250": {
+  "t": "――――",
+  "c": "queen vespal"
+ },
+ "10582": {
+  "t": "――――",
+  "c": "Madara"
+ },
+ "61198": {
+  "t": "――――",
+  "c": "Wilhelm"
+ },
+ "67437": {
+  "t": "――――",
+  "c": "Meleo"
+ },
+ "59124": {
+  "t": "――――",
+  "c": "Wilhelm"
+ },
+ "67069": {
+  "t": "――――",
+  "c": "Meleo"
+ },
+ "12449": {
+  "t": "――――",
+  "c": "Wilhelm"
+ },
+ "84978": {
+  "t": "――――",
+  "c": "Meleo"
+ },
+ "81913": {
+  "t": "――――",
+  "c": "Tarco"
+ },
+ "1": {
+  "t": "――Having seized the proof of the Madara Slayer and obtained the key to ending this conflict, Subaru and the others find themselves interrupted once more..."
+ },
+ "2": {
+  "t": "――Summit Fortress - Prison Block, Night"
+ },
+ "3": {
+  "t": "Why would you do something like betray your own comrades...?",
+  "c": "Wilhelm"
+ },
+ "4": {
+  "t": "Old man, judging by your carriage and age, you were in that war too, weren't you?",
+  "c": "Meleo"
+ },
+ "5": {
+  "t": "You must know about the Madara Corps as well.",
+  "c": "Meleo"
+ },
+ "6": {
+  "t": "――Yes. When I had just entered the war, there was a time when our paths crossed.",
+  "c": "Wilhelm"
+ },
+ "7": {
+  "t": "I see... What a twist of fate.",
+  "c": "Meleo"
+ },
+ "8": {
+  "t": "I honestly thought there wasn't a single soul left anywhere in the world who remembered us.",
+  "c": "Meleo"
+ },
+ "9": {
+  "t": "Since you know that much, you can probably guess the rest without me spelling it out, right?",
+  "c": "Meleo"
+ },
+ "10": {
+  "t": "Neither during the war nor after it did the hostility toward us change one bit.",
+  "c": "Meleo"
+ },
+ "11": {
+  "t": "Even Tarku the 'Dog Oni', hero of the Robos Highlands, lost his sister and mother and broke his mind.",
+  "c": "Meleo"
+ },
+ "12": {
+  "t": "I kind of figured it out... that there was no light in our future.",
+  "c": "Meleo"
+ },
+ "13": {
+  "t": "So isn't it only natural to think two or three steps ahead and secure a life after all that?",
+  "c": "Meleo"
+ },
+ "14": {
+  "t": "Livelihood...? So the reason you betrayed us wasn't because of a grudge against the royal army, but for the money!",
+  "c": "Subaru"
+ },
+ "15": {
+  "t": "To me, the Demi-Human Alliance and the Royal Army weren't all that different.",
+  "c": "Meleo"
+ },
+ "16": {
+  "t": "High ideals won't fill your stomach, nor will they cure my sick old man.",
+  "c": "Meleo"
+ },
+ "17": {
+  "t": "Though, while we were passing information to the Demi-Human Alliance, the other party in the trade was actually Vollachia.",
+  "c": "Meleo"
+ },
+ "18": {
+  "t": "――Good grief.",
+  "c": "Wilhelm"
+ },
+ "19": {
+  "t": "Why is Vollachia involved in this...?",
+  "c": "Emilia"
+ },
+ "20": {
+  "t": "There were folks who stood to profit if Lugunica's civil war dragged on. They paid well.",
+  "c": "Meleo"
+ },
+ "21": {
+  "t": "That is the truth of this momentum-driven battlefield — the Battle of the Robos Highlands, which kept sucking the blood of both armies' soldiers for nine years.",
+  "c": "Meleo"
+ },
+ "22": {
+  "t": "――I more or less get the situation.",
+  "c": "Subaru"
+ },
+ "23": {
+  "t": "Meleo, I can't say anything about what you've done.",
+  "c": "Subaru"
+ },
+ "24": {
+  "t": "And if you cooperate with us, I have no intention of telling Tarku about this.",
+  "c": "Subaru"
+ },
+ "25": {
+  "t": "I'll say it as many times as it takes. We just want to take Rem and leave this world.",
+  "c": "Subaru"
+ },
+ "26": {
+  "t": "Though I'd be glad if you guys could come with us when we do――",
+  "c": "Subaru"
+ },
+ "27": {
+  "t": "――You don't sound like you're lying.",
+  "c": "Meleo"
+ },
+ "28": {
+  "t": "Yeah. So, it's a trade-off. We've got your secret.",
+  "c": "Subaru"
+ },
+ "29": {
+  "t": "If you don't want us to spill it to Tarku, help us escape from this book world together.",
+  "c": "Subaru"
+ },
+ "30": {
+  "t": "――Cutting off my escape routes and forcing your demands on me.",
+  "c": "Meleo"
+ },
+ "31": {
+  "t": "Not a bad method.",
+  "c": "Meleo"
+ },
+ "32": {
+  "t": "If I didn't have to resort to tricks like this, I wouldn't.",
+  "c": "Subaru"
+ },
+ "33": {
+  "t": "But we're walking a tightrope here too... I want to eliminate any uncertain factors as much as possible.",
+  "c": "Subaru"
+ },
+ "34": {
+  "t": "Damn, you give me no choice――",
+  "c": "Meleo"
+ },
+ "35": {
+  "t": "Bzzzzzzzzzzzzzz……"
+ },
+ "36": {
+  "t": "The grating buzzing of giant bees cut Meleo off."
+ },
+ "37": {
+  "t": "Th-They followed us all the way in here!?",
+  "c": "Subaru"
+ },
+ "38": {
+  "t": "Subaru, there's a bunch of them coming from over there!",
+  "c": "Emilia"
+ },
+ "39": {
+  "t": "Getting swarmed by those things inside a building is bad...! Let's get outside!",
+  "c": "Subaru"
+ },
+ "40": {
+  "t": "Subaru and the others dragged Meleo and burst out of the prison block."
+ },
+ "41": {
+  "t": "――Summit Fortress of Robos Highlands - Night"
+ },
+ "42": {
+  "t": "Countless vespars are fluttering wildly around the summit fortress, illuminated by the moonlight."
+ },
+ "43": {
+  "t": "What the hell is going on――",
+  "c": "Meleo"
+ },
+ "44": {
+  "t": "Even more vespars than when we came in are gathering at the fortress.",
+  "c": "Wilhelm"
+ },
+ "45": {
+  "t": "Are these really being drawn to Subaru?",
+  "c": "Emilia"
+ },
+ "46": {
+  "t": "As you can clearly see!?",
+  "c": "Subaru"
+ },
+ "47": {
+  "t": "――Quiet!",
+  "c": "Wilhelm"
+ },
+ "48": {
+  "t": "Wilhelm draws his sword and cuts down the bee-shaped Mabeast lunging at Subaru."
+ },
+ "49": {
+  "t": "What shall we do, Lord Subaru?",
+  "c": "Wilhelm"
+ },
+ "50": {
+  "t": "Do...!? I didn't expect to be smelling this strongly either. At this rate, they'll probably――",
+  "c": "Subaru"
+ },
+ "51": {
+  "t": "Bzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz"
+ },
+ "52": {
+  "t": "They really did come after all...!",
+  "c": "Subaru"
+ },
+ "53": {
+  "t": "With the full moon at its back, Madala, riding atop the Queen Vespar, flies toward Subaru and the others."
+ },
+ "54": {
+  "t": "Captain...!",
+  "c": "Meleo"
+ },
+ "55": {
+  "t": "As the memory of his previous death flashed through his mind, Subaru was on guard against Meleo, but there was no sign of him making any unusual moves."
+ },
+ "56": {
+  "t": "(Meleo's fine. Then, what I need to prioritize right now is—)",
+  "c": "Subaru"
+ },
+ "57": {
+  "t": "—Hah!",
+  "c": "Wilhelm"
+ },
+ "58": {
+  "t": "As Madala plunged down with his spear, Wilhelm stepped in as a shield to protect Subaru."
+ },
+ "59": {
+  "t": "—Hah!",
+  "c": "Wilhelm"
+ },
+ "60": {
+  "t": "The Sword Demon's counter-slash flashed, slipping right into the enemy's guard."
+ },
+ "61": {
+  "t": "Madala barely managed to parry it with his spear and quickly escaped back into the sky."
+ },
+ "62": {
+  "t": "He went toe-to-toe with Captain Madala—!?",
+  "c": "Meleo"
+ },
+ "63": {
+  "t": "So that's Madala... I see, his skill certainly lives up to the name.",
+  "c": "Wilhelm"
+ },
+ "64": {
+  "t": "However, we are heavily outnumbered... The battle situation is rather unfavorable.",
+  "c": "Wilhelm"
+ },
+ "65": {
+  "t": "Leave the little Vespars targeting Subaru to me.",
+  "c": "Emilia"
+ },
+ "66": {
+  "t": "—I am deeply grateful!",
+  "c": "Wilhelm"
+ },
+ "67": {
+  "t": "Emilia, can't you just make a foothold for Grimm-san!",
+  "c": "Subaru"
+ },
+ "68": {
+  "t": "A foothold... Like this?",
+  "c": "Emilia"
+ },
+ "69": {
+  "t": "The moisture in the ground froze, and a giant pillar of ice resembling a massive tree stretched up toward the heavens."
+ },
+ "70": {
+  "t": "That is immensely reassuring!",
+  "c": "Wilhelm"
+ },
+ "71": {
+  "t": "Just as he had done before, Wilhelm used his formidable leg strength to close the distance to Madala in the sky in a single bound."
+ },
+ "72": {
+  "t": "Along the way, he cleanly cut down every swarm of Vespars blocking his path, bringing the enemy within his striking range."
+ },
+ "73": {
+  "t": "—Ruraralaraah!",
+  "c": "Wilhelm"
+ },
+ "74": {
+  "t": "Madala barely managed to block Wilhelm's full-force slash with his spear."
+ },
+ "75": {
+  "t": "What the hell is up with that old man? Is he a monster...!!",
+  "c": "Meleo"
+ },
+ "76": {
+  "t": "It was no wonder Meleo was staring in gaping astonishment."
+ },
+ "77": {
+  "t": "The speed of an attack launched from midair—one that an airborne enemy couldn't dodge and was forced to parry with their weapon—was beyond the comprehension of an ordinary person."
+ },
+ "78": {
+  "t": "—Hah!",
+  "c": "Wilhelm"
+ },
+ "79": {
+  "t": "Wilhelm leaped up to pursue Madala as he tried to escape into the upper atmosphere."
+ },
+ "80": {
+  "t": "Madala narrowly escapes."
+ },
+ "81": {
+  "t": "The tip of the swung blade misses Madala by a hair's breadth."
+ },
+ "82": {
+  "t": "The moment Wilhelm felt that, an iron ball flying in from the side pierced the Queen Vespar's abdomen."
+ },
+ "83": {
+  "t": "――Guh...!!?",
+  "c": "queen vespal"
+ },
+ "84": {
+  "t": "――Now!",
+  "c": "???"
+ },
+ "85": {
+  "t": "Wilhelm-sama, keep it up!",
+  "c": "Rem"
+ },
+ "86": {
+  "t": "――Thank you for the backup!",
+  "c": "Wilhelm"
+ },
+ "87": {
+  "t": "――Hah!",
+  "c": "Wilhelm"
+ },
+ "88": {
+  "t": "Taking an unexpected blow, the Queen Vespal's wings froze, and the Sword Demon's blade slashed diagonally across Madara's body."
+ },
+ "89": {
+  "t": "Gushing bright red blood from beneath her severed armor, the white demi-human fell to the ground."
+ },
+ "90": {
+  "t": "Slammed against the ground, Madara vanished into particles of light."
+ },
+ "91": {
+  "t": "――Subaru-kun!",
+  "c": "Rem"
+ },
+ "92": {
+  "t": "Rem!",
+  "c": "Subaru"
+ },
+ "93": {
+  "t": "Subaru-kun, Subaru-kun! Oh, thank goodness!",
+  "c": "Rem"
+ },
+ "94": {
+  "t": "When I smelled the scent, I really hoped Subaru-kun would be here!",
+  "c": "Rem"
+ },
+ "95": {
+  "t": "The scent... I see.",
+  "c": "Subaru"
+ },
+ "96": {
+  "t": "Catching Rem as she threw her arms around him, Subaru understood."
+ },
+ "97": {
+  "t": "With this many Vespals gathered in one place, the scent must have reached even Rem, who was lurking near the summit."
+ },
+ "98": {
+  "t": "I don't really get it, but you're not hurt, so I'm glad.",
+  "c": "Emilia"
+ },
+ "99": {
+  "t": "Yeah, talk about a blessing in disguise. But――",
+  "c": "Subaru"
+ },
+ "100": {
+  "t": "Wil... helm...?",
+  "c": "Meleo"
+ },
+ "102": {
+  "t": "(I knew Meleo wouldn't let that slip past him...)",
+  "c": "Subaru"
+ },
+ "103": {
+  "t": "Hey, did you just say Rem? Did you just call that old man Wilhelm?",
+  "c": "Meleo"
+ },
+ "104": {
+  "t": "――Subaru-kun, Rem will",
+  "c": "Rem"
+ },
+ "105": {
+  "t": "It's fine. Leave this to me. Rem, go help Emilia.",
+  "c": "Subaru"
+ },
+ "106": {
+  "t": "Even though Madara and the Queen Vespal had fallen, the Vespals gathered at the summit hadn't stopped their attack, and Emilia was dealing with them."
+ },
+ "107": {
+  "t": "――Understood.",
+  "c": "Rem"
+ },
+ "108": {
+  "t": "You said forty years have passed out there, right? That certainly adds up based on looks.",
+  "c": "Meleo"
+ },
+ "109": {
+  "t": "Wilhelm Trias――no, are you Wilhelm van Astrea now?",
+  "c": "Meleo",
+  "b": [
+   [
+    "Deny",
+    "What are you talking about, Meleo? You must have misheard."
+   ],
+   [
+    "Confirm",
+    "Is it impossible to keep hiding this..."
+   ]
+  ]
+ },
+ "110": {
+  "t": "This person is Grimm. Grimm Felsen.",
+  "c": "Subaru"
+ },
+ "111": {
+  "t": "Oh, I see! So that's how it was...!",
+  "c": "Meleo"
+ },
+ "112": {
+  "t": "Now I finally get what you meant when you said you were walking a tightrope.",
+  "c": "Meleo"
+ },
+ "113": {
+  "t": "Someone who went to such lengths to block off my escape routes... Why would you do all that just because you wanted to get outside?",
+  "c": "Meleo"
+ },
+ "114": {
+  "t": "I honestly couldn't help but wonder why you chose such a disruptive method.",
+  "c": "Meleo"
+ },
+ "115": {
+  "t": "Now I finally get it... Man, the twists of fate are truly terrifying!",
+  "c": "Meleo"
+ },
+ "116": {
+  "t": "With a ticking time bomb like that on your hands, of course you'd have no choice but to forcefully shut me up.",
+  "c": "Meleo"
+ },
+ "117": {
+  "t": "Meleo, listen to me. Before we call Tarco, let's talk—",
+  "c": "Subaru"
+ },
+ "118": {
+  "t": "It's too late for that!",
+  "c": "Meleo"
+ },
+ "119": {
+  "t": "Meleo spots someone's shadow over Subaru's shoulder."
+ },
+ "120": {
+  "t": "Subaru turns around in a panic and sees the figure standing there."
+ },
+ "121": {
+  "t": "—Meleo, what is the meaning of this?",
+  "c": "Tarco"
+ },
+ "122": {
+  "t": "Indeed. Since explaining the situation to Lady Rem beforehand was difficult, it couldn't be helped.",
+  "c": "Wilhelm"
+ },
+ "123": {
+  "t": "As for myself, I was feeling quite anxious over my own inadequacy in having to impersonate a friend's name in this situation.",
+  "c": "Wilhelm"
+ },
+ "124": {
+  "t": "What, aren't you being awfully honest... And just what is the \"Sword Demon\" Wilhelm planning by showing up before us?",
+  "c": "Meleo"
+ },
+ "125": {
+  "t": "The only reason we're here is sheer coincidence!",
+  "c": "Subaru"
+ },
+ "137": {
+  "t": "Buzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz..."
+ },
+ "67948": {
+  "t": "—Ghh!",
+  "c": "queen vespal"
+ },
+ "55037": {
+  "t": "—Ghh!",
+  "c": "Subaru"
+ },
+ "20261": {
+  "t": "—Gh!",
+  "c": "Madara"
+ },
+ "20834": {
+  "t": "—Ghh!?",
+  "c": "Madara"
+ },
+ "54591": {
+  "t": "—Gh!",
+  "c": "Madara"
+ },
+ "72636": {
+  "t": "—Ghh!?",
+  "c": "Madara"
+ },
+ "48018": {
+  "t": "—Ghh!?",
+  "c": "Subaru"
+ },
+ "11316": {
+  "t": "—Ghh!?",
+  "c": "Subaru"
+ }
+}

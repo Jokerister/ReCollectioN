@@ -1,0 +1,778 @@
+{
+ "58": {
+  "t": "……",
+  "c": "Elsa"
+ },
+ "72": {
+  "t": "！！",
+  "c": "Subaru"
+ },
+ "93": {
+  "t": "――！！",
+  "c": "Subaru"
+ },
+ "97": {
+  "t": "…………",
+  "c": "Subaru"
+ },
+ "144": {
+  "t": "……",
+  "c": "Subaru"
+ },
+ "145": {
+  "t": "……",
+  "c": "Silver-haired Girl"
+ },
+ "154": {
+  "t": "……",
+  "c": "Wilhelm"
+ },
+ "157": {
+  "t": "――――",
+  "c": "Silver-haired Girl"
+ },
+ "1": {
+  "t": "――Moving to the loot house to continue the conversation, Subaru feels frustrated as his words fall on deaf ears. Time passes in vain, and eventually..."
+ },
+ "2": {
+  "t": "――Inside the loot house, night"
+ },
+ "3": {
+  "t": "I get the gist of what you're saying, big guy.",
+  "c": "Felt"
+ },
+ "4": {
+  "t": "But if I just took everything you said at face value, my business would go under.",
+  "c": "Felt"
+ },
+ "5": {
+  "t": "If you want to convince me, you'd better bring some proper proof.",
+  "c": "Felt"
+ },
+ "6": {
+  "t": "――Alright. Then let's change the subject.",
+  "c": "Subaru"
+ },
+ "7": {
+  "t": "Let's talk business, Felt. I'm thinking of buying that insignia you have for a high price. How about it?",
+  "c": "Subaru"
+ },
+ "8": {
+  "t": "Oh? What's this, big guy? So, you just wanted to close the deal before my client did, huh?",
+  "c": "Felt"
+ },
+ "9": {
+  "t": "If you could do that for me, it would be a huge help.",
+  "c": "Subaru"
+ },
+ "10": {
+  "t": "Well, that makes things easy. This is the insignia you're looking for. Careful now, don't touch it directly while you check it.",
+  "c": "Felt"
+ },
+ "11": {
+  "t": "Hmm, I see. This is definitely the real thing...",
+  "c": "Ferris"
+ },
+ "12": {
+  "t": "My client offered ten holy gold coins. So, how much are you offering, big guy...?",
+  "c": "Felt"
+ },
+ "13": {
+  "t": "Subaru-dono, it appears the time has come――",
+  "c": "Wilhelm"
+ },
+ "14": {
+  "t": "...I'm surprised. I thought I had masked my presence well.",
+  "c": "Elsa"
+ },
+ "15": {
+  "t": "Even if you intended to blend into the darkness, your bloodlust cannot be hidden.",
+  "c": "Wilhelm"
+ },
+ "16": {
+  "t": "Presence? And bloodlust? What on earth are you talking about?",
+  "c": "Felt",
+  "b": [
+   [
+    "Argue",
+    "In other words, this woman was considering options other than a fair trade, right?"
+   ],
+   [
+    "Assert",
+    "It means the shop should be more careful about who it chooses as a customer."
+   ]
+  ]
+ },
+ "17": {
+  "t": "Oh, that's offensive. I came here with every intention of properly buying the requested item.",
+  "c": "Elsa"
+ },
+ "18": {
+  "t": "So, what exactly do you intend to do about this situation?",
+  "c": "Subaru"
+ },
+ "19": {
+  "t": "Well... as long as you are all here, it doesn't look like a proper trade will happen. Therefore...",
+  "c": "Elsa"
+ },
+ "20": {
+  "t": "Therefore...?",
+  "c": "Subaru"
+ },
+ "21": {
+  "t": "I've decided to make you disappear.",
+  "c": "Elsa"
+ },
+ "22": {
+  "t": "――!! You asked us to accompany you because you anticipated this situation...?",
+  "c": "Ferris",
+  "b": [
+   [
+    "Confirm",
+    "That's right. I'm counting on you two."
+   ],
+   [
+    "Apologize",
+    "It's pathetic, but that's right. I really wanted to solve this coolly by myself, though."
+   ]
+  ]
+ },
+ "23": {
+  "t": "Whoa, relying on others, huh? Well, since Old Man Wil is the one doing the fighting, I don't mind that you know your own limits.",
+  "c": "Ferris"
+ },
+ "24": {
+  "t": "Hey, hey! Don't go saying whatever you want!",
+  "c": "Felt"
+ },
+ "25": {
+  "t": "Stop it, Felt! You'll get dragged into this too!",
+  "c": "Old Man Rom"
+ },
+ "26": {
+  "t": "But, Old Man Rom...",
+  "c": "Felt"
+ },
+ "27": {
+  "t": "That's enough fighting, you two. I brought powerful help along specifically for this.",
+  "c": "Subaru"
+ },
+ "28": {
+  "t": "You... it's as if you knew I would do this. Have we met somewhere before?",
+  "c": "Elsa"
+ },
+ "29": {
+  "t": "I think we've met a few times in bad dreams. That said, everything from here on out is completely unknown.",
+  "c": "Subaru"
+ },
+ "30": {
+  "t": "What a strange thing to say. I wonder how that dream ended?",
+  "c": "Elsa"
+ },
+ "31": {
+  "t": "――The battle between the revealed Elsa and Wilhelm begins. As they trade blows without giving an inch, Subaru..."
+ },
+ "32": {
+  "t": "――Inside the loot house, night"
+ },
+ "33": {
+  "t": "This doesn't look like the kind of situation that can be solved with a conversation, does it...",
+  "c": "Ferris"
+ },
+ "34": {
+  "t": "I told you, didn't I? She's a very dangerous person. I'll leave the rest to you, Wilhelm-san!",
+  "c": "Subaru"
+ },
+ "35": {
+  "t": "I would prefer to recommend that you retreat quietly, but...",
+  "c": "Wilhelm"
+ },
+ "36": {
+  "t": "Oh, how unexpected. You didn't look like the type of gentleman to make jokes.",
+  "c": "Elsa"
+ },
+ "37": {
+  "t": "――Felt, let's retreat! This is no longer the time for trading!",
+  "c": "Old Man Rom"
+ },
+ "38": {
+  "t": "But that insignia...!",
+  "c": "Felt"
+ },
+ "39": {
+  "t": "Your life is what matters most. Leave this place to those old folks. We're leaving, follow me!",
+  "c": "Old Man Rom"
+ },
+ "40": {
+  "t": "Damn it, remember this, you black-clad woman! I'll never forgive you!",
+  "c": "Felt"
+ },
+ "41": {
+  "t": "Oh my, they really took off with a lot of spirit.",
+  "c": "Subaru"
+ },
+ "42": {
+  "t": "A refreshing escape. But it's a wise decision, isn't it?",
+  "c": "Ferris"
+ },
+ "43": {
+  "t": "I'm happy if someone with motivation stayed behind. How about you...?",
+  "c": "Elsa",
+  "b": [
+   [
+    "Speculate",
+    "Either way, you don't intend to let me go, right?"
+   ],
+   [
+    "Express resolve",
+    "I've already made up my mind!"
+   ]
+  ]
+ },
+ "44": {
+  "t": "Fufu, that's right. If I let you go alive, it would interfere with my work.",
+  "c": "Elsa"
+ },
+ "45": {
+  "t": "You two! I can heal your wounds, but don't you dare die!",
+  "c": "Ferris"
+ },
+ "46": {
+  "t": "Oh, thanks for the encouraging words! I'll do my best!",
+  "c": "Subaru"
+ },
+ "47": {
+  "t": "Subaru-dono, please be careful not to let your guard down.",
+  "c": "Wilhelm"
+ },
+ "48": {
+  "t": "――Here I come!",
+  "c": "Wilhelm"
+ },
+ "49": {
+  "t": "Now, shall we enjoy ourselves?",
+  "c": "Elsa"
+ },
+ "50": {
+  "t": "Damn it, she's incredibly strong...!",
+  "c": "Subaru"
+ },
+ "105": {
+  "t": "I see, so that's how it is. It was well worth our effort to lend a hand.",
+  "c": "Wilhelm"
+ },
+ "106": {
+  "t": "Um, I don't really understand the situation, what's going on here?",
+  "c": "Silver-haired Girl"
+ },
+ "107": {
+  "t": "—Subaru and the others successfully retrieved the insignia at the loot house. The silver-haired girl, its owner, appeared before them..."
+ },
+ "108": {
+  "t": "—Inside the loot house, moonlight."
+ },
+ "109": {
+  "t": "Well then. We've succeeded in getting the insignia back, but there's something I need to confirm here.",
+  "c": "Subaru"
+ },
+ "110": {
+  "t": "...U-um, excuse me?",
+  "c": "Silver-haired Girl"
+ },
+ "111": {
+  "t": "Yes, yes, what can I do for you, my lady!",
+  "c": "Subaru"
+ },
+ "112": {
+  "t": "Ferri-chan told me that you were trying to get the insignia back from that girl, but...",
+  "c": "Silver-haired Girl"
+ },
+ "113": {
+  "t": "You're in such a battered state... Why? Why would you go that far for me?",
+  "c": "Silver-haired Girl"
+ },
+ "114": {
+  "t": "Well, it's to repay a debt.",
+  "c": "Subaru"
+ },
+ "115": {
+  "t": "Repay a debt... to me?",
+  "c": "Silver-haired Girl"
+ },
+ "116": {
+  "t": "Okay, okay, don't worry about it. You helped me out when you didn't even know it.",
+  "c": "Subaru"
+ },
+ "117": {
+  "t": "Okay...? Even if you say that...",
+  "c": "Silver-haired Girl"
+ },
+ "118": {
+  "t": "And so, Subaru-dono, what is it you wish to confirm?",
+  "c": "Wilhelm"
+ },
+ "119": {
+  "t": "Yeah. It might seem a bit late, but it's important for both me and this girl.",
+  "c": "Subaru"
+ },
+ "120": {
+  "t": "Oh, what could it be?",
+  "c": "Ferris"
+ },
+ "121": {
+  "t": "I was looking for this insignia. But it seems like it's important to you and Wilhelm-san too, right?",
+  "c": "Subaru"
+ },
+ "122": {
+  "t": "Hmm.",
+  "c": "Wilhelm"
+ },
+ "123": {
+  "t": "Um, just to confirm, you two aren't going to take the insignia away from her, are you?",
+  "c": "Subaru"
+ },
+ "124": {
+  "t": "...Meow.",
+  "c": "Ferris"
+ },
+ "125": {
+  "t": "Meow?",
+  "c": "Subaru"
+ },
+ "126": {
+  "t": "Hahaha!",
+  "c": "Ferris"
+ },
+ "127": {
+  "t": "...Eh? What, what? Did I say something that strange?",
+  "c": "Subaru"
+ },
+ "128": {
+  "t": "I see. From your perspective, Subaru-dono, we are merely collaborators lured in by the bait of the insignia.",
+  "c": "Wilhelm"
+ },
+ "129": {
+  "t": "Eh... no... I didn't mean to doubt you two...",
+  "c": "Subaru"
+ },
+ "130": {
+  "t": "Rest assured. Regarding the whereabouts of the insignia, our desires are no different from yours, Subaru-dono.",
+  "c": "Wilhelm"
+ },
+ "131": {
+  "t": "O-oh, I see...",
+  "c": "Subaru"
+ },
+ "132": {
+  "t": "I see... Alright, that's that!",
+  "c": "Subaru"
+ },
+ "133": {
+  "t": "Eh?",
+  "c": "Silver-haired Girl"
+ },
+ "134": {
+  "t": "It took some time, but here is what you were looking for. I don't know the details, but it's important, right? Don't lose it again!",
+  "c": "Subaru"
+ },
+ "135": {
+  "t": "Th-thank you...",
+  "c": "Silver-haired Girl"
+ },
+ "136": {
+  "t": "Alright, everything's wrapped up now.",
+  "c": "Subaru"
+ },
+ "137": {
+  "t": "Hmm... I still don't know why you were so kind to me, though...",
+  "c": "Silver-haired Girl"
+ },
+ "138": {
+  "t": "But, as she said, please be very careful. It would be a disaster if the insignia were lost again.",
+  "c": "Ferris",
+  "b": [
+   [
+    "Questioning the tone",
+    "...Wait? Why are you using polite language?"
+   ],
+   [
+    "Questioning the common knowledge",
+    "Oh? You seem to know a lot about the situation."
+   ]
+  ]
+ },
+ "139": {
+  "t": "Eh? Subaru-kyun, you really don't know who this person is?",
+  "c": "Ferris"
+ },
+ "140": {
+  "t": "Well, it doesn't matter, everything worked out, didn't it? All's well that ends well!",
+  "c": "Subaru"
+ },
+ "141": {
+  "t": "Eh~, aren't you hiding something? Ferri-chan isn't convinced~",
+  "c": "Ferris"
+ },
+ "142": {
+  "t": "Let us step back for now. It seems Subaru-dono has someone he wishes to speak with.",
+  "c": "Wilhelm"
+ },
+ "143": {
+  "t": "Hmm. Well, that's fine.",
+  "c": "Ferris"
+ },
+ "146": {
+  "t": "Phew... That was quite a detour. But I finally made it here.",
+  "c": "Subaru"
+ },
+ "147": {
+  "t": "My name is Subaru Natsuki! I've finally achieved my goal!",
+  "c": "Subaru"
+ },
+ "148": {
+  "t": "...Subaru. Subaru, huh. This insignia is extremely important to me. Thank you so much for getting it back.",
+  "c": "Silver-haired Girl",
+  "b": [
+   [
+    "Feeling shy",
+    "Ah, being called by my name so formally... it's surprisingly embarrassing."
+   ],
+   [
+    "She's beautiful",
+    "That smile... it's too dazzling... It was worth risking my life for."
+   ]
+  ]
+ },
+ "149": {
+  "t": "Really? Is that so? Somehow, you're a very strange person.",
+  "c": "Silver-haired Girl"
+ },
+ "150": {
+  "t": "Well, well, just listen. In short, I'm the one who made a huge contribution!",
+  "c": "Subaru"
+ },
+ "151": {
+  "t": "And you're the heroine who was saved by it!",
+  "c": "Subaru"
+ },
+ "152": {
+  "t": "In that case, wouldn't it be appropriate to have a reward? Or not!?",
+  "c": "Subaru"
+ },
+ "153": {
+  "t": "...I understand. On the condition that it's something I can do, though.",
+  "c": "Silver-haired Girl"
+ },
+ "155": {
+  "t": "Oh my...",
+  "c": "Ferris"
+ },
+ "156": {
+  "t": "Well then, I have only one wish, just one. Yes, my wish is—",
+  "c": "Subaru"
+ },
+ "158": {
+  "t": "Hehe.",
+  "c": "Silver-haired Girl"
+ },
+ "51": {
+  "t": "You two, don't overextend yourselves. If you get hurt, pull back immediately!",
+  "c": "Ferris"
+ },
+ "52": {
+  "t": "Fufu... wonderful, simply wonderful! Because I've decided I simply must slice open your stomach, no matter what.",
+  "c": "Elsa"
+ },
+ "53": {
+  "t": "I must decline that request. Though I am an old man, I still have things left to do in this life.",
+  "c": "Wilhelm"
+ },
+ "54": {
+  "t": "Good, good... Ah, what sharpness you possess.",
+  "c": "Elsa"
+ },
+ "55": {
+  "t": "—Hah!",
+  "c": "Wilhelm"
+ },
+ "56": {
+  "t": "!? ...Ugh!",
+  "c": "Elsa"
+ },
+ "57": {
+  "t": "I have taken your weapon. Without it, you have no chance of winning. Why not surrender quietly?",
+  "c": "Wilhelm"
+ },
+ "59": {
+  "t": "Wilhelm! Don't let your guard down! She's hiding a second one!",
+  "c": "Subaru"
+ },
+ "60": {
+  "t": "—!? Ugh!!",
+  "c": "Elsa"
+ },
+ "61": {
+  "t": "—! Tsk! How tenacious...!",
+  "c": "Wilhelm"
+ },
+ "62": {
+  "t": "I'm surprised. To think you'd even deflect that attack...",
+  "c": "Elsa"
+ },
+ "63": {
+  "t": "Subaru, my thanks. I was nearly caught off guard.",
+  "c": "Wilhelm"
+ },
+ "64": {
+  "t": "Ehh!? Amazing, how did you know that just now!?",
+  "c": "Ferris"
+ },
+ "65": {
+  "t": "Heh, leave it to me. I know everything there is to know about that woman. Force of circumstance, you see!",
+  "c": "Subaru"
+ },
+ "66": {
+  "t": "...Rarely do I find myself feeling even a little bit irritated.",
+  "c": "Elsa",
+  "b": [
+   [
+    "Deliver the final blow",
+    "Give it up, you've got no chance left."
+   ],
+   [
+    "Provoke her",
+    "Want me to annoy you even more?"
+   ]
+  ]
+ },
+ "67": {
+  "t": "Now, I wonder about that?",
+  "c": "Elsa"
+ },
+ "68": {
+  "t": "Even the great 'Bowel Hunter' has run out of options, hasn't she?",
+  "c": "Subaru"
+ },
+ "69": {
+  "t": "Fufu... indeed, this is a more wonderful development than I imagined.",
+  "c": "Elsa",
+  "b": [
+   [
+    "Go all out",
+    "She's out of tricks. Let's finish this in one go!"
+   ],
+   [
+    "Play it safe",
+    "As long as we watch for surprise attacks, we have the advantage. Now we just need to corner her!"
+   ]
+  ]
+ },
+ "70": {
+  "t": "Indeed, let us proceed.",
+  "c": "Wilhelm"
+ },
+ "71": {
+  "t": "It seems the odds are against me, after all.",
+  "c": "Elsa"
+ },
+ "73": {
+  "t": "Let's leave it at this for today. Eventually, I will slice open your stomachs too.",
+  "c": "Elsa"
+ },
+ "74": {
+  "t": "Take good care of your bowels until we meet again.",
+  "c": "Elsa"
+ },
+ "75": {
+  "t": "I'll pass on that, don't you ever come back!",
+  "c": "Subaru"
+ },
+ "76": {
+  "t": "...So she escaped.",
+  "c": "Wilhelm"
+ },
+ "77": {
+  "t": "—After repelling Elsa, Subaru and the others remain in the loot house where the master fled. Then, someone unexpected arrives..."
+ },
+ "78": {
+  "t": "—Inside the loot house, moonlight."
+ },
+ "79": {
+  "t": "Good grief, I can finally settle down and treat these wounds. Are you two alright?",
+  "c": "Ferris"
+ },
+ "80": {
+  "t": "Yes, I am barely holding on. This is all thanks to Subaru's precise advice; I thank you once again.",
+  "c": "Wilhelm"
+ },
+ "81": {
+  "t": "No, no, no! I was completely unrelated, I'm the one who dragged you into this!",
+  "c": "Subaru"
+ },
+ "82": {
+  "t": "I couldn't have done anything on my own. You really saved me. Thank you!",
+  "c": "Subaru"
+ },
+ "83": {
+  "t": "Hmm. I suspect this whole affair isn't entirely unrelated to Ferri-chan and the others either.",
+  "c": "Ferris"
+ },
+ "84": {
+  "t": "Even if it concerns an enemy faction, we couldn't just overlook it... could we?",
+  "c": "Ferris"
+ },
+ "85": {
+  "t": "Yes. If anything, thanks to Subaru's information, we avoided a major disaster.",
+  "c": "Wilhelm"
+ },
+ "86": {
+  "t": "...I don't really get it, but does this mean you two are also involved with the insignia?",
+  "c": "Subaru"
+ },
+ "87": {
+  "t": "Now, regarding that insignia...",
+  "c": "Wilhelm"
+ },
+ "88": {
+  "t": "The old man here ran off and left the insignia behind, didn't he?",
+  "c": "Ferris"
+ },
+ "89": {
+  "t": "There's no sign of him coming back, so it shouldn't be a problem to collect it as compensation for saving our lives, right!",
+  "c": "Subaru"
+ },
+ "90": {
+  "t": "By the way, Subaru. Who is the owner of this insignia...",
+  "c": "Wilhelm"
+ },
+ "91": {
+  "t": "Oh my, have those two returned?",
+  "c": "Ferris"
+ },
+ "92": {
+  "t": "No, be careful! It might be Elsa coming back, you'll get killed!",
+  "c": "Subaru"
+ },
+ "94": {
+  "t": "I'm not going to kill anyone, I wouldn't do something so scary all of a sudden.",
+  "c": "Silver-haired Girl"
+ },
+ "95": {
+  "t": "…………!",
+  "c": "Subaru"
+ },
+ "96": {
+  "t": "……W-what...?",
+  "c": "Silver-haired Girl"
+ },
+ "98": {
+  "t": "………… You were…… safe……?",
+  "c": "Subaru"
+ },
+ "99": {
+  "t": "……Eh? You mean me?",
+  "c": "Silver-haired Girl"
+ },
+ "100": {
+  "t": "……Thank goodness……! Anyway, I'm just glad I could see you!",
+  "c": "Subaru"
+ },
+ "101": {
+  "t": "Ah, who are you? Have we met somewhere before...",
+  "c": "Silver-haired Girl",
+  "b": [
+   [
+    "Don't worry about it",
+    "That's a trivial matter! The point is that you're safe and we've met like this!"
+   ],
+   [
+    "Feel down",
+    "I guess you really don't remember... I knew it, but hearing it actually hurts."
+   ]
+  ]
+ },
+ "102": {
+  "t": "——? What are you talking about?",
+  "c": "Silver-haired Girl"
+ },
+ "103": {
+  "t": "Yaho, Lady Emilia. Glad to see you're safe.",
+  "c": "Ferris"
+ },
+ "104": {
+  "t": "Eh? You're Ferris, aren't you! Why are you in a place like this?",
+  "c": "Silver-haired Girl"
+ },
+ "159": {
+  "t": "—Emilia.",
+  "c": "Silver-haired Girl"
+ },
+ "160": {
+  "t": "Eh...",
+  "c": "Subaru"
+ },
+ "161": {
+  "t": "My name is Emilia. Just Emilia.",
+  "c": "Emilia"
+ },
+ "162": {
+  "t": "Thank you, Subaru. For saving me.",
+  "c": "Emilia"
+ },
+ "163": {
+  "t": "Hmph, how refreshing. It truly makes all the effort we put in worth it.",
+  "c": "Wilhelm"
+ },
+ "164": {
+  "t": "I don't know if you're selfless or what... Even Ferri-chan is surprised.",
+  "c": "Ferris"
+ },
+ "165": {
+  "t": "(After being hurt so much, grieving so much, suffering so much pain, and fighting with my life on the line...)",
+  "c": "Subaru"
+ },
+ "166": {
+  "t": "(The reward is just her name and a single smile—)",
+  "c": "Subaru"
+ },
+ "167": {
+  "t": "Ah, man... it really doesn't pay off.",
+  "c": "Subaru"
+ },
+ "168": {
+  "t": "Was it really that dangerous!? ...Why would you go that far for me?",
+  "c": "Silver-haired Girl"
+ },
+ "169": {
+  "t": "Could it be, Subaru-kyun, that you really didn't know anything while trying to get the insignia back?",
+  "c": "Ferris"
+ },
+ "170": {
+  "t": "I... I really don't think I've ever met you before...",
+  "c": "Silver-haired Girl"
+ },
+ "171": {
+  "t": "Indeed. I believe it is vital that we do not let our guard down here.",
+  "c": "Wilhelm"
+ },
+ "172": {
+  "t": "You have quite a lot of room to be making such lighthearted remarks.",
+  "c": "Elsa"
+ },
+ "173": {
+  "t": "That's fine. I'll open up that gut of yours. That's the one thing I'm good at.",
+  "c": "Elsa"
+ },
+ "174": {
+  "t": "It's because he knows his own limits, right? In that case, there's nothing to be ashamed of, is there?",
+  "c": "Ferris"
+ },
+ "175": {
+  "t": "You're quite confident in your own judgment. Hearing you say that makes me feel a little hurt.",
+  "c": "Elsa"
+ },
+ "45173": {
+  "t": "—!?",
+  "c": "Subaru"
+ }
+}

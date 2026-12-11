@@ -1,0 +1,920 @@
+{
+ "55": {
+  "t": "――！！！！！",
+  "c": "Subaru"
+ },
+ "20397": {
+  "t": "――！",
+  "c": "Subaru"
+ },
+ "73658": {
+  "t": "――？",
+  "c": "Subaru"
+ },
+ "87740": {
+  "t": "――！",
+  "c": "Otto"
+ },
+ "15843": {
+  "t": "――――",
+  "c": "Emilia"
+ },
+ "37377": {
+  "t": "――――",
+  "c": "Emilia"
+ },
+ "56386": {
+  "t": "――――",
+  "c": "Emilia"
+ },
+ "51911": {
+  "t": "――――！！",
+  "c": "Petelgeuse"
+ },
+ "48804": {
+  "t": "――――",
+  "c": "Subaru"
+ },
+ "17266": {
+  "t": "――――",
+  "c": "Subaru"
+ },
+ "59905": {
+  "t": "――！",
+  "c": "Subaru"
+ },
+ "85139": {
+  "t": "――！",
+  "c": "Otto"
+ },
+ "1": {
+  "t": "—At last, Subaru and Julius had defeated Petelgeuse. But even then, a new crisis was lying in wait for them."
+ },
+ "2": {
+  "t": "—Arlam Village, midday"
+ },
+ "3": {
+  "t": "The fire magic stones that were listed on the peddlers' cargo manifest seem to be missing, nya.",
+  "c": "Ferris"
+ },
+ "4": {
+  "t": "Keti-san... you might not know him by name—he's the peddler Keti Muttart. His dragon carriage is being used to evacuate the villagers, isn't it?",
+  "c": "Otto"
+ },
+ "5": {
+  "t": "All the cargo should have been unloaded, and the evacuating villagers loaded in its place—but only the fire magic stones are nowhere to be found.",
+  "c": "Otto"
+ },
+ "6": {
+  "t": "What's that supposed to mean...?",
+  "c": "Subaru"
+ },
+ "7": {
+  "t": "It means somebody loaded the villagers while leaving the magic stones in place.",
+  "c": "Ferris"
+ },
+ "8": {
+  "t": "It's Keti-san's dragon carriage. That's enough magic stones to blow a small settlement clean away...",
+  "c": "Otto"
+ },
+ "9": {
+  "t": "Keti's dragon carriage is the one Emilia-sama and the group evacuating to the capital are using...",
+  "c": "Ferris"
+ },
+ "10": {
+  "t": "Damn! My cheap-skate habit of using anything I can get my hands on has backfired!",
+  "c": "Subaru"
+ },
+ "11": {
+  "t": "I confirmed there are no traps woven from magic formulas. But if the dragon carriage itself has been rigged with some physical mechanism...",
+  "c": "Julius"
+ },
+ "12": {
+  "t": "In the previous loop, when Keti—possessed by Petelgeuse—revealed his true nature, Subaru and Ferris were caught in the dragon carriage's explosion."
+ },
+ "13": {
+  "t": "Afterward, they learned of the self-destruction blast formula placed on the 'Fingers,' and were convinced that explosion had been caused by that formula—but—"
+ },
+ "14": {
+  "t": "That explosion wasn't a formula—it was a rig on the dragon carriage... and this time too, on the carriage carrying the evacuees—",
+  "c": "Subaru"
+ },
+ "15": {
+  "t": "Ferris! If we race the ground dragons now, can we catch up!?",
+  "c": "Subaru"
+ },
+ "16": {
+  "t": "If they've already cleared the Mathers domain and gotten onto the Lifaus Highway, catching up might be pretty tough...",
+  "c": "Ferris"
+ },
+ "17": {
+  "t": "...Still not enough!? After all this, I'm still...!",
+  "c": "Subaru"
+ },
+ "18": {
+  "t": "Was the fate of someone precious to him to be decided somewhere his hands couldn't reach? To Subaru, snared in the absurdity of fate—"
+ },
+ "19": {
+  "t": "Can I say one thing?",
+  "c": "Otto"
+ },
+ "20": {
+  "t": "The resolve in his eyes made him seem like a different person from the timid man of a moment ago. But Subaru remembered that sudden change."
+ },
+ "21": {
+  "t": "In the loop where Subaru had truly met him for the first time, Otto—drowning in drink—was approached by Subaru with a business proposal, and had worn the very same merchant's face as now."
+ },
+ "22": {
+  "t": "In other words—"
+ },
+ "23": {
+  "t": "—Are you saying there's something you can trade with me right now, Otto?",
+  "c": "Subaru"
+ },
+ "24": {
+  "t": "I don't dislike people who catch on quick. —Natsuki-san.",
+  "c": "Otto"
+ },
+ "25": {
+  "t": "As things stand, I'm pretty much on the edge of a cliff. If you'll agree to a deal, I promise you I'll catch us up to that dragon carriage that left ahead of us—",
+  "c": "Otto",
+  "b": [
+   [
+    "I'll do it!",
+    "If there's anything I can do, I'll do it!"
+   ],
+   [
+    "How?",
+    "You're saying we can catch up? How, leaving right now!?"
+   ]
+  ]
+ },
+ "26": {
+  "t": "Before I tell you that, I want your firm word. That you'll accept my conditions.",
+  "c": "Otto"
+ },
+ "27": {
+  "t": "What I'm offering here is my trump card, so I can't just say it outright. Not even if you threaten me.",
+  "c": "Otto"
+ },
+ "28": {
+  "t": "Name your conditions, whatever they are!",
+  "c": "Subaru"
+ },
+ "29": {
+  "t": "I don't dislike people who decide fast, Natsuki-san.",
+  "c": "Otto"
+ },
+ "30": {
+  "t": "I'd like you to arrange for me to have an audience with the Margrave Mathers.",
+  "c": "Otto"
+ },
+ "31": {
+  "t": "And for this job's payment, I'd like you to buy up the oil from the cargo... at my asking price. How's that sound?",
+  "c": "Otto"
+ },
+ "32": {
+  "t": "That's all you want!? I'll buy the oil or anything else, and if you want to meet that perverted clown, I'll make it happen somehow!",
+  "c": "Subaru"
+ },
+ "33": {
+  "t": "All right, the deal's sealed!",
+  "c": "Subaru"
+ },
+ "34": {
+  "t": "Huh, what's that—scary.",
+  "c": "Otto"
+ },
+ "35": {
+  "t": "I'll have Ia accompany you. If I had my way, I'd come along myself as well, but...",
+  "c": "Julius",
+  "b": [
+   [
+    "I appreciate it, but...",
+    "I appreciate it, but if you lend her out so easily, won't this girl get angry?"
+   ],
+   [
+    "You rest up.",
+    "I'm grateful for Ia, but you rest up. Even to my eyes, you're a wreck."
+   ]
+  ]
+ },
+ "36": {
+  "t": "That's right—Julius is a no. What use are you all covered in wounds like that? And your mana's completely empty too, nya.",
+  "c": "Ferris"
+ },
+ "37": {
+  "t": "Even borrowing the buds' power, this is the result. I'm thoroughly sick of my own lack of talent.",
+  "c": "Julius"
+ },
+ "38": {
+  "t": "Once we've cleaned everything up, we're having a celebration. I'll put you on the guest list, so don't die.",
+  "c": "Subaru"
+ },
+ "39": {
+  "t": "You're the one who'd better not die, nya.",
+  "c": "Ferris"
+ },
+ "40": {
+  "t": "May fortune favor you in battle.",
+  "c": "Julius"
+ },
+ "41": {
+  "t": "The dragon carriage Otto drove kept racing on at an extraordinary speed."
+ },
+ "42": {
+  "t": "Feeling the power in that speed, Subaru pictured Emilia and the others, who should be further down the road ahead."
+ },
+ "43": {
+  "t": "Catch up to their backs—that was why he had started running."
+ },
+ "44": {
+  "t": "Still, the 'Blessing of the Spoken Word' is amazing...",
+  "c": "Subaru"
+ },
+ "45": {
+  "t": "At first I was wondering how that blessing was supposed to help us catch up, but...",
+  "c": "Subaru"
+ },
+ "46": {
+  "t": "Along the way, if I ask the birds and the insects, I can find the shortest route. Though it'll be pushing my ground dragon... Frufoo, that is.",
+  "c": "Otto"
+ },
+ "47": {
+  "t": "Pioneering paths no road could offer, that's how Otto had beaten the other peddlers and been the first into the Mathers domain in the previous loop."
+ },
+ "48": {
+  "t": "And after all that, to end up a prisoner of the Witch Cult—he truly has the worst luck."
+ },
+ "49": {
+  "t": "Things were rough until I learned to control it properly. After all, I can hear the voices of every living thing, from ground dragons right down to insects.",
+  "c": "Otto"
+ },
+ "50": {
+  "t": "But now, if you listen to their voices and pick the route, we can shortcut through the forest. Catching up to Emilia and the others will be easy!",
+  "c": "Subaru"
+ },
+ "51": {
+  "t": "What are you even saying—it's not easy at all!",
+  "c": "Otto"
+ },
+ "52": {
+  "t": "What I'm saying is there's a solid chance we can catch up. And the crux of it is, whether I actually can wasn't part of the conditions we agreed on earlier, you see...",
+  "c": "Otto",
+  "b": [
+   [
+    "Easy!",
+    "No, we can do it. Because it's you!"
+   ],
+   [
+    "You're our only hope.",
+    "I'm counting on you, Otto. You're our only hope."
+   ]
+  ]
+ },
+ "53": {
+  "t": "...That really is a killer line, damn it.",
+  "c": "Otto"
+ },
+ "54": {
+  "t": "Ahh, fine, I'll do it! I'll do it, I'll do it—and then I'll hold that debt over you, squeeze you down to the bone, and turn a fat profit—!",
+  "c": "Otto"
+ },
+ "56": {
+  "t": "We're gonna die...! This, we're definitely about to die... There won't be a next time...!",
+  "c": "Subaru"
+ },
+ "57": {
+  "t": "What is this—there's an incredible wind right now. Honestly, even I never thought I could pull off something like this...",
+  "c": "Otto"
+ },
+ "58": {
+  "t": "This is the hidden strength that only someone with no way back can draw out...!",
+  "c": "Otto"
+ },
+ "59": {
+  "t": "Never mind the process—our time itself is in perfect form.",
+  "c": "Subaru"
+ },
+ "118": {
+  "t": "Subaru was at the village? He came back?",
+  "c": "Emilia"
+ },
+ "119": {
+  "t": "—If Subaru had returned to the village, then all those baffling circumstances suddenly made sense."
+ },
+ "120": {
+  "t": "The members of the subjugation force were far too skilled in a territory they shouldn't have known their way around."
+ },
+ "121": {
+  "t": "It also made sense that Ram didn't push back against them, if Subaru had been part of the subjugation force."
+ },
+ "122": {
+  "t": "To the villagers, Subaru is the benefactor who saved the village. It's only natural they wouldn't dismiss his suggestions."
+ },
+ "123": {
+  "t": "Above all, staying in the village with the subjugation force and drawing the threat toward himself so the villagers and Emilia could evacuate first—when you thought about it, that was just so like Subaru."
+ },
+ "124": {
+  "t": "It was too like him. It was too much like the Natsuki Subaru Emilia knew—"
+ },
+ "125": {
+  "t": "Why...?",
+  "c": "Emilia"
+ },
+ "126": {
+  "t": "After I hurt you so much and even made you look so sad... why is Subaru... again...",
+  "c": "Emilia"
+ },
+ "127": {
+  "t": "Natsuki-san! What on earth is coming up behind us!?",
+  "c": "Otto",
+  "b": [
+   [
+    "A beast",
+    "It's just a somewhat large black beast chasing us."
+   ],
+   [
+    "Nothing at all",
+    "It's nothing. Just convince yourself of that."
+   ]
+  ]
+ },
+ "128": {
+  "t": "There's no way it's nothing! There's a huge, terrible racket coming from behind us!",
+  "c": "Otto"
+ },
+ "129": {
+  "t": "This absolutely means something outrageous is chasing us, doesn't it!?",
+  "c": "Otto"
+ },
+ "130": {
+  "t": "Well, it's a pretty big blackish beast. It's practically dead, but full of energy. Don't you dare turn around, okay?",
+  "c": "Subaru"
+ },
+ "131": {
+  "t": "Do you even intend to let me see it!?",
+  "c": "Otto"
+ },
+ "132": {
+  "t": "Enough, just floor it! If I get bitten, next thing you know you'll get gnawed on too!",
+  "c": "Subaru"
+ },
+ "133": {
+  "t": "Uhyiii...!",
+  "c": "Otto"
+ },
+ "134": {
+  "t": "How many times are you gonna make me do the final showdown!? What part of you is 'Sloth,' you pointlessly industrious bastard!?",
+  "c": "Subaru"
+ },
+ "135": {
+  "t": "Witch, Satellaaa! L-love me, love love love love loveeee—",
+  "c": "Petelgeuse"
+ },
+ "136": {
+  "t": "Neither you nor I are loved by anyone! What kind of rom-com has you crushing the heart of the person you love!?",
+  "c": "Subaru"
+ },
+ "137": {
+  "t": "Satella, Satella, Satella Satella Satellaaa—gh!",
+  "c": "Petelgeuse"
+ },
+ "138": {
+  "t": "Reduced to a walking corpse, betrayed, and yet Petelgeuse kept screaming his 'love' for the Witch."
+ },
+ "139": {
+  "t": "To Subaru, that sight seemed truly pitiful for the first time."
+ },
+ "140": {
+  "t": "The obsession that sought flesh, the delusion that craved the Witch's 'love'—"
+ },
+ "141": {
+  "t": "Underneath it all lay the unfulfilled touch and longing to be cherished of a spirit without a physical body of its own."
+ },
+ "142": {
+  "t": "Eroded endlessly by a thirst that could never be healed, Petelgeuse's mind fell into madness."
+ },
+ "143": {
+  "t": "—Of course, that is no reason this existence should ever be condoned."
+ },
+ "144": {
+  "t": "Your opponent is me. I won't let you get ahead of me, and I absolutely can't let you catch up to the girl ahead of me...!",
+  "c": "Subaru"
+ },
+ "145": {
+  "t": "Natsuki-san, you care about me that much...!",
+  "c": "Otto"
+ },
+ "146": {
+  "t": "Would you shut up for a sec!? I'm trying to look cool here!",
+  "c": "Subaru"
+ },
+ "147": {
+  "t": "Natsuki-san, we're breaking out of the forest!",
+  "c": "Otto"
+ },
+ "148": {
+  "t": "—They had reached the main road. It wouldn't be long before they caught up with Emilia and the others."
+ },
+ "149": {
+  "t": "He couldn't bring Petelgeuse before them—before Emilia."
+ },
+ "150": {
+  "t": "Love! To love! Loving! Love alone is EVERYTHING—DESU!!",
+  "c": "Petelgeuse"
+ },
+ "151": {
+  "t": "Therefore, precisely because of that, Natsuki Subaru would burn his life here—"
+ },
+ "152": {
+  "t": "There's no way I can take you to where Emilia is!",
+  "c": "Subaru"
+ },
+ "153": {
+  "t": "Burn to ash, Petelgeuse.",
+  "c": "Subaru"
+ },
+ "154": {
+  "t": "...I'm borrowing your strength, Julius Juukulius.",
+  "c": "Subaru"
+ },
+ "155": {
+  "t": "Yooouuu—!",
+  "c": "Petelgeuse"
+ },
+ "156": {
+  "t": "RENTAL GOAAA!!",
+  "c": "Subaru"
+ },
+ "158": {
+  "t": "With this—guh!",
+  "c": "Subaru"
+ },
+ "159": {
+  "t": "Immediately after he saw his chance, Subaru noticed the pitch-black demonic hand gleaming overhead."
+ },
+ "160": {
+  "t": "That arm slammed into the dragon carriage's cargo bed and skimmed past Subaru as he instinctively leapt aside."
+ },
+ "161": {
+  "t": "The impact made the dragon carriage bounce violently, and the directly struck cargo bed burst apart as if it had been chewed open by a beast."
+ },
+ "162": {
+  "t": "With the dragon carriage gouged out, Subaru was showered with flying splinters as he rolled into the back of the cargo bed."
+ },
+ "163": {
+  "t": "His calf was scraped away, and his skull, against which he gritted his teeth, seemed to burn with pain."
+ },
+ "164": {
+  "t": "Gah! Shit, that hurts!",
+  "c": "Subaru"
+ },
+ "165": {
+  "t": "Hand it over, give it to meee, offer it uuup...",
+  "c": "Petelgeuse"
+ },
+ "166": {
+  "t": "—Petelgeuse's burning, malevolent face crawled up onto the wildly swaying cargo bed of the dragon carriage. His form had already completely departed from human shape."
+ },
+ "167": {
+  "t": "You're a real mess, you bastard. ...Not that I'm one to talk.",
+  "c": "Subaru"
+ },
+ "168": {
+  "t": "The flesh, the body, it won't disappear... I can't afford to let it disappear—desu...",
+  "c": "Petelgeuse"
+ },
+ "169": {
+  "t": "I told you! Even if you take my body, you'll only end up in pain!",
+  "c": "Subaru"
+ },
+ "170": {
+  "t": "—The Witch, Satella.",
+  "c": "Petelgeuse"
+ },
+ "171": {
+  "t": "Suddenly murmuring in a clear voice, Petelgeuse lifted his face."
+ },
+ "172": {
+  "t": "His countenance was half-destroyed, cheekbones exposed, yet reason returned to the killer's eyes."
+ },
+ "173": {
+  "t": "You are... dangerous—desu. Dangerous, dangerous, dangerous, dangerous, dangerous, dangerous, dangerous—desu!",
+  "c": "Petelgeuse"
+ },
+ "174": {
+  "t": "Hah!?",
+  "c": "Subaru"
+ },
+ "175": {
+  "t": "You receive, receive, have received her affection, and yet you deny love! And you drive me—me, me, me, meeee!—this far—",
+  "c": "Petelgeuse"
+ },
+ "177": {
+  "t": "Death, death, death, death death death death death—hiii!",
+  "c": "Petelgeuse"
+ },
+ "178": {
+  "t": "Shaking his head violently back and forth, Petelgeuse screamed incoherently."
+ },
+ "60": {
+  "t": "We burst through the forest and leapt back onto something that actually resembled a road for the first time in a while. The sign that had just flickered past the edge of my vision marked the boundary between the Mathers domain and the highway."
+ },
+ "61": {
+  "t": "We’ve cut the time to arrival to half the usual. All that suffering was worth it—the results speak for themselves. Still, I’d rather never repeat that stunt again."
+ },
+ "62": {
+  "t": "The highway... actually, it’d be faster to cut through the trees on the left! That’s the shortest route!",
+  "c": "Otto",
+  "b": [
+   [
+    "You sure?",
+    "Trees? You mean a forest, right? There doesn’t even look like a game trail! Are you really sure?!"
+   ],
+   [
+    "Go for it!",
+    "Go for it! I’m leaving it all to you! My life is in your hands! Show me what you’re made of, Otto!"
+   ]
+  ]
+ },
+ "63": {
+  "t": "In stark contrast to Subaru, who’d gone pale, Otto looked like he was having fun. I might have to rethink my impression of traveling merchants."
+ },
+ "64": {
+  "t": "Being a traveling merchant is this hard?! I thought making it big in the city would be easy...",
+  "c": "Subaru"
+ },
+ "65": {
+  "t": "...What’s wrong? What happened?",
+  "c": "Subaru"
+ },
+ "66": {
+  "t": "It’s not just the trees rustling... The birds and insects were in a frenzy, then they suddenly vanished.",
+  "c": "Otto"
+ },
+ "67": {
+  "t": "Something... something’s coming!",
+  "c": "Otto"
+ },
+ "68": {
+  "t": "When Subaru looked back, that “something” was definitely coming."
+ },
+ "69": {
+  "t": "—snapping trees and tearing through the forest, heading straight for the dragon carriage."
+ },
+ "70": {
+  "t": "Floor it, Otto! Whatever you do, don’t let it catch us!",
+  "c": "Subaru"
+ },
+ "71": {
+  "t": "Mr. Natsuki?!",
+  "c": "Otto"
+ },
+ "72": {
+  "t": "Stopping Otto before he could turn around, Subaru climbed from the driver’s seat onto the cargo bed behind."
+ },
+ "73": {
+  "t": "Then, standing tall on the bed, he bared his teeth and roared at the “thing” closing in right behind them."
+ },
+ "74": {
+  "t": "How damn persistent can you be, you bastard!!",
+  "c": "Subaru"
+ },
+ "75": {
+  "t": "Thiiis booody—my—my booody of flesssh!",
+  "c": "Petelgeuse"
+ },
+ "76": {
+  "t": "—To save Emilia and the others, Subaru rushed through the forest. But Petelgeuse, in his horrifying form, clung to their trail and pursued—"
+ },
+ "77": {
+  "t": "—The highway toward the royal capital, daytime—"
+ },
+ "78": {
+  "t": "Waa—!",
+  "c": "children"
+ },
+ "79": {
+  "t": "It’s all right. Hold on tight. There’s nothing to be afraid of...",
+  "c": "Emilia"
+ },
+ "80": {
+  "t": "《It looks like those old men in the back have run into someone. They’re fighting.》",
+  "c": "pack's voice"
+ },
+ "81": {
+  "t": "《If I stay materialized for no reason, I burn through mana—and I’m not exactly keen on being the kids’ plaything either.》",
+  "c": "pack's voice"
+ },
+ "82": {
+  "t": "《If Puck’s cuteness can distract everyone from their worries, I think that might be okay too.》",
+  "c": "Emilia"
+ },
+ "83": {
+  "t": "Even as she traded lighthearted remarks, the corners of her mouth were tense—out of frustration at her own powerlessness."
+ },
+ "84": {
+  "t": "...Subaru.",
+  "c": "Emilia"
+ },
+ "85": {
+  "t": "She had no right to call his name as though asking for help."
+ },
+ "86": {
+  "t": "If she could call his name now, it wasn’t to borrow his strength. It was—"
+ },
+ "87": {
+  "t": "Don’t worry. No matter what happens, big sister will protect you all!",
+  "c": "Emilia"
+ },
+ "88": {
+  "t": "It was only so she could borrow courage from his name—just as Subaru had done for Emilia."
+ },
+ "89": {
+  "t": "I-I’m fine!",
+  "c": "Mild"
+ },
+ "90": {
+  "t": "You’re the one who shouldn’t worry, big sister!",
+  "c": "Dine"
+ },
+ "91": {
+  "t": "W-we promised, so I’m totally fine!",
+  "c": "Lucas"
+ },
+ "92": {
+  "t": "The children clung to Emilia’s arms and legs. It wasn’t a bad feeling at all—but at the same time, she felt something off about their words."
+ },
+ "93": {
+  "t": "A promise...?",
+  "c": "Emilia"
+ },
+ "94": {
+  "t": "We promised not to let go of you, big sister!",
+  "c": "Mild"
+ },
+ "95": {
+  "t": "That if we didn’t stay with you, you’d do something reckless—",
+  "c": "Dine"
+ },
+ "96": {
+  "t": "That someone has to watch over you, or they’d worry.",
+  "c": "Lucas"
+ },
+ "97": {
+  "t": "Emilia was surprised by the replies coming one after another. It was terribly overprotective of her—and almost felt like she was being underestimated, but—"
+ },
+ "98": {
+  "t": "Yet strangely, it felt full of strong compassion."
+ },
+ "99": {
+  "t": "The moment she thought that the way they phrased it sounded just like someone else, Emilia’s chest ached."
+ },
+ "100": {
+  "t": "Once she noticed it, the ache in her chest couldn’t be ignored. It grew stronger by the second, sweetly clawing at Emilia’s heart as confusion wavered in her eyes."
+ },
+ "101": {
+  "t": "Guided by that ache, Emilia found herself voicing the question."
+ },
+ "102": {
+  "t": "Who told you to worry about me...?",
+  "c": "Emilia"
+ },
+ "103": {
+  "t": "Ah—no, that’s—!",
+  "c": "Petra"
+ },
+ "104": {
+  "t": "Subaru—!",
+  "c": "Mild"
+ },
+ "105": {
+  "t": "Subaru told us! He said he’s worried about the big sister who gets lonely!",
+  "c": "Lucas"
+ },
+ "106": {
+  "t": "Subaru said... Ah, weren’t we not supposed to say that...?",
+  "c": "Dine"
+ },
+ "107": {
+  "t": "Oops...",
+  "c": "Petra"
+ },
+ "108": {
+  "t": "She’d had a feeling. But it couldn’t be true. Emilia had wounded him with terrible words and left him behind in the distant royal capital."
+ },
+ "109": {
+  "t": "In the very place where Subaru had wished most for Emilia to reach out to him, Emilia had turned her back on him."
+ },
+ "110": {
+  "t": "It should have been a grave betrayal."
+ },
+ "111": {
+  "t": "—Emilia’s life had been one untouched by expectation."
+ },
+ "112": {
+  "t": "Being betrayed, denied, and pushed away—to Emilia, that was only natural."
+ },
+ "113": {
+  "t": "What Emilia couldn’t believe in wasn’t Subaru’s kindness."
+ },
+ "114": {
+  "t": "It was her own worth—the idea that she deserved for Subaru to do that for her—that she couldn’t believe in."
+ },
+ "115": {
+  "t": "When you hope and hope, and then everything you’ve piled up is torn down, the impact is beyond measure."
+ },
+ "116": {
+  "t": "So if she was going to be pushed away someday anyway, it was better to distance herself first."
+ },
+ "117": {
+  "t": "And yet, why—?"
+ },
+ "179": {
+  "t": "But contrary to that frenzy, the Unseen Hands steadily expanded their reach, encroaching on the carriage bed and stripping away Subaru's footing."
+ },
+ "180": {
+  "t": "If the Unseen Hands were unleashed in a place with no escape, Subaru had no chance of winning."
+ },
+ "181": {
+  "t": "With his intellect restored, the villain cornered Subaru not by instinct, but by reason."
+ },
+ "182": {
+  "t": "Subaru recoiled at that sheer nastiness, and at the same time, a certain possibility occurred to him. And then—"
+ },
+ "183": {
+  "t": "The Witch... the Witch, Satella... Satellaaa! You—you made me into me! Not for a moment have I forgotten, I haven't forgotten, DESU!",
+  "c": "Petelgeuse"
+ },
+ "184": {
+  "t": "Even if you forget, I—I—!",
+  "c": "Petelgeuse"
+ },
+ "185": {
+  "t": "Tears overflow. Not tears of blood, but genuine tears."
+ },
+ "186": {
+  "t": "Truly, for the first time in all their encounters, Petelgeuse—for the first time—screamed his love while sane."
+ },
+ "187": {
+  "t": "His affection, his passion, had dragged Petelgeuse back from the abyss of madness into reality."
+ },
+ "188": {
+  "t": "Petelgeuse's utterly clouded eyes now lit with a definite will as he glared at Subaru."
+ },
+ "189": {
+  "t": "You are dangerous, DESU! Sooner or later, you will be an existence that threatens the Witch Cult, DESU! Before that! Before you can lay a hand on Satella! Here!",
+  "c": "Petelgeuse"
+ },
+ "190": {
+  "t": "Here and now! With my own hands! By my diligence! To part ways with the 'Sloth' in me and repay love... you will die, DESU!!",
+  "c": "Petelgeuse"
+ },
+ "191": {
+  "t": "…If you'd stayed a monster, I'd have lost, huh.",
+  "c": "Subaru"
+ },
+ "192": {
+  "t": "Subaru drew his hand from inside his clothes; Petelgeuse's eyes flew wide at what was gripped in it."
+ },
+ "193": {
+  "t": "At that reaction, Subaru's heart creaked audibly. But he bit down on the sentiment that had crossed his mind for only an instant, and raised his arm overhead."
+ },
+ "194": {
+  "t": "From the tip of the arm raised straight up, a black-bound book—the Gospel—was thrown."
+ },
+ "195": {
+  "t": "Ah... Satella.",
+  "c": "Petelgeuse"
+ },
+ "196": {
+  "t": "OOOOOOOH—!!",
+  "c": "Subaru"
+ },
+ "197": {
+  "t": "Seizing that single instant's opening, Subaru raised a war cry and stepped in."
+ },
+ "198": {
+  "t": "Forgetting even the pain of his gouged leg, he lunged as if he'd been launched. There was no overwhelming technique that could decide the match."
+ },
+ "199": {
+  "t": "—That was why he would not misjudge the one crucial moment."
+ },
+ "200": {
+  "t": "—Wilhelm-san taught me two things.",
+  "c": "Subaru"
+ },
+ "201": {
+  "t": "That I have absolutely no talent for the sword.",
+  "c": "Subaru"
+ },
+ "202": {
+  "t": "—And the guts not to shut my eyes when I get punched!",
+  "c": "Subaru"
+ },
+ "203": {
+  "t": "OOOOOOH—!!",
+  "c": "Petelgeuse"
+ },
+ "204": {
+  "t": "Blood scattered, flesh burst, and even the Unseen Hands that had been filling in his missing parts peeled away; the existence known as Petelgeuse was collapsing."
+ },
+ "205": {
+  "t": "Even so, in his upside-down view, dragged along by the dragon carriage, Petelgeuse lifted his crumbling face and glared at Subaru with eyes boiling with hatred."
+ },
+ "206": {
+  "t": "It's not—not over—it won't—it isn't over, not over, DESU, DESU!?",
+  "c": "Petelgeuse"
+ },
+ "207": {
+  "t": "No, this is the end—",
+  "c": "Subaru"
+ },
+ "208": {
+  "t": "Here, you—",
+  "c": "Subaru"
+ },
+ "209": {
+  "t": "It's o-ver!",
+  "c": "Subaru"
+ },
+ "210": {
+  "t": "On the open blank spread, in huge red 'I-script' characters, the word 'THE END' is inscribed."
+ },
+ "211": {
+  "t": "At the very last moment, a single Unseen Hand stretched toward the tip of Subaru's nose."
+ },
+ "212": {
+  "t": "That palm stopped just before seizing Subaru's face, and vanished as if spilling from its fingertips."
+ },
+ "213": {
+  "t": "That showed, in the truest sense, that Petelgeuse Romanée-Conti had been annihilated."
+ },
+ "214": {
+  "t": "This time for sure, sleep forever... Petelgeuse.",
+  "c": "Subaru"
+ },
+ "215": {
+  "t": "No one would ever understand you. You deserve to die. Dropping dead is only natural.",
+  "c": "Subaru"
+ },
+ "216": {
+  "t": "No one will forgive you. Not a single soul. —So I'll pity you. That much, at least.",
+  "c": "Subaru"
+ },
+ "217": {
+  "t": "Understood by no one. A lonely monster, unloved by the one from whom he sought love."
+ },
+ "218": {
+  "t": "Petelgeuse Romanée-Conti is annihilated this time for sure. Leaving nothing in anyone's heart, in anyone's mind."
+ },
+ "219": {
+  "t": "Only in Subaru's heart did he drive in the wedge called pity, and now—truly this time—"
+ },
+ "220": {
+  "t": "The way it screams is crazy and its face is scary, so you're better off not looking.",
+  "c": "Subaru"
+ },
+ "221": {
+  "t": "That's just packed with blatantly intriguing elements!",
+  "c": "Otto"
+ },
+ "222": {
+  "t": "Answer me!!",
+  "c": "Subaru"
+ },
+ "223": {
+  "t": "You can't just say that with such a good face—it puts me in a bind, you know!?",
+  "c": "Otto"
+ },
+ "224": {
+  "t": "No, seriously, I'm counting on you, Otto.",
+  "c": "Subaru"
+ },
+ "225": {
+  "t": "Julius entrusted Subaru with the red quasi-spirit that attended him."
+ },
+ "226": {
+  "t": "The faintly glowing quasi-spirit, same as before, vanishes from sight once it synchronizes with Subaru's gate."
+ },
+ "227": {
+  "t": "Ia is deeply considerate, and she has taken a liking to you. Besides, I wish to avoid the regret of sending you alone when you have no training in such matters.",
+  "c": "Julius"
+ },
+ "229": {
+  "t": "The world has already repeated four times. Having come this far, I refuse to throw it all away."
+ },
+ "230": {
+  "t": "—I'll push through this final stretch with what little spirit and guts I've got!",
+  "c": "Subaru"
+ },
+ "33394": {
+  "t": "Can you tell how many opponents there are?",
+  "c": "Emilia"
+ },
+ "39857": {
+  "t": "—!!",
+  "c": "Petelgeuse"
+ }
+}

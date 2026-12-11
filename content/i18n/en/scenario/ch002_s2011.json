@@ -1,0 +1,530 @@
+{
+ "32162": {
+  "t": "……！！",
+  "c": "Subaru"
+ },
+ "81813": {
+  "t": "…………",
+  "c": "Emilia"
+ },
+ "1": {
+  "t": "――Though he played a part in retrieving the insignia in the Royal Capital, Subaru lost consciousness. The sight that awaited him when he woke up was..."
+ },
+ "2": {
+  "t": "――Roswaal Manor Guest Room - Morning"
+ },
+ "3": {
+  "t": "...An unfamiliar ceiling.",
+  "c": "Subaru"
+ },
+ "4": {
+  "t": "Wound on my stomach... none. Judging by the situation, could that be... Emilia's healing magic?",
+  "c": "Subaru"
+ },
+ "5": {
+  "t": "――Roswaal Manor Corridor - Morning"
+ },
+ "6": {
+  "t": "Anyway, whatever the case, it means I managed to avoid 'Return by Death' this time.",
+  "c": "Subaru"
+ },
+ "7": {
+  "t": "...Still, normally when you wake up, a cute girl should be sitting by your bedside saying, 'Are you awake?' while nursing you.",
+  "c": "Subaru"
+ },
+ "8": {
+  "t": "As a summoning scenario, it's severely lacking in basic features...",
+  "c": "Subaru"
+ },
+ "9": {
+  "t": "Since there's been no movement so far...",
+  "c": "Subaru",
+  "b": [
+   [
+    "Situation Awareness",
+    "I should probably check properly where I am..."
+   ],
+   [
+    "Sense of Adventure",
+    "I can't just sit still in bed in a situation like this!"
+   ]
+  ]
+ },
+ "10": {
+  "t": "Man, what a huge mansion... Is it normal to walk this far and still not see the end of it?",
+  "c": "Subaru"
+ },
+ "11": {
+  "t": "...Huh, isn't this painting... the one that was in front of the room I started in?",
+  "c": "Subaru"
+ },
+ "12": {
+  "t": "...A looping corridor? Is this one of those developments where I can't get out unless I find the correct room?",
+  "c": "Subaru"
+ },
+ "13": {
+  "t": "A common pattern would be the first room being the goal――",
+  "c": "Subaru"
+ },
+ "15": {
+  "t": "――Roswaal Manor Forbidden Library - Morning"
+ },
+ "16": {
+  "t": "First villager spotted!",
+  "c": "Subaru"
+ },
+ "17": {
+  "t": "Making that prickly face is just ruining your cute looks, you know?",
+  "c": "Subaru"
+ },
+ "18": {
+  "t": "Come on, smile, smile.",
+  "c": "Subaru"
+ },
+ "19": {
+  "t": "A mocking sneer is more than enough to show you, I suppose.",
+  "c": "young blonde girl"
+ },
+ "20": {
+  "t": "Could it be you're mad because I got the right answer on the first try? Man, I've always had great luck like this.",
+  "c": "Subaru"
+ },
+ "21": {
+  "t": "I get that the Game Master wants me to trigger every single event, though.",
+  "c": "Subaru"
+ },
+ "22": {
+  "t": "My bad, my bad. Anyway, so where exactly is this place?",
+  "c": "Subaru"
+ },
+ "23": {
+  "t": "Hmph. Betty's library, bedroom, and private room all in one, in fact.",
+  "c": "young blonde girl"
+ },
+ "24": {
+  "t": "Straight to the point. Are you some kind of trendy manual-following little girl?",
+  "c": "Subaru"
+ },
+ "25": {
+  "t": "Betty is reaching her limit, in fact. Maybe I should teach you a lesson.",
+  "c": "young blonde girl"
+ },
+ "26": {
+  "t": "Hey, what are you planning to do?",
+  "c": "Subaru"
+ },
+ "27": {
+  "t": "Don't move, in fact.",
+  "c": "young blonde girl"
+ },
+ "28": {
+  "t": "Gah...!?",
+  "c": "Subaru"
+ },
+ "29": {
+  "t": "Got anything to say?",
+  "c": "young blonde girl",
+  "b": [
+   [
+    "Apologize",
+    "I-I don't really get what's going on, but my bad. A-As you can see, I'm just an ordinary civilian with zero combat power!"
+   ],
+   [
+    "Beg",
+    "...P-Please don't hurt me, okay?"
+   ]
+  ]
+ },
+ "30": {
+  "t": "How unsightly. There's no meaning in such an insincere apology, I suppose.",
+  "c": "young blonde girl"
+ },
+ "31": {
+  "t": "Ughaaaaaaah...!",
+  "c": "Subaru"
+ },
+ "32": {
+  "t": "Got anything to say?",
+  "c": "young blonde girl",
+  "b": [
+   [
+    "Blame",
+    "I-I don't really get what's going on, but my bad. A-As you can see, I'm just an ordinary civilian with zero combat power!"
+   ],
+   [
+    "Beg",
+    "...P-Please don't hurt me, okay?"
+   ]
+  ]
+ },
+ "33": {
+  "t": "The only thing I can praise you for is that you were prepared, I suppose.",
+  "c": "young blonde girl"
+ },
+ "34": {
+  "t": "Ughaaaaaaah...!",
+  "c": "Subaru"
+ },
+ "35": {
+  "t": "Aghuu...!",
+  "c": "Subaru"
+ },
+ "36": {
+  "t": "What the hell did you do, drill loli...!",
+  "c": "Subaru"
+ },
+ "37": {
+  "t": "I merely collected some mana from inside your body, in fact.",
+  "c": "young blonde girl"
+ },
+ "38": {
+  "t": "Well, at least I was able to verify that you harbor no hostility, I suppose.",
+  "c": "young blonde girl"
+ },
+ "39": {
+  "t": "Y-You're not human, are you? And I don't mean that in terms of your personality...",
+  "c": "Subaru"
+ },
+ "40": {
+  "t": "You're slow on the uptake, in fact.",
+  "c": "young blonde girl"
+ },
+ "41": {
+  "t": "Correction. You're not human in terms of personality either...",
+  "c": "Subaru"
+ },
+ "42": {
+  "t": "Do not measure a lofty and noble existence by your own yardstick, human.",
+  "c": "young blonde girl"
+ },
+ "43": {
+  "t": "――Waking up in a mysterious, luxurious mansion, Subaru loses consciousness at the hands of a young blonde girl, and wakes up once more..."
+ },
+ "44": {
+  "t": "――Roswaal Manor Guest Room - Morning"
+ },
+ "45": {
+  "t": "An unfamiliar ceiling...",
+  "c": "Subaru"
+ },
+ "46": {
+  "t": "Oh my, you've woken up, Ram.",
+  "c": "???"
+ },
+ "47": {
+  "t": "Indeed, he has woken up, Rem.",
+  "c": "???"
+ },
+ "48": {
+  "t": "For a creature of the night like me to wake up in the morning makes my heart burn. Time for some more sleep...",
+  "c": "Subaru"
+ },
+ "49": {
+  "t": "No, since I woke up once earlier, should I indulge in a third nap...?",
+  "c": "Subaru"
+ },
+ "50": {
+  "t": "My, what a parasite-like statement. Did you hear that, Ram?",
+  "c": "???"
+ },
+ "51": {
+  "t": "Yes, what a good-for-nothing statement. I heard it, Rem.",
+  "c": "???"
+ },
+ "52": {
+  "t": "...Hey, who are you guys, talking down to me in stereo, Big Sis-types!?",
+  "c": "Subaru"
+ },
+ "54": {
+  "t": "N-No way...!",
+  "c": "Subaru",
+  "b": [
+   [
+    "About the outfits",
+    "You're telling me maid outfits exist in this world too!?"
+   ],
+   [
+    "About their looks",
+    "You're telling me twin maids exist in this world!?"
+   ]
+  ]
+ },
+ "55": {
+  "t": "To me, maids were the very embodiment and image of modesty...!",
+  "c": "Subaru"
+ },
+ "56": {
+  "t": "This isn't bad either!",
+  "c": "Subaru"
+ },
+ "57": {
+  "t": "A sudden harem development at this rate? But my heart is already... but still!",
+  "c": "Subaru"
+ },
+ "58": {
+  "t": "This isn't bad either!",
+  "c": "Subaru"
+ },
+ "59": {
+  "t": "This is terrible. Right now, inside the customer's head, he is subjecting Ram to obscene humiliation.",
+  "c": "blue hair girl"
+ },
+ "60": {
+  "t": "This is terrible. Right now, inside the customer's head, he is subjecting Rem to every imaginable disgrace.",
+  "c": "Pink-haired Girl"
+ },
+ "61": {
+  "t": "Don't underestimate my capacity! Both of you are going to be fodder for my delusions――",
+  "c": "Subaru"
+ },
+ "62": {
+  "t": "Huh?",
+  "c": "Subaru"
+ },
+ "63": {
+  "t": "...Could you try waking up a little more quietly, Subaru?",
+  "c": "Emilia"
+ },
+ "64": {
+  "t": "Whoever picked out these clothes really knows what's up!",
+  "c": "Subaru"
+ },
+ "65": {
+  "t": "I have no idea what you're talking about, but it's super disappointing that I can tell it's something stupid.",
+  "c": "Emilia"
+ },
+ "66": {
+  "t": "Please listen, Lady Emilia. That person subjected Ram to terrible humiliation.",
+  "c": "Rem"
+ },
+ "67": {
+  "t": "Please hear this, Lady Emilia. Rem imprisoned and violated me.",
+  "c": "Pink-haired Girl"
+ },
+ "68": {
+  "t": "You two shouldn't tease him quite so much.",
+  "c": "Emilia"
+ },
+ "69": {
+  "t": "Yes, Lady Emilia. Ram is reflecting on it as well.",
+  "c": "Rem"
+ },
+ "70": {
+  "t": "Subaru, how are you feeling? Is anything feeling strange?",
+  "c": "Emilia",
+  "b": [
+   [
+    "A bit sluggish",
+    "Ah... I slept so much I feel a little sluggish? But seeing Emilia-tan in her casual clothes blew all that away!"
+   ],
+   [
+    "I'm fine now",
+    "Now that you mention it, before I fell asleep I felt like my whole body was burned and thought I was gonna die, but I don't feel anything like that at all."
+   ]
+  ]
+ },
+ "71": {
+  "t": "Honestly, stop messing around.",
+  "c": "Emilia"
+ },
+ "72": {
+  "t": "By the way, what does \"-tan\" mean?",
+  "c": "Emilia"
+ },
+ "73": {
+  "t": "Let's just gloss over that part. But seriously, thanks. You saved me.",
+  "c": "Subaru"
+ },
+ "74": {
+  "t": "No, I should be the one thanking you. You risked your life to save someone you barely knew, after all.",
+  "c": "Emilia"
+ },
+ "75": {
+  "t": "Treating injuries is only natural.",
+  "c": "Emilia"
+ },
+ "76": {
+  "t": "Well then, we helped each other out so it's plus-minus zero. We're even, with no debts either way!",
+  "c": "Subaru"
+ },
+ "77": {
+  "t": "That being the case, let's get along, bro!",
+  "c": "Subaru"
+ },
+ "78": {
+  "t": "I think I'll pass on having such a weird little brother.",
+  "c": "Emilia"
+ },
+ "79": {
+  "t": "That's a pretty harsh comment!?",
+  "c": "Subaru"
+ },
+ "80": {
+  "t": "...Well then, shall we say it anew: here comes the start of a brand new day!",
+  "c": "Subaru"
+ },
+ "81": {
+  "t": "—Subaru, guided by Emilia, arrives at the mansion's courtyard and feels the urge to move his body due to its vastness..."
+ },
+ "82": {
+  "t": "—Roswaal Mansion Garden, Morning"
+ },
+ "83": {
+  "t": "It really is huge. The mansion is one thing, but this isn't even a garden, it's a field...",
+  "c": "Subaru"
+ },
+ "84": {
+  "t": "That's an unusual movement, what are you doing?",
+  "c": "Emilia"
+ },
+ "85": {
+  "t": "It's a time-honored warm-up exercise from my hometown! Come on, Emilia-tan, join me!",
+  "c": "Subaru"
+ },
+ "86": {
+  "t": "Radio Calisthenics No. 2! An exercise to loosen up the whole body with some light jumping!",
+  "c": "Subaru"
+ },
+ "87": {
+  "t": "Eh, wait, what...?",
+  "c": "Emilia"
+ },
+ "88": {
+  "t": "Try and copy me. I'll drill the essence of Radio Calisthenics into you.",
+  "c": "Subaru"
+ },
+ "89": {
+  "t": "W-wait a second...",
+  "c": "Emilia"
+ },
+ "90": {
+  "t": "And finally, raise both hands high—Victory!",
+  "c": "Subaru"
+ },
+ "91": {
+  "t": "Vi-victory...",
+  "c": "Emilia"
+ },
+ "92": {
+  "t": "Victory.",
+  "c": "Puck"
+ },
+ "93": {
+  "t": "Morning, Subaru. It's a nice morning, isn't it?",
+  "c": "Puck"
+ },
+ "94": {
+  "t": "For me, it's been a rollercoaster since the crack of dawn. A looping hallway and the ferocity of a nasty little girl.",
+  "c": "Subaru"
+ },
+ "95": {
+  "t": "And the sweat of passion I'm shedding with Emilia-tan...",
+  "c": "Subaru"
+ },
+ "96": {
+  "t": "Don't phrase it in a way that sounds so suspicious...",
+  "c": "Emilia"
+ },
+ "97": {
+  "t": "Morning, Puck. Sorry for putting you through so much yesterday.",
+  "c": "Emilia"
+ },
+ "98": {
+  "t": "Morning, Lia. Yesterday, I almost lost you.",
+  "c": "Puck"
+ },
+ "99": {
+  "t": "I can't thank Subaru enough. I have to give him some kind of reward.",
+  "c": "Puck"
+ },
+ "100": {
+  "t": "A reward, huh...",
+  "c": "Subaru",
+  "b": [
+   [
+    "I want to fluff him",
+    "In that case, let me touch that fur whenever I want."
+   ],
+   [
+    "I want to adore him",
+    "If that's the case, let me adore you as much as I want, whenever I want."
+   ]
+  ]
+ },
+ "101": {
+  "t": "Eh? Is that all you want?",
+  "c": "Emilia"
+ },
+ "102": {
+  "t": "For a top-tier fur-grooming professional like me, being able to adore the object of my affection whenever I want...",
+  "c": "Subaru"
+ },
+ "103": {
+  "t": "is a price I wouldn't trade for all the wealth in the world. No, seriously.",
+  "c": "Subaru"
+ },
+ "104": {
+  "t": "Nfufu~, that tickles~",
+  "c": "Puck"
+ },
+ "105": {
+  "t": "...Those ears are dangerous! I'm already head over heels for your fluffiness!",
+  "c": "Subaru"
+ },
+ "106": {
+  "t": "I can read your heart vaguely, so I know, but it's amazing how you really mean it.",
+  "c": "Puck"
+ },
+ "107": {
+  "t": "It's fine, Lia. I don't see any malice, hostility, or ill intent in Subaru.",
+  "c": "Puck"
+ },
+ "108": {
+  "t": "That nickname 'Lia' is cute.",
+  "c": "Subaru"
+ },
+ "109": {
+  "t": "I can't beat your 'Emilia-tan', though~",
+  "c": "Puck"
+ },
+ "110": {
+  "t": "...Honestly, Subaru is such a mystery.",
+  "c": "Emilia"
+ },
+ "111": {
+  "t": "Huh?",
+  "c": "Subaru"
+ },
+ "112": {
+  "t": "Fufu.",
+  "c": "Emilia"
+ },
+ "113": {
+  "t": "Lady Emilia.",
+  "c": "Pink-haired Girl"
+ },
+ "114": {
+  "t": "Ram, is something the matter?",
+  "c": "Emilia"
+ },
+ "115": {
+  "t": "Lord Roswaal has returned. Please come to the mansion.",
+  "c": "Ram"
+ },
+ "116": {
+  "t": "Eh? Is just adoring him really enough?",
+  "c": "Emilia"
+ },
+ "117": {
+  "t": "It was Emilia-tan who healed my injuries, right?",
+  "c": "Subaru"
+ },
+ "118": {
+  "t": "Fufu, then I'm glad.",
+  "c": "Emilia"
+ },
+ "40520": {
+  "t": "Oh...",
+  "c": "Subaru"
+ }
+}

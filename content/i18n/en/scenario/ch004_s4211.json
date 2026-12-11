@@ -1,0 +1,782 @@
+{
+ "23471": {
+  "t": "――――",
+  "c": "audience"
+ },
+ "87900": {
+  "t": "――――",
+  "c": "audience"
+ },
+ "138": {
+  "t": "— High-Class Tailor's Shop, Daytime"
+ },
+ "139": {
+  "t": "Wait, is this place, like, super high-end? A fancy tailor, or maybe a fancy boutique?",
+  "c": "Subaru"
+ },
+ "140": {
+  "t": "Hmph. Do not make such a shameful display. What on earth are you cowering about?",
+  "c": "Priscilla"
+ },
+ "141": {
+  "t": "I mean, of course I'm nervous—it's a place like this.",
+  "c": "Subaru"
+ },
+ "142": {
+  "t": "Oh my, Lady Priscilla. To think you would take the trouble to come here in person.",
+  "c": "shopkeeper"
+ },
+ "143": {
+  "t": "The shop clerk talked to us!!",
+  "c": "Subaru"
+ },
+ "144": {
+  "t": "Shopkeeper. About that affair tonight I mentioned before—I have decided I shall at least put in an appearance, after all.",
+  "c": "Priscilla"
+ },
+ "145": {
+  "t": "You may count it an honor down to your descendants that I entrust my preparations to you.",
+  "c": "Priscilla"
+ },
+ "146": {
+  "t": "Certainly.",
+  "c": "shopkeeper"
+ },
+ "147": {
+  "t": "That affair tonight...?",
+  "c": "Subaru"
+ },
+ "148": {
+  "t": "Thinking such an occasion might arise, I have already finished tailoring a new dress.",
+  "c": "shopkeeper"
+ },
+ "149": {
+  "t": "Hmph. Not bad work. You have done well.",
+  "c": "Priscilla"
+ },
+ "150": {
+  "t": "—And one more thing. Tidy this man up as well, enough that he is at least tolerable to look at.",
+  "c": "Priscilla"
+ },
+ "151": {
+  "t": "Huh, me?! Wait, hold on! Why me too?!",
+  "c": "Subaru"
+ },
+ "152": {
+  "t": "Certainly. If it must be right away, I cannot do anything too elaborate, but...",
+  "c": "shopkeeper"
+ },
+ "153": {
+  "t": "I do not mind. The raw material is hopeless to begin with, so I am not expecting too much from your skill either.",
+  "c": "Priscilla"
+ },
+ "154": {
+  "t": "I can tell I'm being insulted something fierce! No, but wait a second!",
+  "c": "Subaru"
+ },
+ "155": {
+  "t": "From the way this is going, are we buying clothes? And for me? Why?",
+  "c": "Subaru"
+ },
+ "156": {
+  "t": "It is what they call a treat, yes. A thank-you for the appa.",
+  "c": "Priscilla"
+ },
+ "157": {
+  "t": "Take off those shabby clothes at once. In the lower town it might be one thing, but I cannot tolerate walking about with someone dressed so wretchedly.",
+  "c": "Priscilla"
+ },
+ "158": {
+  "t": "Shabby?! Don't be ridiculous. This is supposed to be a proper outfit. It's the uniform from that Margrave Roswaal's place—",
+  "c": "Subaru"
+ },
+ "159": {
+  "t": "You should have kept quiet just now. You have lowered your master's standing in front of a tailor. Is that not so, shopkeeper?",
+  "c": "Priscilla"
+ },
+ "160": {
+  "t": "N-no, nothing of the sort. That outfit has its own merits...",
+  "c": "shopkeeper"
+ },
+ "161": {
+  "t": "The tailor's follow-up is painfully forced! Wait, seriously? Is this outfit really something people talk about that way?",
+  "c": "Subaru"
+ },
+ "162": {
+  "t": "That is not what I meant... But since you are accompanying Lady Priscilla, I cannot very well let you remain as you are.",
+  "c": "shopkeeper"
+ },
+ "163": {
+  "t": "How about this garment? The curves at the shoulders and waist are in fashion lately.",
+  "c": "shopkeeper"
+ },
+ "164": {
+  "t": "N-no, I don't know anything about fashion, but—hey! Priscilla, are you serious?!",
+  "c": "Subaru"
+ },
+ "165": {
+  "t": "I shall go change in the next room, so hurry up and finish getting ready.",
+  "c": "Priscilla"
+ },
+ "166": {
+  "t": "Maids, come forth. I shall grant you the honor of helping me change.",
+  "c": "Priscilla"
+ },
+ "167": {
+  "t": "She has to say everything so imperiously...",
+  "c": "Subaru"
+ },
+ "168": {
+  "t": "Once Priscilla was out of sight—"
+ },
+ "169": {
+  "t": "Subaru, seizing the moment, asked the shopkeeper the price of the clothes."
+ },
+ "170": {
+  "t": "By the way, how much does this outfit cost? Like, how many tens of thousands of yen?",
+  "c": "Subaru"
+ },
+ "171": {
+  "t": "The price, you ask? Haha, it is not a question our customers ask very often, but—",
+  "c": "shopkeeper"
+ },
+ "172": {
+  "t": "Roughly about this much, I would say.",
+  "c": "shopkeeper"
+ },
+ "173": {
+  "t": "The tailor showed him a note..."
+ },
+ "174": {
+  "t": "Let's see... wait, what?! O-one, ten, hundred, thousand...",
+  "c": "Subaru"
+ },
+ "175": {
+  "t": "Hmph, not bad. For adorning me tonight, it passes.",
+  "c": "Priscilla"
+ },
+ "176": {
+  "t": "I am honored.",
+  "c": "shopkeeper"
+ },
+ "177": {
+  "t": "Mm? You there, what are you doing? I believe I instructed you to change.",
+  "c": "Priscilla"
+ },
+ "178": {
+  "t": "I-it's fine! This is my battle outfit!",
+  "c": "Subaru"
+ },
+ "179": {
+  "t": "I suppose the price frightened you off. Did I not say I would pay?",
+  "c": "Priscilla"
+ },
+ "180": {
+  "t": "Even so, how could I accept clothes that expensive?!",
+  "c": "Subaru"
+ },
+ "181": {
+  "t": "Hmph, you are thoroughly common. You will regret that recklessness.",
+  "c": "Priscilla"
+ },
+ "182": {
+  "t": "Regret...? For some reason, I have an even worse feeling about this...",
+  "c": "Subaru"
+ },
+ "183": {
+  "t": "I'm already on edge as it is. If Emilia-tan happened to hear about this and got the wrong idea, what would you do?!",
+  "c": "Subaru"
+ },
+ "184": {
+  "t": "What do you mean, misunderstanding? You literally brought a different girl from the one last time.",
+  "c": "Kadomon"
+ },
+ "185": {
+  "t": "Ah, but for some reason, the previous girl didn't leave much of an impression.",
+  "c": "Kadomon"
+ },
+ "186": {
+  "t": "That's because of the robe...",
+  "c": "Subaru"
+ },
+ "187": {
+  "t": "If she didn't stick in my memory, she's a girl with a weak impression. That means this miss here is the prettier one, right?",
+  "c": "Kadomon"
+ },
+ "188": {
+  "t": "What did you say, old man?! Correct that—in two different ways!",
+  "c": "Subaru"
+ },
+ "189": {
+  "t": "Miss, I ain't saying anything bad. Dump a guy with eyes like that right away. You'll end up unhappy.",
+  "c": "Kadomon"
+ },
+ "190": {
+  "t": "Even as a hypothetical, that is an impossible story.",
+  "c": "Priscilla"
+ },
+ "191": {
+  "t": "I am as good as the radiant sun. Do not bring out something as worthless as a measure called misfortune. Know shame, you ignoramus.",
+  "c": "Priscilla"
+ },
+ "192": {
+  "t": "...O-oh.",
+  "c": "Kadomon"
+ },
+ "193": {
+  "t": "Do it! Do it! Do it! Do it!",
+  "c": "audience"
+ },
+ "194": {
+  "t": "Do it! Do it! Do it! Do it!",
+  "c": "audience"
+ },
+ "88117": {
+  "t": "............snap",
+  "c": "girl in the audience"
+ },
+ "81": {
+  "t": "But performing in a mood like this...",
+  "c": "Subaru"
+ },
+ "82": {
+  "t": "This crowd's vibe is awful! Nothing I do is gonna land, and I can't even come up with an act in the first place!",
+  "c": "Subaru"
+ },
+ "83": {
+  "t": "Crap, I'm seriously getting nervous... Guess it's time to—",
+  "c": "Subaru"
+ },
+ "84": {
+  "t": "Uh, everyone...",
+  "c": "Subaru"
+ },
+ "85": {
+  "t": "My thumb... comes off.",
+  "c": "Subaru"
+ },
+ "86": {
+  "t": "...And it reattaches. See?",
+  "c": "Subaru"
+ },
+ "87": {
+  "t": "—A hush fell over the audience, but then..."
+ },
+ "88": {
+  "t": "Ahahahaha! That's so funny!",
+  "c": "girl in the audience"
+ },
+ "89": {
+  "t": "—Hahahahahahaha!",
+  "c": "audience"
+ },
+ "90": {
+  "t": "Starting with the girl's laughter, the plaza was swallowed by a whirlpool of roaring laughter."
+ },
+ "91": {
+  "t": "Yes, it landed! How's that for a huge laugh? Maybe I could actually make a living doing comedy in this world.",
+  "c": "Subaru"
+ },
+ "92": {
+  "t": "It's so unfunny it's actually hilarious!",
+  "c": "girl in the audience"
+ },
+ "93": {
+  "t": "The fact that it's bombing is what makes it funny!",
+  "c": "boy in the audience"
+ },
+ "94": {
+  "t": "...I'm not totally convinced, but hey, it got laughs, so I'll call it a win.",
+  "c": "Subaru"
+ },
+ "95": {
+  "t": "You beat me, kid... An act like that, ready to get burned—you're way more of a fire-breather than I am.",
+  "c": "fire-breathing man"
+ },
+ "96": {
+  "t": "Indeed. Do not forget that frustration. Do not neglect your daily efforts, and someday come perform at my estate.",
+  "c": "Priscilla"
+ },
+ "97": {
+  "t": "Why're you taking the credit, Priscilla? I'm the one who put my body on the line, y'know?",
+  "c": "Subaru"
+ },
+ "98": {
+  "t": "Ladies and gentlemen, a round of applause for this young lady!",
+  "c": "fire-breathing man"
+ },
+ "99": {
+  "t": "Nice one! That was a real show!",
+  "c": "audience"
+ },
+ "100": {
+  "t": "I'm not okay with this... She really went and stole the whole show.",
+  "c": "Subaru"
+ },
+ "101": {
+  "t": "What could possibly be unsatisfactory? That I, a supreme being, take everything is only natural.",
+  "c": "Priscilla"
+ },
+ "102": {
+  "t": "—Subaru somehow made it through the street performance. But Priscilla apparently still hadn't had enough fun..."
+ },
+ "103": {
+  "t": "—The capital's shopping street, daytime."
+ },
+ "104": {
+  "t": "After that, Subaru took Priscilla and left the plaza as if fleeing—"
+ },
+ "105": {
+  "t": "With Priscilla saying her boredom was far from cured, Subaru half-stubbornly led her around every corner of the capital."
+ },
+ "106": {
+  "t": "She called things low quality, uninteresting, bad-faced, and the jokes dull—she badmouthed it all quite thoroughly, and yet—"
+ },
+ "107": {
+  "t": "He fired himself up for the next attempt and ventured into unfamiliar streets. That in itself wasn't something Subaru disliked."
+ },
+ "108": {
+  "t": "Taking in the sights and feel of the capital, he was moving along in a pretty good mood—"
+ },
+ "109": {
+  "t": "—And so, we've looked around quite a bit. How about it? The commoners' town isn't half bad, right?",
+  "c": "Subaru"
+ },
+ "110": {
+  "t": "You've got some nerve saying that after the tour you've given so far. It's true I wasn't bored, but...",
+  "c": "Priscilla"
+ },
+ "111": {
+  "t": "That was simply because novelty won out. You can hardly say you entertained me.",
+  "c": "Priscilla"
+ },
+ "112": {
+  "t": "However much it's lauded as the capital, the reality is the same everywhere. The eyes of the common folk who soak in the status quo hold no light at all.",
+  "c": "Priscilla"
+ },
+ "113": {
+  "t": "There she goes saying something outrageous again! Everyone's living as hard as they can every day!",
+  "c": "Subaru"
+ },
+ "114": {
+  "t": "Maintaining the status quo is nothing but an excuse for lukewarm comfort. Stagnant water eventually rots. You know that, don't you?",
+  "c": "Priscilla"
+ },
+ "115": {
+  "t": "I mean, I get that, but there are people who are doing all they can just to maintain the status quo, right?",
+  "c": "Subaru"
+ },
+ "116": {
+  "t": "And how exactly does Lady Priscilla, who says such grand things, apply herself each day?",
+  "c": "Subaru"
+ },
+ "117": {
+  "t": "Effort and hardship? For me? Don't spout such nonsense even in your sleep.",
+  "c": "Priscilla"
+ },
+ "118": {
+  "t": "So you don't!? Then why were you acting so high and mighty!?",
+  "c": "Subaru"
+ },
+ "119": {
+  "t": "Because I am great, it cannot be helped. In the first place, I was born with heavenly beauty.",
+  "c": "Priscilla"
+ },
+ "120": {
+  "t": "When you're supreme from the outset, there's no higher goal to strive for, and no way to exert effort or suffer hardship. —Truly, what a burden of fate.",
+  "c": "Priscilla"
+ },
+ "121": {
+  "t": "What is up with this girl's mentality!? Is she invincible!?",
+  "c": "Subaru"
+ },
+ "122": {
+  "t": "I am not invincible. I am flawless.",
+  "c": "Priscilla"
+ },
+ "123": {
+  "t": "Onward and upward! ...Still, 'flawless' is laying it on a bit thick.",
+  "c": "Subaru"
+ },
+ "124": {
+  "t": "Hm?",
+  "c": "Priscilla"
+ },
+ "125": {
+  "t": "You didn't even know Appas were red. Calling yourself flawless after that is a stretch no matter how you slice it.",
+  "c": "Subaru"
+ },
+ "126": {
+  "t": "Hmm, so that's your angle. Indeed, you have a point.",
+  "c": "Priscilla"
+ },
+ "127": {
+  "t": "So you get it.",
+  "c": "Subaru"
+ },
+ "128": {
+  "t": "In other words, now that I have learned Appas are red, I am the one who has become truly flawless.",
+  "c": "Priscilla"
+ },
+ "129": {
+  "t": "Was Appa really your only flaw?",
+  "c": "Subaru"
+ },
+ "130": {
+  "t": "Still, what a commoner thing to obsess over what's already past. But—",
+  "c": "Priscilla"
+ },
+ "131": {
+  "t": "Thanks to that, I have hit upon an amusing idea.",
+  "c": "Priscilla"
+ },
+ "132": {
+  "t": "...I've got a bad feeling about this.",
+  "c": "Subaru"
+ },
+ "133": {
+  "t": "—The capital's main street, daytime."
+ },
+ "134": {
+  "t": "Come along. This time, I shall guide you.",
+  "c": "Priscilla"
+ },
+ "135": {
+  "t": "I'm honored—and terrified—in more ways than one... Just what are you scheming?",
+  "c": "Subaru"
+ },
+ "136": {
+  "t": "Here, this is the first stop.",
+  "c": "Priscilla"
+ },
+ "137": {
+  "t": "This place is... a tailor?",
+  "c": "Subaru"
+ },
+ "1": {
+  "t": "—Forced to accompany Priscilla in her boredom-killing, Subaru left the noble district and came to the merchant street."
+ },
+ "2": {
+  "t": "—The capital's merchant street, daytime."
+ },
+ "3": {
+  "t": "If we're killing time, going around town is the best way, right?",
+  "c": "Subaru"
+ },
+ "4": {
+  "t": "Let's wander around this area.",
+  "c": "Subaru"
+ },
+ "5": {
+  "t": "…Hmph. What a dull notion. I shall see whether you can truly manage to escort me with that.",
+  "c": "Priscilla"
+ },
+ "6": {
+  "t": "Th-that's a heavy burden…",
+  "c": "Subaru"
+ },
+ "7": {
+  "t": "Yo, kid! You've got a different girl with you today, huh? You're not to be underestimated!",
+  "c": "Kadomon",
+  "b": [
+   [
+    "Not at all",
+    "Come on, old man. You should look at who you're talking about before saying that, yeah?"
+   ],
+   [
+    "Cut it out",
+    "What are you even saying, old man? Cut it out, seriously."
+   ]
+  ]
+ },
+ "8": {
+  "t": "You think I'm in some enviable situation right now, huh?",
+  "c": "Subaru"
+ },
+ "9": {
+  "t": "Besides, I'm all about Emilia-tan, I tell ya.",
+  "c": "Subaru"
+ },
+ "10": {
+  "t": "A good-for-nothing like you talking big. What could you possibly be dissatisfied with when you've got a beauty like this?",
+  "c": "Kadomon"
+ },
+ "11": {
+  "t": "—Such insolence.",
+  "c": "Priscilla"
+ },
+ "12": {
+  "t": "What kind of indecent eyes are you turning on me? You vulgar wretch.",
+  "c": "Priscilla"
+ },
+ "13": {
+  "t": "Gah, lowlife…?",
+  "c": "Kadomon"
+ },
+ "14": {
+  "t": "You've got a foul mouth too! Sure, he's got a scary face that says 'bandit by trade!' but still!",
+  "c": "Subaru"
+ },
+ "15": {
+  "t": "But despite how he looks, he works every day for his cute daughter who looks nothing like him and his beautiful wife, even when hardly any customers show up!",
+  "c": "Subaru"
+ },
+ "16": {
+  "t": "Sorry, old man. Don't take it the wrong way.",
+  "c": "Subaru"
+ },
+ "17": {
+  "t": "I am offended! In fact, I'm offended at you!",
+  "c": "Kadomon"
+ },
+ "18": {
+  "t": "If you hadn't praised my daughter and wife, I'd have strung you up right here by now.",
+  "c": "Kadomon"
+ },
+ "19": {
+  "t": "Don't be like that. I came as a proper customer today. Here, two Appa for two copper coins.",
+  "c": "Subaru"
+ },
+ "20": {
+  "t": "Here, your share of Appa.",
+  "c": "Subaru"
+ },
+ "21": {
+  "t": "Hmm… it is rather shabby for an offering to me, but…",
+  "c": "Priscilla"
+ },
+ "22": {
+  "t": "Very well. You had best be grateful for my magnanimity in accepting a tribute from the lowly.",
+  "c": "Priscilla"
+ },
+ "23": {
+  "t": "I'm the one who should be grateful?",
+  "c": "Subaru"
+ },
+ "24": {
+  "t": "There's no point in treating you… Can't you even say thanks honestly?",
+  "c": "Subaru"
+ },
+ "25": {
+  "t": "Even if only as a clown, you responded with a tribute to the honor of attending me—",
+  "c": "Priscilla"
+ },
+ "26": {
+  "t": "At most, my response would be 'well done,' I suppose.",
+  "c": "Priscilla"
+ },
+ "27": {
+  "t": "I see… How gracious.",
+  "c": "Subaru"
+ },
+ "28": {
+  "t": "Besides, you seem to have a tendency to look down on me, as if thinking, 'Just feed this woman an Appa and she'll be satisfied.'",
+  "c": "Priscilla"
+ },
+ "29": {
+  "t": "Guh! N-no, that's not true.",
+  "c": "Subaru"
+ },
+ "30": {
+  "t": "Enough, come on, over here. We'll eat while walking.",
+  "c": "Subaru"
+ },
+ "31": {
+  "t": "Oh, while walking, is it? It seems the common rabble know nothing of propriety.",
+  "c": "Priscilla"
+ },
+ "32": {
+  "t": "Shut up. Why are you complaining with such a happy look on your face?",
+  "c": "Subaru"
+ },
+ "33": {
+  "t": "I'm pretty sure it was this way—",
+  "c": "Subaru"
+ },
+ "34": {
+  "t": "—Chatter, chatter."
+ },
+ "35": {
+  "t": "Oh, they're putting on a show.",
+  "c": "Subaru"
+ },
+ "36": {
+  "t": "What is all this commotion?",
+  "c": "Priscilla"
+ },
+ "37": {
+  "t": "It's a street performance. I saw it before and it caught my interest.",
+  "c": "Subaru"
+ },
+ "38": {
+  "t": "—At the center of the crowd, a troupe in flashy costumes was performing various tricks to music."
+ },
+ "39": {
+  "t": "Look, look, juggling! Amazing, so many at once!",
+  "c": "boy in the audience"
+ },
+ "40": {
+  "t": "That mister just breathed fire from his mouth!",
+  "c": "girl in the audience"
+ },
+ "41": {
+  "t": "How about it? Makes for a good way to kill time, right?",
+  "c": "Subaru"
+ },
+ "42": {
+  "t": "With crude, shabby entertainment like this?",
+  "c": "Priscilla"
+ },
+ "43": {
+  "t": "To my eyes, it is nothing but boring. We go next; this is a waste of time.",
+  "c": "Priscilla"
+ },
+ "44": {
+  "t": "Ehh… I want to watch more, though.",
+  "c": "Subaru"
+ },
+ "45": {
+  "t": "Fool. What do I care for the circumstances of a common idiot? Making me enjoy myself is your supreme objective today, is it not?",
+  "c": "Priscilla"
+ },
+ "46": {
+  "t": "Ah, okay, okay! Then—",
+  "c": "Subaru"
+ },
+ "47": {
+  "t": "Hold it, you two there.",
+  "c": "fire-breathing man"
+ },
+ "48": {
+  "t": "Huh, us?",
+  "c": "Subaru"
+ },
+ "49": {
+  "t": "I've been listening to you run your mouths. You trying to find fault with our act?",
+  "c": "fire-breathing man"
+ },
+ "50": {
+  "t": "N-no, I've got nothing to do with it. She's the only one finding fault. Could you not lump me in with her so casually?",
+  "c": "Subaru"
+ },
+ "51": {
+  "t": "See? Now you've made them mad. Priscilla, apologize.",
+  "c": "Subaru"
+ },
+ "52": {
+  "t": "Apologize? I? Only a common fool would say such a foolish thing. It's so foolish it's actually amusing.",
+  "c": "Priscilla"
+ },
+ "53": {
+  "t": "At least you entertain me far more than the worthless performers in this square.",
+  "c": "Priscilla"
+ },
+ "54": {
+  "t": "What did you say!?",
+  "c": "fire-breathing man"
+ },
+ "55": {
+  "t": "I have a discerning eye for the performing arts. After all, the men of the capital seek my favor every day, and—",
+  "c": "Priscilla"
+ },
+ "56": {
+  "t": "They bring clowns, performers, rare animals, and the like to my mansion. Since I am the one saying it, there can be no mistake.",
+  "c": "Priscilla"
+ },
+ "57": {
+  "t": "Your act is boring.",
+  "c": "Priscilla"
+ },
+ "58": {
+  "t": "Why, you—!!",
+  "c": "fire-breathing man"
+ },
+ "59": {
+  "t": "Don't badmouth the fire-breathing mister!",
+  "c": "girl in the audience"
+ },
+ "60": {
+  "t": "Yeah, yeah! We're enjoying watching!",
+  "c": "boy in the audience"
+ },
+ "61": {
+  "t": "Crap, we've made enemies of the kids! At this rate, we're totally the bad guys!",
+  "c": "Subaru"
+ },
+ "62": {
+  "t": "No, no, everyone, it's not like that. She's the only one in the wrong here.",
+  "c": "Subaru"
+ },
+ "63": {
+  "t": "Everyone's happy, and you had to go and criticize it! If you're gonna say that, then you guys show us a better act!",
+  "c": "boy in the audience"
+ },
+ "64": {
+  "t": "Yeah, that's right! The kid's got a point!",
+  "c": "audience"
+ },
+ "65": {
+  "t": "Show us this act that'll please a noble lady with such discerning taste!",
+  "c": "audience"
+ },
+ "66": {
+  "t": "Well? You hear what the crowd's saying? If you're gonna apologize, now's the time, isn't it?",
+  "c": "fire-breathing man"
+ },
+ "67": {
+  "t": "I think so too. It might be difficult for a stuck-up young lady like you, but sometimes properly bowing your head is—",
+  "c": "Subaru"
+ },
+ "68": {
+  "t": "Very well. Then, as you say, I shall show you a first-class performance such as commoners would never normally see.",
+  "c": "Priscilla"
+ },
+ "69": {
+  "t": "H-hey, seriously…?",
+  "c": "Subaru"
+ },
+ "70": {
+  "t": "This clown here will.",
+  "c": "Priscilla"
+ },
+ "71": {
+  "t": "…Huh?",
+  "c": "Subaru"
+ },
+ "72": {
+  "t": "I see, so the kid's gonna show us a first-class act fit for a noble lady, huh? Let's have you get to it right now!",
+  "c": "fire-breathing man"
+ },
+ "73": {
+  "t": "Do it! Do it! Do it! Do it!",
+  "c": "audience"
+ },
+ "74": {
+  "t": "N-no, so, everyone, I really have nothing to do with this, honest!",
+  "c": "Subaru"
+ },
+ "75": {
+  "t": "Where I'm from, making new employees do party tricks at year-end parties is banned! Let's stop the power harassment! Stop the performance!",
+  "c": "Subaru"
+ },
+ "76": {
+  "t": "No way, you're gonna run? After all that talk? That's not happening!",
+  "c": "fire-breathing man"
+ },
+ "77": {
+  "t": "What a foolish question. My clown will not run. He will surely envelop this square in a whirlpool of cheers.",
+  "c": "Priscilla"
+ },
+ "78": {
+  "t": "Are you listening? Hello? Could you not go ahead and raise the bar on your own?",
+  "c": "Subaru"
+ },
+ "79": {
+  "t": "Then, common fool, show us your performance now. Or shall I cut off your head and use it as the spectacle instead?",
+  "c": "Priscilla"
+ },
+ "80": {
+  "t": "What kind of dangerous, bad-taste show is that!? Ah, fine! I got it! I'll do it!",
+  "c": "Subaru"
+ }
+}

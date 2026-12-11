@@ -1,0 +1,1061 @@
+{
+ "69306": {
+  "t": "――――。",
+  "c": "Cell Boss"
+ },
+ "80541": {
+  "t": "――――。",
+  "c": "Cell Boss"
+ },
+ "49540": {
+  "t": "――？",
+  "c": "Subaru"
+ },
+ "52841": {
+  "t": "――――。",
+  "c": "Subaru"
+ },
+ "56041": {
+  "t": "――――。",
+  "c": "Subaru"
+ },
+ "91": {
+  "t": "...So be it, then.",
+  "c": "Cell Boss"
+ },
+ "92": {
+  "t": "I will cooperate with your breakout plan. If Rudal moves to eliminate us, we'll have almost no time to spare.",
+  "c": "Cell Boss"
+ },
+ "93": {
+  "t": "You all survive. I accept everything right here.",
+  "c": "Cell Boss"
+ },
+ "94": {
+  "t": "I honestly haven't got the foggiest what you're thinking...",
+  "c": "Subaru"
+ },
+ "95": {
+  "t": "This is... how I settle things with my past.",
+  "c": "Cell Boss"
+ },
+ "96": {
+  "t": "Having revealed the breakout plan and secured the cooperation of the prison boss, Subaru shares the facts with his companions and they begin hatching a plan."
+ },
+ "97": {
+  "t": "--Gilmore Prison Cafeteria - Night"
+ },
+ "98": {
+  "t": "--A prison break, you say?",
+  "c": "Otto"
+ },
+ "99": {
+  "t": "Yeah, the reasons are just like I explained.",
+  "c": "Subaru"
+ },
+ "100": {
+  "t": "I trust what Ram and the others found out.",
+  "c": "Subaru"
+ },
+ "101": {
+  "t": "To silence anyone who knows inconvenient truths, they're going to massacre everyone in the prison...? It's hard to believe offhand.",
+  "c": "Otto"
+ },
+ "102": {
+  "t": "But you know we were thrown in here on a bogus trial, right?",
+  "c": "Subaru"
+ },
+ "103": {
+  "t": "...Meaning someone with the clout to pull those strings is behind all of this?",
+  "c": "Otto"
+ },
+ "104": {
+  "t": "I'm totally jumping on board with the kid! That young lady who came for visiting hours said the Capital's in a mighty sketchy situation, too!",
+  "c": "Ricardo"
+ },
+ "105": {
+  "t": "Boss, keep your voice down.",
+  "c": "Tivey"
+ },
+ "106": {
+  "t": "Oh, right, my bad, my bad!",
+  "c": "Ricardo"
+ },
+ "107": {
+  "t": "Since the boss is on board, we'll tag along too. I'm sure big sis would be worried sick if we didn't.",
+  "c": "Hetaro"
+ },
+ "108": {
+  "t": "Right! Saves time having you all on board. What about you, Otto? I know it sounds far-fetched, but—",
+  "c": "Subaru"
+ },
+ "109": {
+  "t": "...Far-fetched as it may be, it's not something I can just dismiss out of hand.",
+  "c": "Otto"
+ },
+ "110": {
+  "t": "If we just sit around here, we're just waiting to die. If that's the case, let's fight back with everything we've got!",
+  "c": "Otto",
+  "b": [
+   [
+    "Be surprised",
+    "Oh, seriously?! Honestly, I was worried you'd be the most terrified and chicken out!"
+   ],
+   [
+    "Praise him",
+    "That's the spirit, Otto! Turns out false accusation buddies are good to have around!"
+   ]
+  ]
+ },
+ "111": {
+  "t": "I get the sentiment, but could you please not say that right to my face?!",
+  "c": "Otto"
+ },
+ "112": {
+  "t": "Well, assuming the kid joins the crew, what're we gonna do next? You said prison break, but do ya actually have a concrete plan?",
+  "c": "Ricardo"
+ },
+ "113": {
+  "t": "Nah, actually that's what I want to figure out. Anyone here have experience breaking out of prison?",
+  "c": "Subaru"
+ },
+ "114": {
+  "t": "No, no, Natsuki-san, there's no way anyone here has that kind of—",
+  "c": "Otto"
+ },
+ "115": {
+  "t": "Oh, I do.",
+  "c": "Ricardo"
+ },
+ "116": {
+  "t": "We found an experienced one!",
+  "c": "Otto"
+ },
+ "117": {
+  "t": "No kidding, always pays to ask... So what's your prison break story?",
+  "c": "Subaru"
+ },
+ "118": {
+  "t": "Well, it was quite a while back, but I was treated like a slave for a spell... That's from back then.",
+  "c": "Ricardo"
+ },
+ "119": {
+  "t": "Th-That's a pretty heavy past story right out of the gate.",
+  "c": "Subaru"
+ },
+ "120": {
+  "t": "Ah, you don't really have to mind it. The boss tells this story the second he gets drunk...",
+  "c": "Hetaro"
+ },
+ "121": {
+  "t": "It's one of the boss's bragging stories. You'll look like a fool if you take it too seriously.",
+  "c": "Tivey"
+ },
+ "122": {
+  "t": "What's with the lack of charm in what you're saying. Anyway, back to that slave-era experience.",
+  "c": "Ricardo"
+ },
+ "123": {
+  "t": "An acquaintance of mine planned a breakout. And lo and behold, they pulled it off and got away scott-free.",
+  "c": "Ricardo"
+ },
+ "124": {
+  "t": "Huh, is that right! ...Wait, what about Ricardo? Weren't you together?",
+  "c": "Subaru"
+ },
+ "125": {
+  "t": "Well, about that, look at this build of mine, right? Because of that, I couldn't squeeze into my acquaintance's prison break plan! Gahahaha!",
+  "c": "Ricardo"
+ },
+ "126": {
+  "t": "A plan you couldn't join because of a massive build. Could that possibly be...",
+  "c": "Subaru"
+ },
+ "127": {
+  "t": "--Plain and simple: 'Digging'.",
+  "c": "Ricardo"
+ },
+ "128": {
+  "t": "The plan used by Ricardo's acquaintance was straightforward. Dig a hole in part of the facility and connect it to the sewers. Slip through those sewers and escape to the outside--"
+ },
+ "129": {
+  "t": "Rizel and the gang managed it just fine. Course, I got suspected as an accomplice and went through hellish interrogation right after they fled!",
+  "c": "Ricardo"
+ },
+ "130": {
+  "t": "Dude, nothing to laugh about!",
+  "c": "Subaru"
+ },
+ "131": {
+  "t": "It's always like this... Only big sis actually laughs at it.",
+  "c": "Tivey"
+ },
+ "132": {
+  "t": "Even so, simple as the plan is, it'll serve as a great reference.",
+  "c": "Otto"
+ },
+ "133": {
+  "t": "True. The basics of a prison break is digging. Luckily, since we have wall-painting tasks and stuff, getting in and out of the tool shed is relatively unrestricted.",
+  "c": "Subaru"
+ },
+ "134": {
+  "t": "If we have tools, digging itself should be possible. The problem is the time limit.",
+  "c": "Otto"
+ },
+ "135": {
+  "t": "According to Natsuki-san, we hardly have any leeway in days, right?",
+  "c": "Otto"
+ },
+ "136": {
+  "t": "...Yeah. If we believe the info, we've got five days.",
+  "c": "Subaru"
+ },
+ "137": {
+  "t": "Then we really don't have much breathing room. Don't look like we got time to take the scenic route. What do we do?",
+  "c": "Ricardo"
+ },
+ "138": {
+  "t": "If we're connecting the hole to the sewer, we'll need to know where the pipes are... so we'd want a blueprint.",
+  "c": "Hetaro"
+ },
+ "139": {
+  "t": "I'd think there'd be one in the guards' or warden's room, but if our enemies are precisely those guys, getting our hands on a blueprint is gonna be tough.",
+  "c": "Tivey"
+ },
+ "140": {
+  "t": "Mmm, that's a pickle...",
+  "c": "Otto"
+ },
+ "141": {
+  "t": "Squeak, squeak, squeak!",
+  "c": "rat"
+ },
+ "142": {
+  "t": "Beside the troubled Otto, the rat that is close with him tilts its head."
+ },
+ "143": {
+  "t": "--Nah, maybe not?",
+  "c": "Subaru"
+ },
+ "144": {
+  "t": "Whaddya mean? What're you gonna do?",
+  "c": "Ricardo"
+ },
+ "145": {
+  "t": "What we want isn't a blueprint, it's a way to figure out where the sewer pipes are, right? If so, we've got the ideal method.",
+  "c": "Subaru"
+ },
+ "146": {
+  "t": "We'll borrow the power of a friend who can move freely all around this prison.",
+  "c": "Subaru"
+ },
+ "147": {
+  "t": "Ah! I see!",
+  "c": "Tivey"
+ },
+ "148": {
+  "t": "There was that option!",
+  "c": "Hetaro"
+ },
+ "149": {
+  "t": "Ha, crafty as ever, aren't ya?",
+  "c": "Ricardo"
+ },
+ "150": {
+  "t": "At Subaru's words, everyone's gazes turned in unison to Otto—no, to Otto and his 'friend'."
+ },
+ "151": {
+  "t": "Eh?",
+  "c": "Otto"
+ },
+ "152": {
+  "t": "Squeak, squeak?",
+  "c": "rat"
+ },
+ "153": {
+  "t": "--Subaru's Cell - Night"
+ },
+ "154": {
+  "t": "--Digging a hole and escaping through the sewers, huh.",
+  "c": "Cell Boss"
+ },
+ "155": {
+  "t": "Yeah. We talked over other options, but I think this is the best choice.",
+  "c": "Subaru"
+ },
+ "156": {
+  "t": "Is there anything that looks like it'll be a problem?",
+  "c": "Subaru"
+ },
+ "157": {
+  "t": "...There are three major problems. Concealing the actual hole-digging work, the cell keys, and the biggest problem is—",
+  "c": "Cell Boss"
+ },
+ "158": {
+  "t": "--These collars, right?",
+  "c": "Subaru"
+ },
+ "159": {
+  "t": "The cell keys should either be carried by the guards or left in their break room. Stealing them would make things quick.",
+  "c": "Cell Boss"
+ },
+ "160": {
+  "t": "What do you think we should do about the collars?",
+  "c": "Subaru"
+ },
+ "161": {
+  "t": "Controlling the collars is a privilege granted to the warden and guards. Even if there's a 'Metia' in the warden's office that operates the main system, we can't touch it.",
+  "c": "Cell Boss"
+ },
+ "162": {
+  "t": "If anything, the collars do have an effective range. If we can advance the breakout plan in secret, they shouldn't even get the chance to trigger them.",
+  "c": "Cell Boss"
+ },
+ "163": {
+  "t": "So it all hinges on the stealth of the plan. ...Well, if it turns into a ruckus, the odds of us getting pinned down are high anyway. That doesn't change.",
+  "c": "Subaru"
+ },
+ "164": {
+  "t": "...What about concealing the hole-digging?",
+  "c": "Cell Boss"
+ },
+ "165": {
+  "t": "I've got a backup plan for that. But your cooperation is absolutely essential.",
+  "c": "Subaru"
+ },
+ "166": {
+  "t": "I told you before. I'll cooperate with you lot to the extent that I can.",
+  "c": "Cell Boss"
+ },
+ "167": {
+  "t": "Yeah, that's a huge help. ...Though, while I'm at it, it'd be great if you broke out with us too.",
+  "c": "Subaru"
+ },
+ "168": {
+  "t": "That way, I'd be free of guilt and could plan this breakout with a clear conscience.",
+  "c": "Subaru"
+ },
+ "169": {
+  "t": "Too bad, but I can't budge on that. This is what I've decided.",
+  "c": "Cell Boss",
+  "b": [
+   [
+    "Stubborn guy",
+    "Oh well... Man, you are one stubborn guy."
+   ],
+   [
+    "Rethink this",
+    "Hey, think about this again—"
+   ]
+  ]
+ },
+ "170": {
+  "t": "I've often been told I lack flexibility since the old days...",
+  "c": "Cell Boss"
+ },
+ "171": {
+  "t": "Either way, we're out of time. It's going to be a battle of speed, so having your cooperation really is our lifeline.",
+  "c": "Subaru"
+ },
+ "172": {
+  "t": "Don't doubt that. So, what exactly do you want me to do?",
+  "c": "Cell Boss"
+ },
+ "173": {
+  "t": "We're gonna make use of your popularity. So tomorrow, I need you to be the very first one to jump on board with my proposal.",
+  "c": "Subaru"
+ },
+ "174": {
+  "t": "A proposal?",
+  "c": "Cell Boss"
+ },
+ "175": {
+  "t": "Yeah, nothing major. Just something every Japanese person does every single morning.",
+  "c": "Subaru"
+ },
+ "1": {
+  "t": "――Though they formulated a prison break plan, Subaru's path ahead was fraught with difficulty. But then, some promising information came his way."
+ },
+ "2": {
+  "t": "――Gilmore Prison - Visiting Room, Daytime"
+ },
+ "3": {
+  "t": "So, I'm counting on you, Ram!",
+  "c": "Subaru"
+ },
+ "4": {
+  "t": "I struggle to understand what you mean by \"so.\" But very well. I shall meet your expectations. Show some reverence.",
+  "c": "Ram"
+ },
+ "5": {
+  "t": "Utmost reverence! So? Did you find anything out?",
+  "c": "Subaru"
+ },
+ "6": {
+  "t": "Hah, how pragmatic of you. ...I've narrowed down who would benefit from murdering Count Keol and throwing the moderate faction into disarray.",
+  "c": "Ram"
+ },
+ "7": {
+  "t": "――Wh—! Seriously?! You're amazing, Ram!",
+  "c": "Subaru"
+ },
+ "8": {
+  "t": "I've merely narrowed it down. It is not definitive proof. However, looking at the recent movements in the royal capital, there are suspicious details surrounding Duke Iglesia.",
+  "c": "Ram"
+ },
+ "9": {
+  "t": "Duke Iglesia...?",
+  "c": "Subaru"
+ },
+ "10": {
+  "t": "One of the hardliners within the conservative faction, who oppose the Royal Selection... Apparently, he had been at odds with the moderate Count Keol for quite some time.",
+  "c": "Rem"
+ },
+ "11": {
+  "t": "There are other nobles belonging to the same faction. But Duke Iglesia has been acting the most frantically over the past few days.",
+  "c": "Ram"
+ },
+ "12": {
+  "t": "But wouldn't that still not be conclusive...?",
+  "c": "Subaru"
+ },
+ "13": {
+  "t": "What if I told you that this very Duke Iglesia was on cozy terms with the warden of Gilmore Prison during a conservative faction meeting?",
+  "c": "Ram"
+ },
+ "14": {
+  "t": "I see... That certainly deepens the suspicion. What kind of guy is this Duke Iglesia anyway?",
+  "c": "Subaru"
+ },
+ "15": {
+  "t": "He belongs to the faction opposed to holding the Royal Selection. Ram finds him disagreeable.",
+  "c": "Ram"
+ },
+ "16": {
+  "t": "Hey, I'm not asking for your personal opinion—",
+  "c": "Subaru"
+ },
+ "17": {
+  "t": "From what I hear, Duke Iglesia... Lord Rudar Iglesia can be hasty at times, but he is said to enforce sound and steady governance.",
+  "c": "Rem"
+ },
+ "18": {
+  "t": "Governance... So he's a decent noble?",
+  "c": "Subaru"
+ },
+ "19": {
+  "t": "At the very least, his reputation among his territory's people is not bad. However, I hear there is another side to him as well.",
+  "c": "Rem"
+ },
+ "20": {
+  "t": "Another side?",
+  "c": "Subaru"
+ },
+ "21": {
+  "t": "He shows no mercy to his adversaries, so the story goes. When he led the subjugation of bandits in his territory, the end awaiting the captured outlaws was supposedly tragic.",
+  "c": "Ram"
+ },
+ "22": {
+  "t": "Torture and execution—even if meant as a deterrent, both were apparently beyond cruel.",
+  "c": "Ram"
+ },
+ "23": {
+  "t": "Is that so... No, I suppose it's necessary as a lord, but why go that far?",
+  "c": "Subaru"
+ },
+ "24": {
+  "t": "I do not know the details... However, the Iglesia territory has seen a rapid succession of lords change in a short period, which may be the reason.",
+  "c": "Rem"
+ },
+ "25": {
+  "t": "So it's a performance to bring a chaotic land to heel, huh? ...What about those busy movements in the royal capital?",
+  "c": "Subaru"
+ },
+ "26": {
+  "t": "The private military force that had been deployed to the northern border is being called back to the royal capital under a plausible excuse.",
+  "c": "Rem"
+ },
+ "27": {
+  "t": "Looking at each case individually, it might not seem all that unnatural... But taken from a broader perspective, something smells fishy.",
+  "c": "Ram"
+ },
+ "28": {
+  "t": "...Yeah. There's no doubt he's our prime suspect.",
+  "c": "Subaru"
+ },
+ "29": {
+  "t": "Assuming that Duke Iglesia is the culprit, can we take him into custody?",
+  "c": "Subaru"
+ },
+ "30": {
+  "t": "Given that everything is currently based on speculation, that would be difficult.",
+  "c": "Ram"
+ },
+ "31": {
+  "t": "Figures, huh... It's not like things were ever going to be solved that easily.",
+  "c": "Subaru"
+ },
+ "32": {
+  "t": "To help release Subaru-kun, Roswaal-sama is also negotiating to have Count Keol's death investigated once more.",
+  "c": "Rem"
+ },
+ "33": {
+  "t": "However, the official in charge of the case is dragging their feet, which is another detail that has caused him concern...",
+  "c": "Rem"
+ },
+ "34": {
+  "t": "That person in charge of the case is likely a regular at the conservative faction's gatherings as well.",
+  "c": "Ram"
+ },
+ "35": {
+  "t": "In it up to their eyeballs, huh... So everyone's friends with this Iglesia guy?",
+  "c": "Subaru"
+ },
+ "36": {
+  "t": "Even though I expected as much, a real monster of a problem has crawled out...",
+  "c": "Subaru"
+ },
+ "37": {
+  "t": "Subaru-kun... If only Rem were by your side, she could break you out of a prison like this by force...!",
+  "c": "Rem"
+ },
+ "38": {
+  "t": "I'd just end up thrown in the women's ward, so don't go having any weird ideas!",
+  "c": "Subaru"
+ },
+ "39": {
+  "t": "Anyway, we've managed to target a suspect. That alone is a massive harvest.",
+  "c": "Subaru"
+ },
+ "40": {
+  "t": "Do you have some kind of plan? If Duke Iglesia intends to silence Barusu, this is a thoroughly unlaughable situation.",
+  "c": "Ram"
+ },
+ "41": {
+  "t": "Just because of that, being pessimistic won't help, right? I'll do what I can on my end inside the prison. So as for things outside the prison――",
+  "c": "Subaru"
+ },
+ "42": {
+  "t": "Leave them to Rem and Ram! Roswaal-sama and Emilia-sama are also working their hardest for you!",
+  "c": "Rem"
+ },
+ "43": {
+  "t": "...I hate that this is for Barusu's sake, but it's for Rem's. I suppose I have no choice, so I will help you.",
+  "c": "Ram"
+ },
+ "44": {
+  "t": "Yeah, thanks! I owe you one! Truly, you guys are the only ones I can rely on.",
+  "c": "Subaru"
+ },
+ "45": {
+  "t": "Anyway, no matter what it takes, I'm going to survive...!",
+  "c": "Subaru"
+ },
+ "46": {
+  "t": "So, Rem, can I have that refreshment you're holding?",
+  "c": "Subaru"
+ },
+ "47": {
+  "t": "――. Yes! I baked it for Subaru-kun, of course!",
+  "c": "Rem"
+ },
+ "48": {
+  "t": "Having obtained information about Duke Iglesias from Ram and Rem, Subaru once again approaches the prison boss to discuss a jailbreak."
+ },
+ "49": {
+  "t": "――Subaru's Prison Cell - Daytime"
+ },
+ "50": {
+  "t": "――Let's talk about what happened yesterday again.",
+  "c": "Subaru"
+ },
+ "51": {
+  "t": "――. You still haven't given up? I told you not to think about such stupid things.",
+  "c": "Cell Boss"
+ },
+ "52": {
+  "t": "Yeah, you did. You told me. But the situation where I can't let go of that 'stupid idea' is staring me right in the face.",
+  "c": "Subaru"
+ },
+ "53": {
+  "t": "Besides, this isn't unrelated to you. It's not just you—it's every single prisoner in this jail.",
+  "c": "Subaru"
+ },
+ "54": {
+  "t": "What was that? What could your reckless plan possibly have to do with this prison—,",
+  "c": "Cell Boss"
+ },
+ "55": {
+  "t": "――Duke Iglesias has a plan to slaughter all the prisoners in this jail.",
+  "c": "Subaru"
+ },
+ "56": {
+  "t": "What...!?",
+  "c": "Cell Boss"
+ },
+ "57": {
+  "t": "Now that you've heard that much, you're interested, aren't you?",
+  "c": "Subaru"
+ },
+ "58": {
+  "t": "That shock just now—was it because of the plan, or because of Duke Iglesias?",
+  "c": "Subaru"
+ },
+ "59": {
+  "t": "...How much do you know? And what was your intention in coming to this prison?",
+  "c": "Cell Boss"
+ },
+ "60": {
+  "t": "If you think I'm an agent for your enemies, you've got the wrong idea.",
+  "c": "Subaru"
+ },
+ "61": {
+  "t": "Like I've said over and over, I was framed. I just want to get out of this prison safely. That's all.",
+  "c": "Subaru"
+ },
+ "62": {
+  "t": "...Well, I'd like to see the real culprit who framed us pay for it, if possible.",
+  "c": "Subaru"
+ },
+ "63": {
+  "t": "And so, you're planning a jailbreak.",
+  "c": "Cell Boss"
+ },
+ "64": {
+  "t": "Yeah, that's right. You've got a lot of allies, and the guards respect you. It would be a huge help if you lent us your strength.",
+  "c": "Subaru"
+ },
+ "65": {
+  "t": "What do you say? Will you cooperate?",
+  "c": "Subaru"
+ },
+ "66": {
+  "t": "...Duke Iglesias, and a mass slaughter of prisoners. That's quite a bold move he's making.",
+  "c": "Cell Boss"
+ },
+ "67": {
+  "t": "Sorry, but I won't join in on a jailbreak. I won't stop you from escaping, though.",
+  "c": "Cell Boss"
+ },
+ "68": {
+  "t": "Wh... why not!? If you stay here, you'll be killed! Do you still think I'm lying!?",
+  "c": "Subaru"
+ },
+ "69": {
+  "t": "No, I don't think you're lying. But even if I am killed, I've simply accepted that as my end.",
+  "c": "Cell Boss"
+ },
+ "70": {
+  "t": "Are you kidding me...!? I can't just let you do something so stupid! What is it that you know!?",
+  "c": "Subaru"
+ },
+ "71": {
+  "t": "...The massacre plan is likely intended to silence me, as I know the truth about Ludar Iglesias's past.",
+  "c": "Cell Boss"
+ },
+ "72": {
+  "t": "――Tch. Ludar Iglesias's past...?",
+  "c": "Subaru"
+ },
+ "73": {
+  "t": "If Ludar is involved in the prison I'm in, then the massacre plan is likely real. I have no reason to doubt that. However—,",
+  "c": "Cell Boss"
+ },
+ "74": {
+  "t": "However?",
+  "c": "Subaru"
+ },
+ "75": {
+  "t": "I've been in Gilmore Prison for years, so I don't know why he'd decide to act now.",
+  "c": "Cell Boss"
+ },
+ "76": {
+  "t": "...That's true, actually. If his goal is to silence you, why now, after all these years?",
+  "c": "Subaru"
+ },
+ "77": {
+  "t": "No, is there a reason it has to be now? Is there some special circumstance that makes it necessary to slaughter you and all the prisoners...",
+  "c": "Subaru"
+ },
+ "78": {
+  "t": "Ah.",
+  "c": "Subaru"
+ },
+ "79": {
+  "t": "...It's me.",
+  "c": "Subaru"
+ },
+ "80": {
+  "t": "What?",
+  "c": "Cell Boss"
+ },
+ "81": {
+  "t": "A political rival who was a nuisance to Duke Iglesias was killed. We were the ones framed for that incident. That's why...",
+  "c": "Subaru"
+ },
+ "82": {
+  "t": "It's an opportunity to wipe out both you and me—the living witnesses who are in Ludar's way—all at once.",
+  "c": "Cell Boss"
+ },
+ "83": {
+  "t": "Th-that's why he'd go as far as slaughtering all the prisoners!?",
+  "c": "Subaru"
+ },
+ "84": {
+  "t": "If it's Ludar, he's capable of it. If only the people convenient for him were to die, it would leave a trail, wouldn't it?",
+  "c": "Cell Boss"
+ },
+ "85": {
+  "t": "There's no doubt that the warden, Godorov, has been taken in by Ludar's sweet talk. I suspect he'll be silenced next, too.",
+  "c": "Cell Boss"
+ },
+ "86": {
+  "t": "Hey, if you spill the dirt you've got on him, couldn't we stop Ludar and his cronies' rampage?",
+  "c": "Subaru"
+ },
+ "87": {
+  "t": "It's no use. Even if I revealed it here, it wouldn't have any effect. Besides... I have no intention of making this public.",
+  "c": "Cell Boss",
+  "b": [
+   [
+    "Why not!?",
+    "Why not!?"
+   ],
+   [
+    "Are you giving up?",
+    "Does that mean you've given up?"
+   ]
+  ]
+ },
+ "88": {
+  "t": "Do you have any obligation to protect the guy who's trying to kill you!?",
+  "c": "Subaru"
+ },
+ "89": {
+  "t": "That has nothing to do with you.",
+  "c": "Cell Boss"
+ },
+ "90": {
+  "t": "It has everything to do with me! Because of me and you, everyone in this prison is about to be slaughtered!",
+  "c": "Subaru"
+ },
+ "176": {
+  "t": "—Subaru has secured the cooperation of his allies. To prevent the massacre four days from now, preparations for the prison break begin."
+ },
+ "177": {
+  "t": "—Gilmore Prison Yard, Daytime"
+ },
+ "178": {
+  "t": "North... all clear. West... all clear. South... all clear. East... all clear, check.",
+  "c": "skinny prison guard"
+ },
+ "179": {
+  "t": "It's a nice day again today... This warmth makes me sleepy... *yawn*... Wait, no, no.",
+  "c": "skinny prison guard"
+ },
+ "180": {
+  "t": "Gotta stay sharp... Huh? What's this? The prisoners are gathering in the yard...",
+  "c": "skinny prison guard"
+ },
+ "181": {
+  "t": "W-what are they doing...!?",
+  "c": "skinny prison guard"
+ },
+ "182": {
+  "t": "Alright, next, raise both hands and stretch—!",
+  "c": "Subaru"
+ },
+ "183": {
+  "t": "One, two, three, four—!",
+  "c": "Cell Boss"
+ },
+ "184": {
+  "t": "Two, two, three, four—!",
+  "c": "Ricardo"
+ },
+ "185": {
+  "t": "F-five, six—!",
+  "c": "Otto"
+ },
+ "186": {
+  "t": "Seven, eight—!",
+  "c": "bald prisoner"
+ },
+ "187": {
+  "t": "W-what on earth are they doing?",
+  "c": "Godorov"
+ },
+ "188": {
+  "t": "W-who knows? It looks like... gymnastics.",
+  "c": "fat guard"
+ },
+ "189": {
+  "t": "Are they actually concerned about their health, despite being prisoners?",
+  "c": "fat guard"
+ },
+ "190": {
+  "t": "Such lukewarm movements... That level of exertion won't make their muscles sing with joy.",
+  "c": "Godorov"
+ },
+ "191": {
+  "t": "Alright, good job everyone! Keep it up, and spread that stretch power to every corner of your bodies!",
+  "c": "Subaru"
+ },
+ "192": {
+  "t": "Yeah—!",
+  "c": "Otto Ricardo"
+ },
+ "193": {
+  "t": "W-why are we doing something like this... Boss! Why are you listening to those guys!",
+  "c": "bald prisoner"
+ },
+ "194": {
+  "t": "Yeah! I can't stand doing this lame dance!",
+  "c": "skinny prisoner"
+ },
+ "195": {
+  "t": "You idiots. Don't you get it?",
+  "c": "Cell Boss"
+ },
+ "196": {
+  "t": "B-Boss...?",
+  "c": "bald prisoner"
+ },
+ "197": {
+  "t": "By incorporating these movements, we can exercise without being flashy or getting injured. It doesn't matter if you're old or hurt.",
+  "c": "Cell Boss"
+ },
+ "198": {
+  "t": "Just look.",
+  "c": "Cell Boss"
+ },
+ "199": {
+  "t": "Ah! Even old man Moberi is...!",
+  "c": "bald prisoner"
+ },
+ "200": {
+  "t": "It's been ages since I've seen the oldest man in this prison moving around in the yard...",
+  "c": "skinny prisoner"
+ },
+ "201": {
+  "t": "Lack of exercise leads to strange illnesses. It makes you feel down, too. This is a rebellion against that. You guys like rebellion, don't you?",
+  "c": "Cell Boss"
+ },
+ "202": {
+  "t": "Boss...! I never thought you'd go that far...!",
+  "c": "skinny prisoner"
+ },
+ "203": {
+  "t": "Hmph. If you get it, then shout it out! If I catch anyone slacking off, I won't forgive you!",
+  "c": "Cell Boss"
+ },
+ "204": {
+  "t": "Y-yeah—!! One, two, three, four—!!",
+  "c": "bald prisoner"
+ },
+ "205": {
+  "t": "Five, six, seven, eight—!!",
+  "c": "skinny prisoner"
+ },
+ "206": {
+  "t": "Hmph.",
+  "c": "Cell Boss"
+ },
+ "207": {
+  "t": "Heh, that's my guy!",
+  "c": "Subaru"
+ },
+ "208": {
+  "t": "—Gilmore Prison Cafeteria, Nighttime"
+ },
+ "209": {
+  "t": "And that's how, with the help of the cell boss, the camouflage was a huge success.",
+  "c": "Subaru"
+ },
+ "210": {
+  "t": "Hetaro, Tivey, how did the digging go on your end?",
+  "c": "Subaru"
+ },
+ "211": {
+  "t": "Thanks to you, it's going smoothly. Since Otto-san asked the rats for us, we might even be able to shorten the work time.",
+  "c": "Tivey"
+ },
+ "212": {
+  "t": "Natsuki-san and the others drew their attention, so we were able to work with peace of mind.",
+  "c": "Hetaro"
+ },
+ "213": {
+  "t": "Well, in exchange, we have to go along with Natsuki-san's 'Radio Calisthenics' for a while,",
+  "c": "Otto"
+ },
+ "214": {
+  "t": "and from now on, everyone has to give one side dish from their dinner to the rats every day.",
+  "c": "Otto"
+ },
+ "215": {
+  "t": "That's a fair price to pay! Either way, thank goodness for the rats... No, thank goodness for the brother who can talk to them!",
+  "c": "Ricardo"
+ },
+ "216": {
+  "t": "Yeah, seriously. Could your Divine Protection actually be a super-powered one that can do even crazier things?",
+  "c": "Subaru"
+ },
+ "217": {
+  "t": "Unfortunately, I'm a law-abiding commoner, so I have no interest in overthrowing the state or committing major crimes.",
+  "c": "Otto"
+ },
+ "218": {
+  "t": "But you're helping with a great prison escape, aren't you? You're a big-time villain too, you know.",
+  "c": "Subaru"
+ },
+ "219": {
+  "t": "Ugh! W-why did I end up in this situation...",
+  "c": "Otto"
+ },
+ "220": {
+  "t": "Well, there's no doubt that you guys are all big-time villains! I mean, that method of disposing of the dirt from the digging!",
+  "c": "Ricardo"
+ },
+ "221": {
+  "t": "Hiding the dirt in your pant legs to carry it out and dumping it in the yard—you really thought that through!",
+  "c": "Ricardo"
+ },
+ "222": {
+  "t": "It's straight out of an old movie, though. Since the distance we had to dig was short, the amount of dirt we had to haul out was small, which was a huge help.",
+  "c": "Subaru"
+ },
+ "223": {
+  "t": "Let's keep the digging on a rotation. During that time, the prisoners will keep doing the radio calisthenics under the boss's orders.",
+  "c": "Subaru"
+ },
+ "224": {
+  "t": "It's a bit of a one-sided demand, but this is a prison break involving every single prisoner!",
+  "c": "Subaru"
+ },
+ "225": {
+  "t": "However, if we keep this up, there's no guarantee the warden and guards won't get suspicious, so we need to be careful.",
+  "c": "Otto",
+  "b": [
+   [
+    "I know",
+    "Yeah, I'll be thorough. After all, one mistake could cost us our lives."
+   ],
+   [
+    "You're too tense",
+    "Being too nervous isn't good either. If they catch on because of that, it'll all be for nothing, right?"
+   ]
+  ]
+ },
+ "226": {
+  "t": "As long as you understand, that's fine.",
+  "c": "Otto"
+ },
+ "227": {
+  "t": "Now, if the digging is going well, we have to deal with the other problem.",
+  "c": "Subaru"
+ },
+ "228": {
+  "t": "The crucial prison key, right?",
+  "c": "Tivey"
+ },
+ "229": {
+  "t": "What should we do? I don't think it would be hard to knock out a guard and take the key, but...",
+  "c": "Hetaro"
+ },
+ "230": {
+  "t": "Fool, that's only if we didn't have these collars. Even for me or you guys, if the collars activate, we'll be rendered unable to move.",
+  "c": "Ricardo"
+ },
+ "231": {
+  "t": "Ah, that's right...",
+  "c": "Hetaro"
+ },
+ "232": {
+  "t": "I'm sure there are other keys besides the ones the guards carry, but if we steal those, I'm sure we'll get caught.",
+  "c": "Tivey"
+ },
+ "233": {
+  "t": "Well, what should we do?",
+  "c": "Ricardo"
+ },
+ "234": {
+  "t": "—. Otto, I want to check something. Is it possible to have the rats steal the key?",
+  "c": "Subaru"
+ },
+ "235": {
+  "t": "From the guards' break room? If it's just stealing, it might be possible depending on the negotiation.",
+  "c": "Otto"
+ },
+ "236": {
+  "t": "But as Tivey-san said, if they keep it out for too long, the other side will notice. I can't expect the guards to be that stupid.",
+  "c": "Otto"
+ },
+ "237": {
+  "t": "I know. But we only need it once. Just once, to make a mold of the key.",
+  "c": "Subaru"
+ },
+ "238": {
+  "t": "Make a mold... You don't mean, you're planning to duplicate the key!?",
+  "c": "Otto"
+ },
+ "239": {
+  "t": "It's not impossible. This is another plan relying on movie knowledge, though.",
+  "c": "Subaru"
+ },
+ "240": {
+  "t": "But how are you going to duplicate it? There's nothing we can use to make a key...",
+  "c": "Ricardo"
+ },
+ "241": {
+  "t": "We have it, right in your rooms. I'll talk to the cell boss later and have him collect it from the prisoners.",
+  "c": "Subaru"
+ },
+ "242": {
+  "t": "What are you going to use?",
+  "c": "Otto"
+ },
+ "243": {
+  "t": "From now on, you guys will have to stick to washing yourselves with just water.",
+  "c": "Subaru"
+ },
+ "244": {
+  "t": "That means...",
+  "c": "Hetaro"
+ },
+ "245": {
+  "t": "Yeah, exactly that.",
+  "c": "Subaru"
+ },
+ "246": {
+  "t": "—Soap.",
+  "c": "Subaru"
+ },
+ "247": {
+  "t": "I gotta say, I respect that kind of guts!",
+  "c": "Ricardo"
+ },
+ "248": {
+  "t": "――Not interested.",
+  "c": "Cell Boss"
+ },
+ "249": {
+  "t": "Tch, is that so.",
+  "c": "Subaru"
+ },
+ "250": {
+  "t": "Yeah, it'd be impossible alone, but with two of us... Wait, false accusations are where I draw the line, though!",
+  "c": "Otto"
+ },
+ "251": {
+  "t": "Are you seriously fine with this?!",
+  "c": "Subaru"
+ },
+ "85130": {
+  "t": "――Gh!",
+  "c": "Subaru"
+ },
+ "69910": {
+  "t": "You――gh!",
+  "c": "Subaru"
+ }
+}

@@ -1,0 +1,945 @@
+{
+ "89552": {
+  "t": "――――",
+  "c": "fat guard"
+ },
+ "62867": {
+  "t": "――――",
+  "c": "Cell Boss"
+ },
+ "55779": {
+  "t": "――――",
+  "c": "Subaru"
+ },
+ "40262": {
+  "t": "――――。",
+  "c": "Subaru"
+ },
+ "37585": {
+  "t": "――――。",
+  "c": "Rem"
+ },
+ "47296": {
+  "t": "――！",
+  "c": "Subaru"
+ },
+ "72214": {
+  "t": "――――。",
+  "c": "bald prisoner"
+ },
+ "61304": {
+  "t": "――――。",
+  "c": "Subaru"
+ },
+ "1": {
+  "t": "――Subaru died in the punishment cell on the seventh night. When he came to, he was in the visiting room."
+ },
+ "2": {
+  "t": "――Gilmore Prison: Visiting Room - Daytime"
+ },
+ "3": {
+  "t": "――I was just so, so surprised when I heard Subaru had been suddenly arrested.",
+  "c": "Emilia"
+ },
+ "4": {
+  "t": "No matter what anyone says, I believe that Subaru would never do something like this!",
+  "c": "Emilia"
+ },
+ "5": {
+  "t": "――Ah.",
+  "c": "Subaru"
+ },
+ "6": {
+  "t": "……Subaru?",
+  "c": "Emilia"
+ },
+ "7": {
+  "t": "He pats his face. He touches his neck. A cold sensation—the collar is right there."
+ },
+ "8": {
+  "t": "――The gruesome pain and numbness come rushing back, along with the terror of his life being chewed to pieces."
+ },
+ "9": {
+  "t": "Guh, eh……! Gl-, ughhhhh……!",
+  "c": "Subaru"
+ },
+ "10": {
+  "t": "Subaru!? O-Oh no! Subaru's...!",
+  "c": "Emilia"
+ },
+ "11": {
+  "t": "Subaru-kun! Someone! Someone, please come here! Subaru-kun is...!",
+  "c": "Rem"
+ },
+ "12": {
+  "t": "Good grief……! If you mess up the visiting room again, I'm banning you from visits!",
+  "c": "skinny prison guard"
+ },
+ "13": {
+  "t": "H, Hmph……! Listen here, don't expect a next time!",
+  "c": "skinny prison guard"
+ },
+ "14": {
+  "t": "……Yeah, yeah, I got it. Sorry for causing trouble……",
+  "c": "Subaru"
+ },
+ "15": {
+  "t": "Don't say things like that…… Are you really okay, Subaru?",
+  "c": "Emilia"
+ },
+ "16": {
+  "t": "……Yeah, I'm fine. I'm totally fine, just got a little dizzy.",
+  "c": "Subaru"
+ },
+ "17": {
+  "t": "But you were sitting down...",
+  "c": "Emilia"
+ },
+ "18": {
+  "t": "Just a figure of speech, you know. Haha, hahaha……",
+  "c": "Subaru"
+ },
+ "19": {
+  "t": "As he answers in that tone, the reality of it slowly sets in. ――That he has used 'Return by Death'."
+ },
+ "20": {
+  "t": "(This exchange... it's the exact moment Emilia and Rem came to visit me for the first time...)",
+  "c": "Subaru"
+ },
+ "21": {
+  "t": "(Did I die again...? And I've been sent back to this time...)",
+  "c": "Subaru"
+ },
+ "22": {
+  "t": "(In the punishment cell, I heard a commotion in the middle of the night, and then suddenly the collar activated...)",
+  "c": "Subaru"
+ },
+ "23": {
+  "t": "(Was someone watching me through the door's window?)",
+  "c": "Subaru"
+ },
+ "24": {
+  "t": "Who the hell was that...?",
+  "c": "Subaru"
+ },
+ "25": {
+  "t": "(There's no way it was an accident. I was murdered. They used the collar to do it...)",
+  "c": "Subaru"
+ },
+ "26": {
+  "t": "(But who on earth would do something like that? Where did I make an enemy that huge?)",
+  "c": "Subaru"
+ },
+ "27": {
+  "t": "Damn it, I can't put my thoughts together……",
+  "c": "Subaru"
+ },
+ "28": {
+  "t": "You really are at your limit, aren't you……? Subaru, is there anything we can do to help?",
+  "c": "Emilia"
+ },
+ "29": {
+  "t": "Rem will come to visit every single day! But just that isn't enough to set my mind at ease……",
+  "c": "Rem"
+ },
+ "30": {
+  "t": "Yeah, I appreciate how you two feel. ……Anyway, I want to get out of here.",
+  "c": "Subaru"
+ },
+ "31": {
+  "t": "I'm innocent. I was framed by someone. I want to prove that!",
+  "c": "Subaru"
+ },
+ "32": {
+  "t": "Please, get me out of here as soon as possible!",
+  "c": "Subaru"
+ },
+ "33": {
+  "t": "Subaru…… Yeah, I understand. You're not the kind of person who would do something like that.",
+  "c": "Emilia"
+ },
+ "34": {
+  "t": "Right now, Lord Roswaal is working on a reinvestigation of the incident. Please wait just a little longer.",
+  "c": "Rem"
+ },
+ "35": {
+  "t": "Yeah, I'm counting on you! I can't let it end in a place like this!",
+  "c": "Subaru"
+ },
+ "36": {
+  "t": "――Having used 'Return by Death', Subaru begins to investigate what led to his demise."
+ },
+ "37": {
+  "t": "――Gilmore Prison Corridor - Daytime"
+ },
+ "38": {
+  "t": "Anyway, there are two problems right in front of me right now.",
+  "c": "Subaru",
+  "b": [
+   [
+    "Why was I killed?",
+    "Why on earth was I murdered...?"
+   ],
+   [
+    "Who is the culprit?",
+    "Who is the culprit in the first place...?"
+   ]
+  ]
+ },
+ "39": {
+  "t": "Honestly, I don't see why anyone would want to kill me while I'm locked up in prison.",
+  "c": "Subaru"
+ },
+ "40": {
+  "t": "Plus, who killed me? Is there anyone who benefits from killing me?",
+  "c": "Subaru"
+ },
+ "41": {
+  "t": "Whatever the case, it has to carry a massive risk. Committing murder in a place with no escape like this……",
+  "c": "Subaru"
+ },
+ "42": {
+  "t": "Hrm……",
+  "c": "Subaru"
+ },
+ "43": {
+  "t": "Is it time for work...? My heart's not really in it given the situation, but I can't just slack off……",
+  "c": "Subaru"
+ },
+ "44": {
+  "t": "――Gilmore Prison Exercise Yard - Daytime"
+ },
+ "45": {
+  "t": "We're almost at break time! Put your backs into it until the very end!",
+  "c": "skinny prison guard"
+ },
+ "46": {
+  "t": "The dreaded wall-painting……!",
+  "c": "Subaru"
+ },
+ "47": {
+  "t": "Having the progress from my previous work reset and having to do it all over again is pretty brutal……!",
+  "c": "Subaru"
+ },
+ "48": {
+  "t": "It's making me feel like I'm stacking stones on the banks of the Sanzu River.",
+  "c": "Subaru"
+ },
+ "49": {
+  "t": "Seriously, why did things turn out like this……!",
+  "c": "Subaru"
+ },
+ "50": {
+  "t": "Come to think of it, I was locked up for a crime I didn't commit……",
+  "c": "Subaru"
+ },
+ "51": {
+  "t": "Just being here in the first place is an anomaly, meaning someone already stood to gain from this at this stage……",
+  "c": "Subaru"
+ },
+ "52": {
+  "t": "There is a reason to kill me……",
+  "c": "Subaru"
+ },
+ "53": {
+  "t": "Then, the culprit wishing for that is……",
+  "c": "Subaru"
+ },
+ "54": {
+  "t": "Inmate 459! What are you daydreaming for? Do you want to work through your break?!",
+  "c": "skinny prison guard"
+ },
+ "55": {
+  "t": "Yikes! I'll get back to work!",
+  "c": "Subaru"
+ },
+ "56": {
+  "t": "Phew…… Break time at last. Ahh, I'm exhausted……",
+  "c": "Subaru"
+ },
+ "57": {
+  "t": "I'd love to take a breather, but this isn't really a situation where I can relax……",
+  "c": "Subaru"
+ },
+ "58": {
+  "t": "Break time is limited. To use it effectively...",
+  "c": "Subaru",
+  "b": [
+   [
+    "Head to a friend",
+    "It's no use agonizing alone. Should I go talk to Otto or Ricardo and the others?"
+   ],
+   [
+    "Stay put",
+    "No, first I shouldn't panic and instead gather my thoughts."
+   ]
+  ]
+ },
+ "59": {
+  "t": "Yeah…… Actions speak louder than words, after all. Move those legs, Natsuki Subaru!",
+  "c": "Subaru"
+ },
+ "60": {
+  "t": "――Subaru contemplates gathering information. His destination is..."
+ },
+ "61": {
+  "t": "――Gilmore Prison Exercise Yard - Daytime"
+ },
+ "62": {
+  "t": "Now that's decided, who should I talk to…… If I recall, Otto and Ricardo's group are working in different areas today.",
+  "c": "Subaru"
+ },
+ "63": {
+  "t": "If I go, I can only pick one. Who'd be more reliable at a time like this...?",
+  "c": "Subaru",
+  "b": [
+   [
+    "Otto",
+    "Otto... Since he got dragged into this with me, maybe he's noticed something."
+   ],
+   [
+    "Ricardo and the others",
+    "Ricardo and the others... Raw muscle is what you rely on in a pinch."
+   ]
+  ]
+ },
+ "64": {
+  "t": "I should count on someone resourceful, like a merchant. Wasn't it the western wall painting today?",
+  "c": "Subaru"
+ },
+ "65": {
+  "t": "Subaru heads to the west wall to seek Otto's help."
+ },
+ "66": {
+  "t": "Gilmore Prison, Exercise Yard - Day"
+ },
+ "67": {
+  "t": "Let's see... Otto should be around here somewhere...",
+  "c": "Subaru"
+ },
+ "68": {
+  "t": "Hey, what are you doing! This isn't your assigned area!",
+  "c": "skinny prison guard"
+ },
+ "69": {
+  "t": "Yikes!",
+  "c": "Subaru"
+ },
+ "70": {
+  "t": "You're number 459... Why are you here?",
+  "c": "skinny prison guard"
+ },
+ "71": {
+  "t": "That's, well... I just had some business over here.",
+  "c": "Subaru"
+ },
+ "72": {
+  "t": "(Crap. I just came to find Otto, I didn't mean to get a guard's attention.)",
+  "c": "Subaru"
+ },
+ "73": {
+  "t": "Slacking off? You've got it easy, don't you? If you've got that much free time, I'll give you more work.",
+  "c": "skinny prison guard"
+ },
+ "74": {
+  "t": "I-I wasn't slacking off... Besides, it's supposed to be break time right now, isn't it?",
+  "c": "Subaru"
+ },
+ "75": {
+  "t": "Don't talk back! If I say you're slacking off, you're slacking off!",
+  "c": "skinny prison guard"
+ },
+ "76": {
+  "t": "T-That's so unreasonable—",
+  "c": "Subaru"
+ },
+ "77": {
+  "t": "(No, if I talk back, he'll mark me. And then I'll get killed again—)",
+  "c": "Subaru"
+ },
+ "78": {
+  "t": "Squeak, squeak.",
+  "c": "rat"
+ },
+ "79": {
+  "t": "Hm?",
+  "c": "skinny prison guard"
+ },
+ "80": {
+  "t": "Eek! A mouse! Shoo! Get out of here!",
+  "c": "skinny prison guard"
+ },
+ "81": {
+  "t": "Squeak, squeak, squeak!",
+  "c": "rat"
+ },
+ "82": {
+  "t": "Whoa! D-don't come over here!?",
+  "c": "skinny prison guard"
+ },
+ "83": {
+  "t": "W-what was that?",
+  "c": "Subaru"
+ },
+ "84": {
+  "t": "Wait, was that guard actually scared of a mouse?",
+  "c": "Subaru"
+ },
+ "85": {
+  "t": "Well, I guess even if it's not a hamster, there aren't many people who like mice.",
+  "c": "Subaru"
+ },
+ "86": {
+  "t": "Squeak?",
+  "c": "rat"
+ },
+ "87": {
+  "t": "Either way, you saved me, little guy. Thanks.",
+  "c": "Subaru"
+ },
+ "88": {
+  "t": "Indeed. It went better than I expected.",
+  "c": "Otto"
+ },
+ "89": {
+  "t": "Wait, Otto? You say it went well... then this mouse?",
+  "c": "Subaru"
+ },
+ "90": {
+  "t": "Yes, I asked him to. I told him to scurry around his feet.",
+  "c": "Otto"
+ },
+ "91": {
+  "t": "I see, so that's why it appeared at such a good time.",
+  "c": "Subaru"
+ },
+ "92": {
+  "t": "Man, you really saved me... Thanks. I don't know what would've happened otherwise...",
+  "c": "Subaru"
+ },
+ "93": {
+  "t": "Don't be so dramatic... We're here to help each other when we're in trouble.",
+  "c": "Otto"
+ },
+ "94": {
+  "t": "Help each other when in trouble, huh. *Sniff*, that's a good saying...",
+  "c": "Subaru"
+ },
+ "95": {
+  "t": "A-are you crying!? What's wrong, Natsuki-san? That's not like you at all!",
+  "c": "Otto"
+ },
+ "96": {
+  "t": "No... haha... If you get thrown into a place like this, you stop being yourself, right?",
+  "c": "Subaru"
+ },
+ "97": {
+  "t": "Well, I suppose that might be true. It's only natural to feel depressed when you're being harassed by both prisoners and guards.",
+  "c": "Otto"
+ },
+ "98": {
+  "t": "But we can't let ourselves be crushed in a place like this! Right, Natsuki-san!",
+  "c": "Otto"
+ },
+ "99": {
+  "t": "Y-yeah... you're right. You're absolutely right!",
+  "c": "Subaru"
+ },
+ "100": {
+  "t": "We didn't do anything...! We're innocent, after all!",
+  "c": "Subaru"
+ },
+ "101": {
+  "t": "Exactly! Let's work together and overcome this difficult situation!",
+  "c": "Otto"
+ },
+ "102": {
+  "t": "Yeah! ...By the way, have you ever felt like your life was in danger since coming to this prison?",
+  "c": "Subaru"
+ },
+ "103": {
+  "t": "I don't think 'danger to your life' is a topic you just bring up as an afterthought...",
+  "c": "Otto"
+ },
+ "104": {
+  "t": "And honestly, if you're talking about physical danger, I feel it constantly from the glares of the guards and prisoners...",
+  "c": "Otto"
+ },
+ "105": {
+  "t": "No, not like that, more like... no, I don't even know if there's a difference myself...",
+  "c": "Subaru"
+ },
+ "106": {
+  "t": "Did you have some kind of dangerous experience?",
+  "c": "Otto"
+ },
+ "107": {
+  "t": "No, I can't really explain it well...",
+  "c": "Subaru"
+ },
+ "108": {
+  "t": "Oh, talking about this, is break time already over...",
+  "c": "Subaru"
+ },
+ "109": {
+  "t": "For now, let's just stay quiet and be model prisoners until the Margrave Mathers does something about this.",
+  "c": "Otto"
+ },
+ "110": {
+  "t": "Yeah, you're right. But I'm going to keep pleading my innocence.",
+  "c": "Subaru"
+ },
+ "111": {
+  "t": "Of course, I'm the same!",
+  "c": "Otto"
+ },
+ "112": {
+  "t": "(Otto doesn't really know anything... Well, it's only the second day, after all...)",
+  "c": "Subaru"
+ },
+ "113": {
+  "t": "(I asked Emilia and the others to re-investigate, but the situation hasn't changed much from last time.)",
+  "c": "Subaru"
+ },
+ "114": {
+  "t": "(The place where I was killed... The reason I was sent to the punishment cell was probably because I got into a fight with that prison boss guy.)",
+  "c": "Subaru"
+ },
+ "115": {
+  "t": "(Could that guy be involved in this...?)",
+  "c": "Subaru"
+ },
+ "116": {
+  "t": "(No, that's probably jumping to conclusions.)",
+  "c": "Subaru"
+ },
+ "117": {
+  "t": "(But there's no doubt that the punishment cell is a place where it's easy to kill me...)",
+  "c": "Subaru"
+ },
+ "118": {
+  "t": "(It's best not to cause any trouble with that guy...)",
+  "c": "Subaru"
+ },
+ "119": {
+  "t": "(There's no one I can talk to about this at this stage, anyway...)",
+  "c": "Subaru"
+ },
+ "120": {
+  "t": "Subaru decides to gather his thoughts. Then, what catches his eye is..."
+ },
+ "121": {
+  "t": "Gilmore Prison, Exercise Yard - Day"
+ },
+ "122": {
+  "t": "Good work, Boss! Want me to rub your shoulders?",
+  "c": "skinny prisoner"
+ },
+ "123": {
+  "t": "I don't need it. Do your own stuff yourself. Make sure you get some rest during break time.",
+  "c": "Cell Boss"
+ },
+ "124": {
+  "t": "(That's the prison boss... With his lackeys again... Why is a guy like that so admired by everyone around him?)",
+  "c": "Subaru"
+ },
+ "125": {
+  "t": "Hey, number 231. I don't see number 408, do you know where he is?",
+  "c": "skinny prison guard"
+ },
+ "126": {
+  "t": "Him? He collapsed with a fever this morning. He should be in the infirmary. It should have been reported.",
+  "c": "Cell Boss"
+ },
+ "127": {
+  "t": "I see, got it. I'll go check.",
+  "c": "skinny prison guard"
+ },
+ "128": {
+  "t": "(The guard's response is normal too... Like, he's actually being treated like a human being?)",
+  "c": "Subaru"
+ },
+ "129": {
+  "t": "(I guess being the prison boss means he's held in high regard...)",
+  "c": "Subaru"
+ },
+ "130": {
+  "t": "(...My cause of death last time was electrocution from the collar, but before that, I was sent to the punishment cell because of a fight with him.)",
+  "c": "Subaru"
+ },
+ "131": {
+  "t": "(Should I consider that as the trigger for me getting killed too?)",
+  "c": "Subaru"
+ },
+ "132": {
+  "t": "(I don't think the eyes watching me from outside back then were that guy's...)",
+  "c": "Subaru"
+ },
+ "133": {
+  "t": "(I don't know if they're unrelated. In the first place, since I was electrocuted by the collar, the culprit is in a position to control the collar.)",
+  "c": "Subaru"
+ },
+ "134": {
+  "t": "(If someone with control over the collars is involved, then someone related to the prison is suspicious. And maybe the people close to them are involved too...)",
+  "c": "Subaru"
+ },
+ "135": {
+  "t": "(...Is this deduction jumping the gun?)",
+  "c": "Subaru"
+ },
+ "136": {
+  "t": "(But there's no doubt that the punishment cell is a place where it's easy to kill me.)",
+  "c": "Subaru"
+ },
+ "137": {
+  "t": "(It's best not to cause any trouble with that guy...)",
+  "c": "Subaru"
+ },
+ "138": {
+  "t": "—Subaru's cell, night"
+ },
+ "139": {
+  "t": "(This is the fourth night... Everything is going exactly as it did last time. Nothing has changed...)",
+  "c": "Subaru"
+ },
+ "140": {
+  "t": "(For now, I'm being careful with my behavior so I don't stand out, but I can't say that's enough...)",
+  "c": "Subaru"
+ },
+ "141": {
+  "t": "(Thinking back to last time, I absolutely have to avoid being sent to the punishment cell. To do that...)",
+  "c": "Subaru"
+ },
+ "142": {
+  "t": "...What is it?",
+  "c": "Cell Boss"
+ },
+ "143": {
+  "t": "Huh?",
+  "c": "Subaru"
+ },
+ "144": {
+  "t": "It's distracting to be stared at. If you have something to say, say it.",
+  "c": "Cell Boss"
+ },
+ "145": {
+  "t": "Ah, no, my bad. It's just, we're in the same cell, but we barely talk, right? I'm just getting a bit restless.",
+  "c": "Subaru"
+ },
+ "146": {
+  "t": "Since I've got the chance, can I ask you something?",
+  "c": "Subaru",
+  "b": [
+   [
+    "When did you get here?",
+    "Have you been here a long time?"
+   ],
+   [
+    "What was your job?",
+    "What did you do before you came here?"
+   ]
+  ]
+ },
+ "147": {
+  "t": "I've got no intention of sharing my life story. Everyone here has their own circumstances for ending up in this place.",
+  "c": "Cell Boss"
+ },
+ "148": {
+  "t": "Though, in a prison, trading old stories is one way to kill time, I suppose.",
+  "c": "Cell Boss"
+ },
+ "149": {
+  "t": "I'm not trying to pry or anything. It's just out of pure curiosity.",
+  "c": "Subaru"
+ },
+ "150": {
+  "t": "You're the cell boss, everyone seems to look up to you, and even the guards treat you normally. So, I just wondered if there was a reason for that...",
+  "c": "Subaru"
+ },
+ "151": {
+  "t": "I'm number 231. That's all I am, nothing more, nothing less.",
+  "c": "Cell Boss"
+ },
+ "152": {
+  "t": "I am here now... that is all there is to it.",
+  "c": "Cell Boss"
+ },
+ "153": {
+  "t": "...You're pretty philosophical. I can't bring myself to be that detached.",
+  "c": "Subaru"
+ },
+ "154": {
+  "t": "So I've heard. I hear you've been complaining of a false charge to the maid who comes to visit every day. The guards were grumbling about it.",
+  "c": "Cell Boss"
+ },
+ "155": {
+  "t": "It's the truth. Neither Otto nor I did it. We were framed by someone.",
+  "c": "Subaru"
+ },
+ "156": {
+  "t": "That's your responsibility for getting framed. Don't go looking for the reasons for the world's injustices in those around you. Take responsibility for yourself.",
+  "c": "Cell Boss"
+ },
+ "157": {
+  "t": "What did you say...!",
+  "c": "Subaru"
+ },
+ "158": {
+  "t": "What? You want to go?",
+  "c": "Cell Boss"
+ },
+ "159": {
+  "t": "(Whoa, wait, don't do it... If I snap back at him here, it'll be a repeat of last time...)",
+  "c": "Subaru"
+ },
+ "160": {
+  "t": "—. Okay. People have different ways of thinking. Let's not push this any further.",
+  "c": "Subaru"
+ },
+ "161": {
+  "t": "First time we've agreed on something.",
+  "c": "Cell Boss"
+ },
+ "162": {
+  "t": "(He doesn't seem like a total villain, but he definitely feels like he's got some baggage...)",
+  "c": "Subaru"
+ },
+ "163": {
+  "t": "(Like the old guy said, everyone has their own circumstances, but you'd think he'd at least give a name...)",
+  "c": "Subaru"
+ },
+ "164": {
+  "t": "(Regardless of whether it's related to me, he's definitely someone to watch out for...)",
+  "c": "Subaru"
+ },
+ "165": {
+  "t": "I haven't got a clue... What do they gain by killing me?",
+  "c": "Subaru"
+ },
+ "166": {
+  "t": "And anyway, what's the reason for going out of their way to kill someone who's already locked up in prison?",
+  "c": "Subaru"
+ },
+ "167": {
+  "t": "Even if they're from an opposing camp in the Royal Selection, they're good people, so they should be willing to help me out in a situation like this...!",
+  "c": "Subaru"
+ },
+ "168": {
+  "t": "—Hoping to rely on Ricardo, Subaru heads to the south wall."
+ },
+ "169": {
+  "t": "—Gilmore Prison exercise yard, daytime"
+ },
+ "170": {
+  "t": "Ugh, this is a pain...",
+  "c": "Subaru"
+ },
+ "171": {
+  "t": "I heard he was working around here today, but it's harder to find someone when you're actually looking for them.",
+  "c": "Subaru"
+ },
+ "172": {
+  "t": "Hey, you there. What are you looking around for?",
+  "c": "bald prisoner"
+ },
+ "173": {
+  "t": "This isn't your assigned area, is it?",
+  "c": "skinny prisoner"
+ },
+ "174": {
+  "t": "No, I know that. I'm just looking for someone.",
+  "c": "Subaru"
+ },
+ "175": {
+  "t": "Do you know a guy named Ricardo? I think he's assigned to this area.",
+  "c": "Subaru"
+ },
+ "176": {
+  "t": "Huh? Never heard of him. Who's that?",
+  "c": "bald prisoner"
+ },
+ "177": {
+  "t": "Isn't it that guy? The demi-human who came in the other day...",
+  "c": "skinny prisoner"
+ },
+ "178": {
+  "t": "Yeah, that's the one! The guy with the really loud voice!",
+  "c": "Subaru"
+ },
+ "179": {
+  "t": "Oh. If it's him, I think...",
+  "c": "bald prisoner"
+ },
+ "180": {
+  "t": "As if! You think we'd tell you?",
+  "c": "skinny prisoner"
+ },
+ "181": {
+  "t": "Huh? Come on, that's not fair. Don't be like that.",
+  "c": "Subaru"
+ },
+ "182": {
+  "t": "Not fair? Don't make me laugh! Why on earth should we help you out with anything?",
+  "c": "bald prisoner"
+ },
+ "183": {
+  "t": "What's with this guy? He seems to have a problem with what we're saying.",
+  "c": "skinny prisoner"
+ },
+ "184": {
+  "t": "Looks like it.",
+  "c": "bald prisoner"
+ },
+ "185": {
+  "t": "Wait, wait, calm down! Why are you guys so aggressive!?",
+  "c": "Subaru"
+ },
+ "186": {
+  "t": "You don't seem to understand the position you're in.",
+  "c": "bald prisoner"
+ },
+ "187": {
+  "t": "The first lesson is the most important. We'll teach you.",
+  "c": "skinny prisoner"
+ },
+ "188": {
+  "t": "Screw you, don't go making up weird accusations!",
+  "c": "Subaru"
+ },
+ "189": {
+  "t": "Too bad, newbie. Around here, strength is everything.",
+  "c": "bald prisoner"
+ },
+ "190": {
+  "t": "That's how it is. You should blame your own weakness.",
+  "c": "skinny prisoner"
+ },
+ "191": {
+  "t": "Ho ho, strength is everything, is it? Well, I've learned something interesting today.",
+  "c": "???"
+ },
+ "192": {
+  "t": "In that case, you wouldn't mind if I used a little force to settle things, would you?",
+  "c": "Ricardo"
+ },
+ "193": {
+  "t": "Gah! Y-you!",
+  "c": "skinny prisoner"
+ },
+ "194": {
+  "t": "Ricardo! You came! I was looking all over for you!",
+  "c": "Subaru"
+ },
+ "195": {
+  "t": "Oh, looks like you've gotten yourself into some trouble, kid.",
+  "c": "Ricardo"
+ },
+ "196": {
+  "t": "—Need a hand?",
+  "c": "Ricardo"
+ },
+ "197": {
+  "t": "Damn, I don't like this guy. You'll pay for this, you mutt!",
+  "c": "bald prisoner"
+ },
+ "198": {
+  "t": "Tch!",
+  "c": "skinny prisoner"
+ },
+ "199": {
+  "t": "T-thanks, Ricardo... I knew I could count on a big guy like you.",
+  "c": "Subaru"
+ },
+ "200": {
+  "t": "Gahahaha! I wouldn't be too happy about being called reliable for just that!",
+  "c": "Ricardo"
+ },
+ "201": {
+  "t": "Anyway, kid, what are you doing in a place like this?",
+  "c": "Ricardo"
+ },
+ "202": {
+  "t": "Oh, right! I was looking for you.",
+  "c": "Subaru"
+ },
+ "203": {
+  "t": "Actually, there's something I wanted to talk to you about. If possible...",
+  "c": "Subaru"
+ },
+ "204": {
+  "t": "Hold on a sec, kid.",
+  "c": "Ricardo"
+ },
+ "205": {
+  "t": "I'm curious about what you have to say, but it looks like we'd better save it for another time.",
+  "c": "Ricardo"
+ },
+ "206": {
+  "t": "Huh? Why's that...",
+  "c": "Subaru"
+ },
+ "207": {
+  "t": "Look over there. The guards are keeping a close eye on us because of the commotion earlier.",
+  "c": "Ricardo"
+ },
+ "208": {
+  "t": "If we stay here any longer, who knows what they'll say?",
+  "c": "Ricardo"
+ },
+ "209": {
+  "t": "Ugh, I guess you're right—",
+  "c": "Subaru"
+ },
+ "210": {
+  "t": "I'll catch you later then. Thanks for the help, Ricardo.",
+  "c": "Subaru"
+ },
+ "211": {
+  "t": "Don't mention it. I didn't do anything worth thanking me for.",
+  "c": "Ricardo"
+ },
+ "212": {
+  "t": "See you around!",
+  "c": "Ricardo"
+ },
+ "213": {
+  "t": "Damn, that was my only break time. Was it all for nothing?",
+  "c": "Subaru"
+ },
+ "214": {
+  "t": "—No use dwelling on it. I need to clear my head.",
+  "c": "Subaru"
+ },
+ "215": {
+  "t": "I asked Emilia and the others to re-investigate, but the situation isn't much different from last time.",
+  "c": "Subaru"
+ },
+ "216": {
+  "t": "The place where I was killed... the reason I was sent to the punishment cell was probably because I got into a fight with the cell boss.",
+  "c": "Subaru"
+ },
+ "217": {
+  "t": "Could that old guy actually be involved...?",
+  "c": "Subaru"
+ },
+ "218": {
+  "t": "No, that's probably jumping to conclusions.",
+  "c": "Subaru"
+ },
+ "219": {
+  "t": "But there's no doubt that the punishment cell is the easiest place for me to be killed...",
+  "c": "Subaru"
+ },
+ "220": {
+  "t": "I'd better avoid any trouble with that old guy...",
+  "c": "Subaru"
+ },
+ "55452": {
+  "t": "Otto……",
+  "c": "Subaru"
+ },
+ "10417": {
+  "t": "Guh……!",
+  "c": "Subaru"
+ }
+}

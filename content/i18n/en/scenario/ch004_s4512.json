@@ -1,0 +1,643 @@
+{
+ "1": {
+  "t": "—Subaru and Old Man Rom had successfully gotten Felt away. But ahead of them lay..."
+ },
+ "2": {
+  "t": "—A back alley in the royal capital, daytime."
+ },
+ "3": {
+  "t": "This way!",
+  "c": "Old Man Rom"
+ },
+ "4": {
+  "t": "Back streets, huh. Nothing but rough-looking punks around here.",
+  "c": "Subaru"
+ },
+ "5": {
+  "t": "We have no choice if we're to avoid prying eyes.",
+  "c": "Old Man Rom"
+ },
+ "6": {
+  "t": "Well, with your huge frame, Old Man Rom, I doubt anyone's gonna start something with us.",
+  "c": "Subaru"
+ },
+ "7": {
+  "t": "Heh. This smell, this scenery. I really do feel more at home here.",
+  "c": "Felt"
+ },
+ "8": {
+  "t": "Honestly, I thought calling it an escape was over the top, but... I also think you suit this kind of scenery better. It feels right.",
+  "c": "Subaru"
+ },
+ "9": {
+  "t": "Right?! You think so too, bro!",
+  "c": "Felt"
+ },
+ "10": {
+  "t": "But... the problem is this outfit! How long am I supposed to wander around in this?",
+  "c": "Felt"
+ },
+ "11": {
+  "t": "It's all frilly and hard to move in, and it's tight around the waist—it's seriously uncomfortable, y'know?",
+  "c": "Felt",
+  "b": [
+   [
+    "It suits you",
+    "It suits you, miss?"
+   ],
+   [
+    "It doesn't suit you",
+    "It totally doesn't suit you, does it?"
+   ]
+  ]
+ },
+ "12": {
+  "t": "You wanna get killed?!",
+  "c": "Felt"
+ },
+ "13": {
+  "t": "Haha, that's you, all right.",
+  "c": "Subaru"
+ },
+ "14": {
+  "t": "But you're definitely standing out in a bad way. We came to the back streets to avoid attention, but this might be having the opposite effect, huh?",
+  "c": "Subaru"
+ },
+ "15": {
+  "t": "Aye... There's an unused warehouse nearby, if I recall. Best to change there.",
+  "c": "Old Man Rom"
+ },
+ "16": {
+  "t": "I don't have anything to change into.",
+  "c": "Felt"
+ },
+ "17": {
+  "t": "No need to worry. I have some.",
+  "c": "Old Man Rom"
+ },
+ "18": {
+  "t": "Seriously, Old Man Rom...? You carry women's clothes around with you?",
+  "c": "Subaru"
+ },
+ "19": {
+  "t": "No! I brought them in case something like this happened!",
+  "c": "Old Man Rom"
+ },
+ "20": {
+  "t": "I thought, what if those monsters from the Astrea family had been torturing you?",
+  "c": "Old Man Rom"
+ },
+ "21": {
+  "t": "I'm not so sure about that thought process either...",
+  "c": "Subaru"
+ },
+ "22": {
+  "t": "No, that was torture for me!",
+  "c": "Felt"
+ },
+ "23": {
+  "t": "To change clothes, the group visits a filthy abandoned warehouse deeper behind the back alleys—"
+ },
+ "24": {
+  "t": "—Just before they touched the doorknob, they noticed."
+ },
+ "25": {
+  "t": "Old Man Rom... this place isn't empty.",
+  "c": "Felt"
+ },
+ "26": {
+  "t": "There are signs of people beyond the door. Peeking through the small window, inside are a bunch of rough-looking men—"
+ },
+ "27": {
+  "t": "...So that's the situation.",
+  "c": "man with beard"
+ },
+ "28": {
+  "t": "Y-you're really smart, huh.",
+  "c": "big fat man"
+ },
+ "29": {
+  "t": "...What's with those guys?",
+  "c": "Felt"
+ },
+ "30": {
+  "t": "Shh, don't get involved. They're Bosch and his gang—they've been throwing their weight around here lately.",
+  "c": "Old Man Rom"
+ },
+ "31": {
+  "t": "They're a nasty bunch. If they spot us, it'll be trouble.",
+  "c": "Old Man Rom"
+ },
+ "32": {
+  "t": "Come on, let's go, Felt.",
+  "c": "Subaru"
+ },
+ "33": {
+  "t": "A-ah... Yeah...",
+  "c": "Felt"
+ },
+ "34": {
+  "t": "The group tries to ignore them and leave the warehouse behind, but..."
+ },
+ "35": {
+  "t": "—The Sword Saint has left the mansion. Just as planned.",
+  "c": "bosch"
+ },
+ "36": {
+  "t": "In that faint whisper—a conversation Subaru, an ordinary person, couldn't hear—Felt caught a word she couldn't ignore."
+ },
+ "37": {
+  "t": "—? What's wrong, Felt? You stopped all of a sudden.",
+  "c": "Subaru"
+ },
+ "38": {
+  "t": "No... It's nothing.",
+  "c": "Felt"
+ },
+ "39": {
+  "t": "...Sorry. I guess it's bugging me after all. You heard it too, right, bro?",
+  "c": "Felt"
+ },
+ "40": {
+  "t": "No, I didn't hear anything.",
+  "c": "Subaru"
+ },
+ "41": {
+  "t": "What the hell. You're useless. Looks like they're seriously nasty types.",
+  "c": "Felt"
+ },
+ "42": {
+  "t": "What do you mean?",
+  "c": "Old Man Rom"
+ },
+ "43": {
+  "t": "Those guys are targeting the Astrea family.",
+  "c": "Felt"
+ },
+ "44": {
+  "t": "What?!",
+  "c": "Subaru"
+ },
+ "45": {
+  "t": "I've got no reason to help Reinhard, but the old servant ladies fed me good food, so... what should I do...",
+  "c": "Felt"
+ },
+ "46": {
+  "t": "Hmph. Those monsters of the Astrea family would drive off that lot easily.",
+  "c": "Old Man Rom"
+ },
+ "47": {
+  "t": "You don't get it, Old Man Rom.",
+  "c": "Felt"
+ },
+ "48": {
+  "t": "If they're striking when Reinhard's not there, that means they've got some confidence or a plan to handle things without him, right?",
+  "c": "Felt"
+ },
+ "49": {
+  "t": "And I already got away from them just now. Nothing would surprise me at this point.",
+  "c": "Felt"
+ },
+ "50": {
+  "t": "Felt...",
+  "c": "Old Man Rom"
+ },
+ "51": {
+  "t": "Felt, are you really that worried about those guys? Hey—",
+  "c": "Subaru",
+  "b": [
+   [
+    "Hesitate",
+    "Now's really not the time, though."
+   ],
+   [
+    "Go along",
+    "Can't be helped. If that's how it is, I'll go with you..."
+   ]
+  ]
+ },
+ "52": {
+  "t": "We just barely got away, you know?",
+  "c": "Subaru"
+ },
+ "53": {
+  "t": "We could tell someone about Reinhard's house after we get out of here.",
+  "c": "Subaru"
+ },
+ "54": {
+  "t": "If we do something that roundabout, we won't make it in time.",
+  "c": "Felt"
+ },
+ "55": {
+  "t": "Who would we even tell in the first place? That'd just make us look suspicious.",
+  "c": "Felt"
+ },
+ "56": {
+  "t": "That's... but still...",
+  "c": "Subaru"
+ },
+ "57": {
+  "t": "Then you're fine to stop here, bro.",
+  "c": "Felt"
+ },
+ "58": {
+  "t": "Or rather, you haven't been any use at all, have you? What are you even here for?",
+  "c": "Felt"
+ },
+ "59": {
+  "t": "I was keeping watch, wasn't I?! Keeping watch is super important! Aren't you way too harsh on a guy who just got dragged into this?!",
+  "c": "Subaru"
+ },
+ "60": {
+  "t": "Peering through the small window, they could see the leader, Bosch, inside with two or three of his men. And then—"
+ },
+ "61": {
+  "t": "The hell is that!?",
+  "c": "Felt"
+ },
+ "62": {
+  "t": "Fire magic stones... and not just a few, either.",
+  "c": "Old Man Rom"
+ },
+ "63": {
+  "t": "Fire magic stones, which can even be used as explosives, were piled up in a towering heap."
+ },
+ "64": {
+  "t": "What are those guys planning to do?",
+  "c": "Subaru"
+ },
+ "65": {
+  "t": "The operation starts now... Syrah, you understand what that means?",
+  "c": "bosch"
+ },
+ "66": {
+  "t": "I-I don't get the complicated stuff. But... if that 'Boss' fella says so, it's gotta be right, yeah? Right?",
+  "c": "Syrah"
+ },
+ "67": {
+  "t": "—This ain't good. What're those guys plotting?",
+  "c": "Felt"
+ },
+ "68": {
+  "t": "They don't look too bright, but that's exactly why they might do something reckless.",
+  "c": "Old Man Rom"
+ },
+ "69": {
+  "t": "For a robbery, isn't this way too big?",
+  "c": "Felt"
+ },
+ "70": {
+  "t": "Listen up, you lot...",
+  "c": "bosch"
+ },
+ "71": {
+  "t": "Just as planned, from now on—we set the noble district ablaze!",
+  "c": "bosch"
+ },
+ "72": {
+  "t": "—What!?",
+  "c": "Subaru"
+ },
+ "73": {
+  "t": "Wasn't the target Reinhard's house!?",
+  "c": "Felt"
+ },
+ "74": {
+  "t": "Shh, you're too loud.",
+  "c": "Old Man Rom"
+ },
+ "75": {
+  "t": "...What're those guys trying to pull?",
+  "c": "Felt"
+ },
+ "76": {
+  "t": "Got it? It's this area on the map. Don't mess it up.",
+  "c": "bosch"
+ },
+ "77": {
+  "t": "A lot of people are gonna die, but... it can't be helped, right? Right?",
+  "c": "Syrah"
+ },
+ "78": {
+  "t": "That's right. This is what politics is. It's for the sake of this country.",
+  "c": "bosch"
+ },
+ "79": {
+  "t": "Grr... so they're radicals trying to overthrow the nation.",
+  "c": "Old Man Rom"
+ },
+ "80": {
+  "t": "So these are terrorists. Of course this world's got 'em too.",
+  "c": "Subaru"
+ },
+ "81": {
+  "t": "Besides, the spot they're talking about is right near Reinhard's estate, isn't it?",
+  "c": "Felt"
+ },
+ "82": {
+  "t": "While that's going on, we grab the target! You hear me, all of you!?",
+  "c": "bosch"
+ },
+ "83": {
+  "t": "We, the 'Royal Capital Scorpions,' are gonna change this country!",
+  "c": "bosch"
+ },
+ "84": {
+  "t": "Yeah!",
+  "c": "minions"
+ },
+ "85": {
+  "t": "They're serious about this... What do we do?",
+  "c": "Subaru",
+  "b": [
+   [
+    "Report them?",
+    "At this point, it's too much for just us. Should we pull back for now and report them?"
+   ],
+   [
+    "Fight them?",
+    "Do we take them down ourselves and protect the city?"
+   ]
+  ]
+ },
+ "86": {
+  "t": "Emilia's in the Royal Capital right now, and there're other folks who've helped me out. If we don't report this soon, it'll be a huge disaster—",
+  "c": "Subaru"
+ },
+ "87": {
+  "t": "What're you chickening out for, big bro?",
+  "c": "Felt"
+ },
+ "88": {
+  "t": "What do you mean, chickening out?",
+  "c": "Subaru"
+ },
+ "89": {
+  "t": "By the time the guards get here, if those guys scatter, we're screwed. We've got no choice but to handle it ourselves here.",
+  "c": "Felt"
+ },
+ "90": {
+  "t": "You're planning to fight them head-on!?",
+  "c": "Subaru"
+ },
+ "91": {
+  "t": "Don't be stupid. Before they're ready, we just need to snatch the fire magic stones or whatever, quick.",
+  "c": "Felt"
+ },
+ "92": {
+  "t": "That's right.",
+  "c": "Old Man Rom"
+ },
+ "93": {
+  "t": "Wait, that means you're not counting me as a fighter, right? Not to brag, but don't expect a single thing from me, okay?",
+  "c": "Subaru"
+ },
+ "94": {
+  "t": "Quick action it is. We also need to avoid tipping off the guards or letting that Reinhard fellow catch on.",
+  "c": "Old Man Rom"
+ },
+ "95": {
+  "t": "...Right. There're reasons we can't report this, aren't there.",
+  "c": "Subaru"
+ },
+ "96": {
+  "t": "That's right. We can't let Felt be sent back to the Astrea family again.",
+  "c": "Old Man Rom"
+ },
+ "97": {
+  "t": "Plus there aren't many of them. It's true we'll be quicker dealing with it ourselves.",
+  "c": "Old Man Rom"
+ },
+ "98": {
+  "t": "First, the problem is how we separate those fire magic stones from them—",
+  "c": "Old Man Rom"
+ },
+ "99": {
+  "t": "—Wait, where did Felt go?",
+  "c": "Subaru"
+ },
+ "100": {
+  "t": "...!? A voice from outside...",
+  "c": "bosch"
+ },
+ "101": {
+  "t": "Hey! I've got a message for the 'Royal Capital Scorpions'!",
+  "c": "Felt"
+ },
+ "102": {
+  "t": "Guards caught wind of this warehouse! The operation's canceled! Fall back and regroup!",
+  "c": "Felt"
+ },
+ "103": {
+  "t": "Th-this is bad, isn't it? W-we have to get out fast or we're done for.",
+  "c": "Syrah"
+ },
+ "104": {
+  "t": "...Don't panic! Who the hell would send a messenger at a time like this?",
+  "c": "bosch"
+ },
+ "105": {
+  "t": "M-maybe it's 'the Boss'?",
+  "c": "Syrah"
+ },
+ "106": {
+  "t": "...No. In his position, he'd abandon us without hesitation.",
+  "c": "bosch"
+ },
+ "107": {
+  "t": "Hey, messenger! You forgot the password before the message!",
+  "c": "bosch"
+ },
+ "108": {
+  "t": "The 'Boss's' alias!",
+  "c": "bosch"
+ },
+ "109": {
+  "t": "A-an alias? Uh, what was it again...?",
+  "c": "Felt"
+ },
+ "110": {
+  "t": "Idiot! You took the bait! Like the Boss would have an alias!",
+  "c": "bosch"
+ },
+ "111": {
+  "t": "Tch, he's sharper than I thought...!",
+  "c": "Felt"
+ },
+ "112": {
+  "t": "W-we almost got fooled! I won't let that slide—I'm gonna crush 'em!",
+  "c": "Syrah"
+ },
+ "113": {
+  "t": "Wait, Syrah! Why would they pull such an obvious distraction...?",
+  "c": "bosch"
+ },
+ "114": {
+  "t": "—Don't tell me, the fire magic stones!?",
+  "c": "bosch"
+ },
+ "115": {
+  "t": "Gah! I totally underestimated him! He's not nearly as dumb as I thought!",
+  "c": "Felt"
+ },
+ "116": {
+  "t": "Shut up! Who're you calling dumb! I'll knock you into next week, you little brat!",
+  "c": "bosch"
+ },
+ "117": {
+  "t": "...S-something's weird!",
+  "c": "Syrah"
+ },
+ "118": {
+  "t": "S-someone's sneaking in from the ceiling... and it looks like they're carrying off the fire magic stones?",
+  "c": "Syrah"
+ },
+ "119": {
+  "t": "Those guys are thieves! Catch them before they steal it!",
+  "c": "bosch"
+ },
+ "120": {
+  "t": "Skimming off a revolutionary's take—what a bunch of thieves!",
+  "c": "bosch"
+ },
+ "121": {
+  "t": "Tch, they noticed!",
+  "c": "Old Man Rom"
+ },
+ "122": {
+  "t": "Guess it wouldn't go that smoothly after all.",
+  "c": "Subaru"
+ },
+ "123": {
+  "t": "Old Man Rom! ...Guess there's no help for it now—I'll make quick work of 'em!",
+  "c": "Felt"
+ },
+ "124": {
+  "t": "—You lot, don't you dare move!",
+  "c": "Felt"
+ },
+ "125": {
+  "t": "—!? Who the hell are you!?",
+  "c": "bosch"
+ },
+ "128": {
+  "t": "Damn you... gettin' in my way.",
+  "c": "bosch"
+ },
+ "129": {
+  "t": "Hah! That was nothin'.",
+  "c": "Felt"
+ },
+ "130": {
+  "t": "It was just a surprise attack that happened to work. Don't get cocky...",
+  "c": "Subaru"
+ },
+ "131": {
+  "t": "Let's tie 'em up quick. Dump 'em on the main street and the guards'll handle the rest.",
+  "c": "Old Man Rom"
+ },
+ "132": {
+  "t": "—But just then..."
+ },
+ "133": {
+  "t": "Big Bro Bosch, we're all set...",
+  "c": "The henchmen returned"
+ },
+ "134": {
+  "t": "—Hey, wait! What the hell's this!?",
+  "c": "The henchmen returned"
+ },
+ "135": {
+  "t": "What the hell!? It's a raid! Everyone, get over here!",
+  "c": "that friend"
+ },
+ "136": {
+  "t": "More of 'em!?",
+  "c": "Felt"
+ },
+ "137": {
+  "t": "Ngh, there were more of 'em!?",
+  "c": "Old Man Rom"
+ },
+ "138": {
+  "t": "—Actually, the ones in the warehouse were only a small part. As a whole crowd of men came swarming in—"
+ },
+ "139": {
+  "t": "Just how many of these guys are there!?",
+  "c": "Subaru"
+ },
+ "140": {
+  "t": "Subaru couldn't help but scream. Overwhelmed by their numbers, the three were completely surrounded..."
+ },
+ "141": {
+  "t": "I forgot there might be another squad... A complete blunder on my part.",
+  "c": "Old Man Rom"
+ },
+ "142": {
+  "t": "Yeah... this many's a real problem.",
+  "c": "Felt"
+ },
+ "143": {
+  "t": "...Hey, don't kill 'em! Capture 'em and make 'em spill who put 'em up to it!",
+  "c": "bosch"
+ },
+ "144": {
+  "t": "Nah, I think we can still manage?",
+  "c": "Felt"
+ },
+ "145": {
+  "t": "Aye. Long as we're not killed, we'll find some way out.",
+  "c": "Old Man Rom"
+ },
+ "146": {
+  "t": "You guys really got some nerve!?",
+  "c": "Subaru"
+ },
+ "147": {
+  "t": "The three raised both hands in surrender—"
+ },
+ "148": {
+  "t": "Emilia's in the capital right now, and there are other people who've looked after us. If they get caught up in this—",
+  "c": "Subaru"
+ },
+ "149": {
+  "t": "Heh, I was thinkin' the same thing.",
+  "c": "Felt"
+ },
+ "150": {
+  "t": "I don't give a damn about the capital or Reinhard... but the old lady who's the caretaker at that house looked after me.",
+  "c": "Felt"
+ },
+ "151": {
+  "t": "I'll repay the favor of that good food right here.",
+  "c": "Felt"
+ },
+ "152": {
+  "t": "H-hey, you lot, don't do anything dangerous—",
+  "c": "Old Man Rom"
+ },
+ "153": {
+  "t": "Don't worry. We're just gonna take a quick look.",
+  "c": "Felt"
+ },
+ "154": {
+  "t": "No, I'm worried.",
+  "c": "Old Man Rom"
+ },
+ "155": {
+  "t": "I've got a real bad feeling about this too.",
+  "c": "Subaru"
+ },
+ "156": {
+  "t": "Guess fine clothes don't make the man, huh, Old Man Rom.",
+  "c": "Subaru"
+ },
+ "157": {
+  "t": "You've got some strange turns of phrase, lad.",
+  "c": "Old Man Rom"
+ },
+ "158": {
+  "t": "Anyway, you're sayin' it doesn't suit him, right? I wouldn't wanna wear it either, but havin' someone else point it out really pisses me off.",
+  "c": "Felt"
+ }
+}

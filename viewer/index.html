@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Re:ゼロ Lost in Memories</title>
+  <link rel="stylesheet" href="/src/style.css">
+</head>
+<body class="play">
+  <script>
+    {
+      const params = new URLSearchParams(location.search);
+      if (['dev', 'compare', 'detect', 'framing'].some(key => params.has(key))) document.body.className = 'dev';
+      globalThis.__L2D_LINEAR = params.get('l2dlinear') === '1';
+      let saved;
+      try { saved = JSON.parse(localStorage.getItem('rezelos.settings') || '{}')?.lang; } catch {}
+      const valid = lang => ['ja', 'en', 'ru'].includes(lang);
+      const requested = params.get('lang')?.toLowerCase();
+      document.documentElement.lang = valid(requested) ? requested : valid(saved) ? saved : 'en';
+    }
+  </script>
+  <section id="startup" aria-labelledby="startup-title">
+    <h1 id="startup-title"><span>Re:</span>Zero <small>Lost in Memories</small></h1>
+    <button id="startup-skip" type="button" autofocus>
+      <span class="startup-prompt" lang="en">Click to skip</span>
+      <span class="startup-prompt" lang="ru">Нажмите, чтобы пропустить</span>
+      <span class="startup-prompt" lang="ja">タップでスキップ</span>
+      <span class="startup-loading" lang="en">Loading…</span>
+      <span class="startup-loading" lang="ru">Загрузка…</span>
+      <span class="startup-loading" lang="ja">読み込み中…</span>
+    </button>
+  </section>
+  <script>
+    {
+      const startup = document.getElementById('startup');
+      if (document.body.classList.contains('dev')) startup.remove();
+      else {
+        startup.dataset.started = performance.now();
+        document.getElementById('startup-skip').addEventListener('click', () => {
+          startup.dataset.skipped = '';
+          startup.dispatchEvent(new Event('startupskip'));
+        }, { once: true });
+      }
+    }
+  </script>
+  <aside id="browser">
+    <header>
+      <h1>Re:ゼロ Lost in Memories <span class="sub">story</span></h1>
+      <div class="modes dev-only">
+        <button data-mode="manual" class="active">Manual</button>
+        <button data-mode="compare">Auto + compare</button>
+      </div>
+    </header>
+    <input id="filter" type="search" placeholder="Filter (episode, title, route, scene)">
+    <div id="chapters"></div>
+  </aside>
+
+  <main id="stage-wrap" inert>
+    <div id="ambient-bg"><div class="ab-layer a"></div><div class="ab-layer b"></div></div>
+    <div id="stage"><div id="overlay" hidden></div></div>
+    <div id="toolbar" class="play-only">
+      <button id="tb-menu" title="Show / hide the menu (Esc)">☰ Menu</button>
+      <button id="tb-auto" title="Auto mode (A)">Auto</button>
+      <button id="tb-speed" title="×5 speed mode (S)">×5</button>
+      <button id="tb-text" title="Text speed (T)">Text: normal</button>
+      <button id="tb-back" title="Back a line (Backspace)">↶ Back</button>
+      <button id="tb-log" title="Backlog (L, or scroll up)">Log</button>
+      <button id="tb-full" title="Full screen (F)">⛶</button>
+      <button id="tb-lang" title="Language (JP / EN / RU)">EN</button>
+      <span class="hint">Click / Space: next · Backspace: back · scroll up: log · ← → or 1 2: choose</span>
+    </div>
+    <div id="status"></div>
+  </main>
+
+  <aside id="compare" hidden>
+    <header>
+      <h2>Reference recording</h2>
+      <div id="compare-controls">
+        <button id="run-compare">Run section</button>
+        <button id="export-report" disabled>Export report</button>
+      </div>
+    </header>
+    <div id="ref-frame"><video id="ref-video" muted preload="auto"></video></div>
+    <div id="summary"></div>
+    <table id="diffs"><thead><tr><th>#</th><th>Line</th><th>Checks</th></tr></thead><tbody></tbody></table>
+  </aside>
+
+  <script>if (document.body.classList.contains('dev')) document.getElementById('stage-wrap').inert = false;</script>
+  <script src="/lib/live2dcubismcore.min.js"></script>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

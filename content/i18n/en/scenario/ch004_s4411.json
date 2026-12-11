@@ -1,0 +1,341 @@
+{
+ "35316": {
+  "t": "――――",
+  "c": "Rem"
+ },
+ "1": {
+  "t": "Subaru thinks of how to save Emilia and the others. What comes to mind is the 'Sword Saint,' Reinhard. The two visit his mansion, but..."
+ },
+ "2": {
+  "t": "—Outside Reinhard's mansion, at night."
+ },
+ "3": {
+  "t": "Rem asks the servant at the gate to pass a message to Reinhard. However—"
+ },
+ "4": {
+  "t": "I'm very sorry, but the master is currently...",
+  "c": "servant"
+ },
+ "5": {
+  "t": "I see...",
+  "c": "Rem"
+ },
+ "6": {
+  "t": "Rem, how did it go?",
+  "c": "Subaru"
+ },
+ "7": {
+  "t": "Well... it seems Lord Reinhard returned to his own domain several days ago together with Lady Felt...",
+  "c": "Rem"
+ },
+ "8": {
+  "t": "Of all times—!",
+  "c": "Subaru"
+ },
+ "9": {
+  "t": "What do we do? If we hurry, could we catch up to him?",
+  "c": "Subaru"
+ },
+ "10": {
+  "t": "I believe that would be difficult...",
+  "c": "Rem"
+ },
+ "11": {
+  "t": "Hmm... isn't there some way to get in touch...? Like a carrier pigeon—",
+  "c": "Subaru"
+ },
+ "12": {
+  "t": "Communication mirrors for reaching distant places are quite hard to come by, after all...",
+  "c": "Rem"
+ },
+ "13": {
+  "t": "Anyway, why did Reinhard go back to his domain?",
+  "c": "Subaru"
+ },
+ "14": {
+  "t": "It seems it was deemed undesirable for Lady Felt to remain in the royal capital, both for her safety and for her education...",
+  "c": "Rem"
+ },
+ "15": {
+  "t": "For the time being, it seems she has moved to his domain.",
+  "c": "Rem"
+ },
+ "16": {
+  "t": "True... if she stayed in the capital, she might be targeted more often.",
+  "c": "Subaru"
+ },
+ "17": {
+  "t": "Yes. It may be the same reason Lady Emilia returned to the mansion...",
+  "c": "Rem"
+ },
+ "18": {
+  "t": "Though Lord Reinhard himself seems to travel back and forth to his domain frequently...",
+  "c": "Rem"
+ },
+ "19": {
+  "t": "Ah. There's probably all sorts of official business tied to the Royal Selection. Having to worry about both the capital and his domain must be rough...",
+  "c": "Subaru"
+ },
+ "20": {
+  "t": "But it's hard to imagine he would escort Lady Felt to his domain and then come straight back to the capital...",
+  "c": "Rem"
+ },
+ "21": {
+  "t": "...Right. What should we do...",
+  "c": "Subaru",
+  "b": [
+   [
+    "Go together",
+    "I guess it really is just the two of us, huh—"
+   ],
+   [
+    "Wait a little longer",
+    "No, maybe we should wait a bit longer..."
+   ]
+  ]
+ },
+ "22": {
+  "t": "Subaru-kun, even alone, Rem will fight to protect you!",
+  "c": "Rem"
+ },
+ "23": {
+  "t": "No, I'm glad to hear that, but...",
+  "c": "Subaru"
+ },
+ "24": {
+  "t": "If the mansion and village are on high alert, there's a chance the enemy has a lot of people, right?",
+  "c": "Subaru"
+ },
+ "25": {
+  "t": "Fighting a large group would put way too much burden on you, Rem, and it's too dangerous.",
+  "c": "Subaru"
+ },
+ "26": {
+  "t": "Especially since we don't know who the enemy is.",
+  "c": "Subaru"
+ },
+ "27": {
+  "t": "Subaru-kun...",
+  "c": "Rem"
+ },
+ "28": {
+  "t": "If we had a reliable helper on the level of the 'Sword Saint,' I probably wouldn't be feeling this uneasy.",
+  "c": "Subaru"
+ },
+ "29": {
+  "t": "—The time of departure was drawing near, but no other plan came to mind..."
+ },
+ "30": {
+  "t": "Damn it! We need your strength, Reinhard...!",
+  "c": "Subaru"
+ },
+ "31": {
+  "t": "Furious at his own helplessness, Subaru kicked a pebble at his feet with all his might."
+ },
+ "32": {
+  "t": "—Did you call for me?",
+  "c": "Reinhard"
+ },
+ "33": {
+  "t": "Whoa! Why!?",
+  "c": "Subaru"
+ },
+ "34": {
+  "t": "The 'Sword Saint,' who shouldn't have come back—. Yet in the palm he held out was the pebble Subaru had kicked."
+ },
+ "35": {
+  "t": "I-I did call for you, but...! Even if you heard me just now, what kind of crazy hearing and speed is that!?",
+  "c": "Subaru"
+ },
+ "36": {
+  "t": "It was a coincidence. I came back because something was on my mind, and it just happened that you were here.",
+  "c": "Reinhard"
+ },
+ "37": {
+  "t": "I-I see... But this is a godsend! I had business with you!",
+  "c": "Subaru"
+ },
+ "38": {
+  "t": "—With me?",
+  "c": "Reinhard"
+ },
+ "39": {
+  "t": "Reinhard, I have a favor to ask. Come with us to Roswaal's mansion!",
+  "c": "Subaru"
+ },
+ "40": {
+  "t": "—It sounds like there's a reason for this.",
+  "c": "Reinhard"
+ },
+ "41": {
+  "t": "Subaru explained that the area around the margrave's mansion was on high alert, and that the enemy's identity was still unclear."
+ },
+ "42": {
+  "t": "...That's the situation, but...",
+  "c": "Subaru"
+ },
+ "43": {
+  "t": "—Understood. Let's go at once.",
+  "c": "Reinhard"
+ },
+ "44": {
+  "t": "...Y-you answered right away? We don't even know what kind of enemy it is—",
+  "c": "Subaru"
+ },
+ "45": {
+  "t": "You needed help to find out what's behind that troublesome movement, didn't you?",
+  "c": "Reinhard"
+ },
+ "46": {
+  "t": "Yeah, that's right. If the enemy comes in large numbers, honestly, just me and Rem won't be enough.",
+  "c": "Subaru"
+ },
+ "47": {
+  "t": "But you're Felt's knight...",
+  "c": "Subaru"
+ },
+ "48": {
+  "t": "I see. But this is my own personal decision.",
+  "c": "Reinhard"
+ },
+ "49": {
+  "t": "If you're in trouble, that's reason enough. —You're in a hurry, aren't you?",
+  "c": "Reinhard"
+ },
+ "50": {
+  "t": "O-oh, thanks...",
+  "c": "Subaru"
+ },
+ "51": {
+  "t": "Save your thanks until after the problem is solved. It's a friend's request. I'll do what little I can.",
+  "c": "Reinhard"
+ },
+ "52": {
+  "t": "'What little I can'...? Wait, no! If I start retorting to every little thing, dawn will break just from that!",
+  "c": "Subaru"
+ },
+ "53": {
+  "t": "The dragon carriage will be ready shortly, so we can discuss the details on the way—",
+  "c": "Rem"
+ },
+ "54": {
+  "t": "—No, if we're heading to Margrave Mathers's mansion, it'll take too long by dragon carriage.",
+  "c": "Reinhard"
+ },
+ "55": {
+  "t": "So, would you two hold on to me?",
+  "c": "Reinhard"
+ },
+ "56": {
+  "t": "Hold on to you? 'It'll take too long by dragon carriage'...?",
+  "c": "Rem"
+ },
+ "57": {
+  "t": "Huh? No, wait a second. Why are we being tucked under your arms?",
+  "c": "Subaru"
+ },
+ "58": {
+  "t": "This situation gives me a really bad feeling, you know?",
+  "c": "Subaru"
+ },
+ "59": {
+  "t": "Here we go. Try not to bite your tongue.",
+  "c": "Reinhard"
+ },
+ "60": {
+  "t": "G-go where—? Don't tell me—",
+  "c": "Subaru"
+ },
+ "61": {
+  "t": "U-um...",
+  "c": "Rem"
+ },
+ "62": {
+  "t": "Uwaaaaaaaah!!",
+  "c": "Subaru"
+ },
+ "63": {
+  "t": "—Reinhard, holding both of them, sprinted at incredible speed."
+ },
+ "64": {
+  "t": "At incredible speed. Along the highway. Across the wasteland. Through the mountain paths."
+ },
+ "65": {
+  "t": "Sorry, you two. It seems I've left you confused.",
+  "c": "Reinhard"
+ },
+ "66": {
+  "t": "Of course I'm confused! What is with this speed?! It's insane!",
+  "c": "Subaru"
+ },
+ "67": {
+  "t": "I knew you weren't a normal human, but... even a runaway dragon carriage couldn't go this fast!",
+  "c": "Subaru"
+ },
+ "68": {
+  "t": "You two, please tell me if the ride is uncomfortable. I'd like to improve it if I can.",
+  "c": "Reinhard"
+ },
+ "69": {
+  "t": "Ride comfort, or rather carrying comfort... No, it's fine...",
+  "c": "Rem"
+ },
+ "70": {
+  "t": "Actually, the fact that it really isn't uncomfortable is what's creepy!",
+  "c": "Subaru"
+ },
+ "71": {
+  "t": "Even on sharp mountain curves, there's no shaking at all! Is this some car manga?!",
+  "c": "Subaru"
+ },
+ "72": {
+  "t": "But right now, I'm grateful for that inhuman skill!",
+  "c": "Subaru"
+ },
+ "73": {
+  "t": "That actually hurts a little, Subaru.",
+  "c": "Reinhard"
+ },
+ "74": {
+  "t": "You're sensitive about that?! Well, anyway—",
+  "c": "Subaru"
+ },
+ "75": {
+  "t": "Gooo, Initial R! Blast through!",
+  "c": "Subaru"
+ },
+ "76": {
+  "t": "Yes, leave it to me. —From here on is a shortcut.",
+  "c": "Reinhard"
+ },
+ "77": {
+  "t": "At a friend's request, and for Lady Emilia's crisis—I'll cut straight through the mountains instead of the highway!",
+  "c": "Reinhard"
+ },
+ "78": {
+  "t": "Huh...? W-wait—",
+  "c": "Subaru"
+ },
+ "79": {
+  "t": "Reinhard sped up even more, cutting across the Lifaus Plains,"
+ },
+ "80": {
+  "t": "and arrived at the Mathers domain much earlier than planned..."
+ },
+ "81": {
+  "t": "Subaru-kun... the dragon carriage will be ready in a little while, and if we're any later, there's a chance we won't make it—",
+  "c": "Rem"
+ },
+ "82": {
+  "t": "Yeah, I know that wasting time means Emilia and the others are exposed to danger that much longer, but...",
+  "c": "Subaru"
+ },
+ "83": {
+  "t": "...Are you uneasy with just Rem?",
+  "c": "Rem"
+ },
+ "84": {
+  "t": "Uwaaaaaaaah!!",
+  "c": "Subaru"
+ }
+}

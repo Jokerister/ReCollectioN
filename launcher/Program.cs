@@ -1,0 +1,394 @@
+using System.Globalization;
+using System.Reflection;
+using System.Security.Cryptography;
+using System.Text;
+using System.Text.Json;
+using Microsoft.Web.WebView2.Core;
+using Microsoft.Web.WebView2.WinForms;
+
+namespace ReZeroSetup;
+
+static class Program
+{
+    internal const string Title = "Re:Zero Lost in Memories — ReCollectioN";
+
+    [STAThread]
+    static void Main()
+    {
+        ApplicationConfiguration.Initialize();
+        var root = AppContext.BaseDirectory;
+        var identity = Convert.ToHexString(SHA256.HashData(Encoding.UTF8.GetBytes(root.ToUpperInvariant())))[..16];
+        using var mutex = new Mutex(true, @"Local\ReZeroSetup-" + identity, out var firstInstance);
+        if (!firstInstance) return;
+
+        using var window = new SetupWindow(new Installer(root), root);
+        try { Application.Run(window); }
+        finally { window.StopGameAsync().GetAwaiter().GetResult(); }
+    }
+}
+
+sealed class SetupWindow : Form
+{
+    private static readonly JsonSerializerOptions PacketOptions = new(JsonSerializerDefaults.Web);
+    private static readonly string[] Languages = ["en", "ru", "ja"];
+    private const string SetupOrigin = "https://recollection.invalid/startup.html";
+    private readonly Installer installer;
+    private readonly string languagePath;
+    private readonly WebView2 web = new()
+    {
+        Dock = DockStyle.Fill,
+        DefaultBackgroundColor = Color.FromArgb(19, 14, 29),
+    };
+    private readonly CancellationTokenSource lifetime = new();
+    private CancellationTokenSource? activeInstall;
+    private AvailableFeed? feed;
+    private InstallState state = new();
+    private GameHost? game;
+    private string language;
+    private string status = "checking";
+    private string? error;
+    private Transfer? transfer;
+    private bool checking;
+    private bool opening;
+    private bool playing;
+    private bool fullscreen;
+    private bool closeAfterCancel;
+    private Rectangle windowedBounds;
+    private FormWindowState windowedState;
+
+    internal SetupWindow(Installer installer, string root)
+    {
+        this.installer = installer;
+        languagePath = Path.Combine(root, "Local", "language.txt");
+        language = LoadLanguage();
+        Text = Program.Title;
+        StartPosition = FormStartPosition.CenterScreen;
+        ClientSize = new Size(1000, 700);
+        MinimumSize = new Size(420, 440);
+        BackColor = web.DefaultBackgroundColor;
+        Controls.Add(web);
+        Shown += async (_, _) => await InitializeAsync();
+        FormClosing += (_, args) =>
+        {
+            if (activeInstall is not null)
+            {
+                closeAfterCancel = true;
+                activeInstall.Cancel();
+                args.Cancel = true;
+                return;
+            }
+            lifetime.Cancel();
+        };
+    }
+
+    private string LoadLanguage()
+    {
+        try
+        {
+            if (File.Exists(languagePath))
+            {
+                var saved = File.ReadAllText(languagePath).Trim();
+                if (Languages.Contains(saved)) return saved;
+            }
+        }
+        catch (IOException) { }
+        catch (UnauthorizedAccessException) { }
+        var system = CultureInfo.CurrentUICulture.TwoLetterISOLanguageName;
+        return Languages.Contains(system) ? system : "en";
+    }
+
+    private void SetLanguage(string value)
+    {
+        if (!Languages.Contains(value)) return;
+        language = value;
+        try
+        {
+            Directory.CreateDirectory(Path.GetDirectoryName(languagePath)!);
+            File.WriteAllText(languagePath, value);
+        }
+        catch (IOException) { }
+        catch (UnauthorizedAccessException) { }
+        Send();
+    }
+
+    private async Task InitializeAsync()
+    {
+        try
+        {
+            var options = new CoreWebView2EnvironmentOptions("--autoplay-policy=no-user-gesture-required")
+            {
+                Language = language,
+            };
+            var environment = await CoreWebView2Environment.CreateAsync(userDataFolder: installer.ProfilePath, options: options);
+            await web.EnsureCoreWebView2Async(environment);
+            if (IsDisposed) return;
+            var core = web.CoreWebView2;
+            core.Settings.AreBrowserAcceleratorKeysEnabled = false;
+            core.Settings.AreDefaultContextMenusEnabled = false;
+            core.Settings.AreDefaultScriptDialogsEnabled = false;
+            core.Settings.AreHostObjectsAllowed = false;
+            core.NavigationStarting += (_, args) =>
+                args.Cancel = playing ? !GameHost.IsGameUrl(args.Uri) : args.Uri != SetupOrigin;
+            core.FrameNavigationStarting += (_, args) => args.Cancel = true;
+            core.NewWindowRequested += (_, args) => args.Handled = true;
+            core.NavigationCompleted += (_, _) => { if (playing) PublishFullscreen(); };
+            core.WebMessageReceived += async (_, args) => await ReceiveAsync(args);
+
+            await core.AddScriptToExecuteOnDocumentCreatedAsync($$"""
+                if (window === window.top && location.origin === '{{GameHost.Home.GetLeftPart(UriPartial.Authority)}}') {
+                  const channel = window.chrome.webview;
+                  let fullscreen = true;
+                  channel.addEventListener('message', ({ data }) => {
+                    if (typeof data.fullscreen !== 'boolean') return;
+                    fullscreen = data.fullscreen;
+                    window.dispatchEvent(new Event('rezelos-display-change'));
+                  });
+                  window.rezelosDesktop = Object.freeze({
+                    get fullscreen() { return fullscreen; },
+                    toggleFullscreen() { channel.postMessage('toggle-fullscreen'); },
+                    close() { channel.postMessage('close-game'); }
+                  });
+                  window.addEventListener('DOMContentLoaded', () => {
+                    document.title = 'Re:Zero Lost in Memories — ReCollectioN';
+                    const title = document.querySelector('#startup-title');
+                    if (title) {
+                      const name = document.createElement('small');
+                      name.textContent = 'ReCollectioN';
+                      name.style.color = '#f3b9dd';
+                      title.append(name);
+                    }
+                  }, { once: true });
+                }
+                """);
+            using var resource = Assembly.GetExecutingAssembly().GetManifestResourceStream("ReCollectioN.Startup.html")
+                ?? throw new InvalidOperationException("Startup page not found.");
+            using var markup = new MemoryStream();
+            await resource.CopyToAsync(markup);
+            var page = markup.ToArray();
+            core.AddWebResourceRequestedFilter(
+                SetupOrigin, CoreWebView2WebResourceContext.Document, CoreWebView2WebResourceRequestSourceKinds.Document);
+            core.WebResourceRequested += (_, args) =>
+            {
+                if (args.Request.Uri == SetupOrigin && args.Request.Method == "GET")
+                    args.Response = environment.CreateWebResourceResponse(
+                        new MemoryStream(page, writable: false), 200, "OK", "Content-Type: text/html; charset=utf-8");
+            };
+            core.Navigate(SetupOrigin);
+        }
+        catch (Exception cause)
+        {
+            if (IsDisposed) return;
+            var message = language switch
+            {
+                "ru" => "Не удалось открыть экран запуска. Проверьте, установлен ли Microsoft Edge WebView2 Runtime.",
+                "ja" => "起動画面を開けません。Microsoft Edge WebView2 Runtime を確認してください。",
+                _ => "The launch screen could not open. Check that Microsoft Edge WebView2 Runtime is installed.",
+            };
+            MessageBox.Show(this, message + "\n\n" + cause.Message, Program.Title, MessageBoxButtons.OK, MessageBoxIcon.Error);
+            Close();
+        }
+    }
+
+    private async Task ReceiveAsync(CoreWebView2WebMessageReceivedEventArgs args)
+    {
+        if (IsDisposed) return;
+        string action;
+        try { action = args.TryGetWebMessageAsString(); }
+        catch (ArgumentException) { return; }
+        if (playing)
+        {
+            if (!GameHost.IsGameUrl(args.Source)) return;
+            if (action == "toggle-fullscreen") SetFullscreen(!fullscreen);
+            if (action == "close-game") Close();
+            return;
+        }
+
+        if (args.Source != SetupOrigin || web.CoreWebView2.Source != SetupOrigin) return;
+        switch (action)
+        {
+            case "ready":
+            case "check": await CheckAsync(); break;
+            case "choose" when activeInstall is null && !opening: SelectBase(); break;
+            case "install": await InstallAsync(); break;
+            case "cancel": activeInstall?.Cancel(); break;
+            case "play": await PlayAsync(); break;
+            case "lang:en":
+            case "lang:ru":
+            case "lang:ja": SetLanguage(action[5..]); break;
+        }
+    }
+
+    private async Task CheckAsync()
+    {
+        if (checking || activeInstall is not null || opening) return;
+        checking = true;
+        SetStatus("checking");
+        try
+        {
+            state = installer.ReadState();
+            Send();
+            feed = await installer.CheckAsync(lifetime.Token);
+            status = "idle";
+        }
+        catch (OperationCanceledException) when (lifetime.IsCancellationRequested) { }
+        catch (Exception cause) { SetStatus("checkError", cause.Message); }
+        finally
+        {
+            checking = false;
+            Send();
+        }
+    }
+
+    private void SelectBase()
+    {
+        using var dialog = new FolderBrowserDialog
+        {
+            Description = language switch
+            {
+                "ru" => "Выберите папку распакованной игры",
+                "ja" => "展開済みのゲームフォルダーを選択",
+                _ => "Select the extracted game folder",
+            },
+            UseDescriptionForTitle = true, ShowNewFolderButton = false,
+        };
+        if (dialog.ShowDialog(this) != DialogResult.OK) return;
+        try
+        {
+            state = installer.SelectBase(dialog.SelectedPath);
+            SetStatus("idle");
+        }
+        catch (Exception cause) { SetStatus("folderError", cause.Message); }
+    }
+
+    private async Task InstallAsync()
+    {
+        if (feed is not { } available || checking || activeInstall is not null || opening) return;
+        using var operation = CancellationTokenSource.CreateLinkedTokenSource(lifetime.Token);
+        activeInstall = operation;
+        SetStatus("preparing");
+        try
+        {
+            var progress = new Progress<Transfer>(item =>
+            {
+                if (activeInstall != operation) return;
+                transfer = item;
+                Send();
+            });
+            state = await installer.InstallAsync(available, progress, operation.Token);
+            SetStatus("idle");
+        }
+        catch (OperationCanceledException) { SetStatus("cancelled"); }
+        catch (Exception cause) { SetStatus("installError", cause.Message); }
+        finally
+        {
+            activeInstall = null;
+            transfer = null;
+            if (closeAfterCancel) Close();
+            else Send();
+        }
+    }
+
+    private async Task PlayAsync()
+    {
+        if (opening || activeInstall is not null || !installer.CanPlay(state)) return;
+        opening = true;
+        SetStatus("opening");
+        try
+        {
+            var paths = installer.GetGamePaths(state);
+            game = await GameHost.StartAsync(paths.AddOn, paths.BaseAssets, lifetime.Token);
+            lifetime.Token.ThrowIfCancellationRequested();
+
+            // The document-start game bridge uses the last selected locale, while existing game settings retain priority.
+            var preferred = JsonSerializer.Serialize(language);
+            await web.CoreWebView2.AddScriptToExecuteOnDocumentCreatedAsync($$"""
+                if (window === window.top && location.origin === '{{GameHost.Home.GetLeftPart(UriPartial.Authority)}}') {
+                  try {
+                    const key = 'rezelos.settings';
+                    const settings = JSON.parse(localStorage.getItem(key) || '{}') || {};
+                    if (!['en', 'ru', 'ja'].includes(settings.lang))
+                      localStorage.setItem(key, JSON.stringify({ ...settings, lang: {{preferred}} }));
+                  } catch {}
+                }
+                """);
+            playing = true;
+            SetFullscreen(true);
+            web.CoreWebView2.Navigate(GameHost.Home.AbsoluteUri);
+            web.Focus();
+        }
+        catch (OperationCanceledException) when (lifetime.IsCancellationRequested) { }
+        catch (Exception cause)
+        {
+            if (game is not null) await StopGameAsync();
+            SetStatus("playError", cause.Message);
+        }
+        finally
+        {
+            opening = false;
+            Send();
+        }
+    }
+
+    private void SetStatus(string value, string? detail = null)
+    {
+        status = value;
+        error = detail;
+        transfer = null;
+        Send();
+    }
+
+    private void Send()
+    {
+        if (IsDisposed || playing || web.CoreWebView2 is not { Source: SetupOrigin } core) return;
+        var plan = feed is null ? null : installer.Plan(state, feed.Data);
+        var canPlay = installer.CanPlay(state);
+        core.PostWebMessageAsJson(JsonSerializer.Serialize(new
+        {
+            language, status, error, transfer, checking, opening, busy = activeInstall is not null,
+            offline = feed?.Notice is not null,
+            baseVersion = state.BaseVersion,
+            hasLocalBase = state.BaseAssets is not null && state.BaseVersion is null,
+            addOnVersion = state.AddOnVersion,
+            baseAvailable = feed?.Data.Base.Version,
+            addOnAvailable = feed?.Data.AddOn.Version,
+            canPlay = canPlay && activeInstall is null && !opening,
+            canInstall = (plan is { Base: true } or { AddOn: true }) && !checking && activeInstall is null && !opening,
+            packageBytes = plan?.Bytes ?? 0L,
+        }, PacketOptions));
+    }
+
+    private void SetFullscreen(bool enabled)
+    {
+        if (fullscreen == enabled) return;
+        if (enabled)
+        {
+            var display = Screen.FromControl(this).Bounds;
+            windowedState = WindowState;
+            windowedBounds = WindowState == FormWindowState.Normal ? Bounds : RestoreBounds;
+            WindowState = FormWindowState.Normal;
+            FormBorderStyle = FormBorderStyle.None;
+            Bounds = display;
+        }
+        else
+        {
+            FormBorderStyle = FormBorderStyle.Sizable;
+            Bounds = windowedBounds;
+            WindowState = windowedState;
+        }
+        fullscreen = enabled;
+        PublishFullscreen();
+    }
+
+    private void PublishFullscreen()
+    {
+        if (web.CoreWebView2 is { } core && GameHost.IsGameUrl(core.Source))
+            core.PostWebMessageAsJson(fullscreen ? "{\"fullscreen\":true}" : "{\"fullscreen\":false}");
+    }
+
+    internal async Task StopGameAsync()
+    {
+        var host = game;
+        game = null;
+        if (host is not null) await host.DisposeAsync();
+    }
+}

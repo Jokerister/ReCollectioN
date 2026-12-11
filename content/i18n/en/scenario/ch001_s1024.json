@@ -1,0 +1,676 @@
+{
+ "7": {
+  "t": "――――",
+  "c": "Elsa"
+ },
+ "146": {
+  "t": "――――",
+  "c": "Subaru"
+ },
+ "151": {
+  "t": "――――。",
+  "c": "Subaru"
+ },
+ "157": {
+  "t": "――――。",
+  "c": "Silver-haired Girl"
+ },
+ "1": {
+  "t": "Having outbid Elsa with twenty holy gold coins and secured the right to buy the insignia, Subaru finds himself facing Elsa..."
+ },
+ "2": {
+  "t": "— Loot House, Evening"
+ },
+ "3": {
+  "t": "Come to think of it, the client... does that mean you were just hired to do this, Elsa?",
+  "c": "Subaru"
+ },
+ "4": {
+  "t": "That's about the size of it. The one who wants it is the client. ...Are you perhaps in the same line of work?",
+  "c": "Elsa",
+  "b": [
+   [
+    "Playful",
+    "If I'm in the same line of work as you, that means I'm unemployed!"
+   ],
+   [
+    "Warn",
+    "Not exactly, but take my advice. You should cut ties with a client who makes you steal other people's things."
+   ]
+  ]
+ },
+ "5": {
+  "t": "Hmm, unemployed... And yet, why is it that you're carrying something so expensive?",
+  "c": "Elsa"
+ },
+ "6": {
+  "t": "M-my business doesn't matter, does it...",
+  "c": "Subaru"
+ },
+ "8": {
+  "t": "Anyway, the negotiation is over. I'm closing up shop for the day.",
+  "c": "Old Man Rom",
+  "b": [
+   [
+    "Agree",
+    "Yeah! Thanks for mediating, Old Man Rom!"
+   ],
+   [
+    "Retort",
+    "Huh? Didn't you just open the shop?"
+   ]
+  ]
+ },
+ "9": {
+  "t": "I don't need your thanks. Now, get going, get out of here.",
+  "c": "Old Man Rom"
+ },
+ "10": {
+  "t": "Since the old man says so, I'll take my leave as well. Good work today.",
+  "c": "Elsa"
+ },
+ "11": {
+  "t": "Sorry about that, sister, but I guess my luck was just too good today! Is my era finally starting?",
+  "c": "Felt"
+ },
+ "12": {
+  "t": "...Come to think of it, what are you going to do now that you've got that insignia?",
+  "c": "Elsa",
+  "b": [
+   [
+    "Repay",
+    "If I had to say... it's like repaying a favor, I guess?"
+   ],
+   [
+    "Not mine",
+    "Actually, it's not like I'm the one who wants it, either."
+   ]
+  ]
+ },
+ "13": {
+  "t": "...Repaying a favor? I'd like to hear a bit more about that.",
+  "c": "Elsa"
+ },
+ "14": {
+  "t": "It's nothing that grand.",
+  "c": "Subaru"
+ },
+ "15": {
+  "t": "I just want to find the original owner and return it. That's all.",
+  "c": "Subaru"
+ },
+ "16": {
+  "t": "...I see. Is that so?",
+  "c": "Elsa"
+ },
+ "17": {
+  "t": "— The moment Subaru mentioned wanting to return the insignia to its original owner, the atmosphere around Elsa changed completely..."
+ },
+ "18": {
+  "t": "— Loot House, Evening"
+ },
+ "19": {
+  "t": "...You're involved in this, aren't you?",
+  "c": "Elsa"
+ },
+ "20": {
+  "t": "CHOWAAAAAA!!",
+  "c": "???"
+ },
+ "21": {
+  "t": "Guh!",
+  "c": "Subaru"
+ },
+ "22": {
+  "t": "W-what? What just happened? It felt like I was shoved by something...",
+  "c": "Subaru"
+ },
+ "23": {
+  "t": "Mister, that was super dangerous! A hair's breadth! Ten breadths!",
+  "c": "Mimi"
+ },
+ "24": {
+  "t": "Mimi? Why are you here? I thought you went home...",
+  "c": "Subaru"
+ },
+ "25": {
+  "t": "Oh my, it seems we've had an interruption.",
+  "c": "Elsa"
+ },
+ "26": {
+  "t": "Huh? A kni...fe? A hair's breadth, what? Huh?",
+  "c": "Subaru"
+ },
+ "27": {
+  "t": "That's why I told you not to space out, kid! You wanna die, you moron?",
+  "c": "Ricardo"
+ },
+ "28": {
+  "t": "Ricardo too? W-what is going on!",
+  "c": "Subaru"
+ },
+ "29": {
+  "t": "Mister, if Mimi hadn't come, you'd be in two pieces! Cut right in half!",
+  "c": "Mimi"
+ },
+ "30": {
+  "t": "I wouldn't do anything so crude. I'd just open up your stomach a little...",
+  "c": "Elsa"
+ },
+ "31": {
+  "t": "—!?",
+  "c": "Subaru"
+ },
+ "32": {
+  "t": "—Hey! What do you think you're doing all of a sudden!!",
+  "c": "Felt"
+ },
+ "33": {
+  "t": "What do you think? It's exactly as it looks.",
+  "c": "Elsa"
+ },
+ "34": {
+  "t": "Stop it, Felt! That woman is no ordinary person!",
+  "c": "Old Man Rom"
+ },
+ "35": {
+  "t": "The old man's right! Lass, don't do anything reckless, leave it to us!",
+  "c": "Ricardo"
+ },
+ "36": {
+  "t": "Though, as always, Mimi's intuition is spot on!",
+  "c": "Ricardo"
+ },
+ "37": {
+  "t": "If it were just me, I wouldn't have come back. You're lucky Mimi was here, sister!",
+  "c": "Ricardo"
+ },
+ "38": {
+  "t": "Hmph!",
+  "c": "Mimi"
+ },
+ "39": {
+  "t": "That's how it is! I don't know what's going on, but you guys look like you're in trouble, so we'll lend a hand!!",
+  "c": "Ricardo"
+ },
+ "40": {
+  "t": "Mimi will help! As thanks for the appa!!",
+  "c": "Mimi"
+ },
+ "41": {
+  "t": "W-wait! I'm glad you saved me, but! That woman is—",
+  "c": "Subaru"
+ },
+ "42": {
+  "t": "Don't worry about it. Mimi and I have been through plenty of scrapes!",
+  "c": "Ricardo"
+ },
+ "43": {
+  "t": "...Hehehe, an unexpected harvest.",
+  "c": "Elsa"
+ },
+ "44": {
+  "t": "A big dog-man and a small cat-man. Both of your insides look very interesting.",
+  "c": "Elsa"
+ },
+ "45": {
+  "t": "That's good to hear! Let's do this, Mimi!!",
+  "c": "Ricardo"
+ },
+ "46": {
+  "t": "Yeah!",
+  "c": "Mimi"
+ },
+ "48": {
+  "t": "!!",
+  "c": "Elsa"
+ },
+ "49": {
+  "t": "!!",
+  "c": "Ricardo"
+ },
+ "50": {
+  "t": "We'll take it from here! You guys get out of here, quick!!",
+  "c": "Ricardo"
+ },
+ "51": {
+  "t": "—Subaru is attacked by Elsa. Sensing the situation, Mimi and Ricardo rush in, and the two confront Elsa head-on."
+ },
+ "52": {
+  "t": "— Loot House, Evening"
+ },
+ "53": {
+  "t": "Felt! What are you doing! Hurry up and run!",
+  "c": "Old Man Rom"
+ },
+ "54": {
+  "t": "But, Old Man Rom! I can't just leave it to them and run away...",
+  "c": "Felt"
+ },
+ "55": {
+  "t": "What can we even do! If we stay here, we'll just be a burden!",
+  "c": "Old Man Rom"
+ },
+ "56": {
+  "t": "They can't fight at full strength while protecting us! Leaving this place is the best move!",
+  "c": "Old Man Rom"
+ },
+ "57": {
+  "t": "Guh...! Damn it! You, black-clad woman! I'll never forgive you!",
+  "c": "Felt"
+ },
+ "58": {
+  "t": "You guys too, don't you dare die!",
+  "c": "Felt"
+ },
+ "59": {
+  "t": "Yeah! Don't hold back, just get out of here!",
+  "c": "Ricardo"
+ },
+ "60": {
+  "t": "Do you think I'll let you?",
+  "c": "Elsa"
+ },
+ "61": {
+  "t": "That's my line!",
+  "c": "Ricardo"
+ },
+ "62": {
+  "t": "Oh my, you're quite energetic.",
+  "c": "Elsa"
+ },
+ "63": {
+  "t": "Kid! Don't just stand there, get moving!!",
+  "c": "Ricardo"
+ },
+ "64": {
+  "t": "A-ah! Of course—wait, what?",
+  "c": "Subaru"
+ },
+ "65": {
+  "t": "My legs... my knees are shaking...",
+  "c": "Subaru"
+ },
+ "66": {
+  "t": "Hmph—!",
+  "c": "Elsa"
+ },
+ "67": {
+  "t": "Whoa!!",
+  "c": "Subaru"
+ },
+ "68": {
+  "t": "Mister, that was super dangerous!!",
+  "c": "Mimi"
+ },
+ "69": {
+  "t": "T-that was close...! If I hadn't tripped just now...!",
+  "c": "Subaru"
+ },
+ "70": {
+  "t": "Your dumb luck saved you. But still—",
+  "c": "Ricardo"
+ },
+ "71": {
+  "t": "Yes. I won't miss next time.",
+  "c": "Elsa"
+ },
+ "72": {
+  "t": "I bet... In that case, I can't let you do that again.",
+  "c": "Ricardo"
+ },
+ "73": {
+  "t": "Captain! Should we team up and go boom?",
+  "c": "Mimi"
+ },
+ "74": {
+  "t": "I know that! If we mess around here, I don't even want to know what the young lady will say!",
+  "c": "Ricardo"
+ },
+ "75": {
+  "t": "Kid, don't do anything reckless, just stay there and watch!",
+  "c": "Ricardo"
+ },
+ "76": {
+  "t": "A-ah, okay...",
+  "c": "Subaru"
+ },
+ "77": {
+  "t": "Alright then, Mimi!",
+  "c": "Ricardo"
+ },
+ "78": {
+  "t": "Roger!",
+  "c": "Mimi"
+ },
+ "79": {
+  "t": "Uwooooooh—!!",
+  "c": "Ricardo"
+ },
+ "80": {
+  "t": "Ricardo's roaring strike howls, cornering Elsa as she dances through the air. However, Elsa just smiled."
+ },
+ "81": {
+  "t": "Rough, but fast and flawless—. You're truly wonderful.",
+  "c": "Elsa"
+ },
+ "82": {
+  "t": "Even if you praise me like that, all I've got for you is a mouthful of blood!",
+  "c": "Ricardo"
+ },
+ "83": {
+  "t": "Oh? And whose blood would that be?",
+  "c": "Elsa"
+ },
+ "84": {
+  "t": "It goes without saying!!",
+  "c": "Ricardo"
+ },
+ "85": {
+  "t": "The wind of their blades rages, shattering the goods and stolen items stored in the loot house with every clash. The battle intensifies—!"
+ },
+ "86": {
+  "t": "—!? W-what is this fight...! It's like a storm...!",
+  "c": "Subaru"
+ },
+ "87": {
+  "t": "Mister, don't stick your face out too much. If you get caught in this, you'll be turned into mincemeat!",
+  "c": "Mimi"
+ },
+ "88": {
+  "t": "S-sorry...! But are you sure you should be here?",
+  "c": "Subaru"
+ },
+ "89": {
+  "t": "Best not to get in the way right now. Captain is super busy!",
+  "c": "Mimi"
+ },
+ "90": {
+  "t": "But, it's about time...! Mmm...",
+  "c": "Mimi"
+ },
+ "91": {
+  "t": "Mimi narrows her eyes, focusing on the battle between Ricardo and Elsa."
+ },
+ "92": {
+  "t": "Then, the moment Ricardo's strike shattered the floor and Elsa leaped back."
+ },
+ "93": {
+  "t": "Now, Mimi! Let her have it!!",
+  "c": "Ricardo"
+ },
+ "94": {
+  "t": "Gotcha!",
+  "c": "Mimi"
+ },
+ "95": {
+  "t": "Immediately after Ricardo roared, a white flash was released from Mimi's staff."
+ },
+ "96": {
+  "t": "—!?",
+  "c": "Elsa"
+ },
+ "97": {
+  "t": "Enveloped in white light, Elsa's figure disappears. Then, an explosion follows—."
+ },
+ "98": {
+  "t": "—Ricardo continues his fierce battle with Elsa. Before Subaru's eyes, Mimi's magic explodes against Elsa."
+ },
+ "99": {
+  "t": "—Loot House, Night"
+ },
+ "100": {
+  "t": "When the light cleared, there was no sign or trace of Elsa."
+ },
+ "101": {
+  "t": "A-amazing...!",
+  "c": "Subaru"
+ },
+ "102": {
+  "t": "Seriously amazing! You guys are incredible! You're so amazing I'm running out of words!",
+  "c": "Subaru"
+ },
+ "156": {
+  "t": "Wait, Satella!",
+  "c": "Subaru"
+ },
+ "158": {
+  "t": "Don't ignore me. It was my fault for disappearing and not listening to you.",
+  "c": "Subaru"
+ },
+ "159": {
+  "t": "But I was desperate too. I even went to the loot house after that. But I couldn't find you...",
+  "c": "Subaru"
+ },
+ "160": {
+  "t": "I'm sorry for only thinking about myself. ...But I'm glad you're safe, Satella.",
+  "c": "Subaru"
+ },
+ "161": {
+  "t": "You... what is the meaning of this?",
+  "c": "Silver-haired Girl"
+ },
+ "162": {
+  "t": "...Huh?",
+  "c": "Subaru"
+ },
+ "163": {
+  "t": "I don't know who you are, but calling someone by the name of the 'Witch of Envy'—what do you think you're doing!?",
+  "c": "Silver-haired Girl"
+ },
+ "164": {
+  "t": "—. —. —What on earth is happening?",
+  "c": "Subaru"
+ },
+ "165": {
+  "t": "So you intend to hand over the insignia you obtained to someone else, is that it?",
+  "c": "Elsa"
+ },
+ "166": {
+  "t": "You're a stubborn one... I've already told you I'm tired.",
+  "c": "Old Man Rom"
+ },
+ "167": {
+  "t": "You're a good child, aren't you? You've never known any real hardship. That's the look on your face.",
+  "c": "Elsa"
+ },
+ "13940": {
+  "t": "...Huh?",
+  "c": "Subaru"
+ },
+ "103": {
+  "t": "Well, that was pretty close, wasn't it!",
+  "c": "Ricardo"
+ },
+ "104": {
+  "t": "But what an opponent. I was trying to protect you, kid, but that was seriously dangerous!",
+  "c": "Ricardo"
+ },
+ "105": {
+  "t": "I meant to return the favor for taking care of Mimi, but that was quite the generous display! Hahahaha!!",
+  "c": "Ricardo"
+ },
+ "106": {
+  "t": "Hahahaha! Mimi tried super hard! So proud!",
+  "c": "Mimi"
+ },
+ "107": {
+  "t": "Yeah, thanks to you, my life was saved. I don't know what would've happened if you two weren't here.",
+  "c": "Subaru"
+ },
+ "108": {
+  "t": "Whoa! Mimi is amazing!",
+  "c": "Mimi"
+ },
+ "109": {
+  "t": "Still, we might have gone a bit too wild. I feel bad for the old man and the others.",
+  "c": "Ricardo"
+ },
+ "110": {
+  "t": "Well, I guess we have to tell them that life is the most important thing of all...",
+  "c": "Subaru"
+ },
+ "111": {
+  "t": "But with this mess, I feel like finding the insignia I was looking for is going to be a real pain.",
+  "c": "Subaru"
+ },
+ "112": {
+  "t": "Yes, it was the moment he looked around."
+ },
+ "113": {
+  "t": "—Huh?",
+  "c": "Subaru"
+ },
+ "114": {
+  "t": "Hey, mister!!"
+ },
+ "115": {
+  "t": "For a second, he didn't understand what happened. He felt a hot sensation graze his stomach, and then his legs gave out."
+ },
+ "116": {
+  "t": "Fufu, too bad. It was still too early to relax, wasn't it?",
+  "c": "Elsa"
+ },
+ "117": {
+  "t": "Ah... E-Elsa...?",
+  "c": "Subaru"
+ },
+ "118": {
+  "t": "Yes, that's right. I just gently sliced your stomach open.",
+  "c": "Elsa"
+ },
+ "119": {
+  "t": "The moment he heard those words, pain came rushing in, desperate and overwhelming."
+ },
+ "120": {
+  "t": "A-g-gahhhhhhh—!!",
+  "c": "Subaru"
+ },
+ "121": {
+  "t": "Kid! Damn it, who are you! You took one of Mimi's hits head-on, didn't you!",
+  "c": "Ricardo"
+ },
+ "122": {
+  "t": "Ah... ah, ah... g-gah!",
+  "c": "Subaru"
+ },
+ "123": {
+  "t": "(What is this? Blood? Is all of this... my blood?)",
+  "c": "Subaru"
+ },
+ "124": {
+  "t": "(No, this is bad, right? If I lose this much, I'll... die...)",
+  "c": "Subaru"
+ },
+ "125": {
+  "t": "Gobo... o-ogu... buh!!",
+  "c": "Subaru"
+ },
+ "126": {
+  "t": "That magic from before? Yes, it was impressive. But unfortunately, my cloak has a spell woven into it that can block magic once.",
+  "c": "Elsa"
+ },
+ "127": {
+  "t": "It's a bit heavy and hard to move in, but since things like this happen, it was the right choice to wear it, wasn't it?",
+  "c": "Elsa"
+ },
+ "128": {
+  "t": "G-ah, u... oooo... gufu!",
+  "c": "Subaru"
+ },
+ "129": {
+  "t": "Oh my, you look like you're in pain.",
+  "c": "Elsa"
+ },
+ "130": {
+  "t": "(It hurts, it hurts, it hurts, it hurts—)",
+  "c": "Subaru"
+ },
+ "131": {
+  "t": "Does it hurt?",
+  "c": "Elsa"
+ },
+ "132": {
+  "t": "(It hurts... no, does it not hurt?)",
+  "c": "Subaru"
+ },
+ "133": {
+  "t": "Are you suffering? Are you in agony? Are you sad?",
+  "c": "Elsa"
+ },
+ "134": {
+  "t": "Do you want to die?",
+  "c": "Elsa"
+ },
+ "135": {
+  "t": "(Die? Did I die? Am I still alive? When will I die? When will I die—?)",
+  "c": "Subaru"
+ },
+ "136": {
+  "t": "Kid! Don't listen to her!",
+  "c": "Ricardo"
+ },
+ "137": {
+  "t": "Mister!!",
+  "c": "Mimi"
+ },
+ "138": {
+  "t": "Slowly, slowly, slowly...",
+  "c": "Elsa"
+ },
+ "139": {
+  "t": "(Scared scared scared scared scared scared scared scared scared scared scared scared scared scared scared scared scared—)",
+  "c": "Subaru"
+ },
+ "140": {
+  "t": "Yes, slowly, the warmth is lost...",
+  "c": "Elsa"
+ },
+ "141": {
+  "t": "Die die die die die die die die die die die die die die die die die die die die die die die die die die die",
+  "c": "Subaru"
+ },
+ "142": {
+  "t": "Slowly, becoming cold...",
+  "c": "Elsa"
+ },
+ "143": {
+  "t": "(...Ah, I died.)",
+  "c": "Subaru"
+ },
+ "144": {
+  "t": "—In front of the Appa shop, daytime"
+ },
+ "145": {
+  "t": "What's wrong, kid? You suddenly look so dazed.",
+  "c": "Appa Shopkeeper"
+ },
+ "147": {
+  "t": "Hey, kid? Are you alright?",
+  "c": "Appa Shopkeeper"
+ },
+ "148": {
+  "t": "I don't... I don't understand anything anymore...",
+  "c": "Subaru"
+ },
+ "149": {
+  "t": "Hi...!",
+  "c": "Subaru"
+ },
+ "150": {
+  "t": "Are you alright, kid? I don't need your money. Here, take this. Water and an appa.",
+  "c": "Appa Shopkeeper"
+ },
+ "152": {
+  "t": "(What on earth, what happened...)",
+  "c": "Subaru"
+ },
+ "154": {
+  "t": "W—",
+  "c": "Subaru"
+ },
+ "155": {
+  "t": "Wait, wait... wait for me... please, wait...",
+  "c": "Subaru"
+ }
+}

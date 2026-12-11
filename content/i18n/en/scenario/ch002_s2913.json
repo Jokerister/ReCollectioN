@@ -1,0 +1,343 @@
+{
+ "84060": {
+  "t": "――――",
+  "c": "Subaru"
+ },
+ "89341": {
+  "t": "――――",
+  "c": "Rem"
+ },
+ "1": {
+  "t": "—Subaru, having succeeded in exterminating the Mabeasts, falls asleep. When he wakes up, the one by his side is..."
+ },
+ "2": {
+  "t": "—Guest room at the Roswaal mansion, morning"
+ },
+ "3": {
+  "t": "...Hm? Wait, where am I...",
+  "c": "Subaru"
+ },
+ "4": {
+  "t": "You slept for quite a long time. Quite the luxury for the lowest-ranking servant, wouldn't you say, Barusu?",
+  "c": "Ram"
+ },
+ "5": {
+  "t": "Ram...",
+  "c": "Subaru"
+ },
+ "6": {
+  "t": "Ah, um... could you tell me how things ended? I have no memory after Roswaal arrived...",
+  "c": "Subaru"
+ },
+ "7": {
+  "t": "Rem is safe, right?",
+  "c": "Subaru"
+ },
+ "8": {
+  "t": "Lord Roswaal wiped out the rest of the Mabeasts. Rem is doing fine, too.",
+  "c": "Ram",
+  "b": [
+   [
+    "Relieved",
+    "Thank goodness... I guess that pathetic struggle of mine wasn't for nothing..."
+   ],
+   [
+    "Impressed",
+    "Thank goodness... Still, that strength of Roswaal's was on another level..."
+   ]
+  ]
+ },
+ "9": {
+  "t": "Heh... has there ever been a time when you weren't being pathetic, Barusu?",
+  "c": "Ram"
+ },
+ "10": {
+  "t": "Haha, you've got me there...",
+  "c": "Subaru"
+ },
+ "11": {
+  "t": "But well, pathetic or uncool, as long as I can laugh like this now, it's all good.",
+  "c": "Subaru"
+ },
+ "12": {
+  "t": "—Barusu.",
+  "c": "Ram"
+ },
+ "13": {
+  "t": "Naturally. There isn't a mage on this continent as excellent as Lord Roswaal.",
+  "c": "Ram"
+ },
+ "14": {
+  "t": "I should properly thank Roswaal later, too...",
+  "c": "Subaru"
+ },
+ "15": {
+  "t": "—Barusu.",
+  "c": "Ram"
+ },
+ "16": {
+  "t": "Hm?",
+  "c": "Subaru"
+ },
+ "17": {
+  "t": "I am going to thank you now, Barusu.",
+  "c": "Ram"
+ },
+ "18": {
+  "t": "This will likely be the only time in my life I'll ever do this, so clean out your ears and listen well.",
+  "c": "Ram"
+ },
+ "19": {
+  "t": "That's a bold claim, saying it'll be the only time in your life...",
+  "c": "Subaru"
+ },
+ "20": {
+  "t": "Thank you for staying by Rem's side. The reason we are all here like this now is thanks to you, Barusu.",
+  "c": "Ram"
+ },
+ "21": {
+  "t": "I was really just by her side; I didn't actually do anything.",
+  "c": "Subaru"
+ },
+ "22": {
+  "t": "If I had to say what I did, it was just believing in you two sisters.",
+  "c": "Subaru"
+ },
+ "23": {
+  "t": "Believing...",
+  "c": "Ram"
+ },
+ "24": {
+  "t": "Rem was wary of you, Barusu. You aren't so dense that you didn't notice that at all, are you?",
+  "c": "Ram"
+ },
+ "25": {
+  "t": "Well, I'm dense enough that I wouldn't have noticed if it hadn't been pointed out to me.",
+  "c": "Subaru"
+ },
+ "26": {
+  "t": "Honestly, you're hopelessly carefree...",
+  "c": "Ram"
+ },
+ "27": {
+  "t": "That's my only redeeming quality. But when it comes to that, I'm 'oni-level' amazing.",
+  "c": "Subaru"
+ },
+ "28": {
+  "t": "'Oni-level'...?",
+  "c": "Ram"
+ },
+ "29": {
+  "t": "It's the 'oni' version of 'god-level.' It's my new favorite phrase!",
+  "c": "Subaru"
+ },
+ "30": {
+  "t": "Hah!",
+  "c": "Ram"
+ },
+ "31": {
+  "t": "A bad reaction!? Rem laughed a little at it!",
+  "c": "Subaru"
+ },
+ "32": {
+  "t": "Expecting Ram to have the same gentle consideration as Rem is looking in the wrong place.",
+  "c": "Ram"
+ },
+ "33": {
+  "t": "You said you'd be a substitute for Rem, so couldn't you try acting a bit more like her?",
+  "c": "Subaru"
+ },
+ "34": {
+  "t": "Rem's honest cuteness is far too exceptional; it's something Ram could never imitate.",
+  "c": "Ram"
+ },
+ "35": {
+  "t": "Like sister, like sister, huh...",
+  "c": "Subaru"
+ },
+ "36": {
+  "t": "—Taking this opportunity, I thought I should act a bit more like a big sister.",
+  "c": "Ram"
+ },
+ "37": {
+  "t": "I knew Rem had a tendency to push herself too hard, and I thought time would eventually resolve that.",
+  "c": "Ram"
+ },
+ "38": {
+  "t": "But seeing you struggle so pathetically, I thought I might need to change that way of thinking—",
+  "c": "Ram"
+ },
+ "39": {
+  "t": "—That's what I thought.",
+  "c": "Ram"
+ },
+ "40": {
+  "t": "If it's Ram and Rem, you'll be fine. I believe in you.",
+  "c": "Subaru"
+ },
+ "41": {
+  "t": "He doesn't know what happened in the past. Perhaps the rift between the two is as deep as the time they've spent apart."
+ },
+ "42": {
+  "t": "Even so, Subaru thought that Ram would easily be able to leap over such a rift."
+ },
+ "43": {
+  "t": "—Ram's room, evening"
+ },
+ "44": {
+  "t": "Sister, how is Subaru-kun's condition...",
+  "c": "Rem"
+ },
+ "45": {
+  "t": "He's fine. He was full of energy.",
+  "c": "Ram"
+ },
+ "46": {
+  "t": "Thank goodness... And, um—",
+  "c": "Rem"
+ },
+ "47": {
+  "t": "What was it you wanted to talk to Rem about...?",
+  "c": "Rem"
+ },
+ "48": {
+  "t": "Rem—",
+  "c": "Ram"
+ },
+ "49": {
+  "t": "Y-yes!",
+  "c": "Rem"
+ },
+ "50": {
+  "t": "You must rely on Ram more.",
+  "c": "Ram"
+ },
+ "51": {
+  "t": "—Eh?",
+  "c": "Rem"
+ },
+ "52": {
+  "t": "With this recent incident, Ram has reflected a little. It's your fault for being too capable as a younger sister.",
+  "c": "Ram"
+ },
+ "53": {
+  "t": "No, that's not it.",
+  "c": "Ram"
+ },
+ "54": {
+  "t": "Rem, you should learn to rely on Ram instead of carrying everything on your own. This is a time for discipline.",
+  "c": "Ram"
+ },
+ "55": {
+  "t": "You're disciplining me, yet you want me to rely on you...?",
+  "c": "Rem"
+ },
+ "56": {
+  "t": "You wouldn't be able to rely on me unless I disciplined you, would you?",
+  "c": "Ram"
+ },
+ "57": {
+  "t": "If Rem is going to be a substitute for Ram, then Ram will be a substitute for Rem.",
+  "c": "Ram"
+ },
+ "58": {
+  "t": "If Rem pushes herself when left alone, then it is Ram's duty to properly heal her.",
+  "c": "Ram"
+ },
+ "59": {
+  "t": "Sister...",
+  "c": "Rem"
+ },
+ "60": {
+  "t": "The sins of the past remain, tormenting Rem's heart."
+ },
+ "61": {
+  "t": "However, seeing Ram push herself this time, Rem also began to think that perhaps things shouldn't stay the way they are."
+ },
+ "62": {
+  "t": "B-but, what should I do to rely on you...",
+  "c": "Rem"
+ },
+ "63": {
+  "t": "Be selfish.",
+  "c": "Ram"
+ },
+ "64": {
+  "t": "There must be one or two things you want Ram to do for you, right, Rem?",
+  "c": "Ram"
+ },
+ "65": {
+  "t": "I-I couldn't possibly...",
+  "c": "Rem"
+ },
+ "66": {
+  "t": "If you say you don't have any, wouldn't that hurt me instead?",
+  "c": "Ram"
+ },
+ "67": {
+  "t": "In that case...",
+  "c": "Rem"
+ },
+ "68": {
+  "t": "Is something like this really alright?",
+  "c": "Ram"
+ },
+ "69": {
+  "t": "Y-Yes... Previously, I saw Subaru-kun having Emilia-sama do this for him...",
+  "c": "Rem"
+ },
+ "70": {
+  "t": "And Subaru-kun's expression back then was so--",
+  "c": "Rem"
+ },
+ "71": {
+  "t": "So?",
+  "c": "Ram"
+ },
+ "72": {
+  "t": "--Unseemly.",
+  "c": "Rem"
+ },
+ "73": {
+  "t": "I see.",
+  "c": "Ram"
+ },
+ "74": {
+  "t": "I figured that showing such unseemly behavior must be what it means to rely on someone.",
+  "c": "Rem"
+ },
+ "75": {
+  "t": "Rem, you really are earnest.",
+  "c": "Ram"
+ },
+ "76": {
+  "t": "I'm sorry... But this is a little embarrassing.",
+  "c": "Rem"
+ },
+ "77": {
+  "t": "Drastic measures call for drastic remedies, so that much is fine.",
+  "c": "Ram"
+ },
+ "78": {
+  "t": "Holding down Rem as she tried to sit up, Ram gently stroked her younger sister's blue hair as if combing it."
+ },
+ "79": {
+  "t": "Just little by little is fine, so I want Rem to start liking Rem, who is so precious to Ram.",
+  "c": "Ram"
+ },
+ "80": {
+  "t": "Yes...",
+  "c": "Rem"
+ },
+ "81": {
+  "t": "For that response, a 'yeah' would suit you better, you know.",
+  "c": "Ram"
+ },
+ "82": {
+  "t": "...Y-Yeah.",
+  "c": "Rem"
+ },
+ "83": {
+  "t": "The clumsy yet tender time between the sisters continued for a little while longer."
+ }
+}

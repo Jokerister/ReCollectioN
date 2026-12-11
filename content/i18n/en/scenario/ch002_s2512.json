@@ -1,0 +1,276 @@
+{
+ "16392": {
+  "t": "――――",
+  "c": "Ram"
+ },
+ "55782": {
+  "t": "――――",
+  "c": "Rem"
+ },
+ "38373": {
+  "t": "――――",
+  "c": "Subaru"
+ },
+ "1": {
+  "t": "Ram returned to the mansion with Subaru. An indescribable anxiety swirled within her heart."
+ },
+ "2": {
+  "t": "Entrance of Roswaal's Mansion - Evening"
+ },
+ "3": {
+  "t": "Hhh, huff, hhh, huff...! It's... so heavy...!",
+  "c": "Subaru"
+ },
+ "4": {
+  "t": "That weight is the sum of all the ingredients you've wasted until now, Barusu. Do try to savor it.",
+  "c": "Ram"
+ },
+ "5": {
+  "t": "I haven't wasted that much! But, the kitchen is just a little further...! I'll show you a boy's grit...!",
+  "c": "Subaru"
+ },
+ "6": {
+  "t": "Welcome back, both of you.",
+  "c": "???"
+ },
+ "7": {
+  "t": "That voice—!",
+  "c": "Subaru"
+ },
+ "8": {
+  "t": "That's quite a load. It must have been hard to carry it all this way.",
+  "c": "Emilia"
+ },
+ "9": {
+  "t": "Emilia-tan! No, I'm totally fine! This much is nothing!",
+  "c": "Subaru"
+ },
+ "10": {
+  "t": "Ram notices the gaze directed at Subaru as he exchanges casual words with Emilia."
+ },
+ "11": {
+  "t": "Ram senses a deep, ingrained suspicion in the gaze Rem is casting at Subaru from afar, as if trying to pierce right through him."
+ },
+ "12": {
+  "t": "(Rem is suspicious of Barusu. However, in Ram's estimation...)",
+  "c": "Ram"
+ },
+ "13": {
+  "t": "Rem should surely understand...",
+  "c": "Subaru"
+ },
+ "14": {
+  "t": "(Barusu said he would trust Rem, rather than trying to prove his own innocence.)",
+  "c": "Ram"
+ },
+ "15": {
+  "t": "(And this is Rem, whom he's only known for a few days...)",
+  "c": "Ram"
+ },
+ "16": {
+  "t": "(There's no guarantee that Rem won't take rash action at the slightest provocation.)",
+  "c": "Ram"
+ },
+ "17": {
+  "t": "It seems treating Roswaal-sama today will be impossible...",
+  "c": "Ram"
+ },
+ "18": {
+  "t": "Realizing that Rem was wary of him, Subaru thinks of ways to break the deadlock without having found any clues about the attacker."
+ },
+ "19": {
+  "t": "Subaru's Room - Night"
+ },
+ "20": {
+  "t": "Ahhh, I'm exhausted... I worked way too hard today...",
+  "c": "Subaru"
+ },
+ "21": {
+  "t": "I'd love to just dive into bed and sleep right now... but I can't exactly do that, can I?",
+  "c": "Subaru"
+ },
+ "22": {
+  "t": "I've been so busy with work that I haven't found a single clue about the attacker.",
+  "c": "Subaru"
+ },
+ "23": {
+  "t": "Plus... there's still the problem of Rem, who suspects me.",
+  "c": "Subaru"
+ },
+ "24": {
+  "t": "What if I tried consulting someone about the attacker, even if it's a long shot?",
+  "c": "Subaru"
+ },
+ "25": {
+  "t": "But if I tell someone who doesn't trust me, they'll probably just get even more defensive...",
+  "c": "Subaru"
+ },
+ "26": {
+  "t": "I really need to catch the attacker in the act to win their trust.",
+  "c": "Subaru"
+ },
+ "27": {
+  "t": "No! Thinking about it here won't get me anywhere! If it comes to this—",
+  "c": "Subaru",
+  "b": [
+   [
+    "Explore the mansion",
+    "I'll look around the mansion once more to see if there's anything suspicious. I should be moving my feet instead of just sitting here."
+   ],
+   [
+    "Rely on someone",
+    "I'll rely on someone. Maybe that will open a path forward."
+   ]
+  ]
+ },
+ "28": {
+  "t": "...No, wait. If I wander around carelessly, it might just make Rem's impression of me even worse.",
+  "c": "Subaru"
+ },
+ "29": {
+  "t": "If that's the case...",
+  "c": "Subaru"
+ },
+ "30": {
+  "t": "—Beatrice is my only option.",
+  "c": "Subaru"
+ },
+ "31": {
+  "t": "If I'm going to talk to Beatrice, I also want to ask about that thing that made me suffer last time...",
+  "c": "Subaru"
+ },
+ "32": {
+  "t": "Anyway, I can't just sit still. The attacker is coming tomorrow night.",
+  "c": "Subaru"
+ },
+ "33": {
+  "t": "Forbidden Library of Roswaal's Mansion - Night"
+ },
+ "34": {
+  "t": "Yo, Bea-ko! I've come to see you!",
+  "c": "Subaru"
+ },
+ "35": {
+  "t": "...Betty doesn't want to see your face, I suppose.",
+  "c": "Beatrice"
+ },
+ "36": {
+  "t": "Come on, don't be like that. I actually came here because there's something I want to ask you.",
+  "c": "Subaru"
+ },
+ "37": {
+  "t": "Something you want to ask?",
+  "c": "Beatrice"
+ },
+ "38": {
+  "t": "Is there such a thing as magic that weakens a target and kills them as if they were sleeping...?",
+  "c": "Subaru"
+ },
+ "39": {
+  "t": "...If you're asking whether it exists, it does, in fact.",
+  "c": "Beatrice"
+ },
+ "40": {
+  "t": "It does...?",
+  "c": "Subaru"
+ },
+ "41": {
+  "t": "It's closer to a curse than magic, I suppose. Many of the techniques used by curse users are like that.",
+  "c": "Beatrice"
+ },
+ "42": {
+  "t": "Curse users...?",
+  "c": "Subaru"
+ },
+ "43": {
+  "t": "Curse users, or rather, practitioners of the dark arts, are a subspecies of magic and spirit arts that originated in the northern country of Gusteko, I suppose.",
+  "c": "Beatrice"
+ },
+ "44": {
+  "t": "Though they're mostly just failures who can't handle it properly, in fact.",
+  "c": "Beatrice"
+ },
+ "45": {
+  "t": "If you want the same effect, there are easier methods than using a curse, I suppose.",
+  "c": "Beatrice"
+ },
+ "46": {
+  "t": "Easier methods?",
+  "c": "Subaru"
+ },
+ "47": {
+  "t": "You should know that from personal experience, I suppose.",
+  "c": "Beatrice"
+ },
+ "48": {
+  "t": "Don't tell me...!",
+  "c": "Subaru"
+ },
+ "49": {
+  "t": "Subaru recalled the sensation of his entire body being scorched by flames, which Beatrice had inflicted on him on the first day."
+ },
+ "50": {
+  "t": "Is there a chance that that forceful mana drain could kill someone!?",
+  "c": "Subaru"
+ },
+ "51": {
+  "t": "Mana is life force itself, I suppose. If you keep draining it forcibly, you could certainly cause someone to die of exhaustion, in fact.",
+  "c": "Beatrice"
+ },
+ "52": {
+  "t": "You don't think... you were the one who killed me, do you...?",
+  "c": "Subaru"
+ },
+ "53": {
+  "t": "Unfortunately, Betty is busy, so I don't have the time to waste killing you, I suppose.",
+  "c": "Beatrice"
+ },
+ "54": {
+  "t": "Can anyone do that mana-sucking thing?",
+  "c": "Subaru"
+ },
+ "55": {
+  "t": "That phrasing is offensive to the extreme, I suppose.",
+  "c": "Beatrice"
+ },
+ "56": {
+  "t": "...In this mansion, only Betty and Nii-cha can do it; even Roswaal can't, I suppose.",
+  "c": "Beatrice"
+ },
+ "57": {
+  "t": "Huh, so it's a surprisingly rare skill.",
+  "c": "Subaru"
+ },
+ "58": {
+  "t": "By the way, can you tell if I'm currently cursed or not?",
+  "c": "Subaru"
+ },
+ "59": {
+  "t": "I don't sense any such presence, I suppose.",
+  "c": "Beatrice"
+ },
+ "60": {
+  "t": "I see... I'm a little relieved. Thanks.",
+  "c": "Subaru"
+ },
+ "61": {
+  "t": "If you're done, get out of here quickly, I suppose.",
+  "c": "Beatrice"
+ },
+ "62": {
+  "t": "Yeah, got it. You've been a big help.",
+  "c": "Subaru"
+ },
+ "63": {
+  "t": "Curse users, huh... I'll definitely catch them by tomorrow night.",
+  "c": "Subaru"
+ },
+ "64": {
+  "t": "Though, given the situation, I have to be careful about who I rely on...",
+  "c": "Subaru"
+ },
+ "65": {
+  "t": "Thinking about who wouldn't provoke Rem... I guess—",
+  "c": "Subaru"
+ }
+}

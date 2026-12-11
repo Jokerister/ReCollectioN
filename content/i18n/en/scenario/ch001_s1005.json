@@ -1,0 +1,695 @@
+{
+ "51": {
+  "t": "――――。",
+  "c": "Old Man Rom"
+ },
+ "159": {
+  "t": "――――。",
+  "c": "Subaru"
+ },
+ "102": {
+  "t": "Are we done here? Then, I'm heading out.",
+  "c": "Felt"
+ },
+ "103": {
+  "t": "—Ugh.",
+  "c": "Felt"
+ },
+ "104": {
+  "t": "What's wrong? Are you hungry?",
+  "c": "Subaru"
+ },
+ "105": {
+  "t": "I missed lunch. All thanks to your long-winded story.",
+  "c": "Felt"
+ },
+ "106": {
+  "t": "In that case, let me treat you. I actually got my first paycheck from Old Man Rom. It's just pocket money, but I want to show off a bit.",
+  "c": "Subaru"
+ },
+ "107": {
+  "t": "I don't need your charity.",
+  "c": "Felt"
+ },
+ "108": {
+  "t": "Come on, don't be like that. Just let me treat you this once. Come on, let's go!",
+  "c": "Subaru"
+ },
+ "109": {
+  "t": "…Good grief.",
+  "c": "Felt"
+ },
+ "110": {
+  "t": "—Commercial District, Daytime"
+ },
+ "111": {
+  "t": "It's really lively around here. All sorts of stalls lined up.",
+  "c": "Subaru"
+ },
+ "112": {
+  "t": "Don't gawk around so much, or you'll get taken for a ride.",
+  "c": "Felt"
+ },
+ "113": {
+  "t": "…Oh, that looks good!",
+  "c": "Subaru"
+ },
+ "114": {
+  "t": "Here, let's split it.",
+  "c": "Subaru"
+ },
+ "115": {
+  "t": "Why are we splitting it? Aren't you supposed to show off how big your pockets are?",
+  "c": "Felt"
+ },
+ "116": {
+  "t": "I got hungry watching you… but I couldn't afford to buy two!",
+  "c": "Subaru"
+ },
+ "117": {
+  "t": "Why are you so proud of that… Whoa, it's hot!",
+  "c": "Felt"
+ },
+ "118": {
+  "t": "It's fresh and piping hot.",
+  "c": "Subaru"
+ },
+ "119": {
+  "t": "Nom, gulp… *huff huff*",
+  "c": "Felt"
+ },
+ "120": {
+  "t": "…Oh! This is tastier than I expected.",
+  "c": "Subaru"
+ },
+ "121": {
+  "t": "Wait, hot! M-my tongue! The meat juice is burning it!",
+  "c": "Subaru"
+ },
+ "122": {
+  "t": "Ha! You're too greedy. You're not a kid anymore, eat properly.",
+  "c": "Felt"
+ },
+ "123": {
+  "t": "Haa, my mouth is stinging… But it's good. Yeah, not bad!",
+  "c": "Subaru"
+ },
+ "124": {
+  "t": "It tastes extra good when it's someone else's money.",
+  "c": "Felt"
+ },
+ "125": {
+  "t": "You really have quite the personality…",
+  "c": "Subaru"
+ },
+ "126": {
+  "t": "—Alright! My belly is full, so I guess I'll head back now.",
+  "c": "Subaru"
+ },
+ "127": {
+  "t": "Wait, Natsuki. As a thank you for the treat, I'll teach you one thing.",
+  "c": "Felt"
+ },
+ "128": {
+  "t": "If you're going to survive in this capital, you should hide your wallet better.",
+  "c": "Felt"
+ },
+ "129": {
+  "t": "It's so careless, I can't even watch.",
+  "c": "Felt",
+  "b": [
+   [
+    "Belittle",
+    "You mean someone might steal it? Hey, hey, my vigilance skills—,"
+   ],
+   [
+    "Obey",
+    "I feel like you're the last person who should say that, but okay. I'll be more careful—,"
+   ]
+  ]
+ },
+ "130": {
+  "t": "—Wait, what? My wallet is gone!",
+  "c": "Subaru"
+ },
+ "131": {
+  "t": "I told you, you're wide open, Natsuki.",
+  "c": "Felt"
+ },
+ "132": {
+  "t": "Eh, wait!? That's my wallet…! When did you…!?",
+  "c": "Subaru"
+ },
+ "133": {
+  "t": "By the way, it wasn't just the wallet, this too.",
+  "c": "Felt"
+ },
+ "134": {
+  "t": "Even the insignia!?",
+  "c": "Subaru"
+ },
+ "135": {
+  "t": "Geez, it's pathetic… At this rate, stealing a kid's wallet while they're running an errand would be much harder—,",
+  "c": "Felt"
+ },
+ "136": {
+  "t": "—? Hey, Felt, that…",
+  "c": "Subaru"
+ },
+ "137": {
+  "t": "Hm? What is it?",
+  "c": "Felt"
+ },
+ "138": {
+  "t": "No, the insignia is…",
+  "c": "Subaru"
+ },
+ "139": {
+  "t": "—What is this? Is it glowing?",
+  "c": "Felt"
+ },
+ "140": {
+  "t": "The insignia is glowing… Come to think of it, Old Man Rom said not to let Felt hold the insignia—,",
+  "c": "Subaru"
+ },
+ "141": {
+  "t": "—You there!",
+  "c": "Purple-haired Knight"
+ },
+ "142": {
+  "t": "Whoa!? What is it!?",
+  "c": "Felt"
+ },
+ "143": {
+  "t": "You are…",
+  "c": "Subaru"
+ },
+ "144": {
+  "t": "Sorry to startle you. But this is an emergency. —Could you show me what you have in your hand?",
+  "c": "Purple-haired Knight"
+ },
+ "145": {
+  "t": "In my hand? You mean this…",
+  "c": "Subaru"
+ },
+ "146": {
+  "t": "Oh no! Natsuki, let's run!",
+  "c": "Felt"
+ },
+ "147": {
+  "t": "Eh, wait—",
+  "c": "Subaru"
+ },
+ "148": {
+  "t": "Ugh! You there, wait—!",
+  "c": "Purple-haired Knight"
+ },
+ "149": {
+  "t": "Did we lose him? If we ran this far, it should be fine…",
+  "c": "Felt"
+ },
+ "150": {
+  "t": "Haa, haa, haa…!",
+  "c": "Subaru"
+ },
+ "151": {
+  "t": "Already panting? You have no stamina.",
+  "c": "Felt"
+ },
+ "1": {
+  "t": "Subaru, helping Old Man Rom with his work, settles in. He works enthusiastically to prove his usefulness."
+ },
+ "2": {
+  "t": "—Loot House, Evening"
+ },
+ "3": {
+  "t": "Ho, you've really put in a lot of effort, haven't you?",
+  "c": "Old Man Rom"
+ },
+ "4": {
+  "t": "What do you think? It looks totally different, right? I pride myself on having turned this filthy room into a place barely fit for a civilized human!",
+  "c": "Subaru"
+ },
+ "5": {
+  "t": "You... what exactly do you take me for...?",
+  "c": "Old Man Rom"
+ },
+ "6": {
+  "t": "Yo, Old Man Rom! I'm back from another job... wait, what?",
+  "c": "Felt"
+ },
+ "7": {
+  "t": "What's with this place? It's all cleaned up... Isn't this Old Man Rom's shop?",
+  "c": "Felt"
+ },
+ "8": {
+  "t": "No, no, you've got the right place. I think your reaction is only natural, given how much it's changed!",
+  "c": "Subaru"
+ },
+ "9": {
+  "t": "Hey, hey, that's amazing, big bro. It's not a dump anymore, is it?",
+  "c": "Felt"
+ },
+ "10": {
+  "t": "Watch your language! It's not a dump, it's definitely not a dump!",
+  "c": "Old Man Rom"
+ },
+ "11": {
+  "t": "Ah, my bad, my bad, I went too far. Since Old Man Rom is here, I guess there was more than just trash.",
+  "c": "Felt"
+ },
+ "12": {
+  "t": "That's not what I meant! Honestly, you two...",
+  "c": "Old Man Rom"
+ },
+ "13": {
+  "t": "But looking at it like this, this old shack isn't half bad after all.",
+  "c": "Old Man Rom"
+ },
+ "14": {
+  "t": "For sure... huh? Is that the bracelet I picked up? Whoa, it looks completely different now that it's polished!",
+  "c": "Felt"
+ },
+ "15": {
+  "t": "Yeah, I did a little work on it yesterday. It's better if things look presentable, right?",
+  "c": "Subaru"
+ },
+ "16": {
+  "t": "It seems you have a knack for detailed work. Thanks to you, I might be able to add a bit to the asking price.",
+  "c": "Old Man Rom"
+ },
+ "17": {
+  "t": "While I was working on a few things, I managed to pick up the tricks of the trade perfectly.",
+  "c": "Subaru"
+ },
+ "18": {
+  "t": "I see. You're actually pretty useful, big bro.",
+  "c": "Felt"
+ },
+ "19": {
+  "t": "Well then, Felt. Show me what you've brought back today.",
+  "c": "Old Man Rom"
+ },
+ "20": {
+  "t": "Yeah, it was a pretty decent haul.",
+  "c": "Felt"
+ },
+ "21": {
+  "t": "Whoa, one after another... I'm amazed and impressed that you manage to swipe all this on your own...",
+  "c": "Subaru"
+ },
+ "22": {
+  "t": "Make up your mind... Well, I was on a roll today, so this is about right.",
+  "c": "Felt"
+ },
+ "23": {
+  "t": "—Oh, what about this one? I bet this could fetch a pretty high price.",
+  "c": "Felt"
+ },
+ "24": {
+  "t": "A necklace, huh... I see. The intricate design isn't bad at all.",
+  "c": "Old Man Rom"
+ },
+ "25": {
+  "t": "Right? This gem looks like it's worth something too.",
+  "c": "Felt"
+ },
+ "26": {
+  "t": "How about it, kid? Shall we have you polish this one too?",
+  "c": "Old Man Rom"
+ },
+ "27": {
+  "t": "You bet, I'll make it shine like new.",
+  "c": "Subaru"
+ },
+ "28": {
+  "t": "In that case, Old Man Rom, just look over the rest of it for me.",
+  "c": "Felt"
+ },
+ "29": {
+  "t": "What's this, are you leaving already?",
+  "c": "Old Man Rom"
+ },
+ "30": {
+  "t": "Yeah, I'm on a roll today. I'm gonna go make some more money.",
+  "c": "Felt"
+ },
+ "31": {
+  "t": "See ya, big bro. I'll leave Old Man Rom in your care.",
+  "c": "Felt"
+ },
+ "32": {
+  "t": "I'm not so senile that I need looking after! Honestly, treating an old man like this...",
+  "c": "Old Man Rom"
+ },
+ "33": {
+  "t": "...Hey, Old Man Rom. I wanted to ask you something...",
+  "c": "Subaru"
+ },
+ "34": {
+  "t": "Is it normal around here for a kid like Felt to be stealing?",
+  "c": "Subaru"
+ },
+ "35": {
+  "t": "...Even though this is the Royal Capital, the reality is that even the slums are left to fend for themselves. It's not that unusual.",
+  "c": "Old Man Rom"
+ },
+ "36": {
+  "t": "Usually, kids in similar situations would form a gang... but that just doesn't suit Felt.",
+  "c": "Old Man Rom"
+ },
+ "37": {
+  "t": "That's exactly why I have to protect her...",
+  "c": "Old Man Rom"
+ },
+ "38": {
+  "t": "If you feel that way, Old Man Rom, can't you just take care of her here together? You make money from the shop, right?",
+  "c": "Subaru"
+ },
+ "39": {
+  "t": "Even if you didn't say it, I used to do that. But two or three years ago, Felt suddenly ran off.",
+  "c": "Old Man Rom"
+ },
+ "40": {
+  "t": "I, for one, wouldn't mind if we stayed together even now, but...",
+  "c": "Old Man Rom",
+  "b": [
+   [
+    "Doubt",
+    "Old Man Rom, did you do something insensitive?"
+   ],
+   [
+    "Sympathize",
+    "Well, a girl her age might find it suffocating living with a big old man like you..."
+   ]
+  ]
+ },
+ "41": {
+  "t": "I did no such thing! I treated her with the utmost care, knowing she's a girl of that age!",
+  "c": "Old Man Rom"
+ },
+ "42": {
+  "t": "Well, she's a girl with a strong sense of independence. She probably just wanted to stand on her own two feet sooner.",
+  "c": "Old Man Rom"
+ },
+ "43": {
+  "t": "She was never the type to settle down here anyway. She probably hates the slums, too.",
+  "c": "Old Man Rom"
+ },
+ "44": {
+  "t": "Escaping the slums, huh. The price for a 'Metia' is twenty holy gold coins—isn't that enough to get by?",
+  "c": "Subaru"
+ },
+ "45": {
+  "t": "No, with that much, you could live for quite a while, as long as you don't live too extravagantly.",
+  "c": "Old Man Rom"
+ },
+ "46": {
+  "t": "Is that so? Then, why is she...",
+  "c": "Subaru"
+ },
+ "47": {
+  "t": "...However, that girl Felt still hasn't cashed in the 'Metia'.",
+  "c": "Old Man Rom"
+ },
+ "48": {
+  "t": "Eh? Why?",
+  "c": "Subaru"
+ },
+ "49": {
+  "t": "Who knows. I think she has her own reasons for it.",
+  "c": "Old Man Rom"
+ },
+ "50": {
+  "t": "Felt's reasons... No good. I don't get it at all. What is she thinking?",
+  "c": "Subaru"
+ },
+ "152": {
+  "t": "I was going pretty easy on you, you know?",
+  "c": "Felt"
+ },
+ "153": {
+  "t": "Sh-shut up... M-more importantly, what was that all of a sudden...?",
+  "c": "Subaru"
+ },
+ "154": {
+  "t": "Didn't you see? That guy was a knight.",
+  "c": "Felt"
+ },
+ "155": {
+  "t": "If he'd seen the insignia I stole, I might've gotten caught.",
+  "c": "Felt"
+ },
+ "156": {
+  "t": "Yeah, I guess that could've been bad...",
+  "c": "Subaru"
+ },
+ "157": {
+  "t": "...Still, why did a knight suddenly call out to us...?",
+  "c": "Subaru"
+ },
+ "158": {
+  "t": "Who knows? But our luck's gone sour. Let's call it a day early.",
+  "c": "Felt"
+ },
+ "160": {
+  "t": "Hey, mister, aren't you heading back to the loot house?",
+  "c": "Felt"
+ },
+ "161": {
+  "t": "Oh, yeah, of course I am. I'm going back, but...",
+  "c": "Subaru"
+ },
+ "162": {
+  "t": "(I don't know... I can't put my finger on it, but I have a bad feeling about this.)",
+  "c": "Subaru"
+ },
+ "163": {
+  "t": "You're light... and for what it's worth, it's your fault, mister.",
+  "c": "Felt"
+ },
+ "164": {
+  "t": "Yeah, I've got it. I've been keeping it safe.",
+  "c": "Felt"
+ },
+ "165": {
+  "t": "Ugh... when you put it like that, I have nothing to say in my defense...",
+  "c": "Old Man Rom"
+ },
+ "52": {
+  "t": "—? Old Man Rom? Is something the matter?",
+  "c": "Subaru"
+ },
+ "53": {
+  "t": "...One thing, may I ask you something? About that insignia you were looking for...",
+  "c": "Old Man Rom"
+ },
+ "54": {
+  "t": "Ah, I've still got it on me at all times. Is there something wrong with it?",
+  "c": "Subaru"
+ },
+ "55": {
+  "t": "That insignia, I'd like you to make sure Felt doesn't get her hands on it.",
+  "c": "Old Man Rom"
+ },
+ "56": {
+  "t": "Felt? I mean, sure, but why...",
+  "c": "Subaru"
+ },
+ "57": {
+  "t": "Just because. I'm counting on you.",
+  "c": "Old Man Rom"
+ },
+ "58": {
+  "t": "O-okay, I'll be careful...",
+  "c": "Subaru"
+ },
+ "59": {
+  "t": "(...What was that about, Old Man Rom's attitude? And Felt's, too.)",
+  "c": "Subaru"
+ },
+ "60": {
+  "t": "(That girl, she's still holding onto my phone... what on earth is she thinking...)",
+  "c": "Subaru"
+ },
+ "61": {
+  "t": "—A few days after living in the loot house. Concerned about Felt, Subaru decided to call her out to talk."
+ },
+ "62": {
+  "t": "—Outskirts of the slums, daytime"
+ },
+ "63": {
+  "t": "So? You dragged me all the way out here. It better not be for something boring.",
+  "c": "Felt"
+ },
+ "64": {
+  "t": "Yeah, sorry, Felt. There's just something I wanted to ask you.",
+  "c": "Subaru"
+ },
+ "65": {
+  "t": "I'll get straight to the point. You're saving up money like crazy so you can get out of the slums, right?",
+  "c": "Subaru"
+ },
+ "66": {
+  "t": "—! That was sudden. Who told you that?",
+  "c": "Felt"
+ },
+ "67": {
+  "t": "Is it wrong? Old Man Rom was saying something like that.",
+  "c": "Subaru"
+ },
+ "68": {
+  "t": "Geez, Old Man Rom... He's got such a loose tongue.",
+  "c": "Felt"
+ },
+ "69": {
+  "t": "So it is true. The 'Escape the Slums' plan really exists.",
+  "c": "Subaru"
+ },
+ "70": {
+  "t": "Shut up. It's none of your business, big brother. Laugh if you want.",
+  "c": "Felt"
+ },
+ "71": {
+  "t": "Eh? Why would I laugh?",
+  "c": "Subaru"
+ },
+ "72": {
+  "t": "Eh, well, because...",
+  "c": "Felt"
+ },
+ "73": {
+  "t": "I'm rooting for you from the bottom of my heart. You should definitely do it.",
+  "c": "Subaru"
+ },
+ "74": {
+  "t": "...I thought everyone would laugh if I told them.",
+  "c": "Felt"
+ },
+ "75": {
+  "t": "Well, it doesn't feel bad. Thanks, big brother.",
+  "c": "Felt"
+ },
+ "76": {
+  "t": "Now, for the main topic: about the 'Metia' you got in exchange for the insignia.",
+  "c": "Subaru"
+ },
+ "77": {
+  "t": "What about it?",
+  "c": "Felt",
+  "b": [
+   [
+    "Confirm",
+    "I heard you haven't sold it yet. Is that true?"
+   ],
+   [
+    "Assert",
+    "You still have it on you, don't you?"
+   ]
+  ]
+ },
+ "78": {
+  "t": "Did you hear that from Old Man Rom too? Well, it's true.",
+  "c": "Felt"
+ },
+ "79": {
+  "t": "No, that's weird. Why haven't you turned it into money yet?",
+  "c": "Subaru"
+ },
+ "80": {
+  "t": "I heard that with twenty holy gold coins, it wouldn't be hard to leave this place.",
+  "c": "Subaru"
+ },
+ "81": {
+  "t": "...Ah, it's not really a big reason.",
+  "c": "Felt"
+ },
+ "82": {
+  "t": "It's just, it looked like things didn't go so well for you, big brother.",
+  "c": "Felt"
+ },
+ "83": {
+  "t": "Things didn't go well for me...?",
+  "c": "Subaru"
+ },
+ "84": {
+  "t": "I mean the insignia. Instead of getting it back, you got beaten up by magic, didn't you?",
+  "c": "Felt"
+ },
+ "85": {
+  "t": "It's got nothing to do with me, but it'd be a pain if there was trouble later.",
+  "c": "Felt",
+  "b": [
+   [
+    "Be moved",
+    "No way... so you were looking out for me!?"
+   ],
+   [
+    "Be convinced",
+    "Ah, I see. That makes sense."
+   ]
+  ]
+ },
+ "86": {
+  "t": "Gah! Why did it turn into that!",
+  "c": "Felt"
+ },
+ "87": {
+  "t": "Geez, you're throwing me off... So, is that all you wanted to talk about?",
+  "c": "Felt"
+ },
+ "88": {
+  "t": "Yeah, pretty much. But I'm really grateful to you and Old Man Rom.",
+  "c": "Subaru"
+ },
+ "89": {
+  "t": "If you two hadn't taken me in, I could have collapsed anywhere by now. So, don't worry about it.",
+  "c": "Subaru"
+ },
+ "90": {
+  "t": "Go ahead and sell it without hesitation, and use it for your escape plan.",
+  "c": "Subaru"
+ },
+ "91": {
+  "t": "If it helps me repay you both, I'll feel a lot better.",
+  "c": "Subaru"
+ },
+ "92": {
+  "t": "Even without you saying that... Wait a minute.",
+  "c": "Felt"
+ },
+ "93": {
+  "t": "Why are you thanking me? Old Man Rom is the one who gave you a place to stay. And the plan to leave the slums...",
+  "c": "Felt"
+ },
+ "94": {
+  "t": "Eh? Because you're planning to take Old Man Rom with you when you leave, right?",
+  "c": "Subaru"
+ },
+ "95": {
+  "t": "—!?",
+  "c": "Felt"
+ },
+ "96": {
+  "t": "Th-that...",
+  "c": "Felt"
+ },
+ "97": {
+  "t": "Don't worry. I didn't hear it from Old Man Rom, it's just my intuition.",
+  "c": "Subaru"
+ },
+ "98": {
+  "t": "D-don't you ever tell anyone else!?",
+  "c": "Felt"
+ },
+ "99": {
+  "t": "Haha, I know, I know.",
+  "c": "Subaru"
+ },
+ "100": {
+  "t": "—Subaru confirmed Felt's goal. He began to think about how he could be of some help..."
+ },
+ "101": {
+  "t": "—Outskirts of the slums, daytime"
+ }
+}

@@ -1,0 +1,709 @@
+{
+ "61": {
+  "t": "…………",
+  "c": "Wilhelm"
+ },
+ "132": {
+  "t": "――――",
+  "c": "Subaru"
+ },
+ "141": {
+  "t": "…………",
+  "c": "Satella"
+ },
+ "143": {
+  "t": "…………",
+  "c": "Satella"
+ },
+ "1": {
+  "t": "Subaru begins to feel impatient as his conversation with the owner of the loot house isn't making any progress. Then, someone arrives..."
+ },
+ "2": {
+  "t": "--In front of the loot house, evening"
+ },
+ "3": {
+  "t": "Since she's not here, I only have one thing to look for. Old man, I have a question...",
+  "c": "Subaru"
+ },
+ "4": {
+  "t": "...Making a racket at the entrance, what are you doing, Old Man Rom?",
+  "c": "Felt"
+ },
+ "5": {
+  "t": "Oh, Felt. I've been waiting for you.",
+  "c": "Old Man Rom"
+ },
+ "6": {
+  "t": "I told you to keep people away, didn't I? And yet, you're standing here chatting with someone...",
+  "c": "Felt"
+ },
+ "7": {
+  "t": "...Gah! Why is that dangerous old man here!?",
+  "c": "Felt",
+  "b": [
+   [
+    "Hurry the conversation",
+    "You came at the perfect time! I have something important to discuss with you."
+   ],
+   [
+    "Call him out",
+    "Calling Wilhelm a 'dangerous old man'... Never mind that, we have something important to talk about."
+   ]
+  ]
+ },
+ "8": {
+  "t": "You want to talk to me? ...You're a suspicious guy, aren't you?",
+  "c": "Felt"
+ },
+ "9": {
+  "t": "Bringing such a dangerous old man with you, it's probably nothing good.",
+  "c": "Felt"
+ },
+ "10": {
+  "t": "Just listen. You stole something from a silver-haired beauty, didn't you?",
+  "c": "Subaru"
+ },
+ "11": {
+  "t": "Stealing, you say...",
+  "c": "Wilhelm"
+ },
+ "12": {
+  "t": "Wh-what, you... Shh! ...H-how do you know about that? Are you trying to threaten me?",
+  "c": "Felt",
+  "b": [
+   [
+    "Go peacefully",
+    "That's not it. I just want to settle this peacefully."
+   ],
+   [
+    "Threats are an option",
+    "Depending on how things go, maybe."
+   ]
+  ]
+ },
+ "13": {
+  "t": "Peacefully, huh... I really don't think this is going to be a quiet discussion...",
+  "c": "Felt"
+ },
+ "14": {
+  "t": "What is it, did you have business with Felt?",
+  "c": "Old Man Rom"
+ },
+ "15": {
+  "t": "In the end, it seems that's what it's come down to.",
+  "c": "Subaru"
+ },
+ "16": {
+  "t": "Strictly speaking, my goal is what's in your pocket. Getting you to hand it over is the optimal solution.",
+  "c": "Subaru"
+ },
+ "17": {
+  "t": "Well, I'll listen to what you have to say. But if you're interested in this, you'll have to pay a fair price, right?",
+  "c": "Felt",
+  "b": [
+   [
+    "My own wallet",
+    "...Crap, I forgot I'm penniless."
+   ],
+   [
+    "Companion's wallet",
+    "Oh no, I'm penniless. Wilhelm-san... do you have any money?"
+   ]
+  ]
+ },
+ "18": {
+  "t": "What! You're not even worth talking to!",
+  "c": "Felt"
+ },
+ "19": {
+  "t": "Then we're done here. Get lost.",
+  "c": "Felt"
+ },
+ "20": {
+  "t": "W-wait a second! It's true I don't have money, but—",
+  "c": "Subaru"
+ },
+ "21": {
+  "t": "--Subaru moves inside the loot house and continues the negotiation. What is the item he offered in exchange for money...?"
+ },
+ "22": {
+  "t": "--Inside the loot house, evening"
+ },
+ "23": {
+  "t": "So? What are you going to do about the money? Like I said before, being penniless is a non-starter.",
+  "c": "Felt",
+  "b": [
+   [
+    "No money",
+    "It's true I don't have money. But I have something that can be exchanged for it."
+   ],
+   [
+    "Have an item",
+    "Let's do a trade! I promise I won't let you lose out!"
+   ]
+  ]
+ },
+ "24": {
+  "t": "Huh? What's that supposed to mean?",
+  "c": "Felt"
+ },
+ "25": {
+  "t": "A trade? I only accept money.",
+  "c": "Felt"
+ },
+ "26": {
+  "t": "Just wait.",
+  "c": "Subaru"
+ },
+ "27": {
+  "t": "Do you have a plan?",
+  "c": "Wilhelm"
+ },
+ "28": {
+  "t": "Yeah! Behold, something that is likely the only one in the world! A magic tool that freezes the time of all things: a smartphone!",
+  "c": "Subaru"
+ },
+ "29": {
+  "t": "Wh-what is this...?",
+  "c": "Felt"
+ },
+ "30": {
+  "t": "Ho...",
+  "c": "Wilhelm"
+ },
+ "31": {
+  "t": "I've never seen anything like this...",
+  "c": "Old Man Rom",
+  "b": [
+   [
+    "Surprise them",
+    "Take this! 9 shots per second continuous shooting!"
+   ],
+   [
+    "Explain",
+    "Just wait, I'll capture your time and show it to you."
+   ]
+  ]
+ },
+ "32": {
+  "t": "Wh-what are you doing! Doing such suspicious things!",
+  "c": "Felt"
+ },
+ "33": {
+  "t": "What on earth are you planning!",
+  "c": "Old Man Rom"
+ },
+ "34": {
+  "t": "There, there, calm down, take a deep breath. Okay? Look inside this.",
+  "c": "Subaru"
+ },
+ "35": {
+  "t": "This is... my and Felt's faces. How is this happening?",
+  "c": "Old Man Rom"
+ },
+ "36": {
+  "t": "...I am surprised.",
+  "c": "Wilhelm"
+ },
+ "37": {
+  "t": "Told you, didn't I? I used this tool to capture your time and trap it inside.",
+  "c": "Subaru"
+ },
+ "38": {
+  "t": "I've never seen it, but... is this what they call a 'Meteor'?",
+  "c": "Old Man Rom",
+  "b": [
+   [
+    "Confirm",
+    "...'Meteor'? Is that what this is called?"
+   ],
+   [
+    "Go with it",
+    "You've heard of it! Yes, that's it! How about it, it's worth a lot, right?"
+   ]
+  ]
+ },
+ "39": {
+  "t": "I don't know the details, but it's a rare item you don't see every day.",
+  "c": "Old Man Rom"
+ },
+ "40": {
+  "t": "Old Man Rom, a 'Meteor'?",
+  "c": "Felt"
+ },
+ "41": {
+  "t": "Yes, it's a tool that allows even those who aren't mages to perform magic-like effects.",
+  "c": "Old Man Rom"
+ },
+ "42": {
+  "t": "Is it something you'd be willing to part with, Subaru-dono, just to get what you're looking for?",
+  "c": "Wilhelm"
+ },
+ "43": {
+  "t": "Of course! After all, it's something that girl treasures.",
+  "c": "Subaru"
+ },
+ "44": {
+  "t": "--Subaru offers the mobile phone as a trade item and continues his explanation. As Old Man Rom highly values its worth, the negotiation progresses significantly..."
+ },
+ "45": {
+  "t": "--Inside the loot house, evening"
+ },
+ "46": {
+  "t": "...Oh? Is it that time already? It's probably my client, so I'll go check.",
+  "c": "Felt"
+ },
+ "47": {
+  "t": "What, were you expecting someone?",
+  "c": "Subaru"
+ },
+ "48": {
+  "t": "No, I don't know the details either, but it's probably Felt's client.",
+  "c": "Old Man Rom"
+ },
+ "49": {
+  "t": "Uh... Felt's client... That means the one who hired her for the theft...",
+  "c": "Subaru"
+ },
+ "50": {
+  "t": "It really was my client.",
+  "c": "Felt"
+ },
+ "157": {
+  "t": "I have some funds on me, but not enough to purchase anything expensive.",
+  "c": "Wilhelm"
+ },
+ "158": {
+  "t": "I am merely a companion to the slums. I have no intention of helping with any rough business.",
+  "c": "Wilhelm"
+ },
+ "159": {
+  "t": "A 'dangerous old man'... that is a somewhat unwelcome way to be described.",
+  "c": "Wilhelm"
+ },
+ "51": {
+  "t": "I feel like there are too many outsiders here.",
+  "c": "Woman in Black",
+  "b": [
+   [
+    "Comment on her beauty",
+    "Whoa, what a beauty! Like a crane in a flock of chickens, huh?"
+   ],
+   [
+    "Start the conversation",
+    "I'm an unexpected guest, but I'd like to join in."
+   ]
+  ]
+ },
+ "52": {
+  "t": "Oh, are you complimenting me? But we are supposed to be having an important business negotiation now.",
+  "c": "Woman in Black"
+ },
+ "53": {
+  "t": "This kid is already negotiating with Felt. In other words, he's your competitor.",
+  "c": "Old Man Rom",
+  "b": [
+   [
+    "Ask for fairness",
+    "Old Man Rom, I'm counting on you to be fair!"
+   ],
+   [
+    "Ask for an advantage",
+    "Old Man Rom, you're on my side, right?"
+   ]
+  ]
+ },
+ "54": {
+  "t": "Of course. In this business, trust is everything.",
+  "c": "Old Man Rom"
+ },
+ "55": {
+  "t": "Well, here's the item we promised. This is what you wanted, right?",
+  "c": "Felt",
+  "b": [
+   [
+    "Express admiration",
+    "Whoa... So this is the insignia I've been looking for."
+   ],
+   [
+    "Question her position",
+    "Just to be sure, what's your relationship with this person?"
+   ]
+  ]
+ },
+ "56": {
+  "t": "Huh? You've never seen it before, guy? I don't get why you'd want it so bad if you haven't.",
+  "c": "Felt"
+ },
+ "57": {
+  "t": "――!? This insignia is... Lord Subaru, what is this?",
+  "c": "Wilhelm"
+ },
+ "58": {
+  "t": "Eh? Oh, yes. The person I'm looking for lost it and is in trouble...",
+  "c": "Subaru"
+ },
+ "59": {
+  "t": "...Was the person you were looking for a silver-haired girl?",
+  "c": "Wilhelm"
+ },
+ "60": {
+  "t": "Eh? Yes, that's right. To be more precise, a silver-haired beauty would be more accurate...",
+  "c": "Subaru"
+ },
+ "62": {
+  "t": "I apologize, but I cannot overlook this transaction. This insignia must be returned to where it belongs.",
+  "c": "Wilhelm"
+ },
+ "64": {
+  "t": "Where it belongs? Wilhelm-san, that means...",
+  "c": "Subaru"
+ },
+ "65": {
+  "t": "――I see. You two are involved in this, then.",
+  "c": "Woman in Black"
+ },
+ "66": {
+  "t": "――!! Lord Subaru, look out!",
+  "c": "Wilhelm"
+ },
+ "67": {
+  "t": "Eh, wait! Whoa, whoa, whoa!",
+  "c": "Subaru"
+ },
+ "68": {
+  "t": "Just as I thought, you're quite skilled. This is going to be fun.",
+  "c": "Woman in Black"
+ },
+ "69": {
+  "t": "――Though he was suddenly attacked, Subaru was saved by Wilhelm's quick thinking. He tries to deal with the threat in front of him with all his might, but..."
+ },
+ "70": {
+  "t": "――Inside the Loot House, Evening"
+ },
+ "71": {
+  "t": "W-what was that for! What are you doing!?",
+  "c": "Subaru"
+ },
+ "72": {
+  "t": "I'm very sorry to you both, but the situation has changed. So, would you mind dying?",
+  "c": "Woman in Black"
+ },
+ "73": {
+  "t": "Would I mind? That's not a request you can just ask! You've gotta be kidding me!",
+  "c": "Subaru"
+ },
+ "74": {
+  "t": "I'm the one who's kidding! What's going on here, what is happening!?",
+  "c": "Felt"
+ },
+ "75": {
+  "t": "This situation...",
+  "c": "Old Man Rom"
+ },
+ "76": {
+  "t": "Felt, let's run!",
+  "c": "Old Man Rom"
+ },
+ "77": {
+  "t": "But, Old Man Rom...!",
+  "c": "Felt"
+ },
+ "78": {
+  "t": "Life is the most important thing. Besides, that man will take care of that woman. We'd just be in the way!",
+  "c": "Old Man Rom"
+ },
+ "79": {
+  "t": "Damn it! Remember this, you black-clad woman! I'll never forgive you!",
+  "c": "Felt"
+ },
+ "80": {
+  "t": "Haha, they managed to escape without a care for us.",
+  "c": "Subaru"
+ },
+ "81": {
+  "t": "However, it doesn't look like she's going to let us get away!",
+  "c": "Subaru"
+ },
+ "82": {
+  "t": "Lord Subaru, could you please step back?",
+  "c": "Wilhelm"
+ },
+ "83": {
+  "t": "...Eh? It's a 2-on-1 situation, after all. What are you saying, Wilhelm-san?",
+  "c": "Subaru"
+ },
+ "84": {
+  "t": "I judge this person to be quite skilled. Even if you come to the front, I'm not sure if I can protect you.",
+  "c": "Wilhelm"
+ },
+ "85": {
+  "t": "I-is she really that dangerous...?",
+  "c": "Subaru"
+ },
+ "86": {
+  "t": "Let's just say she's an opponent against whom this old man cannot afford to let his guard down for even a second.",
+  "c": "Wilhelm"
+ },
+ "87": {
+  "t": "I'm looking forward to it. Entertain me.",
+  "c": "Woman in Black"
+ },
+ "88": {
+  "t": "That woman...! Wilhelm-san is one thing, but what kind of skill is that!?",
+  "c": "Subaru"
+ },
+ "89": {
+  "t": "Black hair, black attire, and that blade. I see, if she is the 'Elsa' of rumors, then this sword skill makes sense.",
+  "c": "Wilhelm"
+ },
+ "90": {
+  "t": "Oh, you know of me? It doesn't feel bad to be known by someone like you.",
+  "c": "Elsa"
+ },
+ "91": {
+  "t": "What's with that super ominous nickname...!",
+  "c": "Subaru"
+ },
+ "92": {
+  "t": "But I want to have more fun. You'll still entertain me, right?",
+  "c": "Elsa"
+ },
+ "93": {
+  "t": "I'm not sure if I can meet your expectations.",
+  "c": "Wilhelm"
+ },
+ "94": {
+  "t": "――!!",
+  "c": "Elsa"
+ },
+ "95": {
+  "t": "...Hmm. ――Haaaaah!",
+  "c": "Wilhelm"
+ },
+ "96": {
+  "t": "Lovely, simply lovely! ――But how about this?",
+  "c": "Elsa"
+ },
+ "97": {
+  "t": "――Hya!",
+  "c": "Wilhelm"
+ },
+ "98": {
+  "t": "Guh...",
+  "c": "Elsa"
+ },
+ "99": {
+  "t": "Without your weapon, I don't see a path to victory for you. Why not gracefully surrender?",
+  "c": "Wilhelm"
+ },
+ "100": {
+  "t": "...That's impossible. It's not my hobby.",
+  "c": "Elsa"
+ },
+ "101": {
+  "t": "Then, it cannot be helped. ――Prepare yourself.",
+  "c": "Wilhelm"
+ },
+ "102": {
+  "t": "Kuh!",
+  "c": "Elsa"
+ },
+ "103": {
+  "t": "……Heh.",
+  "c": "Elsa"
+ },
+ "104": {
+  "t": "That smile…… Ugh! You were hiding one more blade, weren't you!",
+  "c": "Wilhelm"
+ },
+ "105": {
+  "t": "Did you think I'd let you escape? After we finally got so close.",
+  "c": "Elsa"
+ },
+ "106": {
+  "t": "Closing the distance in a single breath…… To think I couldn't dodge it…… My mistake.",
+  "c": "Wilhelm"
+ },
+ "107": {
+  "t": "Now it's fifty-fifty…… No, perhaps I still have a slight advantage? Regardless, let's end this.",
+  "c": "Elsa"
+ },
+ "108": {
+  "t": "Wilhelm-san! You bastard, you……!",
+  "c": "Subaru"
+ },
+ "109": {
+  "t": "Subaru-dono…… You must not…… come here……!",
+  "c": "Wilhelm"
+ },
+ "110": {
+  "t": "We're at a good part, don't interrupt.",
+  "c": "Elsa"
+ },
+ "111": {
+  "t": "G-gahhhhh!",
+  "c": "Subaru"
+ },
+ "112": {
+  "t": "――!!",
+  "c": "Wilhelm"
+ },
+ "113": {
+  "t": "Ugh, gahhhhh! Hot, it's hot, hot…… hot? My stomach, blood, like this…… ah.",
+  "c": "Subaru"
+ },
+ "114": {
+  "t": "Subaru-dono!",
+  "c": "Wilhelm"
+ },
+ "115": {
+  "t": "Au… tsu…",
+  "c": "Subaru"
+ },
+ "116": {
+  "t": "It's your own fault, you know? Interrupting such a wonderful moment.",
+  "c": "Elsa"
+ },
+ "117": {
+  "t": "Damn you, Gut Hunter……",
+  "c": "Wilhelm"
+ },
+ "118": {
+  "t": "(It hurts, it hurts, it hurts, it hurts, it hurts, it hurts, it hurts, it hurts, it hurts, it hurts, it hurts, it hurts, it hurts, it hurts, it hurts, it hurts!)",
+  "c": "Subaru"
+ },
+ "119": {
+  "t": "Such a lovely shade of red…… Now, let's resume our fight. Let me see your color too……",
+  "c": "Elsa"
+ },
+ "120": {
+  "t": "(My stomach, blood, it's pouring out, am I dying? Am I going to die? Like this, will I die? When? When will I die? Am I dying now? Dying, dying, dying.)",
+  "c": "Subaru"
+ },
+ "121": {
+  "t": "The sounds of Elsa and Wilhelm's clashing blades echo through the loot house."
+ },
+ "122": {
+  "t": "I can tell that those sounds are slowly growing distant. Growing distant……"
+ },
+ "123": {
+  "t": "(When will I die, I don't know, scary, death is coming, it's scary, when will I die, am I dying now, am I dying already, not yet, if I'm going to die, just die.)",
+  "c": "Subaru"
+ },
+ "124": {
+  "t": "Ugh…… Subaru-dono, stay with me! You have to deliver the insignia to your beloved, don't you!?",
+  "c": "Wilhelm"
+ },
+ "125": {
+  "t": "(Beloved…… insignia……? No, it's scary, I don't want to die…… I, I am like this, like this, like this, like this――)",
+  "c": "Subaru"
+ },
+ "126": {
+  "t": "Slowly…… slowly, slowly…… The heat is fading from your body……",
+  "c": "Elsa"
+ },
+ "127": {
+  "t": "――Subaru-dono!!",
+  "c": "Wilhelm"
+ },
+ "128": {
+  "t": "It just fades away, and that's the end.",
+  "c": "Elsa"
+ },
+ "129": {
+  "t": "(――Ah, I died.)",
+  "c": "Subaru"
+ },
+ "130": {
+  "t": "――In front of the Appa shop, daytime."
+ },
+ "131": {
+  "t": "What's wrong, kid? You suddenly look like you've lost your mind.",
+  "c": "Appa Shopkeeper"
+ },
+ "133": {
+  "t": "Hey, kid? You alright?",
+  "c": "Appa Shopkeeper"
+ },
+ "134": {
+  "t": "I don't… I don't understand anything anymore……",
+  "c": "Subaru"
+ },
+ "135": {
+  "t": "Hi……!",
+  "c": "Subaru"
+ },
+ "136": {
+  "t": "Are you okay, kid? I don't need your money. Here, take this. Water and an appa.",
+  "c": "Appa Shopkeeper"
+ },
+ "137": {
+  "t": "Ah, ah, thank you……",
+  "c": "Subaru"
+ },
+ "139": {
+  "t": "Wai――",
+  "c": "Subaru"
+ },
+ "140": {
+  "t": "Wait, hold on…… wait for me…… please, wait……",
+  "c": "Subaru"
+ },
+ "142": {
+  "t": "Wait for me. ――Satella!",
+  "c": "Subaru"
+ },
+ "144": {
+  "t": "Don't ignore me. It was my fault that you disappeared and that I didn't listen to you.",
+  "c": "Subaru"
+ },
+ "145": {
+  "t": "But I was desperate too. I even went to the loot house after that. But I couldn't find you……",
+  "c": "Subaru"
+ },
+ "146": {
+  "t": "I'm sorry for only thinking about myself. ……But I'm glad you're safe, Satella.",
+  "c": "Subaru"
+ },
+ "147": {
+  "t": "You…… what do you mean by that?",
+  "c": "Satella"
+ },
+ "148": {
+  "t": "……Eh?",
+  "c": "Subaru"
+ },
+ "149": {
+  "t": "I don't know who you are, but what do you mean by calling someone by the name of the 'Witch of Envy'!?",
+  "c": "Silver-haired Girl"
+ },
+ "150": {
+  "t": "――. ――――. ――――What on earth is happening?",
+  "c": "Subaru"
+ },
+ "151": {
+  "t": "Old Man Rom said it too. The negotiator, the client. The one who brought the talk to me about stealing this.",
+  "c": "Felt"
+ },
+ "152": {
+  "t": "Don't be so naive. Well, just trust my judgment and negotiate with confidence.",
+  "c": "Old Man Rom"
+ },
+ "153": {
+  "t": "Sorry, but for those who aren't involved…… okay?",
+  "c": "Woman in Black"
+ },
+ "154": {
+  "t": "Hmm, indeed, this is a rare item. There's no doubt it will sell for a high price.",
+  "c": "Old Man Rom"
+ },
+ "155": {
+  "t": "Oh, oh…… ugh!?",
+  "c": "Old Man Rom"
+ },
+ "156": {
+  "t": "Whoa! What's that sound, it's so bright!",
+  "c": "Felt"
+ }
+}

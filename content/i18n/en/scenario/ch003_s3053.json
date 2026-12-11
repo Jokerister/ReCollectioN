@@ -1,0 +1,898 @@
+{
+ "19944": {
+  "t": "――――。",
+  "c": "Subaru"
+ },
+ "14522": {
+  "t": "――――。",
+  "c": "Ricardo"
+ },
+ "17003": {
+  "t": "――――",
+  "c": "Subaru"
+ },
+ "91": {
+  "t": "Haaah—!",
+  "c": "Subaru"
+ },
+ "92": {
+  "t": "Everyone, get 'em!! If even one of us breaks through, we win!",
+  "c": "Subaru"
+ },
+ "93": {
+  "t": "Gah, uwaaaah—!!",
+  "c": "prisoners"
+ },
+ "94": {
+  "t": "Tch, you idiots!!",
+  "c": "Godorov"
+ },
+ "95": {
+  "t": "Gwaaaaah—!!",
+  "c": "Subaru"
+ },
+ "96": {
+  "t": "Lightning flashes, and Subaru collapses from the impact. But pressing on regardless, the prisoners charge forward toward Godorov all at once."
+ },
+ "97": {
+  "t": "Shut up! Shut up, shut up, shut upnnn!!",
+  "c": "Godorov"
+ },
+ "98": {
+  "t": "Gyah!?",
+  "c": "skinny prisoner"
+ },
+ "99": {
+  "t": "Gwoooah!!",
+  "c": "bald prisoner"
+ },
+ "100": {
+  "t": "Ngh……!",
+  "c": "Zelga"
+ },
+ "101": {
+  "t": "One by one, the prisoners are struck by the collars' electricity, falling before Godorov. However—"
+ },
+ "102": {
+  "t": "For the likes of you to rebel against me, the master of this prison……!",
+  "c": "Godorov"
+ },
+ "103": {
+  "t": "—Wha! Warden!!",
+  "c": "brown haired guard"
+ },
+ "104": {
+  "t": "What……ah?",
+  "c": "Godorov"
+ },
+ "105": {
+  "t": "Heh, hehe, I made it……",
+  "c": "Subaru"
+ },
+ "106": {
+  "t": "At Godorov's feet, a clinging Subaru grabs his leg. Reflexively, Godorov reaches for Subaru's collar—"
+ },
+ "107": {
+  "t": "Just what I thought you'd do, you big damn idiot, gyaaaah!",
+  "c": "Subaru"
+ },
+ "108": {
+  "t": "Gyaaaaaah—!!",
+  "c": "Godorov"
+ },
+ "109": {
+  "t": "The same electric shock travels from the arm Subaru is gripping straight into Godorov. And then, from Godorov's screaming hands……"
+ },
+ "110": {
+  "t": "—You did great, kid. Well, the same goes for all of you who went through hell with him.",
+  "c": "Ricardo"
+ },
+ "111": {
+  "t": "Y-You…… Give me back that deviceee!!",
+  "c": "Godorov"
+ },
+ "112": {
+  "t": "Like hell I will, ya moron. Don't go pointing junk like that at this range.",
+  "c": "Ricardo"
+ },
+ "113": {
+  "t": "Swatting aside the pointed crossbow, Ricardo's fangs bite down, crushing Godorov's arm right along with his barbaric weapon—!"
+ },
+ "114": {
+  "t": "Gyaaaah! M-My, my noble armnnn!!",
+  "c": "Godorov"
+ },
+ "115": {
+  "t": "Thanks for taking care of us, Warden. Consider this payback for everything up 'til now, keep the change!!",
+  "c": "Ricardo"
+ },
+ "116": {
+  "t": "I-Impossibleeee!! Gafh……",
+  "c": "Godorov"
+ },
+ "117": {
+  "t": "Th-The warden's been taken down…! Uwaaaah!!",
+  "c": "brown haired guard"
+ },
+ "118": {
+  "t": "They're scattering and running away…!",
+  "c": "skinny prisoner"
+ },
+ "119": {
+  "t": "D-Did we actually win……?",
+  "c": "bald prisoner"
+ },
+ "120": {
+  "t": "Ooh! That's right, we won!",
+  "c": "Ricardo"
+ },
+ "121": {
+  "t": "Uwooooah—!!",
+  "c": "prisoners"
+ },
+ "122": {
+  "t": "Wait, it's too early to celebrate. What about Godorov? You didn't kill him, right?",
+  "c": "Zelga"
+ },
+ "123": {
+  "t": "That guy still has utility. We'll need him to be useful.",
+  "c": "Zelga"
+ },
+ "124": {
+  "t": "I know how to handle things like that. More importantly, are you okay, kid?",
+  "c": "Ricardo",
+  "b": [
+   [
+    "Be honest",
+    "Y-Yeah, somehow…… Honestly, I thought I was gonna pee myself…"
+   ],
+   [
+    "Act tough",
+    "H-Heh, it was nothing. Piece of cake if you think of it like an electric bath."
+   ]
+  ]
+ },
+ "125": {
+  "t": "To think you'd pull off such a reckless operation, you're a lucky bastard.",
+  "c": "Zelga"
+ },
+ "126": {
+  "t": "Anyway, those collars can't hold us back anymore! Guts and sheer stubbornness were the key to beating the collars!",
+  "c": "Subaru"
+ },
+ "127": {
+  "t": "In that case, do we not need this anymore?",
+  "c": "Zelga"
+ },
+ "128": {
+  "t": "Whoa! The collar key!?",
+  "c": "Subaru"
+ },
+ "129": {
+  "t": "Godorov was carrying it. With this, there's truly nothing left to bind us.",
+  "c": "Zelga"
+ },
+ "130": {
+  "t": "Take it off, take it off! Take it right off! When it comes to things like this, not having one is best!",
+  "c": "Subaru"
+ },
+ "131": {
+  "t": "Hah, I'll take it off now…… There.",
+  "c": "Zelga"
+ },
+ "132": {
+  "t": "Ah, my neck is finally free……",
+  "c": "Subaru"
+ },
+ "133": {
+  "t": "Phew, I feel so refreshed! Now I can finally show my face to the young miss again!",
+  "c": "Ricardo"
+ },
+ "134": {
+  "t": "Then let's go meet them. To those eagerly awaiting our jailbreak.",
+  "c": "Zelga"
+ },
+ "135": {
+  "t": "That's rich coming from you. Yeah, let's go, everyone!",
+  "c": "Subaru"
+ },
+ "136": {
+  "t": "—Having successfully defeated Godorov and removed their collars, Subaru and the others finally step through the main gates of Gilmored Prison."
+ },
+ "137": {
+  "t": "—Gilmored Prison Bridge: Day"
+ },
+ "138": {
+  "t": "A bridge, a bridge, a bridge! We've finally made it this far!",
+  "c": "Subaru"
+ },
+ "139": {
+  "t": "Just like the kid said. It really is surrounded by a lake!",
+  "c": "Ricardo"
+ },
+ "140": {
+  "t": "Y-You bastards……! We won't let you go any further!",
+  "c": "skinny prison guard"
+ },
+ "141": {
+  "t": "The knights will be here any second! If you don't want to die, release the warden and surrender quietly!",
+  "c": "skinny prison guard"
+ },
+ "142": {
+  "t": "Oh, knights are coming, huh! Then we'd better wrap this up quick, eh?",
+  "c": "Ricardo"
+ },
+ "143": {
+  "t": "H-Hiiieee! W-Wait, wait, wait, wait—!",
+  "c": "skinny prison guard"
+ },
+ "144": {
+  "t": "Too late for that! Be a good boy and… huh?",
+  "c": "Ricardo"
+ },
+ "145": {
+  "t": "What's this, the ground is suddenly shaking……",
+  "c": "Ricardo"
+ },
+ "146": {
+  "t": "—! L-Look! The bridge!!",
+  "c": "bald prisoner"
+ },
+ "147": {
+  "t": "What……!? Don't tell me, it's a drawbridge!?",
+  "c": "Zelga"
+ },
+ "148": {
+  "t": "One side of the giant bridge Subaru and the others were crossing rises up, standing as a towering wall right before their eyes."
+ },
+ "149": {
+  "t": "No way…… We got this far… And we were just a little bit away……",
+  "c": "bald prisoner"
+ },
+ "150": {
+  "t": "……Now that's a troublesome design. Where do they operate the drawbridge from?",
+  "c": "Ricardo"
+ },
+ "151": {
+  "t": "With a mechanism this size, it probably isn't anywhere within arm's reach. ……Inside the prison, huh.",
+  "c": "Zelga"
+ },
+ "152": {
+  "t": "Hahahahaha! Exactly! You lot no longer have any moves left!",
+  "c": "fat guard"
+ },
+ "153": {
+  "t": "Tch……! They came pouring in from behind?",
+  "c": "Ricardo"
+ },
+ "154": {
+  "t": "That was quite the pointless diversion you pulled! But that's the end of the line for you!",
+  "c": "fat guard"
+ },
+ "155": {
+  "t": "To fall for it hook, line, and sinker, and you can still talk like that?",
+  "c": "Zelga"
+ },
+ "156": {
+  "t": "Shut up! No matter what is said, whoever wins in the end gets to make history!",
+  "c": "fat guard"
+ },
+ "157": {
+  "t": "H-Ha, hahaha! That's right! You guys are done for! Hand over the warden and surrender!",
+  "c": "skinny prison guard"
+ },
+ "158": {
+  "t": "Gradually, the guards close in from both the front and back of the bridge. With no route of escape, Subaru and the others are being cornered—"
+ },
+ "159": {
+  "t": "What do we do, Natsuki Subaru…… Even if we buy time taking the warden hostage, at this rate we're running on borrowed time.",
+  "c": "Zelga"
+ },
+ "160": {
+  "t": "—It's fine. Having a gimmick like this is basically a genre trope.",
+  "c": "Subaru"
+ },
+ "161": {
+  "t": "Everyone, don't worry! Trust me and follow my lead!",
+  "c": "Subaru"
+ },
+ "162": {
+  "t": "Wha—!? Hey!",
+  "c": "Zelga"
+ },
+ "163": {
+  "t": "Jumping onto the bridge's railing, Subaru closes his eyes, spreads his arms, and plunges headfirst into the lake."
+ },
+ "164": {
+  "t": "Hahahahahaah! You jumped the gun! If you fall into that lake, there's no way you'll survive—",
+  "c": "fat guard"
+ },
+ "165": {
+  "t": "Wha!? N-No! Prisoner 459 didn't fall into the lake! He's… standing on top of the water!?",
+  "c": "skinny prison guard"
+ },
+ "166": {
+  "t": "W-What did you sayyy!?",
+  "c": "fat guard"
+ },
+ "167": {
+  "t": "Absurd, what on earth is he… No, could it be, no way, no way, no way—!",
+  "c": "fat guard"
+ },
+ "168": {
+  "t": "—That's right, yes way.",
+  "c": "???"
+ },
+ "1": {
+  "t": "—On the day of the prison break, the groundwork laid by Natsuki Subaru, who has died countless times, is put to the test."
+ },
+ "2": {
+  "t": "—Gilmore Prison, Watchtower, Morning"
+ },
+ "3": {
+  "t": "Ah, the rain has stopped...",
+  "c": "skinny prison guard"
+ },
+ "4": {
+  "t": "It's nice and clear now. Looks like it's going to be a warm day.",
+  "c": "skinny prison guard"
+ },
+ "5": {
+  "t": "North... clear. West... clear. South... abnormal—wait, what!?",
+  "c": "skinny prison guard"
+ },
+ "6": {
+  "t": "W-what is that...! An ice bridge on the lake!?",
+  "c": "skinny prison guard"
+ },
+ "7": {
+  "t": "I-I have to report this to the warden, immediately...!",
+  "c": "skinny prison guard"
+ },
+ "8": {
+  "t": "—Gilmore Prison, Outer Perimeter, Morning"
+ },
+ "9": {
+  "t": "There really is an ice bridge...! Could it be a mage? Who could be helping them...?",
+  "c": "fat guard"
+ },
+ "10": {
+  "t": "What on earth could they be aiming for...?",
+  "c": "skinny prison guard"
+ },
+ "11": {
+  "t": "—Tch, it's obvious! A prison break! Someone is trying to get out of here!",
+  "c": "fat guard"
+ },
+ "12": {
+  "t": "No way... then, could it be!",
+  "c": "skinny prison guard"
+ },
+ "13": {
+  "t": "The plan must have leaked from somewhere! This is bad, really bad! If anyone escapes, we're finished!",
+  "c": "fat guard"
+ },
+ "14": {
+  "t": "Anyway, get to that ice bridge right now—",
+  "c": "fat guard"
+ },
+ "15": {
+  "t": "Wait, you guys! Don't move from there!",
+  "c": "black-haired guard"
+ },
+ "16": {
+  "t": "—! You found them! It really is a prison break... Chase them! Don't let them get away! Catch them at all costs! Kill them if you have to!",
+  "c": "fat guard"
+ },
+ "17": {
+  "t": "The guards are coming out! They're chasing us!",
+  "c": "Hetaro"
+ },
+ "18": {
+  "t": "They've got quite the nose for this... Well, given our current appearance, I suppose we'd catch anyone's attention.",
+  "c": "Otto"
+ },
+ "19": {
+  "t": "After going through the sewer pipes, I feel like my own nose is about to fall off!",
+  "c": "Tivey"
+ },
+ "20": {
+  "t": "Natsuki-san's advice to cover our noses and mouths with cloth was really a lifesaver. Honestly, this job is nothing but a pain!",
+  "c": "Otto"
+ },
+ "21": {
+  "t": "Stop right there. Don't think you can escape!",
+  "c": "blue haired guard"
+ },
+ "22": {
+  "t": "Whoa!",
+  "c": "Otto"
+ },
+ "23": {
+  "t": "This is the end of the line, escapees. You've caused enough trouble, don't think you're getting away with this.",
+  "c": "fat guard"
+ },
+ "24": {
+  "t": "W-we've been surrounded...!",
+  "c": "Hetaro"
+ },
+ "25": {
+  "t": "You lot are... the ones who were brought in the other day. Now, where are your accomplices? They're here, aren't they? 231 and 459!",
+  "c": "fat guard"
+ },
+ "26": {
+  "t": "—Natsuki Subaru, and Duke Zelga Iglesia.",
+  "c": "Otto"
+ },
+ "27": {
+  "t": "...What?",
+  "c": "fat guard"
+ },
+ "28": {
+  "t": "Those two are named Natsuki Subaru and Zelga Iglesia. Unfortunately, they aren't just a string of numbers!",
+  "c": "Otto"
+ },
+ "29": {
+  "t": "And I'm not 460 either. I'm too scared to give you my name, but—!",
+  "c": "Otto"
+ },
+ "30": {
+  "t": "Surrounded by the guards, Otto and his companions flash a defiant smile before suddenly diving into the lake behind them."
+ },
+ "31": {
+  "t": "Wha! Wait—",
+  "c": "blue haired guard"
+ },
+ "32": {
+  "t": "Idiots! Did you think you'd be saved by jumping in? The lake is a death trap.",
+  "c": "fat guard"
+ },
+ "33": {
+  "t": "So, what shall we do?",
+  "c": "blue haired guard"
+ },
+ "34": {
+  "t": "It saved us the trouble of disposing of them. More importantly, I'm worried about the whereabouts of the others. There should have only been those few who escaped...",
+  "c": "fat guard"
+ },
+ "35": {
+  "t": "What...!",
+  "c": "fat guard"
+ },
+ "36": {
+  "t": "Could there be a commotion happening somewhere else!?",
+  "c": "black-haired guard"
+ },
+ "37": {
+  "t": "Tch, this was a decoy...! The real group headed for the ice bridge, those criminals!",
+  "c": "fat guard"
+ },
+ "38": {
+  "t": "Head to that ice bridge! Don't let them get ahead of themselves! Let's go! We'll show them the difference in our standing!",
+  "c": "fat guard"
+ },
+ "39": {
+  "t": "Y-yes, sir!",
+  "c": "blue haired guard"
+ },
+ "40": {
+  "t": "—Gilmore Prison, Cell Block, Morning"
+ },
+ "41": {
+  "t": "The bell rang. Judging by the commotion, the ice bridge has been formed... Ram must have convinced Emilia-tan.",
+  "c": "Subaru"
+ },
+ "42": {
+  "t": "This is it. From here on out, it's a battle against time and luck...!",
+  "c": "Subaru"
+ },
+ "43": {
+  "t": "Alright! Now it's our turn! Let's go, everyone—!!",
+  "c": "Subaru",
+  "b": [
+   [
+    "Get pumped up",
+    "Let's get pumped up and go!"
+   ],
+   [
+    "Shout",
+    "The G-Great Escape... begins now!"
+   ]
+  ]
+ },
+ "44": {
+  "t": "Ooooooooh!",
+  "c": "prisoners"
+ },
+ "45": {
+  "t": "—Gilmore Prison, Cafeteria, Morning"
+ },
+ "46": {
+  "t": "W-what, you guys!? How did you get the cell keys...",
+  "c": "green haired guard"
+ },
+ "47": {
+  "t": "Hah!",
+  "c": "Ricardo"
+ },
+ "48": {
+  "t": "Gah!",
+  "c": "green haired guard"
+ },
+ "49": {
+  "t": "Instead of yapping, you should've activated the collars. Honestly, you amateurs...",
+  "c": "Ricardo"
+ },
+ "50": {
+  "t": "Tch, no key for the collars, as expected. I'll have to find someone with the proper authority.",
+  "c": "Ricardo"
+ },
+ "51": {
+  "t": "Woooo! We're out!! I'm going home to my family!",
+  "c": "bald prisoner"
+ },
+ "52": {
+  "t": "We're free!",
+  "c": "skinny prisoner"
+ },
+ "53": {
+  "t": "Hey, hey, you guys, it's too early to celebrate!",
+  "c": "Subaru"
+ },
+ "54": {
+  "t": "O-oh, right!",
+  "c": "bald prisoner"
+ },
+ "55": {
+  "t": "They're heading toward that ice bridge! Just like we planned!",
+  "c": "skinny prisoner"
+ },
+ "56": {
+  "t": "—Yeah, the plan is a success.",
+  "c": "Zelga"
+ },
+ "57": {
+  "t": "Old man...!",
+  "c": "Subaru"
+ },
+ "58": {
+  "t": "While they're distracted by that bridge, we'll escape through the main bridge. Let's go, you lot! It's a race against time!!",
+  "c": "Zelga"
+ },
+ "59": {
+  "t": "Wooooooo—!!",
+  "c": "prisoners"
+ },
+ "60": {
+  "t": "—Gilmore Prison, Hallway, Noon"
+ },
+ "61": {
+  "t": "Subaru, Ricardo, and Zelga lead the escaped prisoners as they push forward toward the main gate."
+ },
+ "62": {
+  "t": "Still, using the ice bridge we went through all the trouble of making as a decoy is a bold move, ain't it!",
+  "c": "Ricardo"
+ },
+ "63": {
+  "t": "If an ice bridge appears on the lake, they won't think we'd use the main bridge.",
+  "c": "Subaru"
+ },
+ "64": {
+  "t": "I don't know how impressive a bridge they made, but the ice bridge is probably perfect bait for the water dragons.",
+  "c": "Subaru"
+ },
+ "65": {
+  "t": "If we make them think we don't know about the water dragons in the lake, and they let their guard down, it should be easier for Otto and the others to move—",
+  "c": "Subaru"
+ },
+ "66": {
+  "t": "It's a huge gamble, but I believe in you, Otto, Tivey, Hetaro...!",
+  "c": "Subaru"
+ },
+ "67": {
+  "t": "Kid, wait!",
+  "c": "Ricardo"
+ },
+ "68": {
+  "t": "W-what is it, Ricardo—whoa!?",
+  "c": "Subaru"
+ },
+ "69": {
+  "t": "Ricardo jumps in front of Subaru and catches an incoming arrow."
+ },
+ "70": {
+  "t": "This is—",
+  "c": "Subaru"
+ },
+ "71": {
+  "t": "Tch! Quite a nimble trick...!",
+  "c": "Godorov"
+ },
+ "72": {
+  "t": "You showed up, Godorov...!",
+  "c": "Subaru"
+ },
+ "73": {
+  "t": "I'm impressed by such a flashy diversion. For a bunch of scum thrown into prison, I'll give you credit for racking your brains!",
+  "c": "Godorov"
+ },
+ "74": {
+  "t": "Gee, thanks, I'm so touched I could cry.",
+  "c": "Subaru"
+ },
+ "75": {
+  "t": "I didn't think you'd see through that this bridge was our real target...",
+  "c": "Subaru"
+ },
+ "76": {
+  "t": "No, don't jump to conclusions. The number of guards doesn't add up. ...Most of the guards should have headed to the decoy bridge as planned.",
+  "c": "Zelga"
+ },
+ "77": {
+  "t": "—! My bad, old man. I did get a little weak-kneed there. But you're right!",
+  "c": "Subaru"
+ },
+ "78": {
+  "t": "Ha, that's the spirit, kid! Still, for the warden himself to show up, he's got guts for someone with such a rotten personality!",
+  "c": "Ricardo"
+ },
+ "79": {
+  "t": "W-Warden! The prisoner is right! Please step back! You don't need to come out yourself...",
+  "c": "brown haired guard"
+ },
+ "80": {
+  "t": "What are you saying! If I were to back down in front of this scum, it would be a disgrace to my name as the Warden of Gilmore Prison.",
+  "c": "Godorov"
+ },
+ "81": {
+  "t": "Besides, as long as I have this, we can neutralize them with the flick of a finger.",
+  "c": "Godorov"
+ },
+ "82": {
+  "t": "So you did have it...!",
+  "c": "Ricardo"
+ },
+ "83": {
+  "t": "Careful now, take one more step forward, and I'll make sure you get a little extra ventilation in your head.",
+  "c": "Godorov"
+ },
+ "84": {
+  "t": "—Ricardo, I have a proposal.",
+  "c": "Subaru"
+ },
+ "85": {
+  "t": "I'm going to make a move. I'll try to distract him, so use that chance to snatch the remote.",
+  "c": "Subaru"
+ },
+ "86": {
+  "t": "...You got a plan?",
+  "c": "Ricardo"
+ },
+ "87": {
+  "t": "A strategy I didn't really want to use, and a bit of desperate courage.",
+  "c": "Subaru"
+ },
+ "88": {
+  "t": "What are you whispering about over there! Do you not understand your position? Quietly return to your cells! If you do that...",
+  "c": "Godorov"
+ },
+ "89": {
+  "t": "You'll go easy on us? Don't make me laugh, you're planning to kill us all anyway!",
+  "c": "Subaru"
+ },
+ "90": {
+  "t": "Wha...!",
+  "c": "Godorov"
+ },
+ "169": {
+  "t": "Well, I suppose you could say we were one step ahead of them?",
+  "c": "Otto"
+ },
+ "170": {
+  "t": "W-whaaaaaat!?",
+  "c": "fat guard"
+ },
+ "171": {
+  "t": "With Tivey and Hetaro's help, we freed the young water dragons. They're our allies now.",
+  "c": "Otto"
+ },
+ "172": {
+  "t": "For all that talk, you look like you're about to get eaten! Not very convincing, kid!",
+  "c": "Ricardo"
+ },
+ "173": {
+  "t": "That was just because I slipped right before my big entrance, making for a slightly disappointing display! Please, rest assured!",
+  "c": "Otto"
+ },
+ "174": {
+  "t": "Captain! Everyone, please jump on here quickly!",
+  "c": "Tivey"
+ },
+ "175": {
+  "t": "Otto-san, please grab onto me too!",
+  "c": "Hetaro"
+ },
+ "176": {
+  "t": "I-impossible...! The warden's water dragon...!",
+  "c": "fat guard"
+ },
+ "177": {
+  "t": "GYAAAAAOOOOSSS!",
+  "c": "water dragon"
+ },
+ "178": {
+  "t": "W-waaaaaah!",
+  "c": "skinny prison guard"
+ },
+ "179": {
+  "t": "Gya, gyaaaaaaah!",
+  "c": "fat guard"
+ },
+ "180": {
+  "t": "Alright! Everyone, jump onto the water dragons!",
+  "c": "Subaru"
+ },
+ "181": {
+  "t": "Ooooooh!",
+  "c": "prisoners"
+ },
+ "182": {
+  "t": "W-wait...! If you escape like this...",
+  "c": "fat guard"
+ },
+ "183": {
+  "t": "Here! Catch!",
+  "c": "Subaru"
+ },
+ "184": {
+  "t": "Wh-what? What is this... a collar?",
+  "c": "fat guard"
+ },
+ "185": {
+  "t": "Hah! Could it be...",
+  "c": "fat guard"
+ },
+ "186": {
+  "t": "Consider the debt repaid. I'm a nice guy, right?",
+  "c": "Subaru"
+ },
+ "187": {
+  "t": "ANGYAAAAAAA—!!",
+  "c": "fat guard"
+ },
+ "188": {
+  "t": "Alright, revenge complete! Farewell, Gilmore Prison!!",
+  "c": "Subaru"
+ },
+ "189": {
+  "t": "So, this is really goodbye to that prison...",
+  "c": "Zelga"
+ },
+ "190": {
+  "t": "What's this? You got some attachment to the place now that you're leaving?",
+  "c": "Ricardo"
+ },
+ "191": {
+  "t": "I was just hiding behind those walls, you see. Everything there was orderly and predetermined.",
+  "c": "Zelga"
+ },
+ "192": {
+  "t": "But it's strange... I feel excited right now. I have hope.",
+  "c": "Zelga"
+ },
+ "193": {
+  "t": "Only after getting out did I realize I was just afraid of being stained by my own sins...",
+  "c": "Zelga"
+ },
+ "194": {
+  "t": "Running from your sins into a jail cell—that's not much of a life, is it!",
+  "c": "Ricardo"
+ },
+ "195": {
+  "t": "Heh... you're telling me.",
+  "c": "Zelga"
+ },
+ "196": {
+  "t": "Hey, what are you doing! Come on, hurry up!",
+  "c": "Subaru"
+ },
+ "197": {
+  "t": "Yeah... coming!",
+  "c": "Zelga"
+ },
+ "198": {
+  "t": "—Forest near Gilmore Prison, Daytime"
+ },
+ "199": {
+  "t": "Subaru!",
+  "c": "Emilia"
+ },
+ "200": {
+  "t": "Emilia-tan! Thank you! You really saved us!",
+  "c": "Subaru"
+ },
+ "201": {
+  "t": "Emilia-tan, you really are the Goddess of Liberty! Liberty Goddess! My favorite heroine!",
+  "c": "Subaru"
+ },
+ "202": {
+  "t": "Sorry, I don't really understand what you're saying.",
+  "c": "Emilia"
+ },
+ "203": {
+  "t": "Subaru-kun...! I'm so glad you're safe...!",
+  "c": "Rem"
+ },
+ "204": {
+  "t": "Rem, thanks for everything too. Is Ram with Roswaal?",
+  "c": "Subaru"
+ },
+ "205": {
+  "t": "Yes, Lord Roswaal is attending the council at the royal capital, and Sister is accompanying him.",
+  "c": "Rem"
+ },
+ "206": {
+  "t": "So it was your cooperation that made this jailbreak possible...",
+  "c": "Zelga"
+ },
+ "207": {
+  "t": "Let me thank you on behalf of everyone. Thank you.",
+  "c": "Zelga"
+ },
+ "208": {
+  "t": "No, you're very welcome. You were captured for a crime you didn't commit, right? Those guards are awfully clumsy, aren't they...",
+  "c": "Emilia"
+ },
+ "209": {
+  "t": "It's not just clumsiness, you know!? There's a much deeper conspiracy involved here!",
+  "c": "Subaru"
+ },
+ "210": {
+  "t": "Heh, what a funny young lady.",
+  "c": "Zelga"
+ },
+ "211": {
+  "t": "Wait, this isn't the time to be chatting so casually!",
+  "c": "Subaru"
+ },
+ "212": {
+  "t": "The kid's right. If the knights come because of this jailbreak, it's gonna be a real pain.",
+  "c": "Ricardo"
+ },
+ "213": {
+  "t": "We have to clear our names while exposing the evil schemes of Lord Rudal Iglesias to the public.",
+  "c": "Otto"
+ },
+ "214": {
+  "t": "That's why we brought this guy along.",
+  "c": "Zelga"
+ },
+ "215": {
+  "t": "...Ah, guh.",
+  "c": "Godorov"
+ },
+ "216": {
+  "t": "Rudal is at the royal council too, right? Let's go crash their party!",
+  "c": "Subaru"
+ },
+ "217": {
+  "t": "Can we make it in time from here?",
+  "c": "Hetaro"
+ },
+ "218": {
+  "t": "We have the dragon carriage that we arrived in. If we use that, we might just make it.",
+  "c": "Rem"
+ },
+ "219": {
+  "t": "Alright, it's settled! Let's head for a dramatic finale!",
+  "c": "Subaru"
+ },
+ "220": {
+  "t": "You talk a big game! But your face is twitching, you know.",
+  "c": "Ricardo"
+ },
+ "12776": {
+  "t": "Guh...!",
+  "c": "Ricardo"
+ }
+}

@@ -1,0 +1,421 @@
+{
+ "51": {
+  "t": "Well, sacred gold coins are made from rare materials, you see. Ten sacred gold coins are worth nearly twenty gold coins.",
+  "c": "Old Man Rom"
+ },
+ "52": {
+  "t": "Huh. So, what does that mean for the selling price of this insignia?",
+  "c": "Subaru"
+ },
+ "53": {
+  "t": "Well, roughly four times the market value, I'd say.",
+  "c": "Old Man Rom"
+ },
+ "54": {
+  "t": "Four times the value!?",
+  "c": "Subaru"
+ },
+ "55": {
+  "t": "What are you so surprised about? Your 'Metia' alone would fetch at least twenty sacred gold coins. Or maybe even more from a real enthusiast.",
+  "c": "Old Man Rom"
+ },
+ "56": {
+  "t": "I-is that so?",
+  "c": "Subaru"
+ },
+ "57": {
+  "t": "Well, don't worry so much, big brother.",
+  "c": "Felt"
+ },
+ "58": {
+  "t": "This is where the negotiation with the client happens. If you're at a total disadvantage, my profit might shrink too, so...",
+  "c": "Felt"
+ },
+ "59": {
+  "t": "So you're letting me sit at the negotiating table with you?",
+  "c": "Subaru"
+ },
+ "60": {
+  "t": "Well, obviously.",
+  "c": "Felt"
+ },
+ "61": {
+  "t": "...Oh. That's probably my client. I'll go check.",
+  "c": "Felt"
+ },
+ "62": {
+  "t": "—It was revealed that Felt had a client who commissioned the theft, and Subaru decided to bid against them for the insignia. Soon, the client appeared..."
+ },
+ "63": {
+  "t": "—Loot House, Evening"
+ },
+ "64": {
+  "t": "I feel like there are too many outsiders here.",
+  "c": "Woman in Black",
+  "b": [
+   [
+    "Be amazed by her beauty",
+    "Wow, what a beauty! I feel completely out of place here..."
+   ],
+   [
+    "Bring up the topic",
+    "Ah, no, I'm not an outsider..."
+   ]
+  ]
+ },
+ "65": {
+  "t": "What is that supposed to mean?",
+  "c": "Woman in Black"
+ },
+ "66": {
+  "t": "I'd be in trouble if I got stiffed. It's just the wisdom of us weaklings.",
+  "c": "Felt"
+ },
+ "67": {
+  "t": "I understand about the old man, but who is this young man?",
+  "c": "Woman in Black"
+ },
+ "68": {
+  "t": "This kid is Felt's negotiation partner. In other words, your rival.",
+  "c": "Old Man Rom",
+  "b": [
+   [
+    "Ask for fairness",
+    "Old man, be fair!"
+   ],
+   [
+    "Ask for an advantage",
+    "Old man, you're on my side, right?"
+   ]
+  ]
+ },
+ "69": {
+  "t": "Of course. In this business, trust is everything.",
+  "c": "Old Man Rom"
+ },
+ "70": {
+  "t": "...I see, I understand the situation now.",
+  "c": "Woman in Black"
+ },
+ "71": {
+  "t": "Well, with that, let's start the negotiations. I'll sell to whoever pays the most, so keep bidding!",
+  "c": "Felt",
+  "b": [
+   [
+    "Plead",
+    "Please, don't be too greedy. Let's just go with the market price."
+   ],
+   [
+    "Warn",
+    "You're really ruthless... You're going to get stabbed one of these days!"
+   ]
+  ]
+ },
+ "72": {
+  "t": "Don't be a coward! My livelihood is on the line here. I've worked hard for this!",
+  "c": "Felt"
+ },
+ "73": {
+  "t": "I like your personality. Let's begin the negotiations.",
+  "c": "Woman in Black"
+ },
+ "74": {
+  "t": "Ha! I'm not doing this for fun! Besides, I'm not clumsy enough to get stabbed.",
+  "c": "Felt"
+ },
+ "75": {
+  "t": "Don't say such naive things. Well, just trust my judgment and negotiate with confidence.",
+  "c": "Old Man Rom"
+ },
+ "76": {
+  "t": "Oh, how clever. But we are supposed to be having an important business discussion, aren't we?",
+  "c": "Woman in Black"
+ },
+ "77": {
+  "t": "There's a proper way to do things, isn't there? I'd be thrilled if that 'Metia' sold for more than this insignia, though.",
+  "c": "Felt"
+ },
+ "78": {
+  "t": "I'm not that greedy. It's a separate matter, simple as that.",
+  "c": "Felt"
+ },
+ "79": {
+  "t": "I don't know the details myself, but it's a rare item you don't see every day.",
+  "c": "Giant Old Man"
+ },
+ "80": {
+  "t": "Old Man Rom, you mean that 'Metia'?",
+  "c": "Felt"
+ },
+ "81": {
+  "t": "O-oh!?",
+  "c": "Giant Old Man"
+ },
+ "82": {
+  "t": "Whoa! What was that sound? It's so bright!",
+  "c": "Felt"
+ },
+ "83": {
+  "t": "Barter? I only accept money.",
+  "c": "Felt"
+ },
+ "72149": {
+  "t": "Poison",
+  "c": "Felt"
+ },
+ "1": {
+  "t": "Having opened up to the owner of the loot house, Subaru decided to wait for Felt outside."
+ },
+ "2": {
+  "t": "— In front of the loot house, evening"
+ },
+ "3": {
+  "t": "Hey, mister, what are you doing in a place like this?",
+  "c": "???"
+ },
+ "4": {
+  "t": "You're sitting in the way, it's annoying.",
+  "c": "Felt"
+ },
+ "5": {
+  "t": "Felt!",
+  "c": "Subaru"
+ },
+ "6": {
+  "t": "Huh? Do you know me?",
+  "c": "Felt"
+ },
+ "7": {
+  "t": "Know you? I was waiting for you!",
+  "c": "Subaru"
+ },
+ "8": {
+  "t": "Or rather, don't you happen to remember me?",
+  "c": "Subaru"
+ },
+ "9": {
+  "t": "—? Have we met somewhere? Even so, unless it was a pretty shocking meeting, I don't have the time to remember every face.",
+  "c": "Felt"
+ },
+ "10": {
+  "t": "It was pretty shocking, but... well, never mind that. I want to negotiate about the insignia you have.",
+  "c": "Subaru"
+ },
+ "11": {
+  "t": "Oh, is that it? In that case, I'll hear you out. Just wait a second...",
+  "c": "Felt"
+ },
+ "12": {
+  "t": "To a giant rat,",
+  "c": "Giant Old Man"
+ },
+ "13": {
+  "t": "To the White Whale,",
+  "c": "Giant Old Man"
+ },
+ "14": {
+  "t": "A fishing hook.",
+  "c": "Felt"
+ },
+ "15": {
+  "t": "To our blue dragon.",
+  "c": "Giant Old Man"
+ },
+ "16": {
+  "t": "Damn it.",
+  "c": "Felt"
+ },
+ "17": {
+  "t": "Alright, come in.",
+  "c": "Giant Old Man"
+ },
+ "18": {
+  "t": "Sorry to keep you waiting, Old Man Rom. The guy was surprisingly persistent. It took a while to shake him off.",
+  "c": "Felt"
+ },
+ "19": {
+  "t": "— Loot house, evening"
+ },
+ "20": {
+  "t": "So, you want this insignia, right? How much are you paying, mister?",
+  "c": "Felt",
+  "b": [
+   [
+    "I have no money",
+    "Honestly, I don't have any money. But I have something I can trade for it!"
+   ],
+   [
+    "I have goods",
+    "Sorry, but I'm currently broke. Let's make this a barter deal! I promise you won't regret it!"
+   ]
+  ]
+ },
+ "21": {
+  "t": "Huh? What's that supposed to mean?",
+  "c": "Felt"
+ },
+ "22": {
+  "t": "Just wait.",
+  "c": "Subaru"
+ },
+ "23": {
+  "t": "Behold, the magical tool that freezes the time of all things: the 'Mobile Phone'!",
+  "c": "Subaru"
+ },
+ "24": {
+  "t": "What is that...?",
+  "c": "Felt"
+ },
+ "25": {
+  "t": "The time of all things... You've started saying strange things again.",
+  "c": "Giant Old Man",
+  "b": [
+   [
+    "Surprise them",
+    "Eat this! 9-shot burst mode!"
+   ],
+   [
+    "Give a warning",
+    "I'm going to capture your time and show it to you, so watch closely."
+   ]
+  ]
+ },
+ "26": {
+  "t": "W-what was that?! Stop doing suspicious things!",
+  "c": "Felt"
+ },
+ "27": {
+  "t": "You, are you trying to kill me?! Don't underestimate an old man!",
+  "c": "Giant Old Man"
+ },
+ "28": {
+  "t": "My bad, my bad, I surprised you too much. It's harmless, so calm down, take a deep breath, dance a little, and then look at this.",
+  "c": "Subaru"
+ },
+ "29": {
+  "t": "This is... my and Felt's faces. What kind of magic trick is this?",
+  "c": "Giant Old Man"
+ },
+ "30": {
+  "t": "I told you, didn't I? I used this tool to capture your time and trap it inside.",
+  "c": "Subaru"
+ },
+ "31": {
+  "t": "I've never seen it before, but... is this what they call a 'Meteor'?",
+  "c": "Giant Old Man",
+  "b": [
+   [
+    "Confirm",
+    "...'Meteor'? Is that what this is called?"
+   ],
+   [
+    "Go with the flow",
+    "You've heard of it! Yes, that's it! How about it, it's worth a high price, right?"
+   ]
+  ]
+ },
+ "32": {
+  "t": "Hmm, indeed, this is rare. There's no doubt it will sell for a high price.",
+  "c": "Giant Old Man"
+ },
+ "33": {
+  "t": "Old Man Rom, a 'Meteor', you mean that one?",
+  "c": "Felt"
+ },
+ "34": {
+  "t": "Yes, it's a tool that allows even those who aren't mages—those whose gates aren't open—to use magic.",
+  "c": "Old Man Rom"
+ },
+ "35": {
+  "t": "— With Felt appearing and the 'Mobile Phone' being accepted as a valuable 'Meteor', the exchange negotiations seemed to be going smoothly, but..."
+ },
+ "36": {
+  "t": "— Loot house, evening"
+ },
+ "37": {
+  "t": "Even for me, this is the first time I've handled a 'Meteor'...",
+  "c": "Old Man Rom"
+ },
+ "38": {
+  "t": "To be blunt, there's no comparison. I think this insignia is worth a lot of money, but there's no doubt the 'Meteor' is worth even more.",
+  "c": "Old Man Rom"
+ },
+ "39": {
+  "t": "Really?!",
+  "c": "Felt"
+ },
+ "40": {
+  "t": "Then it's settled. I'll trade this 'Mobile Phone' for the insignia! Yes! Negotiation complete.",
+  "c": "Subaru"
+ },
+ "41": {
+  "t": "Nope, not yet.",
+  "c": "Felt",
+  "b": [
+   [
+    "Greedy",
+    "Are you still trying to squeeze more out of me? Even if you shake me upside down, nothing else will come out."
+   ],
+   [
+    "Dishonest",
+    "Hey, hey, are you doubting Old Man Rom's assessment?"
+   ]
+  ]
+ },
+ "42": {
+  "t": "I admit that 'Meteor' thing is worth money. But...",
+  "c": "Felt"
+ },
+ "43": {
+  "t": "You're not the only person I'm negotiating with.",
+  "c": "Felt"
+ },
+ "44": {
+  "t": "In the first place, the reason I swiped this insignia was because I was asked to.",
+  "c": "Felt",
+  "b": [
+   [
+    "Surprised",
+    "Are you serious? So the theft request was a prior commitment..."
+   ],
+   [
+    "Incite",
+    "A request... can't you cancel that? You know, make up some excuse or something."
+   ]
+  ]
+ },
+ "45": {
+  "t": "That's how it is. For me, it just means one more person to negotiate with.",
+  "c": "Felt"
+ },
+ "46": {
+  "t": "In short, you're going to sell it to whoever pays more, right? You're a tough one. ...So, Old Man Rom, what are my chances?",
+  "c": "Subaru"
+ },
+ "47": {
+  "t": "That depends on how much Felt agreed to with that client.",
+  "c": "Old Man Rom"
+ },
+ "48": {
+  "t": "As it happens, the deal is to trade this for ten holy gold coins.",
+  "c": "Felt",
+  "b": [
+   [
+    "Value of holy gold coins",
+    "Ten holy gold coins... I'm not really sure about the market rate, but..."
+   ],
+   [
+    "Value of the insignia",
+    "Is that a lot for the selling price of this insignia?"
+   ]
+  ]
+ },
+ "49": {
+  "t": "Well, if it were me, I'd probably smooth it over for four or five gold coins.",
+  "c": "Old Man Rom"
+ },
+ "50": {
+  "t": "Then the purchase price is simply doubled. The other party is quite serious, too.",
+  "c": "Subaru"
+ }
+}

@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; form-action 'none'; base-uri 'none'">
+<title>Re:Zero Lost in Memories — ReCollectioN</title>
+<style>
+  :root { color-scheme: dark; color: #f9f4ff; font-family: "Segoe UI", "Yu Gothic UI", sans-serif; background: #100d18; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100vh; display: grid; grid-template-rows: auto 1fr;
+    background: radial-gradient(ellipse at 50% 30%, #352140 0%, transparent 56%),
+      radial-gradient(ellipse at 85% 100%, #252647 0%, transparent 58%), linear-gradient(145deg,#140d19,#121320 60%,#171021);
+  }
+  body::before {
+    position: fixed; inset: 0; content: ""; pointer-events: none;
+    background: linear-gradient(120deg, transparent 47%, #c6a9e813 47.1%, transparent 47.5%,
+      transparent 56%, #c6a9e811 56.1%, transparent 56.5%);
+    opacity: .7;
+  }
+  header { padding: 24px clamp(20px, 5vw, 60px) 0; display: flex; justify-content: flex-end; }
+  select, button {
+    font: inherit; color: inherit; border: 1px solid #78678b; border-radius: 9px;
+    background: #231a30; padding: .65rem .9rem;
+  }
+  button { cursor: pointer; }
+  button:hover:not(:disabled) { background: #3b294e; border-color: #c6a8df; }
+  button:focus-visible, select:focus-visible { outline: 2px solid #f0bce3; outline-offset: 4px; }
+  button:disabled { opacity: .55; cursor: default; }
+  main { align-self: center; width: min(700px, calc(100% - 40px)); margin: 12px auto clamp(24px, 7vh, 68px); position: relative; }
+  h1 { font: 600 clamp(44px, 9vw, 98px)/.95 Georgia, "Yu Mincho", serif; margin: 0; text-align: center; text-shadow: 0 8px 44px #090614; }
+  h1 b { color: #f5badb; font-weight: inherit; }
+  h1 small { display: block; margin: .56em 0 0; font-size: .27em; line-height: 1.3; letter-spacing: .13em; }
+  .edition { color: #f5c6e8; font-size: clamp(15px, 2.5vw, 25px); letter-spacing: .16em; text-align: center; margin: 14px 0 clamp(24px, 6vh, 52px); }
+  article { padding: clamp(17px, 4vw, 30px); border: 1px solid #7b628f; border-radius: 16px; background: #1b1528e8; box-shadow: 0 20px 60px #07050d70; }
+  .versions { color: #e2ccee; font-size: .95rem; line-height: 1.5; margin: 0; }
+  .status { min-height: 1.6em; font-size: 1.06rem; line-height: 1.45; margin: .7rem 0; }
+  .detail { color: #e3b7c8; overflow-wrap: anywhere; font-size: .88rem; margin: 0 0 .5rem; max-height: 5em; overflow: auto; }
+  .version-note { color: #c9b8db; font-size: .93rem; line-height: 1.45; margin: 0; }
+  .actions { display: flex; flex-wrap: wrap; gap: .58rem; margin-top: 1rem; }
+  .primary { background: #74478b; border-color: #c49ed5; font-weight: 650; }
+  .primary:hover:not(:disabled) { background: #88569c; }
+  progress { width: 100%; height: 12px; margin-top: .75rem; accent-color: #e2a9d7; }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<header>
+<select id="locale" aria-label="Language">
+  <option value="en">English</option><option value="ru">Русский</option><option value="ja">日本語</option>
+</select>
+</header>
+<main>
+  <h1><b>Re:</b>Zero <small>Lost in Memories</small></h1>
+  <p class="edition">ReCollectioN</p>
+  <article>
+    <p class="versions" id="versions"></p>
+    <p class="status" id="status" role="status">Checking versions…</p>
+    <p class="detail" id="detail" hidden></p>
+    <p class="version-note" id="note" hidden></p>
+    <progress id="progress" max="1000" hidden></progress>
+    <div class="actions">
+      <button type="button" class="primary" id="play" hidden></button>
+      <button type="button" id="install" hidden></button>
+      <button type="button" id="choose" hidden></button>
+      <button type="button" id="check" hidden></button>
+      <button type="button" id="cancel" hidden></button>
+    </div>
+  </article>
+</main>
+<script>
+const labels = {
+  en: {
+    language: 'Language', base: 'Base game', addOn: 'Add-on', missing: 'Not installed', local: 'Local game folder',
+    play: 'Play', install: 'Install', update: 'Update', choose: 'Choose game folder', check: 'Check for updates', cancel: 'Cancel',
+    checking: 'Checking versions…', preparing: 'Preparing installation…', opening: 'Opening the game…',
+    ready: 'Ready to play.', start: 'Install the game or choose an existing copy.', available: 'Packages available',
+    size: 'Download size', offline: 'Update server unavailable. Using the bundled release catalog.',
+    cancelled: 'Stopped. Click Install or Update to resume.',
+    checkError: 'Could not check for updates.', folderError: 'No compatible game files found in that folder.',
+    installError: 'Installation failed. You can retry.', playError: 'The game could not start.',
+    extractBase: 'Extracting game assets…', extractAddOn: 'Extracting the add-on…', verify: 'Verifying', download: 'Downloading',
+  },
+  ru: {
+    language: 'Язык', base: 'База игры', addOn: 'Дополнение', missing: 'Не установлено', local: 'Локальная папка игры',
+    play: 'Играть', install: 'Установить', update: 'Обновить', choose: 'Выбрать папку игры', check: 'Проверить обновления', cancel: 'Отменить',
+    checking: 'Проверяем версии…', preparing: 'Подготовка установки…', opening: 'Запускаем игру…',
+    ready: 'Игра готова к запуску.', start: 'Установите игру или выберите уже распакованную копию.', available: 'Доступны пакеты',
+    size: 'Объём загрузки', offline: 'Сервер обновлений недоступен. Используется комплектный каталог.',
+    cancelled: 'Загрузка остановлена. Нажмите кнопку установки или обновления, чтобы продолжить.',
+    checkError: 'Не удалось проверить обновления.', folderError: 'В выбранной папке не найдены файлы игры.',
+    installError: 'Установка не завершилась. Можно повторить попытку.', playError: 'Не удалось запустить игру.',
+    extractBase: 'Распаковываем ресурсы игры…', extractAddOn: 'Распаковываем дополнение…', verify: 'Проверяем', download: 'Загружаем',
+  },
+  ja: {
+    language: '言語', base: 'ゲーム本体', addOn: '追加パック', missing: '未インストール', local: 'ローカルのゲームフォルダー',
+    play: 'プレイ', install: 'インストール', update: '更新', choose: 'ゲームフォルダーを選択', check: '更新を確認', cancel: 'キャンセル',
+    checking: 'バージョンを確認中…', preparing: 'インストールを準備中…', opening: 'ゲームを起動中…',
+    ready: 'プレイできます。', start: 'ゲームをインストールするか、既存のフォルダーを選択してください。', available: '利用可能なパック',
+    size: 'ダウンロード容量', offline: '更新サーバーに接続できません。同梱のカタログを使用しています。',
+    cancelled: '停止しました。インストールまたは更新を押すと再開します。',
+    checkError: '更新を確認できませんでした。', folderError: '選択したフォルダーにゲームが見つかりません。',
+    installError: 'インストールできませんでした。再試行できます。', playError: 'ゲームを起動できませんでした。',
+    extractBase: 'ゲームデータを展開中…', extractAddOn: '追加パックを展開中…', verify: '確認中', download: 'ダウンロード中',
+  },
+};
+const byId = id => document.getElementById(id);
+const actions = ['play','install','choose','check','cancel'];
+for (const id of actions) byId(id).onclick = () => window.chrome.webview.postMessage(id);
+byId('locale').onchange = event => window.chrome.webview.postMessage('lang:' + event.target.value);
+function render(s) {
+  const l = labels[s.language] || labels.en;
+  document.documentElement.lang = s.language;
+  byId('locale').value = s.language;
+  byId('locale').setAttribute('aria-label', l.language);
+  const format = size => new Intl.NumberFormat(s.language, { style: 'unit', unit: size >= 1e9 ? 'gigabyte' : 'megabyte',
+    unitDisplay: 'short', maximumFractionDigits: 2 }).format(size / (size >= 1e9 ? 1e9 : 1e6));
+  byId('versions').textContent = l.base + ' · ' + (s.hasLocalBase ? l.local : s.baseVersion || l.missing) +
+    '    /    ' + l.addOn + ' · ' + (s.addOnVersion || l.missing);
+  const transfer = s.transfer;
+  const progress = byId('progress');
+  progress.hidden = !s.busy;
+  if (transfer?.total > 0) {
+    progress.value = Math.min(1000, 1000 * transfer.current / transfer.total);
+    progress.setAttribute('aria-label', l[transfer.phase]);
+  } else progress.removeAttribute('value');
+  byId('status').textContent = transfer
+    ? l[transfer.phase] + (transfer.name ? ' ' + transfer.name : '') +
+      (transfer.total ? ' · ' + format(transfer.current) + ' / ' + format(transfer.total) : '')
+    : l[s.status] || (s.canInstall ? l.available + ' · ' + l.size + ' ' + format(s.packageBytes)
+                                   : s.canPlay ? l.ready : l.start);
+  byId('detail').hidden = !s.error;
+  byId('detail').textContent = s.error || '';
+  byId('note').hidden = !s.offline && !s.canInstall;
+  byId('note').textContent = [
+    s.canInstall ? l.base + ' ' + s.baseAvailable + ' · ' + l.addOn + ' ' + s.addOnAvailable : '',
+    s.offline ? l.offline : '',
+  ].filter(Boolean).join(' · ');
+  for (const id of actions) {
+    byId(id).hidden = id === 'play' ? !s.canPlay : id === 'install' ? !s.canInstall : id === 'cancel' ? !s.busy : s.opening;
+    byId(id).disabled = id === 'check' ? s.checking || s.busy : id === 'choose' ? s.busy : false;
+    byId(id).textContent = id === 'install' && s.canPlay ? l.update : l[id];
+  }
+  byId('install').classList.toggle('primary', !s.canPlay);
+}
+window.chrome.webview.addEventListener('message', event => render(event.data));
+window.chrome.webview.postMessage('ready');
+</script>
+</body>
+</html>
