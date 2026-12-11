@@ -63,6 +63,7 @@ sealed class SetupWindow : Form
     private static readonly JsonSerializerOptions PacketOptions = new(JsonSerializerDefaults.Web);
     private static readonly string[] Languages = ["en", "ru", "ja"];
     private const string SetupOrigin = "https://recollection.invalid/startup.html";
+    private const string SetupBgOrigin = "https://recollection.invalid/bg.jpg";
     private readonly Installer installer;
     private readonly string root;
     private readonly Action releaseMutex;
@@ -70,7 +71,7 @@ sealed class SetupWindow : Form
     private readonly WebView2 web = new()
     {
         Dock = DockStyle.Fill,
-        DefaultBackgroundColor = Color.FromArgb(19, 14, 29),
+        DefaultBackgroundColor = Color.FromArgb(12, 9, 22),
     };
     private readonly CancellationTokenSource lifetime = new();
     private CancellationTokenSource? activeInstall;
@@ -188,18 +189,36 @@ sealed class SetupWindow : Form
                   }, { once: true });
                 }
                 """);
-            using var resource = Assembly.GetExecutingAssembly().GetManifestResourceStream("ReCollectioN.Startup.html")
+            var assembly = Assembly.GetExecutingAssembly();
+            using var resource = assembly.GetManifestResourceStream("ReCollectioN.Startup.html")
                 ?? throw new InvalidOperationException("Startup page not found.");
             using var markup = new MemoryStream();
             await resource.CopyToAsync(markup);
             var page = markup.ToArray();
+
+            byte[]? bgBytes = null;
+            using (var bgResource = assembly.GetManifestResourceStream("ReCollectioN.StartupBg.jpg"))
+            {
+                if (bgResource is not null)
+                {
+                    using var bgStream = new MemoryStream();
+                    await bgResource.CopyToAsync(bgStream);
+                    bgBytes = bgStream.ToArray();
+                }
+            }
+
             core.AddWebResourceRequestedFilter(
                 SetupOrigin, CoreWebView2WebResourceContext.Document, CoreWebView2WebResourceRequestSourceKinds.Document);
+            core.AddWebResourceRequestedFilter(
+                SetupBgOrigin, CoreWebView2WebResourceContext.Image, CoreWebView2WebResourceRequestSourceKinds.All);
             core.WebResourceRequested += (_, args) =>
             {
                 if (args.Request.Uri == SetupOrigin && args.Request.Method == "GET")
                     args.Response = environment.CreateWebResourceResponse(
                         new MemoryStream(page, writable: false), 200, "OK", "Content-Type: text/html; charset=utf-8");
+                else if (bgBytes is not null && args.Request.Uri == SetupBgOrigin && args.Request.Method == "GET")
+                    args.Response = environment.CreateWebResourceResponse(
+                        new MemoryStream(bgBytes, writable: false), 200, "OK", "Content-Type: image/jpeg");
             };
             core.Navigate(SetupOrigin);
         }
