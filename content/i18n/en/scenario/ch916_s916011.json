@@ -1,0 +1,710 @@
+{
+ "82379": {
+  "t": "――――",
+  "c": "Priscilla"
+ },
+ "49494": {
+  "t": "――――！",
+  "c": "Subaru"
+ },
+ "52828": {
+  "t": "――――",
+  "c": "Emilia"
+ },
+ "21898": {
+  "t": "――――",
+  "c": "Priscilla"
+ },
+ "111015": {
+  "t": "――――",
+  "c": "Priscilla"
+ },
+ "125234": {
+  "t": "――――",
+  "c": "Priscilla"
+ },
+ "21": {
+  "t": "...That's absurd.",
+  "c": "Subaru"
+ },
+ "22": {
+  "t": "Is that so, jester? After speaking with such bravado...",
+  "c": "Priscilla"
+ },
+ "23": {
+  "t": "Cut the crap! Two straight flushes in a row—",
+  "c": "Subaru"
+ },
+ "24": {
+  "t": "...Could he be doing something dirty, like Petelgeus?",
+  "c": "Subaru"
+ },
+ "25": {
+  "t": "There was no sign that he was switching cards with Priscilla mid-game.",
+  "c": "Subaru"
+ },
+ "26": {
+  "t": "Then something must be hidden in the cards—",
+  "c": "Subaru"
+ },
+ "27": {
+  "t": "It seems you are making quite the conjecture, but I, a concubine, commit no such tricks.",
+  "c": "Priscilla"
+ },
+ "28": {
+  "t": "I merely drew cards and made a hand, nothing more.",
+  "c": "Priscilla"
+ },
+ "29": {
+  "t": "...You make it sound so simple.",
+  "c": "Subaru"
+ },
+ "30": {
+  "t": "But even if he were doing something, I couldn't see it. What do I do—how am I supposed to—",
+  "c": "Subaru"
+ },
+ "31": {
+  "t": "Shall we end it here? If you wish to flee, I, a concubine, shall not hold you back.",
+  "c": "Priscilla"
+ },
+ "32": {
+  "t": "It would be fine to admire your diminished chips and depart with the half-demon.",
+  "c": "Priscilla"
+ },
+ "33": {
+  "t": "—No, I won't let a taunt like that shake me.",
+  "c": "Subaru"
+ },
+ "34": {
+  "t": "Thinking about the chips, if I'm going to draw, then here.",
+  "c": "Subaru"
+ },
+ "35": {
+  "t": "But, I—",
+  "c": "Subaru"
+ },
+ "36": {
+  "t": "What is it, jester? Answer me quickly.",
+  "c": "Priscilla"
+ },
+ "37": {
+  "t": "—I'll do it. We continue.",
+  "c": "Subaru"
+ },
+ "38": {
+  "t": "Ho, is that so? You shall lose all the chips you have left, you know?",
+  "c": "Priscilla"
+ },
+ "39": {
+  "t": "I'm not afraid of running out of chips.",
+  "c": "Subaru"
+ },
+ "40": {
+  "t": "I'm just afraid that hearing Emilia talk like that will leave me unable to do anything.",
+  "c": "Subaru"
+ },
+ "41": {
+  "t": "I'll fight. Whatever it takes, I'll make you take back what you said――!",
+  "c": "Subaru"
+ },
+ "43": {
+  "t": "――Very well. Then, for the final contest—deal the cards.",
+  "c": "Priscilla"
+ },
+ "44": {
+  "t": "Yes!",
+  "c": "dealer"
+ },
+ "45": {
+  "t": "……What are these cards? There are some huge hands here, but play them wrong and I've got nothing.",
+  "c": "Subaru"
+ },
+ "46": {
+  "t": "Priscilla's expression――|",
+  "c": "Subaru"
+ },
+ "47": {
+  "t": "Are you curious about my hand?",
+  "c": "Priscilla"
+ },
+ "48": {
+  "t": "No, not at all. I just thought maybe your luck had finally run out over there.",
+  "c": "Subaru"
+ },
+ "49": {
+  "t": "How unfortunate. I was dealt a hand that requires no exchange.",
+  "c": "Priscilla"
+ },
+ "50": {
+  "t": "Right. Just don't regret it later.",
+  "c": "Subaru"
+ },
+ "51": {
+  "t": "……The Priscilla from a moment ago exchanged her cards for a straight flush.",
+  "c": "Subaru"
+ },
+ "52": {
+  "t": "Can't tell whether she didn't exchange them as a bluff or whether she judged it more safely――",
+  "c": "Subaru"
+ },
+ "53": {
+  "t": "If I just gather the right pieces, I can win. To do that—",
+  "c": "Subaru",
+  "b": [
+   [
+    "Trust in Tsuki",
+    "Tsuki shouldn't be dead yet, right? I'll believe in the power of a trickster!"
+   ],
+   [
+    "Cheat",
+    "...It's not the honorable way to do it, but I'll gather the cards through sheer desperation."
+   ]
+  ]
+ },
+ "54": {
+  "t": "……Please. Come to me, the cards that will lead me to victory――!",
+  "c": "Subaru"
+ },
+ "55": {
+  "t": "With these, I might be able to do it, maybe……?",
+  "c": "Subaru"
+ },
+ "56": {
+  "t": "It's not the best, but if Priscilla is playing defensively, there's a chance I can beat her.",
+  "c": "Subaru"
+ },
+ "57": {
+  "t": "Are you ready, jester?",
+  "c": "Priscilla"
+ },
+ "58": {
+  "t": "Yeah, watch this. My hand to turn the tide of fate!",
+  "c": "Subaru"
+ },
+ "59": {
+  "t": "My hand is――a flush!",
+  "c": "Subaru"
+ },
+ "60": {
+  "t": "Now, Priscilla—what's your hand?",
+  "c": "Subaru"
+ },
+ "61": {
+  "t": "――As I thought, this world was made to suit my convenience.",
+  "c": "Priscilla"
+ },
+ "82": {
+  "t": "Waaah!",
+  "c": "Subaru"
+ },
+ "83": {
+  "t": "...A private room?",
+  "c": "Subaru"
+ },
+ "84": {
+  "t": "Relax, no need to worry. The princess didn't give me any such orders, and I'm not going to take you to a private room.",
+  "c": "Al"
+ },
+ "85": {
+  "t": "U...Uwaaaah!",
+  "c": "Subaru"
+ },
+ "86": {
+  "t": "It happened. Well... the stars just weren't on my side.",
+  "c": "Al"
+ },
+ "87": {
+  "t": "...Subaru.",
+  "c": "Emilia"
+ },
+ "88": {
+  "t": "...Sorry, sorry, Emilia-tan.",
+  "c": "Subaru"
+ },
+ "89": {
+  "t": "He said something so awful, and I couldn't make him take it back...",
+  "c": "Subaru"
+ },
+ "90": {
+  "t": "Don't worry about it. Subaru fought for me, after all.",
+  "c": "Emilia"
+ },
+ "91": {
+  "t": "Thank you for getting angry on my behalf, Subaru.",
+  "c": "Emilia"
+ },
+ "92": {
+  "t": "Emilia-tan... And, besides, that's not...",
+  "c": "Subaru"
+ },
+ "93": {
+  "t": "The chips—all of them are gone!",
+  "c": "Subaru"
+ },
+ "94": {
+  "t": "...Yes, that's true.",
+  "c": "Emilia"
+ },
+ "95": {
+  "t": "He was winning so badly, it doesn't feel real! But this is reality, and it isn't a lie!",
+  "c": "Subaru"
+ },
+ "96": {
+  "t": "I can't buy anything!",
+  "c": "Subaru"
+ },
+ "97": {
+  "t": "How noisy you are, Balthus.",
+  "c": "Ram"
+ },
+ "98": {
+  "t": "Listen to me, Ram, I'm totally done for!",
+  "c": "Subaru"
+ },
+ "99": {
+  "t": "When I won, I wanted to buy the prize ring for Emilia-tan.",
+  "c": "Subaru"
+ },
+ "100": {
+  "t": "A hero's journey is safer with stronger equipment. But... no way!",
+  "c": "Subaru"
+ },
+ "101": {
+  "t": "Subaru, don't let your guard down. You really don't need to care about it so much.",
+  "c": "Emilia"
+ },
+ "1": {
+  "t": "―― Subaru ends up having a poker showdown with casino owner Priscilla. Just who will the goddess of fortune smile upon...?"
+ },
+ "2": {
+  "t": "―― Bariel Town Casino - Day"
+ },
+ "3": {
+  "t": "Subaru, are you okay...?",
+  "c": "Emilia"
+ },
+ "4": {
+  "t": "Even if the opponent is the gambling hall's master, I believe Subaru-kun will win!",
+  "c": "Rem"
+ },
+ "5": {
+  "t": "But, um... how do you win or lose at po-ker?",
+  "c": "Emilia"
+ },
+ "6": {
+  "t": "If I recall, you win by making a strong hand, right?",
+  "c": "Rem"
+ },
+ "7": {
+  "t": "Yeah. Poker is a clash of strong hands. You draw cards, and whoever completes the stronger hand wins.",
+  "c": "Al"
+ },
+ "8": {
+  "t": "How do you judge the strength of a hand?",
+  "c": "Emilia"
+ },
+ "9": {
+  "t": "I heard you pull on each other's cards, and the one that tears has the weaker hand.",
+  "c": "Rem"
+ },
+ "10": {
+  "t": "I see! So you have to discern which cards are sturdy... it's deeper than I thought.",
+  "c": "Emilia"
+ },
+ "11": {
+  "t": "That's not \"I see\" at all! What world's poker is that!?",
+  "c": "Al"
+ },
+ "12": {
+  "t": "Listen. A hand is matching card colors, or having numbers in sequence, things like that.",
+  "c": "Al"
+ },
+ "13": {
+  "t": "Right... so it's not a pulling contest.",
+  "c": "Emilia"
+ },
+ "14": {
+  "t": "You judge by the pictures/patterns... how disappointing.",
+  "c": "Rem"
+ },
+ "15": {
+  "t": "You're that disappointed!? Sorry!? Sorry for crushing your poker dream!",
+  "c": "Al"
+ },
+ "16": {
+  "t": "Anyway, you make hands. If you're not confident in your hand, you fold. Strong players thoroughly do these two things.",
+  "c": "Al"
+ },
+ "17": {
+  "t": "So luck and composure are important. In other words, Subaru-kun has a chance to win, too.",
+  "c": "Rem"
+ },
+ "18": {
+  "t": "Well, luck can't be helped, but poker has its mind games.",
+  "c": "Al"
+ },
+ "19": {
+  "t": "I'll watch to see how far bro can go against the princess.",
+  "c": "Al"
+ },
+ "20": {
+  "t": "Here I go, Priscilla. I'll wipe that composure off your face right now!",
+  "c": "Subaru"
+ },
+ "102": {
+  "t": "That's right. Gambling is all about luck. Something like this will never lower Subaru-kun's worth!",
+  "c": "Rem"
+ },
+ "103": {
+  "t": "No, it's fine. I'm just—",
+  "c": "Subaru"
+ },
+ "104": {
+  "t": "For starters, Ram had already bought up all of those rings.",
+  "c": "Ram"
+ },
+ "105": {
+  "t": "Huh?",
+  "c": "Subaru"
+ },
+ "106": {
+  "t": "With this, your journey from here on out should get a little easier. What are you spacing out about, Balthus?",
+  "c": "Ram"
+ },
+ "107": {
+  "t": "Ram, you... Did you win?",
+  "c": "Subaru"
+ },
+ "108": {
+  "t": "You can see for yourself. There's not even room to set foot amid the mountain of chips.",
+  "c": "Ram"
+ },
+ "109": {
+  "t": "Y-You'd never been to a casino before. I can't believe you hit such a jackpot...",
+  "c": "Subaru"
+ },
+ "110": {
+  "t": "I said Ram had no luck, Balthus. But what a shame—I do have plenty of it.",
+  "c": "Ram"
+ },
+ "111": {
+  "t": "After all, it's Ram—the 'Moon Goddess' who shines brilliantly in this casino.",
+  "c": "Ram"
+ },
+ "112": {
+  "t": "W-Wow! The moment I put on the ring, my body felt lighter!",
+  "c": "Emilia"
+ },
+ "113": {
+  "t": "This ring is brimming with power! With it, I can protect everyone!",
+  "c": "Rem"
+ },
+ "114": {
+  "t": "...I managed to achieve my original goal, at least.",
+  "c": "Subaru"
+ },
+ "116": {
+  "t": "Hey, looks like you've pulled yourself together, brother.",
+  "c": "Al"
+ },
+ "117": {
+  "t": "...It's thanks to Ram, my companion, winning for me.",
+  "c": "Subaru"
+ },
+ "118": {
+  "t": "Don't sweat the details. We brothers won, so take all of it.",
+  "c": "Al"
+ },
+ "119": {
+  "t": "...No, I lost. I can't even do anything useful at a time like this. I'm useless in this party.",
+  "c": "Subaru"
+ },
+ "120": {
+  "t": "You're being way too self-deprecating!?",
+  "c": "Al"
+ },
+ "121": {
+  "t": "Because a good-for-nothing like me has no combat skills, can only do pointless things, and can't be useful for anything...",
+  "c": "Subaru"
+ },
+ "122": {
+  "t": "Ah, I get it. That's it, brother—you need a mood maker too, right?",
+  "c": "Al"
+ },
+ "123": {
+  "t": "So, bro, how about you liven up the party and keep the journey running smoothly?",
+  "c": "Al"
+ },
+ "124": {
+  "t": "I could do that too! Yeah, right, you're good at that! Al, what do you do for a living?!",
+  "c": "Subaru"
+ },
+ "125": {
+  "t": "Ah, don't get involved. Seriously, fine, I get it. I don't know if it'll comfort you, though—",
+  "c": "Al"
+ },
+ "126": {
+  "t": "I'll show you. My hidden profession.",
+  "c": "Al"
+ },
+ "127": {
+  "t": "Hey, what's in that room of yours—",
+  "c": "Subaru"
+ },
+ "128": {
+  "t": "Princess-san, I wanna play with the cute girl, so gimme some—bwahaha!?",
+  "c": "Al"
+ },
+ "129": {
+  "t": "Insolent wretch. Do not enter my chambers without permission.",
+  "c": "Priscilla"
+ },
+ "130": {
+  "t": "W-wait, bro...",
+  "c": "Al"
+ },
+ "131": {
+  "t": "N-no way! You were just pretending to be a playboy all along!",
+  "c": "Subaru"
+ },
+ "40773": {
+  "t": "—!",
+  "c": "Subaru"
+ },
+ "29473": {
+  "t": "—!",
+  "c": "Subaru"
+ },
+ "82797": {
+  "t": "—!",
+  "c": "Subaru"
+ },
+ "100054": {
+  "t": "The playing cards Ram bought me when we came to this town...",
+  "c": "Subaru"
+ },
+ "100055": {
+  "t": "I'll swap out my hand and make the best hand I possibly can—!",
+  "c": "Subaru"
+ },
+ "100056": {
+  "t": "With a straight flush, I should definitely win for once.",
+  "c": "Subaru"
+ },
+ "100057": {
+  "t": "What's the matter, jester? You've been thinking for quite some time.",
+  "c": "Priscilla"
+ },
+ "100058": {
+  "t": "Oh, I was just thinking about how to spend the chips if I win big.",
+  "c": "Subaru"
+ },
+ "100059": {
+  "t": "A pointless endeavor. Is that what Al would call \"counting chickens before they hatch\"?",
+  "c": "Priscilla"
+ },
+ "100060": {
+  "t": "I might be hunting a big tanuki, you know. I can be allowed a little hope, can't I?",
+  "c": "Subaru"
+ },
+ "100061": {
+  "t": "Hm. Hoping is your own business, but are you not going to exchange your cards?",
+  "c": "Priscilla"
+ },
+ "100062": {
+  "t": "Of course I'm going! Three cards to exchange.",
+  "c": "Subaru"
+ },
+ "136276": {
+  "t": "――Hup!",
+  "c": "Subaru"
+ },
+ "100063": {
+  "t": "...All right, that was a perfect finish. Even I was surprised at how smoothly I pulled it off.",
+  "c": "Subaru"
+ },
+ "100064": {
+  "t": "No matter how hard you stare, you couldn't have seen what I just did――",
+  "c": "Subaru"
+ },
+ "174418": {
+  "t": "――Hup!",
+  "c": "Subaru"
+ },
+ "100065": {
+  "t": "...W-What was that?",
+  "c": "Subaru"
+ },
+ "100066": {
+  "t": "I merely watched the clown flash a crude grin.",
+  "c": "Priscilla"
+ },
+ "100067": {
+  "t": "Is there something you're rushing for?",
+  "c": "Priscilla"
+ },
+ "100068": {
+  "t": "N-No way! Besides, you won't be able to act so smug for much longer.",
+  "c": "Subaru"
+ },
+ "100069": {
+  "t": "I've got the best hand in my hand! If you fold now, I'll let you walk away with your winnings, Priscilla.",
+  "c": "Subaru"
+ },
+ "100070": {
+  "t": "I will not fold. I'll spew my nonsense after I win.",
+  "c": "Priscilla"
+ },
+ "100071": {
+  "t": "...Hup! Don't you dare regret it!",
+  "c": "Subaru"
+ },
+ "100072": {
+  "t": "――This settles it! A straight flush!",
+  "c": "Subaru"
+ },
+ "100073": {
+  "t": "Hey, what's wrong? Show me your cards already.",
+  "c": "Subaru"
+ },
+ "100074": {
+  "t": "Hmph.",
+  "c": "Priscilla"
+ },
+ "100075": {
+  "t": "――As I thought, this world was made to suit my convenience.",
+  "c": "Priscilla"
+ },
+ "100076": {
+  "t": "Wha――?",
+  "c": "Subaru"
+ },
+ "100077": {
+  "t": "――A royal straight flush. I win.",
+  "c": "Priscilla"
+ },
+ "100078": {
+  "t": "Wha―t!? S-Something like this could...",
+  "c": "Subaru"
+ },
+ "100079": {
+  "t": "...Y-You... no way, you're a squid――",
+  "c": "Subaru"
+ },
+ "62": {
+  "t": "Hah—?",
+  "c": "Subaru"
+ },
+ "63": {
+  "t": "——Royal straight flush. My win.",
+  "c": "Priscilla"
+ },
+ "64": {
+  "t": "Wh-what!? Th-this can't be...",
+  "c": "Subaru"
+ },
+ "65": {
+  "t": "What's there to be surprised about?",
+  "c": "Priscilla"
+ },
+ "66": {
+  "t": "But you... said you wouldn't exchange cards...",
+  "c": "Subaru"
+ },
+ "67": {
+  "t": "Did you think I compromised with a minimal hand? That's underestimating me too much.",
+  "c": "Priscilla"
+ },
+ "68": {
+  "t": "When I had the best hand from the start, why would I need to exchange?",
+  "c": "Priscilla"
+ },
+ "69": {
+  "t": "F-from the start...? A royal... straight flush...? Ch-cheat—",
+  "c": "Subaru"
+ },
+ "70": {
+  "t": "I merely waited. For cards worthy of me to come.",
+  "c": "Priscilla"
+ },
+ "71": {
+  "t": "Even if you waited... that's...! There's a possibility the cards wouldn't match, you know!?",
+  "c": "Subaru"
+ },
+ "72": {
+  "t": "That possibility didn't exist from the start. Because the one standing here is me.",
+  "c": "Priscilla"
+ },
+ "73": {
+  "t": "...! That's not a reason—",
+  "c": "Subaru"
+ },
+ "74": {
+  "t": "If you utter 'cheating', I'll take your head, mediocrity.",
+  "c": "Priscilla"
+ },
+ "75": {
+  "t": "Al. Collect the chips. The fun's over. I'll return to my room.",
+  "c": "Priscilla"
+ },
+ "76": {
+  "t": "Since that thing is almost complete.",
+  "c": "Priscilla"
+ },
+ "77": {
+  "t": "Aye aye, got it, Princess.",
+  "c": "Al"
+ },
+ "78": {
+  "t": "Well then, brother. Sorry but I'm taking the chips.",
+  "c": "Al"
+ },
+ "79": {
+  "t": "Ah... aaaaah! Mine! My chips!!",
+  "c": "Subaru"
+ },
+ "80": {
+  "t": "If you'd timed your exit better, the gamble's result might've been a little different...",
+  "c": "Al"
+ },
+ "81": {
+  "t": "Well, too bad, brother.",
+  "c": "Al"
+ },
+ "100080": {
+  "t": "What are you mumbling? I was merely waiting. Waiting for a card worthy of me.",
+  "c": "Priscilla"
+ },
+ "100081": {
+  "t": "Besides, wasn't it the jester who was cheating?",
+  "c": "Priscilla"
+ },
+ "100082": {
+  "t": "...What!?",
+  "c": "Subaru"
+ },
+ "100083": {
+  "t": "I will acknowledge your audacity to cheat before me. But--",
+  "c": "Priscilla"
+ },
+ "100084": {
+  "t": "Why did you choose such a half-hearted role as a straight flush?",
+  "c": "Priscilla"
+ },
+ "100085": {
+  "t": "Th-That's...",
+  "c": "Subaru"
+ },
+ "100086": {
+  "t": "If you're going to do it, you have no choice but to play the highest hand.",
+  "c": "Priscilla"
+ },
+ "100087": {
+  "t": "...If I played a royal straight flush, it would be obvious I was cheating, wouldn't it?",
+  "c": "Subaru"
+ },
+ "100088": {
+  "t": "--A pathetic man.",
+  "c": "Priscilla"
+ }
+}

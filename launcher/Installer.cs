@@ -2,6 +2,7 @@ using System.Diagnostics;
 using System.IO.Compression;
 using System.Net;
 using System.Net.Http.Headers;
+using System.Reflection;
 using System.Security.Cryptography;
 using System.Text.Json;
 
@@ -10,10 +11,11 @@ namespace ReZeroSetup;
 internal sealed record Artifact(string Name, string Url, long Size, string Sha256);
 internal sealed record BaseRelease(string Version, Artifact[] Parts);
 internal sealed record AddOnRelease(string Version, Artifact Archive);
-internal sealed record Feed(BaseRelease Base, AddOnRelease AddOn);
+internal sealed record LauncherRelease(string Version, Artifact Archive);
+internal sealed record Feed(BaseRelease Base, AddOnRelease AddOn, LauncherRelease? Launcher = null, string? UpdateUrl = null);
 internal sealed record AvailableFeed(Feed Data, Uri Location, string? Notice = null);
 internal sealed record InstallState(string? BaseAssets = null, string? BaseVersion = null, string? AddOnVersion = null);
-internal sealed record InstallPlan(bool Base, bool AddOn, long Bytes);
+internal sealed record InstallPlan(bool Base, bool AddOn, bool Launcher, long Bytes);
 internal sealed record Transfer(string Phase, string? Name = null, long Current = 0, long Total = 0);
 
 internal sealed class Installer
@@ -28,6 +30,15 @@ internal sealed class Installer
     {
         this.root = Path.GetFullPath(root);
         storage = Path.Combine(this.root, "Local");
+    }
+
+    internal static string CurrentLauncherVersion
+    {
+        get
+        {
+            var v = Assembly.GetExecutingAssembly().GetName().Version;
+            return v is null ? "0.0.0" : $"{v.Major}.{v.Minor}.{Math.Max(0, v.Build)}";
+        }
     }
 
     internal InstallState ReadState()
@@ -48,7 +59,25 @@ internal sealed class Installer
                 ValidateNetworkUri(uri);
                 using var deadline = CancellationTokenSource.CreateLinkedTokenSource(token);
                 deadline.CancelAfter(TimeSpan.FromSeconds(8));
-                return await ReadFeedAsync(uri, deadline.Token);
+                var result = await ReadFeedAsync(uri, deadline.Token);
+                if (!string.IsNullOrWhiteSpace(result.Data.UpdateUrl))
+                {
+                    var migrated = new Uri(result.Data.UpdateUrl.Trim(), UriKind.Absolute);
+                    ValidateNetworkUri(migrated);
+                    if (!string.Equals(migrated.AbsoluteUri, uri.AbsoluteUri, StringComparison.OrdinalIgnoreCase))
+                    {
+                        var temp = config + ".new";
+                        await File.WriteAllTextAsync(temp, migrated.AbsoluteUri + "\n", token);
+                        File.Move(temp, config, overwrite: true);
+                        try { return await ReadFeedAsync(migrated, deadline.Token); }
+                        catch (Exception e) when (!token.IsCancellationRequested &&
+                            e is IOException or HttpRequestException or JsonException or InvalidOperationException or UriFormatException or OperationCanceledException)
+                        {
+                            return result;
+                        }
+                    }
+                }
+                return result;
             }
             catch (Exception e) when (!token.IsCancellationRequested &&
                 e is IOException or HttpRequestException or JsonException or InvalidOperationException or UriFormatException or OperationCanceledException)
@@ -83,6 +112,13 @@ internal sealed class Installer
             ValidateArtifact(uri, part);
         }
         ValidateArtifact(uri, feed.AddOn.Archive);
+        if (feed.Launcher is { } launcher)
+        {
+            ValidateVersion(launcher.Version);
+            ValidateArtifact(uri, launcher.Archive);
+        }
+        if (!string.IsNullOrWhiteSpace(feed.UpdateUrl))
+            ValidateNetworkUri(new Uri(feed.UpdateUrl.Trim(), UriKind.Absolute));
         return new(feed, uri);
     }
 
@@ -132,9 +168,11 @@ internal sealed class Installer
             state.BaseVersion is { } version && Newer(feed.Base.Version, version);
         var needAddOn = state.AddOnVersion is not { } installed || !Version.TryParse(installed, out _) ||
             !ValidAddOn(AddOnDirectory(installed)) || Newer(feed.AddOn.Version, installed);
-        return new(needBase, needAddOn,
+        var needLauncher = feed.Launcher is { } launcher && Newer(launcher.Version, CurrentLauncherVersion);
+        return new(needBase, needAddOn, needLauncher,
             (needBase ? feed.Base.Parts.Sum(part => part.Size) : 0L) +
-            (needAddOn ? feed.AddOn.Archive.Size : 0L));
+            (needAddOn ? feed.AddOn.Archive.Size : 0L) +
+            (needLauncher ? feed.Launcher!.Archive.Size : 0L));
     }
 
     private static bool Newer(string candidate, string installed) =>
@@ -246,6 +284,94 @@ internal sealed class Installer
         if (!CanPlay(state)) throw new InvalidOperationException("The installation is incomplete.");
         WriteState(state);
         return state;
+    }
+
+    internal async Task<string> UpdateLauncherAsync(AvailableFeed available, IProgress<Transfer> progress, CancellationToken token)
+    {
+        var launcher = available.Data.Launcher ?? throw new InvalidOperationException("The launcher update package is missing.");
+        var archive = await DownloadAsync(available.Location, launcher.Archive,
+            Path.Combine(storage, "Downloads", "Launcher", launcher.Version), progress, token);
+        progress.Report(new("extractLauncher"));
+
+        var stagingRoot = Path.GetFullPath(Path.Combine(storage, "Staging"));
+        var stage = Path.Combine(stagingRoot, Guid.NewGuid().ToString("N"));
+        Directory.CreateDirectory(stage);
+        try
+        {
+            await Task.Run(() =>
+            {
+                using var zip = ZipFile.OpenRead(archive);
+                foreach (var entry in zip.Entries)
+                {
+                    token.ThrowIfCancellationRequested();
+                    var path = Path.GetFullPath(Path.Combine(stage, entry.FullName));
+                    if (!path.StartsWith(stage + Path.DirectorySeparatorChar, StringComparison.OrdinalIgnoreCase))
+                        throw new InvalidDataException("An archive entry points outside the staging folder.");
+                    if (entry.Name.Length == 0) Directory.CreateDirectory(path);
+                    else
+                    {
+                        Directory.CreateDirectory(Path.GetDirectoryName(path)!);
+                        entry.ExtractToFile(path);
+                    }
+                }
+            }, token);
+
+            var stagedExe = Path.Combine(stage, "ReCollectioN.exe");
+            if (!File.Exists(stagedExe) || new FileInfo(stagedExe).Length <= 0)
+                throw new InvalidOperationException("The launcher update archive does not contain ReCollectioN.exe.");
+
+            var currentExe = Environment.ProcessPath;
+            if (string.IsNullOrWhiteSpace(currentExe))
+                currentExe = Path.Combine(root, "ReCollectioN.exe");
+            var backupExe = currentExe + ".old";
+            if (File.Exists(backupExe))
+            {
+                try { File.Delete(backupExe); }
+                catch (IOException) { }
+                catch (UnauthorizedAccessException) { }
+            }
+
+            File.Move(currentExe, backupExe);
+            try
+            {
+                File.Move(stagedExe, currentExe);
+            }
+            catch
+            {
+                if (!File.Exists(currentExe) && File.Exists(backupExe))
+                    File.Move(backupExe, currentExe);
+                throw;
+            }
+            return currentExe;
+        }
+        finally
+        {
+            if (Path.GetFullPath(stage).StartsWith(stagingRoot + Path.DirectorySeparatorChar, StringComparison.OrdinalIgnoreCase)
+                && Directory.Exists(stage))
+            {
+                try { Directory.Delete(stage, recursive: true); }
+                catch (IOException) { }
+                catch (UnauthorizedAccessException) { }
+            }
+        }
+    }
+
+    internal static void CleanupOldExecutable()
+    {
+        var currentExe = Environment.ProcessPath;
+        if (string.IsNullOrWhiteSpace(currentExe)) return;
+        var backupExe = currentExe + ".old";
+        if (!File.Exists(backupExe)) return;
+        for (var i = 0; i < 10; i++)
+        {
+            try
+            {
+                File.Delete(backupExe);
+                return;
+            }
+            catch (IOException) { Thread.Sleep(150); }
+            catch (UnauthorizedAccessException) { Thread.Sleep(150); }
+        }
     }
 
     private async Task InstallDirectoryAsync(string destination, Func<string, Task> extract, CancellationToken token)

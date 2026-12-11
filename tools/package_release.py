@@ -85,34 +85,98 @@ def add_dependency_notices(archive):
                 archive.write(file, f"Notices/nuget/{name}/{file.name}")
 
 
-def build(version, seven_zip):
+def build(
+    version,
+    seven_zip=None,
+    update_url=None,
+    release_base_url=None,
+    addon_only=False,
+    keep_launcher_json=None,
+    migrate_url=None,
+):
     if re.fullmatch(r"[0-9]+\.[0-9]+\.[0-9]+", version) is None:
-        raise ValueError("Use a numeric version such as 0.2.0")
+        raise ValueError("Use a numeric version such as 0.3.0")
+    if not addon_only and seven_zip is None:
+        raise ValueError("--seven-zip is required unless --addon-only is set")
+
     executable = OUT / "publish/ReCollectioN.exe"
     dist = ROOT / "viewer/dist"
     content = ROOT / "content/i18n"
-    for path in (executable, dist / "index.html", content / "manifest.json"):
+    required = [dist / "index.html", content / "manifest.json"]
+    if not addon_only:
+        required.append(executable)
+    for path in required:
         if not path.is_file():
             raise FileNotFoundError(path)
     fetch_dependencies()
+
+    base_data = json.loads((ROOT / "release/base.json").read_bytes())
 
     with TemporaryDirectory(prefix="pack-", dir=OUT) as tmp:
         work = Path(tmp)
         fonts = work / "fonts"
         build_fonts(DOWNLOADS, fonts)
-        extractor = work / "seven-zip"
-        subprocess.run([
-            str(seven_zip), "e", "-y", "-bso0", "-bsp0", f"-o{extractor}",
-            str(DOWNLOADS / "7z2606-extra.7z"), "x64/7za.exe", "License.txt",
-        ], check=True)
 
         add_on = work / f"ReCollectioN-AddOn-{version}.zip"
         with ZipFile(add_on, "w", ZIP_DEFLATED, compresslevel=6) as archive:
             add_tree(archive, dist, "viewer/dist")
             add_tree(archive, content, "Update/i18n", "*.json")
             add_tree(archive, fonts, "Update/fonts")
+        add_on_out = OUT / add_on.name
+        shutil.copy2(add_on, add_on_out)
+
+        launcher_out = None
+        if not addon_only:
+            launcher_zip = work / f"ReCollectioN-Launcher-{version}.zip"
+            with ZipFile(launcher_zip, "w", ZIP_DEFLATED, compresslevel=6) as archive:
+                archive.write(executable, executable.name)
+            launcher_out = OUT / launcher_zip.name
+            shutil.copy2(launcher_zip, launcher_out)
+
+        if release_base_url:
+            base_url = release_base_url.rstrip("/")
+            remote_feed = {
+                "base": base_data,
+                "addOn": {
+                    "version": version,
+                    "archive": {
+                        "name": add_on_out.name,
+                        "url": f"{base_url}/{add_on_out.name}",
+                        "size": add_on_out.stat().st_size,
+                        "sha256": sha256(add_on_out),
+                    },
+                },
+            }
+            if launcher_out is not None:
+                remote_feed["launcher"] = {
+                    "version": version,
+                    "archive": {
+                        "name": launcher_out.name,
+                        "url": f"{base_url}/{launcher_out.name}",
+                        "size": launcher_out.stat().st_size,
+                        "sha256": sha256(launcher_out),
+                    },
+                }
+            elif keep_launcher_json and keep_launcher_json.is_file():
+                kept = json.loads(keep_launcher_json.read_text(encoding="utf-8-sig"))
+                if kept:
+                    remote_feed["launcher"] = kept
+            if migrate_url:
+                remote_feed["updateUrl"] = migrate_url.strip()
+            (OUT / "feed-remote.json").write_text(json.dumps(remote_feed, indent=2) + "\n", encoding="utf-8")
+
+        if addon_only:
+            print(add_on_out)
+            return
+
+        extractor = work / "seven-zip"
+        subprocess.run([
+            str(seven_zip), "e", "-y", "-bso0", "-bsp0", f"-o{extractor}",
+            str(DOWNLOADS / "7z2606-extra.7z"), "x64/7za.exe", "License.txt",
+        ], check=True)
+
         feed = {
-            "base": json.loads((ROOT / "release/base.json").read_bytes()),
+            "base": base_data,
             "addOn": {"version": version, "archive": {
                 "name": add_on.name, "url": f"Packages/{add_on.name}",
                 "size": add_on.stat().st_size, "sha256": sha256(add_on),
@@ -126,6 +190,8 @@ def build(version, seven_zip):
             archive.write(ROOT / "README.md", "README.md")
             archive.write(ROOT / "THIRD-PARTY.md", "THIRD-PARTY.md")
             archive.writestr("feed.json", json.dumps(feed, indent=2) + "\n")
+            if update_url:
+                archive.writestr("update-url.txt", update_url.strip() + "\n")
             archive.write(extractor / "7za.exe", "Tools/7-Zip/7za.exe")
             archive.write(extractor / "License.txt", "Tools/7-Zip/License.txt")
             vendor_source = DOWNLOADS / "7z2606-src.tar.xz"
@@ -142,7 +208,20 @@ def build(version, seven_zip):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--version", default="0.2.0")
-    parser.add_argument("--seven-zip", type=Path, required=True)
+    parser.add_argument("--version", default="0.3.0")
+    parser.add_argument("--seven-zip", type=Path)
+    parser.add_argument("--update-url")
+    parser.add_argument("--release-base-url")
+    parser.add_argument("--addon-only", action="store_true")
+    parser.add_argument("--keep-launcher-json", type=Path)
+    parser.add_argument("--migrate-url")
     args = parser.parse_args()
-    build(args.version, args.seven_zip)
+    build(
+        args.version,
+        seven_zip=args.seven_zip,
+        update_url=args.update_url,
+        release_base_url=args.release_base_url,
+        addon_only=args.addon_only,
+        keep_launcher_json=args.keep_launcher_json,
+        migrate_url=args.migrate_url,
+    )

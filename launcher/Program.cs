@@ -1,3 +1,4 @@
+using System.Diagnostics;
 using System.Globalization;
 using System.Reflection;
 using System.Security.Cryptography;
@@ -13,17 +14,46 @@ static class Program
     internal const string Title = "Re:Zero Lost in Memories — ReCollectioN";
 
     [STAThread]
-    static void Main()
+    static void Main(string[] args)
     {
         ApplicationConfiguration.Initialize();
         var root = AppContext.BaseDirectory;
         var identity = Convert.ToHexString(SHA256.HashData(Encoding.UTF8.GetBytes(root.ToUpperInvariant())))[..16];
-        using var mutex = new Mutex(true, @"Local\ReZeroSetup-" + identity, out var firstInstance);
-        if (!firstInstance) return;
+        var mutexName = @"Local\ReZeroSetup-" + identity;
+        var restarted = args.Contains("--restarted");
+        Mutex? mutex = null;
+        var firstInstance = false;
+        var attempts = restarted ? 50 : 1;
+        for (var i = 0; i < attempts; i++)
+        {
+            mutex = new Mutex(true, mutexName, out firstInstance);
+            if (firstInstance) break;
+            mutex.Dispose();
+            mutex = null;
+            if (i + 1 < attempts) Thread.Sleep(100);
+        }
+        if (!firstInstance || mutex is null) return;
 
-        using var window = new SetupWindow(new Installer(root), root);
-        try { Application.Run(window); }
-        finally { window.StopGameAsync().GetAwaiter().GetResult(); }
+        var released = false;
+        void ReleaseMutex()
+        {
+            if (released) return;
+            released = true;
+            try { mutex.ReleaseMutex(); } catch (ApplicationException) { }
+            mutex.Dispose();
+        }
+
+        Installer.CleanupOldExecutable();
+        try
+        {
+            using var window = new SetupWindow(new Installer(root), root, ReleaseMutex);
+            try { Application.Run(window); }
+            finally { window.StopGameAsync().GetAwaiter().GetResult(); }
+        }
+        finally
+        {
+            ReleaseMutex();
+        }
     }
 }
 
@@ -33,6 +63,8 @@ sealed class SetupWindow : Form
     private static readonly string[] Languages = ["en", "ru", "ja"];
     private const string SetupOrigin = "https://recollection.invalid/startup.html";
     private readonly Installer installer;
+    private readonly string root;
+    private readonly Action releaseMutex;
     private readonly string languagePath;
     private readonly WebView2 web = new()
     {
@@ -56,9 +88,11 @@ sealed class SetupWindow : Form
     private Rectangle windowedBounds;
     private FormWindowState windowedState;
 
-    internal SetupWindow(Installer installer, string root)
+    internal SetupWindow(Installer installer, string root, Action releaseMutex)
     {
         this.installer = installer;
+        this.root = root;
+        this.releaseMutex = releaseMutex;
         languagePath = Path.Combine(root, "Local", "language.txt");
         language = LoadLanguage();
         Text = Program.Title;
@@ -274,6 +308,22 @@ sealed class SetupWindow : Form
                 transfer = item;
                 Send();
             });
+            var plan = installer.Plan(state, available.Data);
+            if (plan.Launcher)
+            {
+                var exePath = await installer.UpdateLauncherAsync(available, progress, operation.Token);
+                SetStatus("restarting");
+                releaseMutex();
+                Process.Start(new ProcessStartInfo(exePath, "--restarted")
+                {
+                    UseShellExecute = true,
+                    WorkingDirectory = root,
+                });
+                closeAfterCancel = false;
+                activeInstall = null;
+                Close();
+                return;
+            }
             state = await installer.InstallAsync(available, progress, operation.Token);
             SetStatus("idle");
         }
@@ -349,10 +399,13 @@ sealed class SetupWindow : Form
             baseVersion = state.BaseVersion,
             hasLocalBase = state.BaseAssets is not null && state.BaseVersion is null,
             addOnVersion = state.AddOnVersion,
+            launcherVersion = Installer.CurrentLauncherVersion,
             baseAvailable = feed?.Data.Base.Version,
             addOnAvailable = feed?.Data.AddOn.Version,
+            launcherAvailable = feed?.Data.Launcher?.Version,
+            launcherUpdate = plan?.Launcher ?? false,
             canPlay = canPlay && activeInstall is null && !opening,
-            canInstall = (plan is { Base: true } or { AddOn: true }) && !checking && activeInstall is null && !opening,
+            canInstall = (plan is { Base: true } or { AddOn: true } or { Launcher: true }) && !checking && activeInstall is null && !opening,
             packageBytes = plan?.Bytes ?? 0L,
         }, PacketOptions));
     }

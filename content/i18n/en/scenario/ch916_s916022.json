@@ -1,0 +1,487 @@
+{
+ "53944": {
+  "t": "――――",
+  "c": "Ram"
+ },
+ "14317": {
+  "t": "――――",
+  "c": "Ram"
+ },
+ "1": {
+  "t": "――While searching for the crystal needed to enter the Demon Castle, they continue asking around town…"
+ },
+ "2": {
+  "t": "――Thieves' Hideout – Daytime"
+ },
+ "3": {
+  "t": "Sorry about that. I thought I could squeeze a little more out of him.",
+  "c": "Felt"
+ },
+ "4": {
+  "t": "Nah, just finding out there's a crystal around here is already a win. Thanks.",
+  "c": "Subaru"
+ },
+ "5": {
+  "t": "Are you big sis and the others looking for a crystal?",
+  "c": "Felt"
+ },
+ "6": {
+  "t": "Yeah, it might actually be somewhere around here. Mind if I look around town a bit?",
+  "c": "Subaru"
+ },
+ "7": {
+  "t": "Sure, go for it. Just share your cut when you find it, yeah?",
+  "c": "Felt"
+ },
+ "8": {
+  "t": "If there's anything to share, sure.",
+  "c": "Subaru"
+ },
+ "9": {
+  "t": "Reinhard, I'll leave patrol to you. If anything happens, help these guys out.",
+  "c": "Felt"
+ },
+ "10": {
+  "t": "Understood.",
+  "c": "Reinhard"
+ },
+ "11": {
+  "t": "Thanks! All right, I'm off.",
+  "c": "Subaru"
+ },
+ "12": {
+  "t": "About searching for the crystal… Would it be all right if we started from the north side of town?",
+  "c": "Emilia"
+ },
+ "13": {
+  "t": "I have one suggestion—",
+  "c": "Ram"
+ },
+ "14": {
+  "t": "What is it?",
+  "c": "Emilia"
+ },
+ "15": {
+  "t": "Since the town is so large, I think it would be better to split up and search separately.",
+  "c": "Ram"
+ },
+ "16": {
+  "t": "Well, splitting up would be more efficient, sure.",
+  "c": "Subaru"
+ },
+ "17": {
+  "t": "All right, then let's split into two groups. I'll go with Rem to the north side. Subaru, could you take the south side with Ram?",
+  "c": "Emilia"
+ },
+ "18": {
+  "t": "Got it. All right, let's us find it quick, sis.",
+  "c": "Subaru"
+ },
+ "19": {
+  "t": "I must say, being paired with Subaru is deeply unsettling.",
+  "c": "Ram"
+ },
+ "20": {
+  "t": "Miss Emilia, if you'd like, I can take your place!",
+  "c": "Rem"
+ },
+ "61": {
+  "t": "Yeah. Look forward to what I do from now on.",
+  "c": "Subaru"
+ },
+ "62": {
+  "t": "And―― will that help in combat?",
+  "c": "Ram",
+  "b": [
+   [
+    "Silence",
+    "――――"
+   ],
+   [
+    "Evade",
+    "Look, delivering smiles to everyone, boosting morale, etc."
+   ]
+  ]
+ },
+ "63": {
+  "t": "I guess that means you won't be counted as combat personnel.",
+  "c": "Ram"
+ },
+ "64": {
+  "t": "No, I'll do my best outside of combat. Besides, who knows, maybe my toys will be useful in battle in the future too!",
+  "c": "Subaru"
+ },
+ "65": {
+  "t": "Doesn't look like you'll be of any use. As I thought, go home, Barusu.",
+  "c": "Ram"
+ },
+ "66": {
+  "t": "That's too harsh!",
+  "c": "Subaru"
+ },
+ "67": {
+  "t": "I asked around, but there's no solid lead.",
+  "c": "Subaru"
+ },
+ "68": {
+  "t": "What I learned is that the warehouses in the city were completely empty when they were seized.",
+  "c": "Subaru"
+ },
+ "69": {
+  "t": "Maybe they're carrying the crystals and stuff out of the city?",
+  "c": "Subaru"
+ },
+ "70": {
+  "t": "...Well, doesn't look like we'll get anything more. Ram, let's regroup with Emilia-tan and the others for now.",
+  "c": "Subaru"
+ },
+ "71": {
+  "t": "She's not here! She was walking right behind me just a moment ago.",
+  "c": "Subaru"
+ },
+ "72": {
+  "t": "O-oi, Ram! Where'd you go?",
+  "c": "Subaru"
+ },
+ "73": {
+  "t": "She's nowhere... Did she go back ahead of us?",
+  "c": "Subaru"
+ },
+ "74": {
+  "t": "Waaaaah!",
+  "c": "girl"
+ },
+ "75": {
+  "t": "Hm?",
+  "c": "Subaru"
+ },
+ "76": {
+  "t": "Guh, uuuuuu…",
+  "c": "girl"
+ },
+ "77": {
+  "t": "What's wrong? Did you get separated from your mom?",
+  "c": "Subaru"
+ },
+ "78": {
+  "t": "Uuu… No, I fell down…",
+  "c": "girl"
+ },
+ "79": {
+  "t": "Doesn't look like you scraped yourself… but you seem to have fallen pretty hard. It hurt, right?",
+  "c": "Subaru"
+ },
+ "80": {
+  "t": "Waaaaaaaaah!",
+  "c": "girl"
+ },
+ "81": {
+  "t": "Wait, wait, don't cry!",
+  "c": "Subaru"
+ },
+ "82": {
+  "t": "...I'll do this with my own power--Get out of here somehow!",
+  "c": "Subaru"
+ },
+ "83": {
+  "t": "A strong light flared in Subaru's hand, and something was grasped in it."
+ },
+ "84": {
+  "t": "Now, behold. What I've pulled out of here is no less than--!",
+  "c": "Subaru"
+ },
+ "85": {
+  "t": "There was a deflated balloon there."
+ },
+ "86": {
+  "t": "What the heck is this shriveled balloon!? All these weird tools keep coming out...!",
+  "c": "Subaru"
+ },
+ "87": {
+  "t": "If this is what comes out, I'd rather have some mayonnaise come out.",
+  "c": "Subaru"
+ },
+ "88": {
+  "t": "Uuuh, what is that...? Your face is scary... I'm scared...",
+  "c": "girl"
+ },
+ "89": {
+  "t": "--Hey, just wait a moment! If I inflate it, it'll turn into something nice!",
+  "c": "Subaru"
+ },
+ "91": {
+  "t": "Phew, phew, phew! P--!? Cough, cough!",
+  "c": "Subaru"
+ },
+ "92": {
+  "t": "M-mister!?",
+  "c": "girl"
+ },
+ "93": {
+  "t": "Oh no, this is gonna give me altitude sickness!",
+  "c": "Subaru"
+ },
+ "95": {
+  "t": "...Hehe, mister, you're funny.",
+  "c": "girl"
+ },
+ "96": {
+  "t": "I didn't mean to do that, though. And I thought this was some kind of doll, but--",
+  "c": "Subaru"
+ },
+ "97": {
+  "t": "...Could it be your doll, mister?",
+  "c": "girl"
+ },
+ "98": {
+  "t": "Yeah, I was surprised myself, but it's my doll.",
+  "c": "Subaru"
+ },
+ "99": {
+  "t": "...Wow, it looks just like you, mister! And it's kinda squishy, too.",
+  "c": "girl"
+ },
+ "100": {
+  "t": "It's pretty rare, right? Here, if you want it, I'll give it to you.",
+  "c": "Subaru"
+ },
+ "101": {
+  "t": "N-no, I don't want it!",
+  "c": "girl"
+ },
+ "102": {
+  "t": "You were praising it so much just a minute ago!?",
+  "c": "Subaru"
+ },
+ "21": {
+  "t": "No, leave Barusu to Ram. Rem, you search thoroughly with Emilia-sama.",
+  "c": "Ram"
+ },
+ "22": {
+  "t": "I see... With you here, Nee-sama, I'm at ease, but please make sure Subaru-kun doesn't get lost.",
+  "c": "Rem"
+ },
+ "23": {
+  "t": "Leave it to me. Ram will keep an eye on him――",
+  "c": "Ram"
+ },
+ "24": {
+  "t": "Just how bad do you think my sense of direction is!?",
+  "c": "Subaru"
+ },
+ "25": {
+  "t": "Let's start searching right away. If anything happens, meet at the bandits' place.",
+  "c": "Emilia"
+ },
+ "26": {
+  "t": "Got it!",
+  "c": "Subaru"
+ },
+ "27": {
+  "t": "――Lugunica City, Daytime"
+ },
+ "28": {
+  "t": "Hearing 'treasure hunt' gets me all excited, but...",
+  "c": "Subaru"
+ },
+ "29": {
+  "t": "Too few clues, honestly it's tough. ...First, let's ask around.",
+  "c": "Subaru"
+ },
+ "30": {
+  "t": "Ram, let's try asking the townspeople.",
+  "c": "Subaru"
+ },
+ "31": {
+  "t": "Hey, what's wrong, Ram?",
+  "c": "Subaru"
+ },
+ "32": {
+  "t": "It's nothing.",
+  "c": "Ram"
+ },
+ "33": {
+  "t": "Since we arrived in this city, you've been acting a bit off. Kinda spaced out, or maybe talking to yourself more.",
+  "c": "Subaru"
+ },
+ "34": {
+  "t": "Hearing that from Barusu is humiliating. I was just thinking a little.",
+  "c": "Ram"
+ },
+ "35": {
+  "t": "Really? Well, if you were cooking up a strategy, I appreciate it.",
+  "c": "Subaru"
+ },
+ "36": {
+  "t": "――Barusu...",
+  "c": "Ram"
+ },
+ "37": {
+  "t": "Hm?",
+  "c": "Subaru"
+ },
+ "38": {
+  "t": "Barusu, do you really think you can defeat the Demon King?",
+  "c": "Ram"
+ },
+ "39": {
+  "t": "What's with the sudden question? That's the purpose of our journey, so of course.",
+  "c": "Subaru"
+ },
+ "40": {
+  "t": "I see. In the Lost Forest, you seemed quite intimidated. Aren't you scared?",
+  "c": "Ram"
+ },
+ "103": {
+  "t": "—But",
+  "c": "girl"
+ },
+ "104": {
+  "t": "It's something my brother made while trying hard to make me laugh—",
+  "c": "girl"
+ },
+ "105": {
+  "t": "All right, can I really have it?",
+  "c": "girl"
+ },
+ "106": {
+  "t": "Of course, absolutely.",
+  "c": "Subaru"
+ },
+ "107": {
+  "t": "Thanks! Here, I'll give you my treasure in return.",
+  "c": "girl"
+ },
+ "108": {
+  "t": "W-what is it? A stone?",
+  "c": "Subaru"
+ },
+ "109": {
+  "t": "Yep! I found it at a big rock near town. I brought it from the place where the tsuchikiri merchants enter the city, so it's a secret!",
+  "c": "girl"
+ },
+ "110": {
+  "t": "...Is that still something you're supposed to accept?",
+  "c": "Subaru"
+ },
+ "111": {
+  "t": "But it's a gift, and a rare one at that. I'll gratefully accept it.",
+  "c": "Subaru"
+ },
+ "112": {
+  "t": "Yes!",
+  "c": "girl"
+ },
+ "113": {
+  "t": "All right! In thanks for the treasure, here's another Subaru doll as a present!",
+  "c": "Subaru"
+ },
+ "114": {
+  "t": "I don't need one!",
+  "c": "girl"
+ },
+ "115": {
+  "t": "The mood was going so well, too!?",
+  "c": "Subaru"
+ },
+ "116": {
+  "t": "I came to look for you Subarus because I was worried you'd be late—",
+  "c": "Emilia"
+ },
+ "117": {
+  "t": "But as always, Subaru hasn't changed at all, has he?",
+  "c": "Emilia"
+ },
+ "118": {
+  "t": "Yes, Subaru-kun is always kind. Of course to us Rem and the others, and to the children as well—?",
+  "c": "Rem"
+ },
+ "100063": {
+  "t": "Does seeing people smile raise their morale?",
+  "c": "Ram"
+ },
+ "100064": {
+  "t": "Yeah! When everyone's smiling, I smile too. It's that whole win-win thing, you know?",
+  "c": "Subaru"
+ },
+ "41": {
+  "t": "......Honestly, if you're asking whether I'm scared or not, yeah, I'm scared.",
+  "c": "Subaru"
+ },
+ "42": {
+  "t": "Even with the Four Heavenly Kings and the White Whale, the Demon King is above them all.",
+  "c": "Subaru"
+ },
+ "43": {
+  "t": "You're trembling. Go home.",
+  "c": "Ram"
+ },
+ "44": {
+  "t": "I'm not going back! We're right at the Demon King's castle.",
+  "c": "Subaru"
+ },
+ "45": {
+  "t": "Besides, the Demon King being strong or scary isn't a reason to give up.",
+  "c": "Subaru"
+ },
+ "46": {
+  "t": "You're not thinking about losing, huh.",
+  "c": "Ram"
+ },
+ "47": {
+  "t": "Thinking about it won't help. You won't know until you try.",
+  "c": "Subaru"
+ },
+ "48": {
+  "t": "Fact is, we've made it this far one way or another.",
+  "c": "Subaru"
+ },
+ "49": {
+  "t": "Emilia-tan's strong, and Ram and Rem's support is perfect.",
+  "c": "Subaru"
+ },
+ "50": {
+  "t": "If we combine our strength, we can definitely beat the Demon King.",
+  "c": "Subaru"
+ },
+ "51": {
+  "t": "......What's with that lukewarm reaction?",
+  "c": "Subaru"
+ },
+ "52": {
+  "t": "I asked this when the journey started, but...",
+  "c": "Ram"
+ },
+ "53": {
+  "t": "In the end, what use are you, Barusu?",
+  "c": "Ram"
+ },
+ "54": {
+  "t": "......Well, I thought about a lot of things. But I'll support Emilia-tan as a jester.",
+  "c": "Subaru"
+ },
+ "55": {
+  "t": "As a jester?",
+  "c": "Ram"
+ },
+ "56": {
+  "t": "Yeah. Emilia-tan seems all wound up while traveling.",
+  "c": "Subaru"
+ },
+ "57": {
+  "t": "That means she has a strong sense of responsibility.",
+  "c": "Ram"
+ },
+ "58": {
+  "t": "Exactly. But if she's always wound tight, she'll hit her limit.",
+  "c": "Subaru"
+ },
+ "59": {
+  "t": "That's why I'll—— bring a smile to Emilia-tan as a jester!",
+  "c": "Subaru"
+ },
+ "60": {
+  "t": "......I see. You seem to know what you need to do.",
+  "c": "Ram"
+ }
+}

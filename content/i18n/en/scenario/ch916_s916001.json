@@ -1,0 +1,465 @@
+{
+ "1": {
+  "t": "――The hero Emilia and her companions arrived in the gambling city of Uli. They tried to buy some new equipment, but every item was priced absurdly high..."
+ },
+ "2": {
+  "t": "――Bariel Town — Noon"
+ },
+ "3": {
+  "t": "So this is the next town. Uh, what do you call it?",
+  "c": "Subaru"
+ },
+ "4": {
+  "t": "The sign says 'Bariel Town.' It seems gambling is the main attraction here.",
+  "c": "Rem"
+ },
+ "5": {
+  "t": "Bariel... judging by how things have gone so far, Priscilla must be the one in charge.",
+  "c": "Subaru"
+ },
+ "6": {
+  "t": "Look, there's a shop over there selling weapons and armor.",
+  "c": "Emilia"
+ },
+ "7": {
+  "t": "The first thing you do when you reach a new town is scout out the equipment shop. That's just how it works.",
+  "c": "Subaru"
+ },
+ "8": {
+  "t": "Subaru! They have some amazing stuff for sale. They say this ring makes you stronger just by wearing it.",
+  "c": "Emilia"
+ },
+ "9": {
+  "t": "There are large weapons over here, too. They seem to be made from some very sturdy material.",
+  "c": "Rem"
+ },
+ "10": {
+  "t": "What a selection! Alright, let's go ahead and update our gear here!",
+  "c": "Subaru"
+ },
+ "11": {
+  "t": "And so, us newly reborn and all, we're gonna look the Demon King in the eye— wait, that's expensive! We can't afford any of it with our money!",
+  "c": "Subaru"
+ },
+ "12": {
+  "t": "I wonder how many nights at an inn in the capital this will cost us. I can't believe it's going to be so expensive.",
+  "c": "Emilia"
+ },
+ "13": {
+  "t": "Bars, you can afford this weapon.",
+  "c": "Ram"
+ },
+ "14": {
+  "t": "Nice one, Ram! Come on, let me see them.",
+  "c": "Subaru"
+ },
+ "15": {
+  "t": "Weapons made of paper? There are about fifty of them, and each one has a different picture— wait, they're just playing cards!",
+  "c": "Subaru"
+ },
+ "16": {
+  "t": "A game of trump? But isn't that a weapon?",
+  "c": "Emilia"
+ },
+ "17": {
+  "t": "They're toys for all sorts of games. I don't think I've ever seen anyone fight with those.",
+  "c": "Subaru"
+ },
+ "18": {
+  "t": "Since you were pulling out weapons I don't understand, try making use of these as well.",
+  "c": "Ram"
+ },
+ "19": {
+  "t": "Don't be ridiculous! If someone can fight with playing cards, they're strong enough to do without them in the first place!",
+  "c": "Subaru"
+ },
+ "20": {
+  "t": "Um, there are so many things I'd like, but it looks like I'll have to give up on them.",
+  "c": "Emilia"
+ },
+ "61": {
+  "t": "If your cards form a hand, you win; if they don't, you basically lose. The strongest hand is a royal straight flush, and the weakest is just one pair.",
+  "c": "Subaru"
+ },
+ "62": {
+  "t": "I remembered more than I thought. My prep is solid—alright, let's do this!",
+  "c": "Subaru"
+ },
+ "63": {
+  "t": "Whoa, they started things off strong! I've got a straight!",
+  "c": "Subaru"
+ },
+ "64": {
+  "t": "I lost. Two pair.",
+  "c": "casino customer"
+ },
+ "65": {
+  "t": "Yes!",
+  "c": "Subaru"
+ },
+ "66": {
+  "t": "I've got it—three of a kind!",
+  "c": "Subaru"
+ },
+ "67": {
+  "t": "Damn, no hand at all.",
+  "c": "casino customer"
+ },
+ "68": {
+  "t": "Nice draw. At least a flush. This hand looks like mine too.",
+  "c": "Subaru"
+ },
+ "69": {
+  "t": "But, for some reason, my opponent looks awfully confident. I don't want to fold—huh?",
+  "c": "Subaru"
+ },
+ "70": {
+  "t": "Oh no, young man. Full house.",
+  "c": "casino customer"
+ },
+ "71": {
+  "t": "Hold on. Did you just pull that card from somewhere weird?",
+  "c": "Subaru"
+ },
+ "72": {
+  "t": "W-what are you saying! How could that possibly be! You know what happens to people who cheat in here, right?",
+  "c": "casino customer"
+ },
+ "73": {
+  "t": "I don't know, but if my eyes are right, you were doing it. Did you see that, dealer?",
+  "c": "Subaru"
+ },
+ "74": {
+  "t": "Yes, I did notice something unusual—",
+  "c": "dealer"
+ },
+ "75": {
+  "t": "Then the question is where the cards came from--",
+  "c": "Subaru",
+  "b": [
+   [
+    "The sleeve.",
+    "You pulled them from your sleeve, right?"
+   ],
+   [
+    "The bosom.",
+    "You brought the cards from your bosom, right?"
+   ]
+  ]
+ },
+ "76": {
+  "t": "—your sleeve, sir. May I check you a little?",
+  "c": "dealer"
+ },
+ "77": {
+  "t": "Hey there, stop that! You can't start suspecting customers just because someone's on a winning streak!",
+  "c": "casino customer"
+ },
+ "78": {
+  "t": "This is... there's a device in your sleeve!",
+  "c": "dealer"
+ },
+ "80": {
+  "t": "He even brought a gadget—he's a real card cheat!",
+  "c": "Subaru"
+ },
+ "81": {
+  "t": "Shut up! It's your own fault for getting cheated!",
+  "c": "casino customer"
+ },
+ "41": {
+  "t": "I've never heard such a story, but is that true?",
+  "c": "Ram"
+ },
+ "42": {
+  "t": "Yeah. Besides, the casino is this town's specialty, right? It's practically saying 'please use us'.",
+  "c": "Subaru"
+ },
+ "43": {
+  "t": "How about you try it a little too, Emilia-tan?",
+  "c": "Subaru"
+ },
+ "44": {
+  "t": "Huh, me?",
+  "c": "Emilia"
+ },
+ "45": {
+  "t": "Come on, get dyed by it.",
+  "c": "Subaru"
+ },
+ "46": {
+  "t": "Subaru, you have such a bad face.... I did think it sounded a little interesting, but...",
+  "c": "Emilia"
+ },
+ "47": {
+  "t": "Everything is a challenge. Besides, what we're betting here is just chips. Surely they won't take our lives--",
+  "c": "Subaru"
+ },
+ "48": {
+  "t": "Subaru-kun! There's someone pounding on the machine while crying!",
+  "c": "Rem"
+ },
+ "49": {
+  "t": "Oh no, they were taken away by a man in black!",
+  "c": "Emilia"
+ },
+ "50": {
+  "t": "They're shouting that they don't want to go to a separate room. What is a separate room, anyway?",
+  "c": "Rem"
+ },
+ "51": {
+  "t": "This isn't the same kind of casino as our world!",
+  "c": "Subaru"
+ },
+ "52": {
+  "t": "Looks like the dream is over. Since you lost, hurry up and get out of here.",
+  "c": "Ram"
+ },
+ "53": {
+  "t": "No, I haven't even bet once yet! My path of gambling has only just begun!",
+  "c": "Subaru"
+ },
+ "54": {
+  "t": "Subaru, are you really okay? I'm still a little scared.",
+  "c": "Emilia"
+ },
+ "55": {
+  "t": "It's fine. You see, a playboy might not be useful in combat, but there's an unspoken rule that they shine in places like this.",
+  "c": "Subaru"
+ },
+ "56": {
+  "t": "You keep saying that, but is that 'unspoken rule' really trustworthy?",
+  "c": "Ram"
+ },
+ "57": {
+  "t": "I'm not saying I fully trust it either. First, try with small chips, and if it looks good, bet big. Let's go with this strategy.",
+  "c": "Subaru"
+ },
+ "58": {
+  "t": "...If that's the case, I understand. Good luck, Subaru.",
+  "c": "Emilia"
+ },
+ "59": {
+  "t": "I'm cheering for you!",
+  "c": "Rem"
+ },
+ "60": {
+  "t": "The most popular bet is poker, huh. A classic choice.",
+  "c": "Subaru"
+ },
+ "82": {
+  "t": "Black clothes! There was someone cheating. Take them there!",
+  "c": "dealer"
+ },
+ "83": {
+  "t": "You mean... there?! Hey, I was wrong, please forgive me. No, I can't, I can't go to a separate room, aaaaah!",
+  "c": "casino customer"
+ },
+ "84": {
+  "t": "So what the hell is this 'separate room' thing?!",
+  "c": "Subaru"
+ },
+ "85": {
+  "t": "How about that, everyone? This is my specialty!",
+  "c": "Subaru"
+ },
+ "86": {
+  "t": "So many chips—amazing! Poker? I didn't really get the rules, but I'm glad we won.",
+  "c": "Emilia"
+ },
+ "87": {
+  "t": "As expected, Subaru-kun! Rem is filled with admiration!",
+  "c": "Rem"
+ },
+ "88": {
+  "t": "Hehe, I'm happy that I finally feel like I've been of some use.",
+  "c": "Subaru"
+ },
+ "89": {
+  "t": "Everyone has some talent, after all. How about giving up on defeating the Demon King and making your living at the casino instead?",
+  "c": "Ram"
+ },
+ "90": {
+  "t": "This is just a way to raise money to defeat the Demon King. Earning chips can't become the goal in itself.",
+  "c": "Subaru"
+ },
+ "91": {
+  "t": "I'll keep earning chips for everyone at this rate, so think about what you want to buy. Here, Nee-sama, don't hold back either...",
+  "c": "Subaru"
+ },
+ "92": {
+  "t": "I won't accept any favors from Barusu. Ram gets what she wants by herself.",
+  "c": "Ram"
+ },
+ "93": {
+  "t": "Uh... okay, I get it. But have you ever gambled before?",
+  "c": "Subaru"
+ },
+ "94": {
+  "t": "No.",
+  "c": "Ram"
+ },
+ "95": {
+  "t": "Are you sure?! Listen, okay? Don't go betting everything all at once!",
+  "c": "Subaru"
+ },
+ "96": {
+  "t": "If someone without any luck tries to win it all in one go, they'll be wiped out in no time.",
+  "c": "Subaru"
+ },
+ "97": {
+  "t": "Barusu's future?",
+  "c": "Ram"
+ },
+ "98": {
+  "t": "It's advice from someone with experience! ...I just said that out loud.",
+  "c": "Subaru"
+ },
+ "99": {
+  "t": "Perhaps Nee-sama has taken an interest as well.",
+  "c": "Rem"
+ },
+ "100": {
+  "t": "I might want to try it too, just a little.",
+  "c": "Emilia"
+ },
+ "101": {
+  "t": "Oh, so it's finally Emilia-tan's turn to discover the taste of the casino.",
+  "c": "Subaru"
+ },
+ "21": {
+  "t": "No, wait a sec--",
+  "c": "Subaru"
+ },
+ "22": {
+  "t": "Subaru, what's wrong? You've been staring at the town map.",
+  "c": "Emilia"
+ },
+ "23": {
+  "t": "Ram, thanks. I just had a great idea.",
+  "c": "Subaru"
+ },
+ "24": {
+  "t": "What do you plan to do?",
+  "c": "Ram"
+ },
+ "25": {
+  "t": "Everyone, follow me. With these cards, we might be able to get better weapons and armor.",
+  "c": "Subaru"
+ },
+ "26": {
+  "t": "-- Briel Town Casino, Day"
+ },
+ "27": {
+  "t": "Subaru, where is this?",
+  "c": "Emilia"
+ },
+ "28": {
+  "t": "It's a casino. You buy chips first, then spin roulette or match cards to increase them.",
+  "c": "Subaru"
+ },
+ "29": {
+  "t": "Good things happen if you increase 'chips'?",
+  "c": "Emilia"
+ },
+ "30": {
+  "t": "You can exchange collected chips for prizes. And prizes at places like this are pretty much guaranteed to be high quality.",
+  "c": "Subaru"
+ },
+ "31": {
+  "t": "The rings and weapons we saw at the shop earlier are lined up here.",
+  "c": "Rem"
+ },
+ "32": {
+  "t": "So even without money, if we collect chips, we can get those?",
+  "c": "Emilia"
+ },
+ "33": {
+  "t": "Yeah. If we win here, we'll be casino kings, free to exchange for any strong equipment.",
+  "c": "Subaru"
+ },
+ "34": {
+  "t": "Barusu, you're not seriously saying such pipe dreams, are you?",
+  "c": "Ram"
+ },
+ "35": {
+  "t": "I said *if* we win. Dreams are better big, right?",
+  "c": "Subaru"
+ },
+ "36": {
+  "t": "Rem's only heard of them, but a casino is basically... a gambling hall, right?",
+  "c": "Rem"
+ },
+ "37": {
+  "t": "G-gambling? You mustn't gamble. Puck said gambling is scary.",
+  "c": "Emilia"
+ },
+ "38": {
+  "t": "The 'house' is set up to win in the end, and you get tricked by bad people and left penniless.",
+  "c": "Emilia"
+ },
+ "39": {
+  "t": "Haven't heard 'skanpin' in ages...",
+  "c": "Subaru"
+ },
+ "40": {
+  "t": "It's fine, Emilia-tan. In my knowledge, heroes usually make a killing at casinos and gear up. It's a path everyone takes.",
+  "c": "Subaru"
+ },
+ "102": {
+  "t": "Don't say it in such a weird way! Just a little! I'm just gonna try it! That roulette game looks kinda fun.",
+  "c": "Emilia"
+ },
+ "103": {
+  "t": "Rem is interested too. The rules seem simple. Won't you play this one too, Subaru-kun?",
+  "c": "Rem"
+ },
+ "104": {
+  "t": "Sorry, Emilia-tan, Rem. Right now I've got a winning streak in poker. Can't let this luck get away.",
+  "c": "Subaru"
+ },
+ "105": {
+  "t": "Really? Then I'll leave poker to you, Subaru.",
+  "c": "Emilia"
+ },
+ "106": {
+  "t": "Yeah, counting on you two for that! Let's meet again as millionaires!",
+  "c": "Subaru"
+ },
+ "100076": {
+  "t": "Your pocket! Excuse me, sir, just a moment!",
+  "c": "dealer"
+ },
+ "100077": {
+  "t": "Hah, I ain't hiding cards in a place like that. What grounds you got to suspect a person?",
+  "c": "casino customer"
+ },
+ "100078": {
+  "t": "...Did I imagine it? No, that can't be――",
+  "c": "Subaru"
+ },
+ "100079": {
+  "t": "――Hey, wait! Don't go checking even the lining of my clothes!",
+  "c": "casino customer"
+ },
+ "100080": {
+  "t": "Hm? What's this! Isn't this a game table key!",
+  "c": "dealer"
+ },
+ "100081": {
+  "t": "N-no, I found it on the ground so I held onto it. Thought I'd return it later.",
+  "c": "casino customer"
+ },
+ "100082": {
+  "t": "No excuses! So the chips stolen from slots recently were your doing!",
+  "c": "dealer"
+ },
+ "100083": {
+  "t": "Tch, shut up! The house running a crooked business shouldn't rattle on about a few chips!",
+  "c": "casino customer"
+ },
+ "100084": {
+  "t": "Found something that goes way beyond mere cheating......",
+  "c": "Subaru"
+ }
+}

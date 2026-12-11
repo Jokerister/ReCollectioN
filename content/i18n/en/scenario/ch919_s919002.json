@@ -1,0 +1,663 @@
+{
+ "62761": {
+  "t": "――――。",
+  "c": "???"
+ },
+ "57600": {
+  "t": "――――！",
+  "c": "???"
+ },
+ "32674": {
+  "t": "――――！",
+  "c": "???"
+ },
+ "65733": {
+  "t": "――――！",
+  "c": "???"
+ },
+ "70160": {
+  "t": "――――。",
+  "c": "Subaru"
+ },
+ "45778": {
+  "t": "……………",
+  "c": "Subaru"
+ },
+ "79": {
+  "t": "—Subaru, suddenly summoned to another world. He wanders through the town, comparing it to his knowledge of isekai tropes, but..."
+ },
+ "80": {
+  "t": "—The main street of the Royal Capital, daytime"
+ },
+ "81": {
+  "t": "The civilization is the standard medieval style. Probably a world of swords, magic, and adventure... Now, what should I do?",
+  "c": "Subaru"
+ },
+ "82": {
+  "t": "From the looks of it, there are plenty of demi-humans, so there's probably plenty of wars and adventures too.",
+  "c": "Subaru"
+ },
+ "83": {
+  "t": "And in this world, I am—",
+  "c": "Subaru"
+ },
+ "84": {
+  "t": "Waaaaah!!",
+  "c": "Tripping Child"
+ },
+ "85": {
+  "t": "—It's here! This is probably my first magic activation event!! I'll save the child and become a local hero!",
+  "c": "Subaru",
+  "b": [
+   [
+    "Move the child",
+    "Hyaaaaaah!"
+   ],
+   [
+    "Stop the dragon carriage",
+    "Stop—!!"
+   ]
+  ]
+ },
+ "86": {
+  "t": "Watch out!",
+  "c": "Armored Passerby"
+ },
+ "87": {
+  "t": "Ohhh! Well done!",
+  "c": "Passersby"
+ },
+ "88": {
+  "t": "Ah, uh... yeah. I guess magic was a bit too much to ask for just yet?",
+  "c": "Subaru"
+ },
+ "89": {
+  "t": "—In front of a fruit stall, daytime"
+ },
+ "90": {
+  "t": "Hey there, kid, you're dressed quite strangely. On a journey? How about taking a look at some of these?",
+  "c": "Appa Shopkeeper",
+  "b": [
+   [
+    "Look at the fruit",
+    "With this color and shape, they're definitely apples! Do they have that sweet and sour taste like first love back home?"
+   ],
+   [
+    "Look at the sign",
+    "I can understand the language, but I can't read a single thing written there."
+   ]
+  ]
+ },
+ "92": {
+  "t": "First love? You say the funniest things, kid. Those are Appas, Appas.",
+  "c": "Appa Shopkeeper"
+ },
+ "93": {
+  "t": "So, how about some Appa?",
+  "c": "Appa Shopkeeper",
+  "b": [
+   [
+    "I can buy them",
+    "Oh, I'll buy them! I only have... 230 yen in small change, but that should be enough, right?"
+   ],
+   [
+    "Yen won't work here",
+    "Sorry, old man. As you can see, I'm a stranger. Right now, I'm a penniless nobody."
+   ]
+  ]
+ },
+ "94": {
+  "t": "Where's this money from? You can't use this stuff in the Kingdom of Lugunica.",
+  "c": "Appa Shopkeeper"
+ },
+ "95": {
+  "t": "The cold wind of a different world—not just a different place, but a different reality—really bites... Could you be a little nicer?",
+  "c": "Subaru"
+ },
+ "96": {
+  "t": "—This is a scene of a possibility that might have been. A fragment."
+ },
+ "97": {
+  "t": "...Why is that person here?",
+  "c": "Subaru"
+ },
+ "98": {
+  "t": "My, my, Natsuki-kun, you look surprised. Is there something on my face?",
+  "c": "Anastasia"
+ },
+ "99": {
+  "t": "—Anastasia-san, do you know what I'm about to do...?",
+  "c": "Subaru"
+ },
+ "100": {
+  "t": "I know. You're going to take down the Witch Cult, right?",
+  "c": "Anastasia"
+ },
+ "101": {
+  "t": "Ugh...! She's not someone to let your guard down around...",
+  "c": "Subaru"
+ },
+ "102": {
+  "t": "Oh dear, how scary. There's no need to glare at me like that.",
+  "c": "Anastasia"
+ },
+ "103": {
+  "t": "I came because I thought I'd help you. I've even prepared a plan for it.",
+  "c": "Anastasia"
+ },
+ "104": {
+  "t": "Ah, ah, ahhh! At last, at last it begins! A wonderful, inviolable trial!",
+  "c": "Petelgeuse"
+ },
+ "105": {
+  "t": "Yes! This is our sublime ritual, where we devote ourselves to the Witch's love and live for the supreme, eternal love!",
+  "c": "Petelgeuse"
+ },
+ "106": {
+  "t": "Whether this half-demon is worthy as a vessel, worthy of descending the Witch! We shall test it with our diligent love! With your sincere love!!",
+  "c": "Petelgeuse"
+ },
+ "107": {
+  "t": "Subaru—are you really going through with this?",
+  "c": "Julius"
+ },
+ "108": {
+  "t": "Yeah. Anastasia-san gave me the perfect second act.",
+  "c": "Subaru"
+ },
+ "109": {
+  "t": "Now, let's aim for a happy ending with my very own Natsuki Subaru-style Witch Cult extermination!!",
+  "c": "Subaru"
+ },
+ "110": {
+  "t": "What do you think, Rem? Does it look okay on me?",
+  "c": "Emilia"
+ },
+ "111": {
+  "t": "Yes! It suits you perfectly, Lady Emilia.",
+  "c": "Rem"
+ },
+ "112": {
+  "t": "Thank you. You look so, so cute in yours too, Rem!",
+  "c": "Emilia"
+ },
+ "113": {
+  "t": "Thank you very much. I am so happy.",
+  "c": "Rem"
+ },
+ "114": {
+  "t": "But is it truly alright for even Rem to be wearing such a lovely outfit?",
+  "c": "Rem"
+ },
+ "115": {
+  "t": "Yes. I heard these are clothes for a festival in Subaru's hometown called 'Hinamatsuri', where people pray for girls' growth.",
+  "c": "Emilia"
+ },
+ "116": {
+  "t": "Since Rem is a cute girl too, I think it's perfect!",
+  "c": "Emilia"
+ },
+ "117": {
+  "t": "Hearing you say that, Lady Emilia, allows Rem to face this occasion with peace of mind.",
+  "c": "Rem"
+ },
+ "118": {
+  "t": "But, if that is the case, I truly wish Sister could have worn one as well.",
+  "c": "Rem"
+ },
+ "119": {
+  "t": "You're right.",
+  "c": "Emilia"
+ },
+ "120": {
+  "t": "Someone had to stay with Roswaal for work, and Subaru had to stay behind for the 'Hinamatsuri'...",
+  "c": "Emilia"
+ },
+ "121": {
+  "t": "When the two of them get back, let's ask if we can all dress up together again.",
+  "c": "Emilia"
+ },
+ "122": {
+  "t": "Yes, let's do that.",
+  "c": "Rem"
+ },
+ "123": {
+  "t": "In that case, Rem will get used to this outfit so that she can help dress Sister later!",
+  "c": "Rem"
+ },
+ "124": {
+  "t": "Yeah, that sounds like a good idea.",
+  "c": "Emilia"
+ },
+ "125": {
+  "t": "Even so, the sun is so strong today... it's quite warm, isn't it?",
+  "c": "Emilia"
+ },
+ "126": {
+  "t": "In that case, please take this parasol. It will make you a bit cooler.",
+  "c": "Rem"
+ },
+ "127": {
+  "t": "Oh, no! Then you'll get hot, Rem.",
+  "c": "Emilia"
+ },
+ "128": {
+  "t": "No, please do not worry. Rem will be fine!",
+  "c": "Rem"
+ },
+ "129": {
+  "t": "Then, let's do this.",
+  "c": "Emilia"
+ },
+ "130": {
+  "t": "—Hup!",
+  "c": "Emilia"
+ },
+ "131": {
+  "t": "If we stay close like this, we can both fit under the shade of the parasol.",
+  "c": "Emilia"
+ },
+ "132": {
+  "t": "See? Isn't that a great idea?",
+  "c": "Emilia"
+ },
+ "133": {
+  "t": "It is very cool and refreshing! Thank you, Lady Emilia.",
+  "c": "Rem"
+ },
+ "134": {
+  "t": "Hehe. You're very welcome.",
+  "c": "Emilia"
+ },
+ "135": {
+  "t": "Hmm. My posture faltered slightly at the moment of releasing the arrow. Even though I knew I was being watched, I didn't think I was being so careless...",
+  "c": "Crusch"
+ },
+ "136": {
+  "t": "How do our outfits look today? Are they festive?",
+  "c": "Anastasia"
+ },
+ "138": {
+  "t": "Ugh, such a powerful malice...",
+  "c": "silver lily"
+ },
+ "41": {
+  "t": "Phew, thank goodness. If you'd forgotten that too, I wouldn't have known where to start explaining!",
+  "c": "Shion"
+ },
+ "42": {
+  "t": "...But that's all I can remember. Everything else is just... gone.",
+  "c": "Subaru"
+ },
+ "43": {
+  "t": "---. I suppose it can't be helped.",
+  "c": "Shion"
+ },
+ "44": {
+  "t": "Can't be helped? What do you mean? Shion, what do you know? Where the hell am I?",
+  "c": "Subaru"
+ },
+ "45": {
+  "t": "Yes, I'll explain everything in order. But please, don't be surprised.",
+  "c": "Shion"
+ },
+ "46": {
+  "t": "*Gulp... gulp*",
+  "c": "Subaru"
+ },
+ "47": {
+  "t": "First, as for this place... this is the world within Subaru-san's memories.",
+  "c": "Shion"
+ },
+ "48": {
+  "t": "...Huh? You're not surprised. Do you perhaps have a heart of steel?",
+  "c": "Shion"
+ },
+ "49": {
+  "t": "I was so surprised I couldn't even speak! And for the record, I'm not as composed as I look!",
+  "c": "Subaru"
+ },
+ "50": {
+  "t": "I'm so sorry, I'm so sorry! In that case, um, shall I continue the explanation?",
+  "c": "Shion"
+ },
+ "51": {
+  "t": "I think you've already noticed, but please look around. There are many fragments of mirrors floating around.",
+  "c": "Shion"
+ },
+ "52": {
+  "t": "Those are Subaru-san's memories. They've been visualized to make them easier to understand.",
+  "c": "Shion"
+ },
+ "53": {
+  "t": "I get the idea, but they're pretty shattered, aren't they?",
+  "c": "Subaru"
+ },
+ "54": {
+  "t": "No, they aren't supposed to be shattered. Normally, this place should be full of intact memories and recollections.",
+  "c": "Shion"
+ },
+ "55": {
+  "t": "But right now, only a few memories are floating here, and they're all shattered...",
+  "c": "Shion"
+ },
+ "56": {
+  "t": "Can you stop saying 'shattered' so many times? It's killing the tension...",
+  "c": "Subaru"
+ },
+ "57": {
+  "t": "Anyway! The mirrors, the recollections, the memories are all broken!",
+  "c": "Shion"
+ },
+ "58": {
+  "t": "Which means that the memories of Subaru-san, the master of this world, have been lost.",
+  "c": "Shion"
+ },
+ "59": {
+  "t": "So this empty state is... my memory...",
+  "c": "Subaru"
+ },
+ "60": {
+  "t": "Yes. Subaru-san, your memories were erased by the power of a certain individual.",
+  "c": "Shion"
+ },
+ "61": {
+  "t": "And in fact, you're still in the middle of losing them at a rapid pace right now!",
+  "c": "Shion"
+ },
+ "62": {
+  "t": "Still losing them right now?!",
+  "c": "Subaru"
+ },
+ "63": {
+  "t": "Yes! Yes! ...Are you surprised?",
+  "c": "Shion"
+ },
+ "64": {
+  "t": "I'm surprised! I'm beyond shocked! Is that even okay?!",
+  "c": "Subaru"
+ },
+ "65": {
+  "t": "No, not at all! If this continues, it'll be life-threatening!",
+  "c": "Shion"
+ },
+ "66": {
+  "t": "I knew it!",
+  "c": "Subaru"
+ },
+ "67": {
+  "t": "That's why we have to recover your lost memories as quickly as possible!",
+  "c": "Shion"
+ },
+ "68": {
+  "t": "Alright, got it! Let's get them back! ...So, how do we do that?",
+  "c": "Subaru"
+ },
+ "69": {
+  "t": "That's where 'Reliving' comes in... By using my power to access the lost memories, we should be able to recover them!",
+  "c": "Shion"
+ },
+ "70": {
+  "t": "Please don't worry. Despite how I look, I'm actually quite skilled as a Dreamweaver, you know?",
+  "c": "Shion"
+ },
+ "71": {
+  "t": "H-huh, is that so...",
+  "c": "Subaru"
+ },
+ "72": {
+  "t": "I'm quite skilled, you know?",
+  "c": "Shion"
+ },
+ "73": {
+  "t": "Stop pushing me! My bad! I just didn't know how to react because I've never heard of that job before!",
+  "c": "Subaru"
+ },
+ "74": {
+  "t": "Ah, that's true. Dreamweavers are pretty obscure...",
+  "c": "Shion"
+ },
+ "75": {
+  "t": "A-anyway, so the plan is: before my fragmented memories are completely wiped out, we'll use Shion's power to get them back.",
+  "c": "Subaru"
+ },
+ "76": {
+  "t": "Yes! Exactly!",
+  "c": "Shion"
+ },
+ "77": {
+  "t": "To be honest, there's so much that doesn't make sense... but I'm counting on you, Shion. You're the only one I can rely on.",
+  "c": "Subaru"
+ },
+ "78": {
+  "t": "Please, try that 'Reliving' thing!",
+  "c": "Subaru"
+ },
+ "1": {
+  "t": "—Subaru woke up in the middle of a dense forest. Where on earth was he?"
+ },
+ "2": {
+  "t": "—Inside the Forest"
+ },
+ "3": {
+  "t": "...Ugh, huh? Ah? Ah, ah, ah...",
+  "c": "???"
+ },
+ "4": {
+  "t": "Ah... What's going on? Where am I? What was I doing in a place like this...?",
+  "c": "???"
+ },
+ "5": {
+  "t": "...I can't remember.",
+  "c": "???"
+ },
+ "6": {
+  "t": "Wait, hold on, why? What was I doing before I got here? No, for that matter, who even am I...?",
+  "c": "???"
+ },
+ "7": {
+  "t": "...My name is Natsuki Subaru. A penniless man through and through.",
+  "c": "???"
+ },
+ "8": {
+  "t": "Wait, what's with that introduction?! Am I making fun of myself?!",
+  "c": "Subaru"
+ },
+ "9": {
+  "t": "No, anyway, just calm down... I remembered my name. If I can just trace back my life from the start, I should be able to figure out the situation naturally.",
+  "c": "Subaru"
+ },
+ "10": {
+  "t": "It's a strategy that takes way too much patience, so I'd welcome a shortcut, but—",
+  "c": "Subaru"
+ },
+ "11": {
+  "t": "—! That sound just now... Could it be the appearance of a beautiful savior girl coming to help a guy in trouble...?",
+  "c": "Subaru"
+ },
+ "12": {
+  "t": "...Probably not. Wait, it's coming this way—?!",
+  "c": "Subaru",
+  "b": [
+   [
+    "Run",
+    "Wait, wait, wait! You've gotta be kidding! Don't come over here!"
+   ],
+   [
+    "Call for help",
+    "Hey, hey, hey, what is this?! H-help! Is anyone there?! Somebody help me—!!"
+   ]
+  ]
+ },
+ "13": {
+  "t": "—Get down! Subaru-san!",
+  "c": "???"
+ },
+ "14": {
+  "t": "Eh, ah, woah—?!",
+  "c": "Subaru"
+ },
+ "15": {
+  "t": "Are you alright, Subaru-san! Oh no! This is terrible! Your face is a complete mess!",
+  "c": "Green-haired Girl"
+ },
+ "16": {
+  "t": "You didn't do anything to it! This is just my default face! No, more importantly, who are you...?",
+  "c": "Subaru"
+ },
+ "17": {
+  "t": "We can talk later! First, let's take that thing down with a Zubaaan!",
+  "c": "Green-haired Girl"
+ },
+ "18": {
+  "t": "Take it down?! You say take it down, but how are you and I supposed to do that?! With love and courage?!",
+  "c": "Subaru"
+ },
+ "19": {
+  "t": "With a more concrete method! Please lend me your strength, Subaru-san!",
+  "c": "Green-haired Girl",
+  "b": [
+   [
+    "I get it",
+    "Fine! I'm already in this boat! I might as well see it through to the end! What do I need to do?!"
+   ],
+   [
+    "Impossible",
+    "You can't just wing it like that! No way, no way, no way, we should just run!"
+   ]
+  ]
+ },
+ "20": {
+  "t": "As expected! Even without your memories, your adaptability is spot on!",
+  "c": "Green-haired Girl"
+ },
+ "21": {
+  "t": "Now, let's go at it with a Ba-baan!",
+  "c": "Green-haired Girl"
+ },
+ "22": {
+  "t": "Haa, haa, *pant*... D-did we beat it...?",
+  "c": "Subaru"
+ },
+ "23": {
+  "t": "Yes, as you can see! I turned it into dust with a Shwaaa!",
+  "c": "Green-haired Girl"
+ },
+ "24": {
+  "t": "But it's dangerous to stay here. Come on, let's move quickly to a safe place!",
+  "c": "Green-haired Girl"
+ },
+ "25": {
+  "t": "Eh, ah, wait...! You don't have to pull me that hard, I'm coming!",
+  "c": "Subaru"
+ },
+ "26": {
+  "t": "What's with this girl... No, what is this place...!",
+  "c": "Subaru"
+ },
+ "27": {
+  "t": "—Land of Reminiscence"
+ },
+ "28": {
+  "t": "...The atmosphere around us changed? Hey, is this place...",
+  "c": "Subaru"
+ },
+ "29": {
+  "t": "Now that we're here, you're safe and sound. I've finally been able to meet the real Subaru-san!",
+  "c": "Green-haired Girl"
+ },
+ "30": {
+  "t": "The real me? You met me...? Wait, wait, stop piling confusion on top of confusion!",
+  "c": "Subaru"
+ },
+ "31": {
+  "t": "Let's sort this out one by one. First, the thing I'm most curious about is—",
+  "c": "Subaru"
+ },
+ "32": {
+  "t": "Ah, my name is Shion. I'm not much, but I look forward to getting to know you!",
+  "c": "Shion"
+ },
+ "33": {
+  "t": "That's not it! I mean, I was curious about that too, but!",
+  "c": "Subaru"
+ },
+ "34": {
+  "t": "Gaan...! Was that an answer you didn't care about...?",
+  "c": "Shion"
+ },
+ "35": {
+  "t": "No, no, no! Sorry! It's a great name! Shion! I've got it now!",
+  "c": "Subaru"
+ },
+ "36": {
+  "t": "—Thank you. I'm happy that you like my name.",
+  "c": "Shion"
+ },
+ "37": {
+  "t": "—? Well, as long as the misunderstanding is cleared... So, uh, sorry for cutting you off. Please continue.",
+  "c": "Subaru"
+ },
+ "38": {
+  "t": "Yes, leave it to me. So, as a first step, do you remember your own name, Subaru-san?",
+  "c": "Shion"
+ },
+ "39": {
+  "t": "That's a strange question... isn't it? Given how fuzzy I've been feeling until now.",
+  "c": "Subaru"
+ },
+ "40": {
+  "t": "Yes. So, your answer is? Could it be that your name has also completely slipped away...?",
+  "c": "Shion",
+  "b": [
+   [
+    "I remember",
+    "—It's Natsuki Subaru."
+   ],
+   [
+    "I remember?",
+    "—It's Francisco Xavier."
+   ]
+  ]
+ },
+ "139": {
+  "t": "Blue Lemon Wand!",
+  "c": "Rem"
+ },
+ "140": {
+  "t": "If I'm to be the villain, I'll be a proper one, Master!",
+  "c": "red lime"
+ },
+ "141": {
+  "t": "Come on everyone, it's almost time!",
+  "c": "white gloxinia"
+ },
+ "86299": {
+  "t": "—Yes!",
+  "c": "Shion"
+ },
+ "100021": {
+  "t": "This is no time for that! You have no right to refuse!",
+  "c": "Green-haired Girl"
+ },
+ "200042": {
+  "t": "Understood, Mr. Xavier! Let's go with that from now on!",
+  "c": "Shion"
+ },
+ "200043": {
+  "t": "That's not it! My bad! And hey, you've been calling me Subaru-san for a while now! It's Natsuki Subaru!",
+  "c": "Subaru"
+ },
+ "300088": {
+  "t": "You idiot!!",
+  "c": "Dragon Carriage Driver"
+ },
+ "400093": {
+  "t": "Appa is two copper coins each. Can you really handle this if you can't even read?",
+  "c": "Appa Shopkeeper"
+ },
+ "500095": {
+  "t": "Huh? Penniless? Sorry, but this is a business. If you're just window shopping, beat it. Shoo, shoo!",
+  "c": "Appa Shopkeeper"
+ }
+}

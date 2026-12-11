@@ -72,37 +72,37 @@
 <script>
 const labels = {
   en: {
-    language: 'Language', base: 'Base game', addOn: 'Add-on', missing: 'Not installed', local: 'Local game folder',
+    language: 'Language', launcher: 'Launcher', base: 'Base game', addOn: 'Add-on', missing: 'Not installed', local: 'Local game folder',
     play: 'Play', install: 'Install', update: 'Update', choose: 'Choose game folder', check: 'Check for updates', cancel: 'Cancel',
-    checking: 'Checking versions…', preparing: 'Preparing installation…', opening: 'Opening the game…',
+    checking: 'Checking versions…', preparing: 'Preparing installation…', opening: 'Opening the game…', restarting: 'Restarting the launcher…',
     ready: 'Ready to play.', start: 'Install the game or choose an existing copy.', available: 'Packages available',
     size: 'Download size', offline: 'Update server unavailable. Using the bundled release catalog.',
     cancelled: 'Stopped. Click Install or Update to resume.',
     checkError: 'Could not check for updates.', folderError: 'No compatible game files found in that folder.',
     installError: 'Installation failed. You can retry.', playError: 'The game could not start.',
-    extractBase: 'Extracting game assets…', extractAddOn: 'Extracting the add-on…', verify: 'Verifying', download: 'Downloading',
+    extractBase: 'Extracting game assets…', extractAddOn: 'Extracting the add-on…', extractLauncher: 'Updating the launcher…', verify: 'Verifying', download: 'Downloading',
   },
   ru: {
-    language: 'Язык', base: 'База игры', addOn: 'Дополнение', missing: 'Не установлено', local: 'Локальная папка игры',
+    language: 'Язык', launcher: 'Лаунчер', base: 'База игры', addOn: 'Дополнение', missing: 'Не установлено', local: 'Локальная папка игры',
     play: 'Играть', install: 'Установить', update: 'Обновить', choose: 'Выбрать папку игры', check: 'Проверить обновления', cancel: 'Отменить',
-    checking: 'Проверяем версии…', preparing: 'Подготовка установки…', opening: 'Запускаем игру…',
+    checking: 'Проверяем версии…', preparing: 'Подготовка установки…', opening: 'Запускаем игру…', restarting: 'Перезапускаем лаунчер…',
     ready: 'Игра готова к запуску.', start: 'Установите игру или выберите уже распакованную копию.', available: 'Доступны пакеты',
     size: 'Объём загрузки', offline: 'Сервер обновлений недоступен. Используется комплектный каталог.',
     cancelled: 'Загрузка остановлена. Нажмите кнопку установки или обновления, чтобы продолжить.',
     checkError: 'Не удалось проверить обновления.', folderError: 'В выбранной папке не найдены файлы игры.',
     installError: 'Установка не завершилась. Можно повторить попытку.', playError: 'Не удалось запустить игру.',
-    extractBase: 'Распаковываем ресурсы игры…', extractAddOn: 'Распаковываем дополнение…', verify: 'Проверяем', download: 'Загружаем',
+    extractBase: 'Распаковываем ресурсы игры…', extractAddOn: 'Распаковываем дополнение…', extractLauncher: 'Обновляем лаунчер…', verify: 'Проверяем', download: 'Загружаем',
   },
   ja: {
-    language: '言語', base: 'ゲーム本体', addOn: '追加パック', missing: '未インストール', local: 'ローカルのゲームフォルダー',
+    language: '言語', launcher: 'ランチャー', base: 'ゲーム本体', addOn: '追加パック', missing: '未インストール', local: 'ローカルのゲームフォルダー',
     play: 'プレイ', install: 'インストール', update: '更新', choose: 'ゲームフォルダーを選択', check: '更新を確認', cancel: 'キャンセル',
-    checking: 'バージョンを確認中…', preparing: 'インストールを準備中…', opening: 'ゲームを起動中…',
+    checking: 'バージョンを確認中…', preparing: 'インストールを準備中…', opening: 'ゲームを起動中…', restarting: 'ランチャーを再起動中…',
     ready: 'プレイできます。', start: 'ゲームをインストールするか、既存のフォルダーを選択してください。', available: '利用可能なパック',
     size: 'ダウンロード容量', offline: '更新サーバーに接続できません。同梱のカタログを使用しています。',
     cancelled: '停止しました。インストールまたは更新を押すと再開します。',
     checkError: '更新を確認できませんでした。', folderError: '選択したフォルダーにゲームが見つかりません。',
     installError: 'インストールできませんでした。再試行できます。', playError: 'ゲームを起動できませんでした。',
-    extractBase: 'ゲームデータを展開中…', extractAddOn: '追加パックを展開中…', verify: '確認中', download: 'ダウンロード中',
+    extractBase: 'ゲームデータを展開中…', extractAddOn: '追加パックを展開中…', extractLauncher: 'ランチャーを更新中…', verify: '確認中', download: 'ダウンロード中',
   },
 };
 const byId = id => document.getElementById(id);
@@ -116,7 +116,8 @@ function render(s) {
   byId('locale').setAttribute('aria-label', l.language);
   const format = size => new Intl.NumberFormat(s.language, { style: 'unit', unit: size >= 1e9 ? 'gigabyte' : 'megabyte',
     unitDisplay: 'short', maximumFractionDigits: 2 }).format(size / (size >= 1e9 ? 1e9 : 1e6));
-  byId('versions').textContent = l.base + ' · ' + (s.hasLocalBase ? l.local : s.baseVersion || l.missing) +
+  byId('versions').textContent = l.launcher + ' · ' + s.launcherVersion +
+    '    /    ' + l.base + ' · ' + (s.hasLocalBase ? l.local : s.baseVersion || l.missing) +
     '    /    ' + l.addOn + ' · ' + (s.addOnVersion || l.missing);
   const transfer = s.transfer;
   const progress = byId('progress');
@@ -134,7 +135,7 @@ function render(s) {
   byId('detail').textContent = s.error || '';
   byId('note').hidden = !s.offline && !s.canInstall;
   byId('note').textContent = [
-    s.canInstall ? l.base + ' ' + s.baseAvailable + ' · ' + l.addOn + ' ' + s.addOnAvailable : '',
+    s.canInstall ? [s.launcherUpdate && s.launcherAvailable ? l.launcher + ' ' + s.launcherAvailable : '', l.base + ' ' + s.baseAvailable, l.addOn + ' ' + s.addOnAvailable].filter(Boolean).join(' · ') : '',
     s.offline ? l.offline : '',
   ].filter(Boolean).join(' · ');
   for (const id of actions) {

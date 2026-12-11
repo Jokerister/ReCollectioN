@@ -1,0 +1,314 @@
+{
+ "43965": {
+  "t": "――――",
+  "c": "Ram"
+ },
+ "82249": {
+  "t": "――――",
+  "c": "Ram"
+ },
+ "1": {
+  "t": "――Upon hearing that the city has been occupied by thieves, Emilia and the others attempt to infiltrate. And these thieves…"
+ },
+ "2": {
+  "t": "――The desert. Morning."
+ },
+ "3": {
+  "t": "In the middle of the desert lies a large city, surrounded by walls."
+ },
+ "4": {
+  "t": "――Lugunica City. The foremost city, whose role is to hold back the Demon Army's invasion."
+ },
+ "5": {
+  "t": "The gate serving as its entrance is now blocked off by a number of ruffians."
+ },
+ "6": {
+  "t": "Just like Otto said, the guards really don't want to deal with us…",
+  "c": "Subaru"
+ },
+ "7": {
+  "t": "I did hear there are few of them during the change of shift, but even so, it seems quite difficult to sneak in.",
+  "c": "Rem"
+ },
+ "8": {
+  "t": "Since we don't know how many are inside, I'd rather avoid a frontal assault. What should we do...",
+  "c": "Subaru",
+  "b": [
+   [
+    "Ask Ram",
+    "Ram, got any bright ideas?"
+   ],
+   [
+    "Ask Rem",
+    "Rem, got any ideas?"
+   ]
+  ]
+ },
+ "9": {
+  "t": "If Balthus makes a commotion in front of the gate, we can lure them out.",
+  "c": "Ram"
+ },
+ "10": {
+  "t": "I see. If I put on a little performance, I can keep them riveted. Though all I've got is bag-punching!",
+  "c": "Subaru"
+ },
+ "11": {
+  "t": "A brilliant idea, that.",
+  "c": "Ram"
+ },
+ "13": {
+  "t": "A terrible idea! Peh! If I shout, I'll get sand in my mouth!",
+  "c": "Subaru"
+ },
+ "14": {
+  "t": "It's a city in the middle of the desert, after all. If a sandstorm breaks out, we should be able to get in easily…",
+  "c": "Emilia"
+ },
+ "15": {
+  "t": "That's it, Emilia-tan!",
+  "c": "Subaru"
+ },
+ "16": {
+  "t": "Huh? Did you come up with something?",
+  "c": "Emilia"
+ },
+ "17": {
+  "t": "Yeah. Hey, Ram, can you do magic right now?",
+  "c": "Subaru"
+ },
+ "18": {
+  "t": "Magic? …Ah, you mean something like that.",
+  "c": "Ram"
+ },
+ "19": {
+  "t": "Who are you talking to? This is utterly out of the question.",
+  "c": "Ram"
+ },
+ "20": {
+  "t": "Could it be that you mean…",
+  "c": "Rem"
+ },
+ "21": {
+  "t": "I think Rem had it right.",
+  "c": "Subaru"
+ },
+ "22": {
+  "t": "――Using the terrain is just part of the rules of an RPG.",
+  "c": "Subaru"
+ },
+ "23": {
+  "t": "Hey, isn't it awfully windy?",
+  "c": "thief"
+ },
+ "24": {
+  "t": "It's always like this. Besides, don't slack off. The boss will get angry.",
+  "c": "another thief"
+ },
+ "25": {
+  "t": "Yes, yes. ……No, seriously, the wind is strong! Pfft, pffft!",
+  "c": "thief"
+ },
+ "26": {
+  "t": "Gyaaaaaah, my eyes!",
+  "c": "another thief"
+ },
+ "27": {
+  "t": "What a fierce wind…… It's like it's wrapping itself around the whole town……",
+  "c": "Emilia"
+ },
+ "28": {
+  "t": "Indeed, that's quite right, Emilia-sama. A wind of this magnitude is nothing to Ram.",
+  "c": "Ram"
+ },
+ "29": {
+  "t": "You're a dancer, yet you can use such a powerful spell. Ram, you really are——",
+  "c": "Emilia"
+ },
+ "30": {
+  "t": "Sorry to interrupt while Ram is looking so smug, but if we don't hurry, the wind will stop!",
+  "c": "Subaru"
+ },
+ "31": {
+  "t": "――Bash!",
+  "c": "Ram"
+ },
+ "32": {
+  "t": "Gyaaaaaaah! Sand in my eyes!!",
+  "c": "Subaru"
+ },
+ "33": {
+  "t": "Let's go, Emilia-sama.",
+  "c": "Ram"
+ },
+ "34": {
+  "t": "Eeeeh",
+  "c": "Emilia"
+ },
+ "35": {
+  "t": "――Lugunica City, morning"
+ },
+ "36": {
+  "t": "Infiltration successful, I guess. Somehow, it all worked out.",
+  "c": "Subaru"
+ },
+ "37": {
+  "t": "I'm glad we got in, but somehow, this town……",
+  "c": "Emilia"
+ },
+ "38": {
+  "t": "You know, there are a lot of people dressed poorly.",
+  "c": "Subaru"
+ },
+ "39": {
+  "t": "Is it because of the thieves' plunderings?",
+  "c": "Rem"
+ },
+ "40": {
+  "t": "If that's what's driving things like this, what a miserable situation that is……",
+  "c": "Subaru"
+ },
+ "41": {
+  "t": "……! Everyone, look over here for a moment.",
+  "c": "Emilia"
+ },
+ "42": {
+  "t": "Hahahaha! Hey, you brats, what's the matter!? You all look so hungry!?",
+  "c": "thief"
+ },
+ "43": {
+  "t": "We have nothing to eat. Could you spare just a little for my sister?",
+  "c": "older brother"
+ },
+ "44": {
+  "t": "I don't need any. At least, please give it to my brother...",
+  "c": "younger sister"
+ },
+ "45": {
+  "t": "Hahahaha! Isn't that brotherly love that makes you cry?",
+  "c": "thief"
+ },
+ "46": {
+  "t": "But that's too big a favor to grant! You want me to give it to just one of you!?",
+  "c": "thief"
+ },
+ "47": {
+  "t": "--I have to give it to both of you, obviously!",
+  "c": "thief"
+ },
+ "48": {
+  "t": "Sir!?",
+  "c": "older brother"
+ },
+ "49": {
+  "t": "But then there won't be anything left for you, sir.",
+  "c": "younger sister"
+ },
+ "50": {
+  "t": "Worry about me!? This kid's a real masterpiece! A punk without any strength should just shut up and listen to what the adults say!",
+  "c": "thief"
+ },
+ "51": {
+  "t": "Sir...!",
+  "c": "brother and sister"
+ },
+ "52": {
+  "t": "Man, that thief seems like a pretty decent guy!",
+  "c": "Subaru"
+ },
+ "53": {
+  "t": "It looks like people dressed like thieves are handing out food over there too.",
+  "c": "Emilia"
+ },
+ "54": {
+  "t": "As far as I can see, they aren't causing any trouble in town. This doesn't quite match what we were told.",
+  "c": "Rem"
+ },
+ "55": {
+  "t": "Maybe they're actually reasonable people once you talk to them?",
+  "c": "Subaru"
+ },
+ "56": {
+  "t": "Right. Then let's go talk to them. --I have something I'd like to ask.",
+  "c": "Ram"
+ },
+ "57": {
+  "t": "I know I already said this, but isn't he a little too blunt!?",
+  "c": "Subaru"
+ },
+ "58": {
+  "t": "Huh? What's with you, onee-san? I haven't seen that look before.",
+  "c": "thief"
+ },
+ "59": {
+  "t": "We came here because we heard this town had been taken over by thieves. What's it like now?",
+  "c": "Ram"
+ },
+ "60": {
+  "t": "You're asking the guy dressed like a thief about that... You've got some guts, I must say...",
+  "c": "thief"
+ },
+ "61": {
+  "t": "Well, that's true. We took this town over.",
+  "c": "thief"
+ },
+ "62": {
+  "t": "Why did you do that? You don't look like bad people to me.",
+  "c": "Emilia"
+ },
+ "63": {
+  "t": "...Well, there's a whole bunch of reasons. If you want the full story, I could take you to our boss.",
+  "c": "thief"
+ },
+ "64": {
+  "t": "I'd love that, but is it okay to let him off that easily?",
+  "c": "Subaru"
+ },
+ "65": {
+  "t": "It's not like you're bad guys either. As long as 'that person' is here, no one can do anything bad in this town.",
+  "c": "thief"
+ },
+ "66": {
+  "t": "...That person?",
+  "c": "Emilia"
+ },
+ "67": {
+  "t": "Come on, you'll understand once you meet him. Follow me.",
+  "c": "thief"
+ },
+ "68": {
+  "t": "He left... For now, let's follow him.",
+  "c": "Emilia"
+ },
+ "69": {
+  "t": "That's right. It doesn't seem like he has any hostility toward us...",
+  "c": "Rem"
+ },
+ "70": {
+  "t": "It's different from what I imagined, so I feel a bit let down, but honestly, I'm glad it seems like we won't have to fight.",
+  "c": "Subaru"
+ },
+ "71": {
+  "t": "If things go like this, we should be able to find the crystals said to be in this town without any trouble.",
+  "c": "Emilia"
+ },
+ "72": {
+  "t": "...It would be nice if things were that simple.",
+  "c": "Ram"
+ },
+ "73": {
+  "t": "Sister...?",
+  "c": "Rem"
+ },
+ "74": {
+  "t": "It's nothing. Let's go.",
+  "c": "Ram"
+ },
+ "100009": {
+  "t": "If we can keep ourselves out of sight, we might be able to sneak in.",
+  "c": "Rem"
+ },
+ "100010": {
+  "t": "That's true. But there's no cover to hide behind. We can't just burrow into the sand—",
+  "c": "Subaru"
+ }
+}
