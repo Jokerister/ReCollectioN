@@ -46,7 +46,8 @@ static class Program
         Installer.CleanupOldExecutable();
         try
         {
-            using var window = new SetupWindow(new Installer(root), root, ReleaseMutex);
+            using var icon = Icon.ExtractAssociatedIcon(Environment.ProcessPath ?? Application.ExecutablePath);
+            using var window = new SetupWindow(new Installer(root), root, ReleaseMutex) { Icon = icon };
             try { Application.Run(window); }
             finally { window.StopGameAsync().GetAwaiter().GetResult(); }
         }

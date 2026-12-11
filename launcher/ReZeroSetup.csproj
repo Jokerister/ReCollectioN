@@ -6,7 +6,8 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
     <AssemblyName>ReCollectioN</AssemblyName>
-    <Version>0.3.0</Version>
+    <ApplicationIcon>ReZero.ico</ApplicationIcon>
+    <Version>0.3.2</Version>
     <Product>Re:Zero Lost in Memories — ReCollectioN</Product>
   </PropertyGroup>
   <ItemGroup>
