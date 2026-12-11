@@ -184,13 +184,6 @@ sealed class SetupWindow : Form
                   });
                   window.addEventListener('DOMContentLoaded', () => {
                     document.title = 'Re:Zero Lost in Memories — ReCollectioN';
-                    const title = document.querySelector('#startup-title');
-                    if (title) {
-                      const name = document.createElement('small');
-                      name.textContent = 'ReCollectioN';
-                      name.style.color = '#f3b9dd';
-                      title.append(name);
-                    }
                   }, { once: true });
                 }
                 """);

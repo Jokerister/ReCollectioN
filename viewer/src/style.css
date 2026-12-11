@@ -161,6 +161,16 @@ body.dev #startup { display: none; }
   letter-spacing: 0.18em;
   text-transform: uppercase;
 }
+#startup-title small:nth-of-type(n+2) { display: none; }
+.startup-edition {
+  margin: 0.45em 0 0;
+  padding: 0 16px;
+  font: 600 clamp(22px, 4.2vmin, 48px)/1.2 Georgia, 'Times New Roman', serif;
+  letter-spacing: 0.16em;
+  text-align: center;
+  color: #f6cf7e;
+  text-shadow: 0 0 22px rgba(246, 207, 126, 0.45), 0 4px 20px #110620;
+}
 #startup-skip {
   position: absolute;
   inset: 0;
