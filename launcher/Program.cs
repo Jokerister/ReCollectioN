@@ -64,10 +64,12 @@ sealed class SetupWindow : Form
     private static readonly string[] Languages = ["en", "ru", "ja"];
     private const string SetupOrigin = "https://recollection.invalid/startup.html";
     private const string SetupBgOrigin = "https://recollection.invalid/bg.jpg";
+    private const string SetupBgmOrigin = "https://recollection.invalid/bgm.ogg";
     private readonly Installer installer;
     private readonly string root;
     private readonly Action releaseMutex;
     private readonly string languagePath;
+    private readonly string musicPath;
     private readonly WebView2 web = new()
     {
         Dock = DockStyle.Fill,
@@ -79,6 +81,7 @@ sealed class SetupWindow : Form
     private InstallState state = new();
     private GameHost? game;
     private string language;
+    private bool musicMuted;
     private string status = "checking";
     private string? error;
     private Transfer? transfer;
@@ -96,7 +99,9 @@ sealed class SetupWindow : Form
         this.root = root;
         this.releaseMutex = releaseMutex;
         languagePath = Path.Combine(root, "Local", "language.txt");
+        musicPath = Path.Combine(root, "Local", "music.txt");
         language = LoadLanguage();
+        musicMuted = LoadMusicMuted();
         Text = Program.Title;
         StartPosition = FormStartPosition.CenterScreen;
         ClientSize = new Size(1000, 700);
@@ -131,6 +136,31 @@ sealed class SetupWindow : Form
         catch (UnauthorizedAccessException) { }
         var system = CultureInfo.CurrentUICulture.TwoLetterISOLanguageName;
         return Languages.Contains(system) ? system : "en";
+    }
+
+    private bool LoadMusicMuted()
+    {
+        try
+        {
+            if (File.Exists(musicPath))
+                return File.ReadAllText(musicPath).Trim().Equals("off", StringComparison.OrdinalIgnoreCase);
+        }
+        catch (IOException) { }
+        catch (UnauthorizedAccessException) { }
+        return false;
+    }
+
+    private void SetMusicMuted(bool muted)
+    {
+        musicMuted = muted;
+        try
+        {
+            Directory.CreateDirectory(Path.GetDirectoryName(musicPath)!);
+            File.WriteAllText(musicPath, muted ? "off" : "on");
+        }
+        catch (IOException) { }
+        catch (UnauthorizedAccessException) { }
+        Send();
     }
 
     private void SetLanguage(string value)
@@ -207,18 +237,69 @@ sealed class SetupWindow : Form
                 }
             }
 
+            byte[]? bgmBytes = null;
+            using (var bgmResource = assembly.GetManifestResourceStream("ReCollectioN.StartupBgm.ogg"))
+            {
+                if (bgmResource is not null)
+                {
+                    using var bgmStream = new MemoryStream();
+                    await bgmResource.CopyToAsync(bgmStream);
+                    bgmBytes = bgmStream.ToArray();
+                }
+            }
+
             core.AddWebResourceRequestedFilter(
                 SetupOrigin, CoreWebView2WebResourceContext.Document, CoreWebView2WebResourceRequestSourceKinds.Document);
             core.AddWebResourceRequestedFilter(
                 SetupBgOrigin, CoreWebView2WebResourceContext.Image, CoreWebView2WebResourceRequestSourceKinds.All);
+            core.AddWebResourceRequestedFilter(
+                SetupBgmOrigin, CoreWebView2WebResourceContext.All, CoreWebView2WebResourceRequestSourceKinds.All);
             core.WebResourceRequested += (_, args) =>
             {
                 if (args.Request.Uri == SetupOrigin && args.Request.Method == "GET")
+                {
                     args.Response = environment.CreateWebResourceResponse(
                         new MemoryStream(page, writable: false), 200, "OK", "Content-Type: text/html; charset=utf-8");
+                }
                 else if (bgBytes is not null && args.Request.Uri == SetupBgOrigin && args.Request.Method == "GET")
+                {
                     args.Response = environment.CreateWebResourceResponse(
                         new MemoryStream(bgBytes, writable: false), 200, "OK", "Content-Type: image/jpeg");
+                }
+                else if (bgmBytes is not null && args.Request.Uri == SetupBgmOrigin && args.Request.Method == "GET")
+                {
+                    if (args.Request.Headers.Contains("Range"))
+                    {
+                        var range = args.Request.Headers.GetHeader("Range").Trim();
+                        if (range.StartsWith("bytes=", StringComparison.OrdinalIgnoreCase))
+                        {
+                            var spec = range[6..];
+                            var dash = spec.IndexOf('-');
+                            if (dash >= 0 &&
+                                int.TryParse(spec[..dash], out var start) &&
+                                start >= 0 && start < bgmBytes.Length)
+                            {
+                                var endPart = spec[(dash + 1)..];
+                                var end = string.IsNullOrEmpty(endPart)
+                                    ? bgmBytes.Length - 1
+                                    : int.TryParse(endPart, out var parsedEnd) ? Math.Min(parsedEnd, bgmBytes.Length - 1) : bgmBytes.Length - 1;
+                                if (end >= start)
+                                {
+                                    var len = end - start + 1;
+                                    args.Response = environment.CreateWebResourceResponse(
+                                        new MemoryStream(bgmBytes, start, len, writable: false),
+                                        206, "Partial Content",
+                                        $"Content-Type: audio/ogg\r\nAccept-Ranges: bytes\r\nContent-Range: bytes {start}-{end}/{bgmBytes.Length}\r\nContent-Length: {len}");
+                                    return;
+                                }
+                            }
+                        }
+                    }
+                    args.Response = environment.CreateWebResourceResponse(
+                        new MemoryStream(bgmBytes, writable: false),
+                        200, "OK",
+                        $"Content-Type: audio/ogg\r\nAccept-Ranges: bytes\r\nContent-Length: {bgmBytes.Length}");
+                }
             };
             core.Navigate(SetupOrigin);
         }
@@ -259,6 +340,7 @@ sealed class SetupWindow : Form
             case "install": await InstallAsync(); break;
             case "cancel": activeInstall?.Cancel(); break;
             case "play": await PlayAsync(); break;
+            case "toggle-music": SetMusicMuted(!musicMuted); break;
             case "lang:en":
             case "lang:ru":
             case "lang:ja": SetLanguage(action[5..]); break;
@@ -407,7 +489,7 @@ sealed class SetupWindow : Form
         var canPlay = installer.CanPlay(state);
         core.PostWebMessageAsJson(JsonSerializer.Serialize(new
         {
-            language, status, error, transfer, checking, opening, busy = activeInstall is not null,
+            language, musicMuted, status, error, transfer, checking, opening, busy = activeInstall is not null,
             offline = feed?.Notice is not null,
             baseVersion = state.BaseVersion,
             hasLocalBase = state.BaseAssets is not null && state.BaseVersion is null,

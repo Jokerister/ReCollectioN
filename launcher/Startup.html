@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src https://recollection.invalid data:; script-src 'unsafe-inline'; style-src 'unsafe-inline'; form-action 'none'; base-uri 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src https://recollection.invalid data:; media-src https://recollection.invalid; script-src 'unsafe-inline'; style-src 'unsafe-inline'; form-action 'none'; base-uri 'none'">
 <title>Re:Zero Lost in Memories — ReCollectioN</title>
 <style>
   :root {
@@ -121,6 +121,43 @@
     box-shadow: 0 0 10px rgba(246, 207, 126, 0.65);
     flex-shrink: 0;
   }
+
+  .header-controls {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .music-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    padding: 0;
+    border-radius: 999px;
+    background: rgba(16, 11, 26, 0.65);
+    border: 1px solid rgba(226, 198, 245, 0.22);
+    color: var(--pink);
+    backdrop-filter: blur(12px);
+    cursor: pointer;
+    transition: background 0.16s ease, color 0.16s ease, border-color 0.16s ease, transform 0.12s ease;
+  }
+  .music-btn:hover {
+    color: #fff;
+    background: rgba(74, 51, 104, 0.72);
+    border-color: rgba(240, 200, 245, 0.5);
+  }
+  .music-btn.muted {
+    color: rgba(211, 194, 230, 0.52);
+  }
+  .music-btn svg {
+    width: 16px;
+    height: 16px;
+    display: block;
+  }
+  .music-btn .icon-off { display: none; }
+  .music-btn.muted .icon-on { display: none; }
+  .music-btn.muted .icon-off { display: block; }
 
   .lang-pills {
     display: inline-flex;
@@ -399,12 +436,27 @@
 
 <header>
   <div class="brand-tag"><i class="gem"></i><span>Re:Zero Lost in Memories</span></div>
-  <div class="lang-pills" role="group" aria-label="Language">
-    <button type="button" data-lang="en">EN</button>
-    <button type="button" data-lang="ru">RU</button>
-    <button type="button" data-lang="ja">日本語</button>
+  <div class="header-controls">
+    <button type="button" id="music-toggle" class="music-btn" aria-label="Mute music" aria-pressed="true" title="Mute music">
+      <svg class="icon-on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+        <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+        <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
+      </svg>
+      <svg class="icon-off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+        <line x1="23" y1="9" x2="17" y2="15"></line>
+        <line x1="17" y1="9" x2="23" y2="15"></line>
+      </svg>
+    </button>
+    <div class="lang-pills" role="group" aria-label="Language">
+      <button type="button" data-lang="en">EN</button>
+      <button type="button" data-lang="ru">RU</button>
+      <button type="button" data-lang="ja">日本語</button>
+    </div>
   </div>
 </header>
+<audio id="bgm" src="https://recollection.invalid/bgm.ogg" loop preload="auto"></audio>
 
 <main>
   <div class="hero">
@@ -462,6 +514,7 @@ const labels = {
     checkError: 'Could not check for updates.', folderError: 'No compatible game files found in that folder.',
     installError: 'Installation failed. You can retry.', playError: 'The game could not start.',
     extractBase: 'Extracting game assets…', extractAddOn: 'Extracting the add-on…', extractLauncher: 'Updating the launcher…', verify: 'Verifying', download: 'Downloading',
+    musicOn: 'Mute music', musicOff: 'Unmute music',
   },
   ru: {
     language: 'Язык', launcher: 'Лаунчер', base: 'База игры', addOn: 'Дополнение', missing: 'Не установлено', local: 'Локальная папка',
@@ -473,6 +526,7 @@ const labels = {
     checkError: 'Не удалось проверить обновления.', folderError: 'В выбранной папке не найдены файлы игры.',
     installError: 'Установка не завершилась. Можно повторить попытку.', playError: 'Не удалось запустить игру.',
     extractBase: 'Распаковываем ресурсы игры…', extractAddOn: 'Распаковываем дополнение…', extractLauncher: 'Обновляем лаунчер…', verify: 'Проверяем', download: 'Загружаем',
+    musicOn: 'Выключить музыку', musicOff: 'Включить музыку',
   },
   ja: {
     language: '言語', launcher: 'ランチャー', base: 'ゲーム本体', addOn: '追加パック', missing: '未インストール', local: 'ローカルフォルダー',
@@ -484,6 +538,7 @@ const labels = {
     checkError: '更新を確認できませんでした。', folderError: '選択したフォルダーにゲームが見つかりません。',
     installError: 'インストールできませんでした。再試行できます。', playError: 'ゲームを起動できませんでした。',
     extractBase: 'ゲームデータを展開中…', extractAddOn: '追加パックを展開中…', extractLauncher: 'ランチャーを更新中…', verify: '確認中', download: 'ダウンロード中',
+    musicOn: 'BGMをオフ', musicOff: 'BGMをオン',
   },
 };
 
@@ -495,6 +550,54 @@ const langButtons = Array.from(document.querySelectorAll('.lang-pills button'));
 for (const btn of langButtons) {
   btn.onclick = () => window.chrome.webview.postMessage('lang:' + btn.dataset.lang);
 }
+
+const bgm = byId('bgm');
+const musicBtn = byId('music-toggle');
+const BGM_VOLUME = 0.18;
+let bgmFadeFrame = 0;
+let bgmShouldPlay = false;
+
+musicBtn.onclick = () => window.chrome.webview.postMessage('toggle-music');
+
+function fadeBgm(target, duration, onDone) {
+  cancelAnimationFrame(bgmFadeFrame);
+  const startVol = bgm.volume;
+  const startTime = performance.now();
+  function step(now) {
+    const t = duration <= 0 ? 1 : Math.min(1, (now - startTime) / duration);
+    bgm.volume = Math.max(0, Math.min(1, startVol + (target - startVol) * t));
+    if (t < 1) {
+      bgmFadeFrame = requestAnimationFrame(step);
+    } else if (onDone) {
+      onDone();
+    }
+  }
+  bgmFadeFrame = requestAnimationFrame(step);
+}
+
+function updateBgm(shouldPlay) {
+  bgmShouldPlay = shouldPlay;
+  if (shouldPlay) {
+    if (bgm.paused) {
+      bgm.volume = 0;
+      bgm.play().then(() => {
+        if (bgmShouldPlay) fadeBgm(BGM_VOLUME, 800);
+      }).catch(() => {});
+    } else if (Math.abs(bgm.volume - BGM_VOLUME) > 0.01) {
+      fadeBgm(BGM_VOLUME, 400);
+    }
+  } else if (!bgm.paused) {
+    fadeBgm(0, 250, () => {
+      if (!bgmShouldPlay) bgm.pause();
+    });
+  }
+}
+
+function resumeOnGesture() {
+  if (bgmShouldPlay && bgm.paused) updateBgm(true);
+}
+window.addEventListener('pointerdown', resumeOnGesture, { once: true });
+window.addEventListener('keydown', resumeOnGesture, { once: true });
 
 function setDot(id, state) {
   const el = byId(id);
@@ -510,6 +613,14 @@ function render(s) {
     btn.classList.toggle('active', active);
     btn.setAttribute('aria-pressed', active ? 'true' : 'false');
   }
+
+  const muted = Boolean(s.musicMuted);
+  musicBtn.classList.toggle('muted', muted);
+  musicBtn.setAttribute('aria-pressed', muted ? 'false' : 'true');
+  const musicLabel = muted ? l.musicOff : l.musicOn;
+  musicBtn.setAttribute('aria-label', musicLabel);
+  musicBtn.title = musicLabel;
+  updateBgm(!muted && !s.opening);
 
   const format = size => new Intl.NumberFormat(s.language, {
     style: 'unit',

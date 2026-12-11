@@ -1,0 +1,525 @@
+{
+ "21040": {
+  "t": "――――",
+  "c": "Subaru"
+ },
+ "80424": {
+  "t": "――――",
+  "c": "Subaru"
+ },
+ "56800": {
+  "t": "――――",
+  "c": "Reinhard"
+ },
+ "26": {
+  "t": "Heh, so we're starting right away? You're awfully quick on the draw, aren't you? Fine by me—I'm ready!",
+  "c": "Felt"
+ },
+ "27": {
+  "t": "Thank you. Now then—",
+  "c": "Reinhard"
+ },
+ "28": {
+  "t": "Since we're all gathered here, allow me to show everyone to the 'yakyū field.'",
+  "c": "Reinhard"
+ },
+ "29": {
+  "t": "—Wait, are we actually having a match!?",
+  "c": "Felt"
+ },
+ "30": {
+  "t": "—I never thought I'd find a baseball field in this world.",
+  "c": "Subaru"
+ },
+ "31": {
+  "t": "And the equipment around the backstop, too—you did a great job with all that. Overtechnology has its perks.",
+  "c": "Subaru"
+ },
+ "32": {
+  "t": "—Hm? It looks like someone's peeking from behind the net over there...",
+  "c": "Subaru"
+ },
+ "33": {
+  "t": "—'Yakyū octayaki' to spice up the battle! Eat this while watching the match, and both your heart and your tongue will suffer a great burn!",
+  "c": "???"
+ },
+ "34": {
+  "t": "If this doesn't sell, you're the one getting burned...",
+  "c": "???"
+ },
+ "35": {
+  "t": "Anyone here recognize that voice-!?",
+  "c": "Subaru"
+ },
+ "36": {
+  "t": "—Oh, it's you, young man! Thanks for giving me such a great chance to make some cash!",
+  "c": "Stallkeeper"
+ },
+ "37": {
+  "t": "Wait, what do you mean, a chance to make cash? Did you know we were having a match?",
+  "c": "Subaru"
+ },
+ "38": {
+  "t": "What are you talking about? Word's spread all over. Your boys are gonna be fighting some hotshot, right?",
+  "c": "Stallkeeper"
+ },
+ "39": {
+  "t": "When Dad heard about it, he was saving us a spot from the morning on!",
+  "c": "son of a stall"
+ },
+ "40": {
+  "t": "Of course. Once the crowd starts coming, there won't be any room left to set up my stall.",
+  "c": "Stallkeeper"
+ },
+ "41": {
+  "t": "Even as they talked, people began gathering at the baseball field, drawn there like moths to a flame."
+ },
+ "42": {
+  "t": "—Heh, just as I expected! Even if a rival shows up, I've already secured the best spot!",
+  "c": "Stallkeeper"
+ },
+ "43": {
+  "t": "Hey, Uncle, who did you hear about the baseball match from in the first place?",
+  "c": "Subaru"
+ },
+ "44": {
+  "t": "Huh? Oh, that girl over there—",
+  "c": "Stallkeeper"
+ },
+ "45": {
+  "t": "Welcome! We have bento boxes!",
+  "c": "???"
+ },
+ "46": {
+  "t": "Miss Anastasia!?",
+  "c": "Subaru"
+ },
+ "47": {
+  "t": "Oh, if it isn't Natsuki-kun. Thanks for coming up with such an interesting idea.",
+  "c": "Anastasia"
+ },
+ "48": {
+  "t": "You're welcome— no, wait! Why is Miss Anastasia here?",
+  "c": "Subaru"
+ },
+ "49": {
+  "t": "You ask why? Where there's an event, there's a merchant. Where there's a crowd, there's bento.",
+  "c": "Anastasia"
+ },
+ "50": {
+  "t": "—Buy it before the match and it's discounted! 'Yakyū bento,' special price for you!",
+  "c": "Ricardo"
+ },
+ "51": {
+  "t": "Your belly can't get any emptier. You should buy a bento!",
+  "c": "Mimi"
+ },
+ "52": {
+  "t": "You're hitching a ride on this on full force!?",
+  "c": "Subaru"
+ },
+ "53": {
+  "t": "But actually, someone told me they heard about the match from Anastasia...",
+  "c": "Subaru"
+ },
+ "54": {
+  "t": "--It was I who spoke with Lady Anastasia.",
+  "c": "Julius"
+ },
+ "55": {
+  "t": "--Huh, Julius!",
+  "c": "Subaru"
+ },
+ "56": {
+  "t": "--Natsuki Subaru. I'm looking forward to today's match.",
+  "c": "Julius"
+ },
+ "57": {
+  "t": "I wouldn't be happy even if you were cheering for me! Besides, where did you hear about the match?",
+  "c": "Subaru"
+ },
+ "58": {
+  "t": "Naturally, from Reinhard. Lady Felt has been telling everyone how he invited her to the 'yakyu' match.",
+  "c": "Julius"
+ },
+ "60": {
+  "t": "So it went around and came back to Reinhard!",
+  "c": "Subaru"
+ },
+ "61": {
+  "t": "Challenging the 'Sword Saint' Reinhard. It's a waste to keep such an interesting match hush-hush, so let me do some advertising for you.",
+  "c": "Anastasia"
+ },
+ "62": {
+  "t": "That said, we're just spectators this time, so don't worry about us. Have a good match, all right?",
+  "c": "Anastasia"
+ },
+ "63": {
+  "t": "Might I ask you one thing?",
+  "c": "Julius"
+ },
+ "64": {
+  "t": "Huh? What is it?",
+  "c": "Subaru"
+ },
+ "65": {
+  "t": "Though the match may be 'yakyu,' are you truly serious about defeating Reinhard?",
+  "c": "Julius"
+ },
+ "66": {
+  "t": "Of course we are. That's exactly why we've all been training.",
+  "c": "Subaru"
+ },
+ "67": {
+  "t": "--I see. I'm glad to hear you say that. I'm looking forward to this match.",
+  "c": "Julius"
+ },
+ "68": {
+  "t": "It feels like some rival school's inspection visit or something... But he's just a spectator, right?",
+  "c": "Subaru"
+ },
+ "69": {
+  "t": "--It means many people take an interest in this battle.",
+  "c": "???"
+ },
+ "70": {
+  "t": "--Yay, Subaru-kun! Do your best in the 'yakyu' match!",
+  "c": "???"
+ },
+ "71": {
+  "t": "--Huh!? Crusch-san, and Ferris?",
+  "c": "Subaru"
+ },
+ "72": {
+  "t": "Could it be that you two are here because of Anastasia's advertisement too?",
+  "c": "Subaru"
+ },
+ "73": {
+  "t": "No, I heard it from Reinhard. I ran into him in the break room the other day, and he was talking about it so happily.",
+  "c": "Ferris"
+ },
+ "74": {
+  "t": "He told Ferris too, huh. He must have been really looking forward to it...",
+  "c": "Subaru"
+ },
+ "75": {
+  "t": "I shall pray for your success in challenging the 'Sword Saint.' I would be honored to witness this match.",
+  "c": "Crusch"
+ },
+ "76": {
+  "t": "If anyone gets hurt, I'll heal them up, so be sure to call on Ferri-chan.",
+  "c": "Ferris"
+ },
+ "1": {
+  "t": "――Subaru and the others finally enter the venue for the match. But what greeted them was an unexpected sight…"
+ },
+ "2": {
+  "t": "――Baseball field · Daytime"
+ },
+ "3": {
+  "t": "――Wh-what the heck is this!?",
+  "c": "Subaru"
+ },
+ "4": {
+  "t": "This was just an open field before. Why the hell is there something like that here now?",
+  "c": "Felt"
+ },
+ "5": {
+  "t": "You're right…! This is—a baseball field!",
+  "c": "Subaru"
+ },
+ "6": {
+  "t": "A 'baseball field'? Ah, that's what my big brother was talking about before.",
+  "c": "Felt"
+ },
+ "7": {
+  "t": "There's a super-high net! But with that, I don't think the 'ball' would fly very far…",
+  "c": "Emilia"
+ },
+ "8": {
+  "t": "That's the idea. A half-hearted hit won't clear that net. That's why home runs are so valuable.",
+  "c": "Subaru"
+ },
+ "9": {
+  "t": "I see. Hmm, I wonder if I can hit it that far...",
+  "c": "Emilia"
+ },
+ "10": {
+  "t": "My, this is wider than I thought. No wonder nine people are needed to defend it.",
+  "c": "Roswaal"
+ },
+ "11": {
+  "t": "Sister! This base is much fluffier than the one we used in the field.",
+  "c": "Rem"
+ },
+ "12": {
+  "t": "Yes, with this, the break feels worthwhile. You won't get bored even standing on a base.",
+  "c": "Ram"
+ },
+ "13": {
+  "t": "The base isn't a resting area, you know!?",
+  "c": "Subaru"
+ },
+ "14": {
+  "t": "But seriously, why is there suddenly a baseball field where there used to be a field...?",
+  "c": "Subaru"
+ },
+ "15": {
+  "t": "--I made it.",
+  "c": "Reinhard"
+ },
+ "16": {
+  "t": "Reinhard! You heard that story and made it yourself--?",
+  "c": "Subaru"
+ },
+ "17": {
+  "t": "If you're going to play proper baseball, you need a baseball field. Subaru said so himself.",
+  "c": "Reinhard"
+ },
+ "18": {
+  "t": "That said, I filled in many parts with my own imagination. I wonder, is anything strange?",
+  "c": "Reinhard"
+ },
+ "19": {
+  "t": "Nah, the ground is all prepared, and there's even a back net. It's seriously perfect, almost scary.",
+  "c": "Subaru"
+ },
+ "20": {
+  "t": "I'm glad. I worked hard on it, so it makes me happy.",
+  "c": "Reinhard"
+ },
+ "21": {
+  "t": "--Hey, hey, while we were practicing, you were making something like this?",
+  "c": "Felt"
+ },
+ "22": {
+  "t": "I appreciate you making the place, but don't use it as an excuse when you lose.",
+  "c": "Felt"
+ },
+ "23": {
+  "t": "I wouldn't make excuses. I did it all so we could play baseball without regrets.",
+  "c": "Reinhard"
+ },
+ "24": {
+  "t": "One thing, if Lady Felt and the others are here, there was something I wanted to do--",
+  "c": "Reinhard"
+ },
+ "25": {
+  "t": "--Would it be alright if I did it now?",
+  "c": "Reinhard"
+ },
+ "77": {
+  "t": "...Seriously, are all the big names showing up here? Could this be Priscilla's doing too—",
+  "c": "Subaru"
+ },
+ "78": {
+  "t": "Do not speak my name so familiarly, you fool.",
+  "c": "Priscilla"
+ },
+ "79": {
+  "t": "Yo, bro, I heard about it. You're playing baseball with that \"Sword Saint\"?",
+  "c": "Al"
+ },
+ "80": {
+  "t": "Just as I thought! No, I mean, I had a feeling!",
+  "c": "Subaru"
+ },
+ "81": {
+  "t": "What's that? Never mind that—I'm grateful, man. Never thought I'd get to see real baseball.",
+  "c": "Al"
+ },
+ "82": {
+  "t": "Could it be that Al heard about it from Reinhard too?",
+  "c": "Subaru"
+ },
+ "83": {
+  "t": "Oh, sharp as a tack, aren't you? I was buying lumber and stuff in town, and ran right into the \"Sword Saint.\"",
+  "c": "Al"
+ },
+ "84": {
+  "t": "He had something that looked like a bat, so I just had to go talk to him.",
+  "c": "Al"
+ },
+ "85": {
+  "t": "Looks like everyone's getting swept up by Reinhard like it's a vacuum.",
+  "c": "Subaru"
+ },
+ "86": {
+  "t": "It was a real struggle, I tell you—getting the princess to come watch a baseball game is no easy feat.",
+  "c": "Al"
+ },
+ "87": {
+  "t": "Well, I can't really picture Priscilla watching baseball either...",
+  "c": "Subaru"
+ },
+ "88": {
+  "t": "All Al did was make a racket, and I have no interest in this \"baseball\" of yours.",
+  "c": "Priscilla"
+ },
+ "89": {
+  "t": "Since you have dragged me here, do your best to entertain me, jester.",
+  "c": "Priscilla"
+ },
+ "90": {
+  "t": "Is there really such an overbearing spectator here!?",
+  "c": "Subaru"
+ },
+ "91": {
+  "t": "Now, now, princess. I'll teach you the fun of watching baseball. Let's grab a good spot behind the net.",
+  "c": "Al"
+ },
+ "92": {
+  "t": "Do not presume to touch me so casually.",
+  "c": "Priscilla"
+ },
+ "93": {
+  "t": "—You wanna go home already!?",
+  "c": "Al"
+ },
+ "94": {
+  "t": "—All the rival factions showing up in force, huh? No more sloppy plays from here on.",
+  "c": "Subaru"
+ },
+ "95": {
+  "t": "—How was it? I only hope you found the \"baseball field\" to your liking.",
+  "c": "Reinhard"
+ },
+ "96": {
+  "t": "The dirt was easy to run on, and the grass was super pretty! I might love the \"baseball field.\"",
+  "c": "Emilia"
+ },
+ "97": {
+  "t": "The conversation went off track partway through, but the net and the white lines were in perfect condition. There's no better place to play baseball.",
+  "c": "Subaru"
+ },
+ "98": {
+  "t": "Subaru-kun, there are sunshades on the side, too. When you're tired, please rest with Rem.",
+  "c": "Rem"
+ },
+ "99": {
+  "t": "Yeah, looks like even if someone gets hurt, we'd be able to take care of it. It's like you can reach even the itchiest spots.",
+  "c": "Subaru"
+ },
+ "100": {
+  "t": "The location aside, I wasn't told there would be spectators.",
+  "c": "Beatrice"
+ },
+ "101": {
+  "t": "Being watched by so many people doesn't feel very pleasant, I must say.",
+  "c": "Beatrice"
+ },
+ "103": {
+  "t": "Betty's a shy one, isn't she~",
+  "c": "Puck"
+ },
+ "104": {
+  "t": "You okay, Bea-ko? To relax, they say you should imagine the audience as vegetables.",
+  "c": "Subaru"
+ },
+ "105": {
+  "t": "Yeah, Ram doesn't think of Barusu any more than a pebble on the roadside.",
+  "c": "Ram"
+ },
+ "106": {
+  "t": "Not even vegetables!?",
+  "c": "Subaru"
+ },
+ "107": {
+  "t": "How did you like the 'baseball field'? I worked hard on it, so please let me know if there are any issues.",
+  "c": "Reinhard"
+ },
+ "108": {
+  "t": "No, there's no problem at all. Rather, it's almost scary how problem-free it is.",
+  "c": "Subaru"
+ },
+ "109": {
+  "t": "I see, that's good to hear.",
+  "c": "Reinhard"
+ },
+ "110": {
+  "t": "Well, this place is perfect for us 'Giant Killings' to beat you down.",
+  "c": "Felt"
+ },
+ "111": {
+  "t": "Excuse me, Felt. What is this 'Giant Killings'?",
+  "c": "Reinhard"
+ },
+ "112": {
+  "t": "It's a name my brother came up with.",
+  "c": "Felt"
+ },
+ "113": {
+  "t": "Ah, I didn't tell Reinhard about it.",
+  "c": "Subaru"
+ },
+ "114": {
+  "t": "A team name is a name used when playing baseball.",
+  "c": "Subaru"
+ },
+ "115": {
+  "t": "I see, so such a thing exists. Then, may I decide on one right now?",
+  "c": "Reinhard"
+ },
+ "116": {
+  "t": "Sure, but can you really come up with one that quickly?",
+  "c": "Subaru"
+ },
+ "117": {
+  "t": "――It came to me.",
+  "c": "Reinhard"
+ },
+ "118": {
+  "t": "――The team name is 'Me and Baseball'.",
+  "c": "Reinhard"
+ },
+ "119": {
+  "t": "Kinda philosophical, I guess. Or maybe not.... By the way, what do you mean by 'it came to you'?",
+  "c": "Subaru"
+ },
+ "121": {
+  "t": "It's the 'Divine Protection of Naming'.",
+  "c": "Reinhard"
+ },
+ "122": {
+  "t": "You're using a Divine Protection just to pick a team name!?",
+  "c": "Subaru"
+ },
+ "123": {
+  "t": "――Ah, whatever. Now that we have enough people and a team name, shall we start?",
+  "c": "Subaru"
+ },
+ "124": {
+  "t": "Yeah, let's do it. Reinhard, are you ready?",
+  "c": "Felt"
+ },
+ "125": {
+  "t": "Yes, I'm fully prepared.",
+  "c": "Reinhard"
+ },
+ "126": {
+  "t": "Alright, then let's do the pre-game greetings! Everyone, line up!",
+  "c": "Subaru"
+ },
+ "127": {
+  "t": "Now, the 'Giant Killings' and――!",
+  "c": "Subaru"
+ },
+ "128": {
+  "t": "And 'Me and Baseball'――!",
+  "c": "Subaru"
+ },
+ "129": {
+  "t": "--Let the game begin! Both sides, bow!",
+  "c": "Subaru"
+ },
+ "130": {
+  "t": "--Good game, everyone!",
+  "c": "Everyone"
+ },
+ "131": {
+  "t": "Ten voices ring out loud and clear across the sunlit sky."
+ },
+ "132": {
+  "t": "And thus, the first baseball match in this world, most likely, began."
+ }
+}

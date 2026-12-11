@@ -6,7 +6,7 @@ A fan-made Windows edition of the offline story viewer with English and Russian 
 
 ## Highlights
 
-- English and Russian translations for 614 of 724 playable sections (all 268 main-story sections plus 346 side-story and event sections), with the Japanese original available at any time.
+- English and Russian translations for 676 of 724 playable sections (all 268 main-story sections plus 408 side-story and event sections), with the Japanese original available at any time.
 - A redesigned desktop home screen, a readable autosave preview, fullscreen play, and a Classic Main Menu option.
 - Localized video subtitles, readable story stats, automatic text fitting for choices, and portable saves.
 - One launch screen for installation, download progress, automatic add-on and launcher updates, and Play. Interrupted downloads can resume.
@@ -14,7 +14,7 @@ A fan-made Windows edition of the offline story viewer with English and Russian 
 
 ## Play on Windows
 
-1. Download the release archive (`ReCollectioN-0.3.3-win-x64.zip`) from Releases or a friend invite link.
+1. Download the release archive (`ReCollectioN-0.3.4-win-x64.zip`) from Releases or a friend invite link.
 2. Extract the entire ZIP to a writable folder and run **ReCollectioN.exe**. Windows x64 and the [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/en-us/microsoft-edge/webview2/) are required.
 3. On the launch screen, choose **Install**. The launcher downloads the two parts of the [Kumiko7 v1.1 base archive](https://github.com/Kumiko7/rezelos-port/releases/tag/v1.1), checks their SHA-256 hashes, and installs the add-on. If the base game is already extracted, choose **Choose game folder** first. Allow about 8 GB of free space for the downloaded and extracted base.
 4. Choose **Play** when installation completes. The installed game can run offline. When updates are published, the launch screen downloads new translation packages and launcher updates automatically while keeping your installed base game and saves intact.
