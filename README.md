@@ -1,37 +1,75 @@
-**Thank you to [Kumiko7](https://github.com/Kumiko7), creator of [rezelos-port](https://github.com/Kumiko7/rezelos-port), for reconstructing and preserving Re:Zero Lost in Memories. ReCollectioN builds on that work.**
+> [!NOTE]
+> **Thank you to [Kumiko7](https://github.com/Kumiko7), creator of [rezelos-port](https://github.com/Kumiko7/rezelos-port), for reconstructing and preserving *Re:Zero − Starting Life in Another World: Lost in Memories*.** ReCollectioN builds directly on that work—this edition would not exist without it.
 
 # Re:Zero Lost in Memories — ReCollectioN
 
-A fan-made Windows edition of the offline story viewer with English and Russian localization and a desktop launch experience.
+A fan-made Windows desktop edition of the offline story viewer featuring complete English and Russian localization alongside the original Japanese, a redesigned launch experience, and visual novel quality-of-life enhancements.
 
-## Highlights
+---
 
-- English and Russian translations for all 724 playable sections (268 main-story sections plus 456 side-story, event, and quest sections), with the Japanese original available at any time.
-- A redesigned desktop home screen, a readable autosave preview, fullscreen play, and a Classic Main Menu option.
-- Localized video subtitles, readable story stats, automatic text fitting for choices, and portable saves.
-- One launch screen for installation, download progress, automatic add-on and launcher updates, and Play. Interrupted downloads can resume.
-- The launch screen uses the Windows display language when it is English, Russian, or Japanese. You can select a different language on the launch screen.
+## Features
 
-## Play on Windows
+### Complete Localization (Japanese · English · Russian)
+- **Full Story Coverage:** All **724 playable sections** translated into English and Russian (all 268 main-story sections plus all 456 side-story, event, quest, tutorial, and transcendent sections), with live switching between `JP`, `EN`, and `RU` at any time.
+- **Complete Interface & Metadata:** Localized menus, character names, gallery cards and voice captions, unlock conditions, lock keys, and story video subtitles.
+- **20 Unreleased Gallery Cards:** Full support for the 20 unreleased official gallery illustrations introduced in Kumiko7 `rezelos-port` v1.2 with localized tab, badges, and card titles.
+- **Proportional Cyrillic & Latin Typography:** Custom `LatinCyr` bitmap font atlases, space-aware line wrapping, localized choice auto-sizing, hold-`J` Japanese text peek, and optional dual-language backlog.
 
-1. Download the release archive (`ReCollectioN-0.3.4-win-x64.zip`) from Releases or a friend invite link.
-2. Extract the entire ZIP to a writable folder and run **ReCollectioN.exe**. Windows x64 and the [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/en-us/microsoft-edge/webview2/) are required.
-3. On the launch screen, choose **Install**. The launcher downloads the two parts of the [Kumiko7 v1.2 base archive](https://github.com/Kumiko7/rezelos-port/releases/tag/v1.2), checks their SHA-256 hashes, and installs the add-on. If the base game is already extracted, choose **Choose game folder** first. Allow about 8 GB of free space for the downloaded and extracted base.
-4. Choose **Play** when installation completes. The installed game can run offline. When updates are published, the launch screen downloads new translation packages and launcher updates automatically while keeping your installed base game and saves intact.
+### Desktop Launcher & Seamless Updates
+- **Atmospheric Launch Experience:** Memory Corridor artwork with gentle looping title music (with a mute toggle that remembers your preference) and automatic Windows display language detection (`EN / RU / JA`).
+- **One-Click Installation:** Automatically downloads the upstream [Kumiko7 v1.2 base archive](https://github.com/Kumiko7/rezelos-port/releases/tag/v1.2), verifies SHA-256 checksums, supports resumable downloads, or lets you point to an existing extracted game folder.
+- **Automatic Add-On & Launcher Updates:** New localization releases and launcher improvements update directly inside the launch screen while keeping your base game and saves intact.
 
-Your installation and save profile live in the Local folder next to the launcher. Keep that folder when moving the installation.
+### Visual Novel & UI Enhancements
+- **Redesigned Desktop Home Screen:** Fullscreen window support, readable autosave preview, Classic Main Menu toggle, expanded 1:1 stage mode with ambient dynamic backdrop, and readable Memory Points HUD.
+- **Reader Controls & Saves:** Voice replay (`V`), auto-read voice sync, hide-UI screenshot mode (`H` or middle-click), quick save/load (`F5` / `F9`), portable JSON save export/import, and a built-in Soundtrack player in the Gallery.
 
-## Build
+---
 
-Requires Windows x64, .NET 8 SDK, Node.js with npm, Python with the packages in tools/requirements.txt, and 7-Zip. Run the following in PowerShell from this repository:
+## Quick Start (Windows)
 
-    python -m pip install -r tools/requirements.txt
-    .\Build-Release.ps1
+1. Download the latest `ReCollectioN-*-win-x64.zip` archive from **[Releases](https://github.com/Jokerister/ReCollectioN/releases)**.
+2. Extract the entire archive to a writable folder and run **`ReCollectioN.exe`** *(requires Windows x64 and the [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/en-us/microsoft-edge/webview2/))*.
+3. On the launch screen, click **Install**. The launcher downloads the two parts of the [Kumiko7 v1.2 base archive](https://github.com/Kumiko7/rezelos-port/releases/tag/v1.2), verifies their SHA-256 hashes, and installs the localization add-on *(keep ~8 GB of free disk space for download and extraction)*. If you already have the base game extracted, click **Choose game folder** first.
+4. Click **Play** once setup finishes. After installation, the game runs completely offline.
 
-The build creates the Windows ZIP in out/. The ZIP contains the launcher, the translated add-on and its catalog, third-party notices, and the extracted 7-Zip command-line tool with its corresponding source archive. Gameplay media and game data are supplied by the original base archive.
+> [!TIP]
+> Your installed game, settings, and save profile live in the `Local/` folder next to `ReCollectioN.exe`. Keep `Local/` with the executable if you move the folder.
 
-Remaining untranslated side stories stay available in the original Japanese until their translation updates are released.
+---
 
-## Credits
+## Controls & Shortcuts
 
-See [third-party notices](THIRD-PARTY.md) for dependencies, font sources, and redistribution notices. ReCollectioN is an unofficial fan project.
+| Key / Input | Action |
+| :--- | :--- |
+| `Space` / Click | Advance dialogue |
+| `Backspace` | Step back one line |
+| `L` / Scroll Up | Open story backlog |
+| `J` *(hold)* | Peek original Japanese text |
+| `V` | Replay current voice line |
+| `H` / Middle-Click | Hide / show UI |
+| `F2` | Cycle language (`JP` / `EN` / `RU`) |
+| `F5` / `F9` | Quick Save / Quick Load |
+| `A` / `S` | Toggle Auto-Read / ×5 Speed |
+| `F` | Toggle Fullscreen |
+
+---
+
+## Build from Source
+
+Requires Windows x64, **.NET 8 SDK**, **Node.js + npm**, **Python 3.10+** (`tools/requirements.txt`), and **7-Zip**. Run in PowerShell from the repository root:
+
+```powershell
+python -m pip install -r tools/requirements.txt
+.\Build-Release.ps1
+```
+
+The build writes the distributable Windows ZIP and its `.sha256` file into `out/`, bundling the launcher, translated add-on, release catalog, third-party notices, and standalone `7za.exe` with its source archive. No copyrighted game media or raw game data is stored in this repository.
+
+---
+
+## Credits & Legal
+
+- Upstream story viewer, Live2D/asset pipeline, and downloadable base package by **[Kumiko7](https://github.com/Kumiko7)** ([rezelos-port](https://github.com/Kumiko7/rezelos-port)).
+- See [THIRD-PARTY.md](THIRD-PARTY.md) for bundled dependencies, font sources, and redistribution notices.
+- *Re:Zero − Starting Life in Another World: Lost in Memories* and its assets belong to their respective rights holders. **ReCollectioN** is an unofficial, non-commercial fan project.
