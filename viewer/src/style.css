@@ -234,3 +234,5 @@ html[lang="ja"] #startup[data-skipped] .startup-loading[lang="ja"] { display: bl
 #picview .pv-voices button.on { background: linear-gradient(#8f74d9, #5b46a6); }
 #picview .pv-voices button.on::after { content: '\266a'; margin-left: 8px; }
 #picview .pv-voices button.on span { display: none; }
+#picview .pv-badge { display: inline-block; vertical-align: middle; margin-right: 10px; padding: 2px 10px; border-radius: 999px;
+  font-size: 13px; font-weight: 700; letter-spacing: .08em; color: #ffe9a8; background: #3b2352e0; border: 1px solid #f6dc8acc; }

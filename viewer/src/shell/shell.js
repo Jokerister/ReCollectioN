@@ -2272,10 +2272,13 @@ export class Shell {
     labelAt(bar, t('gallery_title_label'), FW / 2, 110, { size: 44, color: '#ffffff', w: 600 });
     f.addChild(bar);
     const screen = { view };
-    // groups: each character, then the 記憶結晶
+    // groups: each character, then 未公開カード (all unreleased cards together), then 記憶結晶
+    const unreleased = data.characters.flatMap(g => g.cards.filter(c => c.unreleased).map(c => ({ ...c, kind: 'card' })));
     const groups = [
       ...data.characters.map(g => ({ name: trSpeaker(g.name), items: g.cards.map(c => ({ ...c, kind: 'card' })),
         icon: g.cards[0] ? `/gallery/thumb/${g.cards[0].id}${g.cards[0].variants[0]}.jpg?icon` : null })),
+      ...(unreleased.length ? [{ name: t('shell_gallery_unreleased'), items: unreleased,
+        icon: `/gallery/thumb/${unreleased[0].id}${unreleased[0].variants[0]}.jpg?icon` }] : []),
       ...(data.memory.length ? [{ name: t('gallery_tab_support'), items: data.memory.map(m => ({ ...m, kind: 'memory', variants: [''] })),
         icon: `/gallery/thumb/m${data.memory[0].id}.jpg?icon` }] : []),
       ...(this.bgmList?.length ? [{ name: t('shell_gallery_bgm'), items: this.bgmList, isBgm: true }] : []),
@@ -2424,7 +2427,20 @@ export class Shell {
     sp.width = sp.height = s;
     face.addChild(sp);
     face.addChild(imgAt('img_section_frame', 0, 0, s + 8, s + 8));
-    if (it.rarity) labelAt(face, '★'.repeat(it.rarity), 0, s / 2 + 26, { size: 26, color: '#c9a2ff', w: s, font: 'B' });
+    if (it.unreleased) {
+      const badgeText = t('shell_gallery_unreleased_badge');
+      const bw = Math.min(s - 16, badgeText.length > 5 ? 132 : 86), bh = 30;
+      const badge = new PIXI.Graphics()
+        .lineStyle(2, 0xf6dc8a, 0.92)
+        .beginFill(0x2a1838, 0.90)
+        .drawRoundedRect(-s / 2 + 8, -s / 2 + 8, bw, bh, 8)
+        .endFill();
+      face.addChild(badge);
+      labelAt(face, badgeText, -s / 2 + 8 + bw / 2, -s / 2 + 8 + bh / 2 - 1, { size: 18, color: '#ffe9a8', w: bw - 10, font: 'B' });
+      labelAt(face, badgeText, 0, s / 2 + 26, { size: 22, color: '#f6dc8a', w: s, font: 'DB' });
+    } else if (it.rarity) {
+      labelAt(face, '★'.repeat(it.rarity), 0, s / 2 + 26, { size: 26, color: '#c9a2ff', w: s, font: 'B' });
+    }
     button(v, onTap, { hit: new PIXI.Rectangle(-s / 2, -s / 2, s, s), press: face });
     return v;
   }
@@ -2513,8 +2529,19 @@ export class Shell {
       const it = items[k];
       voicePanel(it);
       const v = it.variants[Math.min(variant, it.variants.length - 1)];
-      const stars = '★'.repeat(it.rarity || 0);
-      $('.pv-title').textContent = `${it.kind === 'memory' ? t('gallery_tab_support') : tr(it.name)}  ${stars}`;
+      const titleEl = $('.pv-title');
+      titleEl.textContent = '';
+      if (it.unreleased) {
+        const badge = document.createElement('span');
+        badge.className = 'pv-badge';
+        badge.textContent = t('shell_gallery_unreleased_badge');
+        titleEl.appendChild(badge);
+        titleEl.appendChild(document.createTextNode(tr(it.name)));
+      } else {
+        const stars = '★'.repeat(it.rarity || 0);
+        const label = it.kind === 'memory' ? t('gallery_tab_support') : tr(it.name);
+        titleEl.textContent = stars ? `${label}  ${stars}` : label;
+      }
       $('.pv-count').textContent = `${k + 1} / ${items.length}`;
       $('.pv-awake').hidden = it.variants.length < 2;
       $('.pv-awake').textContent = variant ? t('shell_variant_normal') : t('shell_variant_awakened');
