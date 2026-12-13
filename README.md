@@ -28,6 +28,8 @@ A fan-made Windows desktop edition of the offline story viewer featuring complet
 
 ## Quick Start (Windows)
 
+### Desktop launcher
+
 1. Download the latest `ReCollectioN-*-win-x64.zip` archive from **[Releases](https://github.com/Jokerister/ReCollectioN/releases)**.
 2. Extract the entire archive to a writable folder and run **`ReCollectioN.exe`** *(requires Windows x64 and the [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/en-us/microsoft-edge/webview2/))*.
 3. On the launch screen, click **Install**. The launcher downloads the two parts of the [Kumiko7 v1.2 base archive](https://github.com/Kumiko7/rezelos-port/releases/tag/v1.2), verifies their SHA-256 hashes, and installs the localization add-on *(keep ~8 GB of free disk space for download and extraction)*. If you already have the base game extracted, click **Choose game folder** first.
@@ -35,6 +37,18 @@ A fan-made Windows desktop edition of the offline story viewer featuring complet
 
 > [!TIP]
 > Your installed game, settings, and save profile live in the `Local/` folder next to `ReCollectioN.exe`. Keep `Local/` with the executable if you move the folder.
+
+> [!NOTE]
+> The v0.4.3 launcher is unsigned. Windows SmartScreen may report an unknown publisher. Download from this repository's Releases page and compare the ZIP with its `.zip.sha256` file to verify that it matches the published archive. You can also use the browser edition below with your Windows security settings in place.
+
+### Browser edition
+
+1. Install [Node.js](https://nodejs.org/) if needed.
+2. Download `ReCollectioN-0.4.3-browser.zip` from [v0.4.3](https://github.com/Jokerister/ReCollectioN/releases/tag/v0.4.3) and extract the entire ZIP.
+3. Extract the [Kumiko7 v1.2 base archive](https://github.com/Kumiko7/rezelos-port/releases/tag/v1.2), or use an existing extracted copy. Keep both `.7z` parts together and start extraction from `.001`.
+4. Run `Play-in-browser.bat` and paste the path to the extracted game folder or its `viewer/public` folder. Keep the terminal window open while playing. If the browser does not open, visit `http://127.0.0.1:52954/`.
+
+The browser edition includes the viewer and translation. Download new browser ZIPs manually when updates are available. Saves are stored in your browser profile. Use the same profile next time, or move saves between editions with the in-game export and import controls.
 
 ---
 
@@ -61,10 +75,10 @@ Requires Windows x64, **.NET 8 SDK**, **Node.js + npm**, **Python 3.10+** (`tool
 
 ```powershell
 python -m pip install -r tools/requirements.txt
-.\Build-Release.ps1
+.\Build-Release.ps1 -Version 0.4.3
 ```
 
-The build writes the distributable Windows ZIP and its `.sha256` file into `out/`, bundling the launcher, translated add-on, release catalog, third-party notices, and standalone `7za.exe` with its source archive. No copyrighted game media or raw game data is stored in this repository.
+The build writes the Windows and browser ZIPs and their `.sha256` files into `out/`. The Windows ZIP bundles the launcher, translated add-on, release catalog, third-party notices, and standalone `7za.exe` with its source archive. The browser ZIP bundles the viewer, translated add-on, and the two readable launch scripts. No copyrighted game media or raw game data is stored in this repository.
 
 ---
 

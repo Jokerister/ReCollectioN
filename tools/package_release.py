@@ -85,6 +85,25 @@ def add_dependency_notices(archive):
                 archive.write(file, f"Notices/nuget/{name}/{file.name}")
 
 
+def build_browser_bundle(add_on, version):
+    bundle = OUT / f"ReCollectioN-{version}-browser.zip"
+    with TemporaryDirectory(prefix="browser-", dir=OUT) as directory:
+        temp = Path(directory) / bundle.name
+        with ZipFile(add_on) as source, ZipFile(temp, "w", ZIP_DEFLATED, compresslevel=6) as archive:
+            for entry in source.infolist():
+                archive.writestr(entry, source.read(entry))
+            for name in ("Play-in-browser.bat", "browser-launch.cjs"):
+                archive.write(ROOT / "tools" / name, name)
+            for name in ("README.md", "THIRD-PARTY.md"):
+                archive.write(ROOT / name, name)
+            for license_file in sorted(DOWNLOADS.glob("OFL-*.txt")):
+                archive.write(license_file, f"Notices/fonts/{license_file.name}")
+            add_dependency_notices(archive)
+        os.replace(temp, bundle)
+    bundle.with_suffix(".zip.sha256").write_text(f"{sha256(bundle)}  {bundle.name}\n", encoding="ascii")
+    return bundle
+
+
 def build(
     version,
     seven_zip=None,
@@ -124,6 +143,8 @@ def build(
             add_tree(archive, fonts, "Update/fonts")
         add_on_out = OUT / add_on.name
         shutil.copy2(add_on, add_on_out)
+        if not addon_only:
+            print(build_browser_bundle(add_on_out, version))
 
         launcher_out = None
         if not addon_only:
