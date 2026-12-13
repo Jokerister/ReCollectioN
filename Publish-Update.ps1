@@ -2,7 +2,7 @@ param(
     [Parameter(Mandatory)]
     [ValidatePattern('^[0-9]+\.[0-9]+\.[0-9]+$')]
     [string]$Version,
-    [string]$Repo = 'Jokerister/ReCollectioN-Updates',
+    [string]$Repo = 'Jokerister/ReCollectioN',
     [switch]$AddOnOnly,
     [string]$MigrateToUrl,
     [string]$SevenZip,

@@ -10,7 +10,7 @@ A fan-made Windows desktop edition of the offline story viewer featuring complet
 ## Features
 
 ### Complete Localization (Japanese · English · Russian)
-- **Full Story Coverage:** All **724 playable sections** translated into English and Russian (all 268 main-story sections plus all 456 side-story, event, quest, tutorial, and transcendent sections), with live switching between `JP`, `EN`, and `RU` at any time.
+- **Full Story Coverage:** All **724 playable sections** translated into English and Russian (all 268 main-story sections plus all 456 side-story, event, quest, tutorial, and transcendent sections), with live switching between `JP`, `EN`, and `RU` at any time. The translations were produced with AI assistance and are still being reviewed for accuracy and character voice.
 - **Complete Interface & Metadata:** Localized menus, character names, gallery cards and voice captions, unlock conditions, lock keys, and story video subtitles.
 - **20 Unreleased Gallery Cards:** Full support for the 20 unreleased official gallery illustrations introduced in Kumiko7 `rezelos-port` v1.2 with localized tab, badges, and card titles.
 - **Proportional Cyrillic & Latin Typography:** Custom `LatinCyr` bitmap font atlases, space-aware line wrapping, localized choice auto-sizing, hold-`J` Japanese text peek, and optional dual-language backlog.

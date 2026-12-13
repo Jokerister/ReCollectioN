@@ -66,10 +66,14 @@ internal sealed class Installer
                     ValidateNetworkUri(migrated);
                     if (!string.Equals(migrated.AbsoluteUri, uri.AbsoluteUri, StringComparison.OrdinalIgnoreCase))
                     {
-                        var temp = config + ".new";
-                        await File.WriteAllTextAsync(temp, migrated.AbsoluteUri + "\n", token);
-                        File.Move(temp, config, overwrite: true);
-                        try { return await ReadFeedAsync(migrated, deadline.Token); }
+                        try
+                        {
+                            var migratedFeed = await ReadFeedAsync(migrated, deadline.Token);
+                            var temp = config + ".new";
+                            await File.WriteAllTextAsync(temp, migrated.AbsoluteUri + "\n", token);
+                            File.Move(temp, config, overwrite: true);
+                            return migratedFeed;
+                        }
                         catch (Exception e) when (!token.IsCancellationRequested &&
                             e is IOException or HttpRequestException or JsonException or InvalidOperationException or UriFormatException or OperationCanceledException)
                         {
