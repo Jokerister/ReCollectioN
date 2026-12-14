@@ -3,7 +3,7 @@
 
 # Re:Zero Lost in Memories — ReCollectioN
 
-A fan-made Windows desktop edition of the offline story viewer featuring complete English and Russian localization alongside the original Japanese, a redesigned launch experience, and visual novel quality-of-life enhancements.
+A fan-made **Windows desktop**, **Android**, and **browser** edition of the offline story viewer featuring complete English and Russian localization alongside the original Japanese, redesigned launchers, and visual novel quality-of-life enhancements.
 
 ---
 
@@ -11,17 +11,19 @@ A fan-made Windows desktop edition of the offline story viewer featuring complet
 
 ### Complete Localization (Japanese · English · Russian)
 - **Full Story Coverage:** All **724 playable sections** translated into English and Russian (all 268 main-story sections plus all 456 side-story, event, quest, tutorial, and transcendent sections), with live switching between `JP`, `EN`, and `RU` at any time. The translations were produced with AI assistance and are still being reviewed for accuracy and character voice.
-- **Complete Interface & Metadata:** Localized menus, character names, gallery cards and voice captions, unlock conditions, lock keys, and story video subtitles.
+- **Complete Interface & Metadata:** Localized menus, character names, gallery cards and voice captions, unlock conditions, lock keys, story video subtitles, and desktop/mobile controls.
 - **20 Unreleased Gallery Cards:** Full support for the 20 unreleased official gallery illustrations introduced in Kumiko7 `rezelos-port` v1.2 with localized tab, badges, and card titles.
 - **Proportional Cyrillic & Latin Typography:** Custom `LatinCyr` bitmap font atlases, space-aware line wrapping, localized choice auto-sizing, hold-`J` Japanese text peek, and optional dual-language backlog.
 
-### Desktop Launcher & Seamless Updates
-- **Atmospheric Launch Experience:** Memory Corridor artwork with gentle looping title music (with a mute toggle that remembers your preference) and automatic Windows display language detection (`EN / RU / JA`).
+### Desktop & Android Launchers
+- **Atmospheric Launch Experience:** Memory Corridor artwork with gentle looping title music (with a mute toggle that remembers your preference) and automatic display language detection (`EN / RU / JA`), plus cross-platform notifications linking the Windows and Android builds.
 - **One-Click Installation:** Automatically downloads the upstream [Kumiko7 v1.2 base archive](https://github.com/Kumiko7/rezelos-port/releases/tag/v1.2), verifies SHA-256 checksums, supports resumable downloads, or lets you point to an existing extracted game folder.
-- **Automatic Add-On & Launcher Updates:** New localization releases and launcher improvements update directly inside the launch screen while keeping your base game and saves intact.
+- **Automatic Add-On & Launcher Updates:** New localization releases and Windows launcher improvements update directly inside the launch screen while keeping your base game and saves intact.
+- **Android Foreground Service & Collapsible Tools:** Android downloads and unpacking run in a foreground service with notification progress and **Cancel**/resume support; secondary utilities (**Storage**, **Open in browser**, **Choose game folder**, and **Diagnostics**) stay neatly tucked under **More ▾**.
 
 ### Visual Novel & UI Enhancements
-- **Redesigned Desktop Home Screen:** Fullscreen window support, readable autosave preview, Classic Main Menu toggle, expanded 1:1 stage mode with ambient dynamic backdrop, and readable Memory Points HUD.
+- **Redesigned Home Screen & Interactive Character Positioning:** Fullscreen window support, readable autosave preview, Classic Main Menu toggle, expanded 1:1 stage mode with ambient dynamic backdrop, and readable Memory Points HUD. In **Hide UI** mode on the Home screen, you can freely drag and zoom (`0.2×–4.5×`) Live2D characters (`Right-drag` + `Wheel` + `R` reset on PC; 1-finger drag + 2-finger pinch on Android) and save custom positions per character.
+- **Android Mobile Experience:** Adaptive `9:16` portrait fill on tall phone screens (automatically switching to `3:4` in landscape), immersive fullscreen + notch safe areas, selectable **Render Quality** (`0.75×`, `1×`, or up to `2×`), LRU Live2D memory management, WakeLock during Auto mode/video playback, `AudioManager` audio-focus pause/resume, responsive Gallery with swipe navigation, and portable JSON save backup via Android's document picker.
 - **Reader Controls & Saves:** Voice replay (`V`), auto-read voice sync, hide-UI screenshot mode (`H` or middle-click), quick save/load (`F5` / `F9`), portable JSON save export/import, and a built-in Soundtrack player in the Gallery.
 
 ---
@@ -39,12 +41,12 @@ A fan-made Windows desktop edition of the offline story viewer featuring complet
 > Your installed game, settings, and save profile live in the `Local/` folder next to `ReCollectioN.exe`. Keep `Local/` with the executable if you move the folder.
 
 > [!NOTE]
-> The v0.4.3 launcher is unsigned. Windows SmartScreen may report an unknown publisher. Download from this repository's Releases page and compare the ZIP with its `.zip.sha256` file to verify that it matches the published archive. You can also use the browser edition below with your Windows security settings in place.
+> The v0.4.5 Windows launcher is unsigned. Windows SmartScreen may report an unknown publisher. Download from this repository's Releases page and compare the ZIP with its `.zip.sha256` file to verify that it matches the published archive. You can also use the browser edition below with your Windows security settings in place.
 
 ### Browser edition
 
 1. Install [Node.js](https://nodejs.org/) if needed.
-2. Download [`ReCollectioN-0.4.4-browser.zip`](https://github.com/Jokerister/ReCollectioN/releases/download/v0.4.3/ReCollectioN-0.4.4-browser.zip) and extract the entire ZIP.
+2. Download [`ReCollectioN-0.4.5-browser.zip`](https://github.com/Jokerister/ReCollectioN/releases/download/v0.4.5/ReCollectioN-0.4.5-browser.zip) and extract the entire ZIP.
 3. Extract the [Kumiko7 v1.2 base archive](https://github.com/Kumiko7/rezelos-port/releases/tag/v1.2), or use an existing extracted copy. Keep both `.7z` parts together and start extraction from `.001`.
 4. Run `Play-in-browser.bat` and paste the path to the extracted game folder or its `viewer/public` folder. Keep the terminal window open while playing. If the browser does not open, visit `http://127.0.0.1:52954/`.
 
@@ -52,7 +54,26 @@ The browser edition includes the viewer and translation. Download new browser ZI
 
 ---
 
+## Quick Start (Android)
+
+1. Download **`ReCollectioN-Android-0.2.11.apk`** from **[Releases](https://github.com/Jokerister/ReCollectioN/releases)** *(requires **Android 8.0+** and an up-to-date **Android System WebView**; optionally verify the APK against `.apk.sha256`)*.
+2. Install the APK on your device. Installing a newer APK over an older ReCollectioN release keeps your installed base game and saves intact *(keep the same signing key across upgrades)*.
+3. Open **ReCollectioN** and tap **Install**. The launcher downloads the ~3.05 GB [Kumiko7 v1.2 base archive](https://github.com/Kumiko7/rezelos-port/releases/tag/v1.2), verifies SHA-256 hashes, unpacks the assets, and installs the add-on *(keep ~8 GB free storage for downloading and unpacking)*. Transfers run in a foreground notification service with **Cancel** and resume support.
+4. Tap **Play** once setup finishes — the game runs completely offline in Android WebView.
+5. Tap **More ▾** in the launcher whenever you need extra tools:
+   - **Storage:** inspect disk usage, clear leftover download temp files, or reinstall game files while keeping saves/settings.
+   - **Open in browser:** host the local game server on your phone and play in an external mobile browser if preferred.
+   - **Choose game folder:** import an already extracted `viewer/public` folder on your phone to avoid redownloading the 3.05 GB base.
+   - **Diagnostics:** view Android/WebView details, RAM/storage info, and rendering logs.
+6. Use **Settings → Story → Export Save / Import Save** inside the game to transfer save backups between Windows, Browser, and Android.
+
+See [android/README.md](android/README.md) for additional Android details and build instructions.
+
+---
+
 ## Controls & Shortcuts
+
+### Desktop (Windows & Browser)
 
 | Key / Input | Action |
 | :--- | :--- |
@@ -62,23 +83,47 @@ The browser edition includes the viewer and translation. Download new browser ZI
 | `J` *(hold)* | Peek original Japanese text |
 | `V` | Replay current voice line |
 | `H` / Middle-Click | Hide / show UI |
+| `Right-drag` / `Wheel` / `R` *(Home Hide UI)* | Move, zoom (`0.2×–4.5×`), or reset character position |
 | `F2` | Cycle language (`JP` / `EN` / `RU`) |
 | `F5` / `F9` | Quick Save / Quick Load |
 | `A` / `S` | Toggle Auto-Read / ×5 Speed |
 | `F` | Toggle Fullscreen |
 
+### Touch Controls (Android)
+
+| Gesture / Key | Action |
+| :--- | :--- |
+| **Tap** | Advance dialogue |
+| **Swipe up** *(in story)* | Open story backlog |
+| **Swipe down** *(in story)* | Hide / show story UI |
+| **1-finger drag / 2-finger pinch** *(Home Hide UI)* | Move and zoom (`0.2×–4.5×`) Home character |
+| **Swipe left / right** *(in Gallery)* | Previous / next illustration |
+| **Android Back** | Toggle in-game menu, close dialogs, or return to launcher |
+
 ---
 
 ## Build from Source
+
+### Windows & Browser
 
 Requires Windows x64, **.NET 8 SDK**, **Node.js + npm**, **Python 3.10+** (`tools/requirements.txt`), and **7-Zip**. Run in PowerShell from the repository root:
 
 ```powershell
 python -m pip install -r tools/requirements.txt
-.\Build-Release.ps1 -Version 0.4.3
+.\Build-Release.ps1 -Version 0.4.5
 ```
 
 The build writes the Windows and browser ZIPs and their `.sha256` files into `out/`. The Windows ZIP bundles the launcher, translated add-on, release catalog, third-party notices, and standalone `7za.exe` with its source archive. The browser ZIP bundles the viewer, translated add-on, and the two readable launch scripts. No copyrighted game media or raw game data is stored in this repository.
+
+### Android APK
+
+Requires **JDK 11+**, **Android SDK Platform & Build Tools 31**, and **Node.js + npm** *(see [android/README.md](android/README.md) for signing options)*:
+
+```powershell
+.\android\Build-Debug.ps1
+```
+
+Outputs `out\ReCollectioN-Android-<version>.apk` and its `.sha256` checksum.
 
 ---
 

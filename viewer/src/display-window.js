@@ -1,18 +1,31 @@
 export const desktopWindow = window.rezelosDesktop;
+const androidHost = () => window.ReCollectioNAndroid;
 
 export function isFullscreen() {
-  return desktopWindow ? desktopWindow.fullscreen : !!document.fullscreenElement;
+  if (desktopWindow) return desktopWindow.fullscreen;
+  if (androidHost()?.isImmersive) return Boolean(androidHost().isImmersive());
+  return !!document.fullscreenElement;
 }
 
 export function toggleFullscreen() {
   if (desktopWindow) return desktopWindow.toggleFullscreen();
+  if (androidHost()?.setImmersive) {
+    androidHost().setImmersive(!isFullscreen());
+    return;
+  }
   const action = isFullscreen() ? document.exitFullscreen() : document.documentElement.requestFullscreen();
   action?.catch(() => {});
 }
 
 export function onFullscreenChange(listener) {
-  const target = desktopWindow ? window : document;
-  const event = desktopWindow ? 'rezelos-display-change' : 'fullscreenchange';
-  target.addEventListener(event, listener);
-  return () => target.removeEventListener(event, listener);
+  if (desktopWindow) {
+    window.addEventListener('rezelos-display-change', listener);
+    return () => window.removeEventListener('rezelos-display-change', listener);
+  }
+  if (androidHost()?.setImmersive) {
+    window.addEventListener('recollection-immersive-change', listener);
+    return () => window.removeEventListener('recollection-immersive-change', listener);
+  }
+  document.addEventListener('fullscreenchange', listener);
+  return () => document.removeEventListener('fullscreenchange', listener);
 }

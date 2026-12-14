@@ -1,20 +1,33 @@
 package io.recollection.mobile;
 
 import android.app.Activity;
+import android.app.ActivityManager;
 import android.app.AlertDialog;
 import android.content.ClipData;
 import android.content.ClipboardManager;
+import android.content.Context;
+import android.content.pm.PackageManager;
 import android.content.res.AssetManager;
+import android.media.AudioAttributes;
+import android.media.AudioFocusRequest;
+import android.media.AudioManager;
 import android.os.Build;
 import android.content.Intent;
 import android.graphics.Color;
 import android.content.SharedPreferences;
 import android.net.Uri;
 import android.os.Bundle;
+import android.view.View;
+import android.view.Window;
+import android.view.WindowInsets;
+import android.view.WindowInsetsController;
+import android.view.WindowManager;
 import android.webkit.*;
 import java.io.*;
+import java.nio.charset.StandardCharsets;
 import java.util.Collections;
 import java.util.HashMap;
+import java.util.Locale;
 import java.util.Map;
 import org.json.JSONObject;
 import org.json.JSONException;
@@ -25,27 +38,87 @@ public final class MainActivity extends Activity {
     private static final String HOST = "appassets.androidplatform.net";
     private static final String HOME = "https://" + HOST + "/";
     private static final int PICK_BASE = 20;
+    private static final int PICK_SAVE_EXPORT = 21;
+    private static final int PICK_SAVE_IMPORT = 22;
+    private static final int REQ_NOTIFICATIONS = 23;
+    private static final String PERMISSION_POST_NOTIFICATIONS = "android.permission.POST_NOTIFICATIONS";
     private static final Pattern RANGE = Pattern.compile("bytes=(\\d*)-(\\d*)");
     private File base, addOns;
     private SharedPreferences prefs;
     private ViewerBundle viewerBundle;
     private boolean viewerBundleChecked;
     private boolean foreground;
+    private boolean immersive = true;
+    private boolean gameKeepScreenOn;
+    private ValueCallback<Uri[]> pendingFileChooser;
+    private String pendingExportJson;
     private static final String SETUP_HOST = "recollection.invalid";
     private static final String SETUP_URL = "https://" + SETUP_HOST + "/startup.html";
-    private static final String VERSION = "0.2.7";
+    private static final String VERSION = "0.2.11";
     private static final Pattern GAME_TRACE = Pattern.compile("RECOLLECTION_(?:VIEWER_READY|TAP|CONTEXT_LOST|CONTEXT_RESTORED|LINE [0-9]{1,9} [0-9]{1,9})");
     private WebView game, launcher;
     private JSONObject catalog;
-    private boolean busy, checking, ready, canResume;
+    private boolean checking, ready, canResume;
     private AlertDialog recoveryDialog;
     private long lastViewerError;
     private final android.os.Handler ui = new android.os.Handler(android.os.Looper.getMainLooper());
     private Runnable pendingProbe;
     private int nativeTouches;
     private String lastProbe;
-    private String status, problem, progressText;
-    private int progressPercent = -1;
+    private String status, problem;
+    private AudioManager audioManager;
+    private AudioFocusRequest audioFocusRequest;
+    private boolean audioFocusLost;
+
+    private static final class ResolvedRoots {
+        final File[] roots;
+        final String[] prefixes;
+        ResolvedRoots(File... roots) throws IOException {
+            this.roots = new File[roots.length];
+            this.prefixes = new String[roots.length];
+            for (int i = 0; i < roots.length; i++) {
+                this.roots[i] = roots[i].getCanonicalFile();
+                this.prefixes[i] = this.roots[i].getPath() + File.separator;
+            }
+        }
+    }
+
+    private final InstallService.Listener installListener = () -> {
+        JSONObject svcCatalog = InstallService.latestCatalog();
+        if (svcCatalog != null) catalog = svcCatalog;
+        if (!InstallService.isBusy()) {
+            String svcStatus = InstallService.status();
+            String svcProblem = InstallService.problem();
+            if (svcStatus != null || svcProblem != null) {
+                status = svcStatus;
+                problem = svcProblem;
+                InstallService.clearIdleStatus();
+            }
+        }
+        updateKeepScreenOn();
+        refresh();
+    };
+
+    private static final class Api28 {
+        static void enableCutout(Window w) {
+            WindowManager.LayoutParams lp = w.getAttributes();
+            lp.layoutInDisplayCutoutMode = WindowManager.LayoutParams.LAYOUT_IN_DISPLAY_CUTOUT_MODE_SHORT_EDGES;
+            w.setAttributes(lp);
+        }
+    }
+
+    private static final class Api30 {
+        static void applySystemBars(Window w, boolean hide) {
+            WindowInsetsController c = w.getInsetsController();
+            if (c == null) return;
+            if (hide) {
+                c.setSystemBarsBehavior(WindowInsetsController.BEHAVIOR_SHOW_TRANSIENT_BARS_BY_SWIPE);
+                c.hide(WindowInsets.Type.statusBars() | WindowInsets.Type.navigationBars());
+            } else {
+                c.show(WindowInsets.Type.statusBars() | WindowInsets.Type.navigationBars());
+            }
+        }
+    }
 
     @Override public void onCreate(Bundle saved) {
         super.onCreate(saved);
@@ -53,10 +126,64 @@ public final class MainActivity extends Activity {
         addOns = new File(getFilesDir(), "addons");
         BaseInstaller.recover(base);
         prefs = getSharedPreferences("install", MODE_PRIVATE);
+        immersive = prefs.getBoolean("immersive", true);
         if (!VERSION.equals(prefs.getString("render_trace_version", ""))) {
             prefs.edit().putString("render_trace_version", VERSION).remove("render_trace").apply();
         }
+        installCrashLogger(prefs);
+        Window win = getWindow();
+        if (win != null) {
+            win.addFlags(WindowManager.LayoutParams.FLAG_DRAWS_SYSTEM_BAR_BACKGROUNDS);
+            win.setStatusBarColor(Color.BLACK);
+            win.setNavigationBarColor(Color.BLACK);
+            if (Build.VERSION.SDK_INT >= 28) {
+                try { Api28.enableCutout(win); }
+                catch (Throwable ignored) {}
+            }
+        }
+        audioManager = (AudioManager) getSystemService(Context.AUDIO_SERVICE);
+        InstallService.setListener(installListener);
         showLauncher();
+    }
+
+    private static void installCrashLogger(SharedPreferences prefs) {
+        Thread.UncaughtExceptionHandler previous = Thread.getDefaultUncaughtExceptionHandler();
+        Thread.setDefaultUncaughtExceptionHandler((thread, throwable) -> {
+            try {
+                StackTraceElement[] stack = throwable.getStackTrace();
+                String top = stack != null && stack.length > 0 ? stack[0].getFileName() + ":" + stack[0].getLineNumber() : "";
+                String msg = throwable.getMessage() == null ? "" : throwable.getMessage().replace('\n', ' ');
+                if (msg.length() > 80) msg = msg.substring(0, 80);
+                String entry = "CRASH " + throwable.getClass().getSimpleName() + ": " + msg + " @ " + top;
+                synchronized (prefs) {
+                    String old = prefs.getString("render_trace", "");
+                    String time = new java.text.SimpleDateFormat("HH:mm:ss", java.util.Locale.ROOT).format(new java.util.Date());
+                    String log = old + time + " " + entry + "\n";
+                    if (log.length() > 3400) {
+                        int cut = log.indexOf('\n', log.length() - 3400);
+                        if (cut >= 0) log = log.substring(cut + 1);
+                    }
+                    prefs.edit().putString("render_trace", log).commit();
+                }
+            } catch (Throwable ignored) {}
+            if (previous != null) previous.uncaughtException(thread, throwable);
+        });
+    }
+
+    @Override protected void onDestroy() {
+        InstallService.setListener(null);
+        clearFileChooser();
+        if (game != null) {
+            game.removeJavascriptInterface("ReCollectioNAndroid");
+            game.destroy();
+            game = null;
+        }
+        if (launcher != null) {
+            launcher.removeJavascriptInterface("ReCollectioNLauncher");
+            launcher.destroy();
+            launcher = null;
+        }
+        super.onDestroy();
     }
 
     private File installedAddOn() {
@@ -87,6 +214,7 @@ public final class MainActivity extends Activity {
         });
         ready = false;
         setContentView(launcher);
+        postApplySystemBars(false);
         launcher.loadUrl(SETUP_URL);
     }
 
@@ -107,17 +235,28 @@ public final class MainActivity extends Activity {
         @JavascriptInterface public void postMessage(String action) {
             runOnUiThread(() -> {
                 if (launcher == null || !SETUP_URL.equals(launcher.getUrl()) || action == null) return;
+                boolean busy = InstallService.isBusy();
                 switch (action) {
                     case "ready": launcherReady(); break;
                     case "play": if (!busy) openGame(false); break;
                     case "resume": if (!busy && canResume) openGame(true); break;
                     case "browser": if (!busy) openBrowser(); break;
+                    case "storage": if (!busy) showStorageDialog(); break;
                     case "diagnostics": showDiagnostics(); break;
-                    case "install": runJob(MainActivity.this::installOrUpdate); break;
+                    case "install":
+                        if (!busy && !checking) {
+                            requestNotificationPermission();
+                            InstallService.startInstall(MainActivity.this);
+                        }
+                        break;
+                    case "cancel":
+                        if (busy) InstallService.requestCancel();
+                        break;
                     case "check": checkUpdates(); break;
                     case "choose":
                         if (!busy) startActivityForResult(new Intent(Intent.ACTION_OPEN_DOCUMENT_TREE), PICK_BASE);
                         break;
+                    case "open-releases": openReleasesPage(); break;
                     case "toggle-music": prefs.edit().putBoolean("muted", !prefs.getBoolean("muted", false)).apply(); refresh(); break;
                     case "lang:en": case "lang:ru": case "lang:ja":
                         prefs.edit().putString("language", action.substring(5)).apply(); refresh(); break;
@@ -127,8 +266,61 @@ public final class MainActivity extends Activity {
         }
     }
 
+    private void openReleasesPage() {
+        try {
+            startActivity(new Intent(Intent.ACTION_VIEW, Uri.parse(GameFiles.RELEASES)).addCategory(Intent.CATEGORY_BROWSABLE));
+        } catch (Throwable ignored) {}
+    }
+
+    private final class GameBridge {
+        @JavascriptInterface public void exportSave(String filename, String json) {
+            runOnUiThread(() -> {
+                if (game == null || game.getUrl() == null || !local(Uri.parse(game.getUrl()))) return;
+                if (json == null || json.length() > 16 * 1024 * 1024) {
+                    notifyExport(false);
+                    return;
+                }
+                pendingExportJson = json;
+                String safeName = (filename == null || filename.isEmpty() ? "rezelos-backup.json" : filename)
+                        .replaceAll("[^A-Za-z0-9._-]", "_");
+                Intent intent = new Intent(Intent.ACTION_CREATE_DOCUMENT)
+                        .addCategory(Intent.CATEGORY_OPENABLE)
+                        .setType("application/json")
+                        .putExtra(Intent.EXTRA_TITLE, safeName);
+                try {
+                    startActivityForResult(intent, PICK_SAVE_EXPORT);
+                } catch (RuntimeException error) {
+                    pendingExportJson = null;
+                    notifyExport(false);
+                }
+            });
+        }
+
+        @JavascriptInterface public void setKeepScreenOn(boolean on) {
+            runOnUiThread(() -> {
+                if (game == null || game.getUrl() == null || !local(Uri.parse(game.getUrl()))) return;
+                gameKeepScreenOn = on;
+                updateKeepScreenOn();
+            });
+        }
+
+        @JavascriptInterface public boolean isImmersive() {
+            return immersive;
+        }
+
+        @JavascriptInterface public void setImmersive(boolean on) {
+            runOnUiThread(() -> {
+                if (game == null || game.getUrl() == null || !local(Uri.parse(game.getUrl()))) return;
+                immersive = on;
+                prefs.edit().putBoolean("immersive", on).apply();
+                applySystemBars(true);
+                game.evaluateJavascript("window.dispatchEvent(new Event('recollection-immersive-change'));", null);
+            });
+        }
+    }
+
     private void checkUpdates() {
-        if (busy || checking) return;
+        if (InstallService.isBusy() || checking) return;
         checking = true;
         status = "checking";
         problem = null;
@@ -150,21 +342,13 @@ public final class MainActivity extends Activity {
         }, "recollection-catalog").start();
     }
 
-    private String installOrUpdate() throws Exception {
-        progress("Checking for updates…");
-        JSONObject feed = GameFiles.readCatalog();
-        runOnUiThread(() -> catalog = feed);
-        if (!GameFiles.validBase(base) || !BaseInstaller.version(base).isEmpty()) {
-            BaseInstaller.install(base, feed.getJSONObject("base"), this::progress);
-        }
-        GameFiles.mkdir(addOns);
-        File installed = GameFiles.installAddOn(addOns, prefs.getString("addon", ""), feed, this::progress);
-        if (!prefs.edit().putString("addon", installed.getName()).commit()) throw new IOException("Could not save the selected update.");
-        return "ready";
-    }
-
     private void refresh() {
         if (!ready || launcher == null) return;
+        boolean busy = InstallService.isBusy();
+        String currentStatus = busy ? InstallService.status() : status;
+        String currentProblem = busy ? InstallService.problem() : problem;
+        String currentProgress = InstallService.progressText();
+        int currentPercent = InstallService.progressPercent();
         boolean hasBase = GameFiles.validBase(base);
         File addon = installedAddOn();
         boolean hasAddon = GameFiles.validAddOn(addon);
@@ -193,60 +377,72 @@ public final class MainActivity extends Activity {
                     .put("hasLocalBase", hasBase && baseVersion.isEmpty()).put("baseAvailable", baseAvailable)
                     .put("addOnAvailable", addonAvailable).put("packageBytes", bytes)
                     .put("canPlay", hasBase && hasAddon && !busy).put("canInstall", !busy && !checking && (needBase || needAddon))
-                    .put("checking", checking).put("busy", busy).put("cancelAvailable", false)
-                    .put("status", status).put("statusText", busy ? progressText : null).put("error", problem);
-            if (busy && progressPercent >= 0) state.put("transfer", new JSONObject().put("current", progressPercent).put("total", 100));
+                    .put("checking", checking).put("busy", busy).put("cancelAvailable", busy)
+                    .put("status", currentStatus).put("statusText", busy ? currentProgress : null).put("error", currentProblem);
+            if (busy && currentPercent >= 0) state.put("transfer", new JSONObject().put("current", currentPercent).put("total", 100));
             launcher.evaluateJavascript("window.dispatchEvent(new CustomEvent('recollection-launcher-state',{detail:JSON.parse(" + JSONObject.quote(state.toString()) + ")}));", null);
         } catch (JSONException impossible) { throw new IllegalStateException(impossible); }
     }
 
-    private interface Job { String run() throws Exception; }
-
-    private void progress(String message) { progress(message, -1); }
-
-    private void progress(String message, int percent) {
-        runOnUiThread(() -> { progressText = message; progressPercent = percent; refresh(); });
+    private void updateKeepScreenOn() {
+        Window w = getWindow();
+        if (w == null) return;
+        boolean on = InstallService.isBusy() || gameKeepScreenOn;
+        if (on) w.addFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON);
+        else w.clearFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON);
     }
 
-    private void runJob(Job job) {
-        if (busy || checking) return;
-        busy = true;
-        status = "preparing";
-        problem = null;
-        progressText = null;
-        progressPercent = -1;
-        getWindow().addFlags(android.view.WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON);
-        refresh();
-        new Thread(() -> {
-            String result = "installError";
-            String failure = null;
-            try { result = job.run(); }
-            catch (Exception error) { failure = error.getMessage() == null ? error.toString() : error.getMessage(); }
-            String finalStatus = result;
-            String detail = failure;
-            runOnUiThread(() -> {
-                busy = false;
-                status = finalStatus;
-                problem = detail;
-                getWindow().clearFlags(android.view.WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON);
-                refresh();
-            });
-        }, "recollection-install").start();
+    private void requestNotificationPermission() {
+        if (Build.VERSION.SDK_INT >= 33 && checkSelfPermission(PERMISSION_POST_NOTIFICATIONS) != PackageManager.PERMISSION_GRANTED) {
+            requestPermissions(new String[]{PERMISSION_POST_NOTIFICATIONS}, REQ_NOTIFICATIONS);
+        }
+    }
+
+    private void notifyExport(boolean ok) {
+        if (game != null) {
+            game.evaluateJavascript("window.recollectionOnSaveExport?.(" + ok + ");", null);
+        }
+    }
+
+    private void clearFileChooser() {
+        if (pendingFileChooser != null) {
+            pendingFileChooser.onReceiveValue(null);
+            pendingFileChooser = null;
+        }
     }
 
     @Override protected void onActivityResult(int request, int result, Intent data) {
         super.onActivityResult(request, result, data);
-        if (request != PICK_BASE || result != RESULT_OK || data == null || data.getData() == null) return;
-        Uri tree = data.getData();
-        runJob(() -> {
-            File stage = new File(getFilesDir(), "base-stage");
-            GameFiles.remove(stage);
-            try {
-                GameFiles.importBase(getContentResolver(), tree, stage, this::progress);
-                if (!stage.renameTo(base)) throw new IOException("Could not activate the imported base folder.");
-                return null;
-            } finally { GameFiles.remove(stage); }
-        });
+        if (request == PICK_BASE) {
+            if (result != RESULT_OK || data == null || data.getData() == null) return;
+            requestNotificationPermission();
+            InstallService.startImport(this, data.getData());
+        } else if (request == PICK_SAVE_EXPORT) {
+            String payload = pendingExportJson;
+            pendingExportJson = null;
+            if (result != RESULT_OK || data == null || data.getData() == null || payload == null) {
+                notifyExport(false);
+                return;
+            }
+            boolean ok = false;
+            try (OutputStream out = getContentResolver().openOutputStream(data.getData())) {
+                if (out != null) {
+                    out.write(payload.getBytes(StandardCharsets.UTF_8));
+                    out.flush();
+                    ok = true;
+                }
+            } catch (IOException ignored) {}
+            notifyExport(ok);
+        } else if (request == PICK_SAVE_IMPORT) {
+            ValueCallback<Uri[]> callback = pendingFileChooser;
+            pendingFileChooser = null;
+            if (callback == null) return;
+            if (result != RESULT_OK || data == null || data.getData() == null) {
+                callback.onReceiveValue(null);
+            } else {
+                callback.onReceiveValue(new Uri[]{data.getData()});
+            }
+        }
     }
 
     private void trace(String event) {
@@ -268,20 +464,122 @@ public final class MainActivity extends Activity {
 
     private void showDiagnostics() {
         android.content.pm.PackageInfo webview = WebView.getCurrentWebViewPackage();
-        String log = "ReCollectioN " + VERSION + " | Android " + Build.VERSION.RELEASE + " | WebView " +
-                (webview == null ? "unknown" : webview.versionName) + "\n" + prefs.getString("render_trace", "");
+        ActivityManager am = getSystemService(ActivityManager.class);
+        ActivityManager.MemoryInfo mem = new ActivityManager.MemoryInfo();
+        if (am != null) am.getMemoryInfo(mem);
+        String baseVer = BaseInstaller.version(base);
+        if (baseVer.isEmpty() && GameFiles.validBase(base)) baseVer = "local";
+        File addon = installedAddOn();
+        String addonVer = GameFiles.validAddOn(addon) ? addon.getName() : "none";
+        String log = "ReCollectioN " + VERSION + " | Android " + Build.VERSION.RELEASE + " (API " + Build.VERSION.SDK_INT + ") | WebView " +
+                (webview == null ? "unknown" : webview.versionName) +
+                "\nRAM avail: " + formatBytes(mem.availMem) + " / " + formatBytes(mem.totalMem) + (mem.lowMemory ? " (LOW)" : "") +
+                " | Free storage: " + formatBytes(getFilesDir().getUsableSpace()) +
+                "\nBase: " + (baseVer.isEmpty() ? "missing" : baseVer) + " | Add-on: " + addonVer +
+                "\n" + prefs.getString("render_trace", "");
         new AlertDialog.Builder(this).setTitle("Rendering diagnostics").setMessage(log)
                 .setPositiveButton("Copy", (dialog, which) -> getSystemService(ClipboardManager.class)
                         .setPrimaryClip(ClipData.newPlainText("ReCollectioN diagnostics", log)))
                 .setNegativeButton(android.R.string.cancel, null).show();
     }
 
+    private void showStorageDialog() {
+        new Thread(() -> {
+            File filesDir = getFilesDir();
+            long baseBytes = GameFiles.directorySize(base);
+            long addOnBytes = GameFiles.directorySize(addOns);
+            long tempBytes = 0;
+            File[] children = filesDir.listFiles();
+            if (children != null) {
+                for (File child : children) {
+                    String name = child.getName();
+                    if (name.startsWith("base-downloads-") || name.equals("base-stage") || name.equals("base-previous")) {
+                        tempBytes += GameFiles.directorySize(child);
+                    }
+                }
+            }
+            long freeBytes = filesDir.getUsableSpace();
+            String msg = "Base game: " + formatBytes(baseBytes) +
+                    "\nAdd-on & translations: " + formatBytes(addOnBytes) +
+                    "\nTemporary downloads: " + formatBytes(tempBytes) +
+                    "\nFree space: " + formatBytes(freeBytes) +
+                    "\n\nSaves and settings are stored separately and are preserved when cleaning or reinstalling.";
+            long tempTotal = tempBytes;
+            runOnUiThread(() -> {
+                if (isFinishing()) return;
+                AlertDialog.Builder builder = new AlertDialog.Builder(this)
+                        .setTitle("Storage & installation")
+                        .setMessage(msg)
+                        .setNegativeButton(android.R.string.cancel, null);
+                if (tempTotal > 0) {
+                    builder.setNeutralButton("Clean temp files", (d, w) -> {
+                        cleanTempDownloads();
+                        refresh();
+                    });
+                }
+                builder.setPositiveButton("Reinstall / repair", (d, w) -> confirmReinstall());
+                builder.show();
+            });
+        }, "recollection-storage").start();
+    }
+
+    private void confirmReinstall() {
+        new AlertDialog.Builder(this)
+                .setTitle("Reinstall game files?")
+                .setMessage("Removes the installed base game and add-on files so you can download or import them cleanly again. Your saves and settings will be kept.")
+                .setPositiveButton("Remove files", (d, w) -> {
+                    GameFiles.remove(base);
+                    GameFiles.remove(addOns);
+                    cleanTempDownloads();
+                    prefs.edit().remove("addon").apply();
+                    canResume = false;
+                    status = "start";
+                    problem = null;
+                    refresh();
+                })
+                .setNegativeButton(android.R.string.cancel, null)
+                .show();
+    }
+
+    private void cleanTempDownloads() {
+        File[] children = getFilesDir().listFiles();
+        if (children != null) {
+            for (File child : children) {
+                String name = child.getName();
+                if (name.startsWith("base-downloads-") || name.equals("base-stage") || name.equals("base-previous")) {
+                    GameFiles.remove(child);
+                }
+            }
+        }
+        File[] addonFiles = addOns.listFiles();
+        if (addonFiles != null) {
+            String activeAddon = prefs.getString("addon", "");
+            for (File child : addonFiles) {
+                String name = child.getName();
+                if (name.endsWith(".part") || name.equals("update-stage") ||
+                        (child.isDirectory() && name.matches("[0-9]+\\.[0-9]+\\.[0-9]+") && !name.equals(activeAddon))) {
+                    GameFiles.remove(child);
+                }
+            }
+        }
+    }
+
+    private static String formatBytes(long bytes) {
+        if (bytes >= 1024L * 1024 * 1024) return String.format(Locale.US, "%.2f GB", bytes / (1024.0 * 1024 * 1024));
+        if (bytes >= 1024L * 1024) return String.format(Locale.US, "%.1f MB", bytes / (1024.0 * 1024));
+        if (bytes >= 1024L) return String.format(Locale.US, "%.0f KB", bytes / 1024.0);
+        return bytes + " B";
+    }
+
     private void openBrowser() {
         File addon = installedAddOn();
         if (!GameFiles.validAddOn(addon) || !GameFiles.validBase(base)) return;
-        File[] roots = {new File(addon, "viewer/dist"), new File(addon, "Update"), base};
+        ResolvedRoots roots;
+        try { roots = new ResolvedRoots(new File(addon, "viewer/dist"), new File(addon, "Update"), base); }
+        catch (IOException error) { return; }
         ViewerBundle bundle = viewerBundle();
         SharedPreferences diagnostics = prefs;
+        requestNotificationPermission();
         try {
             String url = GameBrowserService.open((path, head, headers) -> {
                 WebResourceResponse result = gameResource(bundle, roots, path, head, headers);
@@ -306,17 +604,23 @@ public final class MainActivity extends Activity {
     private void openGame(boolean resume) {
         File addon = installedAddOn();
         if (!GameFiles.validAddOn(addon) || !GameFiles.validBase(base)) { status = "start"; refresh(); return; }
-        File[] roots = {new File(addon, "viewer/dist"), new File(addon, "Update"), base};
+        ResolvedRoots roots;
+        try { roots = new ResolvedRoots(new File(addon, "viewer/dist"), new File(addon, "Update"), base); }
+        catch (IOException error) { status = "playError"; refresh(); return; }
         WebView previousLauncher = launcher;
         launcher = null;
         ready = false;
         nativeTouches = 0;
         lastProbe = null;
+        gameKeepScreenOn = false;
+        updateKeepScreenOn();
         trace(resume ? "WEBVIEW_RESUME" : "WEBVIEW_OPEN");
         ViewerBundle bundle = viewerBundle();
         game = new WebView(this);
         game.setBackgroundColor(Color.BLACK);
+        requestAudioFocus();
         configure(game);
+        game.addJavascriptInterface(new GameBridge(), "ReCollectioNAndroid");
         game.setWebViewClient(new WebViewClient() {
             @Override public boolean shouldOverrideUrlLoading(WebView view, WebResourceRequest request) { return !local(request.getUrl()); }
             @Override public void onPageFinished(WebView view, String url) {
@@ -358,9 +662,36 @@ public final class MainActivity extends Activity {
                     if (text.equals("RECOLLECTION_CONTEXT_LOST")) showRecovery(game);
                 } else if (message.messageLevel() == ConsoleMessage.MessageLevel.ERROR) {
                     long now = android.os.SystemClock.elapsedRealtime();
-                    if (now - lastViewerError >= 2000) { lastViewerError = now; trace("VIEWER_CONSOLE_ERROR"); }
+                    if (now - lastViewerError >= 2000) {
+                        lastViewerError = now;
+                        String src = message.sourceId() == null ? "" : message.sourceId();
+                        int slash = src.lastIndexOf('/');
+                        if (slash >= 0) src = src.substring(slash + 1);
+                        String clean = (text == null ? "" : text).replace('\n', ' ').replace('\r', ' ');
+                        if (clean.length() > 140) clean = clean.substring(0, 140) + "...";
+                        trace("VIEWER_ERR " + src + ":" + message.lineNumber() + " " + clean);
+                    }
                 }
                 return false;
+            }
+            @Override public boolean onShowFileChooser(WebView view, ValueCallback<Uri[]> filePathCallback, FileChooserParams params) {
+                if (view != game) {
+                    filePathCallback.onReceiveValue(null);
+                    return true;
+                }
+                clearFileChooser();
+                pendingFileChooser = filePathCallback;
+                Intent intent = new Intent(Intent.ACTION_OPEN_DOCUMENT)
+                        .addCategory(Intent.CATEGORY_OPENABLE)
+                        .setType("*/*")
+                        .putExtra(Intent.EXTRA_MIME_TYPES, new String[]{"application/json", "text/plain"});
+                try {
+                    startActivityForResult(intent, PICK_SAVE_IMPORT);
+                } catch (RuntimeException error) {
+                    clearFileChooser();
+                    return false;
+                }
+                return true;
             }
         });
         if (Build.VERSION.SDK_INT >= 29) game.setWebViewRenderProcessClient(new WebViewRenderProcessClient() {
@@ -381,6 +712,7 @@ public final class MainActivity extends Activity {
             return false;
         });
         setContentView(game);
+        postApplySystemBars(true);
         if (previousLauncher != null) {
             previousLauncher.removeJavascriptInterface("ReCollectioNLauncher");
             previousLauncher.destroy();
@@ -442,7 +774,7 @@ public final class MainActivity extends Activity {
         return viewerBundle;
     }
 
-    private static WebResourceResponse gameResource(ViewerBundle bundle, File[] roots, String path,
+    private static WebResourceResponse gameResource(ViewerBundle bundle, ResolvedRoots roots, String path,
                                                     boolean head, Map<String, String> headers) {
         boolean index = path == null || path.isEmpty() || path.equals("/") || path.equals("/index.html");
         if (bundle != null && (index || path.startsWith("/assets/"))) {
@@ -490,26 +822,49 @@ public final class MainActivity extends Activity {
         catch (IOException error) { return error(404, "Not Found"); }
     }
 
-    private static WebResourceResponse resource(File[] roots, String path, boolean head, Map<String, String> headers) {
+    private static WebResourceResponse resource(ResolvedRoots roots, String path, boolean head, Map<String, String> headers) {
         if (path == null || !path.startsWith("/") || path.contains("\\") || path.indexOf('\0') >= 0) return error(400, "Bad Request");
         for (String part : path.split("/")) if (part.startsWith(".")) return error(400, "Bad Request");
         String name = path.equals("/") ? "index.html" : path.substring(1);
-        for (File root : roots) try {
-            File file = new File(root, name).getCanonicalFile();
-            if (file.getPath().startsWith(root.getCanonicalPath() + File.separator) && file.isFile()) {
-                return stream(file, head, headers);
+        for (int i = 0; i < roots.roots.length; i++) try {
+            File file = new File(roots.roots[i], name).getCanonicalFile();
+            if (file.getPath().startsWith(roots.prefixes[i]) && file.isFile()) {
+                return stream(file, path, head, headers);
             }
         } catch (IOException error) { return error(500, "Read Error"); }
         return error(404, "Not Found");
     }
 
-    private static WebResourceResponse stream(File file, boolean head, Map<String, String> request) throws IOException {
-        long size = file.length(), start = 0, end = size - 1;
+    private static boolean isImmutablePath(String path) {
+        return path.startsWith("/bg/") || path.startsWith("/pic/") || path.startsWith("/se/") ||
+                path.startsWith("/voice/") || path.startsWith("/bgm/") || path.startsWith("/movie/") ||
+                path.startsWith("/live2d/") || path.startsWith("/ui/") || path.startsWith("/gallery/") ||
+                path.startsWith("/clut/") || path.startsWith("/bgfx/") || path.startsWith("/fx/") ||
+                path.startsWith("/lib/") || path.startsWith("/fonts/");
+    }
+
+    private static WebResourceResponse stream(File file, String path, boolean head, Map<String, String> request) throws IOException {
+        long size = file.length();
         String requested = null;
-        for (Map.Entry<String, String> header : request.entrySet()) if (header.getKey().equalsIgnoreCase("Range")) requested = header.getValue();
+        if (request != null) {
+            for (Map.Entry<String, String> header : request.entrySet()) {
+                if (header.getKey() != null && header.getKey().equalsIgnoreCase("Range")) requested = header.getValue();
+            }
+        }
+        String mimeType = mime(file.getName());
+        String encoding = mimeType.startsWith("text/") || mimeType.equals("application/json") ? "UTF-8" : null;
         Map<String, String> headers = new HashMap<>();
         headers.put("Accept-Ranges", "bytes");
-        headers.put("Cache-Control", "no-cache");
+        headers.put("Cache-Control", isImmutablePath(path) ? "public, max-age=86400" : "no-cache");
+        if (size == 0) {
+            if (requested != null) {
+                headers.put("Content-Range", "bytes */0");
+                return new WebResourceResponse("text/plain", "UTF-8", 416, "Range Not Satisfiable", headers, empty());
+            }
+            headers.put("Content-Length", "0");
+            return new WebResourceResponse(mimeType, encoding, 200, "OK", headers, empty());
+        }
+        long start = 0, end = size - 1;
         if (requested != null) {
             Matcher m = RANGE.matcher(requested);
             try {
@@ -553,7 +908,7 @@ public final class MainActivity extends Activity {
                 @Override public int available() throws IOException { return (int) Math.min(super.available(), remaining); }
             };
         }
-        return new WebResourceResponse(mime(file.getName()), null,
+        return new WebResourceResponse(mimeType, encoding,
                 requested == null ? 200 : 206, requested == null ? "OK" : "Partial Content", headers, input);
     }
 
@@ -580,15 +935,53 @@ public final class MainActivity extends Activity {
     private void leaveGame(WebView current) {
         if (game != current) return;
         game = null;
+        abandonAudioFocus();
+        gameKeepScreenOn = false;
+        updateKeepScreenOn();
+        clearFileChooser();
         if (pendingProbe != null) { ui.removeCallbacks(pendingProbe); pendingProbe = null; }
         if (recoveryDialog != null) recoveryDialog.dismiss();
         showLauncher();
+        current.removeJavascriptInterface("ReCollectioNAndroid");
         current.destroy();
+    }
+
+    @Override public void onWindowFocusChanged(boolean hasFocus) {
+        super.onWindowFocusChanged(hasFocus);
+        if (hasFocus && game != null) applySystemBars(true);
+    }
+
+    private void postApplySystemBars(boolean inGame) {
+        Window w = getWindow();
+        if (w == null) return;
+        View decor = w.peekDecorView();
+        if (decor == null) return;
+        decor.post(() -> applySystemBars(inGame));
+    }
+
+    @SuppressWarnings("deprecation")
+    private void applySystemBars(boolean inGame) {
+        try {
+            Window w = getWindow();
+            if (w == null || w.peekDecorView() == null) return;
+            boolean hide = inGame && immersive;
+            if (Build.VERSION.SDK_INT >= 30) {
+                Api30.applySystemBars(w, hide);
+            } else {
+                int flags = hide
+                        ? View.SYSTEM_UI_FLAG_IMMERSIVE_STICKY | View.SYSTEM_UI_FLAG_FULLSCREEN | View.SYSTEM_UI_FLAG_HIDE_NAVIGATION
+                                | View.SYSTEM_UI_FLAG_LAYOUT_STABLE | View.SYSTEM_UI_FLAG_LAYOUT_HIDE_NAVIGATION | View.SYSTEM_UI_FLAG_LAYOUT_FULLSCREEN
+                        : View.SYSTEM_UI_FLAG_VISIBLE;
+                w.getDecorView().setSystemUiVisibility(flags);
+            }
+        } catch (Throwable error) {
+            trace("SYSBAR_ERR " + error.getClass().getSimpleName());
+        }
     }
 
     @Override public void onBackPressed() {
         if (game == null) {
-            if (!busy) super.onBackPressed();
+            if (!InstallService.isBusy()) super.onBackPressed();
             return;
         }
         WebView current = game;
@@ -603,9 +996,48 @@ public final class MainActivity extends Activity {
         });
     }
 
+    private final AudioManager.OnAudioFocusChangeListener audioFocusListener = focusChange -> {
+        if (focusChange == AudioManager.AUDIOFOCUS_GAIN) {
+            audioFocusLost = false;
+            if (foreground && game != null) syncMedia(game);
+        } else if (focusChange == AudioManager.AUDIOFOCUS_LOSS
+                || focusChange == AudioManager.AUDIOFOCUS_LOSS_TRANSIENT
+                || focusChange == AudioManager.AUDIOFOCUS_LOSS_TRANSIENT_CAN_DUCK) {
+            audioFocusLost = true;
+            syncMedia(game);
+            if (focusChange == AudioManager.AUDIOFOCUS_LOSS) abandonAudioFocus();
+        }
+    };
+
+    private void requestAudioFocus() {
+        if (audioManager == null) return;
+        if (audioFocusRequest == null) {
+            AudioAttributes attrs = new AudioAttributes.Builder()
+                    .setUsage(AudioAttributes.USAGE_GAME)
+                    .setContentType(AudioAttributes.CONTENT_TYPE_MOVIE)
+                    .build();
+            audioFocusRequest = new AudioFocusRequest.Builder(AudioManager.AUDIOFOCUS_GAIN)
+                    .setAudioAttributes(attrs)
+                    .setAcceptsDelayedFocusGain(true)
+                    .setOnAudioFocusChangeListener(audioFocusListener, ui)
+                    .build();
+        }
+        int res = audioManager.requestAudioFocus(audioFocusRequest);
+        audioFocusLost = (res == AudioManager.AUDIOFOCUS_REQUEST_FAILED);
+    }
+
+    private void abandonAudioFocus() {
+        if (audioManager != null && audioFocusRequest != null) {
+            try { audioManager.abandonAudioFocusRequest(audioFocusRequest); }
+            catch (Throwable ignored) {}
+        }
+        audioFocusLost = false;
+    }
+
     private void syncMedia(WebView view) {
         if (view != null) {
-            view.evaluateJavascript("window.recollectionSetForeground?.(" + foreground + ")", null);
+            boolean active = foreground && (view != game || !audioFocusLost);
+            view.evaluateJavascript("window.recollectionSetForeground?.(" + active + ")", null);
         }
     }
 
@@ -614,6 +1046,7 @@ public final class MainActivity extends Activity {
         syncMedia(game);
         syncMedia(launcher);
         if (game != null) {
+            abandonAudioFocus();
             trace("MEDIA_BACKGROUND");
             game.onPause();
         }
@@ -625,8 +1058,11 @@ public final class MainActivity extends Activity {
         foreground = true;
         if (game != null) {
             game.onResume();
+            requestAudioFocus();
+            applySystemBars(true);
             trace("MEDIA_FOREGROUND");
         }
+        updateKeepScreenOn();
         syncMedia(game);
         syncMedia(launcher);
         refresh();

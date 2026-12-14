@@ -201,5 +201,21 @@
   "shell_bgm_stop": "Reset to Home BGM",
   "shell_lang_btn": "EN",
   "shell_gallery_unreleased": "Unreleased Cards",
-  "shell_gallery_unreleased_badge": "Unreleased"
+  "shell_gallery_unreleased_badge": "Unreleased",
+  "shell_quickload": "Quick Load",
+  "shell_quicksave_done_mobile": "Quick saved",
+  "shell_mobile_hint": "Swipe up: Backlog · Swipe down: Hide UI · Back: Menu",
+  "shell_render_quality": "Render Quality",
+  "shell_quality_low": "Eco (0.75×)",
+  "shell_quality_std": "Standard (1×)",
+  "shell_quality_high": "High",
+  "shell_opt_immersive": "Fullscreen (Immersive)",
+  "shell_opt_portrait_fit": "Portrait 9:16 fill on mobile",
+  "shell_home_show_ui": "Show UI",
+  "shell_home_save_pos": "Save",
+  "shell_home_reset_pos": "Reset",
+  "shell_home_pos_saved": "Character position saved",
+  "shell_home_pos_reset": "Character position reset",
+  "shell_home_pose_hint_pc": "Right-drag: Move · Wheel: Zoom · R: Reset",
+  "shell_home_pose_hint_mobile": "Drag: Move · Pinch: Zoom"
 }

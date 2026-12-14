@@ -1,7 +1,12 @@
 param(
     [string]$Sdk = "$env:LOCALAPPDATA\Android\Sdk",
     [string]$Jdk = 'C:\Program Files\Android\Android Studio\jre',
-    [string]$DebugKey = "$env:USERPROFILE\.android\debug.keystore"
+    [string]$DebugKey = "$env:USERPROFILE\.android\debug.keystore",
+    [string]$Keystore = '',
+    [string]$KeyAlias = 'androiddebugkey',
+    [string]$KeystorePass = 'android',
+    [string]$KeyPass = 'android',
+    [switch]$Release
 )
 $ErrorActionPreference = 'Stop'
 $repo = Split-Path -Parent $PSScriptRoot
@@ -62,11 +67,23 @@ foreach ($dex in (Get-ChildItem -LiteralPath $stage -Filter 'classes*.dex')) {
     Invoke-BuildTool "$bin\jar.exe" @('uf',"$stage\raw.apk",'-C',$stage,$dex.Name)
 }
 Invoke-BuildTool "$tools\zipalign.exe" @('-f','4',"$stage\raw.apk","$stage\aligned.apk")
-if (-not (Test-Path -LiteralPath $DebugKey)) {
-    New-Item -ItemType Directory -Force -Path (Split-Path -Parent $DebugKey) | Out-Null
-    Invoke-BuildTool "$bin\keytool.exe" @('-genkeypair','-keystore',$DebugKey,'-storepass','android','-keypass','android','-alias','androiddebugkey','-keyalg','RSA','-keysize','2048','-validity','10000','-dname','CN=Android Debug,O=Android,C=US')
+$signingKey = if ($Keystore) { $Keystore } else { $DebugKey }
+if ($Release -and -not $Keystore) {
+    throw 'Release builds require -Keystore <path> (and -KeyAlias).'
 }
-Invoke-BuildTool "$bin\java.exe" @('-jar',"$tools\lib\apksigner.jar",'sign','--ks',$DebugKey,'--ks-key-alias','androiddebugkey','--ks-pass','pass:android','--key-pass','pass:android','--v4-signing-enabled','false','--out',$out,"$stage\aligned.apk")
+if ($Keystore) {
+    if (-not (Test-Path -LiteralPath $signingKey)) {
+        throw "Release keystore not found: $signingKey"
+    }
+    if ($env:RECOLLECTION_KS_PASS -and $KeystorePass -eq 'android') { $KeystorePass = $env:RECOLLECTION_KS_PASS }
+    if ($env:RECOLLECTION_KEY_PASS -and $KeyPass -eq 'android') { $KeyPass = $env:RECOLLECTION_KEY_PASS }
+} else {
+    if (-not (Test-Path -LiteralPath $signingKey)) {
+        New-Item -ItemType Directory -Force -Path (Split-Path -Parent $signingKey) | Out-Null
+        Invoke-BuildTool "$bin\keytool.exe" @('-genkeypair','-keystore',$signingKey,'-storepass','android','-keypass','android','-alias','androiddebugkey','-keyalg','RSA','-keysize','2048','-validity','10000','-dname','CN=Android Debug,O=Android,C=US')
+    }
+}
+Invoke-BuildTool "$bin\java.exe" @('-jar',"$tools\lib\apksigner.jar",'sign','--ks',$signingKey,'--ks-key-alias',$KeyAlias,'--ks-pass',"pass:$KeystorePass",'--key-pass',"pass:$KeyPass",'--v4-signing-enabled','false','--out',$out,"$stage\aligned.apk")
 Invoke-BuildTool "$bin\java.exe" @('-jar',"$tools\lib\apksigner.jar",'verify','--verbose',$out)
 $archive = [IO.Compression.ZipFile]::OpenRead($out)
 try {

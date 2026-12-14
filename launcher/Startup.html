@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src https://recollection.invalid data:; media-src https://recollection.invalid; script-src 'unsafe-inline'; style-src 'unsafe-inline'; form-action 'none'; base-uri 'none'">
 <title>Re:Zero Lost in Memories — ReCollectioN</title>
 <style>
@@ -23,8 +23,11 @@
   html, body { height: 100%; margin: 0; }
   body {
     min-height: 100vh;
+    min-height: 100dvh;
     position: relative;
-    overflow: hidden;
+    overflow-x: hidden;
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
     display: grid;
     grid-template-rows: auto 1fr;
     color: var(--text);
@@ -97,7 +100,7 @@
   header {
     position: relative;
     z-index: 2;
-    padding: 18px clamp(18px, 4vw, 38px) 0;
+    padding: calc(18px + env(safe-area-inset-top, 0px)) max(clamp(18px, 4vw, 38px), env(safe-area-inset-right, 0px)) 0 max(clamp(18px, 4vw, 38px), env(safe-area-inset-left, 0px));
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -194,8 +197,8 @@
     position: relative;
     z-index: 2;
     align-self: center;
-    width: min(740px, calc(100% - 36px));
-    margin: 0 auto clamp(18px, 4vh, 42px);
+    width: min(740px, calc(100% - 36px - env(safe-area-inset-left, 0px) - env(safe-area-inset-right, 0px)));
+    margin: 14px auto calc(clamp(18px, 4vh, 42px) + env(safe-area-inset-bottom, 0px));
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -276,6 +279,7 @@
   @media (max-width: 560px) {
     .chips { grid-template-columns: 1fr; }
     .brand-tag span { display: none; }
+    .actions button { min-height: 44px; flex: 1 1 auto; text-align: center; }
   }
   .chip {
     padding: 9px 12px;
@@ -387,7 +391,7 @@
     gap: 9px;
     margin-top: 16px;
   }
-  .actions button {
+  .actions button, .tools-panel button {
     font: 500 0.94rem/1 "Segoe UI", "Yu Gothic UI", sans-serif;
     color: #f4ecff;
     border: 1px solid rgba(206, 176, 232, 0.28);
@@ -397,15 +401,15 @@
     cursor: pointer;
     transition: transform 0.12s ease, background 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
   }
-  .actions button:hover:not(:disabled) {
+  .actions button:hover:not(:disabled), .tools-panel button:hover:not(:disabled) {
     background: rgba(74, 51, 104, 0.88);
     border-color: rgba(240, 200, 245, 0.6);
     transform: translateY(-1px);
   }
-  .actions button:active:not(:disabled) {
+  .actions button:active:not(:disabled), .tools-panel button:active:not(:disabled) {
     transform: translateY(0);
   }
-  .actions button:disabled {
+  .actions button:disabled, .tools-panel button:disabled {
     opacity: 0.48;
     cursor: default;
   }
@@ -425,6 +429,116 @@
     background: linear-gradient(135deg, #b561bc 0%, #814ba8 100%);
     border-color: #ffe3f5;
     box-shadow: 0 8px 26px rgba(168, 86, 190, 0.62), inset 0 1px 0 rgba(255, 255, 255, 0.35);
+  }
+  .tools-wrap {
+    margin-top: 12px;
+    padding-top: 10px;
+    border-top: 1px solid rgba(235, 198, 245, 0.14);
+  }
+  .tools-toggle {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    font: 500 0.86rem/1 "Segoe UI", "Yu Gothic UI", sans-serif;
+    color: var(--muted);
+    background: rgba(34, 24, 52, 0.56);
+    border: 1px solid rgba(206, 176, 232, 0.22);
+    border-radius: 999px;
+    padding: 8px 14px;
+    cursor: pointer;
+    transition: background 0.16s ease, color 0.16s ease, border-color 0.16s ease;
+  }
+  .tools-toggle:hover {
+    color: #fff;
+    background: rgba(74, 51, 104, 0.72);
+    border-color: rgba(240, 200, 245, 0.5);
+  }
+  .tools-toggle .chev {
+    display: inline-block;
+    transition: transform 0.18s ease;
+  }
+  .tools-toggle[aria-expanded="true"] .chev {
+    transform: rotate(180deg);
+  }
+  .tools-panel {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+    margin-top: 10px;
+  }
+  .tools-panel button {
+    padding: 10px 12px;
+    font-size: 0.88rem;
+    text-align: center;
+  }
+  @media (max-width: 340px) {
+    .tools-panel { grid-template-columns: 1fr; }
+  }
+  .promo {
+    margin-top: 12px;
+    padding: 10px 12px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: linear-gradient(135deg, rgba(161, 82, 168, 0.22), rgba(246, 207, 126, 0.12));
+    border: 1px solid rgba(246, 207, 126, 0.34);
+  }
+  .promo-badge {
+    font: 700 10px/1 "Segoe UI", sans-serif;
+    letter-spacing: 0.08em;
+    padding: 4px 7px;
+    border-radius: 999px;
+    background: linear-gradient(135deg, var(--gold), #f3a953);
+    color: #1b1224;
+    flex-shrink: 0;
+  }
+  .promo-text {
+    flex: 1;
+    font-size: 0.86rem;
+    line-height: 1.3;
+    color: #f7efff;
+    min-width: 0;
+  }
+  .promo-link {
+    flex-shrink: 0;
+    font: 600 0.82rem/1 "Segoe UI", "Yu Gothic UI", sans-serif;
+    padding: 8px 12px;
+    border-radius: 999px;
+    border: 1px solid rgba(246, 207, 126, 0.5);
+    background: rgba(45, 32, 66, 0.82);
+    color: #fff6dc;
+    cursor: pointer;
+    transition: background 0.16s ease, border-color 0.16s ease, transform 0.12s ease;
+  }
+  .promo-link:hover {
+    background: rgba(94, 62, 130, 0.92);
+    border-color: rgba(255, 224, 152, 0.85);
+    transform: translateY(-1px);
+  }
+  .promo-close {
+    flex-shrink: 0;
+    width: 26px;
+    height: 26px;
+    padding: 0;
+    border: 0;
+    border-radius: 999px;
+    background: transparent;
+    color: var(--muted);
+    font-size: 17px;
+    line-height: 1;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .promo-close:hover {
+    color: #fff;
+    background: rgba(255, 255, 255, 0.1);
+  }
+  @media (max-width: 420px) {
+    .promo { flex-wrap: wrap; }
+    .promo-text { flex-basis: calc(100% - 76px); }
   }
   [hidden] { display: none !important; }
 </style>
@@ -494,13 +608,27 @@
 
     <div class="actions">
       <button type="button" class="primary" id="play" hidden></button>
+      <button type="button" id="resume" hidden></button>
       <button type="button" id="install" hidden></button>
       <button type="button" id="choose" hidden></button>
       <button type="button" id="check" hidden></button>
       <button type="button" id="cancel" hidden></button>
-      <button type="button" id="resume" hidden></button>
-      <button type="button" id="browser" hidden></button>
-      <button type="button" id="diagnostics" hidden></button>
+    </div>
+    <div class="tools-wrap" id="tools-wrap" hidden>
+      <button type="button" class="tools-toggle" id="tools-toggle" aria-expanded="false" aria-controls="tools-panel">
+        <span id="tools-label">More</span><span class="chev" aria-hidden="true">▾</span>
+      </button>
+      <div class="tools-panel" id="tools-panel" hidden>
+        <button type="button" id="storage" hidden></button>
+        <button type="button" id="browser" hidden></button>
+        <button type="button" id="diagnostics" hidden></button>
+      </div>
+    </div>
+    <div class="promo" id="promo" hidden>
+      <span class="promo-badge" id="promo-badge">NEW</span>
+      <span class="promo-text" id="promo-text"></span>
+      <button type="button" class="promo-link" id="promo-open"></button>
+      <button type="button" class="promo-close" id="promo-close" aria-label="Dismiss">×</button>
     </div>
   </article>
 </main>
@@ -518,7 +646,9 @@ const labels = {
     installError: 'Installation failed. You can retry.', playError: 'The game could not start.',
     extractBase: 'Extracting game assets…', extractAddOn: 'Extracting the add-on…', extractLauncher: 'Updating the launcher…', verify: 'Verifying', download: 'Downloading',
     musicOn: 'Mute music', musicOff: 'Unmute music',
-    resume: 'Resume after interruption', browser: 'Open in browser', diagnostics: 'Diagnostics',
+    more: 'More', resume: 'Resume after interruption', browser: 'Open in browser', storage: 'Storage', diagnostics: 'Diagnostics',
+    promoNew: 'NEW', promoAndroid: 'Android version is now available', promoPc: 'Windows PC version is also available',
+    promoAction: 'Download ↗', promoDismiss: 'Dismiss',
   },
   ru: {
     language: 'Язык', launcher: 'Лаунчер', base: 'База игры', addOn: 'Дополнение', missing: 'Не установлено', local: 'Локальная папка',
@@ -531,7 +661,9 @@ const labels = {
     installError: 'Установка не завершилась. Можно повторить попытку.', playError: 'Не удалось запустить игру.',
     extractBase: 'Распаковываем ресурсы игры…', extractAddOn: 'Распаковываем дополнение…', extractLauncher: 'Обновляем лаунчер…', verify: 'Проверяем', download: 'Загружаем',
     musicOn: 'Выключить музыку', musicOff: 'Включить музыку',
-    resume: 'Продолжить после сбоя', browser: 'Открыть в браузере', diagnostics: 'Диагностика',
+    more: 'Дополнительно', resume: 'Продолжить после сбоя', browser: 'Открыть в браузере', storage: 'Хранилище', diagnostics: 'Диагностика',
+    promoNew: 'NEW', promoAndroid: 'Вышла версия для Android', promoPc: 'Также доступна версия для ПК (Windows)',
+    promoAction: 'Скачать ↗', promoDismiss: 'Скрыть',
   },
   ja: {
     language: '言語', launcher: 'ランチャー', base: 'ゲーム本体', addOn: '追加パック', missing: '未インストール', local: 'ローカルフォルダー',
@@ -544,7 +676,9 @@ const labels = {
     installError: 'インストールできませんでした。再試行できます。', playError: 'ゲームを起動できませんでした。',
     extractBase: 'ゲームデータを展開中…', extractAddOn: '追加パックを展開中…', extractLauncher: 'ランチャーを更新中…', verify: '確認中', download: 'ダウンロード中',
     musicOn: 'BGMをオフ', musicOff: 'BGMをオン',
-    resume: '中断した場面から再開', browser: 'ブラウザーで開く', diagnostics: '診断',
+    more: 'その他', resume: '中断した場面から再開', browser: 'ブラウザーで開く', storage: 'ストレージ', diagnostics: '診断',
+    promoNew: 'NEW', promoAndroid: 'Android版が利用可能になりました', promoPc: 'Windows PC版も利用できます',
+    promoAction: 'ダウンロード ↗', promoDismiss: '閉じる',
   },
 };
 
@@ -554,8 +688,28 @@ const host = window.chrome?.webview ?? {
   addEventListener: (type, listener) => window.addEventListener('recollection-launcher-state', listener),
 };
 const actions = ['play', 'install', 'choose', 'check', 'cancel'];
-const mobileActions = ['resume', 'browser', 'diagnostics'];
+const mobileActions = ['resume', 'browser', 'storage', 'diagnostics'];
 for (const id of [...actions, ...mobileActions]) byId(id).onclick = () => host.postMessage(id);
+
+let toolsOpen = false;
+const toolsToggle = byId('tools-toggle');
+const toolsPanel = byId('tools-panel');
+const setToolsOpen = open => {
+  toolsOpen = Boolean(open);
+  toolsToggle.setAttribute('aria-expanded', String(toolsOpen));
+  toolsPanel.hidden = !toolsOpen;
+};
+toolsToggle.onclick = () => setToolsOpen(!toolsOpen);
+
+const PROMO_KEY = 'recollection.promo.crossplatform.v1';
+let promoDismissed = false;
+try { promoDismissed = localStorage.getItem(PROMO_KEY) === '1'; } catch {}
+byId('promo-open').onclick = () => host.postMessage('open-releases');
+byId('promo-close').onclick = () => {
+  promoDismissed = true;
+  try { localStorage.setItem(PROMO_KEY, '1'); } catch {}
+  byId('promo').hidden = true;
+};
 
 const langButtons = Array.from(document.querySelectorAll('.lang-pills button'));
 for (const btn of langButtons) {
@@ -719,9 +873,31 @@ function render(s) {
   }
   byId('install').classList.toggle('primary', !s.canPlay);
   for (const id of mobileActions) {
-    byId(id).hidden = !s.mobile || (id !== 'diagnostics' && !s.canPlay) || (id === 'resume' && !s.canResume);
+    byId(id).hidden = !s.mobile ||
+      ((id === 'resume' || id === 'browser') && !s.canPlay) ||
+      (id === 'resume' && !s.canResume) ||
+      (id === 'storage' && s.busy);
     byId(id).textContent = l[id];
   }
+  const chooseBtn = byId('choose');
+  const actionsRow = document.querySelector('.actions');
+  if (s.mobile) {
+    if (chooseBtn.parentNode !== toolsPanel) toolsPanel.insertBefore(chooseBtn, byId('diagnostics'));
+  } else if (chooseBtn.parentNode !== actionsRow) {
+    actionsRow.insertBefore(chooseBtn, byId('check'));
+  }
+  byId('tools-label').textContent = l.more;
+  const hasVisibleTools = Array.from(toolsPanel.querySelectorAll('button')).some(b => !b.hidden);
+  const showTools = Boolean(s.mobile) && hasVisibleTools && !s.opening;
+  byId('tools-wrap').hidden = !showTools;
+  if (!showTools) setToolsOpen(false);
+
+  byId('promo-badge').textContent = l.promoNew;
+  byId('promo-text').textContent = s.mobile ? l.promoPc : l.promoAndroid;
+  byId('promo-open').textContent = l.promoAction;
+  byId('promo-close').setAttribute('aria-label', l.promoDismiss);
+  byId('promo-close').title = l.promoDismiss;
+  byId('promo').hidden = promoDismissed || Boolean(s.busy) || Boolean(s.opening);
 }
 
 let revealed = false;

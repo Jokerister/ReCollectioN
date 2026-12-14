@@ -1,0 +1,236 @@
+package io.recollection.mobile;
+
+import android.app.Notification;
+import android.app.NotificationChannel;
+import android.app.NotificationManager;
+import android.app.PendingIntent;
+import android.app.Service;
+import android.content.Context;
+import android.content.Intent;
+import android.content.SharedPreferences;
+import android.net.Uri;
+import android.os.Handler;
+import android.os.IBinder;
+import android.os.Looper;
+import java.io.File;
+import java.io.IOException;
+import java.util.concurrent.atomic.AtomicBoolean;
+import org.json.JSONObject;
+
+/** Runs long-lived base/add-on downloads and imports in a foreground service so Android does not kill them. */
+public final class InstallService extends Service {
+    private static final String CHANNEL_ID = "install-progress";
+    private static final int NOTIFICATION_ID = 52956;
+    private static final String ACTION_INSTALL = "io.recollection.mobile.INSTALL";
+    private static final String ACTION_IMPORT = "io.recollection.mobile.IMPORT";
+    private static final String ACTION_CANCEL = "io.recollection.mobile.CANCEL_INSTALL";
+
+    interface Listener { void onStateChanged(); }
+
+    private static final Handler UI = new Handler(Looper.getMainLooper());
+    private static final Object LOCK = new Object();
+    private static volatile Listener listener;
+    private static volatile boolean busy;
+    private static volatile String status;
+    private static volatile String problem;
+    private static volatile String progressText;
+    private static volatile int progressPercent = -1;
+    private static volatile JSONObject latestCatalog;
+    private static AtomicBoolean cancelFlag = new AtomicBoolean(false);
+    private static long lastNotifyNs;
+
+    static boolean isBusy() { return busy; }
+    static String status() { return status; }
+    static String problem() { return problem; }
+    static String progressText() { return progressText; }
+    static int progressPercent() { return progressPercent; }
+    static JSONObject latestCatalog() { return latestCatalog; }
+
+    static void setListener(Listener next) { listener = next; }
+
+    static void clearIdleStatus() {
+        synchronized (LOCK) {
+            if (!busy) {
+                status = null;
+                problem = null;
+                progressText = null;
+                progressPercent = -1;
+            }
+        }
+    }
+
+    static boolean startInstall(Context context) {
+        synchronized (LOCK) {
+            if (busy) return false;
+            busy = true;
+            status = "preparing";
+            problem = null;
+            progressText = null;
+            progressPercent = -1;
+            cancelFlag = new AtomicBoolean(false);
+        }
+        notifyListener();
+        context.startForegroundService(new Intent(context, InstallService.class).setAction(ACTION_INSTALL));
+        return true;
+    }
+
+    static boolean startImport(Context context, Uri tree) {
+        if (tree == null) return false;
+        synchronized (LOCK) {
+            if (busy) return false;
+            busy = true;
+            status = "preparing";
+            problem = null;
+            progressText = null;
+            progressPercent = -1;
+            cancelFlag = new AtomicBoolean(false);
+        }
+        notifyListener();
+        context.startForegroundService(new Intent(context, InstallService.class).setAction(ACTION_IMPORT).setData(tree));
+        return true;
+    }
+
+    static void requestCancel() {
+        cancelFlag.set(true);
+        synchronized (LOCK) {
+            if (busy) {
+                progressText = "Cancelling…";
+                progressPercent = -1;
+            }
+        }
+        notifyListener();
+    }
+
+    @Override public int onStartCommand(Intent intent, int flags, int startId) {
+        String action = intent == null ? null : intent.getAction();
+        if (ACTION_CANCEL.equals(action)) {
+            requestCancel();
+            return START_NOT_STICKY;
+        }
+        NotificationManager manager = getSystemService(NotificationManager.class);
+        manager.createNotificationChannel(new NotificationChannel(CHANNEL_ID, "Game installation", NotificationManager.IMPORTANCE_LOW));
+        startForeground(NOTIFICATION_ID, buildNotification("Preparing…", -1));
+        if (ACTION_INSTALL.equals(action)) {
+            new Thread(this::runInstall, "recollection-install-svc").start();
+        } else if (ACTION_IMPORT.equals(action)) {
+            Uri tree = intent.getData();
+            new Thread(() -> runImport(tree), "recollection-import-svc").start();
+        } else {
+            finish("installError", "Invalid install request.");
+        }
+        return START_NOT_STICKY;
+    }
+
+    private void runInstall() {
+        String finalStatus = "installError";
+        String detail = null;
+        try {
+            AtomicBoolean cancelled = cancelFlag;
+            updateProgress("Checking for updates…", -1, true);
+            JSONObject feed = GameFiles.readCatalog();
+            latestCatalog = feed;
+            if (cancelled.get()) throw new GameFiles.CancelledException();
+            File base = new File(getFilesDir(), "base");
+            File addOns = new File(getFilesDir(), "addons");
+            SharedPreferences prefs = getSharedPreferences("install", MODE_PRIVATE);
+            if (!GameFiles.validBase(base) || !BaseInstaller.version(base).isEmpty()) {
+                BaseInstaller.install(base, feed.getJSONObject("base"), (msg, pct) -> updateProgress(msg, pct, false), cancelled::get);
+            }
+            GameFiles.mkdir(addOns);
+            File installed = GameFiles.installAddOn(addOns, prefs.getString("addon", ""), feed,
+                    (msg, pct) -> updateProgress(msg, pct, false), cancelled::get);
+            if (!prefs.edit().putString("addon", installed.getName()).commit()) {
+                throw new IOException("Could not save the selected update.");
+            }
+            finalStatus = "ready";
+        } catch (GameFiles.CancelledException cancelled) {
+            finalStatus = "cancelled";
+        } catch (Exception error) {
+            detail = error.getMessage() == null ? error.toString() : error.getMessage();
+        }
+        finish(finalStatus, detail);
+    }
+
+    private void runImport(Uri tree) {
+        String finalStatus = "installError";
+        String detail = null;
+        File base = new File(getFilesDir(), "base");
+        File stage = new File(getFilesDir(), "base-stage");
+        File previous = new File(getFilesDir(), "base-previous");
+        GameFiles.remove(stage);
+        try {
+            AtomicBoolean cancelled = cancelFlag;
+            updateProgress("Importing base game…", -1, true);
+            GameFiles.importBase(getContentResolver(), tree, stage, (msg, pct) -> updateProgress(msg, pct, false), cancelled::get);
+            GameFiles.remove(previous);
+            if (base.exists() && !base.renameTo(previous)) {
+                throw new IOException("Could not replace the previous base folder.");
+            }
+            if (!stage.renameTo(base)) {
+                BaseInstaller.recover(base);
+                throw new IOException("Could not activate the imported base folder.");
+            }
+            GameFiles.remove(previous);
+            finalStatus = null;
+        } catch (GameFiles.CancelledException cancelled) {
+            finalStatus = "cancelled";
+        } catch (Exception error) {
+            detail = error.getMessage() == null ? error.toString() : error.getMessage();
+        } finally {
+            GameFiles.remove(stage);
+        }
+        finish(finalStatus, detail);
+    }
+
+    private void updateProgress(String message, int percent, boolean forceNotify) {
+        synchronized (LOCK) {
+            progressText = message;
+            progressPercent = percent;
+        }
+        notifyListener();
+        long now = System.nanoTime();
+        if (forceNotify || now - lastNotifyNs >= 500000000L) {
+            lastNotifyNs = now;
+            NotificationManager manager = getSystemService(NotificationManager.class);
+            manager.notify(NOTIFICATION_ID, buildNotification(message, percent));
+        }
+    }
+
+    private void finish(String finalStatus, String detail) {
+        synchronized (LOCK) {
+            busy = false;
+            status = finalStatus;
+            problem = detail;
+            progressText = null;
+            progressPercent = -1;
+        }
+        notifyListener();
+        stopForeground(true);
+        stopSelf();
+    }
+
+    private Notification buildNotification(String text, int percent) {
+        Intent openIntent = new Intent(this, MainActivity.class)
+                .addFlags(Intent.FLAG_ACTIVITY_SINGLE_TOP | Intent.FLAG_ACTIVITY_CLEAR_TOP);
+        PendingIntent openPending = PendingIntent.getActivity(this, 0, openIntent, PendingIntent.FLAG_IMMUTABLE);
+        PendingIntent cancelPending = PendingIntent.getService(this, 2,
+                new Intent(this, InstallService.class).setAction(ACTION_CANCEL), PendingIntent.FLAG_IMMUTABLE);
+        return new Notification.Builder(this, CHANNEL_ID)
+                .setContentTitle("ReCollectioN")
+                .setContentText(text == null ? "Installing…" : text)
+                .setSmallIcon(android.R.drawable.stat_sys_download)
+                .setContentIntent(openPending)
+                .setOngoing(true)
+                .setOnlyAlertOnce(true)
+                .setProgress(100, Math.max(0, percent), percent < 0)
+                .addAction(new Notification.Action.Builder(null, "Cancel", cancelPending).build())
+                .build();
+    }
+
+    private static void notifyListener() {
+        Listener current = listener;
+        if (current != null) UI.post(current::onStateChanged);
+    }
+
+    @Override public IBinder onBind(Intent intent) { return null; }
+}

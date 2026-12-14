@@ -20,12 +20,15 @@ export const VIS_X0 = -(W / K - FW) / 2;                   // the left edge of t
 export const VIS_W = W / K;                                // 1440
 
 export function getVis() {
-  const wide = typeof document !== 'undefined' && !!settings.wideStage && document.body.classList.contains('play');
-  const stageW = wide ? 1440 : W;
+  const inPlay = typeof document !== 'undefined' && document.body.classList.contains('play');
+  const wide = inPlay && !!settings.wideStage;
+  const narrow = inPlay && isAndroid && settings.portraitFit !== false && !wide
+    && typeof window !== 'undefined' && window.innerHeight > window.innerWidth * 1.15;
+  const stageW = wide ? 1440 : narrow ? 810 : W;
   const stageX0 = (W - stageW) / 2;
   const w = stageW / K;
   const x0 = -(w - FW) / 2;
-  return { wide, x0, w, stageX0, stageW };
+  return { wide, narrow, x0, w, stageX0, stageW };
 }
 
 let SPRITES = {};
@@ -335,6 +338,15 @@ export class ScrollList {
   destroy() { PIXI.Ticker.shared.remove(this.tick); this.view.destroy({ children: true }); }
 }
 
+export const isAndroid = typeof location !== 'undefined' && new URLSearchParams(location.search).get('platform') === 'android';
+
+export function getAndroidResolution() {
+  if (!isAndroid) return 1;
+  const dpr = typeof window !== 'undefined' ? (window.devicePixelRatio || 1.25) : 1.25;
+  const table = [0.75, 1, Math.min(dpr, 2)];
+  return table[settings.renderQuality ?? 0] ?? 0.75;
+}
+
 // ---- settings (persisted per browser) ----
 const SETTINGS_KEY = 'rezelos.settings';
 export const settings = {
@@ -345,8 +357,8 @@ export const settings = {
   // main-quest battle, which the viewer has none of)
   storyLocks: true, chapterLocks: false,
   // visual, VN QoL, and localization enhancements
-  ambientBg: true, wideStage: false, largeBubble: true, classicHomeLayout: !desktopWindow,
-  autoWaitVoice: true, autoDelay: 1, dualBacklog: true,
+  ambientBg: !isAndroid, wideStage: false, portraitFit: isAndroid, largeBubble: true, classicHomeLayout: !desktopWindow,
+  autoWaitVoice: true, autoDelay: 1, dualBacklog: true, renderQuality: 0, homePoses: {},
 };
 try { Object.assign(settings, JSON.parse(localStorage.getItem(SETTINGS_KEY) || '{}')); } catch { /* private window */ }
 settings.lang = getLang();
@@ -358,21 +370,29 @@ export function saveSettings() {
 export function applyDisplaySettings(app, stage, { player = null, backlog = null, shell = null } = {}) {
   if (typeof document === 'undefined') return;
   document.body.classList.toggle('ambient-off', settings.ambientBg === false);
-  const wide = !!settings.wideStage && document.body.classList.contains('play');
+  const { wide, narrow, stageW } = getVis();
   const prevWide = !!stage?.wideStage;
+  const prevNarrow = !!stage?.narrowStage;
   document.body.classList.toggle('wide-stage', wide);
-  if (stage) stage.wideStage = wide;
+  document.body.classList.toggle('narrow-stage', narrow);
+  if (stage) {
+    stage.wideStage = wide;
+    stage.narrowStage = narrow;
+  }
   if (app && document.body.classList.contains('play')) {
-    const rw = wide ? 1440 : W;
-    if (app.renderer.screen.width !== rw || app.renderer.screen.height !== H) {
-      app.renderer.resize(rw, H);
+    const targetRes = isAndroid ? getAndroidResolution() : 1;
+    if (Math.abs(app.renderer.screen.width - stageW) > 1 || Math.abs(app.renderer.screen.height - H) > 1 || Math.abs(app.renderer.resolution - targetRes) > 0.001) {
+      app.renderer.resolution = targetRes;
+      if (app.renderer.plugins?.interaction) app.renderer.plugins.interaction.resolution = targetRes;
+      app.renderer.resize(stageW, H);
     }
-    app.stage.x = wide ? (rw - W) / 2 : 0;
+    app.stage.x = (stageW - W) / 2;
     stage?.refreshWideLayout?.();
   }
   player?.applyWideLayout?.();
+  player?.applyBubbleLayout?.();
   backlog?.applyWideLayout?.();
-  if (wide !== prevWide) shell?.rebuildScreen?.();
+  if (wide !== prevWide || narrow !== prevNarrow) shell?.rebuildScreen?.();
   if (wide && !prevWide && window.innerWidth < window.innerHeight * 0.95 && !desktopWindow && !isFullscreen()) {
     try {
       const targetW = Math.min(window.screen.availWidth - 40, Math.max(window.outerWidth, Math.round(window.outerHeight * 1.05)));

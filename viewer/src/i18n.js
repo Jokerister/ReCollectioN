@@ -106,9 +106,66 @@ export async function setLang(nextLang) {
   return lang;
 }
 
+const BUILTIN_FALLBACKS = {
+  en: {
+    shell_quickload: 'Quick Load',
+    shell_quicksave_done_mobile: 'Quick saved',
+    shell_mobile_hint: 'Swipe up: Backlog · Swipe down: Hide UI · Back: Menu',
+    shell_render_quality: 'Render Quality',
+    shell_quality_low: 'Eco (0.75×)',
+    shell_quality_std: 'Standard (1×)',
+    shell_quality_high: 'High',
+    shell_opt_immersive: 'Fullscreen (Immersive)',
+    shell_opt_portrait_fit: 'Portrait 9:16 fill on mobile',
+    shell_home_show_ui: 'Show UI',
+    shell_home_save_pos: 'Save',
+    shell_home_reset_pos: 'Reset',
+    shell_home_pos_saved: 'Character position saved',
+    shell_home_pos_reset: 'Character position reset',
+    shell_home_pose_hint_pc: 'Right-drag: Move · Wheel: Zoom · R: Reset',
+    shell_home_pose_hint_mobile: 'Drag: Move · Pinch: Zoom',
+  },
+  ru: {
+    shell_quickload: 'Быстрая загр.',
+    shell_quicksave_done_mobile: 'Быстрое сохранение готово',
+    shell_mobile_hint: 'Свайп вверх: Журнал · Свайп вниз: Скрыть UI · Назад: Меню',
+    shell_render_quality: 'Качество графики',
+    shell_quality_low: 'Эконом (0.75×)',
+    shell_quality_std: 'Стандарт (1×)',
+    shell_quality_high: 'Высокое',
+    shell_opt_immersive: 'Полный экран (без панелей)',
+    shell_opt_portrait_fit: 'Заполнение 9:16 в портретном режиме',
+    shell_home_show_ui: 'Показать UI',
+    shell_home_save_pos: 'Сохранить',
+    shell_home_reset_pos: 'Сброс',
+    shell_home_pos_saved: 'Позиция персонажа сохранена',
+    shell_home_pos_reset: 'Позиция персонажа сброшена',
+    shell_home_pose_hint_pc: 'ПКМ: Двигать · Колесо: Масштаб · R: Сброс',
+    shell_home_pose_hint_mobile: 'Перетащить: Двигать · Щипок: Масштаб',
+  },
+  ja: {
+    shell_quickload: 'クイックロード',
+    shell_quicksave_done_mobile: 'クイックセーブしました',
+    shell_mobile_hint: '上スワイプ: ログ · 下スワイプ: UI非表示 · 戻る: メニュー',
+    shell_render_quality: '描画品質',
+    shell_quality_low: '軽量 (0.75×)',
+    shell_quality_std: '標準 (1×)',
+    shell_quality_high: '高画質',
+    shell_opt_immersive: '全画面 (没入モード)',
+    shell_opt_portrait_fit: '縦画面 9:16 フィット表示',
+    shell_home_show_ui: 'UI表示',
+    shell_home_save_pos: '保存',
+    shell_home_reset_pos: 'リセット',
+    shell_home_pos_saved: 'キャラクターの位置を保存しました',
+    shell_home_pos_reset: 'キャラクターの位置をリセットしました',
+    shell_home_pose_hint_pc: '右ドラッグ: 移動 · ホイール: 拡大縮小 · R: リセット',
+    shell_home_pose_hint_mobile: 'ドラッグ: 移動 · ピンチ: 拡大縮小',
+  },
+};
+
 export function t(key, ...args) {
   const lang = getLang();
-  const s = (lang !== 'ja' ? uiCache.get(lang)?.[key] : undefined) ?? baseText[key];
+  const s = (lang !== 'ja' ? uiCache.get(lang)?.[key] : undefined) ?? baseText[key] ?? BUILTIN_FALLBACKS[lang]?.[key];
   if (s == null) return key;
   return String(s).replace(/\{(\d+)\}/g, (_, i) => args[+i] ?? '');
 }

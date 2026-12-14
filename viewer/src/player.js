@@ -126,14 +126,43 @@ export class Player extends EventTarget {
     onLangChange(() => { this.applyBubbleLayout(); this.refreshLocale(); return this.reloadOverlay?.(); });
     this.app.stage.interactive = true;
     this.app.stage.hitArea = { contains: () => true };
+    this.stage.onMovieChange = () => this.syncWakeLock();
+    let touchSwipe = null;
     this.app.stage.on('pointertap', e => this.onTap(e));
     this.app.stage.on('pointerdown', e => {
       if (e.data.pointerType === 'mouse' && e.data.button === 1 && !this.backlog?.isOpen && !this.blockInput?.()) this.toggleHideUi();
+      if (e.data.pointerType === 'touch' && !this.backlog?.isOpen && !this.blockInput?.() && !this.pendingChoice && !this.uiHidden) {
+        const p = e.data.getLocalPosition(this.gui.view);
+        touchSwipe = { id: e.data.pointerId, x: p.x, y: p.y, t: performance.now() };
+      } else {
+        touchSwipe = null;
+      }
     });
+    const clearSwipe = e => { if (touchSwipe && e.data.pointerId === touchSwipe.id) touchSwipe = null; };
+    this.app.stage.on('pointerup', e => {
+      if (!touchSwipe || e.data.pointerId !== touchSwipe.id) return;
+      const start = touchSwipe;
+      touchSwipe = null;
+      if (this.backlog?.isOpen || this.blockInput?.() || this.pendingChoice || this.uiHidden) return;
+      if (performance.now() - start.t > 650) return;
+      const p = e.data.getLocalPosition(this.gui.view);
+      const dx = p.x - start.x;
+      const dy = p.y - start.y;
+      if (Math.abs(dy) <= Math.abs(dx) * 1.6) return;
+      if (dy < -110 && this.openLog) {
+        this.swallowTap = true;
+        this.openLog();
+      } else if (dy > 130) {
+        this.swallowTap = true;
+        this.toggleHideUi(true);
+      }
+    });
+    this.app.stage.on('pointerupoutside', clearSwipe);
+    this.app.stage.on('pointercancel', clearSwipe);
   }
 
   applyBubbleLayout() {
-    const wide = getVis().wide;
+    const { wide, narrow } = getVis();
     const big = !!settings.largeBubble && getLang() !== 'ja';
     for (const key of ['chara', 'illust', 'system', 'monster', 'monsterIllust']) {
       const p = this.panels?.[key];
@@ -151,14 +180,14 @@ export class Player extends EventTarget {
       const hasTail = key === 'chara' || key === 'illust';
       let leftShift = 0, rightGrow = 0;
       if (hasTail) {
-        leftShift = wide ? 30 : (big ? 40 : 0);
-        rightGrow = wide ? 190 : (big ? 120 : 0);
+        leftShift = wide ? 30 : narrow ? (big ? 25 : 0) : (big ? 40 : 0);
+        rightGrow = wide ? 190 : narrow ? (big ? 80 : 0) : (big ? 120 : 0);
         p.view.y = p._origPanelY + 75;
       } else if (isMonster) {
-        const half = (wide || big) ? 40 : 0;
+        const half = (wide || big) ? (narrow ? 25 : 40) : 0;
         leftShift = rightGrow = half;
       } else {
-        const sym = (wide && big) ? 340 : wide ? 260 : big ? 160 : 0;
+        const sym = (wide && big) ? 340 : wide ? 260 : narrow ? (big ? 100 : 0) : big ? 160 : 0;
         leftShift = rightGrow = sym / 2;
       }
       const extraW = leftShift + rightGrow;
@@ -215,7 +244,7 @@ export class Player extends EventTarget {
   applyWideLayout() {
     if (!this.gui) return;
     this.applyBubbleLayout();
-    const { wide, w } = getVis();
+    const { wide, narrow, w } = getVis();
     for (const [btn, dx] of [[this.btnLog, -210], [this.btnAuto, -185], [this.btnSpeed, -160], [this.btnMenu, 210]]) {
       if (!btn) continue;
       if (btn._origX == null) btn._origX = btn.view.x;
@@ -231,6 +260,7 @@ export class Player extends EventTarget {
       band.image.width = w;
       band.image.x = band._origBandX - (w - SLIDER_W) / 2;
     }
+    if (this.subtitle?.layout) this.subtitle.layout(narrow);
   }
 
   toggleHideUi(force = null) {
@@ -330,7 +360,11 @@ export class Player extends EventTarget {
     this.btnSpeed?.find('img_base_off')?.show(!this.speed);
   }
 
-  setAuto(on) { this.auto = on; this.refreshButtons(); this.wake?.(); }
+  syncWakeLock() {
+    window.ReCollectioNAndroid?.setKeepScreenOn?.(Boolean(this.auto || this.stage?.movie));
+  }
+
+  setAuto(on) { this.auto = on; this.refreshButtons(); this.syncWakeLock(); this.wake?.(); }
   setSpeed(on) {
     this.speed = on;
     this.stage.setTimeScale(on ? this.B.speed_mode.time_scale : 1);
@@ -339,21 +373,40 @@ export class Player extends EventTarget {
   get timeScale() { return this.speed ? this.B.speed_mode.time_scale : 1; }
 
   onTap(e) {
+    // A choice drag or touch swipe sets swallowTap in pointerup so the following pointertap does not also fire.
+    if (this.swallowTap) { this.swallowTap = false; return; }
     const p = e.data.getLocalPosition(this.gui.view);
     // menu buttons sit on the bottom row (root_menu at y=130 from the bottom)
     if (this.backlog?.isOpen) return;                // the backlog takes its own input (backlog.js)
     if (this.blockInput?.()) return;                 // play mode: a shell screen or dialog is up (shell/shell.js)
     if (e.data.button === 2 || e.data.button === 1) return;
     if (this.uiHidden) { this.toggleHideUi(false); return; }
-    if (p.y > 1920 - 260) {
-      const hit = n => n && Math.abs(p.x - (n.view.x + this.menu.view.x)) < 85;
-      if (hit(this.btnLog) && this.openLog) return this.openLog();
-      if (this.openMenu && this.btnMenu?.view.visible && hit(this.btnMenu)) return this.openMenu();
-      if (hit(this.btnAuto)) return this.setAuto(!this.auto);
-      if (hit(this.btnSpeed)) return this.setSpeed(!this.speed);
+    const isMobile = document.body.classList.contains('android');
+    const bottomBand = isMobile ? 1920 - 300 : 1920 - 260;
+    const hitHalf = isMobile ? 105 : 85;
+    if (p.y > bottomBand) {
+      if (isMobile) {
+        const candidates = [
+          [this.btnLog, () => this.openLog?.()],
+          [this.btnMenu, () => this.btnMenu?.view.visible && this.openMenu?.()],
+          [this.btnAuto, () => this.setAuto(!this.auto)],
+          [this.btnSpeed, () => this.setSpeed(!this.speed)],
+        ].filter(([n]) => n?.view.visible);
+        let best = null, bestDist = hitHalf;
+        for (const [n, fn] of candidates) {
+          const dist = Math.abs(p.x - (n.view.x + this.menu.view.x));
+          if (dist < bestDist) { bestDist = dist; best = fn; }
+        }
+        if (best) return best();
+      } else {
+        const hit = n => n && Math.abs(p.x - (n.view.x + this.menu.view.x)) < hitHalf;
+        if (hit(this.btnLog) && this.openLog) return this.openLog();
+        if (this.openMenu && this.btnMenu?.view.visible && hit(this.btnMenu)) return this.openMenu();
+        if (hit(this.btnAuto)) return this.setAuto(!this.auto);
+        if (hit(this.btnSpeed)) return this.setSpeed(!this.speed);
+      }
     }
     // a choice is held and dragged (holdChoice); the tap that ends the drag which picked it is not a tap
-    if (this.swallowTap) { this.swallowTap = false; return; }
     if (this.pendingChoice) return;
     this.tap(e.data.pointerType === 'touch' && document.body.classList.contains('android'));
   }
@@ -408,6 +461,7 @@ export class Player extends EventTarget {
     this.lastVoice = null;
     if (this.uiHidden) this.toggleHideUi(false);
     setSkipping(false);
+    this.syncWakeLock();
     this.lineUp = this.skipLine = false;
     this.wake?.('stop');
     // a choice waiting for the player: release it (its coroutine sees the new token) and take the slider down
@@ -1560,25 +1614,37 @@ export class Player extends EventTarget {
 
   makeSubtitle() {
     const playLayout = document.body.classList.contains('play');
+    const narrow = playLayout && getVis().narrow;
     const view = new PIXI.Container();
     const backdrop = new PIXI.Graphics();
     const caption = label('', { font: 'DB', size: playLayout ? 38 : 30, min: 24,
-      w: W - 144, h: 184, color: '#ffffff', valign: 'top', wrap: true });
+      w: narrow ? 760 : W - 144, h: 184, color: '#ffffff', valign: 'top', wrap: true });
     view.addChild(backdrop, caption.view);
-    view.position.set(72, playLayout ? H - 60 : 940 * REC);
+    view.position.set(narrow ? 160 : 72, playLayout ? H - 60 : 940 * REC);
     view.visible = false;
     this.uiLayer.addChild(view);
+    let current = '';
+    const redraw = () => {
+      if (!playLayout || !current) return;
+      const ink = caption.view.getLocalBounds();
+      caption.view.y = -ink.bottom;
+      backdrop.clear().beginFill(0x0b0711, 0.87)
+        .drawRoundedRect(ink.x - 18, -ink.height - 10, ink.width + 36, ink.height + 20, 12).endFill();
+    };
     return {
       view,
+      layout(isNarrow) {
+        const useNarrow = playLayout && !!isNarrow;
+        view.x = useNarrow ? 160 : 72;
+        caption.w = useNarrow ? 760 : W - 144;
+        if (current) { caption.set(current); redraw(); }
+      },
       set(text) {
-        view.visible = !!text;
-        if (!text) return;
-        caption.set(text);
-        if (!playLayout) return;
-        const ink = caption.view.getLocalBounds();
-        caption.view.y = -ink.bottom;
-        backdrop.clear().beginFill(0x0b0711, 0.87)
-          .drawRoundedRect(ink.x - 18, -ink.height - 10, ink.width + 36, ink.height + 20, 12).endFill();
+        current = text || '';
+        view.visible = !!current;
+        if (!current) return;
+        caption.set(current);
+        redraw();
       },
     };
   }

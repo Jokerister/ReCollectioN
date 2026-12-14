@@ -6,6 +6,7 @@ import java.nio.channels.SeekableByteChannel;
 import java.nio.file.*;
 import java.security.MessageDigest;
 import java.util.*;
+import java.util.function.BooleanSupplier;
 import java.util.regex.*;
 import org.apache.commons.compress.archivers.sevenz.SevenZArchiveEntry;
 import org.apache.commons.compress.archivers.sevenz.SevenZFile;
@@ -30,6 +31,10 @@ final class BaseInstaller {
     }
 
     static void install(File base, JSONObject metadata, Progress progress) throws Exception {
+        install(base, metadata, progress, () -> false);
+    }
+
+    static void install(File base, JSONObject metadata, Progress progress, BooleanSupplier cancelled) throws Exception {
         String version = metadata.getString("version");
         if (!version.matches("[0-9]{1,5}\\.[0-9]{1,5}\\.[0-9]{1,5}")) throw new IOException("Invalid base version.");
         String current = version(base);
@@ -37,7 +42,16 @@ final class BaseInstaller {
         JSONArray items = metadata.getJSONArray("parts");
         if (items.length() == 0 || items.length() > 32) throw new IOException("Invalid base archive volume count.");
         File parent = base.getParentFile();
-        File partsDirectory = new File(parent, "base-downloads-" + version);
+        String expectedDir = "base-downloads-" + version;
+        File[] existing = parent.listFiles();
+        if (existing != null) {
+            for (File child : existing) {
+                if (child.isDirectory() && child.getName().startsWith("base-downloads-") && !child.getName().equals(expectedDir)) {
+                    GameFiles.remove(child);
+                }
+            }
+        }
+        File partsDirectory = new File(parent, expectedDir);
         GameFiles.mkdir(partsDirectory);
         List<Volume> volumes = new ArrayList<>();
         long total = 0, missing = 0;
@@ -53,12 +67,13 @@ final class BaseInstaller {
         if (parent.getUsableSpace() < missing + 4 * GIB) throw new IOException("Not enough free space to download and unpack the base game.");
         long completed = 0;
         for (Volume volume : volumes) {
-            download(volume, completed, total, progress);
+            checkCancelled(cancelled);
+            download(volume, completed, total, progress, cancelled);
             completed += volume.size;
         }
         GameFiles.mkdir(stage);
         try {
-            extract(volumes, stage, progress);
+            extract(volumes, stage, progress, cancelled);
             if (!GameFiles.validBase(stage)) throw new IOException("The archive did not contain an extracted viewer/public base.");
             Files.write(new File(stage, ".installed-version").toPath(), version.getBytes(java.nio.charset.StandardCharsets.US_ASCII));
             File previous = new File(parent, "base-previous");
@@ -71,6 +86,10 @@ final class BaseInstaller {
             GameFiles.remove(previous);
             GameFiles.remove(partsDirectory);
         } finally { GameFiles.remove(stage); }
+    }
+
+    private static void checkCancelled(BooleanSupplier cancelled) throws IOException {
+        if (cancelled != null && cancelled.getAsBoolean()) throw new GameFiles.CancelledException();
     }
 
     private static int compare(String a, String b) {
@@ -107,9 +126,10 @@ final class BaseInstaller {
         }
     }
 
-    private static void download(Volume volume, long completed, long total, Progress progress) throws Exception {
+    private static void download(Volume volume, long completed, long total, Progress progress, BooleanSupplier cancelled) throws Exception {
+        checkCancelled(cancelled);
         long offset = volume.file.length();
-        if (offset == volume.size && validHash(volume)) return;
+        if (offset == volume.size && validHash(volume, cancelled)) return;
         if (offset >= volume.size) {
             if (!volume.file.delete()) throw new IOException("Could not replace an invalid download.");
             offset = 0;
@@ -122,6 +142,7 @@ final class BaseInstaller {
             try (InputStream in = connection.getInputStream(); OutputStream out = new FileOutputStream(volume.file, resumed)) {
                 long last = 0;
                 for (int count; (count = in.read(buffer)) != -1;) {
+                    checkCancelled(cancelled);
                     if (count > volume.size - done) throw new IOException("Base archive exceeded expected size.");
                     out.write(buffer, 0, count);
                     done += count;
@@ -136,7 +157,7 @@ final class BaseInstaller {
             if (done != volume.size) throw new IOException("Base download was interrupted. Tap Install to continue.");
         } finally { connection.disconnect(); }
         progress.show("Verifying " + volume.file.getName() + "…", -1);
-        if (!validHash(volume)) {
+        if (!validHash(volume, cancelled)) {
             Files.deleteIfExists(volume.file.toPath());
             throw new IOException("Base archive checksum did not match. Tap Install to retry.");
         }
@@ -169,24 +190,27 @@ final class BaseInstaller {
         throw new IOException("Too many base download redirects.");
     }
 
-    private static boolean validHash(Volume volume) throws Exception {
+    private static boolean validHash(Volume volume, BooleanSupplier cancelled) throws Exception {
         MessageDigest digest = MessageDigest.getInstance("SHA-256");
         byte[] buffer = new byte[256 * 1024];
         try (InputStream in = new FileInputStream(volume.file)) {
-            for (int count; (count = in.read(buffer)) != -1;) digest.update(buffer, 0, count);
+            for (int count; (count = in.read(buffer)) != -1;) {
+                checkCancelled(cancelled);
+                digest.update(buffer, 0, count);
+            }
         }
         StringBuilder hex = new StringBuilder();
         for (byte b : digest.digest()) hex.append(String.format(Locale.ROOT, "%02x", b & 255));
         return volume.hash.contentEquals(hex);
     }
 
-    private static void extract(List<Volume> volumes, File stage, Progress progress) throws IOException {
+    private static void extract(List<Volume> volumes, File stage, Progress progress, BooleanSupplier cancelled) throws IOException {
         List<SeekableByteChannel> channels = new ArrayList<>();
         try {
             for (Volume volume : volumes) channels.add(Files.newByteChannel(volume.file.toPath(), StandardOpenOption.READ));
             try (SeekableByteChannel joined = new MultiReadOnlySeekableByteChannel(channels);
                  SevenZFile archive = SevenZFile.builder().setSeekableByteChannel(joined).setMaxMemoryLimitKiB(64 * 1024).get()) {
-                extractPublic(archive, stage, progress);
+                extractPublic(archive, stage, progress, cancelled);
             }
         } finally {
             for (SeekableByteChannel channel : channels) if (channel.isOpen()) channel.close();
@@ -194,13 +218,26 @@ final class BaseInstaller {
     }
 
     static void extractPublic(SevenZFile archive, File stage, Progress progress) throws IOException {
-        progress.show("Unpacking base game…", -1);
+        extractPublic(archive, stage, progress, () -> false);
+    }
+
+    static void extractPublic(SevenZFile archive, File stage, Progress progress, BooleanSupplier cancelled) throws IOException {
+        long totalBytes = 0;
+        for (SevenZArchiveEntry meta : archive.getEntries()) {
+            if (!meta.isDirectory() && meta.hasStream() && meta.getName() != null &&
+                    PUBLIC_FILE.matcher(meta.getName().replace('\\', '/')).matches() && meta.getSize() > 0) {
+                totalBytes += meta.getSize();
+            }
+        }
+        progress.show("Unpacking base game…", totalBytes > 0 ? 0 : -1);
         byte[] buffer = new byte[256 * 1024];
         long extracted = 0;
+        long lastReport = 0;
         int files = 0;
         String prefix = stage.getCanonicalPath() + File.separator;
         Set<String> seen = new HashSet<>();
         for (SevenZArchiveEntry entry; (entry = archive.getNextEntry()) != null;) {
+            checkCancelled(cancelled);
             if (entry.isDirectory() || !entry.hasStream()) continue;
             String name = entry.getName();
             if (name == null) continue;
@@ -214,6 +251,7 @@ final class BaseInstaller {
             try (OutputStream output = new BufferedOutputStream(new FileOutputStream(file))) {
                 long written = 0;
                 for (int count; (count = archive.read(buffer)) != -1;) {
+                    checkCancelled(cancelled);
                     if (count > size - written) throw new IOException("Base entry exceeded expected size.");
                     output.write(buffer, 0, count);
                     written += count;
@@ -221,7 +259,15 @@ final class BaseInstaller {
                 if (written != size) throw new IOException("Incomplete file in base archive.");
             }
             extracted += size;
-            if (files % 100 == 0) progress.show("Unpacking base game · " + files + " files", -1);
+            long now = System.nanoTime();
+            if (now - lastReport > 400000000L || files % 50 == 0) {
+                int percent = totalBytes > 0 ? (int) Math.min(99, extracted * 100 / totalBytes) : -1;
+                String msg = percent >= 0
+                        ? "Unpacking base game · " + percent + "% (" + files + " files)"
+                        : "Unpacking base game · " + files + " files";
+                progress.show(msg, percent);
+                lastReport = now;
+            }
         }
     }
 }

@@ -65,6 +65,7 @@ sealed class SetupWindow : Form
     private const string SetupOrigin = "https://recollection.invalid/startup.html";
     private const string SetupBgOrigin = "https://recollection.invalid/bg.jpg";
     private const string SetupBgmOrigin = "https://recollection.invalid/bgm.ogg";
+    private const string ReleasesUrl = "https://github.com/Jokerister/ReCollectioN/releases";
     private readonly Installer installer;
     private readonly string root;
     private readonly Action releaseMutex;
@@ -340,11 +341,18 @@ sealed class SetupWindow : Form
             case "install": await InstallAsync(); break;
             case "cancel": activeInstall?.Cancel(); break;
             case "play": await PlayAsync(); break;
+            case "open-releases": OpenReleasesPage(); break;
             case "toggle-music": SetMusicMuted(!musicMuted); break;
             case "lang:en":
             case "lang:ru":
             case "lang:ja": SetLanguage(action[5..]); break;
         }
+    }
+
+    private static void OpenReleasesPage()
+    {
+        try { Process.Start(new ProcessStartInfo(ReleasesUrl) { UseShellExecute = true }); }
+        catch { }
     }
 
     private async Task CheckAsync()

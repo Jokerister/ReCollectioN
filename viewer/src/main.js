@@ -4,7 +4,7 @@ import { Stage, W, H } from './stage.js';
 import { Player } from './player.js';
 import { Backlog } from './backlog.js';
 import { Shell } from './shell/shell.js';
-import { settings, applyDisplaySettings } from './shell/ui.js';
+import { settings, applyDisplaySettings, getAndroidResolution } from './shell/ui.js';
 import { getCharacter } from './shell/characters.js';
 import { LANGS, LANG_LABELS, getLang, setLang, initI18n, onLangChange, t, tr, trSpeaker, trRoute, trLine } from './i18n.js';
 import { desktopWindow, toggleFullscreen } from './display-window.js';
@@ -78,7 +78,11 @@ const clean = t => String(t || '').replace(/\[♪\]/g, '').trim();
 async function main() {
   if (probe) probe.phase = 'renderer-starting';
   const app = new PIXI.Application({ width: W, height: H, backgroundColor: 0x000000, preserveDrawingBuffer: !android,
-                                     antialias: !android, resolution: android ? 0.75 : 1, autoDensity: false });
+                                     antialias: !android, resolution: android ? getAndroidResolution() : 1, autoDensity: false });
+  if (android && app.renderer.textureGC) {
+    app.renderer.textureGC.maxIdle = 900;
+    app.renderer.textureGC.checkCountMax = 300;
+  }
   $('#stage').appendChild(app.view);
   if (probe) probe.phase = 'loading';
   // The GPU dropping the page's WebGL context (a reset under heavy load) stops all drawing until it is restored, and the
@@ -108,7 +112,7 @@ async function main() {
       pump.port2.postMessage(0);
     };
     pump.port2.postMessage(0);
-  } else {
+  } else if (!android) {
     setInterval(() => {
       const now = performance.now();
       if (now - PIXI.Ticker.shared.lastTime >= 40) { PIXI.Ticker.shared.update(now); app.render(); }
@@ -708,6 +712,15 @@ async function main() {
     await Promise.all([uiReady, i18nReady]);
     applyDisplaySettings(app, stage, { player, backlog });
     await shell.init();
+    if (android && !dev) {
+      let resizeTimer = null;
+      const onResize = () => {
+        clearTimeout(resizeTimer);
+        resizeTimer = setTimeout(() => applyDisplaySettings(app, stage, { player, backlog, shell }), 150);
+      };
+      window.addEventListener('resize', onResize);
+      window.addEventListener('orientationchange', onResize);
+    }
     shell.history = lineHistory;
     window.viewer.shell = shell;
     if (android) {
@@ -775,6 +788,7 @@ async function main() {
   if (!dev) {
     window.addEventListener('contextmenu', e => {
       e.preventDefault();
+      if (shell?.consumeContextMenu?.()) return;
       if (shell?.active && !backlog.isOpen) shell.back({ toggle: true });
     });
   }

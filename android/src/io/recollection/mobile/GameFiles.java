@@ -11,6 +11,9 @@ import java.util.Arrays;
 import java.util.HashSet;
 import java.util.Locale;
 import java.util.Set;
+import java.util.function.BooleanSupplier;
+import java.util.regex.Matcher;
+import java.util.regex.Pattern;
 import java.util.zip.*;
 import org.json.JSONObject;
 
@@ -18,7 +21,12 @@ final class GameFiles {
     static final String RELEASES = "https://github.com/Jokerister/ReCollectioN/releases/";
     private static final long MAX_ARCHIVE = 256L * 1024 * 1024;
     private static final long MAX_EXTRACTED = 512L * 1024 * 1024;
+    private static final Pattern CONTENT_RANGE = Pattern.compile("bytes ([0-9]+)-([0-9]+)/([0-9]+)");
     private static final String[] BASE_FILES = {"data/index.json", "ui/sprites.json", "lib/live2dcubismcore.min.js", "live2d/index.json"};
+
+    static final class CancelledException extends IOException {
+        CancelledException() { super("Cancelled"); }
+    }
 
     interface Progress { void show(String message); }
 
@@ -40,47 +48,128 @@ final class GameFiles {
     }
 
     static File installAddOn(File root, String current, Progress progress) throws Exception {
-        return installAddOn(root, current, readCatalog(), progress);
+        return installAddOn(root, current, readCatalog(), (msg, pct) -> progress.show(msg), () -> false);
     }
 
-    static File installAddOn(File root, String current, JSONObject feed, Progress progress) throws Exception {
+    static File installAddOn(File root, String current, JSONObject feed, BaseInstaller.Progress progress, BooleanSupplier cancelled) throws Exception {
         JSONObject addOn = feed.getJSONObject("addOn");
         JSONObject archive = addOn.getJSONObject("archive");
         String version = addOn.getString("version");
         if (!version.matches("[0-9]{1,8}\\.[0-9]{1,8}\\.[0-9]{1,8}")) throw new IOException("Invalid update version.");
         String expectedName = "ReCollectioN-AddOn-" + version + ".zip";
-        String expectedUrl = RELEASES + "download/v" + version + "/" + expectedName;
+        String archiveUrl = archive.getString("url");
+        URL parsedUrl = new URL(archiveUrl);
         long size = archive.getLong("size");
         String hash = archive.getString("sha256").toLowerCase(Locale.ROOT);
-        if (!expectedName.equals(archive.getString("name")) || !expectedUrl.equals(archive.getString("url")) ||
-                size <= 0 || size > MAX_ARCHIVE || !hash.matches("[0-9a-f]{64}")) throw new IOException("Invalid update catalog.");
+        if (!expectedName.equals(archive.getString("name")) ||
+                !"https".equals(parsedUrl.getProtocol()) ||
+                !"github.com".equals(parsedUrl.getHost()) ||
+                !parsedUrl.getPath().matches("/Jokerister/ReCollectioN/releases/download/v[0-9.]+/" + Pattern.quote(expectedName)) ||
+                size <= 0 || size > MAX_ARCHIVE || !hash.matches("[0-9a-f]{64}")) {
+            throw new IOException("Invalid update catalog.");
+        }
         if (current.matches("[0-9]{1,8}\\.[0-9]{1,8}\\.[0-9]{1,8}") && compareVersions(version, current) < 0 && validAddOn(new File(root, current))) {
             return new File(root, current);
         }
         File installed = new File(root, version);
-        if (validAddOn(installed)) return installed;
-        File download = new File(root, "download.part");
+        if (validAddOn(installed)) {
+            cleanupOldAddOns(root, version);
+            return installed;
+        }
+        File legacyPart = new File(root, "download.part");
+        if (legacyPart.exists()) remove(legacyPart);
+        File download = new File(root, "addon-" + version + ".part");
         File stage = new File(root, "update-stage");
         remove(stage);
         mkdir(stage);
+        boolean deleteDownload = false;
         try {
-            progress.show("Downloading add-on " + version + "…");
-            MessageDigest digest = MessageDigest.getInstance("SHA-256");
-            try (InputStream in = open(expectedUrl); OutputStream out = new FileOutputStream(download)) {
-                if (copy(in, out, size, digest) != size) throw new IOException("Incomplete update download.");
+            checkCancelled(cancelled);
+            long offset = download.length();
+            if (offset > size) {
+                if (!download.delete()) throw new IOException("Could not replace an invalid add-on download.");
+                offset = 0;
             }
-            StringBuilder hex = new StringBuilder();
-            for (byte b : digest.digest()) hex.append(String.format(Locale.ROOT, "%02x", b & 255));
-            if (!hash.contentEquals(hex)) throw new IOException("Update checksum did not match.");
-            unzip(download, stage);
+            if (offset < size) {
+                HttpURLConnection connection = openRange(archiveUrl, offset, size);
+                try {
+                    boolean resumed = connection.getResponseCode() == 206;
+                    long done = resumed ? offset : 0;
+                    byte[] buffer = new byte[64 * 1024];
+                    long last = 0;
+                    try (InputStream in = connection.getInputStream(); OutputStream out = new FileOutputStream(download, resumed)) {
+                        for (int count; (count = in.read(buffer)) != -1;) {
+                            checkCancelled(cancelled);
+                            if (count > size - done) throw new IOException("Update exceeded declared size.");
+                            out.write(buffer, 0, count);
+                            done += count;
+                            long now = System.nanoTime();
+                            if (now - last > 300000000L) {
+                                int percent = (int) (done * 100 / size);
+                                progress.show("Downloading add-on " + version + " · " + percent + "%", percent);
+                                last = now;
+                            }
+                        }
+                    }
+                    if (done != size) throw new IOException("Incomplete update download.");
+                } finally {
+                    connection.disconnect();
+                }
+            }
+            progress.show("Verifying add-on " + version + "…", -1);
+            if (!hash.contentEquals(sha256(download, cancelled))) {
+                deleteDownload = true;
+                throw new IOException("Update checksum did not match.");
+            }
+            progress.show("Unpacking add-on " + version + "…", -1);
+            unzip(download, stage, cancelled);
             if (!validAddOn(stage)) throw new IOException("The update is missing viewer or translation files.");
             if (installed.exists()) remove(installed);
             if (!stage.renameTo(installed)) throw new IOException("Could not activate the update.");
+            deleteDownload = true;
+            cleanupOldAddOns(root, version);
             return installed;
+        } catch (CancelledException cancelledError) {
+            throw cancelledError;
+        } catch (IOException | RuntimeException error) {
+            if (deleteDownload) remove(download);
+            throw error;
         } finally {
-            remove(download);
+            if (deleteDownload) remove(download);
             remove(stage);
         }
+    }
+
+    static void cleanupOldAddOns(File root, String keepVersion) {
+        File[] children = root.listFiles();
+        if (children == null) return;
+        for (File child : children) {
+            String name = child.getName();
+            if (child.isDirectory() && name.matches("[0-9]+\\.[0-9]+\\.[0-9]+") && !name.equals(keepVersion)) {
+                remove(child);
+            } else if (child.isFile() && name.startsWith("addon-") && name.endsWith(".part") &&
+                    !name.equals("addon-" + keepVersion + ".part")) {
+                remove(child);
+            }
+        }
+    }
+
+    private static void checkCancelled(BooleanSupplier cancelled) throws IOException {
+        if (cancelled != null && cancelled.getAsBoolean()) throw new CancelledException();
+    }
+
+    private static String sha256(File file, BooleanSupplier cancelled) throws Exception {
+        MessageDigest digest = MessageDigest.getInstance("SHA-256");
+        byte[] buffer = new byte[64 * 1024];
+        try (InputStream in = new FileInputStream(file)) {
+            for (int count; (count = in.read(buffer)) != -1;) {
+                checkCancelled(cancelled);
+                digest.update(buffer, 0, count);
+            }
+        }
+        StringBuilder hex = new StringBuilder();
+        for (byte b : digest.digest()) hex.append(String.format(Locale.ROOT, "%02x", b & 255));
+        return hex.toString();
     }
 
     private static int compareVersions(String first, String second) {
@@ -90,6 +179,34 @@ final class GameFiles {
             if (comparison != 0) return comparison;
         }
         return 0;
+    }
+
+    private static HttpURLConnection openRange(String address, long offset, long size) throws IOException {
+        URL url = new URL(address);
+        for (int hop = 0; hop < 6; hop++) {
+            String host = url.getHost();
+            if (!"https".equals(url.getProtocol()) ||
+                    !(host.equals("github.com") || host.endsWith(".githubusercontent.com"))) throw new IOException("Unexpected download host.");
+            HttpURLConnection connection = (HttpURLConnection) url.openConnection();
+            connection.setConnectTimeout(15000);
+            connection.setReadTimeout(30000);
+            connection.setInstanceFollowRedirects(false);
+            connection.setRequestProperty("Accept-Encoding", "identity");
+            if (offset > 0) connection.setRequestProperty("Range", "bytes=" + offset + "-");
+            int status = connection.getResponseCode();
+            if (status == 200) return connection;
+            if (status == 206 && offset > 0) {
+                String range = connection.getHeaderField("Content-Range");
+                Matcher match = CONTENT_RANGE.matcher(range == null ? "" : range);
+                if (match.matches() && match.group(1).equals(Long.toString(offset)) &&
+                        match.group(2).equals(Long.toString(size - 1)) && match.group(3).equals(Long.toString(size))) return connection;
+            }
+            String location = connection.getHeaderField("Location");
+            connection.disconnect();
+            if (status < 300 || status > 399 || location == null) throw new IOException("Download failed (HTTP " + status + ").");
+            url = new URL(url, location);
+        }
+        throw new IOException("Too many download redirects.");
     }
 
     private static InputStream open(String address) throws IOException {
@@ -114,11 +231,12 @@ final class GameFiles {
         throw new IOException("Too many download redirects.");
     }
 
-    private static void unzip(File archive, File root) throws IOException {
+    private static void unzip(File archive, File root, BooleanSupplier cancelled) throws IOException {
         long remaining = MAX_EXTRACTED;
         int entries = 0;
         try (ZipInputStream zip = new ZipInputStream(new BufferedInputStream(new FileInputStream(archive)))) {
             for (ZipEntry entry; (entry = zip.getNextEntry()) != null; zip.closeEntry()) {
+                checkCancelled(cancelled);
                 String name = entry.getName();
                 if (++entries > 20000 || !(name.startsWith("viewer/dist/") || name.startsWith("Update/")) || name.indexOf('\\') >= 0)
                     throw new IOException("Unexpected file in update.");
@@ -127,13 +245,14 @@ final class GameFiles {
                 if (entry.isDirectory()) mkdir(output);
                 else {
                     mkdir(output.getParentFile());
-                    try (OutputStream out = new BufferedOutputStream(new FileOutputStream(output))) { remaining -= copy(zip, out, remaining, null); }
+                    try (OutputStream out = new BufferedOutputStream(new FileOutputStream(output))) { remaining -= copy(zip, out, remaining, null, cancelled); }
                 }
             }
         }
     }
 
-    static void importBase(ContentResolver resolver, Uri tree, File stage, Progress progress) throws IOException {
+    static void importBase(ContentResolver resolver, Uri tree, File stage, BaseInstaller.Progress progress, BooleanSupplier cancelled) throws IOException {
+        checkCancelled(cancelled);
         String rootId = DocumentsContract.getTreeDocumentId(tree);
         Uri children = DocumentsContract.buildChildDocumentsUriUsingTree(tree, rootId);
         String[] columns = {DocumentsContract.Document.COLUMN_DISPLAY_NAME, DocumentsContract.Document.COLUMN_MIME_TYPE};
@@ -146,11 +265,12 @@ final class GameFiles {
         }
         if (!required.isEmpty()) throw new IOException("Select the extracted viewer/public folder containing data, ui, lib and live2d.");
         mkdir(stage);
-        copyTree(resolver, tree, rootId, stage, progress, 0);
+        copyTree(resolver, tree, rootId, stage, progress, 0, cancelled);
         if (!validBase(stage)) throw new IOException("Select the extracted viewer/public folder containing data, ui, lib and live2d.");
     }
 
-    private static void copyTree(ContentResolver resolver, Uri tree, String id, File target, Progress progress, int depth) throws IOException {
+    private static void copyTree(ContentResolver resolver, Uri tree, String id, File target, BaseInstaller.Progress progress, int depth, BooleanSupplier cancelled) throws IOException {
+        checkCancelled(cancelled);
         if (depth > 25) throw new IOException("Folder structure is too deeply nested.");
         String[] columns = {DocumentsContract.Document.COLUMN_DOCUMENT_ID, DocumentsContract.Document.COLUMN_DISPLAY_NAME,
                 DocumentsContract.Document.COLUMN_MIME_TYPE};
@@ -158,23 +278,33 @@ final class GameFiles {
         try (Cursor cursor = resolver.query(children, columns, null, null, null)) {
             if (cursor == null) throw new IOException("Could not read the selected folder.");
             while (cursor.moveToNext()) {
+                checkCancelled(cancelled);
                 String child = cursor.getString(0), name = cursor.getString(1), type = cursor.getString(2);
                 if (name == null || name.isEmpty() || name.startsWith(".") || name.contains("/") || name.contains("\\")) continue;
                 if (depth == 0 && (name.equals("i18n") || name.equals("dist") || name.equals("node_modules"))) continue;
                 File output = new File(target, name);
                 if (DocumentsContract.Document.MIME_TYPE_DIR.equals(type)) {
-                    if (depth == 0) progress.show("Importing base: " + name + "…");
+                    if (depth == 0) progress.show("Importing base: " + name + "…", -1);
                     mkdir(output);
-                    copyTree(resolver, tree, child, output, progress, depth + 1);
+                    copyTree(resolver, tree, child, output, progress, depth + 1, cancelled);
                 } else {
                     Uri document = DocumentsContract.buildDocumentUriUsingTree(tree, child);
                     try (InputStream in = resolver.openInputStream(document); OutputStream out = new BufferedOutputStream(new FileOutputStream(output))) {
                         if (in == null) throw new IOException("Could not read " + name);
-                        copy(in, out, Long.MAX_VALUE, null);
+                        copy(in, out, Long.MAX_VALUE, null, cancelled);
                     }
                 }
             }
         }
+    }
+
+    static long directorySize(File file) {
+        if (file == null || !file.exists()) return 0;
+        if (file.isFile()) return file.length();
+        long sum = 0;
+        File[] children = file.listFiles();
+        if (children != null) for (File child : children) sum += directorySize(child);
+        return sum;
     }
 
     static void mkdir(File folder) throws IOException {
@@ -188,9 +318,14 @@ final class GameFiles {
     }
 
     private static long copy(InputStream in, OutputStream out, long limit, MessageDigest digest) throws IOException {
+        return copy(in, out, limit, digest, null);
+    }
+
+    private static long copy(InputStream in, OutputStream out, long limit, MessageDigest digest, BooleanSupplier cancelled) throws IOException {
         byte[] buffer = new byte[64 * 1024];
         long total = 0;
         for (int count; (count = in.read(buffer)) != -1;) {
+            checkCancelled(cancelled);
             if (count > limit - total) throw new IOException("File exceeds the declared size.");
             out.write(buffer, 0, count);
             if (digest != null) digest.update(buffer, 0, count);

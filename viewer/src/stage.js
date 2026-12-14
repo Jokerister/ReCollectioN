@@ -27,9 +27,12 @@ export function setAmbientBg(url) {
 Live2DModel.registerTicker(PIXI.Ticker);
 // The Cubism Core heap starts at 16 MB and moves to a bigger buffer when a model load needs more (Stage.rebindHeap); about
 // 1.7 MB a model. Reserved up front so a long session rarely moves it; the core rounds the request up to the next power of
-// two above it (128 MB asked gives 256 MB). ?cubismmb=16: the core's default, to test the move.
+// two above it (128 MB asked gives 256 MB; on Android 32 MB gives 64 MB). ?cubismmb=16: the core's default, to test the move.
+const Q = new URLSearchParams(typeof location === 'undefined' ? '' : location.search);
+const ANDROID = Q.get('platform') === 'android';
+const MAX_CACHED_MODELS = ANDROID ? 5 : Infinity;
 Live2DCubismCore.Memory.initializeAmountOfMemory(
-  (+new URLSearchParams(globalThis.location?.search).get('cubismmb') || 128) * 1024 * 1024);
+  (+Q.get('cubismmb') || (ANDROID ? 32 : 128)) * 1024 * 1024);
 const LIVE_MODELS = new Set();                        // loaded models, for Stage.rebindHeap
 
 // The canvas scaler matches width (1080); the recordings show a 3:4 screen, so
@@ -96,7 +99,6 @@ const SLOTS = [null, [[0, 1]], [[-0.8, 0.6], [0.8, 0.6]], [[-1, 0.5], [0, 0.5], 
 //   2- and 3-card lines 5-11: ppu 230/260/290 x pivot 600/720/840, then 250/265/275 x 690/720/750; best 265-275 at
 //   720 (mean 0.836 vs 0.68 at the first guess), the panel centre
 // (query parameters override them, for fitting: ?bgzoom=&cardzoom=&ppu=&pivot=)
-const Q = new URLSearchParams(typeof location === 'undefined' ? '' : location.search);
 const num = (k, d) => (Q.has(k) ? +Q.get(k) : d);
 // bgx, bgy / cardx, cardy: shifts of the background / card layer in stage pixels (y down) after the zoom.
 // Refitted 2026-11-17 against the real client with the scenario known (fidelity.js &fit=1, renders at the client's own
@@ -214,6 +216,7 @@ export class Stage {
     if (globalThis.__L2D_LINEAR) app.renderer.filter.texturePool.textureOptions = { type: PIXI.TYPES.HALF_FLOAT };
     this.bgName = null;
     this.models = new Map();      // character id -> Live2DModel (cached)
+    this.modelInstances = new Map();
     this.current = null;          // { id, model }: the first card on screen
     this.cast = [];               // every card on screen: { id, model, slot }
     this.castKey = '';
@@ -396,7 +399,7 @@ export class Stage {
     this.fx?.destroy();
     this.fx = null;
     this.bgSprite = null;
-    this.bgLayer.removeChildren();
+    this.bgLayer.removeChildren().forEach(c => c.destroy({ children: true }));
     if (!tex) return;
     setAmbientBg(url);
     if (pic) {
@@ -455,22 +458,51 @@ export class Stage {
   // copy: the nth extra instance of the same model, for a cast that names it more than once (three dog beasts side by side)
   async model(id, copy = 0) {
     const key = copy ? `${id}#${copy}` : id;
-    if (!this.models.has(key)) {
-      this.models.set(key, Live2DModel.from(`/live2d/${id}/${id}.model3.json`, { autoInteract: false, autoUpdate: true })
-        .then(async m => {
-          m.animator = new Animator(m, id);
-          m.animator.timeScale = this.timeScale;     // the speed mode's Time.timeScale, also for a model loaded after it was set
-          // clipping masks (eyes, irises, mouth are drawn through them): pixi-live2d-display renders them into a
-          // 256 x 256 buffer, which blurs those edges (?masksize= overrides, for fitting)
-          m.internalModel.renderer?.setClippingMaskBufferSize?.(MASK_SIZE);
-          this.rebindHeap(m);
-          const defOpts = Stage.DEFAULT_OPTIONS[id];
-          if (defOpts) await Promise.all(defOpts.map(o => m.animator.playOption(o, 0)));
-          return m;
-        })
-        .catch(e => { console.warn('live2d', id, e); return null; }));
+    if (this.models.has(key)) {
+      const existing = this.models.get(key);
+      this.models.delete(key);
+      this.models.set(key, existing);
+      return existing;
     }
-    return this.models.get(key);
+    const promise = Live2DModel.from(`/live2d/${id}/${id}.model3.json`, { autoInteract: false, autoUpdate: true })
+      .then(async m => {
+        m.animator = new Animator(m, id);
+        m.animator.timeScale = this.timeScale;     // the speed mode's Time.timeScale, also for a model loaded after it was set
+        // clipping masks (eyes, irises, mouth are drawn through them): pixi-live2d-display renders them into a
+        // 256 x 256 buffer, which blurs those edges (?masksize= overrides, for fitting)
+        m.internalModel.renderer?.setClippingMaskBufferSize?.(MASK_SIZE);
+        this.rebindHeap(m);
+        const defOpts = Stage.DEFAULT_OPTIONS[id];
+        if (defOpts) await Promise.all(defOpts.map(o => m.animator.playOption(o, 0)));
+        this.modelInstances.set(key, m);
+        m.once('destroy', () => { if (this.modelInstances.get(key) === m) this.modelInstances.delete(key); });
+        this.pruneModels(new Set([key]));
+        return m;
+      })
+      .catch(e => {
+        if (this.models.get(key) === promise) this.models.delete(key);
+        this.modelInstances.delete(key);
+        console.warn('live2d', id, e);
+        return null;
+      });
+    this.models.set(key, promise);
+    return promise;
+  }
+
+  pruneModels(protectedKeys = null) {
+    if (!ANDROID || this.models.size <= MAX_CACHED_MODELS) return;
+    const active = new Set((this.cast || []).map(c => c.model));
+    for (const key of [...this.models.keys()]) {
+      if (this.models.size <= MAX_CACHED_MODELS) break;
+      if (protectedKeys?.has(key)) continue;
+      const m = this.modelInstances.get(key);
+      if (!m || m.parent != null || active.has(m)) continue;
+      this.models.delete(key);
+      this.modelInstances.delete(key);
+      const baseId = key.replace(/#\d+$/, '');
+      const shared = [...this.models.keys()].some(k => k.replace(/#\d+$/, '') === baseId);
+      if (!m.destroyed) m.destroy({ children: true, texture: !shared, baseTexture: !shared });
+    }
   }
 
   // A model load can move the Cubism Core heap (Animator.heap): every model still on an older heap is given views on the
@@ -506,6 +538,10 @@ export class Stage {
     const key = ids.join('\n');
     if (key === this.castKey) return;
     await this.ready;
+    const requestedKeys = new Set(ids.map((id, i) => {
+      const copy = ids.slice(0, i).filter(x => x === id).length;
+      return copy ? `${id}#${copy}` : id;
+    }));
     const models = await Promise.all(ids.map((id, i) => this.model(id, ids.slice(0, i).filter(x => x === id).length)));
     this.cardLayer.removeChildren();
     this.castKey = key;
@@ -519,6 +555,7 @@ export class Stage {
       this.place(c.model, c.id, c.slot, ids.length);
       this.cardLayer.addChild(c.model);
     }
+    this.pruneModels(requestedKeys);
   }
 
   // A fresh instance of a model. After many renders an instance can silently stop updating
@@ -526,6 +563,7 @@ export class Stage {
   async reloadCharacter(id) {
     const old = this.models.get(id);
     this.models.delete(id);
+    this.modelInstances.delete(id);
     if (this.current?.id === id) { this.cardLayer.removeChildren(); this.current = null; this.cast = []; this.castKey = ''; }
     (await old)?.destroy({ children: true });      // textures stay cached for the new instance
     await this.setCharacter(id);
@@ -558,7 +596,7 @@ export class Stage {
     this.bgName = null;
     this.fx?.destroy();
     this.fx = null;
-    this.bgLayer.removeChildren();
+    this.bgLayer.removeChildren().forEach(c => c.destroy({ children: true }));
     this.bgLayer.filters = [];
     this.cardLayer.removeChildren();
     this.cardLayer.alpha = 1;
@@ -770,6 +808,7 @@ export class Stage {
     video.onended = () => { this.stopMovie(); onEnd?.(); };
     playMedia(video).catch(() => onEnd?.());
     this.movie = video;
+    this.onMovieChange?.();
     return video;
   }
 
@@ -777,7 +816,8 @@ export class Stage {
   // (Card/.../img_anime: ic_anim_tag at 1.5x) in its top-left corner
   clipFrame(tex, geometry) {
     const s = new PIXI.Sprite(tex);
-    const [size, top] = geometry || [814, 133];
+    const [rawSize, top] = geometry || [814, 133];
+    const size = this.narrowStage ? rawSize * (810 / W) : rawSize;
     s.width = s.height = size * REC;
     s.position.set((W - size * REC) / 2, top * REC);
     const tag = PIXI.Sprite.from('/ui/ic_anim_tag.png');
@@ -803,6 +843,7 @@ export class Stage {
   stopMovie() {
     if (this.movie) { releaseMedia(this.movie); this.movie = null; }
     this.movieLayer.removeChildren();
+    this.onMovieChange?.();
   }
 
   // ---- preloading (play mode: Player.preload, a few lines ahead) -----------------------------------------

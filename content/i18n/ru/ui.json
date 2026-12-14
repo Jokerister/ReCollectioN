@@ -201,5 +201,21 @@
   "shell_bgm_stop": "Сброс к музыке меню",
   "shell_lang_btn": "RU",
   "shell_gallery_unreleased": "Невышедшие карты",
-  "shell_gallery_unreleased_badge": "Невышедшая"
+  "shell_gallery_unreleased_badge": "Невышедшая",
+  "shell_quickload": "Быстрая загр.",
+  "shell_quicksave_done_mobile": "Быстрое сохранение готово",
+  "shell_mobile_hint": "Свайп вверх: Журнал · Свайп вниз: Скрыть UI · Назад: Меню",
+  "shell_render_quality": "Качество графики",
+  "shell_quality_low": "Эконом (0.75×)",
+  "shell_quality_std": "Стандарт (1×)",
+  "shell_quality_high": "Высокое",
+  "shell_opt_immersive": "Полный экран (без панелей)",
+  "shell_opt_portrait_fit": "Заполнение 9:16 в портретном режиме",
+  "shell_home_show_ui": "Показать UI",
+  "shell_home_save_pos": "Сохранить",
+  "shell_home_reset_pos": "Сброс",
+  "shell_home_pos_saved": "Позиция персонажа сохранена",
+  "shell_home_pos_reset": "Позиция персонажа сброшена",
+  "shell_home_pose_hint_pc": "ПКМ: Двигать · Колесо: Масштаб · R: Сброс",
+  "shell_home_pose_hint_mobile": "Перетащить: Двигать · Щипок: Масштаб"
 }

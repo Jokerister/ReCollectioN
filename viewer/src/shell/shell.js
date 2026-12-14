@@ -19,7 +19,7 @@ import { Progression } from './progress.js';
 import { W, H, family, talkTime, releaseMedia } from '../stage.js';
 import { nextState } from '../live2d_motion.js';
 import {
-  FW, FH, K, VIS_X0, VIS_W, getVis, initUI, t, img, imgAt, fill, label, labelAt, button, commonButton, roundButton, tween, ease,
+  FW, FH, K, VIS_X0, VIS_W, getVis, isAndroid, initUI, t, img, imgAt, fill, label, labelAt, button, commonButton, roundButton, tween, ease,
   clip, ScrollList, settings, saveSettings, click, setAmbientBg,
 } from './ui.js';
 import { LANGS, LANG_LABELS, getLang, setLang, onLangChange, tr, trRoute, trSpeaker, trLine, loadScenarioOverlay } from '../i18n.js';
@@ -223,6 +223,7 @@ export class Shell {
   // The dialogs' sprites, loaded and put on the GPU while the home screen idles: the first settings dialog stalled one frame
   // (about 150 ms) fetching and uploading them
   async warm() {
+    if (document.body.classList.contains('android')) return;
     const names = ['img_base_dialog_01', 'img_dialog_deco_02', 'img_dialog_deco_03', 'img_line_01', 'img_slider_01', 'btn_slider_01',
       'btn_slider_02', 'ic_check_on', 'ic_check_off', 'btn_common_m_01', 'btn_common_m_02', 'btn_common_m_03', 'img_scroll_01',
       'img_scroll_02', 'menu_home_chara_base', 'img_base_common_01', 'img_section_frame', 'img_base_title_01', 'btn_back_home'];
@@ -248,6 +249,7 @@ export class Shell {
   // focused chapter's background (2048 x 2048) in one frame, a 56 ms stall. Called again on each return home (the chapter
   // it opens on follows the progress).
   async warmStory() {
+    if (document.body.classList.contains('android')) return;
     const chapters = this.chapters.filter(c => c.id !== 99);
     const focus = chapters.find(c => c.id === (this.progress.last?.chapter ?? 1)) || chapters[0];
     const thumbs = await Promise.all(chapters.map(ch => this.chapterPic(ch) || this.chapterBg(ch).then(n => this.thumbUrl(n))));
@@ -283,6 +285,7 @@ export class Shell {
   // was gone again after a minute on the home screen, and the next dialog or chapter select stalled as on the first. The
   // shell's own textures are kept: its sprites, the font pages, the chapter thumbnails and one background.
   pin(bts) {
+    if (document.body.classList.contains('android')) return;
     const gc = this.app.renderer.textureGC;
     if (!this.pinned) {
       this.pinned = new Set();
@@ -621,7 +624,7 @@ export class Shell {
   // ======================================================================================================================
   // HOME (home_ui)
   async buildHome() {
-    const { wide, x0, w } = getVis();
+    const { wide, narrow, x0, w } = getVis();
     const classic = settings.classicHomeLayout;
     const view = new PIXI.Container();
     view.addChild(cover(`/bg/${this.homeBgName()}.png`));
@@ -632,14 +635,76 @@ export class Shell {
     // live2d_root: the home character using actual game Live2D model (a pair card: both, live2d_root2_left / _right)
     const chara = getCharacter(settings.homeChara);
     const models = await this.homeModels(chara);
+    const PIVOT_X = FW / 2, PIVOT_Y = 760;
+    const POSE_MIN_XY = -2200, POSE_MAX_XY = 2200, POSE_MIN_SCALE = 0.2, POSE_MAX_SCALE = 4.5;
+    const clampNum = (v, lo, hi, fallback) => (Number.isFinite(Number(v)) ? Math.max(lo, Math.min(hi, Number(v))) : fallback);
+    const clampPose = p => ({
+      x: clampNum(p?.x, POSE_MIN_XY, POSE_MAX_XY, 0),
+      y: clampNum(p?.y, POSE_MIN_XY, POSE_MAX_XY, 0),
+      scale: clampNum(p?.scale, POSE_MIN_SCALE, POSE_MAX_SCALE, 1),
+    });
+    const pose = clampPose(settings.homePoses?.[chara.id]);
+    const charaStage = new PIXI.Container();
+    charaStage.pivot.set(PIVOT_X, PIVOT_Y);
     for (const x of models) {
       this.placeHomeModel(x.m, x.id, x.slot, classic);
-      f.addChild(x.m);
+      charaStage.addChild(x.m);
       x.m.animator?.idle();
     }
+    f.addChild(charaStage);
     const m = models[0]?.m || null;
     screen.charaModel = m;
     screen.charaModel2 = models[1]?.m || null;
+    screen.charaStage = charaStage;
+    screen.pose = pose;
+
+    let resetPill = null;
+    let persistTimer = null;
+    const isDefaultPose = () => Math.abs(pose.x) < 0.5 && Math.abs(pose.y) < 0.5 && Math.abs(pose.scale - 1) < 0.005;
+    const applyPose = () => {
+      charaStage.position.set(PIVOT_X + pose.x, PIVOT_Y + pose.y);
+      charaStage.scale.set(pose.scale);
+      if (resetPill && !resetPill.destroyed) resetPill.alpha = isDefaultPose() ? 0.55 : 1;
+    };
+    const persistPose = (showToast = false) => {
+      clearTimeout(persistTimer);
+      persistTimer = null;
+      settings.homePoses = { ...(settings.homePoses || {}) };
+      if (isDefaultPose()) {
+        delete settings.homePoses[chara.id];
+      } else {
+        settings.homePoses[chara.id] = {
+          x: Math.round(pose.x),
+          y: Math.round(pose.y),
+          scale: Math.round(pose.scale * 1000) / 1000,
+        };
+      }
+      saveSettings();
+      if (showToast) this.toast(t('shell_home_pos_saved'));
+    };
+    const schedulePersist = () => {
+      clearTimeout(persistTimer);
+      persistTimer = setTimeout(() => persistPose(false), 250);
+    };
+    const resetPose = () => {
+      clearTimeout(persistTimer);
+      persistTimer = null;
+      const from = { x: pose.x, y: pose.y, scale: pose.scale };
+      settings.homePoses = { ...(settings.homePoses || {}) };
+      delete settings.homePoses[chara.id];
+      saveSettings();
+      this.toast(t('shell_home_pos_reset'));
+      tween(180, k => {
+        if (view.destroyed) return;
+        pose.x = from.x * (1 - k);
+        pose.y = from.y * (1 - k);
+        pose.scale = from.scale + (1 - from.scale) * k;
+        applyPose();
+      });
+    };
+    screen.resetPose = resetPose;
+    screen.savePose = () => persistPose(true);
+    applyPose();
 
     // The balloon (home_ui fix_root/root_balloon, top-centre anchor, pivot at its left edge: 540 x 223 at -556.7, -315.3,
     // with home_balloon_cell, base_balloon_01 sliced to 457 x 181, centred in it). It does not move (Serif.View.Show only
@@ -649,14 +714,14 @@ export class Shell {
     // centre, wrapped; the client cut longer text off (ellipsis), here it shrinks to its 20 minimum first (the lines are
     // transcripts of the voices, most 20-60 characters: the cell was laid out for 20).
     const nonJa = getLang() !== 'ja';
-    const BW = nonJa ? (wide ? 800 : 680) : 457;
+    const BW = nonJa ? (wide ? 800 : narrow ? 580 : 680) : 457;
     const BH = nonJa ? (wide ? 290 : 270) : 181;
-    const bx = nonJa ? (wide ? 140 : 200) : (wide ? 235 : 253);
+    const bx = nonJa ? (wide ? 140 : narrow ? 240 : 200) : (wide ? 235 : 253);
     const by = nonJa ? (wide ? 500 : 510) : 555;
     const balloon = new PIXI.Container();
     const balloonX = this.saves.auto && (nonJa || !wide)
-      ? (wide ? 520 : nonJa ? 680 : 570)
-      : FW / 2 - 80;
+      ? (wide ? 520 : narrow ? 560 : nonJa ? 680 : 570)
+      : (narrow ? FW / 2 : FW / 2 - 80);
     balloon.position.set(classic ? bx : balloonX, classic ? by : by - 70);
     balloon.addChild(imgAt('base_balloon_01', 0, 0, BW, BH));
     const tw = nonJa ? BW - 104 : 380;
@@ -677,7 +742,7 @@ export class Shell {
     // minimum: padding 40 around txt_tell), its centre 386 above the bottom, the sprite twice (img_base and its inner
     // copy), the blur behind it 600 x 300 larger; txt_tell Matisse 40 (auto 18-40) in 880, left-aligned, line spacing 9;
     // the tail above the top edge, parts_l 241 in from the left or parts_r (mirrored) 241 in from the right
-    const LW = wide ? 1380 : 1050, LH = nonJa ? 275 : 237;
+    const LW = wide ? 1380 : narrow ? 960 : 1050, LH = nonJa ? 275 : 237;
     const large = new PIXI.Container();
     large.position.set(FW / 2, FH - 386);
     const blur = img('home_big_balloon_blur', LW + 600, LH + 300);
@@ -688,11 +753,11 @@ export class Shell {
       const s = img('home_big_balloon_parts', 64, 87);
       s.anchor.set(0.5);
       s.scale.x *= sx;
-      s.position.set(-sx * (LW / 2 - 241), -LH / 2 - 43.5);
+      s.position.set(-sx * (LW / 2 - (narrow ? 210 : 241)), -LH / 2 - 43.5);
       large.addChild(s);
       return s;
     });
-    large.text = labelAt(large, '', 0, 0, { size: 40, min: nonJa ? 20 : 18, color: '#51505a', w: wide ? 1200 : 880, h: LH - 80, align: 'left', wrap: true, lineSpacing: 9 });
+    large.text = labelAt(large, '', 0, 0, { size: 40, min: nonJa ? 20 : 18, color: '#51505a', w: wide ? 1200 : narrow ? 800 : 880, h: LH - 80, align: 'left', wrap: true, lineSpacing: 9 });
     large.side = who => { tails[0].visible = who !== 1; tails[1].visible = who === 1; };
     large.visible = false;
     f.addChild(large);
@@ -700,9 +765,13 @@ export class Shell {
     balloon.zoomed = () => !!screen.zoomed;
 
     // the zoomed home: a tap away from the characters brings the menus back
+    let suppressTapUntil = 0;
     const exit = new PIXI.Container();
     exit.hitArea = new PIXI.Rectangle(x0, 0, w, FH);
-    exit.on('pointertap', e => { if (e.data.button !== 2) setZoom(false); });
+    exit.on('pointertap', e => {
+      if (performance.now() < suppressTapUntil) return;
+      if (e.data.button !== 2) setZoom(false);
+    });
     f.addChild(exit);
 
     // The client's colliders (home_ui fix_root, in the 1080 x 1920 frame): tap_collider, 680 x 570 around the upper body
@@ -710,7 +779,14 @@ export class Shell {
     const tap = new PIXI.Container();
     const upper = classic ? new PIXI.Rectangle(200, 250, 680, 570) : new PIXI.Rectangle(200, 150, 680, 670);
     const lower = new PIXI.Rectangle(x0, 757, w, FH - 757);
-    tap.hitArea = { contains: (x, y) => upper.contains(x, y) || lower.contains(x, y) };
+    const bodyRect = models.length > 1 ? new PIXI.Rectangle(40, 150, 1000, 1600) : new PIXI.Rectangle(180, 150, 720, 1600);
+    tap.hitArea = {
+      contains: (x, y) => {
+        const lx = (x - charaStage.x) / charaStage.scale.x + PIVOT_X;
+        const ly = (y - charaStage.y) / charaStage.scale.y + PIVOT_Y;
+        return screen.zoomed ? bodyRect.contains(lx, ly) : (upper.contains(lx, ly) || lower.contains(x, y));
+      },
+    };
     tap.interactive = true;
     tap.cursor = 'pointer';
     // Stella.Scenes.Home2.Voice: a touch plays one of the card's home_nrm cues, not the one just played, with a gesture
@@ -731,7 +807,7 @@ export class Shell {
       if (line) { this.say(balloon, line); m?.animator?.startTalk(talkTime(line.length)); }
     };
     tap.on('pointertap', e => {
-      if (e.data.button === 2) return;
+      if (e.data.button === 2 || performance.now() < suppressTapUntil) return;
       e.stopPropagation();
       idleAt = performance.now();
       react('touch');
@@ -752,7 +828,7 @@ export class Shell {
     // its eyes follow the pointer (each of a pair from where it stands)
     const look = e => {
       if (this.screen !== 'home' || this.dialogs.length) return;
-      const p = f.toLocal(e.data.global);
+      const p = charaStage.toLocal(e.data.global);
       for (const x of models) {
         if (x.m.destroyed || !x.m.animator) continue;
         const dx = Math.max(-1, Math.min(1, (p.x - FW / 2 - pairDx(x.slot)) / 320));
@@ -768,9 +844,143 @@ export class Shell {
       }
     };
     this.app.stage.on('pointermove', look);
+
+    // Interactive pose controls in Hide UI mode:
+    // - Desktop: right-click drag pans, mouse wheel zooms, R resets
+    // - Touch: 1-finger drag pans, 2-finger pinch zooms
+    const canvas = this.app.view;
+    const frameScale = () => {
+      const rect = canvas.getBoundingClientRect();
+      return rect.width > 0 && rect.height > 0 ? { rect, sx: getVis().w / rect.width, sy: FH / rect.height } : null;
+    };
+    const panBy = (dxClient, dyClient, scale) => {
+      pose.x = Math.max(POSE_MIN_XY, Math.min(POSE_MAX_XY, pose.x + dxClient * scale.sx));
+      pose.y = Math.max(POSE_MIN_XY, Math.min(POSE_MAX_XY, pose.y + dyClient * scale.sy));
+    };
+    let rmbDrag = null;
+    const touches = new Map();
+    let pinchPrev = null;
+    let touchMoved = false;
+    const pinchMetrics = () => {
+      const pts = [...touches.values()];
+      if (pts.length < 2) return null;
+      return {
+        dist: Math.hypot(pts[1].x - pts[0].x, pts[1].y - pts[0].y),
+        mx: (pts[0].x + pts[1].x) / 2,
+        my: (pts[0].y + pts[1].y) / 2,
+      };
+    };
+    const onViewPointerDown = e => {
+      if (!screen.zoomed || this.screen !== 'home' || this.dialogs.length) return;
+      if (e.pointerType === 'mouse' && e.button === 2) {
+        rmbDrag = { x: e.clientX, y: e.clientY, startX: e.clientX, startY: e.clientY, moved: false };
+      } else if (e.pointerType === 'touch') {
+        const sc = frameScale();
+        if (sc && (e.clientY - sc.rect.top) * sc.sy < 135) return;
+        touches.set(e.pointerId, { x: e.clientX, y: e.clientY, startX: e.clientX, startY: e.clientY });
+        if (touches.size === 1) touchMoved = false;
+        pinchPrev = touches.size === 2 ? pinchMetrics() : null;
+      }
+    };
+    const onWinPointerMove = e => {
+      if (!screen.zoomed || this.screen !== 'home' || this.dialogs.length) return;
+      if (rmbDrag && e.pointerType === 'mouse') {
+        if (!(e.buttons & 2)) {
+          if (rmbDrag.moved) { this.suppressContextMenu(); persistPose(false); }
+          rmbDrag = null;
+          return;
+        }
+        const sc = frameScale();
+        if (!sc) return;
+        if (!rmbDrag.moved && Math.hypot(e.clientX - rmbDrag.startX, e.clientY - rmbDrag.startY) > 5) {
+          rmbDrag.moved = true;
+          this.suppressContextMenu();
+        }
+        if (rmbDrag.moved) {
+          this.suppressContextMenu();
+          panBy(e.clientX - rmbDrag.x, e.clientY - rmbDrag.y, sc);
+          applyPose();
+        }
+        rmbDrag.x = e.clientX;
+        rmbDrag.y = e.clientY;
+        return;
+      }
+      if (e.pointerType === 'touch' && touches.has(e.pointerId)) {
+        const entry = touches.get(e.pointerId);
+        const dx = e.clientX - entry.x, dy = e.clientY - entry.y;
+        entry.x = e.clientX;
+        entry.y = e.clientY;
+        const sc = frameScale();
+        if (!sc) return;
+        if (touches.size >= 2) {
+          const cur = pinchMetrics();
+          if (cur && pinchPrev && pinchPrev.dist > 10) {
+            const ratio = cur.dist / pinchPrev.dist;
+            pose.scale = Math.max(POSE_MIN_SCALE, Math.min(POSE_MAX_SCALE, pose.scale * ratio));
+            panBy(cur.mx - pinchPrev.mx, cur.my - pinchPrev.my, sc);
+            touchMoved = true;
+            suppressTapUntil = performance.now() + 300;
+            applyPose();
+          }
+          pinchPrev = cur;
+        } else if (touches.size === 1) {
+          if (!touchMoved && Math.hypot(e.clientX - entry.startX, e.clientY - entry.startY) > 14) {
+            touchMoved = true;
+          }
+          if (touchMoved) {
+            panBy(dx, dy, sc);
+            suppressTapUntil = performance.now() + 300;
+            applyPose();
+          }
+        }
+      }
+    };
+    const onWinPointerEnd = e => {
+      if (rmbDrag && e.pointerType === 'mouse' && (e.button === 2 || !(e.buttons & 2))) {
+        if (rmbDrag.moved) {
+          this.suppressContextMenu();
+          persistPose(false);
+        }
+        rmbDrag = null;
+      }
+      if (e.pointerType === 'touch' && touches.has(e.pointerId)) {
+        touches.delete(e.pointerId);
+        pinchPrev = touches.size === 2 ? pinchMetrics() : null;
+        if (touchMoved) {
+          suppressTapUntil = performance.now() + 300;
+          if (touches.size === 0) persistPose(false);
+        }
+        if (touches.size === 0) touchMoved = false;
+      }
+    };
+    canvas.addEventListener('pointerdown', onViewPointerDown);
+    window.addEventListener('pointermove', onWinPointerMove);
+    window.addEventListener('pointerup', onWinPointerEnd);
+    window.addEventListener('pointercancel', onWinPointerEnd);
+
+    screen.list = {
+      wheel: dy => {
+        if (!screen.zoomed || this.dialogs.length || !dy) return;
+        const factor = dy < 0 ? 1.1 : 1 / 1.1;
+        pose.scale = Math.max(POSE_MIN_SCALE, Math.min(POSE_MAX_SCALE, pose.scale * factor));
+        applyPose();
+        schedulePersist();
+      },
+    };
+    screen.keys = e => {
+      if (screen.zoomed && (e.key === 'r' || e.key === 'R')) { resetPose(); return true; }
+      return false;
+    };
+
     screen.leave = () => {
+      clearTimeout(persistTimer);
+      persistTimer = null;
       this.pendingGreet = null;
       this.app.stage.off('pointermove', look);
+      canvas.removeEventListener('pointerdown', onViewPointerDown);
+      window.removeEventListener('pointermove', onWinPointerMove);
+      window.removeEventListener('pointerup', onWinPointerEnd);
+      window.removeEventListener('pointercancel', onWinPointerEnd);
       window.removeEventListener('pointerdown', onInput, true);
       window.removeEventListener('keydown', onInput, true);
       PIXI.Ticker.shared.remove(idleTick);
@@ -865,6 +1075,39 @@ export class Shell {
       }
     }
 
+    // Floating Hide-UI controls (always above character & tap colliders)
+    const zoomHud = new PIXI.Container();
+    const hudPill = (text, onTap, { w = 210, accent = false } = {}) => {
+      const p = new PIXI.Container();
+      const face = new PIXI.Container();
+      const bg = new PIXI.Graphics()
+        .lineStyle(2, accent ? 0xf3b9dd : 0xb399e3, accent ? 0.9 : 0.72)
+        .beginFill(0x1d142d, 0.78)
+        .drawRoundedRect(-w / 2, -33, w, 66, 33)
+        .endFill();
+      face.addChild(bg);
+      labelAt(face, text, 0, -1, { size: 28, color: '#ffffff', w: w - 34, min: 18, font: 'DB' });
+      p.addChild(face);
+      button(p, onTap, { hit: new PIXI.Rectangle(-w / 2, -33, w, 66), press: face });
+      return p;
+    };
+    const savePill = hudPill(t('shell_home_save_pos'), () => persistPose(true), { w: 220 });
+    savePill.position.set(FW / 2 - 245, 68);
+    resetPill = hudPill(t('shell_home_reset_pos'), () => resetPose(), { w: 200 });
+    resetPill.position.set(FW / 2 - 15, 68);
+    resetPill.alpha = isDefaultPose() ? 0.55 : 1;
+    const showUiPill = hudPill(t('shell_home_show_ui'), () => setZoom(false), { w: 240, accent: true });
+    showUiPill.position.set(FW / 2 + 225, 68);
+    const poseHint = labelAt(zoomHud, isAndroid ? t('shell_home_pose_hint_mobile') : t('shell_home_pose_hint_pc'),
+      FW / 2, 128, { size: 24, color: '#e8dff5', w: 900, font: 'DB' });
+    poseHint.view.alpha = 0.82;
+    zoomHud.addChild(savePill, resetPill, showUiPill);
+    zoomHud.visible = false;
+    zoomHud.alpha = 0;
+    zoomHud.interactiveChildren = false;
+    f.addChild(zoomHud);
+    screen.zoomHud = zoomHud;
+
     // The zoomed home (View.ZoomLive2D: the home animator's balloon_entry / balloon_out, home_ui_balloon_*, 1/3 s): the
     // menus, mission and small balloon fade out (the client also takes the common header and footer away) and the large
     // balloon takes the lines; tap_collider_2 is on, so the characters still answer a tap. A tap anywhere else, right
@@ -875,13 +1118,32 @@ export class Shell {
     const setZoom = on => {
       if (screen.zoomed === on || this.current !== screen) return;
       screen.zoomed = on;
+      if (!on) {
+        rmbDrag = null;
+        touches.clear();
+        pinchPrev = null;
+      }
       click(on ? 'decide' : 'cancel');
       this.unsay(balloon);
       exit.interactive = on;
       const from = chrome.map(c => c.alpha);
-      for (const c of chrome) { c.visible = true; c.interactiveChildren = !on; }
-      tween(333, k => chrome.forEach((c, i) => { if (!c.destroyed) c.alpha = on ? from[i] * (1 - k) : from[i] + (1 - from[i]) * k; }))
-        .then(() => { if (screen.zoomed === on) for (const c of chrome) if (!c.destroyed) c.visible = !on; });
+      const hudFrom = zoomHud.alpha;
+      for (const c of chrome) {
+        c.visible = true;
+        c.interactiveChildren = !on;
+        if (c !== main && c !== banner) c.interactive = !on;
+      }
+      zoomHud.visible = true;
+      zoomHud.interactiveChildren = on;
+      tween(333, k => {
+        chrome.forEach((c, i) => { if (!c.destroyed) c.alpha = on ? from[i] * (1 - k) : from[i] + (1 - from[i]) * k; });
+        if (!zoomHud.destroyed) zoomHud.alpha = on ? hudFrom + (1 - hudFrom) * k : hudFrom * (1 - k);
+      }).then(() => {
+        if (screen.zoomed === on) {
+          for (const c of chrome) if (!c.destroyed) c.visible = !on;
+          if (!zoomHud.destroyed) zoomHud.visible = on;
+        }
+      });
     };
     screen.zoomBack = () => { if (!screen.zoomed) return false; setZoom(false); return true; };
     screen.zoomToggle = () => setZoom(!screen.zoomed);
@@ -1111,7 +1373,7 @@ export class Shell {
   playable(ch) { return this.story.some(s => s.chapter.id === ch.id); }
 
   async buildStory(focusId = null) {
-    const { wide, x0, w } = getVis();
+    const { wide, narrow, x0, w } = getVis();
     const chapters = this.chapters.filter(c => c.id !== 99);
     let focus = Math.max(0, chapters.findIndex(c => c.id === (focusId ?? this.progress.last?.chapter ?? 1)));
     const view = new PIXI.Container();
@@ -1442,7 +1704,7 @@ export class Shell {
   // covers its thumbnail (#3a383f) with ? when its condition is the episode before (types 1, 2), else the lock and 開放条件;
   // a tap on it opens the condition (ShowSectionCondition). An END cell has the end line, 章：END and its route below.
   async buildSections(ch) {
-    const { wide, x0, w } = getVis();
+    const { wide, narrow, x0, w } = getVis();
     const SX = 290, SY = 325, Y0 = 100, CW = 525, CH = 262, END_Y = 264;
     const view = new PIXI.Container();
     view.addChild(this.isEvent(ch) ? cover(`/bg/${await this.chapterBg(ch)}.png`, { dim: 0.45 }) : cover(`/bg/${STORY_BG}.png`, { dim: 0.12 }));
@@ -1781,7 +2043,7 @@ export class Shell {
   // the choice that leads into the scene (the server's own label text is not cached); a scene is open once seen, once one
   // before it is seen, at the root, when the section is cleared, or with the story locks off; else it is ??? as in the client.
   async buildChart(s) {
-    const { wide, x0, w } = getVis();
+    const { wide, narrow, x0, w } = getVis();
     const SX = 320, SY = 240, END_Y = 210;
     const view = new PIXI.Container();
     view.addChild(cover('/ui/bg_common_01.png'));
@@ -2260,7 +2522,7 @@ export class Shell {
   // from the client's bundles (extract_gallery.py: data/gallery.json, gallery/card|memory|thumb). Not the client's gallery
   // screen: the groups in a list on the left, the cards as a grid of thumbnails, a tap opens the picture.
   async buildGallery() {
-    const { wide, x0, w } = getVis();
+    const { wide, narrow, x0, w } = getVis();
     this.galleryData ??= await fetch('/data/gallery.json').then(r => (r.ok ? r.json() : null)).catch(() => null);
     this.cardVoices ??= await fetch('/data/card_voices.json').then(r => (r.ok ? r.json() : null)).catch(() => null) || {};
     const data = this.galleryData || { characters: [], memory: [] };
@@ -2559,7 +2821,31 @@ export class Shell {
     $('.pv-voice').onclick = stop(toggleVoices);
     $('.pv-close').onclick = stop(() => this.closeDialog(d));
     $('.pv-prev').hidden = $('.pv-next').hidden = items.length < 2;
-    el.onclick = () => el.classList.toggle('bare');            // only the picture
+    let swipe = null;
+    let suppressClick = false;
+    el.addEventListener('touchstart', e => {
+      if (e.touches.length !== 1 || e.target.closest('button, .pv-voices')) { swipe = null; return; }
+      const touch = e.touches[0];
+      swipe = { x: touch.clientX, y: touch.clientY, t: performance.now() };
+    }, { passive: true });
+    el.addEventListener('touchend', e => {
+      const s = swipe;
+      swipe = null;
+      if (!s || e.changedTouches.length !== 1 || items.length < 2) return;
+      if (performance.now() - s.t > 550) return;
+      const touch = e.changedTouches[0];
+      const dx = touch.clientX - s.x;
+      const dy = touch.clientY - s.y;
+      if (Math.abs(dx) > 54 && Math.abs(dx) > Math.abs(dy) * 1.4) {
+        suppressClick = true;
+        step(dx < 0 ? 1 : -1);
+      }
+    }, { passive: true });
+    el.addEventListener('touchcancel', () => { swipe = null; }, { passive: true });
+    el.onclick = () => {
+      if (suppressClick) { suppressClick = false; return; }
+      el.classList.toggle('bare');            // only the picture
+    };
     el.oncontextmenu = e => { e.preventDefault(); e.stopPropagation(); this.closeDialog(d); };
     el.onwheel = e => { e.preventDefault(); if (Math.abs(e.deltaY) > 2) step(Math.sign(e.deltaY)); };
     d.keys = e => {
@@ -2748,38 +3034,59 @@ export class Shell {
     // Tab 1: Display & VN QoL
     const disp = pages[1];
     y = 10;
-    section(t('shell_sec_display'), disp);
-    disp.addChild(this.check(t('shell_opt_ambient_bg'), settings.ambientBg !== false, v => { settings.ambientBg = v; saveSettings(); this.applyDisplay?.(); }, y + 36));
-    y += 75;
-    disp.addChild(this.check(t('shell_opt_wide_stage'), !!settings.wideStage, v => { settings.wideStage = v; saveSettings(); this.applyDisplay?.(); }, y + 36));
-    y += 75;
-    disp.addChild(this.check(t('shell_opt_large_bubble'), settings.largeBubble !== false, v => { settings.largeBubble = v; saveSettings(); this.player.applyBubbleLayout?.(); }, y + 36));
-    y += 75;
-    disp.addChild(this.check(t('shell_opt_dual_backlog'), settings.dualBacklog !== false, v => { settings.dualBacklog = v; saveSettings(); }, y + 36));
-    y += 75;
+    const rowStep = isAndroid ? 58 : 75;
+    const secStep = isAndroid ? 56 : 70;
+    const secGap = isAndroid ? 10 : 15;
+    const dispSection = title => {
+      labelAt(disp, title, 0, y + 26, { size: 36, color: '#51505a', w: 720 });
+      disp.addChild(imgAt('img_line_01', 0, y + 54, 790, 4));
+      y += secStep;
+    };
+    dispSection(t('shell_sec_display'));
+    disp.addChild(this.check(t('shell_opt_ambient_bg'), settings.ambientBg !== false, v => { settings.ambientBg = v; saveSettings(); this.applyDisplay?.(); }, y + 32));
+    y += rowStep;
+    disp.addChild(this.check(t('shell_opt_wide_stage'), !!settings.wideStage, v => { settings.wideStage = v; saveSettings(); this.applyDisplay?.(); }, y + 32));
+    y += rowStep;
+    if (isAndroid) {
+      disp.addChild(this.check(t('shell_opt_portrait_fit'), settings.portraitFit !== false, v => { settings.portraitFit = v; saveSettings(); this.applyDisplay?.(); }, y + 32));
+      y += rowStep;
+    }
+    disp.addChild(this.check(t('shell_opt_large_bubble'), settings.largeBubble !== false, v => { settings.largeBubble = v; saveSettings(); this.player.applyBubbleLayout?.(); }, y + 32));
+    y += rowStep;
+    disp.addChild(this.check(t('shell_opt_dual_backlog'), settings.dualBacklog !== false, v => { settings.dualBacklog = v; saveSettings(); }, y + 32));
+    y += rowStep;
     disp.addChild(this.check(t('shell_opt_classic_home'), settings.classicHomeLayout, v => {
       settings.classicHomeLayout = v;
       saveSettings();
       if (this.screen === 'home') this.rebuildScreen();
-    }, y + 36));
-    y += 75;
-    const full = this.check(t('shell_opt_fullscreen'), isFullscreen(), toggleFullscreen, y + 36);
+    }, y + 32));
+    y += rowStep;
+    const fullLabel = window.ReCollectioNAndroid?.setImmersive ? t('shell_opt_immersive') : t('shell_opt_fullscreen');
+    const full = this.check(fullLabel, isFullscreen(), toggleFullscreen, y + 32);
     disp.addChild(full);
-    y += 90;
+    y += rowStep + secGap;
 
-    section(t('shell_sec_play'), disp);
-    disp.addChild(this.check(t('shell_opt_auto'), settings.auto, v => { settings.auto = v; saveSettings(); }, y + 36));
-    y += 75;
-    disp.addChild(this.check(t('shell_opt_auto_voice'), settings.autoWaitVoice !== false, v => { settings.autoWaitVoice = v; saveSettings(); }, y + 36));
-    y += 75;
-    disp.addChild(this.check(t('shell_opt_speed'), settings.speed, v => { settings.speed = v; saveSettings(); }, y + 36));
-    y += 95;
+    if (isAndroid) {
+      dispSection(t('shell_render_quality'));
+      disp.addChild(this.slide3([t('shell_quality_low'), t('shell_quality_std'), t('shell_quality_high')],
+        settings.renderQuality ?? 0, v => { settings.renderQuality = v; saveSettings(); this.applyDisplay?.(); }, y - 6));
+      y += 142;
+    }
 
-    section(t('shell_auto_delay_title'), disp);
+    dispSection(t('shell_sec_play'));
+    disp.addChild(this.check(t('shell_opt_auto'), settings.auto, v => { settings.auto = v; saveSettings(); }, y + 32));
+    y += rowStep;
+    disp.addChild(this.check(t('shell_opt_auto_voice'), settings.autoWaitVoice !== false, v => { settings.autoWaitVoice = v; saveSettings(); }, y + 32));
+    y += rowStep;
+    disp.addChild(this.check(t('shell_opt_speed'), settings.speed, v => { settings.speed = v; saveSettings(); }, y + 32));
+    y += rowStep + secGap;
+
+    dispSection(t('shell_auto_delay_title'));
     disp.addChild(this.slide3([t('shell_auto_fast'), t('shell_auto_normal'), t('shell_auto_slow')],
-      settings.autoDelay ?? 1, v => { settings.autoDelay = v; saveSettings(); }, y));
-    y += 165;
-    labelAt(disp, t('shell_shortcuts_hint'), 0, y + 40, { size: 26, color: '#7a7688', w: 760, h: 110, align: 'center', font: 'DB', wrap: true });
+      settings.autoDelay ?? 1, v => { settings.autoDelay = v; saveSettings(); }, y - 6));
+    y += isAndroid ? 148 : 165;
+    labelAt(disp, isAndroid ? t('shell_mobile_hint') : t('shell_shortcuts_hint'), 0, y + 28,
+      { size: 25, color: '#7a7688', w: 760, h: 96, align: 'center', font: 'DB', wrap: true });
 
     // Tab 2: Story & Save Backup
     const story = pages[2];
@@ -2955,7 +3262,8 @@ export class Shell {
     const set = b => { value = b; on.visible = b; off.visible = !b; };
     set(value);
     v.set = set;
-    button(v, () => { set(!value); onChange(value); }, { hit: new PIXI.Rectangle(-380, -40, 760, 80) });
+    const hitH = isAndroid ? 56 : 80;
+    button(v, () => { set(!value); onChange(value); }, { hit: new PIXI.Rectangle(-380, -hitH / 2, 760, hitH) });
     return v;
   }
 
@@ -2975,16 +3283,24 @@ export class Shell {
       [t('adv_menu_resume'), () => this.goHome()],
     ];
     const leaves = new Set([3, 4, 5]);                       // these close the menu first
-    const d = this.dialog(t('adv_menu_title'), { height: 190 + entries.length * 125 + 170 });
+    const d = this.dialog(t('adv_menu_title'), { height: 190 + entries.length * 125 + 110 + 170 });
+    const qs = commonButton(t('shell_quicksave'), () => { this.closeDialog(d); this.quickSave(); }, { w: 296, h: 82, size: 34 });
+    qs.position.set(-159, 55);
+    const ql = commonButton(t('shell_quickload'), () => this.quickLoad(), {
+      w: 296, h: 82, size: 34, disabled: () => !this.saves.quick && !this.saves.auto,
+    });
+    ql.setDisabled(!this.saves.quick && !this.saves.auto);
+    ql.position.set(159, 55);
+    d.body.addChild(qs, ql);
     entries.forEach(([txt, fn], i) => {
       const b = commonButton(txt, () => {
         if (leaves.has(i)) { this.closeDialog(d); fn(); } else fn();
       }, { kind: i >= 4 ? 'purple' : 'white', w: 614 });
-      b.position.set(0, 60 + i * 125);
+      b.position.set(0, 170 + i * 125);
       d.body.addChild(b);
     });
     const close = commonButton(t('gallery_bg_select_close'), () => this.closeDialog(d), { w: 400 });
-    close.position.set(0, 60 + entries.length * 125 + 40);
+    close.position.set(0, 170 + entries.length * 125 + 40);
     d.body.addChild(close);
     d.onClose = () => { if (wasAuto && this.screen === 'game') this.player.setAuto(true); };
   }
@@ -3101,7 +3417,7 @@ export class Shell {
     p.thumbPlain = !!p.thumb;
     this.saves.quick = p;
     this.persist();
-    this.toast(t('shell_quicksave_done'));
+    this.toast(t(isAndroid ? 'shell_quicksave_done_mobile' : 'shell_quicksave_done'));
     return true;
   }
 
@@ -3121,11 +3437,18 @@ export class Shell {
       progress: this.progress,
       settings: store.get(SETTINGS_KEY, settings),
     };
-    const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
+    const json = JSON.stringify(payload, null, 2);
+    const filename = `rezelos-backup-${new Date().toISOString().slice(0, 10)}.json`;
+    if (window.ReCollectioNAndroid?.exportSave) {
+      window.recollectionOnSaveExport = ok => { if (ok) this.toast(t('shell_export_done')); };
+      window.ReCollectioNAndroid.exportSave(filename, json);
+      return;
+    }
+    const blob = new Blob([json], { type: 'application/json' });
     const url = URL.createObjectURL(blob);
     const a = document.createElement('a');
     a.href = url;
-    a.download = `rezelos-backup-${new Date().toISOString().slice(0, 10)}.json`;
+    a.download = filename;
     document.body.appendChild(a);
     a.click();
     a.remove();
@@ -3252,6 +3575,12 @@ export class Shell {
   // back (a right click, Esc, Backspace) while the shell has the input: an open dropdown, else the top dialog, else the
   // screen before (sections -> story -> home; the other screens -> home)
   // (toggle: a right click, which on home hides or shows the menus; Esc only brings them back)
+  suppressContextMenu() { this._skipCtxUntil = performance.now() + 400; }
+  consumeContextMenu() {
+    if (performance.now() < (this._skipCtxUntil || 0)) { this._skipCtxUntil = 0; return true; }
+    return false;
+  }
+
   back({ toggle = false } = {}) {
     const d = this.dialogs.at(-1);
     if (d?.closePopup) { d.closePopup(); return; }
