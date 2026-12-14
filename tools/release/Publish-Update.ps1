@@ -10,11 +10,12 @@ param(
 )
 
 $ErrorActionPreference = 'Stop'
+$repoRoot = Split-Path -Parent (Split-Path -Parent $PSScriptRoot)
 $updateUrl = "https://github.com/$Repo/releases/latest/download/feed.json"
 $releaseBaseUrl = "https://github.com/$Repo/releases/download/v$Version"
 $keepLauncherFile = $null
 
-Push-Location $PSScriptRoot
+Push-Location $repoRoot
 try {
     if ($AddOnOnly) {
         try {
@@ -39,18 +40,18 @@ try {
     if ($MigrateToUrl) { $buildParams['MigrateUrl'] = $MigrateToUrl }
     if ($SevenZip) { $buildParams['SevenZip'] = $SevenZip }
 
-    & "$PSScriptRoot\Build-Release.ps1" @buildParams
+    & "$repoRoot\Build-Release.ps1" @buildParams
 
-    $remoteFeedPath = Join-Path $PSScriptRoot 'out\feed-remote.json'
-    $feedUploadPath = Join-Path $PSScriptRoot 'out\feed.json'
+    $remoteFeedPath = Join-Path $repoRoot 'out\feed-remote.json'
+    $feedUploadPath = Join-Path $repoRoot 'out\feed.json'
     Copy-Item -LiteralPath $remoteFeedPath -Destination $feedUploadPath -Force
 
     $assets = @(
         $feedUploadPath,
-        (Join-Path $PSScriptRoot "out\ReCollectioN-AddOn-$Version.zip")
+        (Join-Path $repoRoot "out\ReCollectioN-AddOn-$Version.zip")
     )
     if (-not $AddOnOnly) {
-        $assets += (Join-Path $PSScriptRoot "out\ReCollectioN-Launcher-$Version.zip")
+        $assets += (Join-Path $repoRoot "out\ReCollectioN-Launcher-$Version.zip")
     }
 
     $releaseNotes = if ($Notes) { $Notes } elseif ($AddOnOnly) { "ReCollectioN add-on update v$Version" } else { "ReCollectioN v$Version" }
