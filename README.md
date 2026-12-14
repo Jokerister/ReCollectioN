@@ -44,7 +44,7 @@ A fan-made Windows desktop edition of the offline story viewer featuring complet
 ### Browser edition
 
 1. Install [Node.js](https://nodejs.org/) if needed.
-2. Download `ReCollectioN-0.4.3-browser.zip` from [v0.4.3](https://github.com/Jokerister/ReCollectioN/releases/tag/v0.4.3) and extract the entire ZIP.
+2. Download [`ReCollectioN-0.4.4-browser.zip`](https://github.com/Jokerister/ReCollectioN/releases/download/v0.4.3/ReCollectioN-0.4.4-browser.zip) and extract the entire ZIP.
 3. Extract the [Kumiko7 v1.2 base archive](https://github.com/Kumiko7/rezelos-port/releases/tag/v1.2), or use an existing extracted copy. Keep both `.7z` parts together and start extraction from `.001`.
 4. Run `Play-in-browser.bat` and paste the path to the extracted game folder or its `viewer/public` folder. Keep the terminal window open while playing. If the browser does not open, visit `http://127.0.0.1:52954/`.
 
