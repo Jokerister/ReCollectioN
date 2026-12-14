@@ -50,18 +50,18 @@ public final class MainActivity extends Activity {
     private String pendingExportJson;
     private static final String SETUP_HOST = "recollection.invalid";
     private static final String SETUP_URL = "https://" + SETUP_HOST + "/startup.html";
-    private static final String VERSION = "0.2.12";
+    private static final String VERSION = "0.2.13";
     private static final Pattern GAME_TRACE = Pattern.compile("RECOLLECTION_(?:VIEWER_READY|TAP|CONTEXT_LOST|CONTEXT_RESTORED|LINE [0-9]{1,9} [0-9]{1,9})");
     private WebView game, launcher;
     private JSONObject catalog;
-    private boolean checking, ready, canResume;
+    private boolean checking, ready, canResume, storageBusy;
     private AlertDialog recoveryDialog;
     private long lastViewerError;
     private final android.os.Handler ui = new android.os.Handler(android.os.Looper.getMainLooper());
     private Runnable pendingProbe;
     private int nativeTouches;
     private String lastProbe;
-    private String status, problem;
+    private String status, problem, storageProgress;
 
     private static final class ResolvedRoots {
         final File[] roots;
@@ -164,6 +164,8 @@ public final class MainActivity extends Activity {
 
     @Override protected void onDestroy() {
         InstallService.setListener(null);
+        if (pendingProbe != null) { ui.removeCallbacks(pendingProbe); pendingProbe = null; }
+        if (recoveryDialog != null) { recoveryDialog.dismiss(); recoveryDialog = null; }
         clearFileChooser();
         if (game != null) {
             game.removeJavascriptInterface("ReCollectioNAndroid");
@@ -227,7 +229,8 @@ public final class MainActivity extends Activity {
         @JavascriptInterface public void postMessage(String action) {
             runOnUiThread(() -> {
                 if (launcher == null || !SETUP_URL.equals(launcher.getUrl()) || action == null) return;
-                boolean busy = InstallService.isBusy();
+                boolean installBusy = InstallService.isBusy();
+                boolean busy = installBusy || storageBusy;
                 switch (action) {
                     case "ready": launcherReady(); break;
                     case "play": if (!busy) openGame(false); break;
@@ -242,7 +245,7 @@ public final class MainActivity extends Activity {
                         }
                         break;
                     case "cancel":
-                        if (busy) InstallService.requestCancel();
+                        if (installBusy) InstallService.requestCancel();
                         break;
                     case "check": checkUpdates(); break;
                     case "choose":
@@ -312,7 +315,7 @@ public final class MainActivity extends Activity {
     }
 
     private void checkUpdates() {
-        if (InstallService.isBusy() || checking) return;
+        if (InstallService.isBusy() || storageBusy || checking) return;
         checking = true;
         status = "checking";
         problem = null;
@@ -336,11 +339,12 @@ public final class MainActivity extends Activity {
 
     private void refresh() {
         if (!ready || launcher == null) return;
-        boolean busy = InstallService.isBusy();
-        String currentStatus = busy ? InstallService.status() : status;
-        String currentProblem = busy ? InstallService.problem() : problem;
-        String currentProgress = InstallService.progressText();
-        int currentPercent = InstallService.progressPercent();
+        boolean installBusy = InstallService.isBusy();
+        boolean busy = installBusy || storageBusy;
+        String currentStatus = storageBusy ? "preparing" : (installBusy ? InstallService.status() : status);
+        String currentProblem = installBusy ? InstallService.problem() : problem;
+        String currentProgress = storageBusy ? storageProgress : InstallService.progressText();
+        int currentPercent = installBusy ? InstallService.progressPercent() : -1;
         boolean hasBase = GameFiles.validBase(base);
         File addon = installedAddOn();
         boolean hasAddon = GameFiles.validAddOn(addon);
@@ -369,9 +373,9 @@ public final class MainActivity extends Activity {
                     .put("hasLocalBase", hasBase && baseVersion.isEmpty()).put("baseAvailable", baseAvailable)
                     .put("addOnAvailable", addonAvailable).put("packageBytes", bytes)
                     .put("canPlay", hasBase && hasAddon && !busy).put("canInstall", !busy && !checking && (needBase || needAddon))
-                    .put("checking", checking).put("busy", busy).put("cancelAvailable", busy)
+                    .put("checking", checking).put("busy", busy).put("cancelAvailable", installBusy)
                     .put("status", currentStatus).put("statusText", busy ? currentProgress : null).put("error", currentProblem);
-            if (busy && currentPercent >= 0) state.put("transfer", new JSONObject().put("current", currentPercent).put("total", 100));
+            if (installBusy && currentPercent >= 0) state.put("transfer", new JSONObject().put("current", currentPercent).put("total", 100));
             launcher.evaluateJavascript("window.dispatchEvent(new CustomEvent('recollection-launcher-state',{detail:JSON.parse(" + JSONObject.quote(state.toString()) + ")}));", null);
         } catch (JSONException impossible) { throw new IllegalStateException(impossible); }
     }
@@ -379,7 +383,7 @@ public final class MainActivity extends Activity {
     private void updateKeepScreenOn() {
         Window w = getWindow();
         if (w == null) return;
-        boolean on = InstallService.isBusy() || gameKeepScreenOn;
+        boolean on = InstallService.isBusy() || storageBusy || gameKeepScreenOn;
         if (on) w.addFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON);
         else w.clearFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON);
     }
@@ -455,6 +459,7 @@ public final class MainActivity extends Activity {
     }
 
     private void showDiagnostics() {
+        if (isFinishing() || isDestroyed()) return;
         android.content.pm.PackageInfo webview = WebView.getCurrentWebViewPackage();
         ActivityManager am = getSystemService(ActivityManager.class);
         ActivityManager.MemoryInfo mem = new ActivityManager.MemoryInfo();
@@ -470,16 +475,21 @@ public final class MainActivity extends Activity {
                 "\nBase: " + (baseVer.isEmpty() ? "missing" : baseVer) + " | Add-on: " + addonVer +
                 "\n" + prefs.getString("render_trace", "");
         new AlertDialog.Builder(this).setTitle("Rendering diagnostics").setMessage(log)
-                .setPositiveButton("Copy", (dialog, which) -> getSystemService(ClipboardManager.class)
-                        .setPrimaryClip(ClipData.newPlainText("ReCollectioN diagnostics", log)))
+                .setPositiveButton("Copy", (dialog, which) -> {
+                    ClipboardManager cm = getSystemService(ClipboardManager.class);
+                    if (cm != null) cm.setPrimaryClip(ClipData.newPlainText("ReCollectioN diagnostics", log));
+                })
                 .setNegativeButton(android.R.string.cancel, null).show();
     }
 
     private void showStorageDialog() {
+        if (storageBusy || InstallService.isBusy() || isFinishing() || isDestroyed()) return;
+        storageBusy = true;
         new Thread(() -> {
             File filesDir = getFilesDir();
             long baseBytes = GameFiles.directorySize(base);
-            long addOnBytes = GameFiles.directorySize(addOns);
+            String activeAddon = prefs.getString("addon", "");
+            long addOnBytes = 0;
             long tempBytes = 0;
             File[] children = filesDir.listFiles();
             if (children != null) {
@@ -487,6 +497,20 @@ public final class MainActivity extends Activity {
                     String name = child.getName();
                     if (name.startsWith("base-downloads-") || name.equals("base-stage") || name.equals("base-previous")) {
                         tempBytes += GameFiles.directorySize(child);
+                    }
+                }
+            }
+            File[] addonChildren = addOns.listFiles();
+            if (addonChildren != null) {
+                for (File child : addonChildren) {
+                    String name = child.getName();
+                    if (name.equals(activeAddon)) {
+                        addOnBytes += GameFiles.directorySize(child);
+                    } else if (name.endsWith(".part") || name.equals("update-stage") ||
+                            (child.isDirectory() && name.matches("[0-9]+\\.[0-9]+\\.[0-9]+"))) {
+                        tempBytes += GameFiles.directorySize(child);
+                    } else {
+                        addOnBytes += GameFiles.directorySize(child);
                     }
                 }
             }
@@ -498,16 +522,15 @@ public final class MainActivity extends Activity {
                     "\n\nSaves and settings are stored separately and are preserved when cleaning or reinstalling.";
             long tempTotal = tempBytes;
             runOnUiThread(() -> {
-                if (isFinishing()) return;
+                storageBusy = false;
+                if (isFinishing() || isDestroyed() || InstallService.isBusy()) return;
                 AlertDialog.Builder builder = new AlertDialog.Builder(this)
                         .setTitle("Storage & installation")
                         .setMessage(msg)
                         .setNegativeButton(android.R.string.cancel, null);
                 if (tempTotal > 0) {
-                    builder.setNeutralButton("Clean temp files", (d, w) -> {
-                        cleanTempDownloads();
-                        refresh();
-                    });
+                    builder.setNeutralButton("Clean temp files", (d, w) ->
+                            runStorageTask("Cleaning temporary files…", this::cleanTempDownloads, false));
                 }
                 builder.setPositiveButton("Reinstall / repair", (d, w) -> confirmReinstall());
                 builder.show();
@@ -516,21 +539,48 @@ public final class MainActivity extends Activity {
     }
 
     private void confirmReinstall() {
+        if (storageBusy || InstallService.isBusy() || isFinishing() || isDestroyed()) return;
         new AlertDialog.Builder(this)
                 .setTitle("Reinstall game files?")
                 .setMessage("Removes the installed base game and add-on files so you can download or import them cleanly again. Your saves and settings will be kept.")
                 .setPositiveButton("Remove files", (d, w) -> {
-                    GameFiles.remove(base);
-                    GameFiles.remove(addOns);
-                    cleanTempDownloads();
-                    prefs.edit().remove("addon").apply();
-                    canResume = false;
-                    status = "start";
-                    problem = null;
-                    refresh();
+                    GameBrowserService.closeServer();
+                    stopService(new Intent(this, GameBrowserService.class));
+                    runStorageTask("Removing game files…", () -> {
+                        GameFiles.remove(base);
+                        GameFiles.remove(addOns);
+                        cleanTempDownloads();
+                    }, true);
                 })
                 .setNegativeButton(android.R.string.cancel, null)
                 .show();
+    }
+
+    private void runStorageTask(String message, Runnable work, boolean resetState) {
+        if (storageBusy || InstallService.isBusy()) return;
+        storageBusy = true;
+        storageProgress = message;
+        updateKeepScreenOn();
+        refresh();
+        new Thread(() -> {
+            try { work.run(); }
+            finally {
+                runOnUiThread(() -> {
+                    storageBusy = false;
+                    storageProgress = null;
+                    if (resetState) {
+                        prefs.edit().remove("addon").apply();
+                        canResume = false;
+                        status = "start";
+                        problem = null;
+                    }
+                    if (!isDestroyed()) {
+                        updateKeepScreenOn();
+                        refresh();
+                    }
+                });
+            }
+        }, "recollection-cleanup").start();
     }
 
     private void cleanTempDownloads() {
@@ -971,15 +1021,20 @@ public final class MainActivity extends Activity {
 
     @Override public void onBackPressed() {
         if (game == null) {
-            if (!InstallService.isBusy()) super.onBackPressed();
+            if (!InstallService.isBusy() && !storageBusy) super.onBackPressed();
             return;
         }
         WebView current = game;
-        android.os.Handler main = new android.os.Handler(getMainLooper());
-        Runnable timeout = () -> { trace("BACK_TIMEOUT"); canResume = true; leaveGame(current); };
-        main.postDelayed(timeout, 1200);
+        Runnable timeout = () -> {
+            if (game != current || isFinishing() || isDestroyed()) return;
+            trace("BACK_TIMEOUT");
+            canResume = true;
+            leaveGame(current);
+        };
+        ui.postDelayed(timeout, 1200);
         current.evaluateJavascript("window.recollectionBack?.() === true ? 1 : (window.recollectionRendererLost?.() ? 2 : 0)", handled -> {
-            main.removeCallbacks(timeout);
+            ui.removeCallbacks(timeout);
+            if (game != current || isFinishing() || isDestroyed()) return;
             trace("1".equals(handled) ? "BACK_HANDLED" : "BACK_LEFT_VIEWER");
             if ("2".equals(handled)) canResume = true;
             if (!"1".equals(handled)) leaveGame(current);

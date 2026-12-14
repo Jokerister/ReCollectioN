@@ -740,7 +740,7 @@ async function main() {
       if (backlog.isOpen) { backlog.close(); return true; }
       if (player.uiHidden) { player.toggleHideUi(false); return true; }
       if (shell.active || shell.screen !== 'game') {
-        if (shell.screen === 'home' && !shell.dialogs.length) return false;
+        if (shell.screen === 'home' && !shell.dialogs.length && !shell.current?.zoomed) return false;
         shell.back();
       } else shell.openMenu();
       return true;

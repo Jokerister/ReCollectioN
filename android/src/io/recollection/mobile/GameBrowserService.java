@@ -32,7 +32,9 @@ public final class GameBrowserService extends Service {
             return START_NOT_STICKY;
         }
         NotificationManager manager = getSystemService(NotificationManager.class);
-        manager.createNotificationChannel(new NotificationChannel("offline-browser", "Offline browser mode", NotificationManager.IMPORTANCE_LOW));
+        if (manager != null) {
+            manager.createNotificationChannel(new NotificationChannel("offline-browser", "Offline browser mode", NotificationManager.IMPORTANCE_LOW));
+        }
         PendingIntent stop = PendingIntent.getService(this, 1, new Intent(this, GameBrowserService.class).setAction(STOP),
                 PendingIntent.FLAG_IMMUTABLE);
         Notification notification = new Notification.Builder(this, "offline-browser")

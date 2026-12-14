@@ -2559,9 +2559,9 @@ export class Shell {
     }
     let sel = Math.min(this.galleryGroup ?? 0, groups.length - 1);
     const TOP = 190, BOTTOM = FH - 220;
-    const LX = x0 + 40, LW = wide ? 370 : 330, LROW = 96;
-    const GX = LX + LW + (wide ? 60 : 70), GW = x0 + w - (wide ? 50 : 60) - GX - 44;
-    const COLS = wide ? 5 : 4, CELL = Math.floor(GW / COLS), ROWH = CELL + 70;
+    const LX = x0 + 40, LW = wide ? 370 : narrow ? 300 : 330, LROW = 96;
+    const GX = LX + LW + (wide ? 60 : narrow ? 36 : 70), GW = x0 + w - (wide ? 50 : narrow ? 40 : 60) - GX - 44;
+    const COLS = wide ? 5 : narrow ? 3 : 4, CELL = Math.floor(GW / COLS), ROWH = CELL + 70;
     let grid = null;
     const names = new ScrollList({
       x: LX, y: TOP, w: LW, h: BOTTOM - TOP, rowH: LROW, count: groups.length,

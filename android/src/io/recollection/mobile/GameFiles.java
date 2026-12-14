@@ -264,6 +264,10 @@ final class GameFiles {
             }
         }
         if (!required.isEmpty()) throw new IOException("Select the extracted viewer/public folder containing data, ui, lib and live2d.");
+        File parent = stage.getParentFile();
+        if (parent != null && parent.getUsableSpace() < 4L * 1024 * 1024 * 1024) {
+            throw new IOException("Not enough free space to import the base game (at least 4 GB free required).");
+        }
         mkdir(stage);
         copyTree(resolver, tree, rootId, stage, progress, 0, cancelled);
         if (!validBase(stage)) throw new IOException("Select the extracted viewer/public folder containing data, ui, lib and live2d.");

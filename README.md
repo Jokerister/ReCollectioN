@@ -41,12 +41,12 @@ A fan-made **Windows desktop**, **Android**, and **browser** edition of the offl
 > Your installed game, settings, and save profile live in the `Local/` folder next to `ReCollectioN.exe`. Keep `Local/` with the executable if you move the folder.
 
 > [!NOTE]
-> The v0.4.6 Windows launcher is unsigned. Windows SmartScreen may report an unknown publisher. Download from this repository's Releases page and compare the ZIP with its `.zip.sha256` file to verify that it matches the published archive. You can also use the browser edition below with your Windows security settings in place.
+> The v0.4.7 Windows launcher is unsigned. Windows SmartScreen may report an unknown publisher. Download from this repository's Releases page and compare the ZIP with its `.zip.sha256` file to verify that it matches the published archive. You can also use the browser edition below with your Windows security settings in place.
 
 ### Browser edition
 
 1. Install [Node.js](https://nodejs.org/) if needed.
-2. Download [`ReCollectioN-0.4.6-browser.zip`](https://github.com/Jokerister/ReCollectioN/releases/download/v0.4.6/ReCollectioN-0.4.6-browser.zip) and extract the entire ZIP.
+2. Download [`ReCollectioN-0.4.7-browser.zip`](https://github.com/Jokerister/ReCollectioN/releases/download/v0.4.7/ReCollectioN-0.4.7-browser.zip) and extract the entire ZIP.
 3. Extract the [Kumiko7 v1.2 base archive](https://github.com/Kumiko7/rezelos-port/releases/tag/v1.2), or use an existing extracted copy. Keep both `.7z` parts together and start extraction from `.001`.
 4. Run `Play-in-browser.bat` and paste the path to the extracted game folder or its `viewer/public` folder. Keep the terminal window open while playing. If the browser does not open, visit `http://127.0.0.1:52954/`.
 
@@ -56,7 +56,7 @@ The browser edition includes the viewer and translation. Download new browser ZI
 
 ## Quick Start (Android)
 
-1. Download **`ReCollectioN-Android-0.2.12.apk`** from **[Releases](https://github.com/Jokerister/ReCollectioN/releases)** *(requires **Android 8.0+** and an up-to-date **Android System WebView**; optionally verify the APK against `.apk.sha256`)*.
+1. Download **`ReCollectioN-Android-0.2.13.apk`** from **[Releases](https://github.com/Jokerister/ReCollectioN/releases)** *(requires **Android 8.0+** and an up-to-date **Android System WebView**; optionally verify the APK against `.apk.sha256`)*.
 2. Install the APK on your device. Installing a newer APK over an older ReCollectioN release keeps your installed base game and saves intact *(keep the same signing key across upgrades)*.
 3. Open **ReCollectioN** and tap **Install**. The launcher downloads the ~3.05 GB [Kumiko7 v1.2 base archive](https://github.com/Kumiko7/rezelos-port/releases/tag/v1.2), verifies SHA-256 hashes, unpacks the assets, and installs the add-on *(keep ~8 GB free storage for downloading and unpacking)*. Transfers run in a foreground notification service with **Cancel** and resume support.
 4. Tap **Play** once setup finishes — the game runs completely offline in Android WebView.
@@ -110,7 +110,7 @@ Requires Windows x64, **.NET 8 SDK**, **Node.js + npm**, **Python 3.10+** (`tool
 
 ```powershell
 python -m pip install -r tools/requirements.txt
-.\Build-Release.ps1 -Version 0.4.6
+.\Build-Release.ps1 -Version 0.4.7
 ```
 
 The build writes the Windows and browser ZIPs and their `.sha256` files into `out/`. The Windows ZIP bundles the launcher, translated add-on, release catalog, third-party notices, and standalone `7za.exe` with its source archive. The browser ZIP bundles the viewer, translated add-on, and the two readable launch scripts. No copyrighted game media or raw game data is stored in this repository.

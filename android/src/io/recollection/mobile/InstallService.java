@@ -70,7 +70,19 @@ public final class InstallService extends Service {
             cancelFlag = new AtomicBoolean(false);
         }
         notifyListener();
-        context.startForegroundService(new Intent(context, InstallService.class).setAction(ACTION_INSTALL));
+        try {
+            context.startForegroundService(new Intent(context, InstallService.class).setAction(ACTION_INSTALL));
+        } catch (RuntimeException error) {
+            synchronized (LOCK) {
+                busy = false;
+                status = "installError";
+                problem = "Could not start background install service: " + error.getMessage();
+                progressText = null;
+                progressPercent = -1;
+            }
+            notifyListener();
+            return false;
+        }
         return true;
     }
 
@@ -86,7 +98,19 @@ public final class InstallService extends Service {
             cancelFlag = new AtomicBoolean(false);
         }
         notifyListener();
-        context.startForegroundService(new Intent(context, InstallService.class).setAction(ACTION_IMPORT).setData(tree));
+        try {
+            context.startForegroundService(new Intent(context, InstallService.class).setAction(ACTION_IMPORT).setData(tree));
+        } catch (RuntimeException error) {
+            synchronized (LOCK) {
+                busy = false;
+                status = "installError";
+                problem = "Could not start background import service: " + error.getMessage();
+                progressText = null;
+                progressPercent = -1;
+            }
+            notifyListener();
+            return false;
+        }
         return true;
     }
 
@@ -108,7 +132,9 @@ public final class InstallService extends Service {
             return START_NOT_STICKY;
         }
         NotificationManager manager = getSystemService(NotificationManager.class);
-        manager.createNotificationChannel(new NotificationChannel(CHANNEL_ID, "Game installation", NotificationManager.IMPORTANCE_LOW));
+        if (manager != null) {
+            manager.createNotificationChannel(new NotificationChannel(CHANNEL_ID, "Game installation", NotificationManager.IMPORTANCE_LOW));
+        }
         startForeground(NOTIFICATION_ID, buildNotification("Preparing…", -1));
         if (ACTION_INSTALL.equals(action)) {
             new Thread(this::runInstall, "recollection-install-svc").start();
@@ -192,7 +218,7 @@ public final class InstallService extends Service {
         if (forceNotify || now - lastNotifyNs >= 500000000L) {
             lastNotifyNs = now;
             NotificationManager manager = getSystemService(NotificationManager.class);
-            manager.notify(NOTIFICATION_ID, buildNotification(message, percent));
+            if (manager != null) manager.notify(NOTIFICATION_ID, buildNotification(message, percent));
         }
     }
 
