@@ -128,7 +128,7 @@ export class Player extends EventTarget {
     this.app.stage.hitArea = { contains: () => true };
     this.app.stage.on('pointertap', e => this.onTap(e));
     this.app.stage.on('pointerdown', e => {
-      if (e.data.button === 1 && !this.backlog?.isOpen && !this.blockInput?.()) this.toggleHideUi();
+      if (e.data.pointerType === 'mouse' && e.data.button === 1 && !this.backlog?.isOpen && !this.blockInput?.()) this.toggleHideUi();
     });
   }
 
@@ -355,15 +355,15 @@ export class Player extends EventTarget {
     // a choice is held and dragged (holdChoice); the tap that ends the drag which picked it is not a tap
     if (this.swallowTap) { this.swallowTap = false; return; }
     if (this.pendingChoice) return;
-    this.tap();
+    this.tap(e.data.pointerType === 'touch' && document.body.classList.contains('android'));
   }
 
   // a tap (or Space / Enter): finishes the typing, advances a line that waits for the player; between lines (play mode) it
   // fast-forwards the transitions until the next line is ready. A choice is picked by side (onTap), not by this.
-  tap() {
+  tap(waitForLine = false) {
     if (this.pendingChoice) return;
     if (this.wake) return this.wake('tap');
-    if (this.tapSkips) setSkipping(true);
+    if (this.tapSkips && !waitForLine) setSkipping(true);
   }
 
   // Ctrl (play mode): straight to the next line. The typing, the transitions and a playing clip end at once; a line that is

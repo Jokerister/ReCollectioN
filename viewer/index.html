@@ -10,6 +10,7 @@
   <script>
     {
       const params = new URLSearchParams(location.search);
+      if (params.get('platform') === 'android') window.recollectionProbe = { phase: 'html', section: 0, line: 0, taps: 0 };
       if (['dev', 'compare', 'detect', 'framing'].some(key => params.has(key))) document.body.className = 'dev';
       globalThis.__L2D_LINEAR = params.get('l2dlinear') === '1';
       let saved;

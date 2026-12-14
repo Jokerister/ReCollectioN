@@ -15,6 +15,7 @@
 // Opening and closing play the adv_talk_log_ui animator's clips on anim_root (extract_ui_anims.py from the APK): _entry
 // fades the whole window in over 0.33 s (eased), _out fades it out, _stay / _wait hold it at 1 / 0.
 // Not from the client: right-click closes it (the client's own close is the 閉じる button, which also works).
+import { playMedia } from './media-lifecycle.js';
 import * as PIXI from 'pixi.js';
 import { loadPrefab, loadClip, TMPText } from './unityui.js';
 import { W, H, releaseMedia } from './stage.js';
@@ -306,7 +307,7 @@ export class Backlog {
         const cleanup = () => { if (this.voiceAudio === a) this.voiceAudio = null; releaseMedia(a); };
         a.onended = cleanup;
         a.onerror = cleanup;
-        a.play().catch(cleanup);
+        playMedia(a).catch(cleanup);
         return;
       }
     }

@@ -498,6 +498,9 @@
       <button type="button" id="choose" hidden></button>
       <button type="button" id="check" hidden></button>
       <button type="button" id="cancel" hidden></button>
+      <button type="button" id="resume" hidden></button>
+      <button type="button" id="browser" hidden></button>
+      <button type="button" id="diagnostics" hidden></button>
     </div>
   </article>
 </main>
@@ -515,6 +518,7 @@ const labels = {
     installError: 'Installation failed. You can retry.', playError: 'The game could not start.',
     extractBase: 'Extracting game assets…', extractAddOn: 'Extracting the add-on…', extractLauncher: 'Updating the launcher…', verify: 'Verifying', download: 'Downloading',
     musicOn: 'Mute music', musicOff: 'Unmute music',
+    resume: 'Resume after interruption', browser: 'Open in browser', diagnostics: 'Diagnostics',
   },
   ru: {
     language: 'Язык', launcher: 'Лаунчер', base: 'База игры', addOn: 'Дополнение', missing: 'Не установлено', local: 'Локальная папка',
@@ -527,6 +531,7 @@ const labels = {
     installError: 'Установка не завершилась. Можно повторить попытку.', playError: 'Не удалось запустить игру.',
     extractBase: 'Распаковываем ресурсы игры…', extractAddOn: 'Распаковываем дополнение…', extractLauncher: 'Обновляем лаунчер…', verify: 'Проверяем', download: 'Загружаем',
     musicOn: 'Выключить музыку', musicOff: 'Включить музыку',
+    resume: 'Продолжить после сбоя', browser: 'Открыть в браузере', diagnostics: 'Диагностика',
   },
   ja: {
     language: '言語', launcher: 'ランチャー', base: 'ゲーム本体', addOn: '追加パック', missing: '未インストール', local: 'ローカルフォルダー',
@@ -539,16 +544,22 @@ const labels = {
     installError: 'インストールできませんでした。再試行できます。', playError: 'ゲームを起動できませんでした。',
     extractBase: 'ゲームデータを展開中…', extractAddOn: '追加パックを展開中…', extractLauncher: 'ランチャーを更新中…', verify: '確認中', download: 'ダウンロード中',
     musicOn: 'BGMをオフ', musicOff: 'BGMをオン',
+    resume: '中断した場面から再開', browser: 'ブラウザーで開く', diagnostics: '診断',
   },
 };
 
 const byId = id => document.getElementById(id);
+const host = window.chrome?.webview ?? {
+  postMessage: message => window.ReCollectioNLauncher.postMessage(message),
+  addEventListener: (type, listener) => window.addEventListener('recollection-launcher-state', listener),
+};
 const actions = ['play', 'install', 'choose', 'check', 'cancel'];
-for (const id of actions) byId(id).onclick = () => window.chrome.webview.postMessage(id);
+const mobileActions = ['resume', 'browser', 'diagnostics'];
+for (const id of [...actions, ...mobileActions]) byId(id).onclick = () => host.postMessage(id);
 
 const langButtons = Array.from(document.querySelectorAll('.lang-pills button'));
 for (const btn of langButtons) {
-  btn.onclick = () => window.chrome.webview.postMessage('lang:' + btn.dataset.lang);
+  btn.onclick = () => host.postMessage('lang:' + btn.dataset.lang);
 }
 
 const bgm = byId('bgm');
@@ -556,8 +567,22 @@ const musicBtn = byId('music-toggle');
 const BGM_VOLUME = 0.18;
 let bgmFadeFrame = 0;
 let bgmShouldPlay = false;
+const androidLauncher = !window.chrome?.webview;
+let foreground = true;
 
-musicBtn.onclick = () => window.chrome.webview.postMessage('toggle-music');
+function bgmAllowed() {
+  return bgmShouldPlay && (!androidLauncher || (foreground && !document.hidden));
+}
+
+if (androidLauncher) {
+  window.recollectionSetForeground = value => {
+    foreground = value;
+    updateBgm(bgmShouldPlay);
+  };
+  document.addEventListener('visibilitychange', () => updateBgm(bgmShouldPlay));
+}
+
+musicBtn.onclick = () => host.postMessage('toggle-music');
 
 function fadeBgm(target, duration, onDone) {
   cancelAnimationFrame(bgmFadeFrame);
@@ -577,11 +602,14 @@ function fadeBgm(target, duration, onDone) {
 
 function updateBgm(shouldPlay) {
   bgmShouldPlay = shouldPlay;
-  if (shouldPlay) {
+  if (androidLauncher && (!foreground || document.hidden)) {
+    cancelAnimationFrame(bgmFadeFrame);
+    bgm.pause();
+  } else if (shouldPlay) {
     if (bgm.paused) {
       bgm.volume = 0;
       bgm.play().then(() => {
-        if (bgmShouldPlay) fadeBgm(BGM_VOLUME, 800);
+        if (bgmAllowed()) fadeBgm(BGM_VOLUME, 800);
       }).catch(() => {});
     } else if (Math.abs(bgm.volume - BGM_VOLUME) > 0.01) {
       fadeBgm(BGM_VOLUME, 400);
@@ -594,7 +622,7 @@ function updateBgm(shouldPlay) {
 }
 
 function resumeOnGesture() {
-  if (bgmShouldPlay && bgm.paused) updateBgm(true);
+  if (bgmAllowed() && bgm.paused) updateBgm(true);
 }
 window.addEventListener('pointerdown', resumeOnGesture, { once: true });
 window.addEventListener('keydown', resumeOnGesture, { once: true });
@@ -665,11 +693,11 @@ function render(s) {
     pct.textContent = '';
   }
 
-  byId('status').textContent = transfer
+  byId('status').textContent = s.statusText || (transfer
     ? l[transfer.phase] + (transfer.name ? ' ' + transfer.name : '') +
       (transfer.total ? ' · ' + format(transfer.current) + ' / ' + format(transfer.total) : '')
     : l[s.status] || (s.canInstall ? l.available + ' · ' + l.size + ' ' + format(s.packageBytes)
-                                   : s.canPlay ? l.ready : l.start);
+                                   : s.canPlay ? l.ready : l.start));
 
   byId('detail').hidden = !s.error;
   byId('detail').textContent = s.error || '';
@@ -685,11 +713,15 @@ function render(s) {
   ].filter(Boolean).join(' · ');
 
   for (const id of actions) {
-    byId(id).hidden = id === 'play' ? !s.canPlay : id === 'install' ? !s.canInstall : id === 'cancel' ? !s.busy : s.opening;
+    byId(id).hidden = id === 'play' ? !s.canPlay : id === 'install' ? !s.canInstall : id === 'cancel' ? !s.busy || s.cancelAvailable === false : s.opening;
     byId(id).disabled = id === 'check' ? s.checking || s.busy : id === 'choose' ? s.busy : false;
     byId(id).textContent = id === 'install' && s.canPlay ? l.update : l[id];
   }
   byId('install').classList.toggle('primary', !s.canPlay);
+  for (const id of mobileActions) {
+    byId(id).hidden = !s.mobile || (id !== 'diagnostics' && !s.canPlay) || (id === 'resume' && !s.canResume);
+    byId(id).textContent = l[id];
+  }
 }
 
 let revealed = false;
@@ -703,8 +735,8 @@ bgImg.src = 'https://recollection.invalid/bg.jpg';
 bgImg.decode().then(reveal, reveal);
 setTimeout(reveal, 150);
 
-window.chrome.webview.addEventListener('message', event => render(event.data));
-window.chrome.webview.postMessage('ready');
+host.addEventListener('message', event => render(event.data ?? event.detail));
+host.postMessage('ready');
 </script>
 </body>
 </html>

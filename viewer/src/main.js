@@ -54,6 +54,9 @@ window.PIXI = PIXI;   // pixi-live2d-display expects it
 
 const $ = s => document.querySelector(s);
 const params = new URLSearchParams(location.search);
+const android = params.get('platform') === 'android';
+if (android) document.body.classList.add('android');
+const probe = android ? (window.recollectionProbe ??= { phase: 'module', section: 0, line: 0, taps: 0 }) : null;
 // Two faces: the story menu (default), which lists only the sections rebuilt from the recordings and plays them like the
 // game; and the developer view (?dev, and every unattended run: ?compare=, ?detect, ?framing) with every section,
 // server data and calibration included, and the comparison pane
@@ -73,13 +76,23 @@ const esc = t => String(t ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '
 const clean = t => String(t || '').replace(/\[♪\]/g, '').trim();
 
 async function main() {
-  const app = new PIXI.Application({ width: W, height: H, backgroundColor: 0x000000, preserveDrawingBuffer: true,
-                                     antialias: true, autoDensity: false });
+  if (probe) probe.phase = 'renderer-starting';
+  const app = new PIXI.Application({ width: W, height: H, backgroundColor: 0x000000, preserveDrawingBuffer: !android,
+                                     antialias: !android, resolution: android ? 0.75 : 1, autoDensity: false });
   $('#stage').appendChild(app.view);
+  if (probe) probe.phase = 'loading';
   // The GPU dropping the page's WebGL context (a reset under heavy load) stops all drawing until it is restored, and the
   // Live2D models keep no copy of their textures to upload again: logged, so a freeze can be told apart from one
-  app.view.addEventListener('webglcontextlost', () => console.warn('WebGL context lost'));
-  app.view.addEventListener('webglcontextrestored', () => console.warn('WebGL context restored'));
+  app.view.addEventListener('webglcontextlost', () => {
+    if (probe) probe.contextLost = true;
+    if (android) console.info('RECOLLECTION_CONTEXT_LOST');
+    else console.warn('WebGL context lost');
+  });
+  app.view.addEventListener('webglcontextrestored', () => {
+    if (probe) probe.contextLost = false;
+    if (android) console.info('RECOLLECTION_CONTEXT_RESTORED');
+    else console.warn('WebGL context restored');
+  });
   // A hidden page gets no animation frames, which would freeze the UI clips and
   // the ticker-driven playback (unattended comparison runs, a covered pane).
   // Keep the ticker going from a MessageChannel loop, which isn't throttled.
@@ -172,7 +185,7 @@ async function main() {
     player.skipUnlabelled = !dev;
     player.ownPoints = !dev;
     player.tapSkips = !dev;                // a tap between lines fast-forwards the transitions
-    player.preloadAhead = dev ? 0 : 6;     // the coming lines' assets load while one plays
+    player.preloadAhead = dev || android ? 0 : 6; // avoid decoding several full-size textures simultaneously on phones
     if (!dev) {
       hideOverlay();
       backlog.close();
@@ -697,6 +710,28 @@ async function main() {
     await shell.init();
     shell.history = lineHistory;
     window.viewer.shell = shell;
+    if (android) {
+      probe.phase = 'ready';
+      window.recollectionRendererLost = () => Boolean(app.renderer.gl?.isContextLost());
+      player.addEventListener('line', ({ detail }) => {
+        probe.section = Number(player.section?.id) || 0;
+        probe.line = Number(detail.line.scenario_id) || 0;
+        console.info(`RECOLLECTION_LINE ${Number(player.section?.id)} ${Number(detail.line.scenario_id)}`);
+      });
+      app.stage.on('pointertap', () => { probe.taps++; console.info('RECOLLECTION_TAP'); });
+      console.info('RECOLLECTION_VIEWER_READY');
+      if (params.get('resume') === '1' && shell.saves.auto) shell.loadSave(shell.saves.auto);
+    }
+    if (android) window.recollectionBack = () => {
+      if (app.renderer.gl?.isContextLost()) return false;
+      if (backlog.isOpen) { backlog.close(); return true; }
+      if (player.uiHidden) { player.toggleHideUi(false); return true; }
+      if (shell.active || shell.screen !== 'game') {
+        if (shell.screen === 'home' && !shell.dialogs.length) return false;
+        shell.back();
+      } else shell.openMenu();
+      return true;
+    };
     player.menuAlways = true;                          // the in-game MENU button, prologue included
     player.openMenu = () => shell.openMenu();
     player.blockInput = () => shell.active;            // taps on the shell never reach the story
@@ -811,6 +846,7 @@ async function main() {
 }
 
 main().catch(e => {
+  if (probe) probe.phase = 'startup-error';
   console.error(e);
   startup?.remove();
   const error = document.createElement('pre');

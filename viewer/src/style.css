@@ -125,6 +125,7 @@ body.play:not(.ambient-off) #ambient-bg { display: block; }
 body.play #stage { position: relative; z-index: 1; width: min(100vw, 75vh); max-height: 100vh; aspect-ratio: 3 / 4; box-shadow: 0 0 64px rgba(0, 0, 0, 0.85); }
 body.play.wide-stage #stage { width: min(100vw, 100vh); max-height: 100vh; aspect-ratio: 1 / 1; }
 body.play #stage canvas { cursor: default; touch-action: none; user-select: none; -webkit-user-select: none; }
+body.android #stage { -webkit-tap-highlight-color: transparent; -webkit-touch-callout: none; }
 
 #startup {
   position: fixed;

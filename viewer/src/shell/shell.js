@@ -12,6 +12,7 @@
 //
 // The home character uses the game's actual Live2D models (viewer/public/live2d/<id>); characters are listed on the
 // home-character screen. The text table and the sprites come from the extraction (extract_shell.py).
+import { playMedia } from '../media-lifecycle.js';
 import * as PIXI from 'pixi.js';
 import { CHARACTERS, DEFAULT_CHARACTER, getCharacter } from './characters.js';
 import { Progression } from './progress.js';
@@ -942,7 +943,7 @@ export class Shell {
     };
     a.onended = done;
     a.onerror = done;
-    a.play().then(() => { if (!settled && this.homeAudio === a && level && m?.animator) m.animator.startTalk(null, level); }).catch(done);
+    playMedia(a).then(() => { if (!settled && this.homeAudio === a && level && m?.animator) m.animator.startTalk(null, level); }).catch(done);
     if (balloon) {
       if (x.t) this.say(balloon, tr(x.t), who, true);
       else this.unsay(balloon);
@@ -2488,7 +2489,7 @@ export class Shell {
           let done = false;
           const fin = () => { if (done) return; done = true; if (audioDone === fin) audioDone = null; releaseMedia(a); r(); };
           audioDone = fin;
-          a.onended = fin; a.onerror = fin; a.play().catch(fin);
+          a.onended = fin; a.onerror = fin; playMedia(a).catch(fin);
         });
       }
       if (my === seq) { playing?.classList.remove('on'); playing = null; audio = null; }
@@ -2991,6 +2992,11 @@ export class Shell {
   // ---- save / load ----
   // Capture the stage without dialogue, so the thumbnail works in every language.
   capture() {
+    if (document.body.classList.contains('android')) {
+      // Reading the WebGL framebuffer on the UI thread can stall mobile drivers.
+      const name = this.stage.bgName;
+      return !name ? null : name.startsWith('adv_pic_') ? `/pic/${name}.png` : this.thumbUrl(name);
+    }
     const gui = this.player.gui?.view;
     const shellVisible = this.layer.visible, guiVisible = gui?.visible;
     try {

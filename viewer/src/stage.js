@@ -1,5 +1,6 @@
 // Scene layers below the UI: background, Live2D character card, anime movie.
 // Plus audio: looping BGM (loop points from the .awb) and voice with lip sync.
+import { playMedia, stopTrackingMedia } from './media-lifecycle.js';
 import * as PIXI from 'pixi.js';
 import { skipping } from './clock.js';
 import { Live2DModel } from 'pixi-live2d-display/cubism4';
@@ -59,6 +60,7 @@ export const family = id => (NPC.test(id) ? id.replace(/\d+$/, '') : id.match(/^
 // Tear down any Web Audio / MediaStream / live-set hooks and immediately release the element's Chromium WebMediaPlayer.
 export function releaseMedia(a) {
   if (!a) return;
+  stopTrackingMedia(a);
   const rel = a.__release;
   a.__release = null;
   if (rel) { try { rel(); } catch {} }
@@ -762,11 +764,11 @@ export class Stage {
     video.src = `/movie/${name}.webm`;
     video.playsInline = true;
     const black = new PIXI.Graphics().beginFill(0).drawRect(-180, 0, 1440, H).endFill();
-    const frame = this.clipFrame(PIXI.Texture.from(video), geometry);
+    const frame = this.clipFrame(PIXI.Texture.from(video, { resourceOptions: { autoPlay: false } }), geometry);
     this.movieSprite = frame[0];
     this.movieLayer.addChild(black, ...frame);
     video.onended = () => { this.stopMovie(); onEnd?.(); };
-    video.play().catch(() => onEnd?.());
+    playMedia(video).catch(() => onEnd?.());
     this.movie = video;
     return video;
   }
@@ -789,12 +791,13 @@ export class Stage {
   async holdMovie(t) {
     const v = this.movie;
     if (!v) return null;
+    stopTrackingMedia(v);
     v.pause();
     v.currentTime = t;
     await new Promise(r => v.addEventListener('seeked', r, { once: true }));
     this.movieSprite.texture.baseTexture.resource.update();
     this.app.render();
-    return () => v.play().catch(() => {});
+    return () => playMedia(v).catch(() => {});
   }
 
   stopMovie() {
@@ -854,9 +857,9 @@ export class Stage {
     a.addEventListener('ended', () => {
       if (this.bgm !== a) return;
       a.currentTime = loop ? loop.start : 0;
-      a.play().catch(() => {});
+      playMedia(a).catch(() => {});
     });
-    a.play().catch(() => {});
+    playMedia(a).catch(() => {});
     this.bgm = a;
   }
 
@@ -868,12 +871,12 @@ export class Stage {
     a.loop = name.endsWith('_loop');
     if (a.loop) {
       (this.seLoops ||= []).push(a);
-      a.play().catch(() => {});
+      playMedia(a).catch(() => {});
     } else {
       const cleanup = () => releaseMedia(a);
       a.addEventListener('ended', cleanup, { once: true });
       a.addEventListener('error', cleanup, { once: true });
-      a.play().catch(cleanup);
+      playMedia(a).catch(cleanup);
     }
   }
 
@@ -978,7 +981,7 @@ export class Stage {
       this.voiceFinish = done;
       a.onended = () => done(a.duration || 0);
       a.onerror = () => done(0);
-      a.play().then(() => { if (!settled && this.voice === a) anim?.startTalk(null, level); }).catch(() => done(0));
+      playMedia(a).then(() => { if (!settled && this.voice === a) anim?.startTalk(null, level); }).catch(() => done(0));
     });
   }
 
@@ -990,7 +993,7 @@ export class Stage {
     const cleanup = () => { if (this.voice === a) this.voice = null; releaseMedia(a); };
     a.onended = cleanup;
     a.onerror = cleanup;
-    a.play().catch(cleanup);
+    playMedia(a).catch(cleanup);
   }
 
   // the speed mode scales the game's clock (text, waits, motions, effects); clips, music,

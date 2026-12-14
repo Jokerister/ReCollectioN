@@ -5,6 +5,7 @@
 // borders, fonts and text colours come from the dumped prefabs (viewer/tools/extract_shell.py); positions are the
 // prefabs' RectTransforms converted to a top-left origin. Where the client has no screen for something (save slots, the
 // sound sliders) the widgets reuse its parts: dialog base, common buttons, slider, check box.
+import { playMedia } from '../media-lifecycle.js';
 import * as PIXI from 'pixi.js';
 import { TMPText, loadClip } from '../unityui.js';
 import { W, H, releaseMedia, setAmbientBg } from '../stage.js';
@@ -105,7 +106,7 @@ export function click(kind = 'decide') {
     const cleanup = () => releaseMedia(a);
     a.addEventListener('ended', cleanup, { once: true });
     a.addEventListener('error', cleanup, { once: true });
-    a.play().catch(cleanup);
+    playMedia(a).catch(cleanup);
   } catch { /* no audio */ }
 }
 
@@ -363,7 +364,7 @@ export function applyDisplaySettings(app, stage, { player = null, backlog = null
   if (stage) stage.wideStage = wide;
   if (app && document.body.classList.contains('play')) {
     const rw = wide ? 1440 : W;
-    if (app.renderer.width !== rw || app.renderer.height !== H) {
+    if (app.renderer.screen.width !== rw || app.renderer.screen.height !== H) {
       app.renderer.resize(rw, H);
     }
     app.stage.x = wide ? (rw - W) / 2 : 0;
