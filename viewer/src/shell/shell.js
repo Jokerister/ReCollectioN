@@ -183,14 +183,19 @@ export class Shell {
     if (!CHARACTERS.some(c => c.id === settings.homeChara)) settings.homeChara = DEFAULT_CHARACTER;
     this.app.stage.addChild(this.layer);
     this.applyAudioSettings();
-    // The desktop host enables audio when the title screen ends. Browsers wait for a gesture.
+    // The desktop host and Android WebView enable audio automatically when the title screen ends. Browsers wait for a gesture,
+    // and we still attach a one-shot gesture listener on non-desktop hosts as a safety net for strict OEM WebViews.
     if (!desktopWindow) {
       const unlock = () => {
         window.removeEventListener('pointerdown', unlock, true);
         window.removeEventListener('keydown', unlock, true);
         this.unlockAudio();
+        if (this.stage.audioCtx?.state === 'suspended') this.stage.audioCtx.resume().catch(() => {});
+        if (this.screen && this.screen !== 'game' && (!this.stage.bgm || this.stage.bgm.paused)) {
+          this.homeMusic();
+        }
       };
-      if (navigator.userActivation?.hasBeenActive) unlock();
+      if (navigator.userActivation?.hasBeenActive && !window.ReCollectioNAndroid) unlock();
       else {
         window.addEventListener('pointerdown', unlock, true);
         window.addEventListener('keydown', unlock, true);
@@ -330,6 +335,7 @@ export class Shell {
   }
 
   unlockAudio() {
+    if (this.stage.audioCtx?.state === 'suspended') this.stage.audioCtx.resume().catch(() => {});
     if (this.unlocked) return;
     this.unlocked = true;
     const greet = this.pendingGreet;

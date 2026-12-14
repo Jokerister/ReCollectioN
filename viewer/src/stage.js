@@ -900,7 +900,12 @@ export class Stage {
       a.currentTime = loop ? loop.start : 0;
       playMedia(a).catch(() => {});
     });
-    playMedia(a).catch(() => {});
+    playMedia(a).catch(() => {
+      if (this.bgm === a) {
+        this.bgm = null;
+        this.bgmName = null;
+      }
+    });
     this.bgm = a;
   }
 

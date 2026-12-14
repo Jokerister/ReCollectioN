@@ -540,6 +540,33 @@
     .promo { flex-wrap: wrap; }
     .promo-text { flex-basis: calc(100% - 76px); }
   }
+  .patch-note {
+    margin-top: 9px;
+    padding: 8px 11px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(109, 227, 166, 0.10);
+    border: 1px solid rgba(109, 227, 166, 0.30);
+    font-size: 0.81rem;
+    line-height: 1.32;
+    color: #d9f9e8;
+  }
+  .patch-note-icon {
+    flex-shrink: 0;
+    font-size: 0.92rem;
+    line-height: 1;
+  }
+  .patch-note-text {
+    flex: 1;
+    min-width: 0;
+  }
+  .patch-note .promo-close {
+    width: 24px;
+    height: 24px;
+    font-size: 16px;
+  }
   [hidden] { display: none !important; }
 </style>
 </head>
@@ -630,6 +657,11 @@
       <button type="button" class="promo-link" id="promo-open"></button>
       <button type="button" class="promo-close" id="promo-close" aria-label="Dismiss">×</button>
     </div>
+    <div class="patch-note" id="patch-note" hidden>
+      <span class="patch-note-icon" aria-hidden="true">🔊</span>
+      <span class="patch-note-text" id="patch-note-text"></span>
+      <button type="button" class="promo-close" id="patch-note-close" aria-label="Dismiss">×</button>
+    </div>
   </article>
 </main>
 
@@ -647,8 +679,9 @@ const labels = {
     extractBase: 'Extracting game assets…', extractAddOn: 'Extracting the add-on…', extractLauncher: 'Updating the launcher…', verify: 'Verifying', download: 'Downloading',
     musicOn: 'Mute music', musicOff: 'Unmute music',
     more: 'More', resume: 'Resume after interruption', browser: 'Open in browser', storage: 'Storage', diagnostics: 'Diagnostics',
-    promoNew: 'NEW', promoAndroid: 'Android version is now available', promoPc: 'Windows PC version is also available',
+    promoNew: 'NEW', promoAndroid: 'Android version available (v0.2.12 — audio fixed)', promoPc: 'Windows PC version is also available',
     promoAction: 'Download ↗', promoDismiss: 'Dismiss',
+    audioFixNote: 'v0.2.12 — Android audio issue fixed (music & voices now play right away).',
   },
   ru: {
     language: 'Язык', launcher: 'Лаунчер', base: 'База игры', addOn: 'Дополнение', missing: 'Не установлено', local: 'Локальная папка',
@@ -662,8 +695,9 @@ const labels = {
     extractBase: 'Распаковываем ресурсы игры…', extractAddOn: 'Распаковываем дополнение…', extractLauncher: 'Обновляем лаунчер…', verify: 'Проверяем', download: 'Загружаем',
     musicOn: 'Выключить музыку', musicOff: 'Включить музыку',
     more: 'Дополнительно', resume: 'Продолжить после сбоя', browser: 'Открыть в браузере', storage: 'Хранилище', diagnostics: 'Диагностика',
-    promoNew: 'NEW', promoAndroid: 'Вышла версия для Android', promoPc: 'Также доступна версия для ПК (Windows)',
+    promoNew: 'NEW', promoAndroid: 'Доступна версия для Android (v0.2.12 — звук исправлен)', promoPc: 'Также доступна версия для ПК (Windows)',
     promoAction: 'Скачать ↗', promoDismiss: 'Скрыть',
+    audioFixNote: 'v0.2.12 — Исправлена проблема со звуком на Android (музыка и голоса работают сразу).',
   },
   ja: {
     language: '言語', launcher: 'ランチャー', base: 'ゲーム本体', addOn: '追加パック', missing: '未インストール', local: 'ローカルフォルダー',
@@ -677,8 +711,9 @@ const labels = {
     extractBase: 'ゲームデータを展開中…', extractAddOn: '追加パックを展開中…', extractLauncher: 'ランチャーを更新中…', verify: '確認中', download: 'ダウンロード中',
     musicOn: 'BGMをオフ', musicOff: 'BGMをオン',
     more: 'その他', resume: '中断した場面から再開', browser: 'ブラウザーで開く', storage: 'ストレージ', diagnostics: '診断',
-    promoNew: 'NEW', promoAndroid: 'Android版が利用可能になりました', promoPc: 'Windows PC版も利用できます',
+    promoNew: 'NEW', promoAndroid: 'Android版が利用可能（v0.2.12 — 音声修正済み）', promoPc: 'Windows PC版も利用できます',
     promoAction: 'ダウンロード ↗', promoDismiss: '閉じる',
+    audioFixNote: 'v0.2.12 — Android版の音声不具合を修正しました（BGMとボイスがすぐ再生されます）。',
   },
 };
 
@@ -709,6 +744,14 @@ byId('promo-close').onclick = () => {
   promoDismissed = true;
   try { localStorage.setItem(PROMO_KEY, '1'); } catch {}
   byId('promo').hidden = true;
+};
+const PATCH_NOTE_KEY = 'recollection.notice.audiofix.0212';
+let patchDismissed = false;
+try { patchDismissed = localStorage.getItem(PATCH_NOTE_KEY) === '1'; } catch {}
+byId('patch-note-close').onclick = () => {
+  patchDismissed = true;
+  try { localStorage.setItem(PATCH_NOTE_KEY, '1'); } catch {}
+  byId('patch-note').hidden = true;
 };
 
 const langButtons = Array.from(document.querySelectorAll('.lang-pills button'));
@@ -778,8 +821,8 @@ function updateBgm(shouldPlay) {
 function resumeOnGesture() {
   if (bgmAllowed() && bgm.paused) updateBgm(true);
 }
-window.addEventListener('pointerdown', resumeOnGesture, { once: true });
-window.addEventListener('keydown', resumeOnGesture, { once: true });
+window.addEventListener('pointerdown', resumeOnGesture, { passive: true });
+window.addEventListener('keydown', resumeOnGesture);
 
 function setDot(id, state) {
   const el = byId(id);
@@ -898,6 +941,11 @@ function render(s) {
   byId('promo-close').setAttribute('aria-label', l.promoDismiss);
   byId('promo-close').title = l.promoDismiss;
   byId('promo').hidden = promoDismissed || Boolean(s.busy) || Boolean(s.opening);
+
+  byId('patch-note-text').textContent = l.audioFixNote;
+  byId('patch-note-close').setAttribute('aria-label', l.promoDismiss);
+  byId('patch-note-close').title = l.promoDismiss;
+  byId('patch-note').hidden = !s.mobile || patchDismissed || Boolean(s.busy) || Boolean(s.opening);
 }
 
 let revealed = false;

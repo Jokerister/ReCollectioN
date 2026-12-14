@@ -764,7 +764,7 @@ async function main() {
     }
     startup?.remove();
     $('#stage-wrap').inert = false;
-    if (desktopWindow) shell.unlockAudio();
+    if (desktopWindow || window.ReCollectioNAndroid) shell.unlockAudio();
     shell.warm();
   }
 

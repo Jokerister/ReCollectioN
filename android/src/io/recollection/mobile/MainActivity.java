@@ -5,12 +5,8 @@ import android.app.ActivityManager;
 import android.app.AlertDialog;
 import android.content.ClipData;
 import android.content.ClipboardManager;
-import android.content.Context;
 import android.content.pm.PackageManager;
 import android.content.res.AssetManager;
-import android.media.AudioAttributes;
-import android.media.AudioFocusRequest;
-import android.media.AudioManager;
 import android.os.Build;
 import android.content.Intent;
 import android.graphics.Color;
@@ -54,7 +50,7 @@ public final class MainActivity extends Activity {
     private String pendingExportJson;
     private static final String SETUP_HOST = "recollection.invalid";
     private static final String SETUP_URL = "https://" + SETUP_HOST + "/startup.html";
-    private static final String VERSION = "0.2.11";
+    private static final String VERSION = "0.2.12";
     private static final Pattern GAME_TRACE = Pattern.compile("RECOLLECTION_(?:VIEWER_READY|TAP|CONTEXT_LOST|CONTEXT_RESTORED|LINE [0-9]{1,9} [0-9]{1,9})");
     private WebView game, launcher;
     private JSONObject catalog;
@@ -66,9 +62,6 @@ public final class MainActivity extends Activity {
     private int nativeTouches;
     private String lastProbe;
     private String status, problem;
-    private AudioManager audioManager;
-    private AudioFocusRequest audioFocusRequest;
-    private boolean audioFocusLost;
 
     private static final class ResolvedRoots {
         final File[] roots;
@@ -141,7 +134,6 @@ public final class MainActivity extends Activity {
                 catch (Throwable ignored) {}
             }
         }
-        audioManager = (AudioManager) getSystemService(Context.AUDIO_SERVICE);
         InstallService.setListener(installListener);
         showLauncher();
     }
@@ -618,7 +610,6 @@ public final class MainActivity extends Activity {
         ViewerBundle bundle = viewerBundle();
         game = new WebView(this);
         game.setBackgroundColor(Color.BLACK);
-        requestAudioFocus();
         configure(game);
         game.addJavascriptInterface(new GameBridge(), "ReCollectioNAndroid");
         game.setWebViewClient(new WebViewClient() {
@@ -935,7 +926,6 @@ public final class MainActivity extends Activity {
     private void leaveGame(WebView current) {
         if (game != current) return;
         game = null;
-        abandonAudioFocus();
         gameKeepScreenOn = false;
         updateKeepScreenOn();
         clearFileChooser();
@@ -996,48 +986,9 @@ public final class MainActivity extends Activity {
         });
     }
 
-    private final AudioManager.OnAudioFocusChangeListener audioFocusListener = focusChange -> {
-        if (focusChange == AudioManager.AUDIOFOCUS_GAIN) {
-            audioFocusLost = false;
-            if (foreground && game != null) syncMedia(game);
-        } else if (focusChange == AudioManager.AUDIOFOCUS_LOSS
-                || focusChange == AudioManager.AUDIOFOCUS_LOSS_TRANSIENT
-                || focusChange == AudioManager.AUDIOFOCUS_LOSS_TRANSIENT_CAN_DUCK) {
-            audioFocusLost = true;
-            syncMedia(game);
-            if (focusChange == AudioManager.AUDIOFOCUS_LOSS) abandonAudioFocus();
-        }
-    };
-
-    private void requestAudioFocus() {
-        if (audioManager == null) return;
-        if (audioFocusRequest == null) {
-            AudioAttributes attrs = new AudioAttributes.Builder()
-                    .setUsage(AudioAttributes.USAGE_GAME)
-                    .setContentType(AudioAttributes.CONTENT_TYPE_MOVIE)
-                    .build();
-            audioFocusRequest = new AudioFocusRequest.Builder(AudioManager.AUDIOFOCUS_GAIN)
-                    .setAudioAttributes(attrs)
-                    .setAcceptsDelayedFocusGain(true)
-                    .setOnAudioFocusChangeListener(audioFocusListener, ui)
-                    .build();
-        }
-        int res = audioManager.requestAudioFocus(audioFocusRequest);
-        audioFocusLost = (res == AudioManager.AUDIOFOCUS_REQUEST_FAILED);
-    }
-
-    private void abandonAudioFocus() {
-        if (audioManager != null && audioFocusRequest != null) {
-            try { audioManager.abandonAudioFocusRequest(audioFocusRequest); }
-            catch (Throwable ignored) {}
-        }
-        audioFocusLost = false;
-    }
-
     private void syncMedia(WebView view) {
         if (view != null) {
-            boolean active = foreground && (view != game || !audioFocusLost);
-            view.evaluateJavascript("window.recollectionSetForeground?.(" + active + ")", null);
+            view.evaluateJavascript("window.recollectionSetForeground?.(" + foreground + ")", null);
         }
     }
 
@@ -1046,7 +997,6 @@ public final class MainActivity extends Activity {
         syncMedia(game);
         syncMedia(launcher);
         if (game != null) {
-            abandonAudioFocus();
             trace("MEDIA_BACKGROUND");
             game.onPause();
         }
@@ -1058,7 +1008,6 @@ public final class MainActivity extends Activity {
         foreground = true;
         if (game != null) {
             game.onResume();
-            requestAudioFocus();
             applySystemBars(true);
             trace("MEDIA_FOREGROUND");
         }
