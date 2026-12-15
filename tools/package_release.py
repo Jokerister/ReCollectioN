@@ -10,7 +10,7 @@ import shutil
 import subprocess
 from tempfile import TemporaryDirectory
 from urllib.request import Request, urlopen
-from zipfile import ZipFile, ZipInfo, ZIP_DEFLATED
+from zipfile import ZipFile, ZipInfo, ZIP_DEFLATED, ZIP_STORED
 
 from build_fonts import build_fonts
 
@@ -51,11 +51,11 @@ def fetch_dependencies():
                     raise
 
 
-def add_tree(archive, source, destination, pattern="*"):
+def add_tree(archive, source, destination, pattern="*", compress_type=ZIP_DEFLATED):
     for file in sorted(source.rglob(pattern)):
         if file.is_file():
             relative = file.relative_to(source).as_posix()
-            archive.write(file, f"{destination}/{relative}")
+            archive.write(file, f"{destination}/{relative}", compress_type=compress_type)
 
 
 def add_dependency_notices(archive):
@@ -145,9 +145,12 @@ def build(
         build_fonts(DOWNLOADS, fonts)
 
         add_on = work / f"ReCollectioN-AddOn-{version}.zip"
+        movie_dir = ROOT / "content/movie"
         with ZipFile(add_on, "w", ZIP_DEFLATED, compresslevel=6) as archive:
             add_tree(archive, dist, "viewer/dist")
             add_tree(archive, content, "Update/i18n", "*.json")
+            if movie_dir.is_dir():
+                add_tree(archive, movie_dir, "Update/movie", "*.webm", compress_type=ZIP_STORED)
             add_tree(archive, fonts, "Update/fonts")
         add_on_out = OUT / add_on.name
         shutil.copy2(add_on, add_on_out)

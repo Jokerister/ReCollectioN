@@ -1,6 +1,7 @@
 import * as PIXI from 'pixi.js';
 import { loadUI } from './unityui.js';
-import { Stage, W, H } from './stage.js';
+import { Stage, W, H, releaseMedia } from './stage.js';
+import { playMedia } from './media-lifecycle.js';
 import { Player } from './player.js';
 import { Backlog } from './backlog.js';
 import { Shell } from './shell/shell.js';
@@ -61,17 +62,83 @@ const probe = android ? (window.recollectionProbe ??= { phase: 'module', section
 // game; and the developer view (?dev, and every unattended run: ?compare=, ?detect, ?framing) with every section,
 // server data and calibration included, and the comparison pane
 const dev = document.body.classList.contains('dev');
+const opening = $('#opening');
 const startup = $('#startup');
-const startupReady = startup && !('skipped' in startup.dataset) ? new Promise(resolve => {
+let skipOpening = null;
+if (android) {
+  window.recollectionBack = () => {
+    if (opening && opening.isConnected && !opening.hidden) { skipOpening?.(); return true; }
+    return false;
+  };
+}
+const openingReady = (opening && !opening.hidden) ? new Promise(resolve => {
+  const video = $('#opening-video');
+  const skipBtn = $('#opening-skip');
+  const unmuteBtn = $('#opening-unmute');
+  let settled = false;
+  const finish = () => {
+    if (settled) return;
+    settled = true;
+    skipOpening = null;
+    window.removeEventListener('keydown', onKey, true);
+    window.ReCollectioNAndroid?.setKeepScreenOn?.(false);
+    releaseMedia(video);
+    const done = () => { opening.remove(); resolve(); };
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) done();
+    else opening.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 220, fill: 'forwards' }).finished.then(done, done);
+  };
+  skipOpening = finish;
+  const onKey = e => {
+    if (e.key === ' ' || e.key === 'Enter' || e.key === 'Escape') {
+      e.preventDefault();
+      e.stopPropagation();
+      finish();
+    }
+  };
+  const enableSound = e => {
+    e?.stopPropagation?.();
+    if (!video) return;
+    video.muted = false;
+    video.volume = Math.max(0, Math.min(1, settings.bgm ?? 0.8));
+    if (unmuteBtn) unmuteBtn.hidden = true;
+    if (video.paused) playMedia(video).catch(finish);
+  };
+  window.addEventListener('keydown', onKey, true);
+  skipBtn?.addEventListener('click', e => { e.stopPropagation(); finish(); }, { once: true });
+  unmuteBtn?.addEventListener('click', enableSound);
+  video?.addEventListener('click', () => {
+    if (video.muted) enableSound();
+    else finish();
+  });
+  if (!video) { finish(); return; }
+  video.src = '/movie/opening.webm';
+  video.volume = Math.max(0, Math.min(1, settings.bgm ?? 0.8));
+  video.addEventListener('ended', finish, { once: true });
+  video.addEventListener('error', finish, { once: true });
+  window.ReCollectioNAndroid?.setKeepScreenOn?.(true);
+  playMedia(video).catch(err => {
+    if (settled) return;
+    if (err?.name === 'NotAllowedError') {
+      video.muted = true;
+      if (unmuteBtn) unmuteBtn.hidden = false;
+      playMedia(video).catch(finish);
+    } else {
+      finish();
+    }
+  });
+}) : Promise.resolve();
+
+const startupReady = openingReady.then(() => (startup && !('skipped' in startup.dataset) ? new Promise(resolve => {
+  delete startup.dataset.waiting;
+  startup.dataset.started = performance.now();
   const advance = () => {
     clearTimeout(timer);
     startup.removeEventListener('startupskip', advance);
     resolve();
   };
-  const remaining = 2800 - (performance.now() - Number(startup.dataset.started));
-  const timer = setTimeout(advance, Math.max(0, remaining));
+  const timer = setTimeout(advance, 2800);
   startup.addEventListener('startupskip', advance, { once: true });
-}) : Promise.resolve();
+}) : Promise.resolve()));
 const esc = t => String(t ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
 const clean = t => String(t || '').replace(/\[♪\]/g, '').trim();
 
@@ -736,6 +803,7 @@ async function main() {
       if (params.get('resume') === '1' && shell.saves.auto) shell.loadSave(shell.saves.auto);
     }
     if (android) window.recollectionBack = () => {
+      if (opening && opening.isConnected && !opening.hidden) { skipOpening?.(); return true; }
       if (app.renderer.gl?.isContextLost()) return false;
       if (backlog.isOpen) { backlog.close(); return true; }
       if (player.uiHidden) { player.toggleHideUi(false); return true; }
@@ -764,7 +832,7 @@ async function main() {
     }
     startup?.remove();
     $('#stage-wrap').inert = false;
-    if (desktopWindow || window.ReCollectioNAndroid) shell.unlockAudio();
+    if (desktopWindow || window.ReCollectioNAndroid || navigator.userActivation?.hasBeenActive) shell.unlockAudio();
     shell.warm();
   }
 

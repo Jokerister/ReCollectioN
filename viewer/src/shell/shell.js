@@ -187,6 +187,7 @@ export class Shell {
     // and we still attach a one-shot gesture listener on non-desktop hosts as a safety net for strict OEM WebViews.
     if (!desktopWindow) {
       const unlock = () => {
+        if (document.getElementById('opening') || document.getElementById('startup')) return;
         window.removeEventListener('pointerdown', unlock, true);
         window.removeEventListener('keydown', unlock, true);
         this.unlockAudio();
@@ -195,7 +196,8 @@ export class Shell {
           this.homeMusic();
         }
       };
-      if (navigator.userActivation?.hasBeenActive && !window.ReCollectioNAndroid) unlock();
+      if (navigator.userActivation?.hasBeenActive && !window.ReCollectioNAndroid &&
+          !document.getElementById('opening') && !document.getElementById('startup')) unlock();
       else {
         window.addEventListener('pointerdown', unlock, true);
         window.addEventListener('keydown', unlock, true);

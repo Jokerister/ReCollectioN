@@ -53,7 +53,7 @@ public final class MainActivity extends Activity {
     private String pendingExportJson;
     private static final String SETUP_HOST = "recollection.invalid";
     private static final String SETUP_URL = "https://" + SETUP_HOST + "/startup.html";
-    private static final String VERSION = "0.2.14";
+    private static final String VERSION = "0.2.15";
     private static final Pattern GAME_TRACE = Pattern.compile("RECOLLECTION_(?:VIEWER_READY|TAP|CONTEXT_LOST|CONTEXT_RESTORED|LINE [0-9]{1,9} [0-9]{1,9})");
     private WebView game, launcher;
     private JSONObject catalog;
@@ -1101,6 +1101,7 @@ public final class MainActivity extends Activity {
             case "js": case "mjs": mime = "text/javascript"; break;
             case "json": mime = "application/json"; break;
             case "webm": mime = "video/webm"; break;
+            case "mp4": mime = "video/mp4"; break;
             case "ogg": case "opus": mime = "audio/ogg"; break;
             case "fnt": mime = "application/xml"; break;
             default: mime = MimeTypeMap.getSingleton().getMimeTypeFromExtension(ext);

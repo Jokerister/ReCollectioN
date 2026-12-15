@@ -4,7 +4,7 @@ The Android launcher uses the same release catalog as the Windows launcher. It d
 
 ## Install on a phone
 
-1. Install `ReCollectioN-Android-0.2.14.apk` (or update over a previous install) to keep your installed base and saves. Android 8 or later and an up-to-date Android System WebView are required. Keep the same signing key when updating between builds.
+1. Install `ReCollectioN-Android-0.2.15.apk` (or update over a previous install) to keep your installed base and saves. Android 8 or later and an up-to-date Android System WebView are required. Keep the same signing key when updating between builds.
 2. Open **ReCollectioN** and tap **Install game**. The base download is about 3.05 GB. Have about 8 GB free for downloading and unpacking. Downloads and unpacking run in a foreground notification service with a **Cancel** button, so switching apps briefly does not drop progress. If a download is interrupted or cancelled, tap **Install game** again to resume the remaining bytes.
 3. Tap **Play offline**. Android Back opens or closes the in-game menu during a scene, returns to the previous in-game screen elsewhere, and opens the launcher from the game's home screen. **Check for updates** installs newer catalog content after verifying it. An existing installation can still play without visiting the update server.
 4. To reuse an existing base, tap **Import an extracted base** instead and select `viewer/public`. Then tap **Install game** to download only the viewer and the translation. Files are copied into local app storage for offline play.

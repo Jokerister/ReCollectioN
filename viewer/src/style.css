@@ -142,6 +142,54 @@ body.play.android.wide-stage #stage {
   width: min(calc(100vw - env(safe-area-inset-left, 0px) - env(safe-area-inset-right, 0px)), calc(100dvh - env(safe-area-inset-top, 0px) - env(safe-area-inset-bottom, 0px)));
 }
 
+#opening {
+  position: fixed;
+  inset: 0;
+  z-index: 101;
+  background: #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  user-select: none;
+  -webkit-user-select: none;
+}
+#opening[hidden] { display: none; }
+#opening-video {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: contain;
+  background: #000;
+}
+.opening-controls {
+  position: absolute;
+  right: max(18px, env(safe-area-inset-right, 0px));
+  bottom: max(18px, env(safe-area-inset-bottom, 0px));
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+.opening-controls button {
+  padding: 9px 18px;
+  border-radius: 999px;
+  border: 1px solid rgba(243, 185, 221, 0.55);
+  background: rgba(20, 14, 34, 0.78);
+  color: #f9f3ff;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  backdrop-filter: blur(8px);
+}
+.opening-controls button:hover:not(:disabled) {
+  border-color: #f3b9dd;
+  background: rgba(38, 26, 62, 0.88);
+}
+.opening-controls button[hidden] { display: none; }
+.opening-controls span { display: none; }
+html[lang="en"] .opening-controls span[lang="en"],
+html[lang="ru"] .opening-controls span[lang="ru"],
+html[lang="ja"] .opening-controls span[lang="ja"] { display: inline; }
+
 #startup {
   position: fixed;
   inset: 0;
@@ -151,6 +199,8 @@ body.play.android.wide-stage #stage {
   color: #f9f3ff;
   background: #0b0816;
 }
+#startup[data-waiting] { visibility: hidden; }
+#startup[data-waiting]::before { animation: none; }
 body.dev #startup { display: none; }
 #startup::before {
   content: "";

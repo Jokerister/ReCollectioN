@@ -20,6 +20,21 @@
       document.documentElement.lang = valid(requested) ? requested : valid(saved) ? saved : 'en';
     }
   </script>
+  <section id="opening" aria-label="Opening video" hidden>
+    <video id="opening-video" playsinline preload="auto"></video>
+    <div class="opening-controls">
+      <button id="opening-unmute" type="button" hidden>
+        <span lang="en">Tap for sound</span>
+        <span lang="ru">Включить звук</span>
+        <span lang="ja">タップで音声オン</span>
+      </button>
+      <button id="opening-skip" type="button">
+        <span lang="en">Skip</span>
+        <span lang="ru">Пропустить</span>
+        <span lang="ja">スキップ</span>
+      </button>
+    </div>
+  </section>
   <section id="startup" aria-labelledby="startup-title">
     <h1 id="startup-title"><span>Re:</span>Zero <small>Lost in Memories</small></h1>
     <p class="startup-edition">ReCollectioN</p>
@@ -34,9 +49,19 @@
   </section>
   <script>
     {
+      const opening = document.getElementById('opening');
       const startup = document.getElementById('startup');
-      if (document.body.classList.contains('dev')) startup.remove();
-      else {
+      const resume = new URLSearchParams(location.search).get('resume') === '1';
+      if (document.body.classList.contains('dev')) {
+        opening?.remove();
+        startup?.remove();
+      } else {
+        if (resume) {
+          opening?.remove();
+        } else if (opening) {
+          opening.hidden = false;
+          if (startup) startup.dataset.waiting = '';
+        }
         startup.dataset.started = performance.now();
         document.getElementById('startup-skip').addEventListener('click', () => {
           startup.dataset.skipped = '';
