@@ -6,7 +6,9 @@ import android.app.AlertDialog;
 import android.content.ClipData;
 import android.content.ClipboardManager;
 import android.content.pm.PackageManager;
+import android.content.res.AssetFileDescriptor;
 import android.content.res.AssetManager;
+import android.media.AudioManager;
 import android.os.Build;
 import android.content.Intent;
 import android.graphics.Color;
@@ -20,6 +22,7 @@ import android.view.WindowInsetsController;
 import android.view.WindowManager;
 import android.webkit.*;
 import java.io.*;
+import java.nio.channels.FileChannel;
 import java.nio.charset.StandardCharsets;
 import java.util.Collections;
 import java.util.HashMap;
@@ -50,7 +53,7 @@ public final class MainActivity extends Activity {
     private String pendingExportJson;
     private static final String SETUP_HOST = "recollection.invalid";
     private static final String SETUP_URL = "https://" + SETUP_HOST + "/startup.html";
-    private static final String VERSION = "0.2.13";
+    private static final String VERSION = "0.2.14";
     private static final Pattern GAME_TRACE = Pattern.compile("RECOLLECTION_(?:VIEWER_READY|TAP|CONTEXT_LOST|CONTEXT_RESTORED|LINE [0-9]{1,9} [0-9]{1,9})");
     private WebView game, launcher;
     private JSONObject catalog;
@@ -115,6 +118,7 @@ public final class MainActivity extends Activity {
 
     @Override public void onCreate(Bundle saved) {
         super.onCreate(saved);
+        setVolumeControlStream(AudioManager.STREAM_MUSIC);
         base = new File(getFilesDir(), "base");
         addOns = new File(getFilesDir(), "addons");
         BaseInstaller.recover(base);
@@ -188,6 +192,7 @@ public final class MainActivity extends Activity {
     private void showLauncher() {
         launcher = new WebView(this);
         configure(launcher);
+        launcher.setWebChromeClient(new WebChromeClient());
         launcher.setBackgroundColor(0xff0c0916);
         launcher.addJavascriptInterface(new LauncherBridge(), "ReCollectioNLauncher");
         launcher.setWebViewClient(new WebViewClient() {
@@ -197,12 +202,14 @@ public final class MainActivity extends Activity {
             }
             @Override public WebResourceResponse shouldInterceptRequest(WebView view, WebResourceRequest request) {
                 Uri url = request.getUrl();
+                String method = request.getMethod();
+                boolean head = "HEAD".equals(method);
                 if (!"https".equals(url.getScheme()) || !SETUP_HOST.equals(url.getHost()) || url.getPort() != -1 ||
-                        url.getUserInfo() != null || !"GET".equals(request.getMethod())) return error(403, "Forbidden");
+                        url.getUserInfo() != null || (!head && !"GET".equals(method))) return error(403, "Forbidden");
                 String file = url.getPath();
-                if ("/startup.html".equals(file)) return asset("startup.html");
-                if ("/bg.jpg".equals(file)) return asset("launcher-background.jpg");
-                if ("/bgm.ogg".equals(file)) return asset("launcher-music.ogg");
+                if ("/startup.html".equals(file)) return asset(getAssets(), "startup.html", head);
+                if ("/bg.jpg".equals(file)) return asset(getAssets(), "launcher-background.jpg", head);
+                if ("/bgm.ogg".equals(file)) return assetRange(getAssets(), "launcher-music.ogg", head, request.getRequestHeaders());
                 return error(404, "Not Found");
             }
         });
@@ -624,7 +631,7 @@ public final class MainActivity extends Activity {
         requestNotificationPermission();
         try {
             String url = GameBrowserService.open((path, head, headers) -> {
-                WebResourceResponse result = gameResource(bundle, roots, path, head, headers);
+                WebResourceResponse result = gameResource(bundle, roots, path, head, headers, false);
                 if ("/".equals(path) || "/index.html".equals(path)) {
                     record(diagnostics, viewerDocument("BROWSER", result, addon.getName()));
                 }
@@ -688,7 +695,7 @@ public final class MainActivity extends Activity {
                 String method = request.getMethod();
                 if (!method.equals("GET") && !method.equals("HEAD")) return error(405, "Method Not Allowed");
                 String path = request.getUrl().getPath();
-                WebResourceResponse result = gameResource(bundle, roots, path, method.equals("HEAD"), request.getRequestHeaders());
+                WebResourceResponse result = gameResource(bundle, roots, path, method.equals("HEAD"), request.getRequestHeaders(), true);
                 if (request.isForMainFrame()) {
                     trace(viewerDocument("WEBVIEW", result, addon.getName()));
                 }
@@ -755,6 +762,8 @@ public final class MainActivity extends Activity {
         setContentView(game);
         postApplySystemBars(true);
         if (previousLauncher != null) {
+            previousLauncher.onPause();
+            previousLauncher.loadUrl("about:blank");
             previousLauncher.removeJavascriptInterface("ReCollectioNLauncher");
             previousLauncher.destroy();
         }
@@ -816,7 +825,7 @@ public final class MainActivity extends Activity {
     }
 
     private static WebResourceResponse gameResource(ViewerBundle bundle, ResolvedRoots roots, String path,
-                                                    boolean head, Map<String, String> headers) {
+                                                    boolean head, Map<String, String> headers, boolean forWebView) {
         boolean index = path == null || path.isEmpty() || path.equals("/") || path.equals("/index.html");
         if (bundle != null && (index || path.startsWith("/assets/"))) {
             String name = index ? "/index.html" : path;
@@ -825,12 +834,12 @@ public final class MainActivity extends Activity {
             String type = mime(name);
             Map<String, String> metadata = new HashMap<>();
             metadata.put("Cache-Control", "no-cache");
-            metadata.put("Content-Length", Integer.toString(data.length));
+            if (!forWebView) metadata.put("Content-Length", Integer.toString(data.length));
             if (index) metadata.put("X-ReCollectioN-Source", "bundled");
             return new WebResourceResponse(type, type.startsWith("text/") ? "UTF-8" : null,
                     200, "OK", metadata, head ? empty() : new ByteArrayInputStream(data));
         }
-        return resource(roots, index ? "/" : path, head, headers);
+        return resource(roots, index ? "/" : path, head, headers, forWebView);
     }
 
     private static boolean local(Uri url) {
@@ -847,10 +856,6 @@ public final class MainActivity extends Activity {
         settings.setMediaPlaybackRequiresUserGesture(false);
     }
 
-    private WebResourceResponse asset(String path) {
-        return asset(getAssets(), path, false);
-    }
-
     private static WebResourceResponse asset(AssetManager assets, String path, boolean head) {
         try {
             String type = mime(path);
@@ -863,14 +868,49 @@ public final class MainActivity extends Activity {
         catch (IOException error) { return error(404, "Not Found"); }
     }
 
-    private static WebResourceResponse resource(ResolvedRoots roots, String path, boolean head, Map<String, String> headers) {
+    private static WebResourceResponse assetRange(AssetManager assets, String path, boolean head, Map<String, String> request) {
+        long size = -1;
+        try (AssetFileDescriptor afd = assets.openFd(path)) {
+            size = afd.getLength();
+        } catch (IOException ignored) {}
+        String requested = rangeHeader(request);
+        String mimeType = mime(path);
+        String encoding = mimeType.startsWith("text/") || mimeType.equals("application/json") ? "UTF-8" : null;
+        try {
+            if (size >= 0) {
+                long[] range = size == 0 ? null : parseRange(requested, size);
+                if (size == 0 || range == null) {
+                    return buildRangeResponse(mimeType, encoding, "no-cache", size, null, requested, true, empty());
+                }
+                InputStream body = head ? empty() : new WebViewRangeStream(assets.open(path), size, range[1]);
+                return buildRangeResponse(mimeType, encoding, "no-cache", size, range, requested, true, body);
+            }
+            byte[] bytes;
+            try (InputStream raw = assets.open(path); ByteArrayOutputStream out = new ByteArrayOutputStream()) {
+                byte[] buf = new byte[16384];
+                for (int n; (n = raw.read(buf)) != -1;) out.write(buf, 0, n);
+                bytes = out.toByteArray();
+            }
+            long total = bytes.length;
+            long[] range = total == 0 ? null : parseRange(requested, total);
+            if (total == 0 || range == null) {
+                return buildRangeResponse(mimeType, encoding, "no-cache", total, null, requested, true, empty());
+            }
+            InputStream body = head ? empty() : new WebViewRangeStream(new ByteArrayInputStream(bytes), total, range[1]);
+            return buildRangeResponse(mimeType, encoding, "no-cache", total, range, requested, true, body);
+        } catch (IOException error) {
+            return error(404, "Not Found");
+        }
+    }
+
+    private static WebResourceResponse resource(ResolvedRoots roots, String path, boolean head, Map<String, String> headers, boolean forWebView) {
         if (path == null || !path.startsWith("/") || path.contains("\\") || path.indexOf('\0') >= 0) return error(400, "Bad Request");
         for (String part : path.split("/")) if (part.startsWith(".")) return error(400, "Bad Request");
         String name = path.equals("/") ? "index.html" : path.substring(1);
         for (int i = 0; i < roots.roots.length; i++) try {
             File file = new File(roots.roots[i], name).getCanonicalFile();
             if (file.getPath().startsWith(roots.prefixes[i]) && file.isFile()) {
-                return stream(file, path, head, headers);
+                return stream(file, path, head, headers, forWebView);
             }
         } catch (IOException error) { return error(500, "Read Error"); }
         return error(404, "Not Found");
@@ -884,77 +924,178 @@ public final class MainActivity extends Activity {
                 path.startsWith("/lib/") || path.startsWith("/fonts/");
     }
 
-    private static WebResourceResponse stream(File file, String path, boolean head, Map<String, String> request) throws IOException {
-        long size = file.length();
-        String requested = null;
-        if (request != null) {
-            for (Map.Entry<String, String> header : request.entrySet()) {
-                if (header.getKey() != null && header.getKey().equalsIgnoreCase("Range")) requested = header.getValue();
-            }
+    private static String rangeHeader(Map<String, String> request) {
+        if (request == null) return null;
+        for (Map.Entry<String, String> header : request.entrySet()) {
+            if (header.getKey() != null && header.getKey().equalsIgnoreCase("Range")) return header.getValue();
         }
-        String mimeType = mime(file.getName());
-        String encoding = mimeType.startsWith("text/") || mimeType.equals("application/json") ? "UTF-8" : null;
+        return null;
+    }
+
+    private static long[] parseRange(String requested, long size) {
+        long start = 0, end = size - 1;
+        if (requested == null) return new long[]{start, end};
+        Matcher m = RANGE.matcher(requested);
+        try {
+            if (!m.matches() || (m.group(1).isEmpty() && m.group(2).isEmpty())) return null;
+            if (!m.group(1).isEmpty()) {
+                start = Long.parseLong(m.group(1));
+                if (!m.group(2).isEmpty()) end = Math.min(end, Long.parseLong(m.group(2)));
+            } else {
+                start = Math.max(0, size - Long.parseLong(m.group(2)));
+            }
+            return start <= end ? new long[]{start, end} : null;
+        } catch (NumberFormatException invalid) {
+            return null;
+        }
+    }
+
+    private static WebResourceResponse buildRangeResponse(String mimeType, String encoding, String cacheControl,
+                                                          long size, long[] range, String requested,
+                                                          boolean forWebView, InputStream body) {
         Map<String, String> headers = new HashMap<>();
         headers.put("Accept-Ranges", "bytes");
-        headers.put("Cache-Control", isImmutablePath(path) ? "public, max-age=86400" : "no-cache");
+        headers.put("Cache-Control", cacheControl);
         if (size == 0) {
             if (requested != null) {
                 headers.put("Content-Range", "bytes */0");
                 return new WebResourceResponse("text/plain", "UTF-8", 416, "Range Not Satisfiable", headers, empty());
             }
-            headers.put("Content-Length", "0");
+            if (!forWebView) headers.put("Content-Length", "0");
             return new WebResourceResponse(mimeType, encoding, 200, "OK", headers, empty());
         }
-        long start = 0, end = size - 1;
-        if (requested != null) {
-            Matcher m = RANGE.matcher(requested);
-            try {
-                if (!m.matches() || (m.group(1).isEmpty() && m.group(2).isEmpty())) throw new NumberFormatException();
-                if (!m.group(1).isEmpty()) {
-                    start = Long.parseLong(m.group(1));
-                    if (!m.group(2).isEmpty()) end = Math.min(end, Long.parseLong(m.group(2)));
-                } else start = Math.max(0, size - Long.parseLong(m.group(2)));
-                if (start > end) throw new NumberFormatException();
-            } catch (NumberFormatException invalid) {
-                headers.put("Content-Range", "bytes */" + size);
-                return new WebResourceResponse("text/plain", "UTF-8", 416, "Range Not Satisfiable", headers, empty());
-            }
-            headers.put("Content-Range", "bytes " + start + "-" + end + "/" + size);
+        if (range == null) {
+            headers.put("Content-Range", "bytes */" + size);
+            return new WebResourceResponse("text/plain", "UTF-8", 416, "Range Not Satisfiable", headers, empty());
         }
+        long start = range[0], end = range[1];
         long length = end - start + 1;
-        headers.put("Content-Length", Long.toString(length));
+        if (requested != null) headers.put("Content-Range", "bytes " + start + "-" + end + "/" + size);
+        // AndroidStreamReaderURLLoader computes Content-Length from available() and AddHeader()s WebResourceResponse headers.
+        if (!forWebView) headers.put("Content-Length", Long.toString(length));
+        return new WebResourceResponse(mimeType, encoding,
+                requested == null ? 200 : 206, requested == null ? "OK" : "Partial Content", headers, body);
+    }
+
+    /**
+     * Stream presented to Chromium's AndroidStreamReaderURLLoader: stays at byte 0 because
+     * Chromium skips Range start itself and checks full size via available() before seeking.
+     */
+    static final class WebViewRangeStream extends FilterInputStream {
+        private final FileChannel channel;
+        private final long totalSize;
+        private final long limit;
+        private long position;
+
+        WebViewRangeStream(FileInputStream fileStream, long totalSize, long endInclusive) {
+            super(fileStream);
+            this.channel = fileStream.getChannel();
+            this.totalSize = totalSize;
+            this.limit = Math.min(totalSize, endInclusive + 1);
+        }
+
+        WebViewRangeStream(InputStream in, long totalSize, long endInclusive) {
+            super(in);
+            this.channel = null;
+            this.totalSize = totalSize;
+            this.limit = Math.min(totalSize, endInclusive + 1);
+        }
+
+        @Override public int read() throws IOException {
+            if (position >= limit) return -1;
+            int value = super.read();
+            if (value != -1) position++;
+            return value;
+        }
+
+        @Override public int read(byte[] bytes, int offset, int count) throws IOException {
+            if (count == 0) return 0;
+            if (position >= limit) return -1;
+            int max = (int) Math.min(count, limit - position);
+            int read = super.read(bytes, offset, max);
+            if (read > 0) position += read;
+            return read;
+        }
+
+        @Override public long skip(long count) throws IOException {
+            long target = Math.min(count, Math.max(0, totalSize - position));
+            if (target <= 0) return 0;
+            if (channel != null) {
+                channel.position(position + target);
+                position += target;
+                return target;
+            }
+            long totalSkipped = 0;
+            while (totalSkipped < target) {
+                long skipped = super.skip(target - totalSkipped);
+                if (skipped > 0) {
+                    totalSkipped += skipped;
+                    position += skipped;
+                } else if (super.read() >= 0) {
+                    totalSkipped++;
+                    position++;
+                } else {
+                    break;
+                }
+            }
+            return totalSkipped;
+        }
+
+        @Override public int available() {
+            long avail = position == 0 ? totalSize : Math.max(0, limit - position);
+            return (int) Math.min(Integer.MAX_VALUE, avail);
+        }
+    }
+
+    static WebResourceResponse stream(File file, String path, boolean head, Map<String, String> request, boolean forWebView) throws IOException {
+        long size = file.length();
+        String requested = rangeHeader(request);
+        String mimeType = mime(file.getName());
+        String encoding = mimeType.startsWith("text/") || mimeType.equals("application/json") ? "UTF-8" : null;
+        String cacheControl = isImmutablePath(path) ? "public, max-age=86400" : "no-cache";
+        long[] range = size == 0 ? null : parseRange(requested, size);
+        if (size == 0 || range == null) {
+            return buildRangeResponse(mimeType, encoding, cacheControl, size, null, requested, forWebView, empty());
+        }
+        long start = range[0], end = range[1];
+        long length = end - start + 1;
         InputStream input = empty();
         if (!head) {
             FileInputStream fileStream = new FileInputStream(file);
-            try { fileStream.getChannel().position(start); }
-            catch (IOException error) { fileStream.close(); throw error; }
-            input = new FilterInputStream(fileStream) {
-                private long remaining = length;
-                @Override public int read() throws IOException {
-                    if (remaining == 0) return -1;
-                    int value = super.read();
-                    if (value != -1) remaining--;
-                    return value;
-                }
-                @Override public int read(byte[] bytes, int offset, int count) throws IOException {
-                    if (count == 0) return 0;
-                    if (remaining == 0) return -1;
-                    int read = super.read(bytes, offset, (int) Math.min(count, remaining));
-                    if (read > 0) remaining -= read;
-                    return read;
-                }
-                @Override public long skip(long count) throws IOException {
-                    long skipped = super.skip(Math.min(count, remaining)); remaining -= skipped; return skipped;
-                }
-                @Override public int available() throws IOException { return (int) Math.min(super.available(), remaining); }
-            };
+            if (forWebView) {
+                input = new WebViewRangeStream(fileStream, size, end);
+            } else {
+                try { fileStream.getChannel().position(start); }
+                catch (IOException error) { fileStream.close(); throw error; }
+                input = new FilterInputStream(fileStream) {
+                    private long remaining = length;
+                    @Override public int read() throws IOException {
+                        if (remaining == 0) return -1;
+                        int value = super.read();
+                        if (value != -1) remaining--;
+                        return value;
+                    }
+                    @Override public int read(byte[] bytes, int offset, int count) throws IOException {
+                        if (count == 0) return 0;
+                        if (remaining == 0) return -1;
+                        int read = super.read(bytes, offset, (int) Math.min(count, remaining));
+                        if (read > 0) remaining -= read;
+                        return read;
+                    }
+                    @Override public long skip(long count) throws IOException {
+                        long skipped = super.skip(Math.min(count, remaining)); remaining -= skipped; return skipped;
+                    }
+                    @Override public int available() throws IOException { return (int) Math.min(super.available(), remaining); }
+                };
+            }
         }
-        return new WebResourceResponse(mimeType, encoding,
-                requested == null ? 200 : 206, requested == null ? "OK" : "Partial Content", headers, input);
+        return buildRangeResponse(mimeType, encoding, cacheControl, size, range, requested, forWebView, input);
     }
 
     private static String mime(String name) {
-        String ext = MimeTypeMap.getFileExtensionFromUrl(name).toLowerCase(java.util.Locale.ROOT);
+        int dot = name.lastIndexOf('.');
+        int slash = name.lastIndexOf('/');
+        String ext = dot > slash ? name.substring(dot + 1).toLowerCase(Locale.ROOT) : "";
         String mime;
         switch (ext) {
             case "js": case "mjs": mime = "text/javascript"; break;
@@ -982,6 +1123,8 @@ public final class MainActivity extends Activity {
         if (pendingProbe != null) { ui.removeCallbacks(pendingProbe); pendingProbe = null; }
         if (recoveryDialog != null) recoveryDialog.dismiss();
         showLauncher();
+        current.onPause();
+        current.loadUrl("about:blank");
         current.removeJavascriptInterface("ReCollectioNAndroid");
         current.destroy();
     }

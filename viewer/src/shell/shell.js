@@ -347,6 +347,7 @@ export class Shell {
   homeMusic() {
     if (!this.unlocked) return;
     if (this.stage.bgmName !== settings.homeBgm) this.stage.playBgm(settings.homeBgm);
+    else if (this.stage.bgm?.paused) playMedia(this.stage.bgm).catch(() => {});
   }
 
   // ---- screens ----
@@ -1104,10 +1105,17 @@ export class Shell {
     resetPill.alpha = isDefaultPose() ? 0.55 : 1;
     const showUiPill = hudPill(t('shell_home_show_ui'), () => setZoom(false), { w: 240, accent: true });
     showUiPill.position.set(FW / 2 + 225, 68);
-    const poseHint = labelAt(zoomHud, isAndroid ? t('shell_home_pose_hint_mobile') : t('shell_home_pose_hint_pc'),
-      FW / 2, 128, { size: 24, color: '#e8dff5', w: 900, font: 'DB' });
-    poseHint.view.alpha = 0.82;
-    zoomHud.addChild(savePill, resetPill, showUiPill);
+    const hintPill = new PIXI.Container();
+    hintPill.position.set(FW / 2, FH - 68);
+    hintPill.addChild(new PIXI.Graphics()
+      .lineStyle(1.5, 0xb399e3, 0.45)
+      .beginFill(0x1d142d, 0.72)
+      .drawRoundedRect(-280, -23, 560, 46, 23)
+      .endFill());
+    const poseHint = labelAt(hintPill, isAndroid ? t('shell_home_pose_hint_mobile') : t('shell_home_pose_hint_pc'),
+      0, -1, { size: 24, min: 16, color: '#e8dff5', w: 520, font: 'DB' });
+    poseHint.view.alpha = 0.88;
+    zoomHud.addChild(savePill, resetPill, showUiPill, hintPill);
     zoomHud.visible = false;
     zoomHud.alpha = 0;
     zoomHud.interactiveChildren = false;
@@ -2455,7 +2463,7 @@ export class Shell {
       labelAt(ic, monogram, 0, -2, { size: 54, color: '#ffffff', font: 'B' });
     }
     v.addChild(ic);
-    labelAt(v, this.charaTitle(c), 520 + 105, 112 - 66 + 4, { size: 42, color: '#51505a', w: 710, align: 'left', spacing: 1 });
+    labelAt(v, this.charaTitle(c), 520 + 95, 112 - 66 + 4, { size: 42, min: 18, ellipsis: true, color: '#51505a', w: 690, align: 'left', spacing: 1 });
     labelAt(v, tr(c.quote) || t('shell_tap_preview'), 520 - 59 + 40, 112 + 0, { size: 28, color: '#8a8794', w: 460, align: 'left', font: 'DB' });
     // the row (outside the button) previews the look
     base.interactive = true;

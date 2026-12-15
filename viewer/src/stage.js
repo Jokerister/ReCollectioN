@@ -900,7 +900,15 @@ export class Stage {
       a.currentTime = loop ? loop.start : 0;
       playMedia(a).catch(() => {});
     });
-    playMedia(a).catch(() => {
+    a.addEventListener('error', () => {
+      console.error('AUDIO_ERR bgm', name, a.error?.code, a.error?.message || '');
+      if (this.bgm === a) {
+        this.bgm = null;
+        this.bgmName = null;
+      }
+    }, { once: true });
+    playMedia(a).catch(err => {
+      if (err?.name !== 'AbortError') console.error('AUDIO_PLAY_ERR bgm', name, err?.name || err);
       if (this.bgm === a) {
         this.bgm = null;
         this.bgmName = null;
@@ -1026,7 +1034,7 @@ export class Stage {
       };
       this.voiceFinish = done;
       a.onended = () => done(a.duration || 0);
-      a.onerror = () => done(0);
+      a.onerror = () => { console.error('AUDIO_ERR voice', clip, a.error?.code); done(0); };
       playMedia(a).then(() => { if (!settled && this.voice === a) anim?.startTalk(null, level); }).catch(() => done(0));
     });
   }
