@@ -63,7 +63,9 @@ The cross-platform bundle includes the viewer and translation. Saves are stored 
 
 1. Install [Node.js](https://nodejs.org/) *(or `brew install node`)* and **Google Chrome** or **Firefox**.
 2. Download [`ReCollectioN-0.4.8-macOS-Linux-Browser.zip`](https://github.com/Jokerister/ReCollectioN/releases/download/v0.4.8/ReCollectioN-0.4.8-macOS-Linux-Browser.zip) and extract it to any folder.
-3. Double-click **`Play-on-macOS.command`** *(if macOS blocks the `.command` script on first click, Right-click → **Open** once)*.
+3. Double-click **`Play-on-macOS.command`**.
+   - *macOS 12–14*: if blocked on first launch, **Right-click → Open** once.
+   - *macOS 15 Sequoia+*: click **Done** on the warning, open **System Settings → Privacy & Security → Open Anyway**, or run `xattr -d com.apple.quarantine Play-on-macOS.command` once in Terminal.
 4. On first launch, paste the path to your extracted Kumiko7 v1.2 `viewer/public` folder, or press **Enter** to auto-download and extract it into `base/`. The launcher automatically opens Chrome/Firefox and remembers your base path for all future runs.
 
 ### Linux & Steam Deck

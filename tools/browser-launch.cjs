@@ -1,6 +1,7 @@
 const http = require('node:http');
 const https = require('node:https');
 const fs = require('node:fs');
+const os = require('node:os');
 const path = require('node:path');
 const crypto = require('node:crypto');
 const readline = require('node:readline');
@@ -43,10 +44,25 @@ function validPublicDir(dir) {
     return Boolean(dir) && BASE_MARKERS.every(file => fs.existsSync(path.join(dir, file)));
 }
 
+function normalizeUserPath(raw) {
+    if (!raw || typeof raw !== 'string') return null;
+    let s = raw.trim();
+    if ((s.startsWith('"') && s.endsWith('"')) || (s.startsWith("'") && s.endsWith("'"))) {
+        s = s.slice(1, -1);
+    } else if (process.platform !== 'win32') {
+        // Terminal drag-and-drop on macOS/Linux escapes spaces and special characters with backslashes.
+        s = s.replace(/\\(.)/g, '$1');
+    }
+    if (s === '~') s = os.homedir();
+    else if (s.startsWith('~/') || (process.platform === 'win32' && s.startsWith('~\\'))) {
+        s = path.join(os.homedir(), s.slice(2));
+    }
+    return s ? path.resolve(s) : null;
+}
+
 function findBase(folder) {
-    if (!folder || !fs.existsSync(folder)) return null;
-    const clean = path.resolve(folder.trim().replace(/^"(.*)"$/, '$1'));
-    if (!fs.existsSync(clean) || !fs.statSync(clean).isDirectory()) return null;
+    const clean = normalizeUserPath(folder);
+    if (!clean || !fs.existsSync(clean) || !fs.statSync(clean).isDirectory()) return null;
     const layouts = dir => [path.join(dir, 'viewer', 'public'), path.join(dir, 'public'), dir];
     const direct = layouts(clean).find(validPublicDir);
     if (direct) return direct;
@@ -177,6 +193,11 @@ async function downloadVolume(part, destFile) {
         const out = fs.createWriteStream(destFile, { flags: resumed ? 'a' : 'w' });
         res.on('data', chunk => {
             done += chunk.length;
+            if (done > part.size) {
+                out.destroy();
+                res.destroy(new Error(`Download exceeded expected size for ${part.name}.`));
+                return;
+            }
             const now = Date.now();
             if (now - lastLog > 600 || done === part.size) {
                 lastLog = now;
@@ -230,7 +251,15 @@ async function installBase() {
     const publicDir = findBase(stageDir);
     if (!publicDir) throw new Error('Extracted archive did not contain viewer/public base files.');
     fs.rmSync(finalDir, { recursive: true, force: true });
-    fs.renameSync(publicDir, finalDir);
+    try {
+        fs.renameSync(publicDir, finalDir);
+    } catch (err) {
+        if (err && (err.code === 'EPERM' || err.code === 'EBUSY' || err.code === 'EXDEV')) {
+            fs.cpSync(publicDir, finalDir, { recursive: true });
+        } else {
+            throw err;
+        }
+    }
     fs.rmSync(stageDir, { recursive: true, force: true });
     fs.rmSync(dlDir, { recursive: true, force: true });
     saveBasePath(finalDir);
@@ -333,10 +362,21 @@ function launchDetached(cmd, args, fallbackUrl) {
     child.unref();
 }
 
+function launchAttached(cmd, args, fallbackUrl) {
+    const startedAt = Date.now();
+    let failed = false;
+    const child = spawn(cmd, args, { stdio: 'ignore', windowsHide: true });
+    child.on('error', () => {
+        failed = true;
+        console.log(`Open ${fallbackUrl} manually.`);
+    });
+    return { child, startedAt, hasFailed: () => failed };
+}
+
 function openBrowser(url, appMode) {
     if (process.platform === 'win32') {
         launchDetached('cmd.exe', ['/d', '/c', 'start', '""', url], url);
-        return;
+        return null;
     }
     if (process.platform === 'darwin') {
         const home = process.env.HOME || '';
@@ -345,43 +385,51 @@ function openBrowser(url, appMode) {
             .find(p => fs.existsSync(p));
         if (apps) {
             launchDetached('open', ['-a', apps, url], url);
-            return;
+            return null;
         }
         console.log('Tip: Google Chrome or Firefox is recommended on macOS for full .ogg audio and .webm video support.');
         launchDetached('open', [url], url);
-        return;
+        return null;
     }
     if (process.platform === 'linux') {
         const chromiumBins = ['google-chrome', 'google-chrome-stable', 'chromium', 'chromium-browser', 'brave-browser', 'microsoft-edge'];
         const bin = chromiumBins.map(commandExists).find(Boolean);
         if (bin) {
-            const flags = appMode ? [`--app=${url}`, '--start-fullscreen', '--no-first-run', '--disable-session-crashed-bubble'] : [url];
-            launchDetached(bin, flags, url);
-            return;
+            if (appMode) {
+                return launchAttached(bin, [`--app=${url}`, '--start-fullscreen', '--no-first-run', '--disable-session-crashed-bubble'], url);
+            }
+            launchDetached(bin, [url], url);
+            return null;
         }
         const flatpakChromium = ['com.google.Chrome', 'org.chromium.Chromium', 'com.brave.Browser', 'com.microsoft.Edge'].find(flatpakInstalled);
         if (flatpakChromium) {
-            const flags = appMode ? ['run', flatpakChromium, `--app=${url}`, '--start-fullscreen', '--no-first-run'] : ['run', flatpakChromium, url];
-            launchDetached('flatpak', flags, url);
-            return;
+            if (appMode) {
+                return launchAttached('flatpak', ['run', flatpakChromium, `--app=${url}`, '--start-fullscreen', '--no-first-run'], url);
+            }
+            launchDetached('flatpak', ['run', flatpakChromium, url], url);
+            return null;
         }
         const ff = commandExists('firefox');
-        if (ff) { launchDetached(ff, [url], url); return; }
-        if (flatpakInstalled('org.mozilla.firefox')) { launchDetached('flatpak', ['run', 'org.mozilla.firefox', url], url); return; }
+        if (ff) { launchDetached(ff, [url], url); return null; }
+        if (flatpakInstalled('org.mozilla.firefox')) { launchDetached('flatpak', ['run', 'org.mozilla.firefox', url], url); return null; }
         launchDetached('xdg-open', [url], url);
-        return;
+        return null;
     }
     console.log(`Open ${url} manually in Chrome or Firefox.`);
+    return null;
 }
 
 async function main() {
     const opts = parseArgs(process.argv.slice(2));
     const base = opts.forceInstall ? await installBase() : (resolveExistingBase(opts.baseArg) || await promptForBase());
+    const bundledDist = path.join(__dirname, 'viewer', 'dist');
     const roots = [
-        path.join(__dirname, 'viewer', 'dist'),
+        bundledDist,
         path.join(__dirname, 'Update'),
-        path.join(__dirname, '..', 'viewer', 'dist'),
-        path.join(__dirname, '..', 'content'),
+        ...(fs.existsSync(bundledDist) ? [] : [
+            path.join(__dirname, '..', 'viewer', 'dist'),
+            path.join(__dirname, '..', 'content'),
+        ]),
         base,
     ].filter(dir => fs.existsSync(dir)).map(dir => fs.realpathSync(dir));
 
@@ -410,9 +458,19 @@ async function main() {
     const url = `http://${expectedHost}/`;
     console.log(`Serving ReCollectioN from ${base}`);
     console.log(`Open ${url} in Chrome/Firefox (keep this terminal open while playing).`);
-    if (!opts.noOpen) openBrowser(url, opts.appMode);
-
-    const shutdown = () => { server.close(() => process.exit(0)); setTimeout(() => process.exit(0), 500).unref(); };
+    const launched = opts.noOpen ? null : openBrowser(url, opts.appMode);
+    const shutdown = () => {
+        if (launched?.child && !launched.child.killed) {
+            try { launched.child.kill(); } catch { /* ignore exited child */ }
+        }
+        server.close(() => process.exit(0));
+        setTimeout(() => process.exit(0), 500).unref();
+    };
+    if (launched?.child) {
+        launched.child.on('exit', () => {
+            if (!launched.hasFailed() && Date.now() - launched.startedAt >= 3000) shutdown();
+        });
+    }
     process.on('SIGINT', shutdown);
     process.on('SIGTERM', shutdown);
 }
