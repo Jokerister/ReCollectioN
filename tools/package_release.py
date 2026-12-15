@@ -10,7 +10,7 @@ import shutil
 import subprocess
 from tempfile import TemporaryDirectory
 from urllib.request import Request, urlopen
-from zipfile import ZipFile, ZIP_DEFLATED
+from zipfile import ZipFile, ZipInfo, ZIP_DEFLATED
 
 from build_fonts import build_fonts
 
@@ -86,14 +86,22 @@ def add_dependency_notices(archive):
 
 
 def build_browser_bundle(add_on, version):
-    bundle = OUT / f"ReCollectioN-{version}-browser.zip"
+    bundle = OUT / f"ReCollectioN-{version}-macOS-Linux-Browser.zip"
     with TemporaryDirectory(prefix="browser-", dir=OUT) as directory:
         temp = Path(directory) / bundle.name
         with ZipFile(add_on) as source, ZipFile(temp, "w", ZIP_DEFLATED, compresslevel=6) as archive:
             for entry in source.infolist():
                 archive.writestr(entry, source.read(entry))
+            archive.write(ROOT / "release" / "base.json", "base.json")
             for name in ("Play-in-browser.bat", "browser-launch.cjs"):
                 archive.write(ROOT / "tools" / name, name)
+            for script in ("Play-on-macOS.command", "Play-on-Linux-SteamDeck.sh"):
+                raw = (ROOT / "tools" / script).read_bytes().replace(b"\r\n", b"\n")
+                info = ZipInfo(script)
+                info.create_system = 3
+                info.external_attr = (0o100755 << 16)
+                info.compress_type = ZIP_DEFLATED
+                archive.writestr(info, raw)
             for name in ("README.md", "THIRD-PARTY.md"):
                 archive.write(ROOT / name, name)
             for license_file in sorted(DOWNLOADS.glob("OFL-*.txt")):

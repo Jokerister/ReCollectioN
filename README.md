@@ -3,7 +3,7 @@
 
 # Re:Zero Lost in Memories — ReCollectioN
 
-A fan-made **Windows desktop**, **Android**, and **browser** edition of the offline story viewer featuring complete English and Russian localization alongside the original Japanese, redesigned launchers, and visual novel quality-of-life enhancements.
+A fan-made **Windows desktop**, **Android**, **macOS**, and **Linux / Steam Deck** edition of the offline story viewer featuring complete English and Russian localization alongside the original Japanese, redesigned launchers, and visual novel quality-of-life enhancements.
 
 ---
 
@@ -41,16 +41,37 @@ A fan-made **Windows desktop**, **Android**, and **browser** edition of the offl
 > Your installed game, settings, and save profile live in the `Local/` folder next to `ReCollectioN.exe`. Keep `Local/` with the executable if you move the folder.
 
 > [!NOTE]
-> The v0.4.7 Windows launcher is unsigned. Windows SmartScreen may report an unknown publisher. Download from this repository's Releases page and compare the ZIP with its `.zip.sha256` file to verify that it matches the published archive. You can also use the browser edition below with your Windows security settings in place.
+> The v0.4.8 Windows launcher is unsigned. Windows SmartScreen may report an unknown publisher. Download from this repository's Releases page and compare the ZIP with its `.zip.sha256` file to verify that it matches the published archive. You can also use the cross-platform browser edition below with your security settings in place.
 
-### Browser edition
+### Cross-Platform Browser Edition (Windows)
 
 1. Install [Node.js](https://nodejs.org/) if needed.
-2. Download [`ReCollectioN-0.4.7-browser.zip`](https://github.com/Jokerister/ReCollectioN/releases/download/v0.4.7/ReCollectioN-0.4.7-browser.zip) and extract the entire ZIP.
-3. Extract the [Kumiko7 v1.2 base archive](https://github.com/Kumiko7/rezelos-port/releases/tag/v1.2), or use an existing extracted copy. Keep both `.7z` parts together and start extraction from `.001`.
-4. Run `Play-in-browser.bat` and paste the path to the extracted game folder or its `viewer/public` folder. Keep the terminal window open while playing. If the browser does not open, visit `http://127.0.0.1:52954/`.
+2. Download [`ReCollectioN-0.4.8-macOS-Linux-Browser.zip`](https://github.com/Jokerister/ReCollectioN/releases/download/v0.4.8/ReCollectioN-0.4.8-macOS-Linux-Browser.zip) and extract the entire ZIP.
+3. Run `Play-in-browser.bat`. On first launch, either paste the path to an existing extracted [Kumiko7 v1.2 base](https://github.com/Kumiko7/rezelos-port/releases/tag/v1.2) (`viewer/public`) or press **Enter** to download and unpack it automatically *(requires 7-Zip on `PATH` for automatic download)*. The path is remembered automatically for future launches.
+4. Keep the terminal window open while playing.
 
-The browser edition includes the viewer and translation. Download new browser ZIPs manually when updates are available. Saves are stored in your browser profile. Use the same profile next time, or move saves between editions with the in-game export and import controls.
+The cross-platform bundle includes the viewer and translation. Saves are stored in your browser profile; use **Settings → Story → Export Save / Import Save** to move progress between editions.
+
+---
+
+## Quick Start (macOS, Linux & Steam Deck)
+
+> [!TIP]
+> Running on Mac, Linux, or Steam Deck requires **Node.js** and a Chromium-based browser (**Google Chrome**, **Chromium**, **Brave**, **Edge**) or **Firefox** for full `.ogg` audio and `.webm` video support *(Safari on macOS lacks Ogg audio support)*. If you want the launcher to auto-download the base archive, also install **7-Zip** (`brew install sevenzip` on macOS, or `7zip`/`p7zip-full` on Linux).
+
+### macOS (Apple Silicon & Intel)
+
+1. Install [Node.js](https://nodejs.org/) *(or `brew install node`)* and **Google Chrome** or **Firefox**.
+2. Download [`ReCollectioN-0.4.8-macOS-Linux-Browser.zip`](https://github.com/Jokerister/ReCollectioN/releases/download/v0.4.8/ReCollectioN-0.4.8-macOS-Linux-Browser.zip) and extract it to any folder.
+3. Double-click **`Play-on-macOS.command`** *(if macOS blocks the `.command` script on first click, Right-click → **Open** once)*.
+4. On first launch, paste the path to your extracted Kumiko7 v1.2 `viewer/public` folder, or press **Enter** to auto-download and extract it into `base/`. The launcher automatically opens Chrome/Firefox and remembers your base path for all future runs.
+
+### Linux & Steam Deck
+
+1. Install **Node.js** and a browser (`google-chrome`, `chromium`, `brave`, `microsoft-edge`, or `firefox`; Flatpak browsers are auto-detected too).
+2. Download and extract [`ReCollectioN-0.4.8-macOS-Linux-Browser.zip`](https://github.com/Jokerister/ReCollectioN/releases/download/v0.4.8/ReCollectioN-0.4.8-macOS-Linux-Browser.zip).
+3. Run **`./Play-on-Linux-SteamDeck.sh`** from a terminal *(or pass `--base /path/to/viewer/public`)*; on first run, paste your base folder path or press **Enter** to auto-download.
+4. **Steam Deck Gaming Mode:** Add `Play-on-Linux-SteamDeck.sh` to Steam as a Non-Steam Game *(from Desktop Mode → Steam → Add a Non-Steam Game)*. When launched from Gaming Mode, it automatically opens a fullscreen Chromium `--app` window (close or exit cleanly via Steam's Stop/Exit button).
 
 ---
 
@@ -110,7 +131,7 @@ Requires Windows x64, **.NET 8 SDK**, **Node.js + npm**, **Python 3.10+** (`tool
 
 ```powershell
 python -m pip install -r tools/requirements.txt
-.\Build-Release.ps1 -Version 0.4.7
+.\Build-Release.ps1 -Version 0.4.8
 ```
 
 The build writes the Windows and browser ZIPs and their `.sha256` files into `out/`. The Windows ZIP bundles the launcher, translated add-on, release catalog, third-party notices, and standalone `7za.exe` with its source archive. The browser ZIP bundles the viewer, translated add-on, and the two readable launch scripts. No copyrighted game media or raw game data is stored in this repository.
