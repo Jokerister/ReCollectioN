@@ -137,7 +137,7 @@
   "c": "Subaru"
  },
  "21": {
-  "t": "Don't mention it. Just a while ago, a lost little girl helped someone penniless like you, you see.",
+  "t": "Don't mention it. Just a while ago, a lost little girl was helped by someone penniless like you, you see.",
   "c": "Appa Shopkeeper"
  },
  "22": {
@@ -364,12 +364,12 @@
   "c": "Ton",
   "b": [
    [
-    "empowered",
-    "\"Sword Saint\"...? That's definitely a strong guy. resonantly"
+    "take courage",
+    "\"Sword Saint\"...? That's definitely a strong guy, judging by the sound of it."
    ],
    [
-    "take over",
-    "『Sword Saint』...Come on! That's right! I'm no match for you!"
+    "go along with it",
+    "\"Sword Saint\"... Oh yeah! That's right! You guys are no match for him!"
    ]
   ]
  },
@@ -402,11 +402,11 @@
   "c": "Reinhard",
   "b": [
    [
-    "Kashikomaru",
+    "be formal",
     "Thank you for saving my life..."
    ],
    [
-    "fold",
+    "press on",
     "I got out of the first pinch, but..."
    ]
   ]
@@ -469,7 +469,7 @@
   "t": "——Capital Back Alley - Day"
  },
  "86": {
-  "t": "I've tried a few streets, but no harvest...",
+  "t": "I've tried a few streets, but I've got nothing to show for it...",
   "c": "Subaru"
  },
  "87": {
@@ -939,7 +939,7 @@
   "c": "Ram"
  },
  "153": {
-  "t": "It's not just the slums, I have a more specific lead. But, before we go there...",
+  "t": "It's more than just the slums; I have a more specific lead. But, before we go there...",
   "c": "Subaru"
  },
  "204": {
@@ -1077,7 +1077,7 @@
   "c": "Ferris"
  },
  "241": {
-  "t": "Hmm... Judging by appearances, is this an acquaintance of Ferris?",
+  "t": "Hmm... If I were to guess, is this an acquaintance of Ferris?",
   "c": "Wilhelm"
  },
  "242": {
@@ -1155,7 +1155,7 @@
   "c": "Felt"
  },
  "311": {
-  "t": "The way she's trembling... Wilhelm-san, what happened between you and Felt...?",
+  "t": "The way she's acting so scared... Wilhelm-san, what happened between you and Felt...?",
   "c": "Subaru"
  },
  "312": {
@@ -1219,7 +1219,7 @@
   "c": "Subaru"
  },
  "325": {
-  "t": "I wouldn't call it 'as planned,' but I'm glad you came.",
+  "t": "I wouldn't say it went exactly as planned, but I'm glad you came.",
   "c": "Subaru"
  },
  "326": {
@@ -1257,7 +1257,7 @@
   "c": "Ricardo"
  },
  "332": {
-  "t": "Oh, Captain! This mister is a nice guy! He gave me something super tasty!",
+  "t": "Oh, Captain! This mister is a pushover! He gave me something super tasty!",
   "c": "Mimi"
  },
  "333": {
@@ -1299,7 +1299,7 @@
   "c": "Ricardo"
  },
  "341": {
-  "t": "Well, Mimi is in your debt. And the young lady didn't give us any orders today, so I'll make an exception.",
+  "t": "Well, you took care of Mimi. And the young lady didn't give us any orders today, so I'll make an exception.",
   "c": "Ricardo"
  },
  "342": {
@@ -1485,7 +1485,7 @@
   "c": "Felt"
  },
  "388": {
-  "t": "Oh, result-oriented. Actually, I have a favor to ask of you.",
+  "t": "Oh, all's well that ends well. Actually, I have a favor to ask of you.",
   "c": "Subaru"
  },
  "389": {
@@ -1543,7 +1543,7 @@
   "c": "Felt",
   "b": [
    [
-    "With impact",
+    "With a bang",
     "I'm not offering money. Listen and be amazed, look and be excited! This is the 'Metia' that's all the rage right now!"
    ],
    [
@@ -1605,7 +1605,7 @@
   "c": "Old Man Rom"
  },
  "513": {
-  "t": "Much obliged. Alright, let's go, Yuri.",
+  "t": "Much obliged. Alright, let's go, Julius.",
   "c": "Subaru"
  },
  "514": {
@@ -1742,7 +1742,7 @@
   "c": "Old Man Rom"
  },
  "538": {
-  "t": "This. It's a 'Metia'. It can cut through time and space and freeze them.",
+  "t": "This. It's a 'Metia'. It can capture a moment in time and freeze it.",
   "c": "Subaru"
  },
  "539": {
@@ -1867,7 +1867,7 @@
   "c": "Ricardo"
  },
  "417": {
-  "t": "Besides, kid, you were quite the little big spender, weren't you? Too bad it was all for nothing.",
+  "t": "Besides, kid, you were carrying a fair bit of cash, weren't you? Too bad it was all for nothing.",
   "c": "Ricardo"
  },
  "418": {
@@ -2571,7 +2571,7 @@
   "c": "Subaru"
  },
  "572": {
-  "t": "We both agreed we can't understand each other. So, that's the end of the conversation, right? You guys should just...",
+  "t": "We both agreed we can't understand each other. So, that's the end of the conversation, right? You guys should just get lost...",
   "c": "Felt"
  },
  "573": {
@@ -2611,7 +2611,7 @@
   "c": "Old Man Rom"
  },
  "582": {
-  "t": "This is my place of business. I can't just leave because you say so. I'm used to dangerous customers, you know.",
+  "t": "This is my place of business. Do you think I can just pack up and leave so easily? I'm used to dangerous customers, you know.",
   "c": "Old Man Rom"
  },
  "583": {
