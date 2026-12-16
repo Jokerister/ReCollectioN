@@ -18,7 +18,7 @@ In the built-in viewer, adaptive 9:16 portrait layout fills tall phone screens s
 
 Use Android Back to return to the launcher if the viewer is unresponsive. **Resume after interruption** restarts the built-in viewer from the latest autosave when a renderer interruption was recorded. **Diagnostics** shows the Android and WebView versions, memory/storage info, and recent local rendering events. Copy it to share manually if needed.
 
-**Open in browser** starts a local server on this phone and opens the same installed game in your browser. It works offline once installed. Browser saves are separate from built-in viewer saves (use Save Export/Import in Settings to transfer backups between them). Stop the server from the app notification when finished. See the [Android release checklist](ROADMAP.md) for the current testing priorities.
+**Open in browser** starts a local server on this phone and opens the same installed game in your browser. It works offline once installed. Browser saves are separate from built-in viewer saves (use Save Export/Import in Settings to transfer backups between them). Stop the server from the app notification when finished.
 
 ## Build on Windows
 
