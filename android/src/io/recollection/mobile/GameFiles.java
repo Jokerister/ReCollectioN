@@ -91,7 +91,7 @@ final class GameFiles {
                 offset = 0;
             }
             if (offset < size) {
-                HttpURLConnection connection = openRange(archiveUrl, offset, size);
+                HttpURLConnection connection = openRange(archiveUrl, offset, size, false);
                 try {
                     boolean resumed = connection.getResponseCode() == 206;
                     long done = resumed ? offset : 0;
@@ -140,6 +140,96 @@ final class GameFiles {
         }
     }
 
+    static void installOpening(File mediaRoot, File addOnsRoot, JSONObject feed, BaseInstaller.Progress progress, BooleanSupplier cancelled) throws Exception {
+        JSONObject base = feed == null ? null : feed.optJSONObject("base");
+        JSONObject opening = base == null ? null : base.optJSONObject("opening");
+        if (opening == null) return;
+        String name = opening.optString("name");
+        String archiveUrl = opening.optString("url");
+        long size = opening.optLong("size");
+        String hash = opening.optString("sha256").toLowerCase(Locale.ROOT);
+        URL parsedUrl = new URL(archiveUrl);
+        String host = parsedUrl.getHost();
+        if (!"opening.webm".equals(name) || !"https".equals(parsedUrl.getProtocol()) ||
+                !(host.equals("archive.org") || host.endsWith(".archive.org")) ||
+                size <= 0 || size > 64L * 1024 * 1024 || !hash.matches("[0-9a-f]{64}")) {
+            return;
+        }
+        File target = new File(mediaRoot, "movie/opening.webm");
+        if (target.isFile() && target.length() == size && hash.contentEquals(sha256(target, cancelled))) {
+            return;
+        }
+        if (addOnsRoot != null && addOnsRoot.isDirectory()) {
+            File[] children = addOnsRoot.listFiles();
+            if (children != null) {
+                for (File child : children) {
+                    checkCancelled(cancelled);
+                    File candidate = new File(child, "Update/movie/opening.webm");
+                    if (candidate.isFile() && candidate.length() == size && hash.contentEquals(sha256(candidate, cancelled))) {
+                        mkdir(target.getParentFile());
+                        File temp = new File(target.getPath() + ".tmp");
+                        try (InputStream in = new BufferedInputStream(new FileInputStream(candidate));
+                             OutputStream out = new BufferedOutputStream(new FileOutputStream(temp))) {
+                            copy(in, out, size, null, cancelled);
+                        }
+                        if (target.exists()) target.delete();
+                        if (!temp.renameTo(target)) temp.delete();
+                        else return;
+                    }
+                }
+            }
+        }
+        mkdir(target.getParentFile());
+        File download = new File(mediaRoot, "opening.webm.part");
+        boolean deleteDownload = false;
+        try {
+            checkCancelled(cancelled);
+            long offset = download.length();
+            if (offset > size) {
+                if (!download.delete()) return;
+                offset = 0;
+            }
+            if (offset < size) {
+                HttpURLConnection connection = openRange(archiveUrl, offset, size, true);
+                try {
+                    boolean resumed = connection.getResponseCode() == 206;
+                    long done = resumed ? offset : 0;
+                    byte[] buffer = new byte[64 * 1024];
+                    long last = 0;
+                    try (InputStream in = connection.getInputStream(); OutputStream out = new FileOutputStream(download, resumed)) {
+                        for (int count; (count = in.read(buffer)) != -1;) {
+                            checkCancelled(cancelled);
+                            if (count > size - done) throw new IOException("Opening video exceeded declared size.");
+                            out.write(buffer, 0, count);
+                            done += count;
+                            long now = System.nanoTime();
+                            if (now - last > 300000000L) {
+                                int percent = (int) (done * 100 / size);
+                                progress.show("Downloading opening video · " + percent + "%", percent);
+                                last = now;
+                            }
+                        }
+                    }
+                    if (done != size) throw new IOException("Incomplete opening download.");
+                } finally {
+                    connection.disconnect();
+                }
+            }
+            progress.show("Verifying opening video…", -1);
+            if (!hash.contentEquals(sha256(download, cancelled))) {
+                deleteDownload = true;
+                throw new IOException("Opening checksum did not match.");
+            }
+            if (target.exists()) target.delete();
+            if (!download.renameTo(target)) throw new IOException("Could not save opening video.");
+        } catch (CancelledException cancelledError) {
+            throw cancelledError;
+        } catch (IOException | RuntimeException error) {
+            if (deleteDownload) remove(download);
+            throw error;
+        }
+    }
+
     static void cleanupOldAddOns(File root, String keepVersion) {
         File[] children = root.listFiles();
         if (children == null) return;
@@ -181,17 +271,24 @@ final class GameFiles {
         return 0;
     }
 
-    private static HttpURLConnection openRange(String address, long offset, long size) throws IOException {
+    private static boolean allowedDownloadHost(String host, boolean allowArchive) {
+        if (host.equals("github.com") || host.endsWith(".githubusercontent.com")) return true;
+        return allowArchive && (host.equals("archive.org") || host.endsWith(".archive.org"));
+    }
+
+    private static HttpURLConnection openRange(String address, long offset, long size, boolean allowArchive) throws IOException {
         URL url = new URL(address);
         for (int hop = 0; hop < 6; hop++) {
             String host = url.getHost();
-            if (!"https".equals(url.getProtocol()) ||
-                    !(host.equals("github.com") || host.endsWith(".githubusercontent.com"))) throw new IOException("Unexpected download host.");
+            if (!"https".equals(url.getProtocol()) || !allowedDownloadHost(host, allowArchive)) {
+                throw new IOException("Unexpected download host.");
+            }
             HttpURLConnection connection = (HttpURLConnection) url.openConnection();
             connection.setConnectTimeout(15000);
             connection.setReadTimeout(30000);
             connection.setInstanceFollowRedirects(false);
             connection.setRequestProperty("Accept-Encoding", "identity");
+            if (allowArchive) connection.setRequestProperty("User-Agent", "ReCollectioN-Android/1.0");
             if (offset > 0) connection.setRequestProperty("Range", "bytes=" + offset + "-");
             int status = connection.getResponseCode();
             if (status == 200) return connection;

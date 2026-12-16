@@ -23,19 +23,21 @@ internal sealed class GameHost : IAsyncDisposable
     internal static bool IsGameUrl(string value) => Uri.TryCreate(value, UriKind.Absolute, out var uri) &&
         uri.Scheme == Home.Scheme && uri.Host == Home.Host && uri.Port == Port;
 
-    internal static async Task<GameHost> StartAsync(string addOn, string baseAssets, CancellationToken token)
+    internal static async Task<GameHost> StartAsync(string addOn, string baseAssets, string mediaDir, CancellationToken token)
     {
         var dist = Path.Combine(addOn, "viewer", "dist");
         var builder = WebApplication.CreateSlimBuilder(new WebApplicationOptions { Args = [], ContentRootPath = dist });
         builder.Logging.ClearProviders();
         builder.WebHost.ConfigureKestrel(options => options.Listen(IPAddress.Loopback, Port));
         var server = builder.Build();
-        var files = new[]
+        var providers = new List<PhysicalFileProvider>
         {
-            new PhysicalFileProvider(dist),
-            new PhysicalFileProvider(Path.Combine(addOn, "Update")),
-            new PhysicalFileProvider(baseAssets),
+            new(dist),
+            new(Path.Combine(addOn, "Update")),
         };
+        if (Directory.Exists(mediaDir)) providers.Add(new(mediaDir));
+        providers.Add(new(baseAssets));
+        var files = providers.ToArray();
         var host = new GameHost(server, files);
         try
         {

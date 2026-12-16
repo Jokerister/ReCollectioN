@@ -29,8 +29,6 @@ if (-not (Test-Path -LiteralPath $dexer) -or (Get-FileHash -LiteralPath $dexer).
     Invoke-WebRequest -UseBasicParsing -Uri 'https://dl.google.com/dl/android/maven2/com/android/tools/r8/8.3.37/r8-8.3.37.jar' -OutFile $dexer -TimeoutSec 60
 }
 if ((Get-FileHash -LiteralPath $dexer).Hash -ne $dexerHash) { throw 'Bad D8 checksum' }
-Copy-Item -LiteralPath "$repo\launcher\StartupBg.jpg" -Destination "$stage\assets\launcher-background.jpg"
-Copy-Item -LiteralPath "$repo\launcher\StartupBgm.ogg" -Destination "$stage\assets\launcher-music.ogg"
 Copy-Item -LiteralPath "$repo\launcher\Startup.html" -Destination "$stage\assets\startup.html"
 Invoke-BuildTool 'npm.cmd' @('--prefix',"$repo\viewer",'run','build')
 # Use jar for nested viewer files. aapt2 on Windows can write backslashes in nested APK entry names.

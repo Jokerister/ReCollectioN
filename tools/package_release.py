@@ -145,12 +145,9 @@ def build(
         build_fonts(DOWNLOADS, fonts)
 
         add_on = work / f"ReCollectioN-AddOn-{version}.zip"
-        movie_dir = ROOT / "content/movie"
         with ZipFile(add_on, "w", ZIP_DEFLATED, compresslevel=6) as archive:
             add_tree(archive, dist, "viewer/dist")
             add_tree(archive, content, "Update/i18n", "*.json")
-            if movie_dir.is_dir():
-                add_tree(archive, movie_dir, "Update/movie", "*.webm", compress_type=ZIP_STORED)
             add_tree(archive, fonts, "Update/fonts")
         add_on_out = OUT / add_on.name
         shutil.copy2(add_on, add_on_out)

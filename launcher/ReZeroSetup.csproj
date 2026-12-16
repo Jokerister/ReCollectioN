@@ -6,7 +6,7 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
     <AssemblyName>ReCollectioN</AssemblyName>
-    <ApplicationIcon>ReZero.ico</ApplicationIcon>
+    <ApplicationIcon>ReCollectioN.ico</ApplicationIcon>
     <Version>0.3.4</Version>
     <Product>Re:Zero Lost in Memories — ReCollectioN</Product>
   </PropertyGroup>
@@ -14,7 +14,5 @@
     <FrameworkReference Include="Microsoft.AspNetCore.App" />
     <PackageReference Include="Microsoft.Web.WebView2" Version="1.0.3856.49" />
     <EmbeddedResource Include="Startup.html" LogicalName="ReCollectioN.Startup.html" />
-    <EmbeddedResource Include="StartupBg.jpg" LogicalName="ReCollectioN.StartupBg.jpg" />
-    <EmbeddedResource Include="StartupBgm.ogg" LogicalName="ReCollectioN.StartupBgm.ogg" />
   </ItemGroup>
 </Project>

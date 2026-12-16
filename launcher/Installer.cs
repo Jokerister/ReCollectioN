@@ -9,7 +9,7 @@ using System.Text.Json;
 namespace ReZeroSetup;
 
 internal sealed record Artifact(string Name, string Url, long Size, string Sha256);
-internal sealed record BaseRelease(string Version, Artifact[] Parts);
+internal sealed record BaseRelease(string Version, Artifact[] Parts, Artifact? Opening = null);
 internal sealed record AddOnRelease(string Version, Artifact Archive);
 internal sealed record LauncherRelease(string Version, Artifact Archive);
 internal sealed record Feed(BaseRelease Base, AddOnRelease AddOn, LauncherRelease? Launcher = null, string? UpdateUrl = null);
@@ -25,6 +25,11 @@ internal sealed class Installer
     private readonly string root;
     private readonly string storage;
     private string StateFile => Path.Combine(storage, "installed.json");
+
+    static Installer()
+    {
+        Http.DefaultRequestHeaders.UserAgent.ParseAdd("ReCollectioN-Launcher/1.0");
+    }
 
     internal Installer(string root)
     {
@@ -116,6 +121,8 @@ internal sealed class Installer
             ValidateArtifact(uri, part);
         }
         ValidateArtifact(uri, feed.AddOn.Archive);
+        if (feed.Base.Opening is { } opening)
+            ValidateArtifact(uri, opening);
         if (feed.Launcher is { } launcher)
         {
             ValidateVersion(launcher.Version);
@@ -176,6 +183,7 @@ internal sealed class Installer
         return new(needBase, needAddOn, needLauncher,
             (needBase ? feed.Base.Parts.Sum(part => part.Size) : 0L) +
             (needAddOn ? feed.AddOn.Archive.Size : 0L) +
+            ((needBase || needAddOn) && feed.Base.Opening is { } opening && !File.Exists(OpeningVideoPath) ? opening.Size : 0L) +
             (needLauncher ? feed.Launcher!.Archive.Size : 0L));
     }
 
@@ -221,11 +229,27 @@ internal sealed class Installer
     }
 
     internal string ProfilePath => Path.Combine(storage, "Profile");
+    internal string MediaDirectory => Path.Combine(storage, "Media");
+    internal string OpeningVideoPath => Path.Combine(MediaDirectory, "movie", "opening.webm");
 
-    internal (string AddOn, string BaseAssets) GetGamePaths(InstallState state)
+    internal string? GetBaseBackgroundPath(InstallState state)
+    {
+        if (state.BaseAssets is not { } assets || !ValidBase(assets)) return null;
+        var path = Path.Combine(assets, "bg", "home_bg001a_memory.png");
+        return File.Exists(path) ? path : null;
+    }
+
+    internal string? GetBaseBgmPath(InstallState state)
+    {
+        if (state.BaseAssets is not { } assets || !ValidBase(assets)) return null;
+        var path = Path.Combine(assets, "bgm", "bgm_sim_title.ogg");
+        return File.Exists(path) ? path : null;
+    }
+
+    internal (string AddOn, string BaseAssets, string MediaDirectory) GetGamePaths(InstallState state)
     {
         if (!CanPlay(state)) throw new InvalidOperationException("The game has not been installed.");
-        return (AddOnDirectory(state.AddOnVersion!), state.BaseAssets!);
+        return (AddOnDirectory(state.AddOnVersion!), state.BaseAssets!, MediaDirectory);
     }
 
     internal async Task<InstallState> InstallAsync(AvailableFeed available, IProgress<Transfer> progress, CancellationToken token)
@@ -284,10 +308,42 @@ internal sealed class Installer
             }
             state = state with { AddOnVersion = feed.AddOn.Version };
         }
+        await EnsureOpeningAsync(available, progress, token);
         token.ThrowIfCancellationRequested();
         if (!CanPlay(state)) throw new InvalidOperationException("The installation is incomplete.");
         WriteState(state);
         return state;
+    }
+
+    private async Task EnsureOpeningAsync(AvailableFeed available, IProgress<Transfer> progress, CancellationToken token)
+    {
+        if (available.Data.Base.Opening is not { } opening) return;
+        if (File.Exists(OpeningVideoPath) && await MatchesAsync(OpeningVideoPath, opening, token)) return;
+
+        var addOnRoot = Path.Combine(storage, "AddOn");
+        if (Directory.Exists(addOnRoot))
+        {
+            foreach (var dir in Directory.EnumerateDirectories(addOnRoot))
+            {
+                token.ThrowIfCancellationRequested();
+                var candidate = Path.Combine(dir, "Update", "movie", "opening.webm");
+                if (!File.Exists(candidate) || !await MatchesAsync(candidate, opening, token)) continue;
+                Directory.CreateDirectory(Path.GetDirectoryName(OpeningVideoPath)!);
+                var temp = OpeningVideoPath + ".tmp";
+                File.Copy(candidate, temp, overwrite: true);
+                File.Move(temp, OpeningVideoPath, overwrite: true);
+                return;
+            }
+        }
+
+        try
+        {
+            await DownloadAsync(available.Location, opening, Path.GetDirectoryName(OpeningVideoPath)!, progress, token);
+        }
+        catch (Exception) when (!token.IsCancellationRequested)
+        {
+            // Optional external movie: allow installation to finish even if Archive.org is unreachable.
+        }
     }
 
     internal async Task<string> UpdateLauncherAsync(AvailableFeed available, IProgress<Transfer> progress, CancellationToken token)

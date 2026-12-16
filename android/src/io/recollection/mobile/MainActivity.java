@@ -6,7 +6,6 @@ import android.app.AlertDialog;
 import android.content.ClipData;
 import android.content.ClipboardManager;
 import android.content.pm.PackageManager;
-import android.content.res.AssetFileDescriptor;
 import android.content.res.AssetManager;
 import android.media.AudioManager;
 import android.os.Build;
@@ -42,7 +41,7 @@ public final class MainActivity extends Activity {
     private static final int REQ_NOTIFICATIONS = 23;
     private static final String PERMISSION_POST_NOTIFICATIONS = "android.permission.POST_NOTIFICATIONS";
     private static final Pattern RANGE = Pattern.compile("bytes=(\\d*)-(\\d*)");
-    private File base, addOns;
+    private File base, addOns, media;
     private SharedPreferences prefs;
     private ViewerBundle viewerBundle;
     private boolean viewerBundleChecked;
@@ -53,7 +52,7 @@ public final class MainActivity extends Activity {
     private String pendingExportJson;
     private static final String SETUP_HOST = "recollection.invalid";
     private static final String SETUP_URL = "https://" + SETUP_HOST + "/startup.html";
-    private static final String VERSION = "0.2.15";
+    private static final String VERSION = "0.2.16";
     private static final Pattern GAME_TRACE = Pattern.compile("RECOLLECTION_(?:VIEWER_READY|TAP|CONTEXT_LOST|CONTEXT_RESTORED|LINE [0-9]{1,9} [0-9]{1,9})");
     private WebView game, launcher;
     private JSONObject catalog;
@@ -121,6 +120,7 @@ public final class MainActivity extends Activity {
         setVolumeControlStream(AudioManager.STREAM_MUSIC);
         base = new File(getFilesDir(), "base");
         addOns = new File(getFilesDir(), "addons");
+        media = new File(getFilesDir(), "media");
         BaseInstaller.recover(base);
         prefs = getSharedPreferences("install", MODE_PRIVATE);
         immersive = prefs.getBoolean("immersive", true);
@@ -189,6 +189,18 @@ public final class MainActivity extends Activity {
         return version.matches("[0-9]+\\.[0-9]+\\.[0-9]+") ? new File(addOns, version) : null;
     }
 
+    private File launcherBgFile() {
+        if (!GameFiles.validBase(base)) return null;
+        File bg = new File(base, "bg/home_bg001a_memory.png");
+        return bg.isFile() ? bg : null;
+    }
+
+    private File launcherBgmFile() {
+        if (!GameFiles.validBase(base)) return null;
+        File bgm = new File(base, "bgm/bgm_sim_title.ogg");
+        return bgm.isFile() ? bgm : null;
+    }
+
     private void showLauncher() {
         launcher = new WebView(this);
         configure(launcher);
@@ -208,8 +220,18 @@ public final class MainActivity extends Activity {
                         url.getUserInfo() != null || (!head && !"GET".equals(method))) return error(403, "Forbidden");
                 String file = url.getPath();
                 if ("/startup.html".equals(file)) return asset(getAssets(), "startup.html", head);
-                if ("/bg.jpg".equals(file)) return asset(getAssets(), "launcher-background.jpg", head);
-                if ("/bgm.ogg".equals(file)) return assetRange(getAssets(), "launcher-music.ogg", head, request.getRequestHeaders());
+                if ("/bg.jpg".equals(file)) {
+                    File bg = launcherBgFile();
+                    if (bg == null) return error(404, "Not Found");
+                    try { return stream(bg, "/launcher-bg.png", head, request.getRequestHeaders(), true); }
+                    catch (IOException ignored) { return error(500, "Read Error"); }
+                }
+                if ("/bgm.ogg".equals(file)) {
+                    File bgm = launcherBgmFile();
+                    if (bgm == null) return error(404, "Not Found");
+                    try { return stream(bgm, "/launcher-bgm.ogg", head, request.getRequestHeaders(), true); }
+                    catch (IOException ignored) { return error(500, "Read Error"); }
+                }
                 return error(404, "Not Found");
             }
         });
@@ -375,6 +397,7 @@ public final class MainActivity extends Activity {
         try {
             JSONObject state = new JSONObject();
             state.put("language", language()).put("musicMuted", prefs.getBoolean("muted", false))
+                    .put("hasBg", launcherBgFile() != null).put("hasBgm", launcherBgmFile() != null)
                     .put("launcherVersion", VERSION).put("baseVersion", baseVersion).put("addOnVersion", addonVersion)
                     .put("mobile", true).put("canResume", canResume)
                     .put("hasLocalBase", hasBase && baseVersion.isEmpty()).put("baseAvailable", baseAvailable)
@@ -494,7 +517,7 @@ public final class MainActivity extends Activity {
         storageBusy = true;
         new Thread(() -> {
             File filesDir = getFilesDir();
-            long baseBytes = GameFiles.directorySize(base);
+            long baseBytes = GameFiles.directorySize(base) + GameFiles.directorySize(media);
             String activeAddon = prefs.getString("addon", "");
             long addOnBytes = 0;
             long tempBytes = 0;
@@ -556,6 +579,7 @@ public final class MainActivity extends Activity {
                     runStorageTask("Removing game files…", () -> {
                         GameFiles.remove(base);
                         GameFiles.remove(addOns);
+                        GameFiles.remove(media);
                         cleanTempDownloads();
                     }, true);
                 })
@@ -624,7 +648,7 @@ public final class MainActivity extends Activity {
         File addon = installedAddOn();
         if (!GameFiles.validAddOn(addon) || !GameFiles.validBase(base)) return;
         ResolvedRoots roots;
-        try { roots = new ResolvedRoots(new File(addon, "viewer/dist"), new File(addon, "Update"), base); }
+        try { roots = new ResolvedRoots(new File(addon, "viewer/dist"), new File(addon, "Update"), media, base); }
         catch (IOException error) { return; }
         ViewerBundle bundle = viewerBundle();
         SharedPreferences diagnostics = prefs;
@@ -654,7 +678,7 @@ public final class MainActivity extends Activity {
         File addon = installedAddOn();
         if (!GameFiles.validAddOn(addon) || !GameFiles.validBase(base)) { status = "start"; refresh(); return; }
         ResolvedRoots roots;
-        try { roots = new ResolvedRoots(new File(addon, "viewer/dist"), new File(addon, "Update"), base); }
+        try { roots = new ResolvedRoots(new File(addon, "viewer/dist"), new File(addon, "Update"), media, base); }
         catch (IOException error) { status = "playError"; refresh(); return; }
         WebView previousLauncher = launcher;
         launcher = null;
@@ -866,41 +890,6 @@ public final class MainActivity extends Activity {
                     Collections.singletonMap("Cache-Control", "no-cache"), data);
         }
         catch (IOException error) { return error(404, "Not Found"); }
-    }
-
-    private static WebResourceResponse assetRange(AssetManager assets, String path, boolean head, Map<String, String> request) {
-        long size = -1;
-        try (AssetFileDescriptor afd = assets.openFd(path)) {
-            size = afd.getLength();
-        } catch (IOException ignored) {}
-        String requested = rangeHeader(request);
-        String mimeType = mime(path);
-        String encoding = mimeType.startsWith("text/") || mimeType.equals("application/json") ? "UTF-8" : null;
-        try {
-            if (size >= 0) {
-                long[] range = size == 0 ? null : parseRange(requested, size);
-                if (size == 0 || range == null) {
-                    return buildRangeResponse(mimeType, encoding, "no-cache", size, null, requested, true, empty());
-                }
-                InputStream body = head ? empty() : new WebViewRangeStream(assets.open(path), size, range[1]);
-                return buildRangeResponse(mimeType, encoding, "no-cache", size, range, requested, true, body);
-            }
-            byte[] bytes;
-            try (InputStream raw = assets.open(path); ByteArrayOutputStream out = new ByteArrayOutputStream()) {
-                byte[] buf = new byte[16384];
-                for (int n; (n = raw.read(buf)) != -1;) out.write(buf, 0, n);
-                bytes = out.toByteArray();
-            }
-            long total = bytes.length;
-            long[] range = total == 0 ? null : parseRange(requested, total);
-            if (total == 0 || range == null) {
-                return buildRangeResponse(mimeType, encoding, "no-cache", total, null, requested, true, empty());
-            }
-            InputStream body = head ? empty() : new WebViewRangeStream(new ByteArrayInputStream(bytes), total, range[1]);
-            return buildRangeResponse(mimeType, encoding, "no-cache", total, range, requested, true, body);
-        } catch (IOException error) {
-            return error(404, "Not Found");
-        }
     }
 
     private static WebResourceResponse resource(ResolvedRoots roots, String path, boolean head, Map<String, String> headers, boolean forWebView) {

@@ -142,10 +142,12 @@ function sha256File(file) {
     });
 }
 
-function openHttpsRange(urlStr, offset, expectedSize, hops = 0) {
+function openHttpsRange(urlStr, offset, expectedSize, hops = 0, allowArchive = false) {
     if (hops > 6) return Promise.reject(new Error('Too many redirects during download.'));
     const u = new URL(urlStr);
-    if (u.protocol !== 'https:' || !(u.hostname === 'github.com' || u.hostname.endsWith('.githubusercontent.com'))) {
+    const allowedHost = u.hostname === 'github.com' || u.hostname.endsWith('.githubusercontent.com') ||
+        (allowArchive && (u.hostname === 'archive.org' || u.hostname.endsWith('.archive.org')));
+    if (u.protocol !== 'https:' || !allowedHost) {
         return Promise.reject(new Error(`Unexpected download host: ${u.hostname}`));
     }
     const headers = { 'User-Agent': 'ReCollectioN-BrowserLauncher' };
@@ -155,7 +157,7 @@ function openHttpsRange(urlStr, offset, expectedSize, hops = 0) {
             const code = res.statusCode || 0;
             if (code >= 300 && code < 400 && res.headers.location) {
                 res.resume();
-                resolve(openHttpsRange(new URL(res.headers.location, u).toString(), offset, expectedSize, hops + 1));
+                resolve(openHttpsRange(new URL(res.headers.location, u).toString(), offset, expectedSize, hops + 1, allowArchive));
                 return;
             }
             if (code === 200) return resolve({ res, resumed: false });
@@ -173,7 +175,7 @@ function openHttpsRange(urlStr, offset, expectedSize, hops = 0) {
     });
 }
 
-async function downloadVolume(part, destFile) {
+async function downloadVolume(part, destFile, allowArchive = false) {
     let offset = fs.existsSync(destFile) ? fs.statSync(destFile).size : 0;
     if (offset === part.size) {
         if ((await sha256File(destFile)) === part.sha256.toLowerCase()) {
@@ -186,7 +188,7 @@ async function downloadVolume(part, destFile) {
         fs.unlinkSync(destFile);
         offset = 0;
     }
-    const { res, resumed } = await openHttpsRange(part.url, offset, part.size);
+    const { res, resumed } = await openHttpsRange(part.url, offset, part.size, 0, allowArchive);
     let done = resumed ? offset : 0;
     let lastLog = 0;
     await new Promise((resolve, reject) => {
@@ -264,6 +266,30 @@ async function installBase() {
     fs.rmSync(dlDir, { recursive: true, force: true });
     saveBasePath(finalDir);
     return finalDir;
+}
+
+async function ensureOpeningVideo(baseDir) {
+    let manifest;
+    try { manifest = loadBaseManifest(); } catch { return; }
+    const opening = manifest?.opening;
+    if (!opening?.url || !opening?.size || !opening?.sha256) return;
+    for (const candidate of [
+        path.join(__dirname, 'Update', 'movie', 'opening.webm'),
+        path.join(__dirname, 'media', 'movie', 'opening.webm'),
+        path.join(baseDir, 'movie', 'opening.webm'),
+    ]) {
+        try {
+            if (fs.existsSync(candidate) && fs.statSync(candidate).size > 0) return;
+        } catch { /* ignore unreadable candidate */ }
+    }
+    const target = path.join(__dirname, 'media', 'movie', 'opening.webm');
+    try {
+        fs.mkdirSync(path.dirname(target), { recursive: true });
+        console.log('Downloading optional opening video...');
+        await downloadVolume(opening, target, true);
+    } catch (err) {
+        console.log(`Note: could not fetch optional opening video (${err?.message || err}); skipping.`);
+    }
 }
 
 function askLine(promptText) {
@@ -422,10 +448,12 @@ function openBrowser(url, appMode) {
 async function main() {
     const opts = parseArgs(process.argv.slice(2));
     const base = opts.forceInstall ? await installBase() : (resolveExistingBase(opts.baseArg) || await promptForBase());
+    await ensureOpeningVideo(base);
     const bundledDist = path.join(__dirname, 'viewer', 'dist');
     const roots = [
         bundledDist,
         path.join(__dirname, 'Update'),
+        path.join(__dirname, 'media'),
         ...(fs.existsSync(bundledDist) ? [] : [
             path.join(__dirname, '..', 'viewer', 'dist'),
             path.join(__dirname, '..', 'content'),

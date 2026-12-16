@@ -162,6 +162,14 @@ public final class InstallService extends Service {
             if (!GameFiles.validBase(base) || !BaseInstaller.version(base).isEmpty()) {
                 BaseInstaller.install(base, feed.getJSONObject("base"), (msg, pct) -> updateProgress(msg, pct, false), cancelled::get);
             }
+            try {
+                GameFiles.installOpening(new File(getFilesDir(), "media"), addOns, feed,
+                        (msg, pct) -> updateProgress(msg, pct, false), cancelled::get);
+            } catch (GameFiles.CancelledException cancelledError) {
+                throw cancelledError;
+            } catch (Exception ignored) {
+                // Optional external opening video; keep installation successful even if Archive.org is unavailable.
+            }
             GameFiles.mkdir(addOns);
             File installed = GameFiles.installAddOn(addOns, prefs.getString("addon", ""), feed,
                     (msg, pct) -> updateProgress(msg, pct, false), cancelled::get);

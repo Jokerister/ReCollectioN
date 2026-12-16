@@ -91,6 +91,8 @@ sealed class SetupWindow : Form
     private bool playing;
     private bool fullscreen;
     private bool closeAfterCancel;
+    private string? cachedBgmPath;
+    private byte[]? cachedBgmBytes;
     private Rectangle windowedBounds;
     private FormWindowState windowedState;
 
@@ -227,48 +229,66 @@ sealed class SetupWindow : Form
             await resource.CopyToAsync(markup);
             var page = markup.ToArray();
 
-            byte[]? bgBytes = null;
-            using (var bgResource = assembly.GetManifestResourceStream("ReCollectioN.StartupBg.jpg"))
-            {
-                if (bgResource is not null)
-                {
-                    using var bgStream = new MemoryStream();
-                    await bgResource.CopyToAsync(bgStream);
-                    bgBytes = bgStream.ToArray();
-                }
-            }
-
-            byte[]? bgmBytes = null;
-            using (var bgmResource = assembly.GetManifestResourceStream("ReCollectioN.StartupBgm.ogg"))
-            {
-                if (bgmResource is not null)
-                {
-                    using var bgmStream = new MemoryStream();
-                    await bgmResource.CopyToAsync(bgmStream);
-                    bgmBytes = bgmStream.ToArray();
-                }
-            }
-
             core.AddWebResourceRequestedFilter(
                 SetupOrigin, CoreWebView2WebResourceContext.Document, CoreWebView2WebResourceRequestSourceKinds.Document);
             core.AddWebResourceRequestedFilter(
-                SetupBgOrigin, CoreWebView2WebResourceContext.Image, CoreWebView2WebResourceRequestSourceKinds.All);
+                SetupBgOrigin + "*", CoreWebView2WebResourceContext.Image, CoreWebView2WebResourceRequestSourceKinds.All);
             core.AddWebResourceRequestedFilter(
-                SetupBgmOrigin, CoreWebView2WebResourceContext.All, CoreWebView2WebResourceRequestSourceKinds.All);
+                SetupBgmOrigin + "*", CoreWebView2WebResourceContext.All, CoreWebView2WebResourceRequestSourceKinds.All);
             core.WebResourceRequested += (_, args) =>
             {
-                if (args.Request.Uri == SetupOrigin && args.Request.Method == "GET")
+                var reqUri = args.Request.Uri;
+                var qIdx = reqUri.IndexOf('?');
+                var baseReqUri = qIdx >= 0 ? reqUri[..qIdx] : reqUri;
+                if (baseReqUri == SetupOrigin && args.Request.Method == "GET")
                 {
                     args.Response = environment.CreateWebResourceResponse(
                         new MemoryStream(page, writable: false), 200, "OK", "Content-Type: text/html; charset=utf-8");
                 }
-                else if (bgBytes is not null && args.Request.Uri == SetupBgOrigin && args.Request.Method == "GET")
+                else if (baseReqUri == SetupBgOrigin && args.Request.Method == "GET")
                 {
-                    args.Response = environment.CreateWebResourceResponse(
-                        new MemoryStream(bgBytes, writable: false), 200, "OK", "Content-Type: image/jpeg");
+                    var bgPath = installer.GetBaseBackgroundPath(state);
+                    if (bgPath is not null)
+                    {
+                        try
+                        {
+                            var bgBytes = File.ReadAllBytes(bgPath);
+                            args.Response = environment.CreateWebResourceResponse(
+                                new MemoryStream(bgBytes, writable: false), 200, "OK", "Content-Type: image/png\r\nCache-Control: no-cache");
+                            return;
+                        }
+                        catch (IOException) { }
+                        catch (UnauthorizedAccessException) { }
+                    }
+                    args.Response = environment.CreateWebResourceResponse(Stream.Null, 404, "Not Found", "");
                 }
-                else if (bgmBytes is not null && args.Request.Uri == SetupBgmOrigin && args.Request.Method == "GET")
+                else if (baseReqUri == SetupBgmOrigin && args.Request.Method == "GET")
                 {
+                    var bgmPath = installer.GetBaseBgmPath(state);
+                    byte[]? bgmBytes = null;
+                    if (bgmPath is not null)
+                    {
+                        if (cachedBgmPath == bgmPath && cachedBgmBytes is not null)
+                        {
+                            bgmBytes = cachedBgmBytes;
+                        }
+                        else
+                        {
+                            try
+                            {
+                                bgmBytes = File.ReadAllBytes(bgmPath);
+                                cachedBgmPath = bgmPath;
+                                cachedBgmBytes = bgmBytes;
+                            }
+                            catch (IOException) { }
+                            catch (UnauthorizedAccessException) { }
+                        }
+                    }
+                    if (bgmBytes is null)
+                    {
+                        args.Response = environment.CreateWebResourceResponse(Stream.Null, 404, "Not Found", "");
+                        return;
+                    }
                     if (args.Request.Headers.Contains("Range"))
                     {
                         var range = args.Request.Headers.GetHeader("Range").Trim();
@@ -290,7 +310,7 @@ sealed class SetupWindow : Form
                                     args.Response = environment.CreateWebResourceResponse(
                                         new MemoryStream(bgmBytes, start, len, writable: false),
                                         206, "Partial Content",
-                                        $"Content-Type: audio/ogg\r\nAccept-Ranges: bytes\r\nContent-Range: bytes {start}-{end}/{bgmBytes.Length}\r\nContent-Length: {len}");
+                                        $"Content-Type: audio/ogg\r\nCache-Control: no-cache\r\nAccept-Ranges: bytes\r\nContent-Range: bytes {start}-{end}/{bgmBytes.Length}\r\nContent-Length: {len}");
                                     return;
                                 }
                             }
@@ -299,7 +319,7 @@ sealed class SetupWindow : Form
                     args.Response = environment.CreateWebResourceResponse(
                         new MemoryStream(bgmBytes, writable: false),
                         200, "OK",
-                        $"Content-Type: audio/ogg\r\nAccept-Ranges: bytes\r\nContent-Length: {bgmBytes.Length}");
+                        $"Content-Type: audio/ogg\r\nCache-Control: no-cache\r\nAccept-Ranges: bytes\r\nContent-Length: {bgmBytes.Length}");
                 }
             };
             core.Navigate(SetupOrigin);
@@ -449,7 +469,7 @@ sealed class SetupWindow : Form
         try
         {
             var paths = installer.GetGamePaths(state);
-            game = await GameHost.StartAsync(paths.AddOn, paths.BaseAssets, lifetime.Token);
+            game = await GameHost.StartAsync(paths.AddOn, paths.BaseAssets, paths.MediaDirectory, lifetime.Token);
             lifetime.Token.ThrowIfCancellationRequested();
 
             // The document-start game bridge uses the last selected locale, while existing game settings retain priority.
@@ -498,6 +518,8 @@ sealed class SetupWindow : Form
         core.PostWebMessageAsJson(JsonSerializer.Serialize(new
         {
             language, musicMuted, status, error, transfer, checking, opening, busy = activeInstall is not null,
+            hasBg = installer.GetBaseBackgroundPath(state) is not null,
+            hasBgm = installer.GetBaseBgmPath(state) is not null,
             offline = feed?.Notice is not null,
             baseVersion = state.BaseVersion,
             hasLocalBase = state.BaseAssets is not null && state.BaseVersion is null,

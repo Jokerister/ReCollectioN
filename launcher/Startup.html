@@ -39,17 +39,36 @@
   }
   body.ready { opacity: 1; }
 
-  /* Game Memory Corridor backdrop + atmospheric vignette */
+  /* Pure CSS atmospheric backdrop fallback + dynamic Memory Corridor art */
+  .backdrop-fallback {
+    position: fixed;
+    inset: -24px;
+    z-index: 0;
+    background:
+      radial-gradient(ellipse 68% 54% at 24% 26%, rgba(168, 92, 198, 0.36) 0%, transparent 66%),
+      radial-gradient(ellipse 62% 52% at 78% 30%, rgba(245, 186, 219, 0.24) 0%, transparent 64%),
+      radial-gradient(ellipse 56% 48% at 50% 62%, rgba(246, 207, 126, 0.14) 0%, transparent 68%),
+      radial-gradient(ellipse 88% 72% at 50% 42%, rgba(74, 41, 112, 0.65) 0%, rgba(21, 13, 36, 0.94) 72%, #0c0916 100%);
+    filter: blur(28px) saturate(1.15);
+    transform: scale(1.08);
+    animation: bg-drift 28s ease-in-out infinite alternate;
+    pointer-events: none;
+  }
   .backdrop {
     position: fixed;
     inset: -24px;
     z-index: 0;
-    background: url('https://recollection.invalid/bg.jpg') center 38% / cover no-repeat;
+    background-position: center 38%;
+    background-size: cover;
+    background-repeat: no-repeat;
+    opacity: 0;
+    transition: opacity 1.4s ease-out;
     filter: saturate(1.08) brightness(0.76);
     transform: scale(1.04);
     animation: bg-drift 28s ease-in-out infinite alternate;
     pointer-events: none;
   }
+  .backdrop.loaded { opacity: 1; }
   .vignette {
     position: fixed;
     inset: 0;
@@ -93,7 +112,8 @@
   }
   @media (prefers-reduced-motion: reduce) {
     body { opacity: 1; transition: none; }
-    .backdrop, .glints span { animation: none; }
+    .backdrop-fallback, .backdrop, .glints span { animation: none; }
+    .backdrop { transition: none; }
   }
 
   /* Header bar */
@@ -571,6 +591,7 @@
 </style>
 </head>
 <body>
+<div class="backdrop-fallback" aria-hidden="true"></div>
 <div class="backdrop" aria-hidden="true"></div>
 <div class="vignette" aria-hidden="true"></div>
 <div class="glints" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
@@ -578,7 +599,7 @@
 <header>
   <div class="brand-tag"><i class="gem"></i><span>Re:Zero Lost in Memories</span></div>
   <div class="header-controls">
-    <button type="button" id="music-toggle" class="music-btn" aria-label="Mute music" aria-pressed="true" title="Mute music">
+    <button type="button" id="music-toggle" class="music-btn" aria-label="Mute music" aria-pressed="true" title="Mute music" hidden>
       <svg class="icon-on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
         <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
         <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
@@ -597,7 +618,7 @@
     </div>
   </div>
 </header>
-<audio id="bgm" src="https://recollection.invalid/bgm.ogg" loop preload="auto"></audio>
+<audio id="bgm" loop preload="none"></audio>
 
 <main>
   <div class="hero">
@@ -761,14 +782,20 @@ for (const btn of langButtons) {
 
 const bgm = byId('bgm');
 const musicBtn = byId('music-toggle');
-const BGM_VOLUME = 0.18;
+const backdropEl = document.querySelector('.backdrop');
+const BGM_VOLUME = 0.11;
 let bgmFadeFrame = 0;
 let bgmShouldPlay = false;
+let bgmAvailable = false;
+let bgmVersion = 0;
+let bgLoaded = false;
+let bgLoading = false;
+let bgVersion = 0;
 const androidLauncher = !window.chrome?.webview;
 let foreground = true;
 
 function bgmAllowed() {
-  return bgmShouldPlay && (!androidLauncher || (foreground && !document.hidden));
+  return bgmAvailable && bgmShouldPlay && (!androidLauncher || (foreground && !document.hidden));
 }
 
 if (androidLauncher) {
@@ -784,10 +811,12 @@ musicBtn.onclick = () => host.postMessage('toggle-music');
 function fadeBgm(target, duration, onDone) {
   cancelAnimationFrame(bgmFadeFrame);
   const startVol = bgm.volume;
+  const fadingIn = target > startVol;
   const startTime = performance.now();
   function step(now) {
     const t = duration <= 0 ? 1 : Math.min(1, (now - startTime) / duration);
-    bgm.volume = Math.max(0, Math.min(1, startVol + (target - startVol) * t));
+    const eased = fadingIn ? t * t : t;
+    bgm.volume = Math.max(0, Math.min(1, startVol + (target - startVol) * eased));
     if (t < 1) {
       bgmFadeFrame = requestAnimationFrame(step);
     } else if (onDone) {
@@ -798,6 +827,12 @@ function fadeBgm(target, duration, onDone) {
 }
 
 function updateBgm(shouldPlay) {
+  if (!bgmAvailable) {
+    bgmShouldPlay = false;
+    cancelAnimationFrame(bgmFadeFrame);
+    bgm.pause();
+    return;
+  }
   bgmShouldPlay = shouldPlay;
   if (androidLauncher && (!foreground || document.hidden)) {
     cancelAnimationFrame(bgmFadeFrame);
@@ -806,16 +841,63 @@ function updateBgm(shouldPlay) {
     if (bgm.paused) {
       bgm.volume = 0;
       bgm.play().then(() => {
-        if (bgmAllowed()) fadeBgm(BGM_VOLUME, 800);
+        if (bgmAllowed()) fadeBgm(BGM_VOLUME, 2800);
       }).catch(() => {});
     } else if (Math.abs(bgm.volume - BGM_VOLUME) > 0.01) {
-      fadeBgm(BGM_VOLUME, 400);
+      fadeBgm(BGM_VOLUME, 1200);
     }
   } else if (!bgm.paused) {
     fadeBgm(0, 250, () => {
       if (!bgmShouldPlay) bgm.pause();
     });
   }
+}
+
+function syncLauncherMedia(s, muted) {
+  const hasBg = Boolean(s.hasBg);
+  if (hasBg && !bgLoaded && !bgLoading) {
+    bgLoading = true;
+    const ver = ++bgVersion;
+    const url = 'https://recollection.invalid/bg.jpg?v=' + ver;
+    const img = new Image();
+    img.onload = () => {
+      if (ver !== bgVersion) return;
+      img.decode().catch(() => {}).then(() => {
+        if (ver !== bgVersion) return;
+        backdropEl.style.backgroundImage = 'url("' + url + '")';
+        backdropEl.classList.add('loaded');
+        bgLoaded = true;
+        bgLoading = false;
+      });
+    };
+    img.onerror = () => {
+      if (ver === bgVersion) bgLoading = false;
+    };
+    img.src = url;
+  } else if (!hasBg && (bgLoaded || bgLoading)) {
+    bgVersion++;
+    bgLoaded = false;
+    bgLoading = false;
+    backdropEl.classList.remove('loaded');
+    backdropEl.style.backgroundImage = '';
+  }
+
+  const hasBgm = Boolean(s.hasBgm);
+  musicBtn.hidden = !hasBgm;
+  if (hasBgm && !bgmAvailable) {
+    bgmAvailable = true;
+    bgmVersion++;
+    bgm.src = 'https://recollection.invalid/bgm.ogg?v=' + bgmVersion;
+    bgm.load();
+  } else if (!hasBgm && bgmAvailable) {
+    bgmAvailable = false;
+    bgmShouldPlay = false;
+    cancelAnimationFrame(bgmFadeFrame);
+    bgm.pause();
+    bgm.removeAttribute('src');
+    bgm.load();
+  }
+  updateBgm(hasBgm && !muted && !s.opening);
 }
 
 function resumeOnGesture() {
@@ -845,7 +927,7 @@ function render(s) {
   const musicLabel = muted ? l.musicOff : l.musicOn;
   musicBtn.setAttribute('aria-label', musicLabel);
   musicBtn.title = musicLabel;
-  updateBgm(!muted && !s.opening);
+  syncLauncherMedia(s, muted);
 
   const format = size => new Intl.NumberFormat(s.language, {
     style: 'unit',
@@ -948,16 +1030,7 @@ function render(s) {
   byId('patch-note').hidden = !s.mobile || patchDismissed || Boolean(s.busy) || Boolean(s.opening);
 }
 
-let revealed = false;
-function reveal() {
-  if (revealed) return;
-  revealed = true;
-  requestAnimationFrame(() => document.body.classList.add('ready'));
-}
-const bgImg = new Image();
-bgImg.src = 'https://recollection.invalid/bg.jpg';
-bgImg.decode().then(reveal, reveal);
-setTimeout(reveal, 150);
+requestAnimationFrame(() => document.body.classList.add('ready'));
 
 host.addEventListener('message', event => render(event.data ?? event.detail));
 host.postMessage('ready');
