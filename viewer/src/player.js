@@ -3,10 +3,23 @@
 import * as PIXI from 'pixi.js';
 import { after, sleep, everyTick, skipping, setSkipping } from './clock.js';
 import { instantiate, TMPText, animate, loadClip } from './unityui.js';
-import { W, H, REC, family } from './stage.js';
+import { W, H, REC, family, releaseMedia } from './stage.js';
+import { playMedia } from './media-lifecycle.js';
 import { CommandRunner, hasCommand, parseCommand, profileOf } from './commands.js';
 import { getLang, onLangChange, t, tr, trSpeaker, trRoute, loadScenarioOverlay, trLine, hasCJK } from './i18n.js';
-import { settings, getVis, label } from './shell/ui.js';
+import { settings, saveSettings, isAndroid, getVis, label } from './shell/ui.js';
+
+let cachedCanPlayH264 = null;
+function canPlayH264() {
+  if (cachedCanPlayH264 !== null) return cachedCanPlayH264;
+  try {
+    const v = document.createElement('video');
+    cachedCanPlayH264 = Boolean(v.canPlayType?.('video/mp4; codecs="avc1.4D4028, mp4a.40.2"'));
+  } catch {
+    cachedCanPlayH264 = false;
+  }
+  return cachedCanPlayH264;
+}
 
 // a dialogue choice, measured from the line going out (02 10:02.0): press 1.8 s before,
 // select (handle past the collider) 1.5 s, decide 1.2 s; the screen then stays blurred
@@ -425,6 +438,7 @@ export class Player extends EventTarget {
     if (this.pendingChoice) return;
     if (this.lineUp) this.skipLine = true;
     if (this.stage.movie) this.stage.stopMovie();      // showMovie sees the clip gone and moves on
+    this.skipActiveHdMovie?.();
     setSkipping(true);
     this.wake?.('tap');
   }
@@ -480,6 +494,7 @@ export class Player extends EventTarget {
     this.pendingRoute = null;
     this.stage.playVoice(null);
     this.stage.stopMovie();
+    this.skipActiveHdMovie?.();
     if (this.subtitle) this.subtitle.view.visible = false;
     this.stage.setEffect(null);
     this.stage.clearFx();
@@ -1570,46 +1585,231 @@ export class Player extends EventTarget {
     const meta = this.movies.get(line.video);
     const generated = this.movieSubtitles?.[line.video];
     const scoped = this.videos.get(line.video)?.command_list;
-    const source = generated ?? (scoped?.length ? scoped : meta?.command_list ?? []);
-    const subs = source.filter(cue => cue.serif?.trim()).sort((a, b) => a.timeline_ms - b.timeline_ms);
+    const jaSource = (scoped?.length ? scoped : meta?.command_list ?? [])
+      .filter(cue => cue.serif?.trim())
+      .sort((a, b) => a.timeline_ms - b.timeline_ms);
+    const resolveSubs = (lang, useHd) => {
+      if (lang !== 'ja' && Array.isArray(generated)) {
+        return {
+          subs: useHd ? generated : generated.filter(cue => !cue.hdOnly),
+          isBilingual: true,
+        };
+      }
+      return { subs: jaSource, isBilingual: false };
+    };
+    const computeSubtitle = (subs, ms, lang, isBilingual) => {
+      if (isBilingual) {
+        return subs
+          .filter(c => ms >= c.timeline_ms && ms < (c.end_ms ?? c.timeline_ms + 4000))
+          .map(c => (c[lang] || c.en || '').trim())
+          .filter(Boolean)
+          .join('\n');
+      }
+      const index = subs.findLastIndex(cue => cue.timeline_ms <= ms);
+      const cue = subs[index];
+      const end = cue && Math.min(subs[index + 1]?.timeline_ms ?? Infinity,
+        cue.end_ms ?? cue.timeline_ms + 4000);
+      if (!cue || ms >= end) return '';
+      const speaker = cue.speaker ? (lang === 'ja' ? `（${cue.speaker}）\n` : `(${trSpeaker(cue.speaker)})\n`) : '';
+      return speaker + (cue[lang] || tr(cue.serif));
+    };
+
     const subText = this.subtitle ||= this.makeSubtitle();
     subText.set('');
     this.menu.show(false);                       // the game hides LOG/AUTO/SPEED during clips
     await this.cmds.run(line, 1, token);         // Movie_Init: card in, command[1], then the clip
     if (token !== this.token) return null;
-    await new Promise(resolve => {
-      let over = false;
-      const done = () => {
-        if (over) return;
-        over = true;
-        if (st.movie === video) st.stopMovie();
-        resolve();
-      };
-      const video = st.playMovie(line.video, meta?.geometry, done);
-      video.addEventListener('error', done, { once: true });
-      if (this.holdSkip) done();
-      this.dispatchEvent(new CustomEvent('textStart', { detail: { line, t: performance.now() } }));
-      let previous = -1, lang = null;
-      everyTick(() => {
-        if (over) return false;
-        if (token !== this.token || st.movie !== video) { done(); return false; }
-        const ms = video.currentTime * 1000;
-        const index = subs.findLastIndex(cue => cue.timeline_ms <= ms);
-        const cue = subs[index];
-        const end = cue && Math.min(subs[index + 1]?.timeline_ms ?? Infinity,
-          cue.end_ms ?? cue.timeline_ms + 4000);
-        const active = cue && ms < end ? index : -1;
-        if (previous === active && lang === getLang()) return;
-        previous = active;
-        lang = getLang();
-        const speaker = cue?.speaker ? (lang === 'ja' ? `（${cue.speaker}）\n` : `(${trSpeaker(cue.speaker)})\n`) : '';
-        subText.set(active < 0 ? '' : speaker + (cue[lang] || tr(cue.serif)));
+
+    const tryHd = !document.body.classList.contains('dev')
+      && settings.hdMovies !== false
+      && Boolean(this.hdMovies?.[line.video])
+      && canPlayH264();
+    const playedHd = tryHd
+      ? await this.playHdMovie(line, token, resolveSubs, computeSubtitle)
+      : false;
+    if (token !== this.token) return null;
+
+    if (!playedHd) {
+      await new Promise(resolve => {
+        let over = false;
+        const done = () => {
+          if (over) return;
+          over = true;
+          if (st.movie === video) st.stopMovie();
+          resolve();
+        };
+        const video = st.playMovie(line.video, meta?.geometry, done);
+        video.addEventListener('error', done, { once: true });
+        if (this.holdSkip) done();
+        this.dispatchEvent(new CustomEvent('textStart', { detail: { line, t: performance.now() } }));
+        let previous = null, lang = null;
+        everyTick(() => {
+          if (over) return false;
+          if (token !== this.token || st.movie !== video) { done(); return false; }
+          const curLang = getLang();
+          const { subs, isBilingual } = resolveSubs(curLang, false);
+          const nextText = computeSubtitle(subs, video.currentTime * 1000, curLang, isBilingual);
+          if (previous === nextText && lang === curLang) return;
+          previous = nextText;
+          lang = curLang;
+          subText.set(nextText);
+        });
       });
-    });
+    }
     if (token !== this.token) return null;
     subText.set('');
     this.menu.show(true);
     return this.nextOf(line, 0);
+  }
+
+  playHdMovie(line, token, resolveSubs, computeSubtitle) {
+    const overlay = document.getElementById('hd-movie');
+    const video = document.getElementById('hd-movie-video');
+    const subEl = document.getElementById('hd-movie-sub');
+    const hud = document.getElementById('hd-movie-hud');
+    const modeBtn = document.getElementById('hd-movie-mode');
+    const skipBtn = document.getElementById('hd-movie-skip');
+    if (!overlay || !video || !subEl || !hud || !modeBtn || !skipBtn) return Promise.resolve(false);
+    if (this.holdSkip) return Promise.resolve(true);
+
+    return new Promise(resolve => {
+      let settled = false;
+      let started = false;
+      let hudTimer = null;
+      let subTimer = null;
+      let previous = null;
+      let prevLang = null;
+
+      const appWasRunning = Boolean(this.app?.ticker?.started);
+      const sharedWasRunning = Boolean(PIXI.Ticker.shared.started);
+      this.app?.ticker?.stop();
+      PIXI.Ticker.shared.stop();
+      document.body.classList.add('hd-movie-active');
+
+      const updateHudLabels = () => {
+        const crop = !!settings.hdMovieCrop;
+        overlay.classList.toggle('crop', crop);
+        modeBtn.textContent = crop ? t('movie_hd_fit') : t('movie_hd_fill');
+        skipBtn.textContent = isAndroid ? t('movie_hd_skip_hint_mobile') : t('movie_hd_skip_hint');
+      };
+      const showHud = () => {
+        updateHudLabels();
+        hud.hidden = false;
+        clearTimeout(hudTimer);
+        hudTimer = setTimeout(() => { hud.hidden = true; }, 3200);
+      };
+      const syncSubtitle = () => {
+        if (settled) return;
+        if (token !== this.token || this.holdSkip) { finish(true); return; }
+        const curLang = getLang();
+        const { subs, isBilingual } = resolveSubs(curLang, true);
+        const nextText = computeSubtitle(subs, video.currentTime * 1000, curLang, isBilingual);
+        if (previous !== nextText || prevLang !== curLang) {
+          previous = nextText;
+          prevLang = curLang;
+          subEl.textContent = nextText;
+          subEl.hidden = !nextText;
+        }
+      };
+      const finish = outcome => {
+        if (settled) return;
+        settled = true;
+        clearTimeout(hudTimer);
+        clearInterval(subTimer);
+        this.skipActiveHdMovie = null;
+        window.removeEventListener('keydown', onKey, true);
+        overlay.removeEventListener('click', onOverlayClick);
+        modeBtn.removeEventListener('click', onModeClick);
+        skipBtn.removeEventListener('click', onSkipClick);
+        video.removeEventListener('playing', onStarted);
+        video.removeEventListener('loadeddata', onStarted);
+        video.removeEventListener('timeupdate', syncSubtitle);
+        video.removeEventListener('ended', onEnded);
+        video.removeEventListener('error', onError);
+        window.ReCollectioNAndroid?.setKeepScreenOn?.(false);
+        releaseMedia(video);
+        video.removeAttribute('src');
+        video.load();
+        hud.hidden = true;
+        subEl.hidden = true;
+        subEl.textContent = '';
+        overlay.hidden = true;
+        overlay.style.opacity = '';
+        document.body.classList.remove('hd-movie-active');
+        if (sharedWasRunning) {
+          PIXI.Ticker.shared.lastTime = performance.now();
+          PIXI.Ticker.shared.start();
+        }
+        if (appWasRunning) this.app?.ticker?.start();
+        resolve(outcome);
+      };
+
+      const onStarted = () => { started = true; };
+      const onEnded = () => finish(true);
+      const onError = () => finish(started);
+      const onKey = e => {
+        if (e.key === 'Escape' || e.key === ' ' || e.key === 'Enter') {
+          e.preventDefault();
+          e.stopPropagation();
+          finish(true);
+        }
+      };
+      const onOverlayClick = e => {
+        e.stopPropagation();
+        if (hud.hidden) showHud();
+        else finish(true);
+      };
+      const onModeClick = e => {
+        e.stopPropagation();
+        settings.hdMovieCrop = !settings.hdMovieCrop;
+        saveSettings();
+        showHud();
+      };
+      const onSkipClick = e => {
+        e.stopPropagation();
+        finish(true);
+      };
+
+      this.skipActiveHdMovie = () => { finish(true); return true; };
+      updateHudLabels();
+      hud.hidden = true;
+      subEl.hidden = true;
+      subEl.textContent = '';
+      overlay.style.opacity = '';
+      overlay.hidden = false;
+
+      const voiceVol = settings.voice ?? 1;
+      const bgmVol = settings.bgm ?? 0.8;
+      video.muted = voiceVol <= 0 && bgmVol <= 0;
+      video.volume = Math.max(0, Math.min(1, Math.max(voiceVol, bgmVol)));
+      video.currentTime = 0;
+      video.src = `/movie-hd/${line.video}.mp4`;
+
+      window.addEventListener('keydown', onKey, true);
+      overlay.addEventListener('click', onOverlayClick);
+      modeBtn.addEventListener('click', onModeClick);
+      skipBtn.addEventListener('click', onSkipClick);
+      video.addEventListener('playing', onStarted, { once: true });
+      video.addEventListener('loadeddata', onStarted, { once: true });
+      video.addEventListener('timeupdate', syncSubtitle);
+      video.addEventListener('ended', onEnded, { once: true });
+      video.addEventListener('error', onError, { once: true });
+
+      window.ReCollectioNAndroid?.setKeepScreenOn?.(true);
+      this.dispatchEvent(new CustomEvent('textStart', { detail: { line, t: performance.now() } }));
+
+      subTimer = setInterval(syncSubtitle, 80);
+
+      playMedia(video).catch(err => {
+        if (settled) return;
+        if (err?.name === 'NotAllowedError') {
+          video.muted = true;
+          playMedia(video).catch(() => finish(false));
+        } else {
+          finish(false);
+        }
+      });
+    });
   }
 
   makeSubtitle() {

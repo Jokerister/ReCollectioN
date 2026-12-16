@@ -9,7 +9,11 @@ using System.Text.Json;
 namespace ReZeroSetup;
 
 internal sealed record Artifact(string Name, string Url, long Size, string Sha256);
-internal sealed record BaseRelease(string Version, Artifact[] Parts, Artifact? Opening = null);
+internal sealed record HdMoviesArtifact(string Version, string Name, string Url, long Size, string Sha256)
+{
+    internal Artifact ToArtifact() => new(Name, Url, Size, Sha256);
+}
+internal sealed record BaseRelease(string Version, Artifact[] Parts, Artifact? Opening = null, HdMoviesArtifact? HdMovies = null);
 internal sealed record AddOnRelease(string Version, Artifact Archive);
 internal sealed record LauncherRelease(string Version, Artifact Archive);
 internal sealed record Feed(BaseRelease Base, AddOnRelease AddOn, LauncherRelease? Launcher = null, string? UpdateUrl = null);
@@ -123,6 +127,13 @@ internal sealed class Installer
         ValidateArtifact(uri, feed.AddOn.Archive);
         if (feed.Base.Opening is { } opening)
             ValidateArtifact(uri, opening);
+        if (feed.Base.HdMovies is { } hd)
+        {
+            if (string.IsNullOrWhiteSpace(hd.Version) || hd.Version.Length > 16 ||
+                !hd.Version.All(c => char.IsAsciiLetterOrDigit(c) || c is '.' or '-' or '_'))
+                throw new InvalidOperationException("The release catalog contains an invalid HD video version.");
+            ValidateArtifact(uri, hd.ToArtifact());
+        }
         if (feed.Launcher is { } launcher)
         {
             ValidateVersion(launcher.Version);
@@ -231,6 +242,15 @@ internal sealed class Installer
     internal string ProfilePath => Path.Combine(storage, "Profile");
     internal string MediaDirectory => Path.Combine(storage, "Media");
     internal string OpeningVideoPath => Path.Combine(MediaDirectory, "movie", "opening.webm");
+    internal string HdMoviesDirectory => Path.Combine(MediaDirectory, "movie-hd");
+
+    internal bool HasHdMovies(string? expectedVersion = null)
+    {
+        if (!File.Exists(Path.Combine(HdMoviesDirectory, "index.json"))) return false;
+        if (expectedVersion is null) return true;
+        var marker = Path.Combine(HdMoviesDirectory, ".version");
+        return File.Exists(marker) && File.ReadAllText(marker).Trim() == expectedVersion;
+    }
 
     internal string? GetBaseBackgroundPath(InstallState state)
     {
@@ -343,6 +363,52 @@ internal sealed class Installer
         catch (Exception) when (!token.IsCancellationRequested)
         {
             // Optional external movie: allow installation to finish even if Archive.org is unreachable.
+        }
+    }
+
+    internal async Task InstallHdMoviesAsync(AvailableFeed available, IProgress<Transfer> progress, CancellationToken token)
+    {
+        var hd = available.Data.Base.HdMovies ?? throw new InvalidOperationException("HD video pack is not available in the catalog.");
+        if (HasHdMovies(hd.Version)) return;
+
+        var dlFolder = Path.Combine(storage, "Downloads", "HdMovies", hd.Version);
+        var archive = await DownloadAsync(available.Location, hd.ToArtifact(), dlFolder, progress, token);
+        progress.Report(new("extractHd", hd.Name));
+
+        await InstallDirectoryAsync(HdMoviesDirectory, stage => Task.Run(() =>
+        {
+            using var zip = ZipFile.OpenRead(archive);
+            foreach (var entry in zip.Entries)
+            {
+                token.ThrowIfCancellationRequested();
+                var fullName = entry.FullName.Replace('\\', '/');
+                if (!fullName.StartsWith("movie-hd/", StringComparison.Ordinal))
+                    throw new InvalidDataException("An archive entry points outside movie-hd/.");
+                var rel = fullName["movie-hd/".Length..];
+                if (string.IsNullOrEmpty(rel) || rel.EndsWith('/')) continue;
+                var path = Path.GetFullPath(Path.Combine(stage, rel));
+                if (!path.StartsWith(stage + Path.DirectorySeparatorChar, StringComparison.OrdinalIgnoreCase))
+                    throw new InvalidDataException("An archive entry points outside the installation folder.");
+                Directory.CreateDirectory(Path.GetDirectoryName(path)!);
+                entry.ExtractToFile(path);
+            }
+            if (!File.Exists(Path.Combine(stage, "index.json")))
+                throw new InvalidOperationException("The HD video archive is missing index.json.");
+            File.WriteAllText(Path.Combine(stage, ".version"), hd.Version + "\n");
+        }, token), token);
+
+        try { Directory.Delete(dlFolder, recursive: true); }
+        catch (IOException) { }
+        catch (UnauthorizedAccessException) { }
+
+        if (Directory.Exists(MediaDirectory))
+        {
+            foreach (var stale in Directory.EnumerateDirectories(MediaDirectory, "movie-hd.previous-*"))
+            {
+                try { Directory.Delete(stale, recursive: true); }
+                catch (IOException) { }
+                catch (UnauthorizedAccessException) { }
+            }
         }
     }
 

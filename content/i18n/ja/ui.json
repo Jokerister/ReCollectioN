@@ -217,5 +217,11 @@
   "shell_home_pos_saved": "キャラクターの位置を保存しました",
   "shell_home_pos_reset": "キャラクターの位置をリセットしました",
   "shell_home_pose_hint_pc": "右ドラッグ: 移動 · ホイール: 拡大縮小 · R: リセット",
-  "shell_home_pose_hint_mobile": "ドラッグ: 移動 · ピンチ: 拡大縮小"
+  "shell_home_pose_hint_mobile": "ドラッグ: 移動 · ピンチ: 拡大縮小",
+  "shell_opt_hd_movies": "HDアニメ動画 (1080p)",
+  "shell_opt_hd_crop": "HD動画を画面いっぱいに表示 (16:9切り抜き)",
+  "movie_hd_skip_hint": "もう一度クリックでスキップ",
+  "movie_hd_skip_hint_mobile": "もう一度タップでスキップ",
+  "movie_hd_fit": "16:9",
+  "movie_hd_fill": "全画面"
 }

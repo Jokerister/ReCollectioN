@@ -19,7 +19,7 @@ const MIME = new Map(Object.entries({
     '.fnt': 'application/xml', '.mp4': 'video/mp4', '.webm': 'video/webm',
     '.ogg': 'audio/ogg', '.m4a': 'audio/mp4', '.mp3': 'audio/mpeg', '.wav': 'audio/wav',
 }));
-const IMMUTABLE_PREFIXES = ['/bg/', '/pic/', '/se/', '/voice/', '/bgm/', '/movie/', '/live2d/', '/ui/',
+const IMMUTABLE_PREFIXES = ['/bg/', '/pic/', '/se/', '/voice/', '/bgm/', '/movie/', '/movie-hd/', '/live2d/', '/ui/',
     '/gallery/', '/clut/', '/bgfx/', '/fx/', '/lib/', '/fonts/'];
 
 function parseArgs(argv) {
@@ -35,6 +35,7 @@ function parseArgs(argv) {
         baseArg: base,
         port,
         forceInstall: argv.includes('--install'),
+        installHd: argv.includes('--hd'),
         noOpen: argv.includes('--no-open'),
         appMode: argv.includes('--app') || process.env.SteamDeck === '1' || Boolean(process.env.GAMESCOPE_WAYLAND_DISPLAY),
     };
@@ -292,6 +293,68 @@ async function ensureOpeningVideo(baseDir) {
     }
 }
 
+async function unpackZip(zipPath, destDir) {
+    const run = (cmd, args) => new Promise((resolve, reject) => {
+        const p = spawn(cmd, args, { stdio: 'inherit' });
+        p.on('error', reject);
+        p.on('exit', code => (code === 0 ? resolve() : reject(new Error(`${cmd} exited with code ${code}`))));
+    });
+    const sevenZip = findSevenZip();
+    if (sevenZip) { await run(sevenZip, ['x', zipPath, `-o${destDir}`, '-y']); return; }
+    if (commandExists('unzip')) { await run('unzip', ['-q', zipPath, '-d', destDir]); return; }
+    const py = commandExists('python3') || commandExists('python');
+    if (py) { await run(py, ['-m', 'zipfile', '-e', zipPath, destDir]); return; }
+    if (process.platform === 'win32') {
+        const ps = `Expand-Archive -LiteralPath '${zipPath.replace(/'/g, "''")}' -DestinationPath '${destDir.replace(/'/g, "''")}' -Force`;
+        await run('powershell.exe', ['-NoProfile', '-NonInteractive', '-Command', ps]);
+        return;
+    }
+    throw new Error('Could not find 7-Zip, unzip, or python3 to unpack HD videos.');
+}
+
+async function installHdMovies() {
+    const manifest = loadBaseManifest();
+    const hd = manifest?.hdMovies;
+    if (!hd?.url || !hd?.size || !hd?.sha256) throw new Error('HD video pack entry is missing in base.json.');
+    const mediaDir = path.join(__dirname, 'media');
+    const finalDir = path.join(mediaDir, 'movie-hd');
+    const indexPath = path.join(finalDir, 'index.json');
+    const markerPath = path.join(finalDir, '.version');
+    if (fs.existsSync(indexPath) && fs.existsSync(markerPath) &&
+        fs.readFileSync(markerPath, 'utf8').trim() === String(hd.version || '')) {
+        console.log('HD anime video pack is already installed.');
+        return;
+    }
+    const dlDir = path.join(__dirname, 'hd-downloads');
+    const stageDir = path.join(__dirname, 'hd-stage');
+    const zipPath = path.join(dlDir, hd.name);
+    fs.mkdirSync(dlDir, { recursive: true });
+    await downloadVolume(hd, zipPath);
+    fs.rmSync(stageDir, { recursive: true, force: true });
+    fs.mkdirSync(stageDir, { recursive: true });
+    console.log('Unpacking HD anime videos (~1.45 GB)...');
+    await unpackZip(zipPath, stageDir);
+    const stagedHd = path.join(stageDir, 'movie-hd');
+    if (!fs.existsSync(path.join(stagedHd, 'index.json'))) {
+        throw new Error('Extracted HD archive did not contain movie-hd/index.json.');
+    }
+    fs.writeFileSync(path.join(stagedHd, '.version'), `${hd.version}\n`, 'utf8');
+    fs.mkdirSync(mediaDir, { recursive: true });
+    fs.rmSync(finalDir, { recursive: true, force: true });
+    try {
+        fs.renameSync(stagedHd, finalDir);
+    } catch (err) {
+        if (err && (err.code === 'EPERM' || err.code === 'EBUSY' || err.code === 'EXDEV')) {
+            fs.cpSync(stagedHd, finalDir, { recursive: true });
+        } else {
+            throw err;
+        }
+    }
+    fs.rmSync(stageDir, { recursive: true, force: true });
+    fs.rmSync(dlDir, { recursive: true, force: true });
+    console.log('HD anime video pack installed.');
+}
+
 function askLine(promptText) {
     return new Promise(resolve => {
         const rl = readline.createInterface({ input: process.stdin, output: process.stdout });
@@ -449,6 +512,11 @@ async function main() {
     const opts = parseArgs(process.argv.slice(2));
     const base = opts.forceInstall ? await installBase() : (resolveExistingBase(opts.baseArg) || await promptForBase());
     await ensureOpeningVideo(base);
+    if (opts.installHd) {
+        await installHdMovies();
+    } else if (!fs.existsSync(path.join(__dirname, 'media', 'movie-hd', 'index.json'))) {
+        console.log('Tip: run with --hd to download optional 1080p HD anime videos (~1.45 GB).');
+    }
     const bundledDist = path.join(__dirname, 'viewer', 'dist');
     const roots = [
         bundledDist,

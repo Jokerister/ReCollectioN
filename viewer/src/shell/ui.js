@@ -359,6 +359,7 @@ export const settings = {
   // visual, VN QoL, and localization enhancements
   ambientBg: !isAndroid, wideStage: false, portraitFit: isAndroid, largeBubble: true, classicHomeLayout: !desktopWindow,
   autoWaitVoice: true, autoDelay: 1, dualBacklog: true, renderQuality: 0, homePoses: {},
+  hdMovies: true, hdMovieCrop: false,
 };
 try { Object.assign(settings, JSON.parse(localStorage.getItem(SETTINGS_KEY) || '{}')); } catch { /* private window */ }
 settings.lang = getLang();

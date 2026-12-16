@@ -230,6 +230,159 @@ final class GameFiles {
         }
     }
 
+    static boolean validHdMovies(File mediaRoot) {
+        return validHdMovies(mediaRoot, null);
+    }
+
+    static boolean validHdMovies(File mediaRoot, String expectedVersion) {
+        if (mediaRoot == null) return false;
+        File dir = new File(mediaRoot, "movie-hd");
+        if (!new File(dir, "index.json").isFile()) return false;
+        if (expectedVersion == null || expectedVersion.isEmpty()) return true;
+        File marker = new File(dir, ".version");
+        if (!marker.isFile()) return false;
+        try (BufferedReader reader = new BufferedReader(new InputStreamReader(new FileInputStream(marker), "UTF-8"))) {
+            String line = reader.readLine();
+            return expectedVersion.equals(line == null ? "" : line.trim());
+        } catch (IOException error) {
+            return false;
+        }
+    }
+
+    static void installHdMovies(File mediaRoot, JSONObject feed, BaseInstaller.Progress progress, BooleanSupplier cancelled) throws Exception {
+        JSONObject base = feed == null ? null : feed.optJSONObject("base");
+        JSONObject hd = base == null ? null : base.optJSONObject("hdMovies");
+        if (hd == null) throw new IOException("HD video pack is not available in the catalog.");
+        String version = hd.optString("version");
+        String name = hd.optString("name");
+        String archiveUrl = hd.optString("url");
+        long size = hd.optLong("size");
+        String hash = hd.optString("sha256").toLowerCase(Locale.ROOT);
+        URL parsedUrl = new URL(archiveUrl);
+        if (!version.matches("[0-9A-Za-z._-]{1,16}") ||
+                !name.matches("ReZERO-LIM-HD-v[0-9]+\\.zip") ||
+                !"https".equals(parsedUrl.getProtocol()) ||
+                !"github.com".equals(parsedUrl.getHost()) ||
+                !parsedUrl.getPath().matches("/fpqc/rezero-lim-en/releases/download/hd-v[0-9]+/" + Pattern.quote(name)) ||
+                size <= 0 || size > 3L * 1024 * 1024 * 1024 || !hash.matches("[0-9a-f]{64}")) {
+            throw new IOException("Invalid HD video pack catalog entry.");
+        }
+        if (validHdMovies(mediaRoot, version)) return;
+
+        mkdir(mediaRoot);
+        File download = new File(mediaRoot, "hd-v" + version + ".part");
+        File stage = new File(mediaRoot, "movie-hd-stage");
+        File backup = new File(mediaRoot, "movie-hd-old");
+        remove(stage);
+        remove(backup);
+        boolean deleteDownload = false;
+        try {
+            checkCancelled(cancelled);
+            long offset = download.length();
+            if (offset > size) {
+                if (!download.delete()) throw new IOException("Could not replace an invalid HD download.");
+                offset = 0;
+            }
+            long needed = (size - offset) + size + 256L * 1024 * 1024;
+            if (mediaRoot.getUsableSpace() < needed) {
+                throw new IOException("Not enough free space for HD videos (about 3.2 GB free required during installation).");
+            }
+            if (offset < size) {
+                HttpURLConnection connection = openRange(archiveUrl, offset, size, false);
+                try {
+                    boolean resumed = connection.getResponseCode() == 206;
+                    long done = resumed ? offset : 0;
+                    byte[] buffer = new byte[64 * 1024];
+                    long last = 0;
+                    try (InputStream in = connection.getInputStream(); OutputStream out = new FileOutputStream(download, resumed)) {
+                        for (int count; (count = in.read(buffer)) != -1;) {
+                            checkCancelled(cancelled);
+                            if (count > size - done) throw new IOException("HD video pack exceeded declared size.");
+                            out.write(buffer, 0, count);
+                            done += count;
+                            long now = System.nanoTime();
+                            if (now - last > 300000000L) {
+                                int percent = (int) (done * 100 / size);
+                                progress.show("Downloading HD videos · " + percent + "%", percent);
+                                last = now;
+                            }
+                        }
+                    }
+                    if (done != size) throw new IOException("Incomplete HD video download.");
+                } finally {
+                    connection.disconnect();
+                }
+            }
+            progress.show("Verifying HD videos…", -1);
+            if (!hash.contentEquals(sha256(download, cancelled))) {
+                deleteDownload = true;
+                throw new IOException("HD video checksum did not match.");
+            }
+            mkdir(stage);
+            long remaining = 2500L * 1024 * 1024;
+            int entries = 0;
+            try (ZipInputStream zip = new ZipInputStream(new BufferedInputStream(new FileInputStream(download)))) {
+                for (ZipEntry entry; (entry = zip.getNextEntry()) != null; zip.closeEntry()) {
+                    checkCancelled(cancelled);
+                    String entryName = entry.getName();
+                    if (++entries > 500 || !entryName.startsWith("movie-hd/") || entryName.indexOf('\\') >= 0) {
+                        throw new IOException("Unexpected file in HD video pack.");
+                    }
+                    File output = new File(stage, entryName).getCanonicalFile();
+                    if (!output.getPath().startsWith(stage.getCanonicalPath() + File.separator)) {
+                        throw new IOException("Invalid HD video path.");
+                    }
+                    if (entry.isDirectory()) {
+                        mkdir(output);
+                    } else {
+                        mkdir(output.getParentFile());
+                        try (OutputStream out = new BufferedOutputStream(new FileOutputStream(output))) {
+                            remaining -= copy(zip, out, remaining, null, cancelled);
+                        }
+                    }
+                    if (entries == 1 || entries % 5 == 0 || entries >= 154) {
+                        int percent = Math.min(100, entries * 100 / 154);
+                        progress.show("Unpacking HD videos · " + Math.min(entries, 154) + "/154", percent);
+                    }
+                }
+            }
+            File stagedHd = new File(stage, "movie-hd");
+            if (!new File(stagedHd, "index.json").isFile()) {
+                throw new IOException("HD video pack is missing index.json.");
+            }
+            try (OutputStream marker = new FileOutputStream(new File(stagedHd, ".version"))) {
+                marker.write((version + "\n").getBytes("UTF-8"));
+            }
+            File target = new File(mediaRoot, "movie-hd");
+            if (target.exists() && !target.renameTo(backup)) {
+                remove(target);
+            }
+            if (!stagedHd.renameTo(target)) {
+                if (backup.exists() && !target.exists()) backup.renameTo(target);
+                throw new IOException("Could not activate HD video pack.");
+            }
+            remove(backup);
+            deleteDownload = true;
+            File[] mediaChildren = mediaRoot.listFiles();
+            if (mediaChildren != null) {
+                for (File child : mediaChildren) {
+                    if (child.isFile() && child.getName().startsWith("hd-") && child.getName().endsWith(".part")) {
+                        remove(child);
+                    }
+                }
+            }
+        } catch (CancelledException cancelledError) {
+            throw cancelledError;
+        } catch (IOException | RuntimeException error) {
+            if (deleteDownload) remove(download);
+            throw error;
+        } finally {
+            if (deleteDownload) remove(download);
+            remove(stage);
+            remove(backup);
+        }
+    }
+
     static void cleanupOldAddOns(File root, String keepVersion) {
         File[] children = root.listFiles();
         if (children == null) return;

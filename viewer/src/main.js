@@ -181,6 +181,7 @@ async function main() {
     pump.port2.postMessage(0);
   } else if (!android) {
     setInterval(() => {
+      if (document.body.classList.contains('hd-movie-active')) return;
       const now = performance.now();
       if (now - PIXI.Ticker.shared.lastTime >= 40) { PIXI.Ticker.shared.update(now); app.render(); }
     }, 33);
@@ -205,10 +206,12 @@ async function main() {
     const moviesReady = json('/data/movies.json');
     const subtitlesReady = dev ? {} : fetch('/i18n/movie_subtitles.json')
       .then(response => response.ok ? response.json() : {}).catch(() => ({}));
+    const hdMoviesReady = dev ? null : fetch('/movie-hd/index.json')
+      .then(response => response.ok ? response.json() : null).catch(() => null);
     await Promise.all([uiReady, i18nReady]);
     await player.init();
     if (!dev) await backlog.init();
-    [movies, player.movieSubtitles] = await Promise.all([moviesReady, subtitlesReady]);
+    [movies, player.movieSubtitles, player.hdMovies] = await Promise.all([moviesReady, subtitlesReady, hdMoviesReady]);
   })();
   if (dev) await gameReady;
   const history = [];
@@ -804,6 +807,7 @@ async function main() {
     }
     if (android) window.recollectionBack = () => {
       if (opening && opening.isConnected && !opening.hidden) { skipOpening?.(); return true; }
+      if (player.skipActiveHdMovie?.()) return true;
       if (app.renderer.gl?.isContextLost()) return false;
       if (backlog.isOpen) { backlog.close(); return true; }
       if (player.uiHidden) { player.toggleHideUi(false); return true; }

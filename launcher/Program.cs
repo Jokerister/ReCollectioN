@@ -359,6 +359,7 @@ sealed class SetupWindow : Form
             case "check": await CheckAsync(); break;
             case "choose" when activeInstall is null && !opening: SelectBase(); break;
             case "install": await InstallAsync(); break;
+            case "install-hd": await InstallHdMoviesAsync(); break;
             case "cancel": activeInstall?.Cancel(); break;
             case "play": await PlayAsync(); break;
             case "open-releases": OpenReleasesPage(); break;
@@ -461,6 +462,34 @@ sealed class SetupWindow : Form
         }
     }
 
+    private async Task InstallHdMoviesAsync()
+    {
+        if (feed is not { } available || available.Data.Base.HdMovies is null || checking || activeInstall is not null || opening) return;
+        using var operation = CancellationTokenSource.CreateLinkedTokenSource(lifetime.Token);
+        activeInstall = operation;
+        SetStatus("preparing");
+        try
+        {
+            var progress = new Progress<Transfer>(item =>
+            {
+                if (activeInstall != operation) return;
+                transfer = item;
+                Send();
+            });
+            await installer.InstallHdMoviesAsync(available, progress, operation.Token);
+            SetStatus("idle");
+        }
+        catch (OperationCanceledException) { SetStatus("cancelled"); }
+        catch (Exception cause) { SetStatus("installError", cause.Message); }
+        finally
+        {
+            activeInstall = null;
+            transfer = null;
+            if (closeAfterCancel) Close();
+            else Send();
+        }
+    }
+
     private async Task PlayAsync()
     {
         if (opening || activeInstall is not null || !installer.CanPlay(state)) return;
@@ -532,6 +561,10 @@ sealed class SetupWindow : Form
             canPlay = canPlay && activeInstall is null && !opening,
             canInstall = (plan is { Base: true } or { AddOn: true } or { Launcher: true }) && !checking && activeInstall is null && !opening,
             packageBytes = plan?.Bytes ?? 0L,
+            hasHdMovies = installer.HasHdMovies(),
+            hdMoviesAvailable = feed?.Data.Base.HdMovies?.Version,
+            hdMoviesSize = feed?.Data.Base.HdMovies?.Size ?? 0L,
+            canInstallHd = feed?.Data.Base.HdMovies is { } hd && canPlay && !installer.HasHdMovies(hd.Version) && !checking && activeInstall is null && !opening,
         }, PacketOptions));
     }
 

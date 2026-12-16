@@ -52,7 +52,7 @@ public final class MainActivity extends Activity {
     private String pendingExportJson;
     private static final String SETUP_HOST = "recollection.invalid";
     private static final String SETUP_URL = "https://" + SETUP_HOST + "/startup.html";
-    private static final String VERSION = "0.2.16";
+    private static final String VERSION = "0.2.17";
     private static final Pattern GAME_TRACE = Pattern.compile("RECOLLECTION_(?:VIEWER_READY|TAP|CONTEXT_LOST|CONTEXT_RESTORED|LINE [0-9]{1,9} [0-9]{1,9})");
     private WebView game, launcher;
     private JSONObject catalog;
@@ -273,6 +273,12 @@ public final class MainActivity extends Activity {
                             InstallService.startInstall(MainActivity.this);
                         }
                         break;
+                    case "install-hd":
+                        if (!busy && !checking) {
+                            requestNotificationPermission();
+                            InstallService.startInstallHd(MainActivity.this);
+                        }
+                        break;
                     case "cancel":
                         if (installBusy) InstallService.requestCancel();
                         break;
@@ -381,10 +387,16 @@ public final class MainActivity extends Activity {
         String addonVersion = hasAddon ? addon.getName() : "";
         JSONObject baseInfo = catalog == null ? null : catalog.optJSONObject("base");
         JSONObject addonInfo = catalog == null ? null : catalog.optJSONObject("addOn");
+        JSONObject hdInfo = baseInfo == null ? null : baseInfo.optJSONObject("hdMovies");
         String baseAvailable = baseInfo == null ? "" : baseInfo.optString("version");
         String addonAvailable = addonInfo == null ? "" : addonInfo.optString("version");
+        String hdAvailable = hdInfo == null ? "" : hdInfo.optString("version");
+        long hdSize = hdInfo == null ? 0L : hdInfo.optLong("size");
+        boolean hasHd = GameFiles.validHdMovies(media);
+        boolean hasLatestHd = !hdAvailable.isEmpty() && GameFiles.validHdMovies(media, hdAvailable);
         boolean needBase = !hasBase || (!baseVersion.isEmpty() && BaseInstaller.newer(baseAvailable, baseVersion));
         boolean needAddon = !hasAddon || BaseInstaller.newer(addonAvailable, addonVersion);
+        boolean canInstallHd = hasBase && hasAddon && !busy && !checking && !hdAvailable.isEmpty() && !hasLatestHd;
         long bytes = 0;
         if (needBase && baseInfo != null && baseInfo.optJSONArray("parts") != null) {
             org.json.JSONArray parts = baseInfo.optJSONArray("parts");
@@ -402,6 +414,8 @@ public final class MainActivity extends Activity {
                     .put("mobile", true).put("canResume", canResume)
                     .put("hasLocalBase", hasBase && baseVersion.isEmpty()).put("baseAvailable", baseAvailable)
                     .put("addOnAvailable", addonAvailable).put("packageBytes", bytes)
+                    .put("hasHdMovies", hasHd).put("hdMoviesAvailable", hdAvailable).put("hdMoviesSize", hdSize)
+                    .put("canInstallHd", canInstallHd)
                     .put("canPlay", hasBase && hasAddon && !busy).put("canInstall", !busy && !checking && (needBase || needAddon))
                     .put("checking", checking).put("busy", busy).put("cancelAvailable", installBusy)
                     .put("status", currentStatus).put("statusText", busy ? currentProgress : null).put("error", currentProblem);
@@ -517,10 +531,25 @@ public final class MainActivity extends Activity {
         storageBusy = true;
         new Thread(() -> {
             File filesDir = getFilesDir();
-            long baseBytes = GameFiles.directorySize(base) + GameFiles.directorySize(media);
+            long baseBytes = GameFiles.directorySize(base);
+            File hdDir = new File(media, "movie-hd");
+            long hdBytes = 0;
             String activeAddon = prefs.getString("addon", "");
             long addOnBytes = 0;
             long tempBytes = 0;
+            File[] mediaChildren = media.listFiles();
+            if (mediaChildren != null) {
+                for (File child : mediaChildren) {
+                    String name = child.getName();
+                    if (name.equals("movie-hd")) {
+                        hdBytes += GameFiles.directorySize(child);
+                    } else if (name.endsWith(".part") || name.equals("movie-hd-stage") || name.equals("movie-hd-old")) {
+                        tempBytes += GameFiles.directorySize(child);
+                    } else {
+                        baseBytes += GameFiles.directorySize(child);
+                    }
+                }
+            }
             File[] children = filesDir.listFiles();
             if (children != null) {
                 for (File child : children) {
@@ -547,10 +576,12 @@ public final class MainActivity extends Activity {
             long freeBytes = filesDir.getUsableSpace();
             String msg = "Base game: " + formatBytes(baseBytes) +
                     "\nAdd-on & translations: " + formatBytes(addOnBytes) +
+                    (hdBytes > 0 ? "\nHD anime videos: " + formatBytes(hdBytes) : "") +
                     "\nTemporary downloads: " + formatBytes(tempBytes) +
                     "\nFree space: " + formatBytes(freeBytes) +
                     "\n\nSaves and settings are stored separately and are preserved when cleaning or reinstalling.";
             long tempTotal = tempBytes;
+            long hdTotal = hdBytes;
             runOnUiThread(() -> {
                 storageBusy = false;
                 if (isFinishing() || isDestroyed() || InstallService.isBusy()) return;
@@ -561,6 +592,9 @@ public final class MainActivity extends Activity {
                 if (tempTotal > 0) {
                     builder.setNeutralButton("Clean temp files", (d, w) ->
                             runStorageTask("Cleaning temporary files…", this::cleanTempDownloads, false));
+                } else if (hdTotal > 0) {
+                    builder.setNeutralButton("Remove HD videos", (d, w) ->
+                            runStorageTask("Removing HD videos…", () -> GameFiles.remove(hdDir), false));
                 }
                 builder.setPositiveButton("Reinstall / repair", (d, w) -> confirmReinstall());
                 builder.show();
@@ -620,6 +654,15 @@ public final class MainActivity extends Activity {
             for (File child : children) {
                 String name = child.getName();
                 if (name.startsWith("base-downloads-") || name.equals("base-stage") || name.equals("base-previous")) {
+                    GameFiles.remove(child);
+                }
+            }
+        }
+        File[] mediaFiles = media.listFiles();
+        if (mediaFiles != null) {
+            for (File child : mediaFiles) {
+                String name = child.getName();
+                if (name.endsWith(".part") || name.equals("movie-hd-stage") || name.equals("movie-hd-old")) {
                     GameFiles.remove(child);
                 }
             }
@@ -908,6 +951,7 @@ public final class MainActivity extends Activity {
     private static boolean isImmutablePath(String path) {
         return path.startsWith("/bg/") || path.startsWith("/pic/") || path.startsWith("/se/") ||
                 path.startsWith("/voice/") || path.startsWith("/bgm/") || path.startsWith("/movie/") ||
+                path.startsWith("/movie-hd/") ||
                 path.startsWith("/live2d/") || path.startsWith("/ui/") || path.startsWith("/gallery/") ||
                 path.startsWith("/clut/") || path.startsWith("/bgfx/") || path.startsWith("/fx/") ||
                 path.startsWith("/lib/") || path.startsWith("/fonts/");

@@ -3050,9 +3050,10 @@ export class Shell {
     // Tab 1: Display & VN QoL
     const disp = pages[1];
     y = 10;
-    const rowStep = isAndroid ? 58 : 75;
-    const secStep = isAndroid ? 56 : 70;
-    const secGap = isAndroid ? 10 : 15;
+    const hasHdPack = Boolean(this.player?.hdMovies && Object.keys(this.player.hdMovies).length > 0);
+    const rowStep = isAndroid ? (hasHdPack ? 52 : 58) : (hasHdPack ? 66 : 75);
+    const secStep = isAndroid ? (hasHdPack ? 50 : 56) : (hasHdPack ? 64 : 70);
+    const secGap = isAndroid ? (hasHdPack ? 8 : 10) : (hasHdPack ? 12 : 15);
     const dispSection = title => {
       labelAt(disp, title, 0, y + 26, { size: 36, color: '#51505a', w: 720 });
       disp.addChild(imgAt('img_line_01', 0, y + 54, 790, 4));
@@ -3077,6 +3078,12 @@ export class Shell {
       if (this.screen === 'home') this.rebuildScreen();
     }, y + 32));
     y += rowStep;
+    if (hasHdPack) {
+      disp.addChild(this.check(t('shell_opt_hd_movies'), settings.hdMovies !== false, v => { settings.hdMovies = v; saveSettings(); }, y + 32));
+      y += rowStep;
+      disp.addChild(this.check(t('shell_opt_hd_crop'), !!settings.hdMovieCrop, v => { settings.hdMovieCrop = v; saveSettings(); }, y + 32));
+      y += rowStep;
+    }
     const fullLabel = window.ReCollectioNAndroid?.setImmersive ? t('shell_opt_immersive') : t('shell_opt_fullscreen');
     const full = this.check(fullLabel, isFullscreen(), toggleFullscreen, y + 32);
     disp.addChild(full);
@@ -3086,7 +3093,7 @@ export class Shell {
       dispSection(t('shell_render_quality'));
       disp.addChild(this.slide3([t('shell_quality_low'), t('shell_quality_std'), t('shell_quality_high')],
         settings.renderQuality ?? 0, v => { settings.renderQuality = v; saveSettings(); this.applyDisplay?.(); }, y - 6));
-      y += 142;
+      y += hasHdPack ? 132 : 142;
     }
 
     dispSection(t('shell_sec_play'));
@@ -3100,7 +3107,7 @@ export class Shell {
     dispSection(t('shell_auto_delay_title'));
     disp.addChild(this.slide3([t('shell_auto_fast'), t('shell_auto_normal'), t('shell_auto_slow')],
       settings.autoDelay ?? 1, v => { settings.autoDelay = v; saveSettings(); }, y - 6));
-    y += isAndroid ? 148 : 165;
+    y += isAndroid ? (hasHdPack ? 138 : 148) : (hasHdPack ? 150 : 165);
     labelAt(disp, isAndroid ? t('shell_mobile_hint') : t('shell_shortcuts_hint'), 0, y + 28,
       { size: 25, color: '#7a7688', w: 760, h: 96, align: 'center', font: 'DB', wrap: true });
 

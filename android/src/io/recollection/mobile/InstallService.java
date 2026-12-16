@@ -23,6 +23,7 @@ public final class InstallService extends Service {
     private static final int NOTIFICATION_ID = 52956;
     private static final String ACTION_INSTALL = "io.recollection.mobile.INSTALL";
     private static final String ACTION_IMPORT = "io.recollection.mobile.IMPORT";
+    private static final String ACTION_INSTALL_HD = "io.recollection.mobile.INSTALL_HD";
     private static final String ACTION_CANCEL = "io.recollection.mobile.CANCEL_INSTALL";
 
     interface Listener { void onStateChanged(); }
@@ -86,6 +87,33 @@ public final class InstallService extends Service {
         return true;
     }
 
+    static boolean startInstallHd(Context context) {
+        synchronized (LOCK) {
+            if (busy) return false;
+            busy = true;
+            status = "preparing";
+            problem = null;
+            progressText = null;
+            progressPercent = -1;
+            cancelFlag = new AtomicBoolean(false);
+        }
+        notifyListener();
+        try {
+            context.startForegroundService(new Intent(context, InstallService.class).setAction(ACTION_INSTALL_HD));
+        } catch (RuntimeException error) {
+            synchronized (LOCK) {
+                busy = false;
+                status = "installError";
+                problem = "Could not start background HD download service: " + error.getMessage();
+                progressText = null;
+                progressPercent = -1;
+            }
+            notifyListener();
+            return false;
+        }
+        return true;
+    }
+
     static boolean startImport(Context context, Uri tree) {
         if (tree == null) return false;
         synchronized (LOCK) {
@@ -138,6 +166,8 @@ public final class InstallService extends Service {
         startForeground(NOTIFICATION_ID, buildNotification("Preparing…", -1));
         if (ACTION_INSTALL.equals(action)) {
             new Thread(this::runInstall, "recollection-install-svc").start();
+        } else if (ACTION_INSTALL_HD.equals(action)) {
+            new Thread(this::runInstallHd, "recollection-hd-svc").start();
         } else if (ACTION_IMPORT.equals(action)) {
             Uri tree = intent.getData();
             new Thread(() -> runImport(tree), "recollection-import-svc").start();
@@ -176,6 +206,26 @@ public final class InstallService extends Service {
             if (!prefs.edit().putString("addon", installed.getName()).commit()) {
                 throw new IOException("Could not save the selected update.");
             }
+            finalStatus = "ready";
+        } catch (GameFiles.CancelledException cancelled) {
+            finalStatus = "cancelled";
+        } catch (Exception error) {
+            detail = error.getMessage() == null ? error.toString() : error.getMessage();
+        }
+        finish(finalStatus, detail);
+    }
+
+    private void runInstallHd() {
+        String finalStatus = "installError";
+        String detail = null;
+        try {
+            AtomicBoolean cancelled = cancelFlag;
+            updateProgress("Checking catalog…", -1, true);
+            JSONObject feed = GameFiles.readCatalog();
+            latestCatalog = feed;
+            if (cancelled.get()) throw new GameFiles.CancelledException();
+            GameFiles.installHdMovies(new File(getFilesDir(), "media"), feed,
+                    (msg, pct) -> updateProgress(msg, pct, false), cancelled::get);
             finalStatus = "ready";
         } catch (GameFiles.CancelledException cancelled) {
             finalStatus = "cancelled";

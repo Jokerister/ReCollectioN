@@ -10,6 +10,11 @@ namespace ReZeroSetup;
 internal sealed class GameHost : IAsyncDisposable
 {
     private const int Port = 52953;
+    private static readonly string[] ImmutablePrefixes =
+    [
+        "/bg/", "/pic/", "/se/", "/voice/", "/bgm/", "/movie/", "/movie-hd/",
+        "/live2d/", "/ui/", "/gallery/", "/clut/", "/bgfx/", "/fx/", "/lib/", "/fonts/",
+    ];
     internal static readonly Uri Home = new($"http://127.0.0.1:{Port}/");
     private readonly WebApplication server;
     private readonly PhysicalFileProvider[] files;
@@ -52,7 +57,12 @@ internal sealed class GameHost : IAsyncDisposable
                     FileProvider = provider,
                     ContentTypeProvider = types,
                     ServeUnknownFileTypes = true,
-                    OnPrepareResponse = context => context.Context.Response.Headers.CacheControl = "no-cache",
+                    OnPrepareResponse = context =>
+                    {
+                        var path = context.Context.Request.Path.Value ?? "";
+                        var immutable = ImmutablePrefixes.Any(p => path.StartsWith(p, StringComparison.OrdinalIgnoreCase));
+                        context.Context.Response.Headers.CacheControl = immutable ? "public, max-age=86400" : "no-cache";
+                    },
                 });
             }
             await server.StartAsync(token);

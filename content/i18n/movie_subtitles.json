@@ -1,719 +1,932 @@
 {
- "adv_movie_01004a": [],
- "adv_movie_01004b": [],
- "adv_movie_10101": [
-  {
-   "timeline_ms": 5870,
-   "end_ms": 7250,
-   "serif": "俺が…",
-   "en": "I’ll…",
-   "ru": "Я…"
-  },
-  {
-   "timeline_ms": 8700,
-   "end_ms": 9740,
-   "serif": "必ず…",
-   "en": "Definitely…",
-   "ru": "Обязательно…"
-  },
-  {
-   "timeline_ms": 30550,
-   "end_ms": 34920,
-   "serif": "一日部屋に閉じこもってゲームやってりゃ、目も疲れるわな。",
-   "en": "No wonder my eyes are tired. I’ve been in my room playing games all day.",
-   "ru": "Неудивительно, что глаза устали. Я же весь день просидел в комнате за играми."
-  },
-  {
-   "timeline_ms": 57050,
-   "end_ms": 58010,
-   "serif": "どうなってんだ？",
-   "en": "What’s going on?",
-   "ru": "Что происходит?"
-  },
-  {
-   "timeline_ms": 63720,
-   "end_ms": 66720,
-   "serif": "どう見ても作り物じゃねぇよな。",
-   "en": "This looks real, however I look at it.",
-   "ru": "Как ни посмотри, всё выглядит настоящим."
-  },
-  {
-   "timeline_ms": 67510,
-   "end_ms": 69200,
-   "serif": "ってことは…",
-   "en": "Then that means…",
-   "ru": "Тогда выходит…"
-  },
-  {
-   "timeline_ms": 71400,
-   "end_ms": 74660,
-   "serif": "つまりこれは、ひょっとして…",
-   "en": "Could this possibly be…",
-   "ru": "Неужели это…"
-  },
-  {
-   "timeline_ms": 74660,
-   "end_ms": 78870,
-   "serif": "異世界召喚ってやつ！",
-   "en": "I’ve been summoned to another world!",
-   "ru": "Меня призвали в другой мир!"
-  }
- ],
- "adv_movie_10102": [
-  {
-   "command": "serif",
-   "speaker": "",
-   "serif": "そこの奴ら――！",
-   "timeline_ms": 1163,
-   "en": "You people over there—!",
-   "ru": "Эй вы, там—!",
-   "end_ms": 2830
-  },
-  {
-   "command": "serif",
-   "speaker": "",
-   "serif": "邪魔――っ！",
-   "timeline_ms": 2830,
-   "en": "Out of my way!",
-   "ru": "С дороги!",
-   "end_ms": 4800
-  }
- ],
- "adv_movie_10103": [],
- "adv_movie_10104": [
-  {
-   "command": "serif",
-   "speaker": "",
-   "serif": "な、なんだテメエは……",
-   "timeline_ms": 11163,
-   "en": "Wh-Who the hell are you...",
-   "ru": "К-кто ты такая?..",
-   "end_ms": 13163
-  },
-  {
-   "command": "serif",
-   "speaker": "銀髪の少女",
-   "serif": "今なら許してあげる",
-   "timeline_ms": 13163,
-   "en": "I can still forgive you.",
-   "ru": "Я ещё могу вас простить.",
-   "end_ms": 14997
-  },
-  {
-   "command": "serif",
-   "speaker": "",
-   "serif": "だから\n潔く盗んだものを返して",
-   "timeline_ms": 14997,
-   "en": "So do the right thing and give back what you stole.",
-   "ru": "Так что просто верните украденное.",
-   "end_ms": 18997
-  }
- ],
- "adv_movie_10105": [],
- "adv_movie_10106": [
-  {
-   "timeline_ms": 300,
-   "end_ms": 1530,
-   "serif": "でー!",
-   "en": "Whoa-!",
-   "ru": "Ух ты!"
-  },
-  {
-   "timeline_ms": 1530,
-   "end_ms": 4390,
-   "serif": "ま、マイク、うわあああ",
-   "en": "M-Mike, uwaaaaahh",
-   "ru": "М-Майк, уааааах"
-  }
- ],
- "adv_movie_10107": [],
- "adv_movie_10108": [
-  {
-   "timeline_ms": 2830,
-   "end_ms": 11090,
-   "serif": "はっはっはっ",
-   "en": "Ha-ha-ha.",
-   "ru": "Ха-ха-ха."
-  }
- ],
- "adv_movie_10109": [
-  {
-   "command": "serif",
-   "speaker": "",
-   "serif": "待っていろ。",
-   "timeline_ms": 6000,
-   "en": "Wait for me.",
-   "ru": "Подожди меня.",
-   "end_ms": 8667
-  },
-  {
-   "command": "serif",
-   "speaker": "",
-   "serif": "俺が…必ず…",
-   "timeline_ms": 8667,
-   "en": "I'll... definitely...",
-   "ru": "Я… обязательно…",
-   "end_ms": 12667
-  },
-  {
-   "command": "serif",
-   "speaker": "",
-   "serif": "お前を救ってみせ――",
-   "timeline_ms": 12833,
-   "en": "Show you I can save—",
-   "ru": "Спасу тебя—",
-   "end_ms": 15851
-  }
- ],
- "adv_movie_10110": [
-  {
-   "timeline_ms": 690,
-   "end_ms": 4267,
-   "serif": "なんだ関係者なのね",
-   "en": "Oh, so you're an acquaintance.",
-   "ru": "А, значит, вы знакомы."
-  }
- ],
- "adv_movie_10111": [
-  {
-   "timeline_ms": 2580,
-   "end_ms": 3760,
-   "serif": "風の加護。",
-   "en": "The blessing of the wind.",
-   "ru": "Благословение ветра."
-  }
- ],
- "adv_movie_10112": [
-  {
-   "command": "serif",
-   "speaker": "",
-   "serif": "まだ生きてる？　いつ死ぬ？\nいつ死ぬ――？",
-   "timeline_ms": 1497,
-   "en": "Still alive? When will you die? When will you die——?",
-   "ru": "Всё ещё жив? Когда умрёшь? Когда умрёшь——?",
-   "end_ms": 4330
-  },
-  {
-   "command": "serif",
-   "speaker": "",
-   "serif": "ゆっくりゆっくりゆっくり……",
-   "timeline_ms": 4330,
-   "en": "Slowly, slowly, slowly……",
-   "ru": "Медленно, медленно, медленно……",
-   "end_ms": 7830
-  },
-  {
-   "command": "serif",
-   "speaker": "スバル",
-   "serif": "恐い恐い恐い恐い恐い恐い恐い\n恐い恐い恐い恐い恐い恐い恐い",
-   "timeline_ms": 7830,
-   "en": "I’m scared… I’m scared…",
-   "ru": "Мне страшно… Страшно…",
-   "end_ms": 11830
-  },
-  {
-   "command": "serif",
-   "speaker": "エルザ",
-   "serif": "そう、ゆっくりと\n熱が失われて……",
-   "timeline_ms": 12330,
-   "en": "Yes, slowly… You’re losing your warmth…",
-   "ru": "Да, медленно… Тепло уходит…",
-   "end_ms": 15830
-  },
-  {
-   "command": "serif",
-   "speaker": "スバル",
-   "serif": "死ぬ死ぬ死ぬ死ぬ死ぬ死ぬ死ぬ\n死ぬ死ぬ死ぬ死ぬ死ぬ死ぬ死ぬ",
-   "timeline_ms": 15830,
-   "en": "I’m dying… I’m dying…",
-   "ru": "Я умираю… Умираю…",
-   "end_ms": 17663
-  },
-  {
-   "command": "serif",
-   "speaker": "エルザ",
-   "serif": "ゆっくりと\n冷たくなっていって……",
-   "timeline_ms": 17663,
-   "en": "Slowly… You’re getting colder…",
-   "ru": "Медленно… Ты остываешь…",
-   "end_ms": 21120
-  }
- ],
- "adv_movie_10113": [],
- "adv_movie_10114": [],
- "adv_movie_10201": [],
- "adv_movie_10202": [
-  {
-   "timeline_ms": 4240,
-   "end_ms": 9333,
-   "serif": "赤髪に……龍の爪痕の刻まれた騎士剣……",
-   "speaker": "トン",
-   "en": "Red hair… A knight's sword engraved with dragon claw marks…",
-   "ru": "Рыжие волосы… Рыцарский меч с отметинами драконьих когтей…"
-  },
-  {
-   "command": "serif",
-   "speaker": "トン",
-   "serif": "まさか……",
-   "timeline_ms": 9333,
-   "en": "No way……",
-   "ru": "Не может быть……",
-   "end_ms": 10050
-  }
- ],
- "adv_movie_10203": [
-  {
-   "command": "serif",
-   "speaker": "",
-   "serif": "殺すとか",
-   "timeline_ms": 13670,
-   "en": "Kill you?",
-   "ru": "Убивать тебя?",
-   "end_ms": 16003
-  },
-  {
-   "command": "serif",
-   "speaker": "",
-   "serif": "いきなりしたりしないわよ",
-   "timeline_ms": 16003,
-   "en": "I wouldn’t do something that scary out of nowhere.",
-   "ru": "Я же не стану делать такое с ходу.",
-   "end_ms": 20003
-  }
- ],
- "adv_movie_10301": [],
- "adv_movie_10302": [],
- "adv_movie_10303": [],
- "adv_movie_10304": [
-  {
-   "command": "serif",
-   "speaker": "",
-   "serif": "させっかーっ！",
-   "timeline_ms": 337,
-   "en": "Like I'll let you!",
-   "ru": "Не позволю!",
-   "end_ms": 4337
-  }
- ],
- "adv_movie_10305": [
-  {
-   "timeline_ms": 12140,
-   "end_ms": 16050,
-   "serif": "危ないところだったようだけど、間に合って何よりだ。",
-   "speaker": "ラインハルト",
-   "en": "That looked close. I'm glad I made it in time.",
-   "ru": "Похоже, дело было плохо. Рад, что успел."
-  },
-  {
-   "timeline_ms": 16940,
-   "end_ms": 19500,
-   "serif": "さあ、あなたは……",
-   "speaker": "ラインハルト",
-   "en": "Now, as for you…",
-   "ru": "А теперь… что до вас…"
-  },
-  {
-   "timeline_ms": 22090,
-   "end_ms": 24500,
-   "serif": "舞台の幕を引くとしようか！",
-   "speaker": "ラインハルト",
-   "en": "Shall we bring down the curtain on this performance?",
-   "ru": "Что ж, пора опустить занавес!"
-  }
- ],
- "adv_movie_10306": [],
- "adv_movie_10307": [
-  {
-   "timeline_ms": 720,
-   "end_ms": 5460,
-   "serif": "私の名前はエミリア。ただのエミリアよ。",
-   "en": "My name is Emilia, just Emilia.",
-   "ru": "Меня зовут Эмилия, просто Эмилия."
-  },
-  {
-   "timeline_ms": 5460,
-   "end_ms": 6740,
-   "serif": "ありがとう、スバル",
-   "en": "Thank you, Subaru.",
-   "ru": "Спасибо, Субару."
-  },
-  {
-   "timeline_ms": 6740,
-   "end_ms": 9990,
-   "serif": "私を助けてくれて",
-   "en": "For saving me.",
-   "ru": "Что спас меня."
-  }
- ],
- "adv_movie_10401": [
-  {
-   "timeline_ms": 3920,
-   "end_ms": 7317,
-   "serif": "なんて心の底から腹立たしいやつなのかしら",
-   "en": "Good grief, he really gets on my nerves.",
-   "ru": "До чего же он меня бесит."
-  }
- ],
- "adv_movie_10402": [],
- "adv_movie_10403": [],
- "adv_movie_10601": [
-  {
-   "timeline_ms": 5780,
-   "end_ms": 12210,
-   "serif": "ひひっ くっ きゅうだせ",
-   "en": "Heh-heh, ugh, let me ou-",
-   "ru": "Хе-хе, кхм, отпусти-ка"
-  }
- ],
- "adv_movie_10701": [],
- "adv_movie_10702": [],
- "adv_movie_10801": [
-  {
-   "timeline_ms": 13070,
-   "end_ms": 14050,
-   "serif": "おしまい!",
-   "en": "All done!",
-   "ru": "Конец!"
-  }
- ],
- "adv_movie_10802": [
-  {
-   "timeline_ms": 7180,
-   "end_ms": 9590,
-   "serif": "大変だった",
-   "en": "That was tough.",
-   "ru": "Пришлось повозиться."
-  }
- ],
- "adv_movie_10901": [
-  {
-   "command": "serif",
-   "speaker": "",
-   "serif": "フフッフフフ…",
-   "timeline_ms": 13333,
-   "en": "Heh-heh-heh-heh...",
-   "ru": "Хе-хе-хе-хе...",
-   "end_ms": 16833
-  },
-  {
-   "command": "serif",
-   "speaker": "",
-   "serif": "フハハハ…アハハハ！",
-   "timeline_ms": 22333,
-   "en": "Bwah-ha-ha... Ah-ha-ha-ha!",
-   "ru": "Му-ха-ха... А-ха-ха-ха!",
-   "end_ms": 26333
-  }
- ],
- "adv_movie_10902": [
-  {
-   "command": "serif",
-   "speaker": "",
-   "serif": "いいっ！　…たくねえ！",
-   "timeline_ms": 11337,
-   "en": "No! ...I don't want to!",
-   "ru": "Нет! ...Не хочу!",
-   "end_ms": 14485
-  }
- ],
- "adv_movie_10903": [],
- "adv_movie_11001": [],
- "adv_movie_11003": [
-  {
-   "command": "serif",
-   "speaker": "",
-   "serif": "ここを逃せばもう先はない！",
-   "timeline_ms": 18500,
-   "en": "If I miss this chance, there's no future!",
-   "ru": "Если я упущу этот шанс, будущего не будет!",
-   "end_ms": 21867
-  }
- ],
- "adv_movie_11004": [
-  {
-   "command": "serif",
-   "speaker": "",
-   "serif": "あっ！",
-   "timeline_ms": 6663,
-   "en": "Ah!",
-   "ru": "А!",
-   "end_ms": 9515
-  }
- ],
- "adv_movie_11005": [],
- "adv_movie_11101": [],
- "adv_movie_11102": [
-  {
-   "command": "serif",
-   "speaker": "",
-   "serif": "鬼がかってますね",
-   "timeline_ms": 3170,
-   "en": "That's demon-like.",
-   "ru": "Это по-демонски.",
-   "end_ms": 7170
-  },
-  {
-   "command": "serif",
-   "speaker": "",
-   "serif": "だろ",
-   "timeline_ms": 7170,
-   "en": "Right?",
-   "ru": "Верно?",
-   "end_ms": 11170
-  },
-  {
-   "command": "serif",
-   "speaker": "",
-   "serif": "フッ…",
-   "timeline_ms": 12337,
-   "en": "Hmph...",
-   "ru": "Хм...",
-   "end_ms": 15170
-  },
-  {
-   "command": "serif",
-   "speaker": "",
-   "serif": "フフフ…フッ…",
-   "timeline_ms": 15170,
-   "en": "Hehehe... Hmph...",
-   "ru": "Хе-хе-хе... Хм...",
-   "end_ms": 19170
-  }
- ],
- "adv_movie_11201": [],
- "adv_movie_11301": [],
- "adv_movie_11302": [
-  {
-   "timeline_ms": 880,
-   "end_ms": 5200,
-   "serif": "それでは、今後の王戦の進め方について改めて話し合いを…",
-   "en": "Now then, let's discuss how to proceed with the Royal Selection again...",
-   "ru": "Что ж, давайте снова обсудим, как нам действовать в Королевских выборах..."
-  },
-  {
-   "timeline_ms": 5200,
-   "end_ms": 8200,
-   "serif": "あっ、何をした!?",
-   "en": "Ah, what did you do!?",
-   "ru": "А, что ты сделал!?"
-  }
- ],
- "adv_movie_11401": [],
- "adv_movie_11402": [],
- "adv_movie_11501": [],
- "adv_movie_11502": [],
- "adv_movie_11503": [],
- "adv_movie_11504": [],
- "adv_movie_11505": [],
- "adv_movie_11506": [],
- "adv_movie_11601": [],
- "adv_movie_11701": [],
- "adv_movie_11702": [
-  {
-   "command": "serif",
-   "speaker": "",
-   "serif": "うわあぁあああッ！",
-   "timeline_ms": 4503,
-   "en": "Waaaaahhh!",
-   "ru": "А-а-а-а-а!",
-   "end_ms": 8503
-  }
- ],
- "adv_movie_11703": [
-  {
-   "command": "serif",
-   "speaker": "",
-   "serif": "え？",
-   "timeline_ms": 10163,
-   "en": "Eh?",
-   "ru": "Э?",
-   "end_ms": 11029
-  }
- ],
- "adv_movie_11704": [
-  {
-   "timeline_ms": 460,
-   "end_ms": 1771,
-   "serif": "ううう",
-   "en": "Uuuu...",
-   "ru": "У-у-у..."
-  }
- ],
- "adv_movie_11705": [],
- "adv_movie_11706": [],
- "adv_movie_11707": [],
- "adv_movie_11708": [],
- "adv_movie_11801": [],
- "adv_movie_11802": [],
- "adv_movie_11803": [],
- "adv_movie_11804": [],
- "adv_movie_11805": [],
- "adv_movie_11806": [],
- "adv_movie_11807": [],
- "adv_movie_11808": [],
- "adv_movie_11809": [],
- "adv_movie_11901": [],
- "adv_movie_11902": [],
- "adv_movie_11903": [],
- "adv_movie_11904": [],
- "adv_movie_11905": [],
- "adv_movie_11906": [],
- "adv_movie_11907": [],
- "adv_movie_11908": [],
- "adv_movie_11909": [],
- "adv_movie_12001": [],
- "adv_movie_12002": [],
- "adv_movie_12003": [],
- "adv_movie_12004": [],
- "adv_movie_12005": [],
- "adv_movie_12006": [],
- "adv_movie_12007": [],
- "adv_movie_12008": [],
- "adv_movie_12009": [],
- "adv_movie_12101": [],
- "adv_movie_12102": [],
- "adv_movie_12103": [],
- "adv_movie_12104": [],
- "adv_movie_12105": [],
- "adv_movie_12201": [],
- "adv_movie_12202": [],
- "adv_movie_12203": [],
- "adv_movie_12204": [],
- "adv_movie_12205": [],
- "adv_movie_12206": [],
- "adv_movie_12207": [
-  {
-   "timeline_ms": 370,
-   "end_ms": 1350,
-   "serif": "止まれた!",
-   "en": "It stopped!",
-   "ru": "Оно остановилось!"
-  }
- ],
- "adv_movie_12208": [],
- "adv_movie_12209": [],
- "adv_movie_12210": [],
- "adv_movie_12301": [],
- "adv_movie_12302": [],
- "adv_movie_12303": [],
- "adv_movie_12304": [],
- "adv_movie_12305": [],
- "adv_movie_12306": [],
- "adv_movie_12307": [],
- "adv_movie_12308": [
-  {
-   "timeline_ms": 1200,
-   "end_ms": 1700,
-   "serif": "ん?",
-   "en": "Hm?",
-   "ru": "М?"
-  },
-  {
-   "timeline_ms": 1700,
-   "end_ms": 3300,
-   "serif": "でーす",
-   "en": "It is.",
-   "ru": "Так и есть."
-  }
- ],
- "adv_movie_12309": [
-  {
-   "timeline_ms": 2800,
-   "end_ms": 4790,
-   "serif": "待って待って待って待って!",
-   "en": "Wait, wait, wait, wait!",
-   "ru": "Подожди, подожди, подожди, подожди!"
-  }
- ],
- "adv_movie_12310": [],
- "adv_movie_12311": [],
- "adv_movie_12312": [],
- "adv_movie_12313": [],
- "adv_movie_12314": [],
- "adv_movie_12315": [],
- "adv_movie_12316": [],
- "adv_movie_12401": [],
- "adv_movie_12402": [
-  {
-   "timeline_ms": 1300,
-   "end_ms": 4180,
-   "serif": "あなたの言葉で目が覚めたのです。",
-   "speaker": "ペテルギウス",
-   "en": "Your words opened my eyes.",
-   "ru": "Ваши слова открыли мне глаза."
-  },
-  {
-   "timeline_ms": 4180,
-   "end_ms": 6360,
-   "serif": "感謝、感謝。",
-   "speaker": "ペテルギウス",
-   "en": "Thank you, thank you.",
-   "ru": "Благодарю, благодарю."
-  }
- ],
- "adv_movie_12403": [],
- "adv_movie_12404": [
-  {
-   "timeline_ms": 140,
-   "end_ms": 2390,
-   "serif": "行くぜ、パトラッシュ！",
-   "speaker": "スバル",
-   "en": "Let's go, Patrasche!",
-   "ru": "Вперёд, Патраш!"
-  }
- ],
- "adv_movie_12405": [
-  {
-   "timeline_ms": 1040,
-   "end_ms": 6380,
-   "serif": "我が身の勤勉さの前に掻き消えるがいいデス！",
-   "speaker": "ペテルギウス",
-   "en": "Vanish before my diligence!",
-   "ru": "Сгинь перед моим трудолюбием!"
-  }
- ],
- "adv_movie_12406": [],
- "adv_movie_12407": [],
- "adv_movie_12408": [],
- "adv_movie_12409": [],
- "adv_movie_12410": [],
- "adv_movie_12411": [],
- "adv_movie_12501": [],
- "adv_movie_12502": [],
- "adv_movie_12503": [],
- "adv_movie_12504": [],
- "adv_movie_12505": [],
- "adv_movie_12506": [],
- "adv_movie_12507": [],
- "adv_movie_12509": [],
- "adv_movie_12510": [
-  {
-   "timeline_ms": 270,
-   "end_ms": 1470,
-   "serif": "結構たくさん",
-   "en": "Quite a lot.",
-   "ru": "Довольно много.",
-   "speaker": "パック"
-  },
-  {
-   "timeline_ms": 1470,
-   "end_ms": 5280,
-   "serif": "でもあのお爺さんが冗談じゃなく凄腕だから――",
-   "speaker": "パック",
-   "en": "But that old man's seriously good with a sword, so…",
-   "ru": "Но этот старик и правда мастер меча, так что…"
-  }
- ],
- "adv_movie_12511": [],
- "adv_movie_12512": [],
- "adv_movie_12513": [],
- "adv_movie_12514": [],
- "adv_movie_12515": [],
- "adv_movie_12516": [],
- "adv_movie_12517": [],
- "adv_movie_12518": [],
- "adv_movie_12601": [],
- "adv_movie_12602": [],
- "adv_movie_12603": [],
- "adv_movie_12604": []
+  "adv_movie_01004a": [],
+  "adv_movie_01004b": [],
+  "adv_movie_10101": [
+    {
+      "timeline_ms": 5764,
+      "end_ms": 6764,
+      "en": "I...",
+      "ru": "Я..."
+    },
+    {
+      "timeline_ms": 7974,
+      "end_ms": 9144,
+      "en": "will...",
+      "ru": "обязательно..."
+    },
+    {
+      "timeline_ms": 15854,
+      "end_ms": 17564,
+      "en": "save you!",
+      "ru": "спасу тебя!"
+    },
+    {
+      "timeline_ms": 29994,
+      "end_ms": 33084,
+      "en": "I guess after spending all day\nholed up in their room gaming,",
+      "ru": "Видимо, если весь день просидеть\nвзаперти в комнате за играми,"
+    },
+    {
+      "timeline_ms": 33084,
+      "end_ms": 35164,
+      "en": "anyone would start seeing things.",
+      "ru": "у любого начнут мерещиться всякие вещи."
+    },
+    {
+      "timeline_ms": 56394,
+      "end_ms": 58154,
+      "en": "What's going on?",
+      "ru": "Что происходит?"
+    },
+    {
+      "timeline_ms": 63784,
+      "end_ms": 66824,
+      "en": "This stuff obviously isn't fake.",
+      "ru": "Это явно не постановка."
+    },
+    {
+      "timeline_ms": 67534,
+      "end_ms": 69244,
+      "en": "Wait...",
+      "ru": "Погоди..."
+    },
+    {
+      "timeline_ms": 72204,
+      "end_ms": 73334,
+      "en": "Does this mean that...",
+      "ru": "Неужели это значит, что..."
+    },
+    {
+      "timeline_ms": 73334,
+      "end_ms": 79504,
+      "en": "I've been summoned into a different world!?",
+      "ru": "Меня призвали в другой мир?!"
+    }
+  ],
+  "adv_movie_10102": [
+    {
+      "timeline_ms": 1030,
+      "end_ms": 2510,
+      "en": "All of you!",
+      "ru": "А ну все!"
+    },
+    {
+      "timeline_ms": 2510,
+      "end_ms": 4260,
+      "en": "Outta my way!",
+      "ru": "С дороги!"
+    }
+  ],
+  "adv_movie_10103": [],
+  "adv_movie_10104": [
+    {
+      "timeline_ms": 11181,
+      "end_ms": 13041,
+      "en": "Who the hell are you!?",
+      "ru": "Да кто ты такая?!"
+    },
+    {
+      "timeline_ms": 13041,
+      "end_ms": 14951,
+      "en": "If you do it now, I'll let it slide.",
+      "ru": "Если сделаешь это сейчас — я тебя прощу."
+    },
+    {
+      "timeline_ms": 14951,
+      "end_ms": 17791,
+      "en": "So kindly return what you stole from me.",
+      "ru": "Так что будь добра, верни то, что у меня украла."
+    }
+  ],
+  "adv_movie_10105": [],
+  "adv_movie_10106": [
+    {
+      "timeline_ms": 451,
+      "end_ms": 3041,
+      "en": "Ow! My... eyes...",
+      "ru": "Ай! Мои... глаза..."
+    }
+  ],
+  "adv_movie_10107": [],
+  "adv_movie_10108": [],
+  "adv_movie_10109": [
+    {
+      "timeline_ms": 6537,
+      "end_ms": 7897,
+      "en": "Just wait...",
+      "ru": "Подожди..."
+    },
+    {
+      "timeline_ms": 8887,
+      "end_ms": 10427,
+      "en": "I...",
+      "ru": "Я..."
+    },
+    {
+      "timeline_ms": 10427,
+      "end_ms": 11487,
+      "en": "will...",
+      "ru": "обязательно..."
+    },
+    {
+      "timeline_ms": 12757,
+      "end_ms": 15497,
+      "en": "save you!",
+      "ru": "спасу тебя!"
+    }
+  ],
+  "adv_movie_10110": [
+    {
+      "timeline_ms": 724,
+      "end_ms": 1714,
+      "en": "Oh...",
+      "ru": "О..."
+    },
+    {
+      "timeline_ms": 2204,
+      "end_ms": 4264,
+      "en": "So you're with them.",
+      "ru": "Так ты с ними заодно."
+    }
+  ],
+  "adv_movie_10111": [
+    {
+      "timeline_ms": 52,
+      "end_ms": 1182,
+      "en": "I-I...",
+      "ru": "Я-я...",
+      "hdOnly": true
+    },
+    {
+      "timeline_ms": 2462,
+      "end_ms": 3732,
+      "en": "Blessing of the Wind?",
+      "ru": "Благословение Ветра?"
+    }
+  ],
+  "adv_movie_10112": [
+    {
+      "timeline_ms": 56,
+      "end_ms": 1486,
+      "en": "Am I dead?",
+      "ru": "Я умер?"
+    },
+    {
+      "timeline_ms": 1486,
+      "end_ms": 2486,
+      "en": "I'm still alive?",
+      "ru": "Я ещё жив?"
+    },
+    {
+      "timeline_ms": 2486,
+      "end_ms": 3446,
+      "en": "When will I die?",
+      "ru": "Когда я умру?"
+    },
+    {
+      "timeline_ms": 3446,
+      "end_ms": 4306,
+      "en": "When will I die!?",
+      "ru": "Когда же я умру?!"
+    },
+    {
+      "timeline_ms": 4306,
+      "end_ms": 6736,
+      "en": "I'm scared. I'm scared. I'm scared.",
+      "ru": "Мне страшно. Мне страшно. Мне страшно."
+    },
+    {
+      "timeline_ms": 4306,
+      "end_ms": 11026,
+      "en": "Slowly, slowly, slowly, slowly...",
+      "ru": "Медленно, медленно, медленно, медленно..."
+    },
+    {
+      "timeline_ms": 6736,
+      "end_ms": 11026,
+      "en": "I'm scared! I'm scared! I'm scared!",
+      "ru": "Мне страшно! Мне страшно! Мне страшно!"
+    },
+    {
+      "timeline_ms": 11026,
+      "end_ms": 13136,
+      "en": "I'm gonna die! I'm gonna die! I'm gonna die!",
+      "ru": "Я умру! Я умру! Я умру!"
+    },
+    {
+      "timeline_ms": 13136,
+      "end_ms": 15486,
+      "en": "I'm gonna die! I'm gonna die! I'm gonna die!",
+      "ru": "Я умру! Я умру! Я умру!"
+    },
+    {
+      "timeline_ms": 13136,
+      "end_ms": 15486,
+      "en": "Yes, you're slowly losing body heat...",
+      "ru": "Да, тепло медленно покидает твоё тело..."
+    },
+    {
+      "timeline_ms": 15486,
+      "end_ms": 17236,
+      "en": "I'm gonna die!",
+      "ru": "Я умру!"
+    },
+    {
+      "timeline_ms": 17236,
+      "end_ms": 20136,
+      "en": "You're slowly growing cold...",
+      "ru": "Ты медленно остываешь..."
+    },
+    {
+      "timeline_ms": 20136,
+      "end_ms": 21120,
+      "en": "Oh.",
+      "ru": "А..."
+    }
+  ],
+  "adv_movie_10113": [],
+  "adv_movie_10114": [],
+  "adv_movie_10201": [],
+  "adv_movie_10202": [
+    {
+      "timeline_ms": 4292,
+      "end_ms": 5062,
+      "en": "Red hair.",
+      "ru": "Рыжие волосы."
+    },
+    {
+      "timeline_ms": 5972,
+      "end_ms": 8692,
+      "en": "And a knight's sword marked by scratches from dragon claws.",
+      "ru": "И рыцарский меч со следами драконьих когтей."
+    },
+    {
+      "timeline_ms": 9272,
+      "end_ms": 10155,
+      "en": "Seriously?",
+      "ru": "Серьёзно?"
+    }
+  ],
+  "adv_movie_10203": [
+    {
+      "timeline_ms": 13558,
+      "end_ms": 17858,
+      "en": "Kill you? I wouldn't do something so terrifying.",
+      "ru": "Убить тебя? Я бы не сделала ничего столь ужасного."
+    }
+  ],
+  "adv_movie_10301": [
+    {
+      "timeline_ms": 44,
+      "end_ms": 2923,
+      "en": "I haven't introduced myself yet, have I?",
+      "ru": "Я ведь ещё не представилась, верно?",
+      "hdOnly": true
+    }
+  ],
+  "adv_movie_10302": [
+    {
+      "timeline_ms": 0,
+      "end_ms": 548,
+      "en": "Take my name with you...",
+      "ru": "Забери моё имя с собой...",
+      "hdOnly": true
+    },
+    {
+      "timeline_ms": 548,
+      "end_ms": 1508,
+      "en": "to your grave!",
+      "ru": "в могилу!",
+      "hdOnly": true
+    }
+  ],
+  "adv_movie_10303": [],
+  "adv_movie_10304": [
+    {
+      "timeline_ms": 54,
+      "end_ms": 1214,
+      "en": "Not gonna happen!",
+      "ru": "Ну уж нет!"
+    }
+  ],
+  "adv_movie_10305": [
+    {
+      "timeline_ms": 12396,
+      "end_ms": 14566,
+      "en": "It looks like I cut it close,",
+      "ru": "Похоже, я успел в самый последний момент,"
+    },
+    {
+      "timeline_ms": 14566,
+      "end_ms": 15936,
+      "en": "but I'm glad I made it in time.",
+      "ru": "но рад, что не опоздал."
+    },
+    {
+      "timeline_ms": 16856,
+      "end_ms": 18156,
+      "en": "Now...",
+      "ru": "Что ж..."
+    },
+    {
+      "timeline_ms": 18156,
+      "end_ms": 19616,
+      "en": "You're...",
+      "ru": "Ты..."
+    },
+    {
+      "timeline_ms": 22196,
+      "end_ms": 24696,
+      "en": "Shall we put an end to this?",
+      "ru": "Покончим с этим?"
+    }
+  ],
+  "adv_movie_10306": [
+    {
+      "timeline_ms": 5888,
+      "end_ms": 6720,
+      "en": "The rumors are true.",
+      "ru": "Слухи не лгут.",
+      "hdOnly": true
+    }
+  ],
+  "adv_movie_10307": [
+    {
+      "timeline_ms": 464,
+      "end_ms": 4684,
+      "en": "My name is Emilia. Just Emilia.",
+      "ru": "Меня зовут Эмилия. Просто Эмилия."
+    },
+    {
+      "timeline_ms": 5434,
+      "end_ms": 6974,
+      "en": "Thank you, Subaru.",
+      "ru": "Спасибо тебе, Субару."
+    },
+    {
+      "timeline_ms": 8014,
+      "end_ms": 9894,
+      "en": "Thank you for saving me.",
+      "ru": "Спасибо, что спас меня."
+    }
+  ],
+  "adv_movie_10401": [
+    {
+      "timeline_ms": 3632,
+      "end_ms": 7302,
+      "en": "I suppose you are one\nprofoundly aggravating man.",
+      "ru": "Полагаю, ты на редкость\nневыносимый человек."
+    }
+  ],
+  "adv_movie_10402": [
+    {
+      "timeline_ms": 1296,
+      "end_ms": 2596,
+      "en": "N-No way.",
+      "ru": "Н-не может быть.",
+      "hdOnly": true
+    }
+  ],
+  "adv_movie_10403": [],
+  "adv_movie_10601": [
+    {
+      "timeline_ms": 10644,
+      "end_ms": 12434,
+      "en": "Emergency escape!",
+      "ru": "Экстренное бегство!"
+    },
+    {
+      "timeline_ms": 13144,
+      "end_ms": 13739,
+      "en": "I saw it!",
+      "ru": "Я всё видел!"
+    }
+  ],
+  "adv_movie_10701": [
+    {
+      "timeline_ms": 922,
+      "end_ms": 5512,
+      "en": "This is no laughing matter!",
+      "ru": "Тут совсем не до смеха!"
+    }
+  ],
+  "adv_movie_10702": [
+    {
+      "timeline_ms": 0,
+      "end_ms": 2838,
+      "en": "I'll save you!",
+      "ru": "Я спасу тебя!",
+      "hdOnly": true
+    }
+  ],
+  "adv_movie_10801": [
+    {
+      "timeline_ms": 13520,
+      "end_ms": 15110,
+      "en": "Okay, that's it.",
+      "ru": "Ладно, хватит."
+    }
+  ],
+  "adv_movie_10802": [
+    {
+      "timeline_ms": 8018,
+      "end_ms": 9942,
+      "en": "It's been rough.",
+      "ru": "Мне было так тяжело."
+    }
+  ],
+  "adv_movie_10901": [
+    {
+      "timeline_ms": 27164,
+      "end_ms": 29784,
+      "en": "Witchfiend! Witchfiend! Witchfiend! Witchfiend!",
+      "ru": "Ведьмин зверь! Ведьмин зверь! Ведьмин зверь! Ведьмин зверь!"
+    },
+    {
+      "timeline_ms": 29784,
+      "end_ms": 31124,
+      "en": "Witch!",
+      "ru": "Ведьма!"
+    },
+    {
+      "timeline_ms": 31124,
+      "end_ms": 34464,
+      "en": "Witchfiend! Witchfiend! Witchfiend! Witchfiend!",
+      "ru": "Ведьмин зверь! Ведьмин зверь! Ведьмин зверь! Ведьмин зверь!"
+    }
+  ],
+  "adv_movie_10902": [
+    {
+      "timeline_ms": 11934,
+      "end_ms": 13144,
+      "en": "That...",
+      "ru": "Это..."
+    },
+    {
+      "timeline_ms": 13144,
+      "end_ms": 14486,
+      "en": "doesn't hurt!",
+      "ru": "совсем не больно!"
+    }
+  ],
+  "adv_movie_10903": [],
+  "adv_movie_11001": [],
+  "adv_movie_11003": [
+    {
+      "timeline_ms": 18613,
+      "end_ms": 21823,
+      "en": "If I let this chance slip by,\nI won't have another!",
+      "ru": "Если упущу этот шанс,\nдругого уже не будет!"
+    }
+  ],
+  "adv_movie_11004": [
+    {
+      "timeline_ms": 16,
+      "end_ms": 2516,
+      "en": "Heave...",
+      "ru": "И-и..."
+    },
+    {
+      "timeline_ms": 2516,
+      "end_ms": 4096,
+      "en": "Ho!",
+      "ru": "Взяли!"
+    }
+  ],
+  "adv_movie_11005": [],
+  "adv_movie_11101": [],
+  "adv_movie_11102": [
+    {
+      "timeline_ms": 3181,
+      "end_ms": 5181,
+      "en": "You are demoniacally possessed.",
+      "ru": "Ты и правда одержим демоном."
+    },
+    {
+      "timeline_ms": 7311,
+      "end_ms": 8351,
+      "en": "Right?",
+      "ru": "Верно?"
+    }
+  ],
+  "adv_movie_11201": [],
+  "adv_movie_11301": [],
+  "adv_movie_11302": [
+    {
+      "timeline_ms": 1054,
+      "end_ms": 5264,
+      "en": "Now, let us discuss how\nthe royal selection will proceed.",
+      "ru": "А теперь обсудим, как будут\nпроходить королевские выборы."
+    },
+    {
+      "timeline_ms": 6974,
+      "end_ms": 8354,
+      "en": "What's going on!?",
+      "ru": "Что происходит?!"
+    }
+  ],
+  "adv_movie_11401": [],
+  "adv_movie_11402": [],
+  "adv_movie_11501": [
+    {
+      "timeline_ms": 10566,
+      "end_ms": 12523,
+      "en": "You're too late.",
+      "ru": "Ты опоздал."
+    }
+  ],
+  "adv_movie_11502": [],
+  "adv_movie_11503": [
+    {
+      "timeline_ms": 4764,
+      "end_ms": 6974,
+      "en": "My brain trembles.",
+      "ru": "Мой мозг трепещет."
+    }
+  ],
+  "adv_movie_11504": [],
+  "adv_movie_11505": [
+    {
+      "timeline_ms": 0,
+      "end_ms": 3892,
+      "en": "Betelgeuse!",
+      "ru": "Петельгейзе!"
+    }
+  ],
+  "adv_movie_11506": [
+    {
+      "timeline_ms": 960,
+      "end_ms": 2710,
+      "en": "Along with my daughter.",
+      "ru": "Вместе с моей дочерью."
+    }
+  ],
+  "adv_movie_11601": [],
+  "adv_movie_11701": [
+    {
+      "timeline_ms": 2346,
+      "end_ms": 3346,
+      "en": "Subaru-kun!",
+      "ru": "Субару-кун!"
+    }
+  ],
+  "adv_movie_11702": [],
+  "adv_movie_11703": [],
+  "adv_movie_11704": [],
+  "adv_movie_11705": [
+    {
+      "timeline_ms": 510,
+      "end_ms": 3470,
+      "en": "I suppose, at the very least,\nI will protect the mansion.",
+      "ru": "Полагаю, как минимум\nособняк я защищу.",
+      "hdOnly": true
+    }
+  ],
+  "adv_movie_11706": [],
+  "adv_movie_11707": [],
+  "adv_movie_11708": [
+    {
+      "timeline_ms": 6726,
+      "end_ms": 8306,
+      "en": "What are you doing?",
+      "ru": "Что ты делаешь?"
+    }
+  ],
+  "adv_movie_11801": [],
+  "adv_movie_11802": [],
+  "adv_movie_11803": [],
+  "adv_movie_11804": [],
+  "adv_movie_11805": [
+    {
+      "timeline_ms": 0,
+      "end_ms": 1178,
+      "en": "Half as many...",
+      "ru": "Вдвое меньше...",
+      "hdOnly": true
+    },
+    {
+      "timeline_ms": 1178,
+      "end_ms": 3928,
+      "en": "a mere half of what Satella could do.",
+      "ru": "лишь половина того, на что была способна Сателла.",
+      "hdOnly": true
+    }
+  ],
+  "adv_movie_11806": [],
+  "adv_movie_11807": [],
+  "adv_movie_11808": [],
+  "adv_movie_11809": [],
+  "adv_movie_11901": [],
+  "adv_movie_11902": [],
+  "adv_movie_11903": [
+    {
+      "timeline_ms": 10472,
+      "end_ms": 11904,
+      "en": "I get it now.",
+      "ru": "Теперь я всё понял."
+    }
+  ],
+  "adv_movie_11904": [],
+  "adv_movie_11905": [],
+  "adv_movie_11906": [],
+  "adv_movie_11907": [],
+  "adv_movie_11908": [],
+  "adv_movie_11909": [],
+  "adv_movie_12001": [],
+  "adv_movie_12002": [],
+  "adv_movie_12003": [],
+  "adv_movie_12004": [],
+  "adv_movie_12005": [],
+  "adv_movie_12006": [],
+  "adv_movie_12007": [],
+  "adv_movie_12008": [],
+  "adv_movie_12009": [],
+  "adv_movie_12101": [],
+  "adv_movie_12102": [],
+  "adv_movie_12103": [],
+  "adv_movie_12104": [],
+  "adv_movie_12105": [],
+  "adv_movie_12201": [
+    {
+      "timeline_ms": 1227,
+      "end_ms": 2923,
+      "en": "Thanks for coming to meet me.",
+      "ru": "Спасибо, что пришёл мне навстречу.",
+      "hdOnly": true
+    }
+  ],
+  "adv_movie_12202": [
+    {
+      "timeline_ms": 0,
+      "end_ms": 1430,
+      "en": "Proof of love...",
+      "ru": "Доказательство любви..."
+    },
+    {
+      "timeline_ms": 1430,
+      "end_ms": 4820,
+      "en": "Proof! Proof! Proof! Proof!",
+      "ru": "Доказательство! Доказательство! Доказательство! Доказательство!"
+    },
+    {
+      "timeline_ms": 6060,
+      "end_ms": 6760,
+      "en": "Huh?",
+      "ru": "А?"
+    }
+  ],
+  "adv_movie_12203": [],
+  "adv_movie_12204": [],
+  "adv_movie_12205": [
+    {
+      "timeline_ms": 0,
+      "end_ms": 1136,
+      "en": "...take you on!",
+      "ru": "...приму твой вызов!",
+      "hdOnly": true
+    }
+  ],
+  "adv_movie_12206": [],
+  "adv_movie_12207": [
+    {
+      "timeline_ms": 356,
+      "end_ms": 1556,
+      "en": "Subaru-dono!",
+      "ru": "Субару-доно!"
+    }
+  ],
+  "adv_movie_12208": [],
+  "adv_movie_12209": [],
+  "adv_movie_12210": [],
+  "adv_movie_12301": [],
+  "adv_movie_12302": [],
+  "adv_movie_12303": [],
+  "adv_movie_12304": [],
+  "adv_movie_12305": [],
+  "adv_movie_12306": [],
+  "adv_movie_12307": [],
+  "adv_movie_12308": [
+    {
+      "timeline_ms": 2342,
+      "end_ms": 3222,
+      "en": "Yes.",
+      "ru": "Да."
+    }
+  ],
+  "adv_movie_12309": [
+    {
+      "timeline_ms": 2432,
+      "end_ms": 4592,
+      "en": "Wait! Wait! Wait! Wait! Wait! Wait! Wait!",
+      "ru": "Стой! Стой! Стой! Стой! Стой! Стой! Стой!"
+    },
+    {
+      "timeline_ms": 4592,
+      "end_ms": 6352,
+      "en": "Wait, right there!",
+      "ru": "А ну стой на месте!"
+    },
+    {
+      "timeline_ms": 7102,
+      "end_ms": 10432,
+      "en": "You cowardly, foolish, insolent, little man!",
+      "ru": "Трусливый, глупый, дерзкий человечишка!"
+    }
+  ],
+  "adv_movie_12310": [],
+  "adv_movie_12311": [
+    {
+      "timeline_ms": 426,
+      "end_ms": 1886,
+      "en": "Ah!",
+      "ru": "Ах!"
+    },
+    {
+      "timeline_ms": 2926,
+      "end_ms": 4266,
+      "en": "My!",
+      "ru": "Моё!"
+    }
+  ],
+  "adv_movie_12312": [],
+  "adv_movie_12313": [
+    {
+      "timeline_ms": 5225,
+      "end_ms": 6550,
+      "en": "Oh...",
+      "ru": "О..."
+    }
+  ],
+  "adv_movie_12314": [],
+  "adv_movie_12315": [
+    {
+      "timeline_ms": 3891,
+      "end_ms": 4511,
+      "en": "Yes!",
+      "ru": "Да!"
+    },
+    {
+      "timeline_ms": 9561,
+      "end_ms": 10432,
+      "en": "Ah...",
+      "ru": "Ах...",
+      "hdOnly": true
+    }
+  ],
+  "adv_movie_12316": [],
+  "adv_movie_12401": [],
+  "adv_movie_12402": [
+    {
+      "timeline_ms": 1932,
+      "end_ms": 4532,
+      "en": "Your words have opened my eyes.",
+      "ru": "Твои слова открыли мне глаза."
+    },
+    {
+      "timeline_ms": 4532,
+      "end_ms": 6443,
+      "en": "Thank you! Thank you!",
+      "ru": "Спасибо! Спасибо!"
+    }
+  ],
+  "adv_movie_12403": [],
+  "adv_movie_12404": [
+    {
+      "timeline_ms": 464,
+      "end_ms": 2264,
+      "en": "Let's go, Patrasche!",
+      "ru": "Вперёд, Патраш!"
+    }
+  ],
+  "adv_movie_12405": [
+    {
+      "timeline_ms": 50,
+      "end_ms": 1620,
+      "en": "Futile! Impossible!",
+      "ru": "Тщетно! Невозможно!"
+    },
+    {
+      "timeline_ms": 1620,
+      "end_ms": 5310,
+      "en": "Vanish in the face of my diligence!",
+      "ru": "Исчезни перед лицом моего усердия!"
+    }
+  ],
+  "adv_movie_12406": [],
+  "adv_movie_12407": [],
+  "adv_movie_12408": [
+    {
+      "timeline_ms": 412,
+      "end_ms": 2902,
+      "en": "Sloth! Sloth! Sloth!",
+      "ru": "Лень! Лень! Лень!"
+    },
+    {
+      "timeline_ms": 2902,
+      "end_ms": 4224,
+      "en": "Sloth!",
+      "ru": "Лень!"
+    }
+  ],
+  "adv_movie_12409": [],
+  "adv_movie_12410": [
+    {
+      "timeline_ms": 0,
+      "end_ms": 2128,
+      "en": "Curse you! Curse you! Curse you! Curse you!",
+      "ru": "Будь ты проклят! Будь ты проклят! Будь ты проклят! Будь ты проклят!",
+      "hdOnly": true
+    },
+    {
+      "timeline_ms": 2128,
+      "end_ms": 5518,
+      "en": "Curse you!",
+      "ru": "Будь ты проклят!",
+      "hdOnly": true
+    }
+  ],
+  "adv_movie_12411": [],
+  "adv_movie_12501": [],
+  "adv_movie_12502": [],
+  "adv_movie_12503": [],
+  "adv_movie_12504": [],
+  "adv_movie_12505": [
+    {
+      "timeline_ms": 1676,
+      "end_ms": 3136,
+      "en": "What is this?",
+      "ru": "Что это такое?"
+    }
+  ],
+  "adv_movie_12506": [
+    {
+      "timeline_ms": 88,
+      "end_ms": 5428,
+      "en": "Witch! Witch!",
+      "ru": "Ведьма! Ведьма!"
+    },
+    {
+      "timeline_ms": 10058,
+      "end_ms": 12728,
+      "en": "Give me your love...",
+      "ru": "Дай мне свою любовь..."
+    }
+  ],
+  "adv_movie_12507": [
+    {
+      "timeline_ms": 5557,
+      "end_ms": 7318,
+      "en": "We're gonna die!",
+      "ru": "Мы сейчас умрём!"
+    }
+  ],
+  "adv_movie_12509": [],
+  "adv_movie_12510": [
+    {
+      "timeline_ms": 470,
+      "end_ms": 2130,
+      "en": "A lot.",
+      "ru": "Немало."
+    },
+    {
+      "timeline_ms": 2130,
+      "end_ms": 5260,
+      "en": "But the old man's strength is nothing to mess with.",
+      "ru": "Но с силой старика шутки плохи."
+    }
+  ],
+  "adv_movie_12511": [],
+  "adv_movie_12512": [],
+  "adv_movie_12513": [],
+  "adv_movie_12514": [
+    {
+      "timeline_ms": 5224,
+      "end_ms": 6486,
+      "en": "I... I won't...",
+      "ru": "Я... я не...",
+      "hdOnly": true
+    }
+  ],
+  "adv_movie_12515": [
+    {
+      "timeline_ms": 6134,
+      "end_ms": 10144,
+      "en": "Natsuki Subaru!",
+      "ru": "Нацуки Субару!"
+    }
+  ],
+  "adv_movie_12516": [],
+  "adv_movie_12517": [],
+  "adv_movie_12518": [],
+  "adv_movie_12601": [],
+  "adv_movie_12602": [],
+  "adv_movie_12603": [],
+  "adv_movie_12604": [
+    {
+      "timeline_ms": 553,
+      "end_ms": 2223,
+      "en": "Looks amazing!",
+      "ru": "Выглядит потрясающе!"
+    }
+  ]
 }

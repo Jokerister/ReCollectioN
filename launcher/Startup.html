@@ -658,6 +658,7 @@
       <button type="button" class="primary" id="play" hidden></button>
       <button type="button" id="resume" hidden></button>
       <button type="button" id="install" hidden></button>
+      <button type="button" id="hd-movies" hidden></button>
       <button type="button" id="choose" hidden></button>
       <button type="button" id="check" hidden></button>
       <button type="button" id="cancel" hidden></button>
@@ -697,12 +698,13 @@ const labels = {
     cancelled: 'Stopped. Click Install or Update to resume.',
     checkError: 'Could not check for updates.', folderError: 'No compatible game files found in that folder.',
     installError: 'Installation failed. You can retry.', playError: 'The game could not start.',
-    extractBase: 'Extracting game assets…', extractAddOn: 'Extracting the add-on…', extractLauncher: 'Updating the launcher…', verify: 'Verifying', download: 'Downloading',
+    extractBase: 'Extracting game assets…', extractAddOn: 'Extracting the add-on…', extractLauncher: 'Updating the launcher…', extractHd: 'Unpacking HD videos…', verify: 'Verifying', download: 'Downloading',
+    hdMovies: 'HD Videos',
     musicOn: 'Mute music', musicOff: 'Unmute music',
     more: 'More', resume: 'Resume after interruption', browser: 'Open in browser', storage: 'Storage', diagnostics: 'Diagnostics',
-    promoNew: 'NEW', promoAndroid: 'Android version available (v0.2.15)', promoPc: 'Windows PC version is also available',
+    promoNew: 'NEW', promoAndroid: 'Android version available (v0.2.17)', promoPc: 'Windows PC version is also available',
     promoAction: 'Download ↗', promoDismiss: 'Dismiss',
-    audioFixNote: 'v0.2.15 — Added the anime opening video before the title screen + WebView audio fix.',
+    audioFixNote: 'v0.2.17 — Optional 1080p HD anime videos (in More ▾) + upgraded EN/RU anime subtitles.',
   },
   ru: {
     language: 'Язык', launcher: 'Лаунчер', base: 'База игры', addOn: 'Дополнение', missing: 'Не установлено', local: 'Локальная папка',
@@ -713,12 +715,13 @@ const labels = {
     cancelled: 'Загрузка остановлена. Нажмите кнопку установки или обновления, чтобы продолжить.',
     checkError: 'Не удалось проверить обновления.', folderError: 'В выбранной папке не найдены файлы игры.',
     installError: 'Установка не завершилась. Можно повторить попытку.', playError: 'Не удалось запустить игру.',
-    extractBase: 'Распаковываем ресурсы игры…', extractAddOn: 'Распаковываем дополнение…', extractLauncher: 'Обновляем лаунчер…', verify: 'Проверяем', download: 'Загружаем',
+    extractBase: 'Распаковываем ресурсы игры…', extractAddOn: 'Распаковываем дополнение…', extractLauncher: 'Обновляем лаунчер…', extractHd: 'Распаковываем HD-видео…', verify: 'Проверяем', download: 'Загружаем',
+    hdMovies: 'HD-видео',
     musicOn: 'Выключить музыку', musicOff: 'Включить музыку',
     more: 'Дополнительно', resume: 'Продолжить после сбоя', browser: 'Открыть в браузере', storage: 'Хранилище', diagnostics: 'Диагностика',
-    promoNew: 'NEW', promoAndroid: 'Доступна версия для Android (v0.2.15)', promoPc: 'Также доступна версия для ПК (Windows)',
+    promoNew: 'NEW', promoAndroid: 'Доступна версия для Android (v0.2.17)', promoPc: 'Также доступна версия для ПК (Windows)',
     promoAction: 'Скачать ↗', promoDismiss: 'Скрыть',
-    audioFixNote: 'v0.2.15 — Добавлен аниме-опенинг перед заставкой и исправлен звук в Android WebView.',
+    audioFixNote: 'v0.2.17 — Опциональные HD-видео из аниме (в меню «Дополнительно ▾») и обновлённые EN/RU субтитры.',
   },
   ja: {
     language: '言語', launcher: 'ランチャー', base: 'ゲーム本体', addOn: '追加パック', missing: '未インストール', local: 'ローカルフォルダー',
@@ -729,12 +732,13 @@ const labels = {
     cancelled: '停止しました。インストールまたは更新を押すと再開します。',
     checkError: '更新を確認できませんでした。', folderError: '選択したフォルダーにゲームが見つかりません。',
     installError: 'インストールできませんでした。再試行できます。', playError: 'ゲームを起動できませんでした。',
-    extractBase: 'ゲームデータを展開中…', extractAddOn: '追加パックを展開中…', extractLauncher: 'ランチャーを更新中…', verify: '確認中', download: 'ダウンロード中',
+    extractBase: 'ゲームデータを展開中…', extractAddOn: '追加パックを展開中…', extractLauncher: 'ランチャーを更新中…', extractHd: 'HD動画を展開中…', verify: '確認中', download: 'ダウンロード中',
+    hdMovies: 'HD動画',
     musicOn: 'BGMをオフ', musicOff: 'BGMをオン',
     more: 'その他', resume: '中断した場面から再開', browser: 'ブラウザーで開く', storage: 'ストレージ', diagnostics: '診断',
-    promoNew: 'NEW', promoAndroid: 'Android版が利用可能（v0.2.15）', promoPc: 'Windows PC版も利用できます',
+    promoNew: 'NEW', promoAndroid: 'Android版が利用可能（v0.2.17）', promoPc: 'Windows PC版も利用できます',
     promoAction: 'ダウンロード ↗', promoDismiss: '閉じる',
-    audioFixNote: 'v0.2.15 — タイトル前のオープニング映像を追加し、Android WebViewの音声問題を修正しました。',
+    audioFixNote: 'v0.2.17 — 1080p HDアニメ動画の追加ダウンロード（「その他 ▾」）とEN/RU字幕の改善に対応しました。',
   },
 };
 
@@ -746,6 +750,10 @@ const host = window.chrome?.webview ?? {
 const actions = ['play', 'install', 'choose', 'check', 'cancel'];
 const mobileActions = ['resume', 'browser', 'storage', 'diagnostics'];
 for (const id of [...actions, ...mobileActions]) byId(id).onclick = () => host.postMessage(id);
+byId('hd-movies').onclick = () => {
+  setToolsOpen(false);
+  host.postMessage('install-hd');
+};
 
 let toolsOpen = false;
 const toolsToggle = byId('tools-toggle');
@@ -766,7 +774,7 @@ byId('promo-close').onclick = () => {
   try { localStorage.setItem(PROMO_KEY, '1'); } catch {}
   byId('promo').hidden = true;
 };
-const PATCH_NOTE_KEY = 'recollection.notice.audiofix.0213';
+const PATCH_NOTE_KEY = 'recollection.notice.hdmovies.0217';
 let patchDismissed = false;
 try { patchDismissed = localStorage.getItem(PATCH_NOTE_KEY) === '1'; } catch {}
 byId('patch-note-close').onclick = () => {
@@ -946,7 +954,7 @@ function render(s) {
 
   const hasBase = s.hasLocalBase || Boolean(s.baseVersion);
   const baseNeedUpdate = Boolean(!s.hasLocalBase && s.baseVersion && s.baseAvailable && s.baseAvailable !== s.baseVersion);
-  byId('val-base').textContent = s.hasLocalBase ? l.local : (s.baseVersion || l.missing);
+  byId('val-base').textContent = (s.hasLocalBase ? l.local : (s.baseVersion || l.missing)) + (s.hasHdMovies ? ' · HD' : '');
   setDot('dot-base', baseNeedUpdate ? 'warn' : hasBase ? 'ok' : '');
 
   const addOnNeedUpdate = Boolean(s.addOnVersion && s.addOnAvailable && s.addOnAvailable !== s.addOnVersion);
@@ -1005,12 +1013,18 @@ function render(s) {
     byId(id).textContent = l[id];
   }
   const chooseBtn = byId('choose');
+  const hdBtn = byId('hd-movies');
   const actionsRow = document.querySelector('.actions');
   if (s.mobile) {
+    if (hdBtn.parentNode !== toolsPanel) toolsPanel.insertBefore(hdBtn, byId('storage'));
     if (chooseBtn.parentNode !== toolsPanel) toolsPanel.insertBefore(chooseBtn, byId('diagnostics'));
-  } else if (chooseBtn.parentNode !== actionsRow) {
-    actionsRow.insertBefore(chooseBtn, byId('check'));
+  } else {
+    if (hdBtn.parentNode !== actionsRow) actionsRow.insertBefore(hdBtn, chooseBtn);
+    if (chooseBtn.parentNode !== actionsRow) actionsRow.insertBefore(chooseBtn, byId('check'));
   }
+  hdBtn.hidden = !s.canInstallHd || Boolean(s.opening);
+  hdBtn.disabled = Boolean(s.busy);
+  hdBtn.textContent = l.hdMovies + (s.hdMoviesSize ? ' (' + format(s.hdMoviesSize) + ')' : '');
   byId('tools-label').textContent = l.more;
   const hasVisibleTools = Array.from(toolsPanel.querySelectorAll('button')).some(b => !b.hidden);
   const showTools = Boolean(s.mobile) && hasVisibleTools && !s.opening;

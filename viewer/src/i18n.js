@@ -124,6 +124,12 @@ const BUILTIN_FALLBACKS = {
     shell_home_pos_reset: 'Character position reset',
     shell_home_pose_hint_pc: 'Right-drag: Move · Wheel: Zoom · R: Reset',
     shell_home_pose_hint_mobile: 'Drag: Move · Pinch: Zoom',
+    shell_opt_hd_movies: 'HD anime videos (1080p)',
+    shell_opt_hd_crop: 'Fill screen on HD videos (crop 16:9)',
+    movie_hd_skip_hint: 'Click again to skip',
+    movie_hd_skip_hint_mobile: 'Tap again to skip',
+    movie_hd_fit: '16:9 Fit',
+    movie_hd_fill: 'Fill',
   },
   ru: {
     shell_quickload: 'Быстрая загр.',
@@ -142,6 +148,12 @@ const BUILTIN_FALLBACKS = {
     shell_home_pos_reset: 'Позиция персонажа сброшена',
     shell_home_pose_hint_pc: 'ПКМ: Двигать · Колесо: Масштаб · R: Сброс',
     shell_home_pose_hint_mobile: 'Перетащить: Двигать · Щипок: Масштаб',
+    shell_opt_hd_movies: 'HD-видео из аниме (1080p)',
+    shell_opt_hd_crop: 'Заполнять экран в HD-видео (обрезка 16:9)',
+    movie_hd_skip_hint: 'Нажмите ещё раз, чтобы пропустить',
+    movie_hd_skip_hint_mobile: 'Нажмите ещё раз, чтобы пропустить',
+    movie_hd_fit: '16:9',
+    movie_hd_fill: 'На весь экран',
   },
   ja: {
     shell_quickload: 'クイックロード',
@@ -160,6 +172,12 @@ const BUILTIN_FALLBACKS = {
     shell_home_pos_reset: 'キャラクターの位置をリセットしました',
     shell_home_pose_hint_pc: '右ドラッグ: 移動 · ホイール: 拡大縮小 · R: リセット',
     shell_home_pose_hint_mobile: 'ドラッグ: 移動 · ピンチ: 拡大縮小',
+    shell_opt_hd_movies: 'HDアニメ動画 (1080p)',
+    shell_opt_hd_crop: 'HD動画を画面いっぱいに表示 (16:9切り抜き)',
+    movie_hd_skip_hint: 'もう一度クリックでスキップ',
+    movie_hd_skip_hint_mobile: 'もう一度タップでスキップ',
+    movie_hd_fit: '16:9',
+    movie_hd_fill: '全画面',
   },
 };
 
