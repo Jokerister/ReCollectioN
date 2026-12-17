@@ -59,7 +59,7 @@ public final class MainActivity extends Activity {
     private String pendingExportJson;
     private static final String SETUP_HOST = "recollection.invalid";
     private static final String SETUP_URL = "https://" + SETUP_HOST + "/startup.html";
-    private static final String VERSION = "0.2.20";
+    private static final String VERSION = "0.2.21";
     private String installedVersion = VERSION;
     private int installedVersionCode;
     private File pendingInstallApk;

@@ -747,11 +747,11 @@ export class Shell {
       : (narrow ? FW / 2 : FW / 2 - 80);
     balloon.position.set(classic ? bx : balloonX, classic ? by : by - 70);
     balloon.addChild(imgAt('base_balloon_01', 0, 0, BW, BH));
-    const tw = nonJa ? BW - 104 : 380;
-    const th = nonJa ? Math.round(BH * 0.751 - 28) : 112;
+    const tw = nonJa ? BW - 132 : 380;
+    const th = nonJa ? Math.round(BH * 0.72 - 32) : 112;
     const ty = nonJa ? Math.round(-BH * 0.127) : -23;
     balloon.text = labelAt(balloon, '', nonJa ? 0 : -4, ty, {
-      size: nonJa ? (wide ? 38 : 36) : 36,
+      size: nonJa ? (wide ? 36 : 34) : 36,
       min: nonJa ? 19 : 20,
       color: '#51505a',
       w: tw,
@@ -1274,11 +1274,13 @@ export class Shell {
     } else {
       const s = homeTitle ? 392 : small ? 360 : 401;
       face.addChild(imgAt(base, 0, 0, s, s, { tint: homeTitle ? 0xd8c8ec : 0xffffff }));
+      const wrappedClassic = !homeTitle && title.includes(' ');
       const textStyle = homeTitle
-        ? { size: 48, min: 34, color: '#ffffff', font: 'DB', w: 266, h: 106, wrap: title.includes(' '), lineSpacing: -34 }
-        : { size: small ? 38 : 44, color: '#f0eeff', w: 240, h: 60 };
-      labelAt(face, title, 0, homeTitle ? -5 : small && deco ? 6 : 0, textStyle);
-      if (deco) labelAt(face, deco, 0, small ? 52 : 74, { size: 22, color: '#cec8ff', w: 200, spacing: 4 });
+        ? { size: 46, min: 24, color: '#ffffff', font: 'DB', w: 244, h: 106, wrap: title.includes(' '), lineSpacing: -30 }
+        : { size: small ? 36 : 42, min: 20, color: '#f0eeff', font: wrappedClassic ? 'DB' : 'M', w: small ? 216 : 230, h: wrappedClassic ? 78 : 60, wrap: wrappedClassic, lineSpacing: wrappedClassic ? -30 : 0 };
+      const titleY = homeTitle ? -5 : small && deco ? (wrappedClassic ? -12 : 6) : 0;
+      labelAt(face, title, 0, titleY, textStyle);
+      if (deco) labelAt(face, deco, 0, small ? (wrappedClassic ? 54 : 52) : 74, { size: 22, color: '#cec8ff', w: 200, spacing: 4 });
     }
     // a diamond hit area (img_collision)
     const r = homeTitle ? 163 : small ? 150 : 175;

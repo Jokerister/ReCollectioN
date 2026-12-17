@@ -176,7 +176,8 @@ export class Player extends EventTarget {
 
   applyBubbleLayout() {
     const { wide, narrow } = getVis();
-    const big = !!settings.largeBubble && getLang() !== 'ja';
+    const nonJa = getLang() !== 'ja';
+    const big = !!settings.largeBubble && nonJa;
     for (const key of ['chara', 'illust', 'system', 'monster', 'monsterIllust']) {
       const p = this.panels?.[key];
       const tell = p?.find('txt_tell');
@@ -185,32 +186,46 @@ export class Player extends EventTarget {
       if (!tell._origBox) {
         tell._origBox = {
           w: tell.text.w, h: tell.text.h, x: tell.view.x, y: tell.view.y,
+          auto: tell.text.c.m_enableAutoSizing,
           min: tell.text.c.m_fontSizeMin, max: tell.text.c.m_fontSizeMax,
         };
       }
       const ob = tell._origBox;
       const isMonster = key === 'monster' || key === 'monsterIllust';
       const hasTail = key === 'chara' || key === 'illust';
-      let leftShift = 0, rightGrow = 0;
+      let leftShift = 0, rightGrow = 0, padL = 0, padR = 0;
       if (hasTail) {
         leftShift = wide ? 30 : narrow ? (big ? 25 : 0) : (big ? 40 : 0);
         rightGrow = wide ? 190 : narrow ? (big ? 80 : 0) : (big ? 120 : 0);
+        padL = big ? 26 : 0;
+        padR = big ? 36 : 0;
         p.view.y = p._origPanelY + 75;
       } else if (isMonster) {
         const half = (wide || big) ? (narrow ? 25 : 40) : 0;
         leftShift = rightGrow = half;
+        padL = padR = big ? 16 : 0;
       } else {
         const sym = (wide && big) ? 340 : wide ? 260 : narrow ? (big ? 100 : 0) : big ? 160 : 0;
         leftShift = rightGrow = sym / 2;
+        padL = padR = big ? 32 : 0;
       }
       const extraW = leftShift + rightGrow;
-      tell.text.w = ob.w + extraW;
-      tell.text.h = ob.h + (big ? 36 : 0);
-      tell.view.x = ob.x - leftShift;
-      tell.view.y = ob.y - (big ? 12 : 0);
-      if (!isMonster) {
-        tell.text.c.m_fontSizeMin = big ? Math.max(ob.min, 24) : ob.min;
-        tell.text.c.m_fontSizeMax = big ? Math.min(ob.max, 39) : ob.max;
+      tell.text.w = ob.w + extraW - padL - padR;
+      tell.text.h = ob.h + (big ? 20 : 0);
+      tell.view.x = ob.x - leftShift + padL;
+      tell.view.y = ob.y - (big ? (hasTail || isMonster ? 6 : 10) : 0);
+      if (key === 'system') {
+        tell.text.c.m_enableAutoSizing = nonJa ? true : ob.auto;
+        tell.text.c.m_fontSizeMin = nonJa ? 20 : ob.min;
+        tell.text.c.m_fontSizeMax = nonJa ? 35 : ob.max;
+      } else if (!isMonster) {
+        tell.text.c.m_enableAutoSizing = ob.auto;
+        tell.text.c.m_fontSizeMin = big ? 20 : ob.min;
+        tell.text.c.m_fontSizeMax = big ? 36 : ob.max;
+      } else {
+        tell.text.c.m_enableAutoSizing = ob.auto;
+        tell.text.c.m_fontSizeMin = big ? 20 : ob.min;
+        tell.text.c.m_fontSizeMax = ob.max;
       }
       const imgNode = !isMonster ? p.find('img_base') : null;
       if (imgNode?.image) {
@@ -220,17 +235,17 @@ export class Player extends EventTarget {
         const oi = imgNode._origImg;
         imgNode.image.width = oi.w + extraW;
         imgNode.view.x = oi.x - leftShift;
-        imgNode.image.height = oi.h + (big ? 24 : 0);
-        imgNode.view.y = oi.y - (big ? 12 : 0);
+        imgNode.image.height = oi.h + (big ? 44 : 0);
+        imgNode.view.y = oi.y - (big ? 22 : 0);
       }
       if (!isMonster) {
         const nameNode = p.find('txt_name');
         if (nameNode?.text) {
           if (!nameNode._origName) nameNode._origName = { w: nameNode.text.w, x: nameNode.view.x, y: nameNode.view.y };
           const on = nameNode._origName;
-          nameNode.text.w = on.w + extraW;
-          nameNode.view.x = on.x - leftShift;
-          nameNode.view.y = on.y - (big ? 8 : 0);
+          nameNode.text.w = on.w + extraW - (big ? 48 : 0);
+          nameNode.view.x = on.x - leftShift + (big ? 18 : 0);
+          nameNode.view.y = on.y - (big ? 15 : 0);
           if (nameNode.text.full) nameNode.text.set(nameNode.text.full);
         }
         const arrowNode = p.find('root_page_arrow');
@@ -242,7 +257,7 @@ export class Player extends EventTarget {
         if (fvNode) {
           if (!fvNode._origPos) fvNode._origPos = { x: fvNode.view.x, y: fvNode.view.y };
           fvNode.view.x = fvNode._origPos.x + rightGrow;
-          fvNode.view.y = fvNode._origPos.y - (big ? 8 : 0);
+          fvNode.view.y = fvNode._origPos.y - (big ? 15 : 0);
         }
       }
       if (tell.text.full) tell.text.set(tell.text.full);
@@ -345,7 +360,7 @@ export class Player extends EventTarget {
       icon.image.width = icon.image.height = 59;
     }
     const fields = [
-      { name: 'txt_title', x: -110, y: -50, size: 40, min: 30, w: 220, h: 45, color: '#f4edff' },
+      { name: 'txt_title', x: -106, y: -50, size: 38, min: 22, w: 212, h: 45, color: '#f4edff' },
       { name: 'txt_value', x: -41, y: -8, size: 57, min: 23, w: 146, h: 58, color: '#ffffff', align: 'right' },
     ];
     for (const { name, x, y, ...style } of fields) {
@@ -987,7 +1002,7 @@ export class Player extends EventTarget {
         const style = sides[1]?.find('txt_tell')?.tmp;
         if (t?.text && base && style) {
           // The lower 40 units of the sprite are its tail. Inset the label in the opaque rectangle.
-          const inset = 6;
+          const inset = 10;
           const h = base.rect.h - 40 - inset * 2;
           const top = row.rect.y + row.rect.h - base.rect.y - base.rect.h + inset;
           t.text.view.destroy({ children: true });
@@ -1027,8 +1042,9 @@ export class Player extends EventTarget {
         side.lockIcon.position.set(0, label.view.y + (label.text.h - side.lockIcon.height) / 2);
       }
       if (label?.text) {
-        label.view.x = lk ? 40 : 0;
-        label.text.w = row.rect.w - label.view.x;
+        const hPad = 14;
+        label.view.x = (lk ? 40 : 0) + hPad;
+        label.text.w = row.rect.w - (lk ? 40 : 0) - hPad * 2;
       }
     });
     // each option's Subaru face follows its gain_points (ADVChoice.SetFaceIcon); the faces read from the
