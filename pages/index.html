@@ -414,6 +414,7 @@
       <div class="lang-pills" role="group" aria-label="Language">
         <button type="button" data-lang="en">EN</button>
         <button type="button" data-lang="ru">RU</button>
+        <button type="button" data-lang="es">ES</button>
         <button type="button" data-lang="ja">日本語</button>
       </div>
     </div>
@@ -680,6 +681,73 @@ const COPY = {
       },
     },
   },
+  es: {
+    brandSub: 'Re:Zero Lost in Memories · Visor de historia sin conexión',
+    heroSub: 'Visor de historia hecho por fans para Windows, Android, macOS y Linux / Steam Deck con traducción completa al español, inglés y ruso (además del japonés original), escenas animadas en 1080p HD y lanzadores renovados.',
+    recommendedFor: 'Recomendado para ',
+    detected: 'Detectado: ',
+    chooseBelow: 'Elige tu plataforma abajo',
+    openRelease: 'Abrir último lanzamiento',
+    allReleases: 'Todos los lanzamientos ↗',
+    copySha: 'Copiar SHA-256',
+    copiedSha: '¡SHA-256 copiado!',
+    notesSummary: 'Notas del lanzamiento',
+    allDownloadsTitle: 'Todas las plataformas',
+    thisDevice: 'Este dispositivo',
+    download: 'Descargar',
+    releasePage: 'Lanzamientos ↗',
+    f1t: 'Japonés · Inglés · Ruso · Español',
+    f1b: 'Las 724 secciones de historia, eventos y extras traducidas con cambio instantáneo de idioma, vista rápida del japonés con la tecla J e historial bilingüe.',
+    f2t: 'Video 1080p HD y subtítulos sincronizados',
+    f2b: 'Soporte opcional de videos del anime en alta definición con subtítulos sincronizados dentro de las escenas de historia.',
+    f3t: 'Android 9:16 y controles táctiles',
+    f3b: 'Modo vertical 9:16 en teléfonos (cambia a 3:4 en horizontal), gestos táctiles, reanudación de audio y ajuste de personajes en el menú.',
+    f4t: 'Actualizaciones en la app y partidas portables',
+    f4b: 'Actualiza traducciones y lanzadores/APK dentro de la propia aplicación, y mueve tus partidas entre PC, Android y navegador en formato JSON.',
+    legalTitle: 'Derechos de autor y archivos locales',
+    legalBody: '<strong>Ni este sitio ni el repositorio de GitHub alojan archivos del juego con derechos de autor.</strong> ReCollectioN contiene únicamente el código del visor, lanzadores, herramientas y traducciones hechas por fans, y funciona exclusivamente con los archivos locales del juego (<code>viewer/public</code>) proporcionados por el usuario.',
+    creditsBody: 'Basado en el visor de preservación de <a href="https://github.com/Kumiko7/rezelos-port" target="_blank" rel="noopener">Kumiko7</a>, con referencias de subtítulos de <a href="https://github.com/fpqc/rezero-lim-en" target="_blank" rel="noopener">fpqc (CC0-1.0)</a>.',
+    footRepo: 'Repositorio',
+    footReleases: 'Lanzamientos',
+    footThird: 'Avisos de terceros',
+    footIssues: 'Reportar un error',
+    platforms: {
+      android: {
+        label: 'Android',
+        sub: 'Android 8.0+ APK · WebView sin conexión y modo navegador',
+        btn: 'Descargar APK para Android',
+        tip: 'Instala el nuevo APK directamente ENCIMA de tu app actual (NO la desinstales — tus partidas y archivos se conservan). Desde la v0.2.19+, las actualizaciones futuras se instalan dentro del lanzador. Importa tu carpeta viewer/public en Más ▾ → Elegir carpeta del juego.',
+      },
+      windows: {
+        label: 'Windows x64',
+        sub: 'Lanzador nativo (WebView2)',
+        btn: 'Descargar para Windows',
+        tip: 'Extrae el ZIP en una carpeta con permisos de escritura, abre ReCollectioN.exe, elige tu carpeta local viewer/public en «Elegir carpeta del juego» y pulsa Instalar.',
+      },
+      macos: {
+        label: 'macOS',
+        sub: 'Lanzador nativo / Edición navegador',
+        btn: 'Descargar para macOS',
+        tip: 'Extrae el paquete y abre la app nativa o Play-on-macOS.command (requiere Node.js y Chrome/Firefox), apuntando a tu carpeta local viewer/public.',
+      },
+      linux: {
+        label: 'Linux / Steam Deck',
+        sub: 'AppImage / Lanzador navegador',
+        btn: 'Descargar para Linux',
+        tip: 'Ejecuta el AppImage o ./Play-on-Linux-SteamDeck.sh (con Node.js y Chrome/Firefox) y señala tu carpeta local viewer/public. Ideal para Steam Deck Gaming Mode.',
+      },
+      browser: {
+        label: 'Edición navegador multiplataforma',
+        sub: 'Windows · macOS · Linux (Node.js)',
+        btn: 'Descargar edición navegador',
+        tip: 'Edición ligera que funciona en Chrome/Chromium/Firefox usando tu carpeta local viewer/public.',
+      },
+      ios: {
+        label: 'iOS / iPadOS',
+        tip: 'No hay versión nativa para iOS. Hay soporte para Windows, Android, macOS y Linux / Steam Deck.',
+      },
+    },
+  },
 };
 
 function detectDevice() {
@@ -701,6 +769,7 @@ function initialLang() {
   const nav = (navigator.language || 'en').toLowerCase();
   if (nav.startsWith('ru')) return 'ru';
   if (nav.startsWith('ja')) return 'ja';
+  if (nav.startsWith('es')) return 'es';
   return 'en';
 }
 

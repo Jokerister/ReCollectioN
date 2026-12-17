@@ -1,0 +1,676 @@
+{
+  "7": {
+    "t": "――――",
+    "c": "Elsa"
+  },
+  "146": {
+    "t": "Subaru",
+    "c": "Subaru"
+  },
+  "151": {
+    "t": "――――。",
+    "c": "Subaru"
+  },
+  "157": {
+    "t": "――――。",
+    "c": "Niña de Cabello Plateado"
+  },
+  "1": {
+    "t": "Tras superar la oferta de Elsa con veinte monedas de oro sagradas y asegurar el derecho a comprar la insignia, Subaru se encuentra frente a Elsa..."
+  },
+  "2": {
+    "t": "— Casa de botín, atardecer"
+  },
+  "3": {
+    "t": "Pensándolo bien, el cliente... ¿eso significa que solo te contrataron para hacer esto, Elsa?",
+    "c": "Subaru"
+  },
+  "4": {
+    "t": "Más o menos así es. Quien la quiere es el cliente. ...¿Acaso estás en el mismo negocio?",
+    "c": "Elsa",
+    "b": [
+      [
+        "Juguetón",
+        "¡Si estuviera en el mismo negocio que tú, significaría que estoy desempleado!"
+      ],
+      [
+        "Advertir",
+        "No exactamente, pero acepta mi consejo. Deberías cortar lazos con un cliente que te hace robar las cosas de los demás."
+      ]
+    ]
+  },
+  "5": {
+    "t": "Hmm, desempleado... Y aun así, ¿por qué llevas algo tan caro?",
+    "c": "Elsa"
+  },
+  "6": {
+    "t": "M-mi negocio no importa, ¿verdad...",
+    "c": "Subaru"
+  },
+  "8": {
+    "t": "De todos modos, la negociación terminó. Voy a cerrar la tienda por hoy.",
+    "c": "Viejo Rom",
+    "b": [
+      [
+        "Aceptar",
+        "¡Sí! ¡Gracias por mediar, Viejo Rom!"
+      ],
+      [
+        "Replicar",
+        "¿Eh? ¿No acabas de abrir la tienda?"
+      ]
+    ]
+  },
+  "9": {
+    "t": "No necesito tus gracias. Ahora, lárgate, sal de aquí.",
+    "c": "Viejo Rom"
+  },
+  "10": {
+    "t": "Ya que el viejo lo dice, yo también me retiro. Buen trabajo hoy.",
+    "c": "Elsa"
+  },
+  "11": {
+    "t": "Lo siento por eso, hermana, ¡pero supongo que mi suerte fue demasiado buena hoy! ¿Por fin está comenzando mi era?",
+    "c": "Felt"
+  },
+  "12": {
+    "t": "...Pensándolo bien, ¿qué vas a hacer ahora que tienes esa insignia?",
+    "c": "Elsa",
+    "b": [
+      [
+        "Pagar un favor",
+        "Si tuviera que decirlo... ¿es como pagar un favor, supongo?"
+      ],
+      [
+        "No es mía",
+        "En realidad, tampoco es que yo sea quien la quiere."
+      ]
+    ]
+  },
+  "13": {
+    "t": "...¿Pagar un favor? Me gustaría escuchar un poco más sobre eso.",
+    "c": "Elsa"
+  },
+  "14": {
+    "t": "No es nada tan grandioso.",
+    "c": "Subaru"
+  },
+  "15": {
+    "t": "Solo quiero encontrar al dueño original y devolvérsela. Eso es todo.",
+    "c": "Subaru"
+  },
+  "16": {
+    "t": "...Ya veo. ¿Es así?",
+    "c": "Elsa"
+  },
+  "17": {
+    "t": "— En el momento en que Subaru mencionó querer devolver la insignia a su dueño original, la atmósfera alrededor de Elsa cambió por completo..."
+  },
+  "18": {
+    "t": "— Casa de botín, atardecer"
+  },
+  "19": {
+    "t": "...Estás involucrado en esto, ¿no es así?",
+    "c": "Elsa"
+  },
+  "20": {
+    "t": "¡¡CHOWAAAAAA!!",
+    "c": "¿Quién?"
+  },
+  "21": {
+    "t": "¡Guh!",
+    "c": "Subaru"
+  },
+  "22": {
+    "t": "¡¿Q-qué?! ¿Qué acaba de pasar? Se sintió como si algo me hubiera empujado...",
+    "c": "Subaru"
+  },
+  "23": {
+    "t": "¡Señor, eso fue súper peligroso! ¡Por un pelo! ¡Por diez pelos!",
+    "c": "Mimi"
+  },
+  "24": {
+    "t": "¿Mimi? ¿Qué haces aquí? Pensé que habías ido a casa...",
+    "c": "Subaru"
+  },
+  "25": {
+    "t": "Vaya, parece que hemos tenido una interrupción.",
+    "c": "Elsa"
+  },
+  "26": {
+    "t": "¿Eh? ¿Un cu...chillo? ¿A milímetros de distancia, qué? ¿Eh?",
+    "c": "Subaru"
+  },
+  "27": {
+    "t": "¡Por eso te dije que no te distraigas, mocoso! ¿Quieres morir, idiota?",
+    "c": "Ricardo"
+  },
+  "28": {
+    "t": "¿Ricardo también? ¿Q-qué está pasando aquí!?",
+    "c": "Subaru"
+  },
+  "29": {
+    "t": "¡Señor, si Mimi no hubiera venido, ¡habrías quedado en dos pedazos! ¡Cortada por la mitad!",
+    "c": "Mimi"
+  },
+  "30": {
+    "t": "Yo no haría nada tan burdo. Solo te abriría un poco el estómago...",
+    "c": "Elsa"
+  },
+  "31": {
+    "t": "—!?",
+    "c": "Subaru"
+  },
+  "32": {
+    "t": "—¡Oye! ¡¿Qué crees que estás haciendo de repente?!",
+    "c": "Felt"
+  },
+  "33": {
+    "t": "¿Qué crees? Es exactamente lo que ves.",
+    "c": "Elsa"
+  },
+  "34": {
+    "t": "¡Detente, Felt! ¡Esa mujer no es una persona común!",
+    "c": "Viejo Rom"
+  },
+  "35": {
+    "t": "¡El viejo tiene razón! ¡Muchacha, no hagas nada imprudente, déjaselo a nosotros!",
+    "c": "Ricardo"
+  },
+  "36": {
+    "t": "Aunque, como siempre, ¡el instinto de Mimi no falla!",
+    "c": "Ricardo"
+  },
+  "37": {
+    "t": "Si hubiera sido solo yo, no habría regresado. ¡Tienes suerte de que Mimi estuviera aquí, hermana!",
+    "c": "Ricardo"
+  },
+  "38": {
+    "t": "¡Hmpf!",
+    "c": "Mimi"
+  },
+  "39": {
+    "t": "¡Así es! No sé qué está pasando, pero parece que tienen problemas, ¡así que les echaremos una mano!",
+    "c": "Ricardo"
+  },
+  "40": {
+    "t": "¡Mimi ayudará! ¡Como agradecimiento por las manzanas!",
+    "c": "Mimi"
+  },
+  "41": {
+    "t": "¡E-espera! Me alegra que me hayan salvado, ¡pero! Esa mujer es—",
+    "c": "Subaru"
+  },
+  "42": {
+    "t": "No te preocupes por eso. ¡Mimi y yo hemos pasado por bastantes apuros!",
+    "c": "Ricardo"
+  },
+  "43": {
+    "t": "...Jejeje, una cosecha inesperada.",
+    "c": "Elsa"
+  },
+  "44": {
+    "t": "Un hombre-perro grande y una niña-gato pequeña. Sus entrañas se ven muy interesantes, ambas.",
+    "c": "Elsa"
+  },
+  "45": {
+    "t": "¡Me alegra oír eso! ¡Vamos, Mimi!",
+    "c": "Ricardo"
+  },
+  "46": {
+    "t": "¡Sí!",
+    "c": "Mimi"
+  },
+  "48": {
+    "t": "¡¡!",
+    "c": "Elsa"
+  },
+  "49": {
+    "t": "¡¡!",
+    "c": "Ricardo"
+  },
+  "50": {
+    "t": "¡Nosotros nos encargamos! ¡Ustedes lárguense de aquí, rápido!",
+    "c": "Ricardo"
+  },
+  "51": {
+    "t": "—Subaru es atacado por Elsa. Al percibir la situación, Mimi y Ricardo llegan corriendo, y los dos se enfrentan a Elsa de frente."
+  },
+  "52": {
+    "t": "— Casa de botín, atardecer"
+  },
+  "53": {
+    "t": "¡Felt! ¡¿Qué estás haciendo?! ¡Date prisa y corre!",
+    "c": "Viejo Rom"
+  },
+  "54": {
+    "t": "¡Pero, Viejo Rom! No puedo simplemente dejarlo a ellos y huir...",
+    "c": "Felt"
+  },
+  "55": {
+    "t": "¡¿Qué podemos hacer?! ¡Si nos quedamos aquí, solo seremos una carga!",
+    "c": "Viejo Rom"
+  },
+  "56": {
+    "t": "¡No pueden pelear a plena fuerza mientras nos protegen! ¡Salir de este lugar es la mejor opción!",
+    "c": "Viejo Rom"
+  },
+  "57": {
+    "t": "¡Gh...! ¡Maldita sea! ¡Tú, mujer de negro! ¡Nunca te perdonaré!",
+    "c": "Felt"
+  },
+  "58": {
+    "t": "¡Ustedes también, no se atrevan a morir!",
+    "c": "Felt"
+  },
+  "59": {
+    "t": "¡Sí! ¡No contengan nada, solo lárguense de aquí!",
+    "c": "Ricardo"
+  },
+  "60": {
+    "t": "¿Creen que se lo permitiré?",
+    "c": "Elsa"
+  },
+  "61": {
+    "t": "¡Esa es mi línea!",
+    "c": "Ricardo"
+  },
+  "62": {
+    "t": "Vaya, eres bastante enérgico.",
+    "c": "Elsa"
+  },
+  "63": {
+    "t": "¡Mocoso! ¡No te quedes ahí parado, muévete!",
+    "c": "Ricardo"
+  },
+  "64": {
+    "t": "¡A-ah! Claro—espera, ¿qué?",
+    "c": "Subaru"
+  },
+  "65": {
+    "t": "Mis piernas... me están temblando las rodillas...",
+    "c": "Subaru"
+  },
+  "66": {
+    "t": "¡Hmph—!",
+    "c": "Elsa"
+  },
+  "67": {
+    "t": "¡¿Whoa?!",
+    "c": "Subaru"
+  },
+  "68": {
+    "t": "¡Señor, eso fue súper peligroso!",
+    "c": "Mimi"
+  },
+  "69": {
+    "t": "E-eso estuvo cerca... ¡Si no me hubiera tropezado hace un momento...!",
+    "c": "Subaru"
+  },
+  "70": {
+    "t": "Tu torpe suerte te salvó. Pero aun así—",
+    "c": "Ricardo"
+  },
+  "71": {
+    "t": "Exacto. La próxima vez no fallaré.",
+    "c": "Elsa"
+  },
+  "72": {
+    "t": "Apuesto... En ese caso, no puedo permitir que lo hagas de nuevo.",
+    "c": "Ricardo"
+  },
+  "73": {
+    "t": "¡Capitán! ¿Deberíamos unir fuerzas y hacer ¡bum?",
+    "c": "Mimi"
+  },
+  "74": {
+    "t": "¡Eso ya lo sé! ¡Si empezamos a hacer alboroto aquí, ni quiero imaginar lo que dirá la joven!",
+    "c": "Ricardo"
+  },
+  "75": {
+    "t": "¡Mocoso, no hagas nada imprudente, quédate ahí y observa!",
+    "c": "Ricardo"
+  },
+  "76": {
+    "t": "A-ah, está bien...",
+    "c": "Subaru"
+  },
+  "77": {
+    "t": "¡Muy bien entonces, Mimi!",
+    "c": "Ricardo"
+  },
+  "78": {
+    "t": "¡Entendido!",
+    "c": "Mimi"
+  },
+  "79": {
+    "t": "¡Uwooooooh—!",
+    "c": "Ricardo"
+  },
+  "80": {
+    "t": "El grito de guerra de Ricardo ruge mientras acorrala a Elsa, quien danza por el aire. Sin embargo, Elsa simplemente sonrió."
+  },
+  "81": {
+    "t": "Brutal, pero rápido e impecable—. Eres verdaderamente maravilloso.",
+    "c": "Elsa"
+  },
+  "82": {
+    "t": "¡Aunque me eloges así, todo lo que tengo para ti es un puñado de sangre!",
+    "c": "Ricardo"
+  },
+  "83": {
+    "t": "¿Oh? ¿Y la sangre de quién sería?",
+    "c": "Elsa"
+  },
+  "84": {
+    "t": "¡¡No hace falta decirlo!!",
+    "c": "Ricardo"
+  },
+  "85": {
+    "t": "El viento de sus espadas ruge, destrozando la mercancía y los objetos robados almacenados en la casa del botín con cada choque. ¡La batalla se intensifica—!"
+  },
+  "86": {
+    "t": "—¡¿!? ¡¿Qué es esta pelea?! ¡Es como una tormenta...!",
+    "c": "Subaru"
+  },
+  "87": {
+    "t": "Señor, no saques la cara demasiado. ¡Si te pilla esto, te convertirás en carne picada!",
+    "c": "Mimi"
+  },
+  "88": {
+    "t": "¡P-perdón...! ¿Pero estás segura de que deberías estar aquí?",
+    "c": "Subaru"
+  },
+  "89": {
+    "t": "Mejor no estorbar ahora. ¡El capitán está súper ocupado!",
+    "c": "Mimi"
+  },
+  "90": {
+    "t": "¡Pero, es hora de...! Mmm...",
+    "c": "Mimi"
+  },
+  "91": {
+    "t": "Mimi entrecierra los ojos, concentrándose en la batalla entre Ricardo y Elsa."
+  },
+  "92": {
+    "t": "Entonces, el momento en que el golpe de Ricardo hizo pedazos el suelo y Elsa retrocedió de un salto."
+  },
+  "93": {
+    "t": "¡Ahora, Mimi! ¡Dáselo!!",
+    "c": "Ricardo"
+  },
+  "94": {
+    "t": "¡Tomala!",
+    "c": "Mimi"
+  },
+  "95": {
+    "t": "Inmediatamente después de que Ricardo rugiera, un destello blanco fue liberado desde el bastón de Mimi."
+  },
+  "96": {
+    "t": "—!?",
+    "c": "Elsa"
+  },
+  "97": {
+    "t": "Envuelta en luz blanca, la figura de Elsa desaparece. Luego, una explosión la sigue—."
+  },
+  "98": {
+    "t": "—Ricardo continúa su feroz batalla con Elsa. Ante los ojos de Subaru, la magia de Mimi explota contra Elsa."
+  },
+  "99": {
+    "t": "—Casa del Botín, Noche"
+  },
+  "100": {
+    "t": "Cuando la luz se disipó, no había señal ni rastro de Elsa."
+  },
+  "101": {
+    "t": "¡Es-asombroso...!",
+    "c": "Subaru"
+  },
+  "102": {
+    "t": "¡En serio, asombroso! ¡Son increíbles! ¡Son tan increíbles que me quedo sin palabras!",
+    "c": "Subaru"
+  },
+  "156": {
+    "t": "¡Espera, Satella!",
+    "c": "Subaru"
+  },
+  "158": {
+    "t": "No me ignores. Fue mi culpa por desaparecer y no escucharte.",
+    "c": "Subaru"
+  },
+  "159": {
+    "t": "Pero yo también estaba desesperado. Incluso fui a la casa del botín después de eso. Pero no pude encontrarte...",
+    "c": "Subaru"
+  },
+  "160": {
+    "t": "Siento haber pensado solo en mí mismo. ...Pero me alegra que estés a salvo, Satella.",
+    "c": "Subaru"
+  },
+  "161": {
+    "t": "Tú... ¿qué significa esto?",
+    "c": "Niña de Cabello Plateado"
+  },
+  "162": {
+    "t": "...¿Eh?",
+    "c": "Subaru"
+  },
+  "163": {
+    "t": "¡No sé quién eres, pero llamar a alguien con el nombre de la 'Bruja de la Envidia'... ¡¿qué crees que estás haciendo?!",
+    "c": "Niña de Cabello Plateado"
+  },
+  "164": {
+    "t": "—. —. —¿Qué diablos está pasando?",
+    "c": "Subaru"
+  },
+  "165": {
+    "t": "¿Tienes intención de entregar el insignia que obtuviste a alguien más, es así?",
+    "c": "Elsa"
+  },
+  "166": {
+    "t": "¡Ya te dije que estoy cansado! Eres un terco, ¿verdad?",
+    "c": "Viejo Rom"
+  },
+  "167": {
+    "t": "Eres un buen niño, ¿verdad? Nunca has conocido ningún verdadero sufrimiento. Ese es el look en tu cara.",
+    "c": "Elsa"
+  },
+  "13940": {
+    "t": "...¿Eh?",
+    "c": "Subaru"
+  },
+  "103": {
+    "t": "¡Qué estuvo cerca, de veras! ¡Qué susto!",
+    "c": "Ricardo"
+  },
+  "104": {
+    "t": "Pero qué oponente. Intentaba protegerte, chico, pero eso estuvo seriamente peligroso!",
+    "c": "Ricardo"
+  },
+  "105": {
+    "t": "Quería devolverte el favor por cuidar a Mimi, pero fue una muestra tan generosa! Jajajaja!!",
+    "c": "Ricardo"
+  },
+  "106": {
+    "t": "¡Jajajaja! Mimi se esforzó mucho! ¡Qué orgullosa!",
+    "c": "Mimi"
+  },
+  "107": {
+    "t": "Sí, gracias a ustedes, mi vida fue salvada. No sé qué habría pasado si no estuvieran aquí.",
+    "c": "Subaru"
+  },
+  "108": {
+    "t": "¡Quiéná! Mimi es increíble!",
+    "c": "Mimi"
+  },
+  "109": {
+    "t": "Aún así, quizás nos pasamos un poco de wild. Siento mucho el viejo y los demás.",
+    "c": "Ricardo"
+  },
+  "110": {
+    "t": "Bueno, supongo que tenemos que decirles que la vida es lo más importante de todo...",
+    "c": "Subaru"
+  },
+  "111": {
+    "t": "Bueno, con este lío, me parece que encontrar el insignia que buscaba va a ser un verdadero dolor de cabeza.",
+    "c": "Subaru"
+  },
+  "112": {
+    "t": "Fue el momento en que miró a su alrededor."
+  },
+  "113": {
+    "t": "—Huh?",
+    "c": "Subaru"
+  },
+  "114": {
+    "t": "Oye, señor!!"
+  },
+  "115": {
+    "t": "Segundos, no entendió qué pasó. Sintió una sensación caliente rozar su estómago, y luego sus piernas cedieron."
+  },
+  "116": {
+    "t": "Fufu, qué pena. Aún era demasiado pronto para relajarse, ¿no?",
+    "c": "Elsa"
+  },
+  "117": {
+    "t": "Ah... E-Elsa...?",
+    "c": "Subaru"
+  },
+  "118": {
+    "t": "Sí, es cierto. Acabo de abrir suavemente tu estómago.",
+    "c": "Elsa"
+  },
+  "119": {
+    "t": "En el momento en que escuchó esas palabras, el dolor llegó corriendo, desesperante y abrumador."
+  },
+  "120": {
+    "t": "A-g-gahhhhhhh—!!",
+    "c": "Subaru"
+  },
+  "121": {
+    "t": "¡Kid! ¡Maldición, quién eres! Te llevaste uno de los golpes de Mimi de frente, ¿verdad!",
+    "c": "Ricardo"
+  },
+  "122": {
+    "t": "Ah... ah, ah... g-gah!",
+    "c": "Subaru"
+  },
+  "123": {
+    "t": "(¿Qué es esto? ¿Sangre? ¿Todo esto... es mi sangre?)",
+    "c": "Subaru"
+  },
+  "124": {
+    "t": "(No, esto está malo, ¿verdad? Si pierdo esto, moriré...)",
+    "c": "Subaru"
+  },
+  "125": {
+    "t": "Gobo... o-ogu... buh!!",
+    "c": "Subaru"
+  },
+  "126": {
+    "t": "Esa magia de antes? Sí, fue impresionante. Pero desafortunadamente, mi capa tiene un hechizo tejido en ella que puede bloquear la magia una vez.",
+    "c": "Elsa"
+  },
+  "127": {
+    "t": "Está un poco pesada y difícil de mover, pero como cosas como estas suceden, fue la elección correcta usarla, ¿no?",
+    "c": "Elsa"
+  },
+  "128": {
+    "t": "G-ah, u... oooo... gufu!",
+    "c": "Subaru"
+  },
+  "129": {
+    "t": "Oh my, te ves como si estuvieras en dolor.",
+    "c": "Elsa"
+  },
+  "130": {
+    "t": "(Duele, duele, duele, duele—)",
+    "c": "Subaru"
+  },
+  "131": {
+    "t": "¿Duele?",
+    "c": "Elsa"
+  },
+  "132": {
+    "t": "(Duele... no, ¿no duele?)",
+    "c": "Subaru"
+  },
+  "133": {
+    "t": "¿Sufres? ¿Estás en agonía? ¿Estás triste?",
+    "c": "Elsa"
+  },
+  "134": {
+    "t": "¿Quieres morir?",
+    "c": "Elsa"
+  },
+  "135": {
+    "t": "(¿Morir? ¿Murí? ¿Sigo vivo? ¿Cuándo moriré? ¿Cuándo moriré—?)",
+    "c": "Subaru"
+  },
+  "136": {
+    "t": "¡Kid! No la escuches!",
+    "c": "Ricardo"
+  },
+  "137": {
+    "t": "¡Mister!!",
+    "c": "Mimi"
+  },
+  "138": {
+    "t": "Lentamente, lentamente, lentamente...",
+    "c": "Elsa"
+  },
+  "139": {
+    "t": "(Asustado asustado asustado asustado asustado asustado asustado asustado asustado asustado asustado asustado asustado asustado asustado asustado asustado asustado—)",
+    "c": "Subaru"
+  },
+  "140": {
+    "t": "Sí, lentamente, el calor se pierde...",
+    "c": "Elsa"
+  },
+  "141": {
+    "t": "(...Ah, morí.)",
+    "c": "Subaru"
+  },
+  "142": {
+    "t": "—Frente a la tienda de manzanas, de día",
+    "c": "Elsa"
+  },
+  "143": {
+    "t": "¿Qué te pasa, chico? De repente te ves tan ausente.",
+    "c": "Subaru"
+  },
+  "144": {
+    "t": "¿Estás bien, chico? ¿Estás bien?"
+  },
+  "145": {
+    "t": "No entiendo nada más...",
+    "c": "Vendedor de manzanas"
+  },
+  "147": {
+    "t": "¡Hola!",
+    "c": "Vendedor de manzanas"
+  },
+  "148": {
+    "t": "¿Estás bien, chico? No te necesito dinero. Toma esto. Agua y una manzana.",
+    "c": "Subaru"
+  },
+  "149": {
+    "t": "(¿Qué diablos, qué pasó...)",
+    "c": "Subaru"
+  },
+  "150": {
+    "t": "W—",
+    "c": "Vendedor de manzanas"
+  },
+  "152": {
+    "t": "Espera, espera... espera por favor... por favor, espera...",
+    "c": "Subaru"
+  },
+  "154": {
+    "t": "No esperaba poder engañarte. ...De hecho, soy un caballero del reino.",
+    "c": "Subaru"
+  },
+  "155": {
+    "t": "Sin embargo, no creo que ese hecho tenga un impacto negativo en esta negociación.",
+    "c": "Subaru"
+  }
+}

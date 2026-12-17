@@ -61,7 +61,7 @@ static class Program
 sealed class SetupWindow : Form
 {
     private static readonly JsonSerializerOptions PacketOptions = new(JsonSerializerDefaults.Web);
-    private static readonly string[] Languages = ["en", "ru", "ja"];
+    private static readonly string[] Languages = ["en", "ru", "ja", "es"];
     private const string SetupOrigin = "https://recollection.invalid/startup.html";
     private const string SetupBgOrigin = "https://recollection.invalid/bg.jpg";
     private const string SetupBgmOrigin = "https://recollection.invalid/bgm.ogg";
@@ -358,6 +358,7 @@ sealed class SetupWindow : Form
             {
                 "ru" => "Не удалось открыть экран запуска. Проверьте, установлен ли Microsoft Edge WebView2 Runtime.",
                 "ja" => "起動画面を開けません。Microsoft Edge WebView2 Runtime を確認してください。",
+                "es" => "No se pudo abrir la pantalla de inicio. Verifica que Microsoft Edge WebView2 Runtime esté instalado.",
                 _ => "The launch screen could not open. Check that Microsoft Edge WebView2 Runtime is installed.",
             };
             MessageBox.Show(this, message + "\n\n" + cause.Message, Program.Title, MessageBoxButtons.OK, MessageBoxIcon.Error);
@@ -393,6 +394,7 @@ sealed class SetupWindow : Form
             case "toggle-music": SetMusicMuted(!musicMuted); break;
             case "lang:en":
             case "lang:ru":
+            case "lang:es":
             case "lang:ja": SetLanguage(action[5..]); break;
         }
     }
@@ -547,7 +549,7 @@ sealed class SetupWindow : Form
                   try {
                     const key = 'rezelos.settings';
                     const settings = JSON.parse(localStorage.getItem(key) || '{}') || {};
-                    if (!['en', 'ru', 'ja'].includes(settings.lang))
+                    if (!['en', 'ru', 'ja', 'es'].includes(settings.lang))
                       localStorage.setItem(key, JSON.stringify({ ...settings, lang: {{preferred}} }));
                   } catch {}
                 }

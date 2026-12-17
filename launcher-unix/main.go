@@ -29,7 +29,7 @@ import (
 	"time"
 )
 
-var launcherVersion = "0.4.19"
+var launcherVersion = "0.5.0"
 
 const (
 	defaultPort        = 52953
@@ -122,6 +122,7 @@ type FeedNotice struct {
 	En       string `json:"en,omitempty"`
 	Ru       string `json:"ru,omitempty"`
 	Ja       string `json:"ja,omitempty"`
+	Es       string `json:"es,omitempty"`
 }
 
 type Feed struct {
@@ -186,7 +187,7 @@ func newAppState(dataDir, portableRoot, initialBase string) *appState {
 	_ = os.MkdirAll(dataDir, 0o755)
 	_ = readJSONFile(filepath.Join(dataDir, "installed.json"), &s.state)
 	_ = readJSONFile(filepath.Join(dataDir, "launcher.json"), &s.cfg)
-	if s.cfg.Language != "en" && s.cfg.Language != "ru" && s.cfg.Language != "ja" {
+	if s.cfg.Language != "en" && s.cfg.Language != "ru" && s.cfg.Language != "ja" && s.cfg.Language != "es" {
 		s.cfg.Language = detectSystemLanguage()
 	}
 	if initialBase != "" {
@@ -226,6 +227,9 @@ func detectSystemLanguage() string {
 		}
 		if strings.HasPrefix(v, "ja") {
 			return "ja"
+		}
+		if strings.HasPrefix(v, "es") {
+			return "es"
 		}
 	}
 	return "en"
@@ -1102,9 +1106,9 @@ func (s *appState) buildBridgeScript() string {
         try {
           const lang = msg.language || 'en';
           localStorage.setItem('recollection.lang', lang);
-          const key = 'rezero_viewer_settings_v1';
+          const key = 'rezelos.settings';
           const cur = JSON.parse(localStorage.getItem(key) || '{}');
-          if (!['en', 'ru', 'ja'].includes(cur.lang)) {
+          if (!['en', 'ru', 'ja', 'es'].includes(cur.lang)) {
             localStorage.setItem(key, JSON.stringify({ ...cur, lang }));
           }
         } catch {}
@@ -1396,7 +1400,7 @@ func (s *appState) handleAction(appCtx context.Context, action string) {
 		_ = writeJSONAtomic(filepath.Join(s.dataDir, "launcher.json"), s.cfg)
 		s.mu.Unlock()
 		s.broadcast(nil)
-	case "lang:en", "lang:ru", "lang:ja":
+	case "lang:en", "lang:ru", "lang:ja", "lang:es":
 		s.mu.Lock()
 		s.cfg.Language = strings.TrimPrefix(action, "lang:")
 		_ = writeJSONAtomic(filepath.Join(s.dataDir, "launcher.json"), s.cfg)

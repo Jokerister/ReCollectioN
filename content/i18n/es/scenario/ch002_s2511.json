@@ -1,0 +1,1337 @@
+{
+  "87": {
+    "t": "――！?",
+    "c": "Rem"
+  },
+  "56587": {
+    "t": "…………",
+    "c": "Rem"
+  },
+  "78038": {
+    "t": "…………",
+    "c": "Rem"
+  },
+  "49804": {
+    "t": "…………",
+    "c": "Rem"
+  },
+  "79435": {
+    "t": "…………",
+    "c": "Rem"
+  },
+  "44391": {
+    "t": "…………",
+    "c": "Subaru"
+  },
+  "12221": {
+    "t": "…………",
+    "c": "Rem"
+  },
+  "85977": {
+    "t": "Rem ――",
+    "c": "Rem"
+  },
+  "64568": {
+    "t": "Rem ――",
+    "c": "Rem"
+  },
+  "20779": {
+    "t": "…………",
+    "c": "Niña con coletas"
+  },
+  "20396": {
+    "t": "…………",
+    "c": "Ram"
+  },
+  "19400": {
+    "t": "――――",
+    "c": "Ram"
+  },
+  "32834": {
+    "t": "――――",
+    "c": "Ram"
+  },
+  "19981": {
+    "t": "――――",
+    "c": "Ram"
+  },
+  "35800": {
+    "t": "――――",
+    "c": "Ram"
+  },
+  "1": {
+    "t": "—Subaru lucha como sirviente por tercera vez. La persona que vino a ayudarle con sus estudios de lectura y escritura por la noche fue alguien inesperado."
+  },
+  "2": {
+    "t": "—Habitación de Subaru, Noche"
+  },
+  "3": {
+    "t": "Trabajé todo el día y no logré ni una sola cosa.",
+    "c": "Subaru"
+  },
+  "4": {
+    "t": "El flujo de eventos sigue siendo ligeramente diferente a lo que recuerdo, y no consigo ninguna pista sobre el atacante.",
+    "c": "Subaru"
+  },
+  "5": {
+    "t": "¿Debería intentar organizar los puntos clave? La primera vez, morí mientras dormía sin siquiera darme cuenta...",
+    "c": "Subaru",
+    "b": [
+      [
+        "Enfermedad repentina",
+        "La segunda vez, de repente me sentí terrible por la noche... Si no hubiera despertado, probablemente habría—"
+      ],
+      [
+        "Sonido de cadenas",
+        "Y la última vez, ese sonido de cadenas que escuché justo antes de morir..."
+      ]
+    ]
+  },
+  "6": {
+    "t": "No tengo idea de cómo prevenirlo. Supongo que no me queda más remedio que preguntarle a alguien que pueda saber.",
+    "c": "Subaru"
+  },
+  "7": {
+    "t": "Oh, ¿ha llegado la maestra, Rem-nee-sama? Adelante, pase.",
+    "c": "Subaru"
+  },
+  "8": {
+    "t": "Disculpe, pero no soy Nee-sama.",
+    "c": "Rem"
+  },
+  "9": {
+    "t": "Nee-sama parece ocupada, así que Rem ha venido a supervisar tus estudios en su lugar, Subaru-kun.",
+    "c": "Rem"
+  },
+  "10": {
+    "t": "O-oh...",
+    "c": "Subaru"
+  },
+  "11": {
+    "t": "(Otro nuevo desarrollo. La vez pasada, Emilia-tan vino en lugar de Ram, pero esta...)",
+    "c": "Subaru"
+  },
+  "12": {
+    "t": "Parece que tus estudios no han progresado... ¿Estabas jugando dibujando?",
+    "c": "Rem"
+  },
+  "13": {
+    "t": "¡No, en realidad estaba estudiando! He llegado al punto en que puedo leer cuentos de hadas como este.",
+    "c": "Subaru"
+  },
+  "14": {
+    "t": "¿Lo terminaste de leer?",
+    "c": "Rem"
+  },
+  "15": {
+    "t": "Sí. Fue interesante disfrutar las sutiles diferencias en el sentido común. Como un intercambio cultural, ¿sabes?",
+    "c": "Subaru"
+  },
+  "16": {
+    "t": "Quizás debería importar algunos cuentos de hadas de mi ciudad natal también.",
+    "c": "Subaru"
+  },
+  "17": {
+    "t": "Como 'El Oni Rojo que Lloró'.",
+    "c": "Subaru"
+  },
+  "18": {
+    "t": "¿El Oni Rojo que Lloró...?",
+    "c": "Rem"
+  },
+  "19": {
+    "t": "¿Quieres que te cuente la historia?",
+    "c": "Subaru"
+  },
+  "20": {
+    "t": "—Supongo... que estaría bien.",
+    "c": "Rem"
+  },
+  "21": {
+    "t": "Bien entonces, tomemos un descanso del estudio y te contaré una historia.",
+    "c": "Subaru"
+  },
+  "22": {
+    "t": "Érase una vez, vivían un oni rojo y un oni azul. Eran muy buenos amigos.",
+    "c": "Subaru"
+  },
+  "23": {
+    "t": "El oni rojo quería ser amigo de los humanos del pueblo. Sin embargo, los humanos tenían miedo y no se le acercaban.",
+    "c": "Subaru"
+  },
+  "24": {
+    "t": "Al ver esto, el oni azul ideó un plan por el bien del oni rojo.",
+    "c": "Subaru"
+  },
+  "25": {
+    "t": "'Yo iré a causar alboroto en el pueblo, y tú, Oni Rojo, vienes a detenerme.'",
+    "c": "Subaru"
+  },
+  "26": {
+    "t": "'Entonces los aldeanos seguramente confiarán en ti.'",
+    "c": "Subaru"
+  },
+  "27": {
+    "t": "El plan tuvo éxito, y el oni rojo se hizo amigo de los humanos. Pero a medida que pasaban los días, algo comenzó a inquietarlo.",
+    "c": "Subaru"
+  },
+  "28": {
+    "t": "Se trataba del oni azul, que no había visitado desde ese día.",
+    "c": "Subaru"
+  },
+  "29": {
+    "t": "Un día, el oni rojo fue a visitar la casa del oni azul. La puerta estaba cerrada con llave, y había una nota dejada atrás.",
+    "c": "Subaru"
+  },
+  "30": {
+    "t": "Estaba escrito así:",
+    "c": "Subaru"
+  },
+  "31": {
+    "t": "'Oni Rojo, por favor vive feliz y sé amigo de los humanos.'",
+    "c": "Subaru"
+  },
+  "32": {
+    "t": "'Si continúo relacionándome contigo, podrían pensar que tú también eres un oni malo.'",
+    "c": "Subaru"
+  },
+  "33": {
+    "t": "'Así que he decidido irme de viaje. Pero nunca te olvidaré. Adiós.'",
+    "c": "Subaru"
+  },
+  "34": {
+    "t": "'Por favor cuídate. Tu amigo para siempre, Oni Azul.'",
+    "c": "Subaru"
+  },
+  "35": {
+    "t": "El oni rojo lo leyó una y otra vez en silencio. Lloró, con lágrimas corriendo por su rostro...",
+    "c": "Subaru"
+  },
+  "36": {
+    "t": "Fin.",
+    "c": "Subaru"
+  },
+  "37": {
+    "t": "...Esa es una historia triste.",
+    "c": "Rem"
+  },
+  "38": {
+    "t": "Sí. Pero también creo que es una historia amable.",
+    "c": "Subaru"
+  },
+  "39": {
+    "t": "Los personajes actúan todos irracionalmente. El oni rojo, el oni azul y los aldeanos...",
+    "c": "Rem"
+  },
+  "40": {
+    "t": "Tienes razón, Rem. Bueno, es un cuento de hadas... así que por favor haz la vista gorda con los detalles.",
+    "c": "Subaru"
+  },
+  "41": {
+    "t": "Aun así, amo esta historia, y al mismo tiempo, la odio tanto como la amo.",
+    "c": "Subaru"
+  },
+  "42": {
+    "t": "El auto-sacrificio del oni azul es increíblemente genial, pero también es increíblemente no recompensado y tonto.",
+    "c": "Subaru"
+  },
+  "43": {
+    "t": "Soy del tipo que quiere ser recompensado por el esfuerzo que pongo.",
+    "c": "Subaru"
+  },
+  "44": {
+    "t": "¿Genial...? Rem no puede aprobar las acciones del oni azul.",
+    "c": "Rem"
+  },
+  "45": {
+    "t": "Entregarse a la autocompasión y al final entristecer al oni rojo con un comportamiento tan superficial... deja mal sabor de boca.",
+    "c": "Rem"
+  },
+  "46": {
+    "t": "Entonces, ¿qué crees que deberían haber hecho los dos onis, Rem?",
+    "c": "Subaru"
+  },
+  "47": {
+    "t": "Eso es... Creo que deberían haberse quedado juntos...",
+    "c": "Rem"
+  },
+  "48": {
+    "t": "Si realmente eran conscientes de ser amigos... deberían haber sabido que hacer algo así entristecería al oni rojo.",
+    "c": "Rem"
+  },
+  "49": {
+    "t": "Es un punto justo... Eres amable, ¿verdad, Rem?",
+    "c": "Subaru"
+  },
+  "50": {
+    "t": "...Eso no es cierto.",
+    "c": "Rem"
+  },
+  "51": {
+    "t": "—Subaru-kun, ¿con cuál de los dos onis querrías ser amigo?",
+    "c": "Rem"
+  },
+  "52": {
+    "t": "¿Los dos onis?",
+    "c": "Subaru"
+  },
+  "53": {
+    "t": "El oni rojo que se aferró a un deseo imposible, y el tonto oni azul que se revolcó en el auto-sacrificio...",
+    "c": "Rem"
+  },
+  "54": {
+    "t": "Rem alzó ambos índices, apuntándolos a Subaru como para representar al oni rojo y al oni azul."
+  },
+  "55": {
+    "t": "Subaru dudó un momento, luego agarró ambos dedos de ella."
+  },
+  "56": {
+    "t": "...Eres codicioso.",
+    "c": "Rem"
+  },
+  "57": {
+    "t": "Esa es una respuesta infantil que no entiende la intención de la pregunta.",
+    "c": "Rem"
+  },
+  "58": {
+    "t": "Y-ya no hace falta que te pases...",
+    "c": "Subaru"
+  },
+  "59": {
+    "t": "¿Por qué contaste esa historia sobre los onis?",
+    "c": "Rem"
+  },
+  "60": {
+    "t": "¿Eh? No, es solo una historia que significa mucho para mí...",
+    "c": "Subaru"
+  },
+  "61": {
+    "t": "Por favor, no le cuentes esta historia a Nee-sama.",
+    "c": "Rem"
+  },
+  "62": {
+    "t": "—Me retiro por hoy.",
+    "c": "Rem"
+  },
+  "63": {
+    "t": "¿Eh? Pero aún no has revisado mis estudios...",
+    "c": "Subaru"
+  },
+  "64": {
+    "t": "Parece que mi presencia solo sería un estorbo para ti, Subaru-kun.",
+    "c": "Rem"
+  },
+  "65": {
+    "t": "No, pero...",
+    "c": "Subaru"
+  },
+  "66": {
+    "t": "Mañana será un día largo, así que asegúrate de no quedarte dormido.",
+    "c": "Rem"
+  },
+  "67": {
+    "t": "¿De qué se trató eso...? ¿Acaso pisé una mina terrestre?",
+    "c": "Subaru"
+  },
+  "68": {
+    "t": "Tenía la esperanza de preguntarle también sobre los cuentos de hadas que había leído...",
+    "c": "Subaru"
+  },
+  "69": {
+    "t": "Una bruja aterradora, una bruja terrorífica. Es escalofriante incluso decir su nombre.",
+    "c": "Subaru"
+  },
+  "70": {
+    "t": "Todos la llamaban así: 'La Bruja de la Envidia'...",
+    "c": "Subaru"
+  },
+  "71": {
+    "t": "Bueno, esa no es la prioridad ahora, ¿o sí...?",
+    "c": "Subaru"
+  },
+  "141": {
+    "t": "Es un vendaje descuidado, pero tenme paciencia.",
+    "c": "Subaru"
+  },
+  "142": {
+    "t": "De todos modos no esperaba un tratamiento adecuado de Barusu, así que está bien.",
+    "c": "Ram"
+  },
+  "143": {
+    "t": "¡¿No crees que podrías mostrar un poco más de gratitud femenina ahí?!",
+    "c": "Subaru"
+  },
+  "144": {
+    "t": "Bueno, es mejor que nada. Si no lo hubiera hecho, los víveres que nos esforzamos en comprar podrían haberse manchado de sangre.",
+    "c": "Ram"
+  },
+  "145": {
+    "t": "¡Oye, ¿para qué crees que vine como el cargador de bolsas, eh?!",
+    "c": "Subaru"
+  },
+  "146": {
+    "t": "...Es cierto.",
+    "c": "Ram"
+  },
+  "147": {
+    "t": "¿De dónde sacaste este vendaje?",
+    "c": "Ram"
+  },
+  "148": {
+    "t": "Se lo pedí prestado al Viejo Rom. Tendré que agradecérselo después...",
+    "c": "Subaru"
+  },
+  "149": {
+    "t": "—¡Muy bien, primeros auxilios completados!",
+    "c": "Subaru"
+  },
+  "150": {
+    "t": "Es realmente terriblemente descuidado. Parece que llevas tres pares de guantes apilados uno sobre otro.",
+    "c": "Ram"
+  },
+  "151": {
+    "t": "Como dije... ¡Oh, rayos! ¡¿Ha pasado mucho más de cien segundos desde que esos niños fueron a esconderse?!",
+    "c": "Subaru"
+  },
+  "152": {
+    "t": "Los encontraré en exactamente cien segundos y volveré de inmediato, ¡así que espérame!",
+    "c": "Subaru"
+  },
+  "153": {
+    "t": "Ustedes dos realmente parecen llevarse bastante bien.",
+    "c": "Ram"
+  },
+  "154": {
+    "t": "El Ogro Rojo que lloró.",
+    "c": "Completo"
+  },
+  "155": {
+    "t": "—Subaru fue a la Aldea Arlam con Ram para hacer unos recados. Allí, recibe una propuesta inesperada de Ram..."
+  },
+  "156": {
+    "t": "—Plaza de la Aldea Arlam - Día"
+  },
+  "157": {
+    "t": "Esos mocosos... ¡Jugando sucio y usando al máximo la ventaja de su terreno para esconderse de mí!",
+    "c": "Subaru"
+  },
+  "158": {
+    "t": "Bueno, supongo que es natural que los niños jueguen sucio.",
+    "c": "Subaru"
+  },
+  "159": {
+    "t": "De todos modos, no fueron exactamente cien segundos, ¡pero encontré a cada uno de ellos!",
+    "c": "Subaru"
+  },
+  "160": {
+    "t": "¡Mala mía, Ram, te hice esperar!",
+    "c": "Subaru"
+  },
+  "161": {
+    "t": "Fuiste más rápido de lo que pensé. Supongo que eso demuestra lo bien que conectan, dada su edad mental similar.",
+    "c": "Ram"
+  },
+  "162": {
+    "t": "¡¿Por quién me tomas?! ¡Deberías decir que es gracias a mi experiencia probada, no por mi edad mental!",
+    "c": "Subaru"
+  },
+  "163": {
+    "t": "¿Probada...?",
+    "c": "Ram"
+  },
+  "164": {
+    "t": "Bueno, lo que quiero decir es que puedo adivinar qué se les ocurriría a niños como ellos.",
+    "c": "Subaru"
+  },
+  "165": {
+    "t": "—Espera, si digo eso, no suena muy diferente en absoluto.",
+    "c": "Subaru"
+  },
+  "166": {
+    "t": "¡Oh, bueno! Volvamos a la mansión ya. Se hará de noche a este paso.",
+    "c": "Subaru"
+  },
+  "167": {
+    "t": "Estaría mal dejar toda la preparación de la cena y eso a Rem, y tengo un montón de cosas de las que ocuparme también.",
+    "c": "Subaru"
+  },
+  "168": {
+    "t": "No hay necesidad de eso.",
+    "c": "Ram"
+  },
+  "169": {
+    "t": "¿Eh?",
+    "c": "Subaru"
+  },
+  "170": {
+    "t": "Ram le dice a Subaru, quien repitió confundido, en su tono habitual plano y sin modulación."
+  },
+  "171": {
+    "t": "Barusu, te quedarás en esta aldea.",
+    "c": "Ram"
+  },
+  "172": {
+    "t": "—¿Eh?",
+    "c": "Subaru"
+  },
+  "173": {
+    "t": "E-Espera un segundo... ¿Qué demonios se supone que significa eso?",
+    "c": "Subaru"
+  },
+  "174": {
+    "t": "Significa que estás despedido. Informaré al Señor Roswaal yo misma.",
+    "c": "Ram"
+  },
+  "175": {
+    "t": "¡¿D-Despedido?!",
+    "c": "Subaru"
+  },
+  "176": {
+    "t": "¡N-No, espera un minuto! ¿Por qué de repente...? ¿Hice algo malo?",
+    "c": "Subaru"
+  },
+  "177": {
+    "t": "Tu falta de autoconciencia es probablemente la mayor causa de todo.",
+    "c": "Ram"
+  },
+  "178": {
+    "t": "¡Entonces dímelo claramente! ¡Si lo señalas, lo arreglaré!",
+    "c": "Subaru"
+  },
+  "179": {
+    "t": "Mi memoria puede ser terrible y mi comprensión de las cosas estar por los suelos, ¡pero maldita sea, tengo la intención de intentarlo!",
+    "c": "Subaru"
+  },
+  "180": {
+    "t": "Rem desconfía genuinamente de ti, Barusu.",
+    "c": "Ram"
+  },
+  "181": {
+    "t": "Rem... ¿desconfía de mí?",
+    "c": "Subaru"
+  },
+  "182": {
+    "t": "Ha desconfiado desde el principio, pero se ha vuelto especialmente fuerte desde que fue a revisar tu estudio anoche.",
+    "c": "Ram"
+  },
+  "183": {
+    "t": "Estudiar...? Realmente no hablamos de nada tan importante en ese entonces—",
+    "c": "Subaru"
+  },
+  "184": {
+    "t": "Por favor, no menciones esta conversación a Ram-sama.",
+    "c": "Rem"
+  },
+  "185": {
+    "t": "Ahora, dime de qué estaban hablando tú y Rem durante tu lección de lectura.",
+    "c": "Ram"
+  },
+  "186": {
+    "t": "No, ella me dijo que no le contara a Ram sobre esto...",
+    "c": "Subaru"
+  },
+  "187": {
+    "t": "Solo habla. De lo contrario, la desconfianza de Ram hacia Barusu solo crecerá.",
+    "c": "Ram"
+  },
+  "188": {
+    "t": "————Solo hablé de cosas de donde vengo. Una historia llamada 'El Ogro Rojo que lloró'...",
+    "c": "Subaru"
+  },
+  "189": {
+    "t": "—Y entonces, eso pasó.",
+    "c": "Subaru"
+  },
+  "190": {
+    "t": "Haa... Así que esa es la causa.",
+    "c": "Ram"
+  },
+  "191": {
+    "t": "¡¿Me estás diciendo en serio que eso es todo?! Q-Qué demonios...",
+    "c": "Subaru"
+  },
+  "192": {
+    "t": "—No hay necesidad de que te lo diga.",
+    "c": "Ram"
+  },
+  "193": {
+    "t": "—¡¿Qué?!",
+    "c": "Subaru"
+  },
+  "194": {
+    "t": "O eso me gustaría decir. Pero si Barusu se vuelve loco sin conocer la situación, suena a que se convertirá en una molestia aún mayor.",
+    "c": "Ram"
+  },
+  "195": {
+    "t": "—Ram y Rem son Oni.",
+    "c": "Ram"
+  },
+  "196": {
+    "t": "¿Eh...?",
+    "c": "Subaru"
+  },
+  "197": {
+    "t": "Rem debe haber pensado que sabías ese hecho y estabas tratando de provocarla.",
+    "c": "Ram"
+  },
+  "198": {
+    "t": "¿Por qué hablaste sobre los Oni?",
+    "c": "Rem"
+  },
+  "199": {
+    "t": "Ah, así que por eso hizo eso...",
+    "c": "Subaru"
+  },
+  "200": {
+    "t": "Parece que has atado cabos.",
+    "c": "Ram"
+  },
+  "201": {
+    "t": "¡P-Pero! No quise decir nada parecido... Créeme, genuinamente solo estaba haciendo charla casual—",
+    "c": "Subaru"
+  },
+  "202": {
+    "t": "Ninguna cantidad de palabras llegará a Rem. Si no quieres morir, deja la mansión.",
+    "c": "Ram"
+  },
+  "203": {
+    "t": "N-No hay forma, no puedo... No puedo simplemente irme ahora—",
+    "c": "Subaru"
+  },
+  "204": {
+    "t": "No tengo interés en las circunstancias que tenga Barusu, y no tenemos tiempo para que pierdas el tiempo.",
+    "c": "Ram"
+  },
+  "205": {
+    "t": "Deja la mansión y vive en esta aldea, o quédate en la mansión y muere—elige.",
+    "c": "Ram",
+    "b": [
+      [
+        "Dejar la mansión",
+        "E-E-Entendido..."
+      ],
+      [
+        "Quedarme en la mansión",
+        "—No puedo. Aun así, me quedaré en la mansión."
+      ]
+    ]
+  },
+  "206": {
+    "t": "(Un atacante viene—sabiendo eso, no puedo simplemente alejarme de aquí.)",
+    "c": "Subaru"
+  },
+  "207": {
+    "t": "—Aunque Ram lo alentó a dejar la mansión, Subaru piensa en el atacante y elige quedarse."
+  },
+  "72": {
+    "t": "—Subaru continúa trabajando como sirviente mientras vigila la mirada de Rem. El viaje de compras habitual a la Aldea Arlam ocurre, pero..."
+  },
+  "73": {
+    "t": "—Cocina de la Mansión Roswaal, Mañana"
+  },
+  "74": {
+    "t": "¡Buenos días, Rem-rin, Ram-chi! ¡Demos nuestro mejor esfuerzo hoy!",
+    "c": "Subaru"
+  },
+  "75": {
+    "t": "—*Suspiro*.",
+    "c": "Ram"
+  },
+  "76": {
+    "t": "¿Eh? ¿Qué pasa? ¿Ocurrió algo?",
+    "c": "Subaru"
+  },
+  "77": {
+    "t": "Sí, ha ocurrido un problema.",
+    "c": "Ram"
+  },
+  "78": {
+    "t": "Un problema— el pensamiento del atacante cruza por la mente de Subaru, haciendo que grite sin querer."
+  },
+  "79": {
+    "t": "¡¿Q-qué pasó?!",
+    "c": "Subaru"
+  },
+  "80": {
+    "t": "—¿A qué viene ese grito repentino?",
+    "c": "Ram"
+  },
+  "81": {
+    "t": "¿Eh? Oh, no... bueno, ya ves. Si es un incidente importante, como sirviente, debo actuar como un escudo para Emilia-tan—",
+    "c": "Subaru"
+  },
+  "82": {
+    "t": "Si ese fuera el caso, no estaríamos teniendo una conversación tan relajada con Subaru-kun en un lugar como este.",
+    "c": "Rem"
+  },
+  "83": {
+    "t": "Ah, Supongo que tienes razón... Entonces, ¿qué exactamente—",
+    "c": "Subaru"
+  },
+  "84": {
+    "t": "Nos estamos quedando sin ingredientes. Gracias a alguien que fue torpe y desperdició bastantes.",
+    "c": "Ram"
+  },
+  "85": {
+    "t": "Ah, es verdad, lo siento...",
+    "c": "Subaru"
+  },
+  "86": {
+    "t": "Así que iremos a comprar a la aldea al pie de la colina más tarde. Barusu, vendrás a cargar las bolsas.",
+    "c": "Ram"
+  },
+  "88": {
+    "t": "¡Entendido! —Espera, ¿voy a ir con Ram?",
+    "c": "Subaru"
+  },
+  "89": {
+    "t": "¿Estás insatisfecho?",
+    "c": "Ram"
+  },
+  "90": {
+    "t": "No, no es para nada así, pero...",
+    "c": "Subaru"
+  },
+  "91": {
+    "t": "(La última vez y la anterior fue Rem. Esto es un nuevo desarrollo... ¿Qué demonios está pasando?)",
+    "c": "Subaru"
+  },
+  "92": {
+    "t": "Hermana, Rem y Subaru-kun irán a hacer las compras. Por lo tanto—",
+    "c": "Rem"
+  },
+  "93": {
+    "t": "No, Ram irá con Barusu. Rem, por favor encárgate de los preparativos de la cena.",
+    "c": "Ram"
+  },
+  "94": {
+    "t": "Pero—",
+    "c": "Rem"
+  },
+  "95": {
+    "t": "Rem.",
+    "c": "Ram"
+  },
+  "96": {
+    "t": "—Entendido. Si eso es lo que dice la Hermana.",
+    "c": "Rem"
+  },
+  "97": {
+    "t": "Te daré todo mi apoyo, así que no te preocupes demasiado, Rem.",
+    "c": "Subaru"
+  },
+  "98": {
+    "t": "Sí.",
+    "c": "Rem"
+  },
+  "99": {
+    "t": "¡Sí, déjamelo a mí! Puede que no lo parezca, ¡pero tengo un montón de músculos! ¡Puedo con las cosas pesadas sin problema!",
+    "c": "Subaru"
+  },
+  "100": {
+    "t": "(Espero que este cambio en la situación sea señal de que las cosas están tomando un mejor rumbo...)",
+    "c": "Subaru"
+  },
+  "101": {
+    "t": "—Plaza de la Aldea Arlam, Mediodía"
+  },
+  "102": {
+    "t": "Ram y Subaru parten hacia la Aldea Arlam para hacer las compras."
+  },
+  "103": {
+    "t": "Las compras terminan sin contratiempos, y mientras Subaru espera a Ram, quien dice tener algunos asuntos que atender, los niños de la aldea lo rodean."
+  },
+  "104": {
+    "t": "¡Subaru, juguemos a las escondidas!",
+    "c": "Dine"
+  },
+  "105": {
+    "t": "¡Subaru se la queda!",
+    "c": "Mild"
+  },
+  "106": {
+    "t": "¡Si no nos encuentras, te daremos cien coscorrones!",
+    "c": "Lucas"
+  },
+  "107": {
+    "t": "Muy bien, esperen, mocosos. Jugaremos a las escondidas más tarde.",
+    "c": "Subaru"
+  },
+  "108": {
+    "t": "¡Aww, qué aburrido!",
+    "c": "Dine"
+  },
+  "109": {
+    "t": "¡Subaru, no tienes gracia!",
+    "c": "Mild"
+  },
+  "110": {
+    "t": "¡Y no tienes agallas!",
+    "c": "Lucas"
+  },
+  "111": {
+    "t": "¡Las agallas no tienen nada que ver con esto! Caray, jugaré con ustedes una vez antes de regresar, así que—",
+    "c": "Subaru"
+  },
+  "112": {
+    "t": "Eres bastante popular con los niños, ¿no?",
+    "c": "Ram"
+  },
+  "113": {
+    "t": "¡Oh, Ram! ¿Terminaste tus asuntos?",
+    "c": "Subaru"
+  },
+  "114": {
+    "t": "Sí. Solo tuve una pequeña consulta y pregunté si había alguna irregularidad en la aldea.",
+    "c": "Ram"
+  },
+  "115": {
+    "t": "Ya veo, entonces—",
+    "c": "Subaru"
+  },
+  "116": {
+    "t": "¿Está bien si paso un tiempo con estos chicos?",
+    "c": "Subaru"
+  },
+  "117": {
+    "t": "—Haz lo que quieras.",
+    "c": "Ram"
+  },
+  "118": {
+    "t": "Muchas gracias. Muy bien, mocosos, jugaré con ustedes solo una vez, ¡así quepiensen bien dónde esconderse mientras cuento hasta cien!",
+    "c": "Subaru"
+  },
+  "119": {
+    "t": "¡Yay!",
+    "c": "Niños"
+  },
+  "120": {
+    "t": "¿Qué es lo que te ven para que les agradases tanto?",
+    "c": "Ram",
+    "b": [
+      [
+        "Seguro de mí mismo",
+        "Bueno, los niños inocentes pueden ver claramente la naturaleza directa de un hombre como yo."
+      ],
+      [
+        "Inseguro",
+        "¿Qué es lo que les gusta? Para ser honesto, siento que solo me están menospreciando."
+      ]
+    ]
+  },
+  "121": {
+    "t": "¡Jaj!",
+    "c": "Ram"
+  },
+  "122": {
+    "t": "¡¿Acabas de burlarte de mí?!",
+    "c": "Subaru"
+  },
+  "123": {
+    "t": "Bueno, llevarse bien con los aldeanos no está del todo desconectado del trabajo de un sirviente del Lord Roswaal, así que supongo que está bien.",
+    "c": "Ram"
+  },
+  "124": {
+    "t": "Jaja, qué alivio escuchar eso.",
+    "c": "Subaru"
+  },
+  "125": {
+    "t": "—Barusu.",
+    "c": "Ram"
+  },
+  "126": {
+    "t": "¿Hm? ¿Qué pasa?",
+    "c": "Subaru"
+  },
+  "127": {
+    "t": "Hm, tú eres...",
+    "c": "Ram"
+  },
+  "128": {
+    "t": "¿Un perro...? ¿Qué le pasa a este niño?",
+    "c": "Ram"
+  },
+  "129": {
+    "t": "¿No quiere que lo acaricies? Parece encariñarse con ese cachorro. O espera, ¿es una mascota?",
+    "c": "Subaru"
+  },
+  "130": {
+    "t": "Mmm... Lo siento, pero no tengo nada que darte.",
+    "c": "Ram"
+  },
+  "131": {
+    "t": "*Llantito*...",
+    "c": "Cachorro"
+  },
+  "132": {
+    "t": "Jaja, se deja acariciar muy quietecito. A mí me mordió sin piedad, eso sí.",
+    "c": "Subaru"
+  },
+  "133": {
+    "t": "...Por cierto, ¿qué ibas a decir hace un momento—",
+    "c": "Subaru"
+  },
+  "134": {
+    "t": "Eso es—",
+    "c": "Ram"
+  },
+  "135": {
+    "t": "Justo cuando Ram estaba a punto de responder, el cachorro le mordió la mano de repente."
+  },
+  "136": {
+    "t": "¡Ram, ¿estás bien?!",
+    "c": "Subaru"
+  },
+  "137": {
+    "t": "L-lo siento...",
+    "c": "Niña con coletas"
+  },
+  "138": {
+    "t": "Estoy bien, no es nada. Solo un poco de sangre.",
+    "c": "Ram"
+  },
+  "139": {
+    "t": "No te hagas la fuerte. Ya lo he vivido, así que sé que duele bastante. Solo espera un segundo.",
+    "c": "Subaru"
+  },
+  "140": {
+    "t": "Poco después, Subaru regresó con Ram trayendo un botiquín de primeros auxilios."
+  },
+  "208": {
+    "t": "--Plaza de la Aldea Arlam - Día"
+  },
+  "209": {
+    "t": "--No estoy bromeando, ¿sabes? Realmente vas a morir.",
+    "c": "Ram"
+  },
+  "210": {
+    "t": "Lo sé... Con solo mirar la cara de Ram me basta para saberlo.",
+    "c": "Subaru"
+  },
+  "211": {
+    "t": "Estoy seguro de que es extremadamente peligroso... pero no puedo simplemente huir de aquí.",
+    "c": "Subaru"
+  },
+  "212": {
+    "t": "Un atacante vendrá mañana por la noche. Subaru se dice a sí mismo que tiene que salvar a Emilia y a los demás del peligro cueste lo que cueste."
+  },
+  "213": {
+    "t": "Aprecio la advertencia, pero no voy a morir tan fácilmente.",
+    "c": "Subaru"
+  },
+  "214": {
+    "t": "Lo creas o no, en realidad soy bastante resistente.",
+    "c": "Subaru"
+  },
+  "215": {
+    "t": "Si vas a ponerte tan terco, haz lo que quieras.",
+    "c": "Ram"
+  },
+  "216": {
+    "t": "Sí, te tomo la palabra.",
+    "c": "Subaru"
+  },
+  "217": {
+    "t": "(Podría morir, ¿eh...? Viniendo de un tipo que ya ha muerto dos veces desde que llegó aquí, no tiene nada de gracioso.)",
+    "c": "Subaru"
+  },
+  "218": {
+    "t": "(Bueno... ya no hay vuelta atrás. ¡Voy a atrapar a ese atacante pase lo que pase!)",
+    "c": "Subaru"
+  },
+  "219": {
+    "t": "...No te entiendo.",
+    "c": "Ram"
+  },
+  "220": {
+    "t": "¿Eh?",
+    "c": "Subaru"
+  },
+  "221": {
+    "t": "No es como si no comprendieras lo peligroso que es esto. Aun así, insistes en quedarte en la mansión, ¿por qué?",
+    "c": "Ram",
+    "b": [
+      [
+        "Responder casualmente",
+        "Bueno, hace poco estuve en una situación de vida o muerte, ¿sabes?"
+      ],
+      [
+        "Responder con sinceridad",
+        "No puedo dar marcha atrás... Simplemente no puedo, pase lo que pase."
+      ]
+    ]
+  },
+  "222": {
+    "t": "Si lo dices en serio, solo puedo llamarte un idiota supremo.",
+    "c": "Ram"
+  },
+  "223": {
+    "t": "Puedes añadir 'bueno para nada' y 'cobarde' a eso mientras estás en ello.",
+    "c": "Subaru"
+  },
+  "224": {
+    "t": "--Como sea.",
+    "c": "Subaru"
+  },
+  "225": {
+    "t": "--En cuanto a la señorita Emilia, ella ni siquiera pensaría en Barusu, ¿sabes?",
+    "c": "Ram"
+  },
+  "226": {
+    "t": "¡Guhaa!",
+    "c": "Subaru"
+  },
+  "227": {
+    "t": "¿Te importaría no destrozar mi corazón ingenuo y puro de esa manera?",
+    "c": "Subaru"
+  },
+  "228": {
+    "t": "--Como sea.",
+    "c": "Subaru"
+  },
+  "229": {
+    "t": "¡Aunque ella sea cautelosa conmigo ahora, creo que puedo llevarme bien con Rem!",
+    "c": "Subaru"
+  },
+  "230": {
+    "t": "--Eso es solo una ilusión de tu parte. Es un caso de libro de texto de una ilusión desesperada.",
+    "c": "Ram"
+  },
+  "231": {
+    "t": "¡Esforzarse por convertir las ilusiones en realidad no es algo malo! ¡No importa lo que digas, voy a luchar y luchar y luchar en cada paso del camino!",
+    "c": "Subaru"
+  },
+  "232": {
+    "t": "Si ella es cautelosa con él, bueno, eso probablemente también aplicaba tanto al primer como al segundo bucle."
+  },
+  "233": {
+    "t": "Aun así, Subaru no podía creer que su relación con Rem fuera tan terrible."
+  },
+  "234": {
+    "t": "Estoy seguro de que lograré llegar a Rem...",
+    "c": "Subaru"
+  },
+  "235": {
+    "t": "--Además, el hecho de que estemos teniendo esta conversación significa que Ram no es *tan* cautelosa conmigo, ¿verdad?",
+    "c": "Subaru"
+  },
+  "236": {
+    "t": "¿No puedo pedirte que hables bien de mí con tu hermana?",
+    "c": "Subaru"
+  },
+  "237": {
+    "t": "Te estás volviendo tímido de repente.",
+    "c": "Ram"
+  },
+  "238": {
+    "t": "Bueno, considerando la situación, esta es la parte donde tengo que intentar cada truco bajo la manga.",
+    "c": "Subaru"
+  },
+  "239": {
+    "t": "¡Cuando nuestras vidas están en juego, no puedo permitirme ser exigente con mis métodos!",
+    "c": "Subaru"
+  },
+  "240": {
+    "t": "Puedo decirlo, pero Rem no escuchará.",
+    "c": "Ram"
+  },
+  "241": {
+    "t": "Después de todo, Rem no toma las palabras de Ram al pie de la letra.",
+    "c": "Ram"
+  },
+  "242": {
+    "t": "A pesar de su tono plano habitual, Subaru sintió una atmósfera de resignación proveniente de Ram."
+  },
+  "243": {
+    "t": "¿Es eso... realmente cierto...?",
+    "c": "Subaru"
+  },
+  "244": {
+    "t": "Ciertamente me parece que Rem confía y respeta a Ram como loca.",
+    "c": "Subaru"
+  },
+  "245": {
+    "t": "Ella confía en mí y me respeta. Ese es el orgullo de Ram.",
+    "c": "Ram"
+  },
+  "246": {
+    "t": "En ese caso...",
+    "c": "Subaru"
+  },
+  "247": {
+    "t": "No es tan simple.",
+    "c": "Ram"
+  },
+  "248": {
+    "t": "Quién sabe, tal vez las palabras de Barusu lleguen a Rem más directamente... Eso podría pasar.",
+    "c": "Ram"
+  },
+  "249": {
+    "t": "Pero ella sigue siendo cautelosa conmigo...",
+    "c": "Subaru"
+  },
+  "250": {
+    "t": "Esa es una posibilidad entre diez mil, una entre cien millones.",
+    "c": "Ram"
+  },
+  "251": {
+    "t": "Sin embargo...",
+    "c": "Ram"
+  },
+  "252": {
+    "t": "La actitud despreocupada de Barusu podría terminar siendo el catalizador para Rem.",
+    "c": "Ram"
+  },
+  "253": {
+    "t": "Si algo así llegara a suceder...",
+    "c": "Ram"
+  },
+  "254": {
+    "t": "Tras una breve pausa, Ram miró directamente a los ojos de Subaru."
+  },
+  "255": {
+    "t": "Subaru tragó saliva y esperó sus siguientes palabras."
+  },
+  "256": {
+    "t": "Confía en ella. Confía en Rem.",
+    "c": "Ram"
+  },
+  "257": {
+    "t": "Esa niña es solo... retorcidamente pura, eso es todo.",
+    "c": "Ram"
+  },
+  "258": {
+    "t": "Ram...",
+    "c": "Subaru"
+  },
+  "259": {
+    "t": "¡Entendido! Confío en Rem.",
+    "c": "Subaru"
+  },
+  "260": {
+    "t": "Si Rem es cautelosa conmigo, entonces tengo que empezar por confiar en ella primero, ¿verdad?",
+    "c": "Subaru"
+  },
+  "261": {
+    "t": "Así que eso significaba la mirada de Rem. Je... Realmente me metí en problemas esta vez, ¿no?",
+    "c": "Subaru"
+  },
+  "262": {
+    "t": "--Tras ser echado por Ram, Subaru terminó quedándose en la Aldea Arlam."
+  },
+  "263": {
+    "t": "--Plaza de la Aldea Arlam - Día"
+  },
+  "264": {
+    "t": "Parece que eres capaz de tomar una decisión sensata por una vez.",
+    "c": "Ram"
+  },
+  "265": {
+    "t": "Este es un regalo de despedida. Tómalo.",
+    "c": "Ram"
+  },
+  "266": {
+    "t": "――――Así que esta es mi indemnización, ¿eh?",
+    "c": "Subaru"
+  },
+  "267": {
+    "t": "Algo así. Bueno, Ram regresará a la mansión ahora.",
+    "c": "Ram"
+  },
+  "268": {
+    "t": "Intenta sobrevivir aquí.",
+    "c": "Ram"
+  },
+  "269": {
+    "t": "...Sí.",
+    "c": "Subaru"
+  },
+  "270": {
+    "t": "Hola, joven.",
+    "c": "Anciana"
+  },
+  "271": {
+    "t": "¿Hm? ¿Qué pasa, abuela? ¿Necesitas algo de mí?",
+    "c": "Subaru"
+  },
+  "272": {
+    "t": "Sí. Esa joven me pidió que te cuidara bien.",
+    "c": "Anciana"
+  },
+  "273": {
+    "t": "¿Qué quieres decir...? 'Esa joven', ¿te refieres a Ram?",
+    "c": "Subaru"
+  },
+  "274": {
+    "t": "No me dio ninguna razón, así que yo misma no sé los detalles. Pero es una petición de la propiedad del señor, ya sabes.",
+    "c": "Anciana"
+  },
+  "275": {
+    "t": "Ya veo...",
+    "c": "Subaru"
+  },
+  "276": {
+    "t": "Vamos. Ven conmigo.",
+    "c": "Anciana"
+  },
+  "277": {
+    "t": "O-Oye, abuela. ¿A dónde vamos?",
+    "c": "Subaru"
+  },
+  "278": {
+    "t": "Guiado por la anciana, Subaru llegó frente a una casa vacía."
+  },
+  "279": {
+    "t": "...Hemos llegado. Eres libre de usar esta casa vacía como quieras.",
+    "c": "Anciana"
+  },
+  "280": {
+    "t": "¿Eh...?",
+    "c": "Subaru"
+  },
+  "281": {
+    "t": "Planeas vivir en esta aldea a partir de hoy, ¿no?",
+    "c": "Anciana"
+  },
+  "282": {
+    "t": "En ese caso, necesitas un lugar donde quedarte, ¿no?",
+    "c": "Anciana"
+  },
+  "283": {
+    "t": "Oh, ya veo... Es increíblemente amable de tu parte, pero...",
+    "c": "Subaru",
+    "b": [
+      [
+        "Confundido",
+        "¿Está realmente bien que decidas eso por tu cuenta?"
+      ],
+      [
+        "Sarcástico",
+        "Parece un lugar bastante cómodo para vivir."
+      ]
+    ]
+  },
+  "284": {
+    "t": "Por supuesto que lo es. Soy la jefa de la aldea y también estoy a cargo de esta casa vacía.",
+    "c": "Anciana"
+  },
+  "285": {
+    "t": "¿Espera? Entonces, ¿qué pasa con el anciano al que todos llamaban 'Jefe'?",
+    "c": "Subaru"
+  },
+  "286": {
+    "t": "Ese es mi hermano menor. Él no es el jefe de la aldea ni nada por el estilo.",
+    "c": "Anciana"
+  },
+  "287": {
+    "t": "Aún no me he presentado. Soy Milde Arlam.",
+    "c": "Anciana"
+  },
+  "288": {
+    "t": "...Soy Natsuki Subaru. Soy un bueno para nada que fue despedido de la mansión después de tres días, pero estaré a tu cuidado.",
+    "c": "Subaru"
+  },
+  "289": {
+    "t": "Desde hoy, eres un miembro de esta aldea. Si no entiendes algo, siéntete libre de preguntarme cualquier cosa.",
+    "c": "Milde"
+  },
+  "290": {
+    "t": "...Muchas gracias.",
+    "c": "Subaru"
+  },
+  "291": {
+    "t": "No sé qué pasó, pero no estés tan deprimido. La vida tiene sus altibajos.",
+    "c": "Milde"
+  },
+  "292": {
+    "t": "Sí... tal vez tengas razón.",
+    "c": "Subaru"
+  },
+  "293": {
+    "t": "Sigues deprimido incluso después de que dije eso... Toma.",
+    "c": "Milde"
+  },
+  "294": {
+    "t": "¡¿Woah!?",
+    "c": "Subaru"
+  },
+  "295": {
+    "t": "Mientras se iba, Milde le dio una palmada a Subaru en la retaguardia."
+  },
+  "296": {
+    "t": "Jo jo jo. Aunque te sientas decaído, la retaguardia de un joven es bastante agradable.",
+    "c": "Milde"
+  },
+  "297": {
+    "t": "Anciana... aunque intentes animarme, debe haber otras formas de hacerlo...",
+    "c": "Subaru"
+  },
+  "298": {
+    "t": "Ahora tengo un lugar donde dormir. Realmente necesito agradecerle a Ram por cuidar de mí.",
+    "c": "Subaru"
+  },
+  "299": {
+    "t": "¿Pero está bien que esté lejos de la mansión cuando soy el único que sabe sobre los atacantes...?",
+    "c": "Subaru"
+  },
+  "300": {
+    "t": "Aún así, no es como si pudiera ignorar la advertencia de Ram.",
+    "c": "Subaru"
+  },
+  "301": {
+    "t": "Rem sospecha de mí, eh... Si ese es el caso, mi presencia podría complicar las cosas.",
+    "c": "Subaru"
+  },
+  "302": {
+    "t": "Pero... ¿fue realmente la elección correcta dejar la mansión?",
+    "c": "Subaru"
+  },
+  "303": {
+    "t": "¡Ah, maldita sea...! ¡¿Qué rayos estoy haciendo...?!",
+    "c": "Subaru"
+  },
+  "304": {
+    "t": "Hmph, al menos tienes suficiente energía para ser sarcástico.",
+    "c": "Anciana"
+  },
+  "305": {
+    "t": "Espera, ¿quién eres tú, anciana?",
+    "c": "Subaru"
+  },
+  "306": {
+    "t": "Soy la jefa de la aldea, como dije.",
+    "c": "Anciana"
+  },
+  "307": {
+    "t": "¡¿La jefa de la aldea!? Entonces, ¿eso significa que el tipo al que llamaban 'Jefe' no es el jefe?",
+    "c": "Subaru"
+  },
+  "308": {
+    "t": "Sí, solo parece un jefe de aldea, así que a los aldeanos les resulta divertido llamarlo así.",
+    "c": "Anciana"
+  },
+  "309": {
+    "t": "Tampoco puedes subestimar los instintos de un niño.",
+    "c": "Ram"
+  },
+  "310": {
+    "t": "¡¿No podrías haberme apoyado un poco?!",
+    "c": "Subaru"
+  },
+  "311": {
+    "t": "Ros-chi tiene cadenas en sus piernas, pero ese es un sonido diferente al que escuché aquella vez...",
+    "c": "Subaru"
+  },
+  "82688": {
+    "t": "—!",
+    "c": "Rem"
+  },
+  "50920": {
+    "t": "...Hmm.",
+    "c": "Niña con coletas"
+  },
+  "44713": {
+    "t": "—!",
+    "c": "Ram"
+  }
+}

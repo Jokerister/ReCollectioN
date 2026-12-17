@@ -1,0 +1,559 @@
+{
+  "46": {
+    "t": "………………",
+    "c": "Hombre vestido sencillamente"
+  },
+  "52": {
+    "t": "…………",
+    "c": "Subaru y Satella"
+  },
+  "63": {
+    "t": "――――",
+    "c": "Satella"
+  },
+  "78": {
+    "t": "！！",
+    "c": "Subaru"
+  },
+  "91": {
+    "t": "――――！",
+    "c": "Subaru"
+  },
+  "105": {
+    "t": "――――",
+    "c": "Subaru"
+  },
+  "106": {
+    "t": "――――",
+    "c": "Subaru"
+  },
+  "1": {
+    "t": "Al regresar a la escena del robo, Subaru y los demás tuvieron la suerte de que el vendedor de manzanas les dijera que la culpable era una chica llamada Felt de los barrios bajos, así que se dirigieron allí, pero..."
+  },
+  "2": {
+    "t": "-- Barrios bajos, atardecer"
+  },
+  "3": {
+    "t": "...Así que eso es todo. Vine aquí tal como me dijo el viejo, pero ¿esta zona se considera los barrios bajos?",
+    "c": "Subaru"
+  },
+  "4": {
+    "t": "Estoy segura de que sí. Con solo salir de la calle principal, el ambiente ya es bastante diferente.",
+    "c": "Satella"
+  },
+  "5": {
+    "t": "El aire, la vibra y probablemente también la personalidad de la gente que vive aquí. ¿Estás segura de que ella realmente está en un lugar como este?",
+    "c": "Subaru"
+  },
+  "6": {
+    "t": "Ya sea que sigas adelante o regreses, deberías decidirte rápido. Mi tiempo casi se acaba, ¿sabes?",
+    "c": "Puck"
+  },
+  "7": {
+    "t": "¿Qué es eso? ¿Se acabó el tiempo?",
+    "c": "Subaru"
+  },
+  "8": {
+    "t": "Puedo parecer así de tierno, pero soy un espíritu, ¿sabes? Solo estar aquí consume bastante maná.",
+    "c": "Puck"
+  },
+  "9": {
+    "t": "Por eso regreso a mi cristal por la noche para prepararme para cuando salga el sol. Bueno, el horario de 9 a 5 es el ideal, supongo.",
+    "c": "Puck",
+    "b": [
+      [
+        "Simpatizar",
+        "Suena a que ser un espíritu es sorprendentemente difícil, incluso si puedes hacer cualquier cosa."
+      ],
+      [
+        "Burlarse",
+        "¿De 9 a 5? Suenas como un funcionario público."
+      ]
+    ]
+  },
+  "10": {
+    "t": "Eso dolió. Pero me gustaría que me disculpes por eso. Los espíritus no son omnipotentes, después de todo.",
+    "c": "Puck"
+  },
+  "11": {
+    "t": "Lamento haberte presionado, Puck. Pero no puedo rendirme con la insignia... Creo que tenemos que seguir adelante.",
+    "c": "Satella"
+  },
+  "12": {
+    "t": "Lo sé. Pero lo siento. He llegado a mi límite...",
+    "c": "Puck",
+    "b": [
+      [
+        "Preocuparse",
+        "La forma en que te estás desvaneciendo hace que parezca que te estás muriendo."
+      ],
+      [
+        "Ser honesto",
+        "Me pone un poco inquieto que desaparezcas..."
+      ]
+    ]
+  },
+  "13": {
+    "t": "Llevé mi cuerpo al límite para proteger a mi única hija de un hombre con una mirada tan desagradable, ¿sabes?",
+    "c": "Puck"
+  },
+  "14": {
+    "t": "Muy bien, déjamelo a mí después de que te vayas. No dejaré que ningún tipo peligroso se acerque a ella.",
+    "c": "Subaru"
+  },
+  "15": {
+    "t": "¿Eso significa que tienes permiso para hacerme desaparecer antes de que realmente me desvanezca?",
+    "c": "Puck"
+  },
+  "16": {
+    "t": "¡No, no significa eso!",
+    "c": "Subaru"
+  },
+  "17": {
+    "t": "Haremos nuestro mejor esfuerzo de aquí en adelante, así que por favor descansa un poco, Puck.",
+    "c": "Satella"
+  },
+  "18": {
+    "t": "No hagan nada imprudente, prométanlo. Si llega el caso, usen su Od para invocarme.",
+    "c": "Puck"
+  },
+  "19": {
+    "t": "Entiendo. No soy una niña, puedo cuidarme sola.",
+    "c": "Satella"
+  },
+  "20": {
+    "t": "Me pregunto sobre eso. Mi hija es un poco poco confiable en ese aspecto, ¿sabes?",
+    "c": "Puck"
+  },
+  "21": {
+    "t": "...Así es como son las cosas, así que cuento contigo, Subaru.",
+    "c": "Puck",
+    "b": [
+      [
+        "Aceptar fácilmente",
+        "Muy bien, déjamelo a mí. Confía en mi sexto sentido. Si juzgo que es 'peligrosamente peligroso', ¡nos sacaré de ahí de inmediato!"
+      ],
+      [
+        "Mostrar determinación",
+        "Bien, es hora de mostrarte de qué estoy hecho."
+      ]
+    ]
+  },
+  "22": {
+    "t": "Realmente no entiendo la mitad de lo que dices, pero por favor hazlo.",
+    "c": "Puck"
+  },
+  "23": {
+    "t": "Bueno entonces, buenas noches. Cuídense.",
+    "c": "Puck"
+  },
+  "24": {
+    "t": "-- Como Puck se había quedado dormido, Subaru y Satella continuaron buscando a Felt por su cuenta, pero Satella se detuvo en el camino a lo largo del río..."
+  },
+  "25": {
+    "t": "-- Barrios bajos, atardecer"
+  },
+  "26": {
+    "t": "¿Cómo se supone que encontraremos a Felt desde aquí...? ¿Hm? ¿Estás cansada de caminar?",
+    "c": "Subaru"
+  },
+  "27": {
+    "t": "No. ...Estaba pensando en preguntarles a los espíritus menores de por aquí sobre esa chica llamada Felt.",
+    "c": "Satella",
+    "b": [
+      [
+        "Seguirle la corriente",
+        "Vaya, como se esperaba de una usuaria de artes espirituales. ¡Tienes amigos espíritus en todas partes!"
+      ],
+      [
+        "Pensar y hablar",
+        "¿Espíritus menores? ...¿Eso significa que son diferentes a los espíritus?"
+      ]
+    ]
+  },
+  "28": {
+    "t": "Hmm, son un poco diferentes a los amigos. No he hecho un contrato con ellos, solo puedo hablarles un poco.",
+    "c": "Satella"
+  },
+  "29": {
+    "t": "...Los espíritus menores son seres que aún no se han convertido en espíritus completos.",
+    "c": "Satella"
+  },
+  "30": {
+    "t": "A medida que pasa el tiempo y crecen, ganando poder y autoconciencia, se convierten en espíritus adecuados como Puck.",
+    "c": "Satella"
+  },
+  "31": {
+    "t": "Así que... voy a preguntarles, así que por favor, mantente en silencio.",
+    "c": "Satella",
+    "b": [
+      [
+        "Ser comprensivo",
+        "O-okay."
+      ],
+      [
+        "Ser juguetón",
+        "¿Puedo hablarles yo también?"
+      ]
+    ]
+  },
+  "32": {
+    "t": "¿Quieres ser amigo de los espíritus? Me alegra escuchar eso, pero podría ser difícil en este momento. Por favor, no te entrometas y solo espera.",
+    "c": "Satella"
+  },
+  "34": {
+    "t": "............ Ya veo. Gracias.",
+    "c": "Satella"
+  },
+  "35": {
+    "t": "Subaru, obtuve algo de información.",
+    "c": "Satella",
+    "b": [
+      [
+        "Preguntar por resultados",
+        "…¿Qué dijeron?"
+      ],
+      [
+        "Expresar impresión",
+        "¡Eso fue increíble! ¿Esas cosas esponjosas eran todas espíritus menores? ¡Estoy conmovido!"
+      ]
+    ]
+  },
+  "36": {
+    "t": "O-oh, ¿en serio? Pero me alegra que hayas esperado en silencio. Hubiera sido terrible si hubieras hecho ruido mientras hablaba con ellos.",
+    "c": "Satella"
+  },
+  "37": {
+    "t": "¿Eh? ¿Esas cosas brillantes son peligrosas? ¿Eso es posible?",
+    "c": "Subaru"
+  },
+  "38": {
+    "t": "Están bien siempre y cuando estén bajo el control de un usuario de artes espirituales, pero en el peor de los casos, podría llevar a que el espíritu pierda el control... y bum.",
+    "c": "Satella"
+  },
+  "39": {
+    "t": "¡Los espíritus dan miedo! Espera, perdón, me desvié del tema. Entonces, ¿qué dijeron esos espíritus menores?",
+    "c": "Subaru"
+  },
+  "40": {
+    "t": "Jeje, son buenas noticias.",
+    "c": "Satella"
+  },
+  "41": {
+    "t": "Una chica que coincide con la descripción de Felt se dirigió hacia ese callejón... Definitivamente podremos alcanzarla.",
+    "c": "Satella"
+  },
+  "42": {
+    "t": "-- En lo profundo de los barrios bajos, noche"
+  },
+  "43": {
+    "t": "Se está volviendo cada vez más desolado...",
+    "c": "Satella"
+  },
+  "44": {
+    "t": "¿De verdad vive en un lugar como este?",
+    "c": "Subaru"
+  },
+  "45": {
+    "t": "Según los espíritus menores, se dirigió por aquí, pero...",
+    "c": "Satella"
+  },
+  "47": {
+    "t": "¡Oye, amigo! ¿La casa de Felt está por aquí?",
+    "c": "Subaru"
+  },
+  "48": {
+    "t": "¿Eh? ¿Felt? Lo único que hay más adelante es la casa de botín del Viejo Rom.",
+    "c": "Hombre vestido sencillamente"
+  },
+  "49": {
+    "t": "¿Casa de botín...?",
+    "c": "Subaru"
+  },
+  "50": {
+    "t": "Una tienda que comercia con bienes robados... Jaja. Ya veo, ¿ustedes sufrieron un robo por parte de Felt?",
+    "c": "Hombre vestido sencillamente"
+  },
+  "51": {
+    "t": "Bueno, intenten negociar y recomprarlo. ¡Manténganse fuertes!",
+    "c": "Hombre vestido sencillamente"
+  },
+  "53": {
+    "t": "-- Tras obtener información sobre la casa de botín donde podrían recuperar la insignia, Subaru y los demás decidieron dirigirse allí de inmediato, pero..."
+  },
+  "54": {
+    "t": "—Frente a la casa de botín, noche"
+  },
+  "55": {
+    "t": "...¿Es este el lugar? No hay luces encendidas, pero no hay otros edificios que se le parezcan.",
+    "c": "Subaru"
+  },
+  "56": {
+    "t": "¿Por qué tenemos que pagar dinero para recuperar algo que nos robaron?",
+    "c": "Satella"
+  },
+  "57": {
+    "t": "Bueno, de todos modos, déjamelo a mí. Intentaré negociar algo.",
+    "c": "Subaru"
+  },
+  "58": {
+    "t": "Entendido. Te lo dejo a ti, Subaru.",
+    "c": "Satella",
+    "b": [
+      [
+        "Expresar sorpresa",
+        "Entiendo cómo te sientes, pero déjamelo a mí... ¡Espera, qué! ¿¡Acaso ese no es el escenario clásico para una discusión!?"
+      ],
+      [
+        "Transmitir un deseo",
+        "Si me miras con ojos suplicantes y dices 'hazlo lo mejor posible por mí', estaría aún más motivado, ¿sabes?"
+      ]
+    ]
+  },
+  "59": {
+    "t": "No podría decir algo tan insistente. Pero... haz tu mejor esfuerzo.",
+    "c": "Satella"
+  },
+  "60": {
+    "t": "—Sí, lo haré. Entraré primero, así que tú vigila afuera. No volveré tarde, pero siéntete libre de cenar primero.",
+    "c": "Subaru"
+  },
+  "61": {
+    "t": "No digas tonterías. Ten cuidado.",
+    "c": "Satella"
+  },
+  "62": {
+    "t": "Claro. Y Satella, ni se te ocurra entrar hasta que te llame, ¿de acuerdo?",
+    "c": "Subaru"
+  },
+  "64": {
+    "t": "...¿Qué pasa?",
+    "c": "Subaru"
+  },
+  "65": {
+    "t": "No... no es nada. Una vez que recuperes la insignia, me disculparé adecuadamente.",
+    "c": "Satella"
+  },
+  "66": {
+    "t": "No sé por qué planeas disculparte, pero me haría más feliz un 'gracias' que un 'lo siento'.",
+    "c": "Subaru"
+  },
+  "67": {
+    "t": "Sería aún mejor si viniera con una sonrisa.",
+    "c": "Subaru"
+  },
+  "68": {
+    "t": "Tonto.",
+    "c": "Satella"
+  },
+  "69": {
+    "t": "—Dentro de la casa de botín, noche"
+  },
+  "70": {
+    "t": "Disculpe...",
+    "c": "Subaru"
+  },
+  "71": {
+    "t": "Muy bien, veamos si sale un demonio o una serpiente. En la fantasía, ninguno de los dos es un asunto de risa...",
+    "c": "Subaru"
+  },
+  "72": {
+    "t": "Pero... ¿todos estos son bienes robados? ¿Y por qué no hay nadie aquí? Comerciar con bienes robados y ser tan descuidado... eso es demasiado.",
+    "c": "Subaru"
+  },
+  "73": {
+    "t": "Está tan oscuro aquí como el negocio que manejan... ¿Hm? ¿Acabo de pisar algo?",
+    "c": "Subaru"
+  },
+  "74": {
+    "t": "¿Qué es esto? ¿Líquido? Es extrañamente pegajoso y huele... ¿o será solo el olor de la habitación?",
+    "c": "Subaru"
+  },
+  "75": {
+    "t": "¡Hii!",
+    "c": "Subaru"
+  },
+  "77": {
+    "t": "(¿U-un brazo...? No, debo haber visto mal...)",
+    "c": "Subaru"
+  },
+  "79": {
+    "t": "(Es un brazo. Solo un brazo... ¿por qué? ¿No es un accesorio?)",
+    "c": "Subaru"
+  },
+  "80": {
+    "t": "(Si es real, ¿dónde está el dueño de este brazo?)",
+    "c": "Subaru"
+  },
+  "81": {
+    "t": "Ah... hay alguien en la parte de atrás...",
+    "c": "Subaru"
+  },
+  "82": {
+    "t": "¿¡M-muerto!?",
+    "c": "Subaru"
+  },
+  "83": {
+    "t": "—Ah, me has encontrado. Bueno, no se puede evitar. Sí, realmente no se puede evitar...",
+    "c": "¿Quién?"
+  },
+  "84": {
+    "t": "Guhhh... ah, hace calor.",
+    "c": "Subaru"
+  },
+  "85": {
+    "t": "(Esto es malo... ¿toda esta es mi sangre?)",
+    "c": "Subaru"
+  },
+  "86": {
+    "t": "Gah.",
+    "c": "Subaru"
+  },
+  "87": {
+    "t": "(Esto es malo. Esto es seriamente malo.)",
+    "c": "Subaru"
+  },
+  "88": {
+    "t": "...Subaru, ¿qué pasa? ¿Subaru?",
+    "c": "Satella"
+  },
+  "89": {
+    "t": "No sirve de nada... corre... rápido...",
+    "c": "Subaru"
+  },
+  "90": {
+    "t": "...!",
+    "c": "Satella"
+  },
+  "92": {
+    "t": "(Demasiado lento, no llego a tiempo, no soy lo suficientemente fuerte. Yo, tengo que hacer algo—)",
+    "c": "Subaru"
+  },
+  "93": {
+    "t": "(Todo es mi culpa. Por mi causa, así que—)",
+    "c": "Subaru"
+  },
+  "95": {
+    "t": "—Frente a la tienda de frutas, día"
+  },
+  "96": {
+    "t": "¿Qué te pasa, chico? De repente pareces haber perdido la cabeza.",
+    "c": "Vendedor de manzanas"
+  },
+  "97": {
+    "t": "¿Eh—?",
+    "c": "Subaru"
+  },
+  "98": {
+    "t": "Hablo de la manzana, la manzana. Chico, ¿acaso tienes dinero?",
+    "c": "Vendedor de manzanas"
+  },
+  "99": {
+    "t": "¿Eh—?",
+    "c": "Subaru"
+  },
+  "100": {
+    "t": "¡No me digas 'eh'! ¡La manzana! ¿Vas a comprar o no?",
+    "c": "Vendedor de manzanas"
+  },
+  "101": {
+    "t": "No... te lo dije, soy un viajero sin un centavo.",
+    "c": "Subaru"
+  },
+  "102": {
+    "t": "¡Maldita sea! ¡Si solo estás mirando, lárgate! Estoy tratando de llevar un negocio aquí. No tengo tiempo para mirones.",
+    "c": "Vendedor de manzanas"
+  },
+  "103": {
+    "t": "...¿Eh? ¿Eh? ¿Qué está pasando?",
+    "c": "Subaru"
+  },
+  "104": {
+    "t": "...¿Eh? ¿Eh? ¿Qué está pasando?",
+    "c": "Subaru"
+  },
+  "108": {
+    "t": "Guhhh... ah, hace calor.",
+    "c": "Subaru"
+  },
+  "109": {
+    "t": "¿P-por qué estás tan sorprendido?",
+    "c": "Satella"
+  },
+  "110": {
+    "t": "Porque normalmente, esta es la parte donde dices algo como: '¿De verdad crees que dejaría esto en manos de alguien tan inútil como tú?', y me lastimo pero me resuelvo a intentarlo de nuevo, ¿verdad?",
+    "c": "Subaru"
+  },
+  "111": {
+    "t": "No diría algo tan cruel. Sería mentira decir que no has sido una carga, pero...",
+    "c": "Satella"
+  },
+  "112": {
+    "t": "¿Entonces sí soy una carga?",
+    "c": "Subaru"
+  },
+  "113": {
+    "t": "...Pero es gracias a ti, Subaru, que la niña perdida no tuvo que llorar. No creo que seas imprudente, ni creo que seas un mentiroso.",
+    "c": "Satella"
+  },
+  "114": {
+    "t": "Eso es...",
+    "c": "Subaru"
+  },
+  "115": {
+    "t": "Así que... intentaré creer en ti. Con la mentalidad de que si sale bien, es un bono.",
+    "c": "Satella"
+  },
+  "116": {
+    "t": "Heh, eso me da cien veces más coraje. Muy bien. Iré a echar un vistazo. Entraré primero, tú vigila afuera.",
+    "c": "Subaru"
+  },
+  "117": {
+    "t": "Sí, déjamelo a mí. ...Subaru, ten cuidado.",
+    "c": "Satella"
+  },
+  "118": {
+    "t": "Estaba preocupada porque había pasado algo de tiempo, pero parece que estamos cerca de nuestro destino. Son buenas noticias.",
+    "c": "Satella"
+  },
+  "119": {
+    "t": "Gracias. Necesito concentrarme, así que...",
+    "c": "Satella"
+  },
+  "120": {
+    "t": "Subaru, no sabes mucho sobre las cosas, así que es fácil malinterpretar, pero en realidad eres bastante inteligente. Así es. Los espíritus y los espíritus menores son existencias diferentes.",
+    "c": "Satella"
+  },
+  "121": {
+    "t": "Cuando te pones así de intenso, me hace pensarlo dos veces antes de dejarte a solas con mi hija.",
+    "c": "Puck"
+  },
+  "122": {
+    "t": "...? No lo entiendo muy bien, pero no vayas a pensar nada raro, ¿de acuerdo, Subaru?",
+    "c": "Satella"
+  },
+  "123": {
+    "t": "Oye, oye, estar a solas con una chica es una situación en la que no he estado desde la escuela primaria. No hay forma de que pudiera hacer nada.",
+    "c": "Subaru"
+  },
+  "124": {
+    "t": "Eso suena súper patético, pero también es súper convincente.",
+    "c": "Satella"
+  },
+  "125": {
+    "t": "Así es, parece que todo estará bien de esta manera.",
+    "c": "Puck"
+  },
+  "126": {
+    "t": "Es un problema si eres tan aprensivo.",
+    "c": "Puck"
+  },
+  "127": {
+    "t": "Subaru, está bien aunque Puck no esté aquí. Viste que puedo usar magia, ¿verdad?",
+    "c": "Satella"
+  },
+  "128": {
+    "t": "Je, je. Preocuparse tanto por un espíritu... Subaru, realmente eres extraño.",
+    "c": "Puck"
+  }
+}

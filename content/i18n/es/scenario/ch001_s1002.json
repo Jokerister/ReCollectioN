@@ -1,0 +1,2648 @@
+{
+  "32": {
+    "t": "――――",
+    "c": "Subaru"
+  },
+  "80": {
+    "t": "――――。",
+    "c": "Subaru"
+  },
+  "98": {
+    "t": "――――。",
+    "c": "Subaru"
+  },
+  "105": {
+    "t": "――――。",
+    "c": "Ram"
+  },
+  "136": {
+    "t": "――――。",
+    "c": "Ram"
+  },
+  "434": {
+    "t": "――。",
+    "c": "Wilhelm"
+  },
+  "435": {
+    "t": "――。",
+    "c": "Anciano gigante"
+  },
+  "1": {
+    "t": "Subaru se suponía que estaba en la casa de botín, pero antes de darse cuenta, estaba parado justo frente al vendedor de manzanas con el que había hablado más temprano ese día. Se aleja y mira a su alrededor, pero..."
+  },
+  "2": {
+    "t": "— Distrito Comercial de la Capital Real - Día"
+  },
+  "3": {
+    "t": "¿...Hasta hace un momento todavía era de noche, no?",
+    "c": "Subaru"
+  },
+  "4": {
+    "t": "La herida en mi estómago... Ha desaparecido.",
+    "c": "Subaru"
+  },
+  "5": {
+    "t": "Tampoco siento dolor. Todo está completamente normal. La noche se convirtió en día, y estoy aquí...",
+    "c": "Subaru"
+  },
+  "6": {
+    "t": "...Voy a perder la cabeza.",
+    "c": "Subaru"
+  },
+  "7": {
+    "t": "Hasta hace un momento, estaba en la casa de botín... ¿Encontré un cadáver allí y fui atacado...?",
+    "c": "Subaru"
+  },
+  "8": {
+    "t": "Entonces me abrieron el estómago... pero la herida está... ¿La atacante era una mujer...? Había una mujer... y una voz...",
+    "c": "Subaru"
+  },
+  "9": {
+    "t": "...¡Así es, Satella! ¡Esa chica también entró a la casa de botín...!",
+    "c": "Subaru"
+  },
+  "10": {
+    "t": "Y entonces... esa chica también... ¡Maldita sea!",
+    "c": "Subaru"
+  },
+  "11": {
+    "t": "¿Acaso Puck no me dijo que cuidara de Satella?",
+    "c": "Subaru"
+  },
+  "12": {
+    "t": "¿Soy un idiota...? No, soy un idiota completo. Este no es momento para estar cabizbajo.",
+    "c": "Subaru",
+    "b": [
+      [
+        "Buscar a Satella",
+        "De cualquier forma, tengo que encontrar a Satella y a Puck—"
+      ],
+      [
+        "Ir a la casa de botín",
+        "De cualquier forma, tengo que volver a ese lugar—"
+      ]
+    ]
+  },
+  "13": {
+    "t": "Por lo que parece, no hay muchas chicas de cabello plateado... ¡Si busco en la ciudad, estoy destinado a encontrarla!",
+    "c": "Subaru"
+  },
+  "14": {
+    "t": "— Para encontrar a la chica de cabello plateado Satella, Subaru comenzó a buscar por la ciudad."
+  },
+  "15": {
+    "t": "— Calle Principal de la Capital Real - Día"
+  },
+  "16": {
+    "t": "¡Si yo estoy a salvo así, entonces Satella y los demás también deberían estarlo...!",
+    "c": "Subaru"
+  },
+  "17": {
+    "t": "Afortunadamente, el cabello plateado parece ser raro por aquí también, ¡así que debería haber una oportunidad de encontrarla...!",
+    "c": "Subaru"
+  },
+  "18": {
+    "t": "— Callejón de la Capital Real - Día"
+  },
+  "19": {
+    "t": "¡Maldita sea, no puedo encontrarlos...! ¿A dónde diablos se habrán ido ambos...",
+    "c": "Subaru"
+  },
+  "20": {
+    "t": "¿De qué demonios estás murmurando ahí?",
+    "c": "Matón bajo"
+  },
+  "21": {
+    "t": "Si no quieres salir lastimado, entrega lo que tengas.",
+    "c": "Matón escuálido"
+  },
+  "22": {
+    "t": "¿Qué... U-ustedes...?! ¿¡Siguen aquí, tratando de interponerse en mi camino otra vez?!",
+    "c": "Subaru"
+  },
+  "23": {
+    "t": "¿Otra vez? ¿De qué demonios estás hablando?",
+    "c": "Matón escuálido"
+  },
+  "24": {
+    "t": "¿Todavía no entiendes la situación, verdad? Entonces, ¿qué tal si te enseñamos?",
+    "c": "Matón corpulento"
+  },
+  "25": {
+    "t": "¡No tengo tiempo para lidiar con ustedes! ¡Tengo cosas que debo hacer!",
+    "c": "Subaru"
+  },
+  "26": {
+    "t": "¿Crees que una excusa patética como esa va a funcionar?",
+    "c": "Matón corpulento"
+  },
+  "27": {
+    "t": "Hablar es una pérdida de tiempo. ¡Solo quitémosle todo lo que tiene!",
+    "c": "Matón bajo"
+  },
+  "28": {
+    "t": "¡Maldita sea! Y justo ahora que tengo prisa...",
+    "c": "Subaru"
+  },
+  "29": {
+    "t": "¡Quítense del camino, idiotas! ¡Tengo que ir a buscar a Satella y a Puck!",
+    "c": "Subaru"
+  },
+  "30": {
+    "t": "— ¡Ghh! ¿Satella? ¿De qué demonios estás hablando...",
+    "c": "Matón escuálido"
+  },
+  "31": {
+    "t": "— Eso es suficiente.",
+    "c": "Ram"
+  },
+  "33": {
+    "t": "¿Eh? ¿Qué demonios?",
+    "c": "Matón escuálido"
+  },
+  "34": {
+    "t": "Apártense.",
+    "c": "Ram"
+  },
+  "35": {
+    "t": "¿¡Guaah!?",
+    "c": "Matón escuálido"
+  },
+  "36": {
+    "t": "...¿Eres la sirvienta de hace un momento?",
+    "c": "Subaru"
+  },
+  "37": {
+    "t": "¿Hace un momento? ¿De qué estás hablando? Ram está segura de que no conoce a ningún conocido vestido tan ridículamente como tú.",
+    "c": "Ram"
+  },
+  "38": {
+    "t": "Más importante aún, responde a la pregunta de Ram.",
+    "c": "Ram"
+  },
+  "39": {
+    "t": "Hace un momento, mencionaste a Satella y a Puck. ¿Estás hablando de la mujer de cabello plateado y el espíritu? ¿Qué tipo de relación tienes con ellos dos?",
+    "c": "Ram",
+    "b": [
+      [
+        "Tal como suena",
+        "¿Relación? Solo nos cruzamos. Pero los estoy buscando. ¡Si no me doy prisa, no podré salvarlos!"
+      ],
+      [
+        "Preguntarme es una molestia",
+        "Este no es momento para hablar de relaciones. Tú eres la que... ¿sabes algo? ¡Esos dos están en peligro!"
+      ]
+    ]
+  },
+  "40": {
+    "t": "¿Salvarlos...? No tiene mucho sentido, pero no pareces estar mintiendo. Dios mío, en qué demonios te has metido...",
+    "c": "Ram"
+  },
+  "41": {
+    "t": "¡Oigan, bastardos! ¿¡Cuánto tiempo nos van a ignorar?! ¿¡Acaso se dan cuenta de lo que está pasando?!",
+    "c": "Matón corpulento"
+  },
+  "42": {
+    "t": "¿La situación? Ram la ve claramente. Una manada de perros callejeros amontonados, atormentando a un perro abandonado. Y Ram es la diosa que ha descendido sobre ellos.",
+    "c": "Ram"
+  },
+  "43": {
+    "t": "¿Te haces llamar diosa...?",
+    "c": "Subaru"
+  },
+  "44": {
+    "t": "Guarda silencio, perro abandonado.",
+    "c": "Ram"
+  },
+  "45": {
+    "t": "— Mientras buscaba a la chica de cabello plateado, Subaru fue detenido una vez más por los matones, y tras reunirse con la sirvienta de cabello rosa, Ram..."
+  },
+  "46": {
+    "t": "¡Puedo notar que te estás burlando de nosotros! ¡No nos vamos a contener solo porque eres una mujer!",
+    "c": "Matón corpulento"
+  },
+  "47": {
+    "t": "¿Ladrándole a una mujer y a un perro callejero? Desaparezcan. Ram no tiene asuntos con gente como ustedes.",
+    "c": "Ram"
+  },
+  "48": {
+    "t": "¿¡Ja?! ¡Aunque no los tengas, nosotros ciertamente tenemos asuntos contigo!",
+    "c": "Matón bajo"
+  },
+  "49": {
+    "t": "¡Ya hemos tenido suficiente de esto! ¡Entrega lo que tienes y discúlpate!",
+    "c": "Matón escuálido"
+  },
+  "50": {
+    "t": "¡Si no lo haces, te vas a arrepentir!",
+    "c": "Matón corpulento",
+    "b": [
+      [
+        "Pelear",
+        "Son tres de ellos, y solo estamos la chica y yo. ¡Supongo que no tengo más opción que encargarme de esto yo mismo...!"
+      ],
+      [
+        "Huir",
+        "Son tres de ellos, y solo estamos la chica y yo. Las probabilidades son malas. ¡Ram, huyamos!"
+      ]
+    ]
+  },
+  "51": {
+    "t": "Huir también es una molestia. ¿Acaso Ram no dijo que tenía prisa?",
+    "c": "Ram"
+  },
+  "52": {
+    "t": "Yo también tengo prisa, ¿sabes?, pero estamos en desventaja numérica aquí, ¿no?",
+    "c": "Subaru"
+  },
+  "53": {
+    "t": "Al contrario, Ram sola es más que suficiente.",
+    "c": "Ram"
+  },
+  "54": {
+    "t": "¿Qué demonios...?! ¿Viento... alrededor de Ram? ¿¡Podría ser magia?!",
+    "c": "Subaru"
+  },
+  "55": {
+    "t": "Ahora sí que lo hiciste. ¡No te creas tanto!",
+    "c": "Matón corpulento"
+  },
+  "56": {
+    "t": "¡Los rodearemos y los golpearemos hasta dejarlos hechos puré!",
+    "c": "Matón corpulento"
+  },
+  "57": {
+    "t": "¡Haah!",
+    "c": "Ram"
+  },
+  "58": {
+    "t": "¡Uaaaaah!",
+    "c": "Matón corpulento"
+  },
+  "59": {
+    "t": "¡Ugaaaaaah!",
+    "c": "Matón escuálido"
+  },
+  "60": {
+    "t": "¡Ugyaaaaah!",
+    "c": "Matón bajo"
+  },
+  "61": {
+    "t": "T-tan fuerte...",
+    "c": "Subaru"
+  },
+  "62": {
+    "t": "Ja, qué pérdida de esfuerzo. ¿Y bien?",
+    "c": "Ram"
+  },
+  "63": {
+    "t": "¿Qué ahora, preguntas...",
+    "c": "Subaru"
+  },
+  "64": {
+    "t": "Eres lento para entender. La continuación de nuestra conversación anterior. Satella y Puck, dijiste esos nombres. ¿Los conoces a los dos?",
+    "c": "Ram"
+  },
+  "65": {
+    "t": "— ¡Gh! ¡Sí, los conozco! ¡Los conozco, y tengo que darme prisa! Si tú también los conoces, ¡ven conmigo!",
+    "c": "Subaru"
+  },
+  "66": {
+    "t": "Parece que esto no es un asunto de risa. ...Honestamente, qué dolor de cabeza.",
+    "c": "Ram"
+  },
+  "67": {
+    "t": "— Después de ahuyentar a los matones, Subaru termina actuando junto a Ram, quien supuestamente busca a las mismas personas..."
+  },
+  "68": {
+    "t": "— Faldas de los barrios marginales - Día"
+  },
+  "69": {
+    "t": "Espera un momento, bestia. Arrastar a Ram a un lugar como este, ¿qué diablos planeas hacer?",
+    "c": "Ram"
+  },
+  "70": {
+    "t": "No planeo hacer nada en absoluto?! Además, ¿crees realmente que podría hacer algo sucio después de ver eso justo ahora? ¿Eres un héroe?!",
+    "c": "Subaru"
+  },
+  "71": {
+    "t": "Y deja de llamarme bestia! Mi nombre es Subaru Natsuki. ¡Repite después de mí!",
+    "c": "Subaru"
+  },
+  "72": {
+    "t": "¡Vaya, qué egoísta! Bueno, Barusu.",
+    "c": "Ram"
+  },
+  "73": {
+    "t": "¡No me enteré de nada!",
+    "c": "Subaru"
+  },
+  "74": {
+    "t": "Ahorra el chisme para ti, Ram. Entonces, ¿realmente es el camino correcto?",
+    "c": "Ram"
+  },
+  "75": {
+    "t": "Me gustaría pensar que sí. Solo que el camino empieza a resultar familiar. Si es así, debería estar justo adelante.",
+    "c": "Subaru"
+  },
+  "76": {
+    "t": "¿Qué hay adelante?",
+    "c": "Ram"
+  },
+  "77": {
+    "t": "...La casa del botín.",
+    "c": "Subaru"
+  },
+  "78": {
+    "t": "— Frente a la casa del botín - Día"
+  },
+  "79": {
+    "t": "Así que esta es la casa del botín... ¡Qué lugar tan sucio! ¿Realmente están adentro de un vertedero como este?",
+    "c": "Ram"
+  },
+  "81": {
+    "t": "Barusu, ¿estás escuchando?",
+    "c": "Ram"
+  },
+  "82": {
+    "t": "...Y-Yeah, te escucho. Por supuesto que lo hago. Te escucho, pero...",
+    "c": "Subaru"
+  },
+  "83": {
+    "t": "(Lo logré. Volví. Más allá de esta puerta, Satella—)",
+    "c": "Subaru"
+  },
+  "84": {
+    "t": "Ugh, guau...",
+    "c": "Subaru"
+  },
+  "85": {
+    "t": "Barusu. ¿De qué estás temblando?",
+    "c": "Ram"
+  },
+  "86": {
+    "t": "Temblando...? No lo estoy haciendo. Yeah, no tengo miedo! No es momento de ser gallina, ¡yo!",
+    "c": "Subaru"
+  },
+  "87": {
+    "t": "¿Hay alguien, alguien adentro?",
+    "c": "Subaru"
+  },
+  "88": {
+    "t": "(No hay respuesta... ¿No me digas, adentro aquí ya están...)",
+    "c": "Subaru"
+  },
+  "89": {
+    "t": "¿Hay alguien aquí o no? ¡Por favor, respondeme, alguien está adentro, ¿verdad!?",
+    "c": "Subaru"
+  },
+  "90": {
+    "t": "E-Espere un minuto, Barusu, calma. ¿Qué te ha dado por...",
+    "c": "Ram"
+  },
+  "91": {
+    "t": "Te ruego, respond—",
+    "c": "Subaru"
+  },
+  "92": {
+    "t": "¡Basta de tu alboroto! ¿Planeas romper la puerta sin ni siquiera saber la contraseña!?",
+    "c": "Anciano gigante"
+  },
+  "93": {
+    "t": "¡Uwá!?",
+    "c": "Subaru"
+  },
+  "94": {
+    "t": "¡Pero qué rayos son ustedes! ¿De dónde salieron? ¡¿Cuál es su juego?!",
+    "c": "Anciano gigante"
+  },
+  "95": {
+    "t": "T-Tú eres...",
+    "c": "Subaru"
+  },
+  "96": {
+    "t": "...T-Tú estás vivo, ¿verdad?",
+    "c": "Subaru"
+  },
+  "97": {
+    "t": "¿Qué clase de tontería estás diciendo? ¿Puedes ver que está, ¿verdad?",
+    "c": "Ram"
+  },
+  "99": {
+    "t": "Haa... Realmente eres inútil, Barusu.",
+    "c": "Ram"
+  },
+  "100": {
+    "t": "¿Disculpen la intromisión repentina. Podrían regalarnos un momento de su tiempo?",
+    "c": "Ram"
+  },
+  "101": {
+    "t": "— Casa del botín - Día"
+  },
+  "102": {
+    "t": "Tomándoos la libertad de de repente aparecer y entrar... si resulta ser pérdida de tiempo, no estaré contento.",
+    "c": "Anciano gigante"
+  },
+  "103": {
+    "t": "Ah, ah... Lo siento. Solo que aún estoy un poco confundido.",
+    "c": "Subaru"
+  },
+  "104": {
+    "t": "¡Vaya, qué causa perdida! ¿Y sobre la joven allá?",
+    "c": "Anciano gigante"
+  },
+  "106": {
+    "t": "¿Qué es esto? ¿Mirándome así, algo en mi cara?",
+    "c": "Anciano gigante"
+  },
+  "107": {
+    "t": "—, No, no te importe. No es nada importante. Más importante aún...",
+    "c": "Ram"
+  },
+  "108": {
+    "t": "Barusu, continúa con la explicación. La razón por la que nos arrastraste hasta aquí.",
+    "c": "Ram",
+    "b": [
+      [
+        "Asunto personal",
+        "..., ¿Viejo, no te has muerto recientemente?"
+      ],
+      [
+        "Sobre la chica",
+        "Bueno, digamos... Viejo, ¿has visto una chica de cabello plateado por aquí?"
+      ]
+    ]
+  },
+  "109": {
+    "t": "¡Jajajaja! Si no más, te concedo que parezco un viejo en la puerta de la muerte, pero temo que aún no he experimentado dar el último suspiro!",
+    "c": "Anciano gigante"
+  },
+  "110": {
+    "t": "(...¿Qué significa esto? Entonces todo eso, ¿fue solo un sueño? Todo lo que vi, ¿fue un error...?)",
+    "c": "Subaru"
+  },
+  "111": {
+    "t": "Entonces, ¿qué diablos pasó, y por qué diablos estoy aquí...?",
+    "c": "Subaru"
+  },
+  "112": {
+    "t": "Barusu, parece que tus expectativas se equivocaron. ¿Qué vamos a hacer con la persona que Ram busca, al fin y al cabo?",
+    "c": "Ram"
+  },
+  "113": {
+    "t": "¿Vienen aquí? ¿O no?",
+    "c": "Ram"
+  },
+  "114": {
+    "t": "E-Espere un segundo. Right, debo mantener la calma y la cabeza fría...",
+    "c": "Subaru"
+  },
+  "115": {
+    "t": "Viejo! En ese caso, ¿qué hay del emblema? ¿No sabes nada sobre un emblema incrustado de joyas?",
+    "c": "Subaru"
+  },
+  "116": {
+    "t": "—Un emblema.",
+    "c": "Ram"
+  },
+  "117": {
+    "t": "Todo lo que habéis hecho es lanzarme preguntas. Un emblema con joyas en él, dices? No tengo nada tan lindo por ahí.",
+    "c": "Anciano gigante"
+  },
+  "118": {
+    "t": "¡No way...!",
+    "c": "Subaru"
+  },
+  "119": {
+    "t": "...Qué cara tan patética. Ah, bien. No sé nada sobre ningún emblema.",
+    "c": "Anciano gigante"
+  },
+  "120": {
+    "t": "Sin embargo, un conocido mío está prometi traer mercancía de alto valor más tarde hoy. Podría tener que ver con ello.",
+    "c": "Anciano gigante"
+  },
+  "122": {
+    "t": "—! ¿El que lo trae es una chica llamada Felt?",
+    "c": "Subaru"
+  },
+  "123": {
+    "t": "¿Qué es esto? Así que buscabas los bienes que Felt está trayendo todo este tiempo.",
+    "c": "Anciano gigante"
+  },
+  "124": {
+    "t": "El emblema está aquí. ¡Se va a traer aquí...!",
+    "c": "Subaru"
+  },
+  "125": {
+    "t": "Perdón por interrumpir tu entusiasmo, pero si puedes permitirte comprar la cosa es un asunto totalmente diferente.",
+    "c": "Anciano gigante"
+  },
+  "126": {
+    "t": "Yeah, lo sé. Pero quiero una oportunidad para negociar. Seguramente puedo hacer al menos eso, ¿verdad?",
+    "c": "Subaru"
+  },
+  "127": {
+    "t": "Hmm...",
+    "c": "Anciano gigante"
+  },
+  "128": {
+    "t": "Espere un minuto, Barusu.",
+    "c": "Ram"
+  },
+  "129": {
+    "t": "Ram?",
+    "c": "Subaru"
+  },
+  "130": {
+    "t": "Estás impulsando la conversación por tu cuenta, pero ¿de qué es todo esto?",
+    "c": "Ram"
+  },
+  "131": {
+    "t": "Ese emblema que Barusu está hablando—si es el que Ram conoce, ¿por qué lo quieres tan mal?",
+    "c": "Ram"
+  },
+  "132": {
+    "t": "Dependiendo de tu respuesta, Ram no se quedará callado sobre esto.",
+    "c": "Ram"
+  },
+  "133": {
+    "t": "Ram... Entiendo por qué me sospecharías.",
+    "c": "Subaru"
+  },
+  "134": {
+    "t": "Pero por favor, confía en mí. Una vez que tenga ese emblema, solo quiero devolverlo a su dueña legítima.",
+    "c": "Subaru"
+  },
+  "135": {
+    "t": "No sé dónde está ahora. Pero sé con certeza que está en problemas. Por eso...",
+    "c": "Subaru"
+  },
+  "137": {
+    "t": "Ram, por favor.",
+    "c": "Subaru"
+  },
+  "138": {
+    "t": "...Haa, bien. Lo que estés planeando, Barusu, dudo mucho que pudiera engañar a los ojos de Ram de todos modos.",
+    "c": "Ram"
+  },
+  "139": {
+    "t": "Si tenías intención de engañar a Ram, no me habrías traído conmigo. —Con esa explicación nos iremos.",
+    "c": "Ram"
+  },
+  "140": {
+    "t": "Ram...! Gracias.",
+    "c": "Subaru"
+  },
+  "141": {
+    "t": "Asqueroso.",
+    "c": "Ram"
+  },
+  "142": {
+    "t": "¿Por qué dirías eso!?",
+    "c": "Subaru"
+  },
+  "143": {
+    "t": "¡Apura tu regreso a la casa del botín... No, ¿es seguro entrar sin preparación? ¡La vida de Satella está en juego aquí...!",
+    "c": "Subaru"
+  },
+  "144": {
+    "t": "Maldición, no conozco a nadie por aquí, si al menos hubiera un policía o algo...!",
+    "c": "Subaru"
+  },
+  "145": {
+    "t": "— Mientras Subaru se preocupa por la seguridad de Satella, confundido por su propia falta de heridas, se apura por los callejones traseros para regresar a la casa del botín, pero..."
+  },
+  "146": {
+    "t": "— Callejones traseros de la capital - Día"
+  },
+  "147": {
+    "t": "¡Ya basta de pensar! Ahora mismo, tengo que llegar a ese lugar...!",
+    "c": "Subaru"
+  },
+  "148": {
+    "t": "¡Vaya, cuidado! Este camino es estrecho. Ten cuidado si tienes prisa.",
+    "c": "Julius"
+  },
+  "149": {
+    "t": "¿—!? Tú eres, si mal no recuerdo, uno de los caballeros...",
+    "c": "Subaru"
+  },
+  "150": {
+    "t": "En efecto, soy un caballero... ¿Nos hemos visto en alguna parte antes?",
+    "c": "Julius"
+  },
+  "151": {
+    "t": "¡Justo a tiempo! ¡Necesito tu ayuda ahora mismo!",
+    "c": "Subaru"
+  },
+  "152": {
+    "t": "Por favor, cálmate. Parece una emergencia, pero ¿qué diablos ha pasado?",
+    "c": "Julius",
+    "b": [
+      [
+        "Eres un caballero",
+        "Ya que eres un caballero, puedes defenderte en una pelea, ¿verdad? Me dirijo a los suburbios. ¿No me acompañarás?"
+      ],
+      [
+        "Te ves fuerte",
+        "Necesito llegar a los suburbios de inmediato. ¡Hay un tipo peligroso allí y necesito a alguien fuerte como tú que sepa pelear!"
+      ]
+    ]
+  },
+  "153": {
+    "t": "Cuestiones de esta índole difícilmente pueden considerarse parte de mis deberes oficiales...",
+    "c": "Julius"
+  },
+  "154": {
+    "t": "Te lo suplico. Esto no es una broma ni una jugarreta.",
+    "c": "Subaru"
+  },
+  "155": {
+    "t": "Esto no suena a asunto menor. ¿Por qué es necesario que vayas a los suburbios?",
+    "c": "Julius",
+    "b": [
+      [
+        "Misión de rescate",
+        "¡Ni siquiera tengo tiempo para explicar! ¡Por favor! ¡La vida de una persona está en juego!"
+      ],
+      [
+        "Falta de personal",
+        "Tengo que salvar a alguien pronto. Pero no puedo hacerlo solo. ¡Por eso necesito que vengas conmigo!"
+      ]
+    ]
+  },
+  "156": {
+    "t": "...Esa mirada en tu rostro. No parece que estés mintiendo.",
+    "c": "Julius"
+  },
+  "157": {
+    "t": "Muy bien. Si mi asistencia es de alguna utilidad, te prestaré mi fuerza.",
+    "c": "Julius"
+  },
+  "158": {
+    "t": "¡Me salvaste la vida! Eres... ah, es verdad, Julius, ¿verdad? Te pondré al corriente en el camino...",
+    "c": "Subaru"
+  },
+  "159": {
+    "t": "Espera. ¿Por qué sabes mi nombre? No recuerdo haberme presentado.",
+    "c": "Julius",
+    "b": [
+      [
+        "Deberíamos habernos conocido",
+        "¿Eh? Nos conocimos antes en la caseta de la guardia, ¿de verdad no me recuerdas en absoluto?"
+      ],
+      [
+        "¿Acaso no me presenté?",
+        "¿Acaso no me presenté? ¿O lo escuchaste de otro guardia? ¡Como sea, no importa, no tenemos tiempo para esto!"
+      ]
+    ]
+  },
+  "160": {
+    "t": "Parece que a los guardias hay que enseñarles a abstenerse de charlas ociosas...",
+    "c": "Julius"
+  },
+  "161": {
+    "t": "¿Qué está pasando...?",
+    "c": "Subaru"
+  },
+  "162": {
+    "t": "¡No, da igual, démonos prisa! ¡Soy Subaru Natsuki, cuento contigo!",
+    "c": "Subaru"
+  },
+  "163": {
+    "t": "—Subaru y Julius llegan a la casa de té de Rom. Recordando la tragedia que debió ocurrir aquí, Subaru duda en llamar a la puerta, y entonces..."
+  },
+  "164": {
+    "t": "—Frente a la casa de té de Rom - Día"
+  },
+  "165": {
+    "t": "Así que esta es la casa de té. Bastante siniestra, debo decir.",
+    "c": "Julius"
+  },
+  "166": {
+    "t": "Sí. Y hay un sujeto de lo más desagradable dentro... Cuento contigo, Yuri.",
+    "c": "Subaru"
+  },
+  "167": {
+    "t": "Entendido. Sin embargo, no percibo ninguna presencia sospechosa.",
+    "c": "Julius"
+  },
+  "168": {
+    "t": "Podrían estar escondidos... O si no...",
+    "c": "Subaru"
+  },
+  "169": {
+    "t": "¡Maldición, no te asustes...! Mi estómago no está herido. ¡Satella debería estar bien...!",
+    "c": "Subaru"
+  },
+  "170": {
+    "t": "Te ves bastante pálido. Me adelantaré.",
+    "c": "Julius"
+  },
+  "171": {
+    "t": "¿¡Eh!? ¡E-Espera, oye...!",
+    "c": "Subaru"
+  },
+  "172": {
+    "t": "¡Disculpen la intromisión! ¿Hay alguien ahí?",
+    "c": "Julius"
+  },
+  "173": {
+    "t": "¡Estás bromeando! ¡Ay, caramba, ¿qué hago?! ¡¿Y si sale ella?!",
+    "c": "Subaru",
+    "b": [
+      [
+        "Prepárate",
+        "¡B-Bueno, si se llega a esto, tengo que hacerlo! ¡Si es un ataque sorpresa...!"
+      ],
+      [
+        "Piensa en un plan",
+        "¿Espera un minuto...? ¿No hay algo, cualquier cosa...? ¡Ah, claro que no hay!"
+      ]
+    ]
+  },
+  "174": {
+    "t": "No hay necesidad de prepararte. Por favor, déjamelo a mí.",
+    "c": "Julius"
+  },
+  "175": {
+    "t": "¡Qué tanto escándalo! ¡Haciendo alboroto frente a la casa de alguien...! ¡¿Quieren que los mande a volar, par de idiotas?!",
+    "c": "Anciano gigante"
+  },
+  "176": {
+    "t": "¡¿T-Tú eres...!? ¿No puede ser...?",
+    "c": "Subaru"
+  },
+  "177": {
+    "t": "¿Eh? ¿Qué pasa, muchachos?",
+    "c": "Anciano gigante"
+  },
+  "178": {
+    "t": "Mis disculpas, viejo. De hecho, este compañero mío tiene asuntos con esta casa de empeño.",
+    "c": "Julius"
+  },
+  "179": {
+    "t": "Jum, ¿y tú quién eres?",
+    "c": "Anciano gigante"
+  },
+  "180": {
+    "t": "Su escolta, por así decirlo.",
+    "c": "Julius"
+  },
+  "181": {
+    "t": "Un escolta... Para eso, vas vestido de forma bastante extraña. Incluyendo a ese punk de ahí...",
+    "c": "Anciano gigante"
+  },
+  "182": {
+    "t": "No estaba al tanto de las normas de código de vestimenta, así que por favor perdone mi rudeza.",
+    "c": "Julius"
+  },
+  "183": {
+    "t": "Esa forma de hablar es de lo más irritante. ¿Cuál es su negocio aquí exactamente?",
+    "c": "Anciano gigante"
+  },
+  "184": {
+    "t": "¡Oye, oye, no buscamos pelear! ¡Solo escucha lo que tenemos que decir primero!",
+    "c": "Subaru"
+  },
+  "185": {
+    "t": "——Dentro de la casa de té de Rom - Día"
+  },
+  "186": {
+    "t": "Interrumpiendo el almuerzo de un hombre. Si esto resulta ser una tontería, se van a arrepentir.",
+    "c": "Anciano gigante"
+  },
+  "187": {
+    "t": "Sí, lo sé. Lo sé, pero...",
+    "c": "Subaru"
+  },
+  "188": {
+    "t": "¿Qué pasa con esa actitud evasiva? Si tienes algo que decir, suéltalo.",
+    "c": "Anciano gigante"
+  },
+  "189": {
+    "t": "Entonces, preguntaré sin guardarme nada... Viejo, ¿no has muerto hace poco?",
+    "c": "Subaru"
+  },
+  "190": {
+    "t": "¡Jajajaja! ¿Qué clase de pregunta es esa? ¡Admito que soy un viejo al borde de la muerte, pero por desgracia, aún no he muerto!",
+    "c": "Anciano gigante"
+  },
+  "191": {
+    "t": "Entonces, ¿todo lo anterior fue solo un sueño? Eso no puede ser...",
+    "c": "Subaru"
+  },
+  "192": {
+    "t": "Y además, quitándote a ti, ese de ahí no parece pertenecer a estos rumbos. Hay un límite para estar fuera de lugar.",
+    "c": "Anciano gigante",
+    "b": [
+      [
+        "La cara es extraña",
+        "A-Ah, sí, supongo. Estoy harto de la cara de este caballero también. Un plebeyo con una jeta así solo causa malentendidos."
+      ],
+      [
+        "La ropa es decente",
+        "¿E-Es en serio? Una persona de alta alcurnia no usaría algo tan raído... Digo, por supuesto que no, ¿verdad?"
+      ]
+    ]
+  },
+  "193": {
+    "t": "Mi rostro es algo con lo que nací, así que no tengo nada que decir al respecto.",
+    "c": "Julius"
+  },
+  "194": {
+    "t": "Ustedes dos son sospechosos a más no poder... El contenido de esa bolsa tampoco se entiende... ¿Mh? ¿Esto es comida?",
+    "c": "Anciano gigante"
+  },
+  "195": {
+    "t": "Delicioso, delicioso.",
+    "c": "Anciano gigante"
+  },
+  "196": {
+    "t": "¡Oye, viejo! ¡No te comas mis bocadillos de sopa de maíz sin pedir permiso! Ah, mi preciada comida...",
+    "c": "Subaru"
+  },
+  "197": {
+    "t": "El sabor es más o menos. ¿Y bien? Al final, ¿a qué vinieron ustedes dos?",
+    "c": "Anciano gigante"
+  },
+  "198": {
+    "t": "Vinimos a buscar algo. Debería estar aquí.",
+    "c": "Subaru"
+  },
+  "199": {
+    "t": "Oh... ¿Qué es lo que buscan?",
+    "c": "Anciano gigante"
+  },
+  "200": {
+    "t": "Uhm... Busco una insignia. Pertenece a la belleza de cabello plateado que me salvó. No sé la razón, pero parece importante.",
+    "c": "Subaru"
+  },
+  "201": {
+    "t": "¿La insignia de una mujer de cabello plateado...? Podría ser...",
+    "c": "Julius"
+  },
+  "202": {
+    "t": "Jum, lo siento, pero no se ha traído nada por el estilo a este almacén.",
+    "c": "Anciano gigante"
+  },
+  "203": {
+    "t": "Sin embargo, hay un acuerdo previo para traer mercancía de alta calidad más tarde hoy. Podría ser eso lo que buscas.",
+    "c": "Anciano gigante"
+  },
+  "204": {
+    "t": "...¿Eso significa que van a traer la insignia aquí?",
+    "c": "Subaru"
+  },
+  "205": {
+    "t": "Por eso digo que hay una posibilidad. No puedo garantizar si es el objeto que buscas.",
+    "c": "Anciano gigante"
+  },
+  "206": {
+    "t": "¿Podría ser que quien la traiga sea una chica llamada Felt?",
+    "c": "Subaru"
+  },
+  "207": {
+    "t": "¿Oh? ¿Sabes al respecto?",
+    "c": "Anciano gigante"
+  },
+  "208": {
+    "t": "Aun así, que puedas permitirte comprar lo que se trajo aquí es una historia totalmente distinta, ¿sabes?",
+    "c": "Anciano gigante"
+  },
+  "209": {
+    "t": "¿Me estás diciendo que necesito dinero solo para recuperar lo que me robaron...?",
+    "c": "Subaru"
+  },
+  "210": {
+    "t": "Bueno, obviamente. El mundo no es tan blando, chico.",
+    "c": "Anciano gigante"
+  },
+  "211": {
+    "t": "¡Ja! No sirve de nada intentar estafarme. ¡Porque soy un tipo sin un centavo que no tiene comparación!",
+    "c": "Subaru"
+  },
+  "212": {
+    "t": "¡Entonces no hay nada de qué hablar!",
+    "c": "Anciano gigante"
+  },
+  "213": {
+    "t": "¡Nones! ¡En este mundo, tenemos el trueque!",
+    "c": "Subaru"
+  },
+  "214": {
+    "t": "Jo, ¿trueque, dices? ¿Qué clase de bienes de alto valor tienes siquiera contigo?",
+    "c": "Anciano gigante",
+    "b": [
+      [
+        "Despertar orgullo",
+        "El viejo es el dueño de esta tienda, así que debe ser un conocedor. ¿No notas algo cuando miras mi ropa?"
+      ],
+      [
+        "Ganar mucho dinero",
+        "Chitchitchi, no dejaré que reveles tu mano fácilmente. ¡Sería una historia distinta si estuvieras dispuesto a hacerle un pequeño favor a Felt!"
+      ]
+    ]
+  },
+  "215": {
+    "t": "Noté tu atuendo extraño. Dicho esto... dependiendo de lo que tengas, supongo que el trueque podría estar sobre la mesa.",
+    "c": "Anciano gigante"
+  },
+  "216": {
+    "t": "¡Je, como se espera del dueño de la tienda! Tienes buen ojo para esto.",
+    "c": "Subaru"
+  },
+  "217": {
+    "t": "Bueno, no sé qué planeas intercambiar, pero regresa después de que Felt llegue.",
+    "c": "Anciano gigante"
+  },
+  "218": {
+    "t": "En ese caso, ¿te importa si espero adentro?",
+    "c": "Subaru"
+  },
+  "219": {
+    "t": "No. No dejaré que andes tocando las cosas descuidadamente. Si quieres esperar, hazlo afuera.",
+    "c": "Anciano gigante"
+  },
+  "220": {
+    "t": "Entonces, ¿cómo vas a compensarme por comerte mis snacks de sopa de maíz hace rato?",
+    "c": "Subaru"
+  },
+  "221": {
+    "t": "Hmph... Realmente sabes cómo acorralar a alguien. Bien, hazlo a tu manera. ¡Pero no vayas a tocar la mercancía!",
+    "c": "Anciano gigante"
+  },
+  "222": {
+    "t": "Muy bien, gran ayuda. ¿Tú también estás bien con esto, Julius?",
+    "c": "Subaru"
+  },
+  "223": {
+    "t": "...Parece haber algo más detrás de esto. Por mi parte, ciertamente deseo verificar la insignia.",
+    "c": "Julius"
+  },
+  "224": {
+    "t": "¡Pues entonces, no nos importa esperar adentro!",
+    "c": "Subaru"
+  },
+  "225": {
+    "t": "Jugando con las fibras del corazón de un anciano... Pero solo estoy actuando como un intermediario justo, tenlo en cuenta.",
+    "c": "Anciano gigante"
+  },
+  "226": {
+    "t": "Tch, qué viejo tan terco, exactamente como se ve.",
+    "c": "Subaru"
+  },
+  "227": {
+    "t": "Naturalmente. A mí mismo me gusta bastante este atuendo, pero ¿realmente no me queda bien?",
+    "c": "Julius"
+  },
+  "228": {
+    "t": "Cálmate. Yo me encargaré de esto.",
+    "c": "Julius"
+  },
+  "229": {
+    "t": "――Habiendo explicado que quería ayudar a la chica de cabello plateado a recuperar lo que le robaron, pero sintiéndose inquieto por ir a la casa de botín él solo, Subaru..."
+  },
+  "230": {
+    "t": "Entiendo la situación lo suficientemente bien. Pensar que arriesgarías tanto por una mujer que acabas de conocer.",
+    "c": "Julius"
+  },
+  "231": {
+    "t": "De cualquier modo, no puedo ignorar a un ciudadano en peligro. Entiendo tu determinación. Te acompañaré.",
+    "c": "Julius"
+  },
+  "232": {
+    "t": "Eres un salvavidas, Julius. ¡De eso es de lo que estoy hablando!",
+    "c": "Subaru"
+  },
+  "233": {
+    "t": "Planeaba emboscarlo en el momento en que estuviera solo, pero...",
+    "c": "Matón corpulento"
+  },
+  "234": {
+    "t": "Tener a alguien con él no era parte del plan.",
+    "c": "Matón escuálido"
+  },
+  "235": {
+    "t": "Parece un mal momento. Vámonos de aquí.",
+    "c": "Matón bajo"
+  },
+  "236": {
+    "t": "Al mismo tiempo, dirigirse directamente a los barrios bajos así podría causar un alboroto. Este uniforme de caballero resalta demasiado...",
+    "c": "Julius",
+    "b": [
+      [
+        "Sugerir",
+        "¿Debería intentar un disfraz?"
+      ],
+      [
+        "Consultar",
+        "¿No tienes un cambio de ropa?"
+      ]
+    ]
+  },
+  "237": {
+    "t": "Disfraz... Es una buena idea, pero ¿no estamos presionados por el tiempo ahora mismo?",
+    "c": "Julius"
+  },
+  "238": {
+    "t": "Aun así, es verdad que resaltaremos... Bien, ¿qué tal mi chaqueta de jersey? Solo ponerme esto debería marcar una gran diferencia.",
+    "c": "Subaru"
+  },
+  "239": {
+    "t": "Hmm. Atuendo inusual. Qué fascinante.",
+    "c": "Julius"
+  },
+  "240": {
+    "t": "Me preocupaba que no me quedara debido a nuestra diferencia de altura... pero parece que mis temores eran infundados. Es de la talla justa.",
+    "c": "Julius"
+  },
+  "241": {
+    "t": "¡Sí! Como tengo el torso largo y las piernas cortas, ¡me queda justo! ¡Maldita sea, incluso en un conjunto deportivo ese chico lindo sigue siendo guapo...!",
+    "c": "Subaru"
+  },
+  "242": {
+    "t": "En ese caso, deberíamos ocultar nuestros nombres también. Llámame Yuri de ahora en adelante.",
+    "c": "Julius"
+  },
+  "243": {
+    "t": "Lamento arruinar tu entusiasmo, ¡pero pongámonos en marcha ya, Yuri!",
+    "c": "Subaru"
+  },
+  "244": {
+    "t": "Por desgracia, no tengo la costumbre de llevar un cambio de ropa conmigo.",
+    "c": "Julius"
+  },
+  "245": {
+    "t": "En la estación de guardia... aunque no tengo ningún recuerdo de esto en absoluto.",
+    "c": "Julius"
+  },
+  "246": {
+    "t": "¿Qué está pasando...?",
+    "c": "Subaru"
+  },
+  "247": {
+    "t": "Pedirle tanto a alguien que acabas de conocer... Debes tener una situación bastante seria entre manos.",
+    "c": "Julius"
+  },
+  "248": {
+    "t": "¿O tal vez me consideraste alguien capaz?",
+    "c": "Julius"
+  },
+  "249": {
+    "t": "¿Cabello plateado...? No he visto a nadie que resalte así por aquí.",
+    "c": "Anciano gigante"
+  },
+  "250": {
+    "t": "Uno, dos... ¡Toma esto!",
+    "c": "Subaru"
+  },
+  "251": {
+    "t": "¡Gah!",
+    "c": "Matón escuálido"
+  },
+  "252": {
+    "t": "¡Estabas demasiado distraído por Ram! Si te tomo por sorpresa, incluso un tipo como yo puede...",
+    "c": "Subaru"
+  },
+  "253": {
+    "t": "¡Ughyagh!",
+    "c": "Matón bajo"
+  },
+  "254": {
+    "t": "¡¿Eh, qué?! ¡¿Alguien más acaba de salir volando de la nada?!",
+    "c": "Subaru"
+  },
+  "255": {
+    "t": "¿Ram acaba de hacer algo hace un momento?",
+    "c": "Subaru"
+  },
+  "256": {
+    "t": "Responder a la pregunta que te hicieron, es lo que me gustaría decir, pero estás entrando en pánico genuinamente. Honestamente, qué situación tan problemática.",
+    "c": "Ram"
+  },
+  "257": {
+    "t": "Algo pasó en la casa de botín. ¡No hay duda de ello!",
+    "c": "Subaru"
+  },
+  "258": {
+    "t": "Necesito apresurarme a la casa de botín... No, ¿realmente puedo entrar a ciegas? ¡La vida de Satella está en juego aquí...!",
+    "c": "Subaru",
+    "b": [
+      [
+        "Necesito ayuda",
+        "¿Debería intentar pedirle ayuda a alguien aquí?"
+      ],
+      [
+        "Correr a la casa de botín",
+        "¡Dirigirme a la casa de botín tiene que ser mi máxima prioridad!"
+      ]
+    ]
+  },
+  "259": {
+    "t": "Maldita sea, no conozco a nadie por aquí. ¡Si tan solo hubiera un policía o algo así...!",
+    "c": "Subaru"
+  },
+  "260": {
+    "t": "Pensar no va a resolver nada. ¡Tengo que apresurarme de cualquier manera!",
+    "c": "Subaru"
+  },
+  "261": {
+    "t": "El camino a la casa de botín es...",
+    "c": "Subaru",
+    "b": [
+      [
+        "Confiar en mi memoria",
+        "¡Está bien, lo recuerdo...!"
+      ],
+      [
+        "Confiar en otros",
+        "Conozco el camino hasta la entrada de los barrios bajos... El problema es después de eso, pero para estar seguro, ¡le pediré direcciones a alguien!"
+      ]
+    ]
+  },
+  "262": {
+    "t": "Primero al callejón, y de ahí a los barrios bajos. Después de eso, dirígete hacia el río... ¡Muy bien!",
+    "c": "Subaru"
+  },
+  "263": {
+    "t": "――Aunque siente una extraña sensación de inquietud por estar completamente ileso, Subaru está más preocupado por la seguridad de Satella. Se apresura por los callejones traseros para regresar a la casa de botín, pero..."
+  },
+  "264": {
+    "t": "――Callejones traseros de la capital - Día"
+  },
+  "265": {
+    "t": "¡Hah, hah...! ¡Llegar a tiempo! ¡Por favor, que llegue a tiempo!",
+    "c": "Subaru"
+  },
+  "266": {
+    "t": "¿De qué demonios estás murmurando?",
+    "c": "Matón bajo"
+  },
+  "267": {
+    "t": "Si no quieres salir herido, entrega lo que tienes.",
+    "c": "Matón escuálido",
+    "b": [
+      [
+        "Molestarse",
+        "¡¿Qué...?! ¡¿Ustedes otra vez?! ¡Tengo prisa aquí!"
+      ],
+      [
+        "Responder bruscamente",
+        "¡¿Están buscando venganza por lo de antes solo porque estoy solo?!"
+      ]
+    ]
+  },
+  "268": {
+    "t": "¿Eh? Deja de decir tonterías, ¿te estás burlando de nosotros?",
+    "c": "Matón bajo"
+  },
+  "269": {
+    "t": "¡Déjate de tonterías y entréganos tus objetos de valor! ¿O necesitas que te enseñemos por las malas?",
+    "c": "Matón escuálido",
+    "b": [
+      [
+        "Aterrado",
+        "¡A diferencia de antes, ahora tengo mucha prisa! ¡Por favor, solo déjenme pasar!"
+      ],
+      [
+        "Irritado",
+        "¡Dejen de decir estupideces! ¡No tengo tiempo para lidiar con ustedes!"
+      ]
+    ]
+  },
+  "270": {
+    "t": "¿Qué le pasa a este tipo? ¿No tiene la menor idea de la situación?",
+    "c": "Matón escuálido"
+  },
+  "271": {
+    "t": "Solo deja todas tus cosas aquí. Luego te dejaremos en paz.",
+    "c": "Matón corpulento",
+    "b": [
+      [
+        "Evitar problemas",
+        "¡Ah, bien! ¡Como sea! Solo tengo que dejar todo aquí, ¿verdad?"
+      ],
+      [
+        "Actuar sumiso",
+        "¡Si con eso basta, genial! Excepto por mi ropa, ¿verdad?"
+      ]
+    ]
+  },
+  "272": {
+    "t": "Al menos captas rápido. Escucha bien, me refiero a la ropa que llevas puesta también.",
+    "c": "Matón corpulento"
+  },
+  "273": {
+    "t": "¡Dame un respiro! ¡Te digo que tengo prisa!!",
+    "c": "Subaru"
+  },
+  "274": {
+    "t": "¡Tomen esto!",
+    "c": "Subaru"
+  },
+  "275": {
+    "t": "¡¡Gah!!",
+    "c": "Tres Matones"
+  },
+  "276": {
+    "t": "¡No tengo tiempo para perder el tiempo con esto! ¡No vuelvan a interponerse en mi camino!",
+    "c": "Subaru"
+  },
+  "277": {
+    "t": "¡Maldición, desperdicié un tiempo precioso...! En cuanto a los guardias, a Satella los odiaba...",
+    "c": "Subaru"
+  },
+  "278": {
+    "t": "Antes de que me arrastren a más problemas inútiles, será mejor que salga de aquí rápido.",
+    "c": "Subaru",
+    "b": [
+      [
+        "Confiar en mi memoria",
+        "Los suburbios deberían estar pasando este callejón."
+      ],
+      [
+        "Memoria dudosa",
+        "Los suburbios están... ¿Eh? ¿Por dónde era? ¡Haber sido arrinconado por esos raros hizo que perdiera completamente la noción!"
+      ]
+    ]
+  },
+  "279": {
+    "t": "¡Muy bien! ¡Es hora de recuperar el tiempo perdido!",
+    "c": "Subaru"
+  },
+  "280": {
+    "t": "¿El puesto de man_zana otra vez?"
+  },
+  "281": {
+    "t": "――Aunque se encuentra con los mismos matones que lo atacaron antes, Subaru confía en sus recuerdos de la última vez para ahuyentarlos él mismo. Después de eso, se apresura a la casa de empeño, pero..."
+  },
+  "282": {
+    "t": "――Frente a la Casa de Empeño - Día"
+  },
+  "283": {
+    "t": "P-Por fin llegué... Eso tomó mucho más tiempo de lo que pensaba, maldición...",
+    "c": "Subaru"
+  },
+  "284": {
+    "t": "――Satella está aquí dentro...",
+    "c": "Subaru"
+  },
+  "285": {
+    "t": "¡No te acobardes! ¡No te atrevas a acobardarte, yo! ¡Mientras pierdo el tiempo dudando, Satella está――!",
+    "c": "Subaru"
+  },
+  "286": {
+    "t": "¿Hay alguien ahí?",
+    "c": "Subaru"
+  },
+  "288": {
+    "t": "¡Oigan! Hay alguien ahí, ¿verdad?",
+    "c": "Subaru"
+  },
+  "289": {
+    "t": "¡Por favor! ¡Respóndanme! ¡¡Por favor!!",
+    "c": "Subaru"
+  },
+  "290": {
+    "t": "――¡Cierra la maldita boca! ¡¿Vas a tirar la puerta abajo sin siquiera saber la seña o la contraseña?!",
+    "c": "Anciano gigante"
+  },
+  "291": {
+    "t": "――! Tú eres...",
+    "c": "Subaru"
+  },
+  "292": {
+    "t": "¡Qué demonios te pasa! ¡Apareciendo con una cara que no reconozco, qué quieres! ¡Cómo descubriste este lugar! ¡¿Quién te recomendó?!",
+    "c": "Anciano gigante"
+  },
+  "293": {
+    "t": "...Me llamo Subaru Natsuki. Un tipo errante sin tiempo para amabilidades... De todos modos, tu cara está demasiado cerca...",
+    "c": "Subaru"
+  },
+  "294": {
+    "t": "――Casa de Empeño - Día"
+  },
+  "295": {
+    "t": "Vaya, interrumpiendo la bebida nocturna de un hombre. Si esto resulta ser una pérdida de tiempo inútil, vas a pagarlo.",
+    "c": "Anciano gigante",
+    "b": [
+      [
+        "Escucharlo",
+        "Beber a plena luz del día va a acortar tu esperanza de vida, viejo. En realidad, esto podría sonar loco, pero... ¿Has muerto alguna vez hace poco?"
+      ],
+      [
+        "Hablar de la chica",
+        "Uhm... Viejo, recientemente... Digo, siendo totalmente sincero, ¿viste a una chica de cabello plateado por aquí hoy?"
+      ]
+    ]
+  },
+  "296": {
+    "t": "¡Gahahaha! Miren lo que dice. ¡Admitiré que soy un viejo decrépito al borde de la muerte, pero desafortunadamente, aún no he muerto!",
+    "c": "Anciano gigante"
+  },
+  "297": {
+    "t": "¿Así que todo fue un sueño? Si eso es verdad, entonces cuánto de ello fue un sueño y por qué demonios estoy en un mundo como este...",
+    "c": "Subaru"
+  },
+  "298": {
+    "t": "Entonces... ¿qué asuntos tienes viniendo aquí?",
+    "c": "Anciano gigante",
+    "b": [
+      [
+        "Razón emocional",
+        "Por qué vine aquí... Supongo que solo quería saber qué pasó."
+      ],
+      [
+        "Razón material",
+        "¿Asuntos? Ah, es cierto, ¡estoy buscando algo! ¡Se supone que está aquí!"
+      ]
+    ]
+  },
+  "299": {
+    "t": "Ya veo... ¿Y qué es exactamente lo que podrías estar buscando?",
+    "c": "Anciano gigante"
+  },
+  "300": {
+    "t": "...Busco cierta insignia. Pertenece a una belleza de cabello plateado que me salvó. No sé por qué, pero parece ser algo muy importante para ella.",
+    "c": "Subaru"
+  },
+  "301": {
+    "t": "Ella dijo... que tiene una gema incrustada justo en el medio. ――Necesito que me la entregues.",
+    "c": "Subaru"
+  },
+  "302": {
+    "t": "...¿Una insignia con una gema? Lo siento, pero un artículo así no ha sido traído aquí. Sin embargo...",
+    "c": "Anciano gigante"
+  },
+  "303": {
+    "t": "Se supone que tengo una entrega más tarde hoy. Me dijeron de antemano que son productos de primera calidad. Hay una muy buena posibilidad de que sea lo que buscas.",
+    "c": "Anciano gigante",
+    "b": [
+      [
+        "Alegrarse",
+        "¿Hablas en serio, viejo? Sí... ¡Por fin la encontré!"
+      ],
+      [
+        "Pensarlo",
+        "Espera, eso significa que la insignia realmente existe. Entonces eso no fue un sueño después de todo. No, espera, si eso es verdad, entonces este viejo..."
+      ]
+    ]
+  },
+  "304": {
+    "t": "Espera, espera. Sé que estás ansioso, pero hasta que no veamos el artículo real, no podemos estar seguros.",
+    "c": "Anciano gigante"
+  },
+  "305": {
+    "t": "S-Sí. Tienes razón.",
+    "c": "Subaru"
+  },
+  "306": {
+    "t": "Una Pequeña Victoria"
+  },
+  "307": {
+    "t": "――Cuando llegó a la casa de empeño, el dueño, que debería haber estado muerto, seguía vivo de alguna manera. Subaru está confundido, pero al escuchar que está programado que traigan un objeto similar a una insignia..."
+  },
+  "308": {
+    "t": "――Dentro de la Casa de Empeño - Día"
+  },
+  "309": {
+    "t": "Más importante aún, viejo. La persona con la que hiciste el arreglo... podría ser... ¿una chica llamada Felt?",
+    "c": "Subaru"
+  },
+  "310": {
+    "t": "Vaya, mira nada más. Hasta sabes el nombre de la ladrona. Estás muy bien preparado.",
+    "c": "Anciano gigante"
+  },
+  "311": {
+    "t": "¿Pero si realmente serás capaz de recomprar lo que traigan... esa es una historia completamente diferente, sabes?",
+    "c": "Anciano gigante",
+    "b": [
+      [
+        "Quejarse",
+        "Vamos, ¿tengo que pagar solo para recuperar algo que me robaron...?"
+      ],
+      [
+        "Determinación",
+        "De ninguna manera. Definitivamente la recuperaré. ¡No importa cuánto me cueste!"
+      ]
+    ]
+  },
+  "312": {
+    "t": "Oh... Pareces muy seguro de tu situación financiera.",
+    "c": "Anciano gigante"
+  },
+  "313": {
+    "t": "¡Ja! Es inútil que intentes aprovecharte de mí. ¡Porque soy un guerrero sin un centavo e incomparable en todo el mundo!",
+    "c": "Subaru"
+  },
+  "314": {
+    "t": "¡Eso está completamente fuera de discusión!",
+    "c": "Anciano gigante"
+  },
+  "315": {
+    "t": "¡De ninguna manera, este mundo tiene una pequeña cosa llamada trueque!",
+    "c": "Subaru"
+  },
+  "316": {
+    "t": "Oh, ¿trueque dices? ¿Qué clase de bienes de alto valor trajiste contigo?",
+    "c": "Anciano gigante",
+    "b": [
+      [
+        "Apelar al orgullo",
+        "Viejo, diriges un lugar como este, así que tienes buen ojo, ¿verdad? Mira mi ropa y dime que no notas nada."
+      ],
+      [
+        "Hacerse el difícil",
+        "Tch-tch-tch, no puedo mostrar mis cartas tan fácilmente. Sin embargo, ¡si estás dispuesto a interceder por mí con Felt, esa es otra historia!"
+      ]
+    ]
+  },
+  "317": {
+    "t": "Intentando tocar el corazón de un viejo... Pero solo actúo como un intermediario imparcial, ¿sabes?",
+    "c": "Anciano gigante"
+  },
+  "318": {
+    "t": "Tch, tan terco como te ves.",
+    "c": "Subaru"
+  },
+  "319": {
+    "t": "Aunque, tengo curiosidad desde hace un rato. ¿Qué demonios es esa cosa rara que tienes?",
+    "c": "Anciano gigante",
+    "b": [
+      [
+        "¿Celular?",
+        "¿Eh? ¿Te refieres a mi 'celular'? ¡Ni siquiera lo he sacado y ya lo has visto, viejo zorro!"
+      ],
+      [
+        "¿Snack?",
+        "¿Ah? ¿Te refieres al ramen en vaso? ¡Es mi favorito absoluto, la mejor comida que existe!"
+      ]
+    ]
+  },
+  "320": {
+    "t": "¿Lo mejor...? No sé de qué estás farfullando, pero eso es lo que quiero ver. Anda, dámelo.",
+    "c": "Anciano gigante"
+  },
+  "321": {
+    "t": "Ho... Así que esto es comida... Ñam, ñam... Ya veo, un sabor extraño. Va bien con el alcohol. Delicioso, delicioso...",
+    "c": "Anciano gigante"
+  },
+  "322": {
+    "t": "¿Verdad? ¿Verdad... Oye, ¡no te lo comas sin preguntar!",
+    "c": "Subaru"
+  },
+  "323": {
+    "t": "Bueno, no sé con qué piensas cambiarlo, pero mejor vuelve cuando llegue Felt.",
+    "c": "Anciano gigante"
+  },
+  "324": {
+    "t": "Ah, maldición, más de la mitad... S-Suspiro, bien, está bien, ya entiendo. Esperaré afuera como un buen chico.",
+    "c": "Subaru"
+  },
+  "325": {
+    "t": "¿Soy un idiota...? No, soy un idiota. ¿Dónde demonios tengo tiempo para estar holgazaneando?",
+    "c": "Subaru"
+  },
+  "326": {
+    "t": "Por lo que veo, las chicas de cabello plateado son raras... ¡Si busco por toda la ciudad, seguro la encuentro!",
+    "c": "Subaru"
+  },
+  "327": {
+    "t": "No sé de qué estás farfullando, pero me refiero a lo que hay dentro de esa bolsa que sostienes. Vamos, entrégamela.",
+    "c": "Anciano gigante"
+  },
+  "328": {
+    "t": "Ya había notado tu atuendo extraño. Aun así, supongo que... dependiendo de lo que tengas, el trueque podría ser una opción.",
+    "c": "Anciano gigante"
+  },
+  "329": {
+    "t": "¡Je, como se espera del dueño de la tienda! Tienes buen ojo para esto.",
+    "c": "Subaru"
+  },
+  "330": {
+    "t": "Bueno, obvio. El mundo no es tan tranquilo, ¿sabes?",
+    "c": "Anciano gigante"
+  },
+  "331": {
+    "t": "¿Qué estás mascullando por ahí? Eres un chico raro.",
+    "c": "Anciano gigante"
+  },
+  "332": {
+    "t": "¿Eh? Ah, solo hablaba solo, no te preocupes.",
+    "c": "Subaru"
+  },
+  "333": {
+    "t": "¿Qué pasó, dices? ¿De qué demonios estás hablando y dónde?",
+    "c": "Anciano gigante"
+  },
+  "334": {
+    "t": "Eso es lo que yo quiero saber... De todos modos, solo escucha lo que tengo que decir.",
+    "c": "Subaru"
+  },
+  "335": {
+    "t": "Cabello plateado... ¿Nah, no he visto nada que llame la atención tanto como eso.",
+    "c": "Anciano gigante"
+  },
+  "336": {
+    "t": "— Casa del botín - Día"
+  },
+  "337": {
+    "t": "¡No se burlen de nosotros! ¡Entréguennos todo lo que llevan puesto, obvio!",
+    "c": "Matón corpulento"
+  },
+  "338": {
+    "t": "Nos importa un comino tus problemas. ¿Quieres que te lastimen tanto así?",
+    "c": "Matón escuálido"
+  },
+  "339": {
+    "t": "¿Represalias? ¿Qué dices, tío? ¿Estás loco?",
+    "c": "Matón bajo"
+  },
+  "341": {
+    "t": "No tengo tiempo para perderme. ¡Tengo que apurarme a los suburbios, yo!",
+    "c": "Subaru"
+  },
+  "342": {
+    "t": "Subaru quería apurarse a la Casa del Botín, pero su memoria de la ubicación era vaga. Mientras preguntaba direcciones en una zona concurrida..."
+  },
+  "343": {
+    "t": "—Calle Principal de la Capital - Día"
+  },
+  "344": {
+    "t": "¡Bien! Ya sé más o menos el camino, ¡ahora solo tengo que correr!",
+    "c": "Subaru"
+  },
+  "345": {
+    "t": "¡Espérame, Satella!",
+    "c": "Subaru"
+  },
+  "346": {
+    "t": "¡Kyaaah?!",
+    "c": "¿Quién?"
+  },
+  "347": {
+    "t": "Ay... ¡Caray, cuál es tu problema! ¡Tienes que mirar por dónde corres!",
+    "c": "Ferri-chan"
+  },
+  "348": {
+    "t": "¡Mi mal! Iba apurado... Uf. Ah, mierda, ¿me raspé hace un momento...?",
+    "c": "Subaru"
+  },
+  "349": {
+    "t": "Has dado una buena caída. ¿Estás bien?",
+    "c": "Caballero anciano"
+  },
+  "350": {
+    "t": "Uf, como dijo el Viejo Wil, te has hecho un verdadero lío.",
+    "c": "Ferri-chan"
+  },
+  "351": {
+    "t": "......Felix, ¿por qué no lo curas?",
+    "c": "Viejo Wil"
+  },
+  "352": {
+    "t": "Aunque este chico fue el que se estrelló contra mí... Qué le vamos a hacer. Ferri-chan te curará, así que enséñame.",
+    "c": "Ferris",
+    "b": [
+      [
+        "Sin problema",
+        "Está bien. No es nada grave."
+      ],
+      [
+        "Sin tiempo",
+        "Te digo que estoy bien. Además, tengo mucha prisa."
+      ]
+    ]
+  },
+  "353": {
+    "t": "¡No deberías subestimar ni las heridas pequeñas! Vamos, enséñame esa herida ya.",
+    "c": "Ferris"
+  },
+  "354": {
+    "t": "Guau... ¿Eso es algún tipo de magia curativa?! ¡Es increíble, sanó en un instante!",
+    "c": "Subaru"
+  },
+  "355": {
+    "t": "Mm-hm, bueno, ya sabes.",
+    "c": "Ferris"
+  },
+  "356": {
+    "t": "Espera, ¿eh? ¿No eres ese chico de antes? ¡Momento perfecto! ¿Por aquí se va a los suburbios?",
+    "c": "Subaru"
+  },
+  "357": {
+    "t": "Oh, ¿se conocen?",
+    "c": "Viejo Wil"
+  },
+  "358": {
+    "t": "Nn~ ¿Nos hemos visto antes? Alguien con ojos tan malévolos como los tuyos y un atuendo tan raro... Creo que recordaría si los hubiera visto aunque sea una vez...",
+    "c": "Ferris"
+  },
+  "359": {
+    "t": "¿Eh? ¿No te acuerdas de mí? No way, definitivamente no te estoy confundiendo con otro. No cuando destacas tanto.",
+    "c": "Subaru"
+  },
+  "360": {
+    "t": "Ah, mierda. ¡No es momento de estar perdiendo el tiempo!",
+    "c": "Subaru"
+  },
+  "361": {
+    "t": "Si vas hacia los suburbios, entonces vas en la dirección correcta, pero...",
+    "c": "Viejo Wil"
+  },
+  "362": {
+    "t": "Sin embargo...",
+    "c": "Viejo Wil"
+  },
+  "363": {
+    "t": "Junta esa cara con un destino que grita 'negocios turbios'. Algo huele a pescado.",
+    "c": "Ferris"
+  },
+  "364": {
+    "t": "Encima, pareces súper nervioso. ¿Tienes algún asunto locamente importante en los suburbios?",
+    "c": "Ferris",
+    "b": [
+      [
+        "Pánico",
+        "¡Sí, lo tengo! ¡Si no me apuro, va a pasar algo terrible!"
+      ],
+      [
+        "Aprensión",
+        "Si no me apuro, la vida de esa chica..."
+      ]
+    ]
+  },
+  "365": {
+    "t": "Eh, espera un minuto. ¿Qué es lo que está pasando en realidad?",
+    "c": "Ferris"
+  },
+  "366": {
+    "t": "Hmm, parece que tienes circunstancias serias. ¿Te importaría contarnos los detalles?",
+    "c": "Viejo Wil"
+  },
+  "367": {
+    "t": "Verán, no tengo tiempo para charlar tranquilamente. ¡Si no llego a la casa del botín ya, una chica va a estar en un peligro terrible!",
+    "c": "Subaru"
+  },
+  "368": {
+    "t": "Una chica en peligro... Espera, ¿en serio? ¿De verdad planeas ir a salvarla?",
+    "c": "Ferris"
+  },
+  "369": {
+    "t": "Entiendo que desconfíes, pero es la verdad, no se puede evitar. ¡Por eso tengo prisa!",
+    "c": "Subaru"
+  },
+  "370": {
+    "t": "Nya, suena bastante serio, ¿no?",
+    "c": "Ferris"
+  },
+  "371": {
+    "t": "Dices que tienes prisa, pero parece que te cuesta trabajo solo averiguar el camino a los suburbios. ¿Sabes siquiera dónde está ubicada la casa del botín?",
+    "c": "Viejo Wil"
+  },
+  "372": {
+    "t": "Ugh... Bueno, confío en mi memoria... ¡Si me adentro en los suburbios, el lugar que busco debería estar justo ahí!",
+    "c": "Subaru"
+  },
+  "373": {
+    "t": "...Hmph.",
+    "c": "Viejo Wil"
+  },
+  "374": {
+    "t": "Qué vago eres, nya. Sin tiempo y sin saber el lugar exacto... esto es tan poco fiable como se puede llegar a ser.",
+    "c": "Ferris"
+  },
+  "375": {
+    "t": "¿Ves? ¡Por eso tengo que apurarme!",
+    "c": "Subaru"
+  },
+  "376": {
+    "t": "Sin embargo, juzgando por lo que he oído, me temo que debo concluir que ir allí solo sería bastante peligroso.",
+    "c": "Viejo Wil"
+  },
+  "377": {
+    "t": "Como sea que lo mires, sí, nya. ¿Qué hacemos, Viejo Wil?",
+    "c": "Ferris"
+  },
+  "378": {
+    "t": "—Entonces, ¿qué tal si yo te acompaño en tu viaje a los suburbios?",
+    "c": "Viejo Wil"
+  },
+  "379": {
+    "t": "—¿Qué? No, sería una gran ayuda, pero ¿por qué tanto?",
+    "c": "Subaru"
+  },
+  "380": {
+    "t": "Si lo que dices es cierto, una joven está enfrentando un peligro. Si lo ignoráramos, nunca podríamos enfrentar a nuestro señor con la conciencia tranquila.",
+    "c": "Viejo Wil"
+  },
+  "381": {
+    "t": "Ferri-chan está totalmente de acuerdo. Viejo Wil, ¿podrías hacerlo?",
+    "c": "Ferris"
+  },
+  "382": {
+    "t": "Sí, por supuesto. Ahora bien, ¿qué harás?",
+    "c": "Viejo Wil"
+  },
+  "383": {
+    "t": "...No estoy tan perdido como para rechazar eso. Honestamente, me preguntaba qué demonios iba a hacer yo solo.",
+    "c": "Subaru"
+  },
+  "384": {
+    "t": "¡Por favor! ¡Préstenme su fuerza!",
+    "c": "Subaru"
+  },
+  "385": {
+    "t": "Entendido. Llámame Wilhelm.",
+    "c": "Wilhelm"
+  },
+  "386": {
+    "t": "Soy Subaru Natsuki. ¡Bien, nuestro destino es la casa del botín en los suburbios!",
+    "c": "Subaru"
+  },
+  "387": {
+    "t": "Al parecer, tomar los callejones traseros es la ruta más corta a la casa del botín. Partiendo hacia su destino junto a Wilhelm, Subaru..."
+  },
+  "388": {
+    "t": "—Callejones Traseros de la Capital: Día"
+  },
+  "389": {
+    "t": "Umm, Wilhelm-san. ¿Tienes un momento?",
+    "c": "Subaru"
+  },
+  "390": {
+    "t": "¿Pasa algo, Subaru-dono?",
+    "c": "Wilhelm"
+  },
+  "391": {
+    "t": "Para llegar a los barrios bajos, bajamos por este callejón, ¿verdad?",
+    "c": "Subaru"
+  },
+  "392": {
+    "t": "Sí, este es un atajo. Parecías tener mucha prisa, así que... ¿hay algún problema?",
+    "c": "Wilhelm"
+  },
+  "393": {
+    "t": "Bueno, no es un problema en sí, pero unos tipos me buscaron pelea aquí hace poco...",
+    "c": "Subaru"
+  },
+  "394": {
+    "t": "En aquel entonces, esa chica que mencioné apareció y me salvó de cualquier problema, pero...",
+    "c": "Subaru"
+  },
+  "395": {
+    "t": "¿Y temes que si te vuelven a acosar, se desperdicie un tiempo valioso? ¿Cuántos eran?",
+    "c": "Wilhelm"
+  },
+  "396": {
+    "t": "Eran tres...",
+    "c": "Subaru"
+  },
+  "397": {
+    "t": "Entonces no debería haber mayor problema. Ese tipo de gente rara vez ataca a menos que tenga una clara ventaja numérica.",
+    "c": "Wilhelm"
+  },
+  "398": {
+    "t": "Por cierto, ¿qué tipo de relación tienes con esta joven?",
+    "c": "Wilhelm",
+    "b": [
+      [
+        "Explicar las circunstancias",
+        "Es mi benefactora, ella me salvó."
+      ],
+      [
+        "Explicar con emoción",
+        "Hmm... Supongo que podrías decir que... es mi pareja destinada..."
+      ]
+    ]
+  },
+  "399": {
+    "t": "¿Así que deseas pagar una deuda de gratitud, es eso? Ya veo, una actitud loable.",
+    "c": "Wilhelm"
+  },
+  "400": {
+    "t": "Es una persona de buen corazón que prioriza ayudar a los demás incluso cuando ella misma está ocupada... No puedes simplemente dejar sola a una chica así, ¿verdad?",
+    "c": "Subaru"
+  },
+  "401": {
+    "t": "He escuchado claramente tu determinación, Subaru-dono. Protegeré a esa persona con todas mis fuerzas.",
+    "c": "Wilhelm"
+  },
+  "402": {
+    "t": "¡Gracias, Wilhelm-san!",
+    "c": "Subaru"
+  },
+  "403": {
+    "t": "Tch, planeaba atacar una vez que estuviera solo...",
+    "c": "Matón corpulento"
+  },
+  "404": {
+    "t": "Tener compañía no era parte del plan.",
+    "c": "Matón escuálido"
+  },
+  "405": {
+    "t": "Mal momento, al parecer. Vámonos de aquí.",
+    "c": "Matón bajo"
+  },
+  "406": {
+    "t": "—Subaru y los demás llegaron a la casa de botín. Recordando la tragedia del bucle anterior, Subaru se arma de valor antes de abrir la puerta, pero..."
+  },
+  "407": {
+    "t": "—Frente a la Casa de Botín · Atardecer"
+  },
+  "408": {
+    "t": "...Es aquí, no hay duda.",
+    "c": "Subaru"
+  },
+  "409": {
+    "t": "Ya veo, ciertamente está ubicada en lo más profundo de los barrios bajos.",
+    "c": "Wilhelm"
+  },
+  "410": {
+    "t": "Eso probablemente significa que hay muchos clientes peligrosos por aquí. ...Por favor, ten cuidado, esa persona podría seguir adentro.",
+    "c": "Subaru"
+  },
+  "411": {
+    "t": "Entendido. Voy a abrir la puerta, así que Lord Subaru, por favor retroceda por si acaso.",
+    "c": "Wilhelm"
+  },
+  "412": {
+    "t": "...Parece estar cerrada.",
+    "c": "Wilhelm"
+  },
+  "413": {
+    "t": "...? No estaba así hace un momento...",
+    "c": "Subaru"
+  },
+  "414": {
+    "t": "Disculpe. ¡¿Hay alguien ahí?!",
+    "c": "Wilhelm"
+  },
+  "415": {
+    "t": "¡Es una emergencia! Si hay alguien ahí, ¡¿nos dejan entrar?!",
+    "c": "Subaru"
+  },
+  "416": {
+    "t": "Parece que hay presencia de alguien, pero no muestran señales de salir.",
+    "c": "Wilhelm"
+  },
+  "417": {
+    "t": "¿Habrán salido, o ese bastardo sigue adentro...",
+    "c": "Subaru"
+  },
+  "418": {
+    "t": "Si es así, creo que deberíamos entrar a la fuerza, aunque tengamos que derribar la puerta.",
+    "c": "Wilhelm"
+  },
+  "419": {
+    "t": "Cierto, cada segundo cuenta, ¡así que por favor dale un buen golpe!",
+    "c": "Subaru"
+  },
+  "420": {
+    "t": "¡Un buen golpe, ni qué ocho cuartos! ¡Guarden silencio y escuchen, qué están tramando ustedes, tontos de aspecto peligroso!",
+    "c": "Anciano gigante"
+  },
+  "421": {
+    "t": "...!? Tú... ¿eh...?",
+    "c": "Subaru"
+  },
+  "422": {
+    "t": "¿Qué son ustedes, clientes? Interrumpiendo la bebida de la tarde de un hombre. Si esto es algún asunto trivial, se arrepentirán.",
+    "c": "Anciano gigante"
+  },
+  "423": {
+    "t": "Asunto... espera, ¿no acabas de...?",
+    "c": "Subaru"
+  },
+  "424": {
+    "t": "¿Murmurando sobre qué? Mirando así, ¿tengo algo en la cara?",
+    "c": "Anciano gigante",
+    "b": [
+      [
+        "Revisar recuerdos",
+        "…No, suena a locura, pero viejo… ¿no has muerto hace poco?"
+      ],
+      [
+        "Buscar a Satella",
+        "Eh… Viejo, ¿has visto a una chica de cabello plateado?"
+      ]
+    ]
+  },
+  "425": {
+    "t": "Admitiré que soy un viejo al borde de la muerte, pero desafortunadamente, nunca he muerto todavía.",
+    "c": "Anciano gigante"
+  },
+  "426": {
+    "t": "¿Qué está pasando... Entonces, todo eso de hace rato fue solo un sueño...?",
+    "c": "Subaru"
+  },
+  "427": {
+    "t": "Parece que la situación es bastante diferente a lo que nos dijeron.",
+    "c": "Wilhelm"
+  },
+  "428": {
+    "t": "Sí, ni yo mismo tengo idea de lo que está pasando.",
+    "c": "Subaru"
+  },
+  "429": {
+    "t": "Tendero, permítame preguntarle una vez más... ――!?",
+    "c": "Wilhelm"
+  },
+  "430": {
+    "t": "――Bastardo.",
+    "c": "Anciano gigante"
+  },
+  "431": {
+    "t": "Eh, ¿qué pasa con esta vibra? ¿Podría ser que ustedes dos se conocen?",
+    "c": "Subaru"
+  },
+  "432": {
+    "t": "...No, de ninguna manera. ...No conozco a alguien así.",
+    "c": "Wilhelm"
+  },
+  "433": {
+    "t": "...Yo tampoco conozco a un viejo como este.",
+    "c": "Anciano gigante"
+  },
+  "436": {
+    "t": "No son conocidos... Entonces, ¿qué pasa con este aire hostil?",
+    "c": "Subaru"
+  },
+  "437": {
+    "t": "...Maldita sea, has arruinado el sabor de mi bebida de la tarde.",
+    "c": "Anciano gigante"
+  },
+  "438": {
+    "t": "Para limpiar el paladar... ¿Hm? Chico, ¿qué es eso que tienes ahí?",
+    "c": "Anciano gigante"
+  },
+  "439": {
+    "t": "¿Eh? ¿Oh, estos snacks de sopa de maíz? Son de mi hogar. Mis favoritos.",
+    "c": "Subaru"
+  },
+  "440": {
+    "t": "A ver... Oh, esto en realidad es bastante bueno.",
+    "c": "Anciano gigante",
+    "b": [
+      [
+        "Protestar",
+        "Duh, obviamente... ¡Oye, no te lo comas sin preguntar!"
+      ],
+      [
+        "Lamentarse",
+        "¡Nooo! ¡Mi preciado sabor de hogar!"
+      ]
+    ]
+  },
+  "441": {
+    "t": "No seas tan tacaño. Como agradecimiento por limpiar mi paladar, tal vez hasta te escuche.",
+    "c": "Anciano gigante"
+  },
+  "442": {
+    "t": "¿Qué pasa con esa cara de fin del mundo? Está bien, está bien. Te escucharé para compensarlo.",
+    "c": "Anciano gigante"
+  },
+  "444": {
+    "t": "¡No sirve, esto es malo! ¡Tengo que preguntarle a alguien el camino a la casa de botín...!",
+    "c": "Subaru"
+  },
+  "445": {
+    "t": "Sin saber el camino a la casa de botín, Subaru intenta pedir direcciones a alguien. Pero las cosas no salen muy bien..."
+  },
+  "446": {
+    "t": "――Calle Principal de la Capital Real - Día"
+  },
+  "447": {
+    "t": "¡Maldición, no tengo tiempo que perder! ¡Tengo que darme prisa a la casa de botín...!",
+    "c": "Subaru"
+  },
+  "448": {
+    "t": "Primero volveré a los barrios bajos... ¡Maldición! ¡¿Por dónde es!?",
+    "c": "Subaru"
+  },
+  "449": {
+    "t": "El pánico y la ansiedad aumentan, y no puede encontrar el camino como quisiera."
+  },
+  "450": {
+    "t": "Lejos de regresar a la casa de botín a la que necesita llegar, toma caminos equivocados, choca con la gente, y su frustración solo aumenta――."
+  },
+  "451": {
+    "t": "No sirve. Incluso si intento preguntarle a la gente, nadie quiere acercarse a los barrios bajos para empezar. ¡Maldición, ¿qué debería hacer?!",
+    "c": "Subaru"
+  },
+  "452": {
+    "t": "Por frustración, instintivamente lanza la bolsa de plástico que sostenía contra la pared. Sabiendo muy bien que no logrará nada――."
+  },
+  "453": {
+    "t": "Tch, desquitarse con las cosas es patético. La bolsa está... rayos, el contenido también se arruinó.",
+    "c": "Subaru"
+  },
+  "454": {
+    "t": "*Sniff* *sniff*, *sniff* *sniff* *sniff*...",
+    "c": "¿Quién?"
+  },
+  "455": {
+    "t": "Señor, ¿qué es eso~? Huele taaan bien~",
+    "c": "Mimi"
+  },
+  "456": {
+    "t": "¿Eh? Si no es... Seguías por aquí. Si mal no recuerdo, tu nombre era Mimi...",
+    "c": "Subaru"
+  },
+  "457": {
+    "t": "¿Hmm~? Señor, ¿nos hemos visto en algún lado? ¿Sientes que conoces a Mimi?",
+    "c": "Mimi"
+  },
+  "458": {
+    "t": "¿Eh? ¿Conocerte? ¡Nos acabamos de conocer hace un momento!",
+    "c": "Subaru"
+  },
+  "459": {
+    "t": "¿Hace un momento? ¿Qué momento? Hmm~, no tengo recuerdo de eso~",
+    "c": "Mimi"
+  },
+  "460": {
+    "t": "Estabas comiendo mi sopa de maíz viéndote muy feliz, ¿no? Lo siento, pero no tengo tiempo para seguirte la corriente con tus bromas...",
+    "c": "Subaru"
+  },
+  "461": {
+    "t": "Mimi",
+    "c": "Mimi"
+  },
+  "462": {
+    "t": "Subaru",
+    "c": "Subaru"
+  },
+  "463": {
+    "t": "Mimi",
+    "c": "Mimi"
+  },
+  "464": {
+    "t": "Subaru",
+    "c": "Subaru"
+  },
+  "465": {
+    "t": "Mimi",
+    "c": "Mimi"
+  },
+  "466": {
+    "t": "Subaru",
+    "c": "Subaru"
+  },
+  "467": {
+    "t": "Ricardo",
+    "c": "Ricardo",
+    "b": [
+      [
+        "Guardián",
+        "Ricardo"
+      ],
+      [
+        "Niño perdido",
+        "Ricardo"
+      ]
+    ]
+  },
+  "468": {
+    "t": "Ricardo",
+    "c": "Ricardo"
+  },
+  "469": {
+    "t": "Mimi",
+    "c": "Mimi"
+  },
+  "470": {
+    "t": "Ricardo",
+    "c": "Ricardo"
+  },
+  "471": {
+    "t": "Mimi",
+    "c": "Mimi"
+  },
+  "472": {
+    "t": "Ricardo",
+    "c": "Ricardo"
+  },
+  "473": {
+    "t": "Mimi",
+    "c": "Mimi"
+  },
+  "474": {
+    "t": "Ricardo",
+    "c": "Ricardo"
+  },
+  "475": {
+    "t": "Subaru",
+    "c": "Subaru"
+  },
+  "476": {
+    "t": "Ricardo",
+    "c": "Ricardo"
+  },
+  "477": {
+    "t": "Subaru",
+    "c": "Subaru"
+  },
+  "478": {
+    "t": "Ricardo",
+    "c": "Ricardo"
+  },
+  "479": {
+    "t": "Ricardo",
+    "c": "Ricardo"
+  },
+  "480": {
+    "t": "Subaru",
+    "c": "Subaru"
+  },
+  "481": {
+    "t": "Ricardo",
+    "c": "Ricardo"
+  },
+  "482": {
+    "t": "Ricardo",
+    "c": "Ricardo"
+  },
+  "483": {
+    "t": "Mimi",
+    "c": "Mimi"
+  },
+  "484": {
+    "t": "Ricardo",
+    "c": "Ricardo"
+  },
+  "485": {
+    "t": "Mimi",
+    "c": "Mimi"
+  },
+  "486": {
+    "t": "Subaru",
+    "c": "Subaru"
+  },
+  "487": {
+    "t": "Subaru",
+    "c": "Subaru"
+  },
+  "488": {
+    "t": "Narrator"
+  },
+  "489": {
+    "t": "Narrator"
+  },
+  "490": {
+    "t": "Subaru",
+    "c": "Subaru"
+  },
+  "491": {
+    "t": "Subaru",
+    "c": "Subaru"
+  },
+  "492": {
+    "t": "Ugh, guau...",
+    "c": "Subaru"
+  },
+  "493": {
+    "t": "Narrator"
+  },
+  "494": {
+    "t": "Ricardo",
+    "c": "Ricardo"
+  },
+  "495": {
+    "t": "Subaru",
+    "c": "Subaru"
+  },
+  "496": {
+    "t": "Subaru",
+    "c": "Subaru"
+  },
+  "497": {
+    "t": "Mimi",
+    "c": "Mimi"
+  },
+  "498": {
+    "t": "Subaru",
+    "c": "Subaru"
+  },
+  "499": {
+    "t": "Mimi",
+    "c": "Mimi"
+  },
+  "500": {
+    "t": "Subaru",
+    "c": "Subaru"
+  },
+  "501": {
+    "t": "Giant Old Man",
+    "c": "Anciano gigante"
+  },
+  "502": {
+    "t": "¡Uwá!?",
+    "c": "Subaru"
+  },
+  "503": {
+    "t": "Mimi",
+    "c": "Mimi"
+  },
+  "504": {
+    "t": "Giant Old Man",
+    "c": "Anciano gigante"
+  },
+  "505": {
+    "t": "Subaru",
+    "c": "Subaru"
+  },
+  "506": {
+    "t": "Giant Old Man",
+    "c": "Anciano gigante"
+  },
+  "507": {
+    "t": "Subaru",
+    "c": "Subaru"
+  },
+  "508": {
+    "t": "Giant Old Man",
+    "c": "Anciano gigante"
+  },
+  "509": {
+    "t": "— Casa del botín - Día"
+  },
+  "510": {
+    "t": "Giant Old Man",
+    "c": "Anciano gigante"
+  },
+  "511": {
+    "t": "Ricardo",
+    "c": "Ricardo"
+  },
+  "512": {
+    "t": "Giant Old Man",
+    "c": "Anciano gigante"
+  },
+  "513": {
+    "t": "Ricardo",
+    "c": "Ricardo"
+  },
+  "514": {
+    "t": "Mimi",
+    "c": "Mimi"
+  },
+  "515": {
+    "t": "Giant Old Man",
+    "c": "Anciano gigante"
+  },
+  "516": {
+    "t": "Subaru",
+    "c": "Subaru"
+  },
+  "517": {
+    "t": "Subaru",
+    "c": "Subaru"
+  },
+  "518": {
+    "t": "Subaru",
+    "c": "Subaru"
+  },
+  "519": {
+    "t": "Giant Old Man",
+    "c": "Anciano gigante"
+  },
+  "520": {
+    "t": "Ricardo",
+    "c": "Ricardo"
+  },
+  "521": {
+    "t": "Mimi",
+    "c": "Mimi"
+  },
+  "522": {
+    "t": "Subaru",
+    "c": "Subaru"
+  },
+  "523": {
+    "t": "Subaru",
+    "c": "Subaru"
+  },
+  "524": {
+    "t": "Subaru",
+    "c": "Subaru"
+  },
+  "525": {
+    "t": "Giant Old Man",
+    "c": "Anciano gigante",
+    "b": [
+      [
+        "Seguir la corriente",
+        "Giant Old Man"
+      ],
+      [
+        "Guiar la charla",
+        "Giant Old Man"
+      ]
+    ]
+  },
+  "526": {
+    "t": "Giant Old Man",
+    "c": "Anciano gigante"
+  },
+  "527": {
+    "t": "Subaru",
+    "c": "Subaru"
+  },
+  "528": {
+    "t": "Giant Old Man",
+    "c": "Anciano gigante"
+  },
+  "529": {
+    "t": "Ricardo",
+    "c": "Ricardo"
+  },
+  "530": {
+    "t": "Mimi",
+    "c": "Mimi"
+  },
+  "531": {
+    "t": "Subaru",
+    "c": "Subaru"
+  },
+  "532": {
+    "t": "Ricardo",
+    "c": "Ricardo",
+    "b": [
+      [
+        "¡Está bien!",
+        "Ricardo"
+      ],
+      [
+        "¿Estás seguro?",
+        "Ricardo"
+      ]
+    ]
+  },
+  "533": {
+    "t": "¡Así es! ¡Gracias por cuidar de Mimi, hermano mayor!",
+    "c": "Ricardo"
+  },
+  "534": {
+    "t": "Bueno, entonces, nos vemos, hermano mayor. La próxima vez, también te presentaré a la señorita.",
+    "c": "Ricardo"
+  },
+  "535": {
+    "t": "¡Señor, gracias!",
+    "c": "Mimi"
+  },
+  "536": {
+    "t": "—Después de despedir a Mimi y a los demás, Subaru vuelve a sacar el tema de sus asuntos con el dueño de la casa de botín..."
+  },
+  "537": {
+    "t": "— Casa del botín - Día"
+  },
+  "538": {
+    "t": "Bien, escuchemos tu historia. Si vas a interrumpir la bebida nocturna de un hombre solo por un asunto trivial, te irá muy mal.",
+    "c": "Anciano gigante"
+  },
+  "539": {
+    "t": "Primero, seré breve. Estoy buscando una insignia. Pertenece a una belleza de cabello plateado que me salvó.",
+    "c": "Subaru"
+  },
+  "540": {
+    "t": "¿Cabello plateado? Eso suena a un problema.",
+    "c": "Anciano gigante"
+  },
+  "541": {
+    "t": "¿Un problema? ¿Qué se supone que significa eso?",
+    "c": "Subaru"
+  },
+  "542": {
+    "t": "¿Qué quieres decir con qué? Es un problema porque es un problema... En fin, ¿y luego?",
+    "c": "Anciano gigante"
+  },
+  "543": {
+    "t": "Como sea, realmente quiero encontrarla. Se dice que la insignia tiene una gema incrustada.",
+    "c": "Subaru"
+  },
+  "544": {
+    "t": "¿Una insignia con una gema? Lo siento, pero no hemos visto nada parecido por aquí. Sin embargo...",
+    "c": "Anciano gigante"
+  },
+  "545": {
+    "t": "¿Sin embargo?",
+    "c": "Subaru"
+  },
+  "546": {
+    "t": "Tengo una cita más tarde hoy. Me dijeron que traerían mercancía de alta calidad. Podría ser justo lo que buscas.",
+    "c": "Anciano gigante",
+    "b": [
+      [
+        "Emocionarse",
+        "¿¡Es verdad!? ¡Sí! ¡Por fin la encontré!"
+      ],
+      [
+        "Reflexionar la situación",
+        "...O sea, ¿la insignia no llegará hasta más tarde?"
+      ]
+    ]
+  },
+  "547": {
+    "t": "¿No eres muy rápido para sacar conclusiones, chico? Aún no dije nada seguro.",
+    "c": "Anciano gigante"
+  },
+  "548": {
+    "t": "Solo que existe la posibilidad, eso es todo. Será mejor que te sientes y esperes.",
+    "c": "Anciano gigante"
+  },
+  "549": {
+    "t": "¿Qué es esto, sin ánimos, hermano mayor? ¡El impulso es clave en las negociaciones! ¡Si te menosprecian, no lograrás nada!",
+    "c": "Ricardo"
+  },
+  "550": {
+    "t": "Con ese tono tuyo... ¿espero que no me traigas problemas? Ya deberías saberlo mejor a estas alturas.",
+    "c": "Anciano gigante"
+  },
+  "551": {
+    "t": "¿Cabello plateado...? No he visto nada que resalte tanto.",
+    "c": "Anciano gigante"
+  },
+  "552": {
+    "t": "Oh, tal pasión juvenil es simplemente maravillosa. ¡Simplemente debemos ayudarlo de alguna manera!",
+    "c": "Wilhelm"
+  },
+  "553": {
+    "t": "¿Eh? Espera, ¿realmente va a estar bien...?",
+    "c": "Ferris"
+  },
+  "554": {
+    "t": "No te quitaré mucho tiempo, así que quédate quieto y déjame curarte. ¿Entendido?",
+    "c": "Ferris"
+  },
+  "555": {
+    "t": "Al escuchar que un objeto robado parecido a la insignia está programado para llegar a la casa de botín, Subaru se arma de valor, pero..."
+  },
+  "556": {
+    "t": "Y otra cosa, viejo. Esa persona con la que tienes una cita... ¿podría ser... una chica llamada Felt?",
+    "c": "Subaru"
+  },
+  "557": {
+    "t": "Vaya, ¿qué te parece? Incluso sabes el nombre de la ladrona. Parece que hiciste bien tu tarea.",
+    "c": "Anciano gigante"
+  },
+  "558": {
+    "t": "Sin embargo, si realmente podrás permitirte lo que sea que traigan... esa es una historia muy distinta, ¿sabes?",
+    "c": "Anciano gigante"
+  },
+  "559": {
+    "t": "Es inútil intentar evaluarme. ¡Después de todo, soy un tipo sin un centavo que vale por cien hombres!",
+    "c": "Subaru"
+  },
+  "560": {
+    "t": "¡Entonces no tenemos nada de qué hablar!",
+    "c": "Anciano gigante"
+  },
+  "561": {
+    "t": "¡No, espera! ¡En este mundo, existe un pequeño truco llamado trueque!",
+    "c": "Subaru"
+  },
+  "562": {
+    "t": "¿Oh, trueque, dices? ¿Qué clase de bienes de alto valor podría tener un tipo como tú?",
+    "c": "Anciano gigante",
+    "b": [
+      [
+        "Apelar a su orgullo",
+        "Viejo, ya que diriges un lugar como este, tienes buen ojo para el valor, ¿verdad? Mira mi ropa, ¿no notas nada?"
+      ],
+      [
+        "Hacerse el difícil",
+        "Tsk, tsk, tsk, no puedo revelar mis cartas tan fácilmente. ¡Pero si hablas bien de mí con Felt, eso es otra historia!"
+      ]
+    ]
+  },
+  "563": {
+    "t": "Noté tu atuendo extraño. Aún así, ya veo... dependiendo de lo que tengas, el trueque podría estar sobre la mesa.",
+    "c": "Anciano gigante"
+  },
+  "564": {
+    "t": "¡Oh, como esperaba! Tienes buen ojo para esto.",
+    "c": "Subaru"
+  },
+  "565": {
+    "t": "Aunque, me he estado preguntando esto desde hace un rato: ¿qué demonios es ese objeto extraño que tienes?",
+    "c": "Anciano gigante",
+    "b": [
+      [
+        "¿Un bocadillo?",
+        "¿Hm? ¡Oh, te refieres al potaje! Este es mi favorito, la mejor comida de todas."
+      ],
+      [
+        "¿Un teléfono celular?",
+        "¿Eh? ¿Te refieres a mi 'celular'? ¡Ni siquiera lo he sacado y ya lo has visto, viejo zorro!"
+      ]
+    ]
+  },
+  "566": {
+    "t": "¿La mejor...? No tengo la menor idea de lo que estás balbuceando, pero eso es lo que quiero ver. Vamos, entrégalo.",
+    "c": "Anciano gigante"
+  },
+  "567": {
+    "t": "Oye, oye, manéjalo con cuidado. Quizás no pueda comer nada igual en ningún otro lado. Bueno, aunque Mimi prácticamente se comió la mayor parte...",
+    "c": "Subaru"
+  },
+  "568": {
+    "t": "Hoh... Así que esto es comida... *Masticar, masticar*... Ya veo, un sabor misterioso. Va bien con el licor. Delicioso, delicioso...",
+    "c": "Anciano gigante"
+  },
+  "569": {
+    "t": "¿Verdad? ¿Verdad...? ¡Oye, no te lo comas todo tú solo! ¡Estás al mismo nivel que Mimi!",
+    "c": "Subaru"
+  },
+  "570": {
+    "t": "Bueno, no sé por qué planeas cambiarlo, pero puedes volver después de que llegue Felt.",
+    "c": "Anciano gigante"
+  },
+  "571": {
+    "t": "Rayos, se lo llevó... Bueno, entendido, recibido, me parece bien. Esperaré afuera tranquilamente.",
+    "c": "Subaru"
+  },
+  "572": {
+    "t": "——Tras haber entregado con éxito a Subaru en la casa de botín, Ricardo y Mimi caminaban por los barrios bajos."
+  },
+  "573": {
+    "t": "——Barrios bajos - Atardecer"
+  },
+  "574": {
+    "t": "¡Pon-kota♪ Pon-kota~♪ ¡Eso estuvo TAN súper delicioso~!",
+    "c": "Mimi"
+  },
+  "575": {
+    "t": "¡Ojalá la señorita y el jefe también lo hubieran probado~!",
+    "c": "Mimi"
+  },
+  "576": {
+    "t": "¡Jajajajaja, no te preocupes, no te preocupes! ¡Yo prefiero las cosas que van bien con el licor!",
+    "c": "Ricardo"
+  },
+  "577": {
+    "t": "Ya veo, ya veo~, ¡qué lástima! ¡Pero Mimi está satisfecha!",
+    "c": "Mimi"
+  },
+  "578": {
+    "t": "Oh, discúlpeme...",
+    "c": "Mujer de Negro"
+  },
+  "579": {
+    "t": "Vaya, mala mía~... ¡Guau! ¡Qué belleza tan impresionante!",
+    "c": "Ricardo"
+  },
+  "580": {
+    "t": "Fufu, aunque sea solo un halago, me alegra escucharlo.",
+    "c": "Mujer de Negro"
+  },
+  "581": {
+    "t": "Disculpe. Bueno, tengo prisa.",
+    "c": "Mujer de Negro"
+  },
+  "582": {
+    "t": "Vaya, qué belleza, totalmente fuera de lugar en los barrios bajos. Aún así... ese movimiento suyo, sin dejar ninguna apertura, me dio escalofríos.",
+    "c": "Ricardo"
+  },
+  "583": {
+    "t": "Me tensé por un segundo... Bueno, no es asunto nuestro, supongo. Muy bien, Mimi, vámonos——",
+    "c": "Ricardo"
+  },
+  "584": {
+    "t": "¡Mmm〜, mmmmmm〜!",
+    "c": "Mimi"
+  },
+  "585": {
+    "t": "¿Eh, Mimi? ¿Qué te pasa, por qué pones esa cara tan fea?",
+    "c": "Ricardo"
+  },
+  "586": {
+    "t": "¡La señora peligrosa! ¡Esa es totalmente una señora peligrosa!",
+    "c": "Mimi"
+  },
+  "587": {
+    "t": "¡Oye, espera! ¡Mimi!",
+    "c": "Ricardo"
+  },
+  "588": {
+    "t": "¡Vaya, no puedes ignorar los instintos de Mimi!",
+    "c": "Ricardo"
+  },
+  "589": {
+    "t": "¡Espera, Mimi! ¡No salgas corriendo sola!",
+    "c": "Ricardo"
+  },
+  "590": {
+    "t": "No tengo la menor idea de lo que estás hablando, pero ¿qué hay dentro de esa bolsa que llevas? Vamos, déjame ver.",
+    "c": "Anciano gigante"
+  },
+  "591": {
+    "t": "Tocando la fibra sensible de un viejo... Pero solo estoy aquí para mediar de manera justa, ¿sabes?",
+    "c": "Anciano gigante"
+  },
+  "592": {
+    "t": "...Viejo terco, tal como se ve.",
+    "c": "Subaru"
+  }
+}

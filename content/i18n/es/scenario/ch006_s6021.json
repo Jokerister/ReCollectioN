@@ -1,0 +1,615 @@
+{
+  "39627": {
+    "t": "――",
+    "c": "Dragón de tierra"
+  },
+  "76646": {
+    "t": "――――",
+    "c": "¿Quién?"
+  },
+  "33073": {
+    "t": "――",
+    "c": "Rem"
+  },
+  "64518": {
+    "t": "――――",
+    "c": "Subaru"
+  },
+  "54225": {
+    "t": "――――",
+    "c": "Viejo Rom"
+  },
+  "48757": {
+    "t": "――――",
+    "c": "Subaru"
+  },
+  "76382": {
+    "t": "――――",
+    "c": "Dragón de tierra"
+  },
+  "55888": {
+    "t": "――――",
+    "c": "Subaru"
+  },
+  "61634": {
+    "t": "――――",
+    "c": "Dragón de tierra"
+  },
+  "49741": {
+    "t": "――",
+    "c": "Patrasche"
+  },
+  "12001": {
+    "t": "――！",
+    "c": "Patrasche"
+  },
+  "78860": {
+    "t": "――――",
+    "c": "Subaru"
+  },
+  "61267": {
+    "t": "――",
+    "c": "Patrasche"
+  },
+  "18672": {
+    "t": "――",
+    "c": "Patrasche"
+  },
+  "19103": {
+    "t": "――――",
+    "c": "Patrasche"
+  },
+  "28697": {
+    "t": "――",
+    "c": "Patrasche"
+  },
+  "24933": {
+    "t": "――――",
+    "c": "Subaru"
+  },
+  "45120": {
+    "t": "――――",
+    "c": "Subaru"
+  },
+  "75437": {
+    "t": "――――",
+    "c": "Subaru"
+  },
+  "55044": {
+    "t": "――――",
+    "c": "Subaru"
+  },
+  "73055": {
+    "t": "――――",
+    "c": "Subaru"
+  },
+  "135": {
+    "t": "Es un método rápido, pero las cabezas de recompensa no caen del cielo.",
+    "c": "Subaru"
+  },
+  "136": {
+    "t": "Ni siquiera conseguimos una pista sólida sobre los movimientos del Culto de la Bruja, y no quiero tomar más desvíos.",
+    "c": "Subaru"
+  },
+  "137": {
+    "t": "¿¡La Bruja—!? ¡N-no digas ese nombre tan a la ligera!",
+    "c": "Un matón fuerte"
+  },
+  "138": {
+    "t": "Ya veo. Entonces olvídate.",
+    "c": "Subaru"
+  },
+  "140": {
+    "t": "Quién sabe cuándo será eso. De todos modos, no tienes ninguna forma de ganar dinero, ¿verdad?",
+    "c": "Viejo Rom"
+  },
+  "141": {
+    "t": "¿Por qué no piensas en ganarte el pan de forma honesta por estos lares y sacar algo de tu vida?",
+    "c": "Viejo Rom"
+  },
+  "143": {
+    "t": "No vine a que me dieran un sermón. Además, ¿con qué derecho lo dice el dueño de un almacén de mercancías robadas?",
+    "c": "Subaru"
+  },
+  "19600": {
+    "t": "Veneno.",
+    "c": "¿Quién?"
+  },
+  "80846": {
+    "t": "¡Guh...!",
+    "c": "Matón gordo"
+  },
+  "38314": {
+    "t": "—¡gh!",
+    "c": "Subaru"
+  },
+  "76": {
+    "t": "Junto con su compañera Patrasche, Subaru busca información sobre el Culto de la Bruja. Pero no encuentran nada, y terminan acampando en el bosque durante la noche..."
+  },
+  "77": {
+    "t": "— Bosque · Noche"
+  },
+  "78": {
+    "t": "No obtuvo ninguna información sobre el Culto de la Bruja; el día terminó en vano."
+  },
+  "79": {
+    "t": "Lo siento, Patrasche. Te hice correr todo el día, y esto es todo lo que tenemos para cenar.",
+    "c": "Subaru"
+  },
+  "80": {
+    "t": "Pero Patrasche no se come la Manzana que Subaru le ofrece."
+  },
+  "81": {
+    "t": "Al contrario, apunta su hocico hacia Subaru, instándolo a comerla."
+  },
+  "82": {
+    "t": "¿Qué? Mi parte está bien. He estado comiendo a escondidas cuando no mirabas.",
+    "c": "Subaru"
+  },
+  "83": {
+    "t": "—Bien, entonces la dividimos. Cuando hayas comido, vete a dormir de inmediato.",
+    "c": "Subaru"
+  },
+  "84": {
+    "t": "...A este ritmo, tanto Patrasche como yo estamos al límite.",
+    "c": "Subaru"
+  },
+  "85": {
+    "t": "No es que esté siguiendo el consejo del viejo Rom, pero necesito pensar en una forma de ganar dinero...",
+    "c": "Subaru"
+  },
+  "86": {
+    "t": "Desgastarse cuerpo y alma persiguiendo al Culto de la Bruja no hará realidad su venganza."
+  },
+  "87": {
+    "t": "Por más frustrante que sea, Subaru ha aprendido en estos veinte años que a veces los desvíos son necesarios."
+  },
+  "88": {
+    "t": "Aun así, el problema es cómo conseguir dinero.",
+    "c": "Subaru",
+    "b": [
+      [
+        "Ganarlo poco a poco",
+        "¿Tal vez debería buscar un trabajo honesto de medio tiempo?"
+      ],
+      [
+        "Apuntar a una fortuna rápida",
+        "¿Tal vez debería ir tras algunas cabezas de recompensa?"
+      ]
+    ]
+  },
+  "89": {
+    "t": "—¿Quién contrataría a alguien con esta pinta?",
+    "c": "Subaru"
+  },
+  "90": {
+    "t": "Maldita sea... ¿qué estoy haciendo siquiera...?",
+    "c": "Subaru"
+  },
+  "91": {
+    "t": "El tiempo simplemente pasa sin rumbo. Así han transcurrido estos veinte años."
+  },
+  "92": {
+    "t": "Irritado por su propia inutilidad, la frustración que siente como si le hirviera las entrañas lo saca de sí."
+  },
+  "93": {
+    "t": "Je..."
+  },
+  "94": {
+    "t": "Je, je, je. Je, je, je."
+  },
+  "95": {
+    "t": "Y cada vez que eso ocurre, esto es lo que siempre escucha: una alucinación auditiva que se burla de Subaru."
+  },
+  "96": {
+    "t": "Je, je, je. Je, je, je."
+  },
+  "97": {
+    "t": "—Cállate.",
+    "c": "Subaru"
+  },
+  "98": {
+    "t": "Subaru da una orden baja y afilada, haciendo que la alucinación desaparezca."
+  },
+  "99": {
+    "t": "Como en respuesta, la herida de su brazo izquierdo perdido palpite."
+  },
+  "100": {
+    "t": "Aprieta su prótesis con la mano derecha y espera pacientemente a que el dolor se alivie."
+  },
+  "101": {
+    "t": "Apareció de nuevo esta noche...",
+    "c": "Subaru"
+  },
+  "102": {
+    "t": "Por favor, no se fuerce, Subaru-kun.",
+    "c": "Rem"
+  },
+  "103": {
+    "t": "Ay... de verdad soy un egocéntrico sin remedio...",
+    "c": "Subaru"
+  },
+  "104": {
+    "t": "La chica frente a él es una alucinación. El propio Subaru sabe que es una ilusión producida por su cerebro."
+  },
+  "105": {
+    "t": "Aun así, Rem nunca deja de aparecer frente a Subaru cada noche."
+  },
+  "106": {
+    "t": "Ojalá Rem pudiera asumir el dolor de Subaru-kun en su lugar.",
+    "c": "Rem"
+  },
+  "107": {
+    "t": "No lo hagas. Este dolor es mío. No es algo que le cedería a nadie más.",
+    "c": "Subaru"
+  },
+  "108": {
+    "t": "La mansión del señor Roswaal está cerca.",
+    "c": "Rem"
+  },
+  "110": {
+    "t": "Estoy segura de que el señor Roswaal lo permitiría.",
+    "c": "Rem"
+  },
+  "111": {
+    "t": "Tomemos algunas cosas de la mansión que parezcan valer un buen precio.",
+    "c": "Rem"
+  },
+  "112": {
+    "t": "¿Tanto soy un pedazo de basura que no puedo ni tomar una decisión sin que la Rem que me inventé diga algo así...?",
+    "c": "Subaru"
+  },
+  "113": {
+    "t": "Mm... Subaru-kun no es para nada un sinvergüenza.",
+    "c": "Rem"
+  },
+  "114": {
+    "t": "—Solo cállate.",
+    "c": "Subaru"
+  },
+  "115": {
+    "t": "Sin embargo, parece que hay rumores de fantasmas, y eso es lo único que me preocupa.",
+    "c": "Rem"
+  },
+  "116": {
+    "t": "Incluso ahora que puedo hacer desaparecer la risa de ese tipo, tú eres la que no se desvanece.",
+    "c": "Subaru"
+  },
+  "117": {
+    "t": "Era una historia que escuchó de pasada mientras buscaba información sobre el Culto de la Bruja más temprano hoy."
+  },
+  "118": {
+    "t": "En la mansión del antiguo Margrave Mathers, una enorme cantidad de tesoro aún permanece intacta."
+  },
+  "119": {
+    "t": "Dicen que los fantasmas de quienes alguna vez vivieron en esas tierras custodian el tesoro."
+  },
+  "120": {
+    "t": "La que tengo enfrente ahora mismo es, después de todo, un poco igual.",
+    "c": "Subaru"
+  },
+  "121": {
+    "t": "Además, si es el fantasma que aparece por ahí—",
+    "c": "Subaru"
+  },
+  "122": {
+    "t": "Subaru piensa que le gustaría conocerlo."
+  },
+  "123": {
+    "t": "Ya se ha decidido. Para recaudar fondos, irá a la mansión de Roswaal."
+  },
+  "124": {
+    "t": "A ese lugar que ha evitado pisar durante estos últimos veinte años."
+  },
+  "125": {
+    "t": "Gracias por impulsarme... no es que vaya a decirlo en voz alta.",
+    "c": "Subaru"
+  },
+  "126": {
+    "t": "Qué decepción. Rem quería que Subaru-kun la elogiara.",
+    "c": "Rem"
+  },
+  "127": {
+    "t": "Por favor, haz tu mejor esfuerzo, Subaru-kun.",
+    "c": "Rem"
+  },
+  "128": {
+    "t": "Subaru-kun seguramente puede lograrlo. Rem siempre estará animándote a tu lado.",
+    "c": "Rem"
+  },
+  "129": {
+    "t": "—Rem.",
+    "c": "Subaru"
+  },
+  "130": {
+    "t": "Cuando levantó la vista, la ilusión de Rem había desaparecido de la vista de Subaru."
+  },
+  "131": {
+    "t": "—Ya no vengas.",
+    "c": "Subaru"
+  },
+  "132": {
+    "t": "Aunque dudo que me hagas caso aunque lo diga...",
+    "c": "Subaru"
+  },
+  "133": {
+    "t": "Ya no hay nadie aquí, ¿verdad?",
+    "c": "Rem"
+  },
+  "1": {
+    "t": "—Habiendo jurado venganza contra Petelgeuse, Subaru se alejó de Reinhard. Pasaron veinte años, y la historia comienza a moverse una vez más."
+  },
+  "2": {
+    "t": "—El almacén de botín, atardecer"
+  },
+  "3": {
+    "t": "Espérame aquí.",
+    "c": "¿Quién?"
+  },
+  "4": {
+    "t": "A las ratas gigantes,",
+    "c": "Voz de anciano"
+  },
+  "5": {
+    "t": "A la Ballena Blanca,",
+    "c": "Voz de anciano"
+  },
+  "6": {
+    "t": "Anzuelos,",
+    "c": "¿Quién?"
+  },
+  "8": {
+    "t": "Y a nuestro Dragón Perforador, nada menos,",
+    "c": "Voz de anciano"
+  },
+  "9": {
+    "t": "Maldito seas.",
+    "c": "¿Quién?"
+  },
+  "10": {
+    "t": "—Ha pasado un tiempo.",
+    "c": "Viejo Rom"
+  },
+  "11": {
+    "t": "Aquí tienes.",
+    "c": "Viejo Rom"
+  },
+  "12": {
+    "t": "—¿Qué clase de broma es esta?",
+    "c": "¿Quién?"
+  },
+  "13": {
+    "t": "Te queda bien, ¿no crees?",
+    "c": "Viejo Rom"
+  },
+  "14": {
+    "t": "Te dije que no necesito esa clase de cosas.",
+    "c": "¿Quién?"
+  },
+  "15": {
+    "t": "—Olvida eso. ¿Qué hay de información sobre él? No tiene por qué ser él; otro miembro del Culto de la Bruja está bien. ¿Encontraste alguna pista que conecte con él?",
+    "c": "Subaru"
+  },
+  "16": {
+    "t": "No tengo ninguna noticia sobre los miembros del Culto de la Bruja todavía.",
+    "c": "Viejo Rom"
+  },
+  "17": {
+    "t": "—¿Estás seguro?",
+    "c": "Subaru"
+  },
+  "18": {
+    "t": "No digo mentiras. Más importante aún, ¿cuándo vas a pagar la cuenta que tienes acumulada?",
+    "c": "Viejo Rom",
+    "b": [
+      [
+        "Responder con la verdad",
+        "No tengo nada de dinero."
+      ],
+      [
+        "Restarle importancia",
+        "Algún día."
+      ]
+    ]
+  },
+  "19": {
+    "t": "Preguntar fue una pérdida de tiempo. Nunca tienes dinero encima.",
+    "c": "Viejo Rom"
+  },
+  "20": {
+    "t": "Lo mismo que cuandoviniste por primera vez—",
+    "c": "Viejo Rom"
+  },
+  "22": {
+    "t": "No vine aquí a reminisciar.",
+    "c": "Subaru"
+  },
+  "23": {
+    "t": "Si no tienes ninguna información, me largo.",
+    "c": "Subaru"
+  },
+  "24": {
+    "t": "Qué impaciente eres. Incluso si hubiera conseguido información, no podría vendérsela a un cliente arruinado.",
+    "c": "Viejo Rom"
+  },
+  "25": {
+    "t": "La próxima vez, al menos trae suficiente para los intereses.",
+    "c": "Viejo Rom"
+  },
+  "26": {
+    "t": "—Bien, entendido.",
+    "c": "Subaru"
+  },
+  "27": {
+    "t": "Bueno, esperaré... sin esperar demasiado.",
+    "c": "Viejo Rom"
+  },
+  "28": {
+    "t": "¡Tch! ¡Te dije que te estés quieto!",
+    "c": "Matón gordo"
+  },
+  "30": {
+    "t": "¡Oye, sujeta bien ese lado!",
+    "c": "Un matón fuerte"
+  },
+  "31": {
+    "t": "Jejeje... Este tiene equipo gastado, pero es una gran y maldita presa.",
+    "c": "Un matón fuerte"
+  },
+  "32": {
+    "t": "Cuando Subaru salió del almacén de botín, dos hombres de aspecto sospechoso estaban a punto de robar el dragón terrestre en el que había viajado hasta allí."
+  },
+  "33": {
+    "t": "—Oigan.",
+    "c": "Subaru"
+  },
+  "34": {
+    "t": "¿Eh? ¿Qué quieres, niñato?",
+    "c": "Un matón fuerte"
+  },
+  "35": {
+    "t": "Esa es mi línea. ¿Tienen negocios con mi compañero?",
+    "c": "Subaru"
+  },
+  "36": {
+    "t": "Je, ¿con que esas tenemos...? ¡Entonces no tienes suerte!",
+    "c": "Matón gordo"
+  },
+  "37": {
+    "t": "Uno de los matones sacó un cuchillo de su cintura y atacó a Subaru sin previo aviso."
+  },
+  "39": {
+    "t": "Subaru detuvo el tajo del matón con su mano izquierda."
+  },
+  "40": {
+    "t": "Un agudo tañido de metal chocando contra metal resonó a su alrededor."
+  },
+  "41": {
+    "t": "—¿Q-Qué—!?",
+    "c": "Matón gordo"
+  },
+  "42": {
+    "t": "¿D-Desarmado...!?as",
+    "c": "Un matón fuerte"
+  },
+  "43": {
+    "t": "Los dos matones jadearon. Se habían dado cuenta de que el brazo izquierdo del hombre era una prótesis hecha de hierro."
+  },
+  "44": {
+    "t": "Vaya recibimiento, ¿eh?",
+    "c": "Subaru"
+  },
+  "45": {
+    "t": "Cuando Subaru apretó su puño de hierro, la hoja del cuchillo se arrugó en su interior."
+  },
+  "46": {
+    "t": "Oye—",
+    "c": "Un matón fuerte"
+  },
+  "47": {
+    "t": "S-Sí...",
+    "c": "Matón gordo"
+  },
+  "48": {
+    "t": "El matón regordete soltó el mango del cuchillo y retrocedió lejos de Subaru."
+  },
+  "49": {
+    "t": "L-Lo siento... O sea, había un dragón terrestre tan bueno, que yo solo, ya sabes...",
+    "c": "Matón gordo"
+  },
+  "52": {
+    "t": "Je... S-Sí. Ambos estamos desesperados por sobrevivir, así que déjanos ir, ¿sí?",
+    "c": "Un matón fuerte"
+  },
+  "53": {
+    "t": "Podría dejarlos ir, pero eso requeriría una compensación adecuada, ¿no creen?",
+    "c": "Subaru"
+  },
+  "54": {
+    "t": "¿C-Compensación...?",
+    "c": "Matón gordo",
+    "b": [
+      [
+        "Dinero",
+        "Para empezar, ¿por qué no me pagan por las molestias?"
+      ],
+      [
+        "Información",
+        "Si saben algo sobre esos miembros del Culto de la Bruja, hablen."
+      ]
+    ]
+  },
+  "56": {
+    "t": "¡S-Si tuviéramos dinero, no estaríamos intentando robar un dragón terrestre!",
+    "c": "Un matón fuerte"
+  },
+  "57": {
+    "t": "Bueno, supongo que es verdad. Entonces olvídenlo.",
+    "c": "Subaru"
+  },
+  "58": {
+    "t": "¿E-Estamos bien? Entonces ya nos vamos...",
+    "c": "Matón gordo"
+  },
+  "59": {
+    "t": "Hagan lo que quieran ahora... Patrasche.",
+    "c": "Subaru"
+  },
+  "60": {
+    "t": "¿Eh?",
+    "c": "Un matón fuerte"
+  },
+  "61": {
+    "t": "Mientras la pareja retrocedía a pasos cortos, el dragón terrestre de Subaru propinó una fuerte patada."
+  },
+  "62": {
+    "t": "¡Gwoh!",
+    "c": "Matón gordo"
+  },
+  "63": {
+    "t": "¡Maldición...! ¡Me las pagarás!",
+    "c": "Un matón fuerte"
+  },
+  "64": {
+    "t": "Maldiciendo, los hombres huyeron."
+  },
+  "65": {
+    "t": "—Vaya, ¿la seguridad no ha empeorado desde antes?",
+    "c": "Subaru"
+  },
+  "66": {
+    "t": "Perdón por eso, Patrasche. ¿Te duele algo?",
+    "c": "Subaru"
+  },
+  "67": {
+    "t": "Como si quisiera decir que no era nada, Patrasche lamió la mejilla de Subaru."
+  },
+  "68": {
+    "t": "Basta, eso hace cosquillas.",
+    "c": "Subaru"
+  },
+  "69": {
+    "t": "Subaru acarició a Patrasche y luego subió a su lomo."
+  },
+  "70": {
+    "t": "Vamos, Patrasche.",
+    "c": "Subaru"
+  },
+  "71": {
+    "t": "Han estado ocultándose últimamente. Deberían hacer su movimiento pronto.",
+    "c": "Subaru"
+  },
+  "72": {
+    "t": "Definitivamente los vamos a atrapar, sin duda.",
+    "c": "Subaru"
+  },
+  "73": {
+    "t": "Como si resonara con los sentimientos de Subaru, Patrasche dio un relincho lleno de energía."
+  },
+  "74": {
+    "t": "Incluso después de veinte años, la llama de la venganza que ardía en su interior no se había apagado."
+  },
+  "75": {
+    "t": "Habiendo domado la rabia desgarradora del día en que se separó del 'Santo de la Espada' con una locura fría y calculadora, Natsuki Subaru seguía en Lugunica."
+  }
+}

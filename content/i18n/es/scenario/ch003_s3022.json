@@ -1,0 +1,421 @@
+{
+  "38114": {
+    "t": "――¡!",
+    "c": "Subaru"
+  },
+  "31446": {
+    "t": "――――",
+    "c": "Jefe de celda"
+  },
+  "1": {
+    "t": "--Manteniéndose alerta contra el jefe de la prisión, pasa el tiempo hasta que Subaru llega al séptimo día en el que murió anteriormente."
+  },
+  "2": {
+    "t": "--Sala de visitas de la Prisión Gilmore - Día"
+  },
+  "3": {
+    "t": "Esos trajes de prisionero te quedan muy bien. Supongo que esto se siente como si finalmente hubieras encontrado tu hogar para siempre.",
+    "c": "Ram"
+  },
+  "4": {
+    "t": "Esto no es precisamente algo de risa, así que ¿qué tal si te ahorras los sarcasmos?",
+    "c": "Subaru"
+  },
+  "5": {
+    "t": "......Aun así, esto es toda una sorpresa. Jamás esperé que Ram viniera a visitarme.",
+    "c": "Subaru"
+  },
+  "6": {
+    "t": "(Esto no pasó la última vez... ¿Cambió algo...?)",
+    "c": "Subaru"
+  },
+  "7": {
+    "t": "Rem mencionó que cada vez que Barusu va de visita, insiste en su inocencia, así que sentía un poco de curiosidad.",
+    "c": "Ram"
+  },
+  "8": {
+    "t": "Además, Rem actualmente está atendiendo a la Lady Emilia y no puede moverse de ahí.",
+    "c": "Ram"
+  },
+  "9": {
+    "t": "¡¿Le pasó algo a Emilia?!",
+    "c": "Subaru"
+  },
+  "10": {
+    "t": "Idiota. Si le hubiera pasado algo a Lady Emilia, no estaría en un lugar como este.",
+    "c": "Ram"
+  },
+  "11": {
+    "t": "Ah, bueno, supongo que es verdad...",
+    "c": "Subaru"
+  },
+  "12": {
+    "t": "Sin embargo, es verdad que hay algunos movimientos sospechosos en la Capital Real.",
+    "c": "Ram"
+  },
+  "13": {
+    "t": "Sospechosos... Ricardo y los demás también dijeron que Anastasia-san mencionó algo así.",
+    "c": "Subaru"
+  },
+  "14": {
+    "t": "Esa es también una de las razones por las que la reinvestigación del caso de Barusu no está avanzando.",
+    "c": "Ram"
+  },
+  "15": {
+    "t": "Ya veo... No está muy claro, pero están en máxima alerta, eh...",
+    "c": "Subaru"
+  },
+  "16": {
+    "t": "Se siente como si estuviéramos constantemente a la zaga. ¿No hay nada que el propio Barusu haya notado?",
+    "c": "Ram"
+  },
+  "17": {
+    "t": "(¡Se dio cuenta de mi S.O.S. y pensó que podría averiguar algo... Como se esperaba de mi gran hermana!)",
+    "c": "Subaru"
+  },
+  "18": {
+    "t": "(Pero...)",
+    "c": "Subaru"
+  },
+  "19": {
+    "t": "También creo que esta es una situación extraña. Pero no tengo idea de qué es realmente.",
+    "c": "Subaru"
+  },
+  "20": {
+    "t": "Qué denso.",
+    "c": "Ram",
+    "b": [
+      [
+        "Ser sarcástico",
+        "¡Contén las ganas de decir 'Los dos estamos igual de perdidos, ¿no...?!'"
+      ],
+      [
+        "Deprimirse",
+        "¿Me puedes culpar...? Ya estoy abrumado viviendo en una prisión desconocida..."
+      ]
+    ]
+  },
+  "21": {
+    "t": "Lo estás diciendo en voz alta, lo que significa que no te lo estás guardando para nada.",
+    "c": "Ram"
+  },
+  "22": {
+    "t": "¡Ja!",
+    "c": "Ram"
+  },
+  "23": {
+    "t": "Bueno, como sea. Sabía que esperar algo de Barusu sería una pérdida de tiempo.",
+    "c": "Ram"
+  },
+  "24": {
+    "t": "De todos modos, como expliqué, va a tomar un poco más de tiempo sacar a Barusu de aquí, así que prepárate.",
+    "c": "Ram"
+  },
+  "25": {
+    "t": "Entendido... De todos modos, gracias por venir.",
+    "c": "Subaru"
+  },
+  "26": {
+    "t": "Y sobre el bocadillo que Rem te hizo para llevar――",
+    "c": "Ram"
+  },
+  "27": {
+    "t": "¡Oh, trajiste un poco hoy también! Siempre eres tan buena conmigo...",
+    "c": "Subaru"
+  },
+  "28": {
+    "t": "Ram tuvo hambre en el camino hacia acá y se lo comió, así que no queda nada para Barusu.",
+    "c": "Ram"
+  },
+  "29": {
+    "t": "¡¿Eres un oni?! ¡No, espera, literalmente eres un oni!",
+    "c": "Subaru"
+  },
+  "30": {
+    "t": "--Aparte de la visita de Ram, las cosas no son diferentes a la última vez, sin pistas reales de las que hablar. Subaru simplemente intenta centrarse en sobrevivir."
+  },
+  "31": {
+    "t": "--Celda de Subaru - Noche"
+  },
+  "32": {
+    "t": "(La séptima noche... La última vez, fue aquí cuando me arrojaron a la celda de aislamiento y me mataron...)",
+    "c": "Subaru"
+  },
+  "33": {
+    "t": "(Todavía no tengo idea de por qué me mataron, o quién fue el culpable...)",
+    "c": "Subaru"
+  },
+  "34": {
+    "t": "Cálmate... Tal como están las cosas ahora, el viejo está cerca, y hay otro prisionero en la celda de al lado.",
+    "c": "Subaru"
+  },
+  "35": {
+    "t": "El culpable no debería poder hacer nada demasiado descarado...",
+    "c": "Subaru"
+  },
+  "36": {
+    "t": "Solo quédate en la esquina y mantén un perfil bajo para que no me arrastren a la celda de aislamiento...",
+    "c": "Subaru"
+  },
+  "37": {
+    "t": "¿Es eso un guardia haciendo patrulla? Mierda, nuestras miradas se cruzaron...",
+    "c": "Subaru"
+  },
+  "38": {
+    "t": "Qué pasa, 459... Acobardándote en la esquina de esa manera, ¿tienes dolor de estómago?",
+    "c": "Guardia gordo",
+    "b": [
+      [
+        "Ser energético",
+        "¡No, no, estoy totalmente bien! ¡Sano como un roble, señor!"
+      ],
+      [
+        "Actuar natural",
+        "¿Eh? No, no es nada de eso."
+      ]
+    ]
+  },
+  "39": {
+    "t": "No me parece que tengas energía de verdad. Ven aquí. Te examinaré.",
+    "c": "Guardia gordo"
+  },
+  "40": {
+    "t": "¿En serio? Ven aquí un segundo. Voy a revisar.",
+    "c": "Guardia gordo"
+  },
+  "41": {
+    "t": "¿Eh...?",
+    "c": "Subaru"
+  },
+  "42": {
+    "t": "¡Date prisa!",
+    "c": "Guardia gordo"
+  },
+  "43": {
+    "t": "¡B-Bien, ya voy!",
+    "c": "Subaru"
+  },
+  "44": {
+    "t": "(¿Qué es esto? ¿Por qué se ponen tan insistentes? Maldición, no puedo defenderme, pero...)",
+    "c": "Subaru"
+  },
+  "45": {
+    "t": "...¿No puedes dormir bien? Te ves terrible.",
+    "c": "Guardia gordo"
+  },
+  "46": {
+    "t": "Nací con esta cara... ¿P-Puedo irme ya?",
+    "c": "Subaru"
+  },
+  "47": {
+    "t": "No, no puedes. No puedes dormir bien compartiendo celda con el 231, ¿verdad? Te prepararé una celda solitaria especial.",
+    "c": "Guardia gordo"
+  },
+  "48": {
+    "t": "¡¿Ja?!- ¡Espera un segundo! E-Eso significa...",
+    "c": "Subaru"
+  },
+  "49": {
+    "t": "¡No hay necesidad de ser tímido! Ahora sal de aquí.",
+    "c": "Guardia gordo"
+  },
+  "50": {
+    "t": "¡N-No, espera! ¡Venga, déjame en paz!",
+    "c": "Subaru"
+  },
+  "51": {
+    "t": "¿Dejarte en qué? Te digo que te voy a guiar a una habitación acogedora.",
+    "c": "Guardia gordo"
+  },
+  "52": {
+    "t": "¡O-Oye, solo estás mirando! ¡Podrías ayudarme, ya sabes!",
+    "c": "Subaru"
+  },
+  "53": {
+    "t": "¡Jajajajaja! Ese tipo conoce su lugar. No interfiere con lo que hacemos.",
+    "c": "Guardia gordo"
+  },
+  "54": {
+    "t": "Considérate desafortunado y acéptalo.",
+    "c": "Jefe de celda"
+  },
+  "55": {
+    "t": "¡Im...!",
+    "c": "Subaru"
+  },
+  "56": {
+    "t": "Hay que poner un ejemplo con los prisioneros. Y nosotros los guardias necesitamos desahogarnos un poco. ¿Entiendes eso, verdad?",
+    "c": "Guardia gordo"
+  },
+  "57": {
+    "t": "¡I-Ustedes, bastardos...!",
+    "c": "Subaru"
+  },
+  "58": {
+    "t": "¡Solo sal! ¿O debo dejarte inamovible y llevarte cargando?",
+    "c": "Guardia gordo"
+  },
+  "59": {
+    "t": "--Celda de aislamiento de la Prisión Gilmore - Noche"
+  },
+  "60": {
+    "t": "¡Maldición! ¡¿Por qué siempre termina así...?!",
+    "c": "Subaru"
+  },
+  "61": {
+    "t": "¿Hice algo? No, eso no es... ¡Inventaron por completo una excusa para tirarme a la celda de aislamiento...!",
+    "c": "Subaru"
+  },
+  "62": {
+    "t": "Hablaron de dar un ejemplo conmigo, pero eso no es todo. ¡Toda esta secuencia está amañada...!",
+    "c": "Subaru"
+  },
+  "63": {
+    "t": "Justo como la última vez, me han arrojado a la celda de aislamiento. ¡A este ritmo, yo...!",
+    "c": "Subaru"
+  },
+  "64": {
+    "t": "¡Si me tiran a un lugar como este, estoy completamente atrapado como una rata...!",
+    "c": "Subaru"
+  },
+  "65": {
+    "t": "¿No hay nada? ¡Cualquier forma de darle la vuelta a esto...!",
+    "c": "Subaru"
+  },
+  "66": {
+    "t": "¡T-Tú eres el de aquel entonces...!",
+    "c": "Subaru"
+  },
+  "67": {
+    "t": "¡¿Guh...?! ¡G-Gaaaaaaah...!",
+    "c": "Subaru"
+  },
+  "68": {
+    "t": "¡Esto es malo...! ¡A este ritmo, no podré moverme pronto, y entonces otra vez...!",
+    "c": "Subaru"
+  },
+  "69": {
+    "t": "Antes de que la electricidad del collar lo paralizara por completo, Subaru agarró los barrotes de hierro ajustados en el marco de la ventana de la celda de aislamiento."
+  },
+  "70": {
+    "t": "Cuando te alcanza la caída de un rayo, llevar metal aumenta tu tasa de supervivencia porque la electricidad tiende a fluir hacia el metal."
+  },
+  "71": {
+    "t": "¡La trivia que recordaba a medias de un programa educativo de cuando era niño le resultó útil! Sin embargo, ni siquiera se le concedió una fracción de segundo para celebrarlo."
+  },
+  "72": {
+    "t": "¡A-Aah, agah! ¡Uaaaaaah!",
+    "c": "Subaru"
+  },
+  "73": {
+    "t": "(¡Duele, duele...! ¡Que se acabe ya... No pienses, no pienses en nada...!)",
+    "c": "Subaru"
+  },
+  "74": {
+    "t": "¿Qué significa el olor a quemado que emana de todo su cuerpo sobre en qué estado se encuentra ahora mismo?"
+  },
+  "75": {
+    "t": "Apaga todo pensamiento, aprieta los dientes con todas sus fuerzas y aguanta."
+  },
+  "76": {
+    "t": "¡(Duele, duele duele duele duele duele duele duele duele duele duele duele duele duele duele duele!)",
+    "c": "Subaru"
+  },
+  "77": {
+    "t": "¡Aah, aaaaah! ¡Uoek! ¡U-Ueeek!",
+    "c": "Subaru"
+  },
+  "78": {
+    "t": "¡Tch, no ensucies!",
+    "c": "¿Quién?"
+  },
+  "79": {
+    "t": "¡Caray, hacerme pasar por todo esto...! Estoy ocupado esta noche. No me hagas perder el tiempo.",
+    "c": "Guardia gordo"
+  },
+  "80": {
+    "t": "¡Ah...! ¡T-Tú... Tú...!",
+    "c": "Subaru"
+  },
+  "81": {
+    "t": "Je, no sé cómo aguantaste eso, pero de todos modos ya no te puedes mover como es debido.",
+    "c": "Guardia gordo"
+  },
+  "82": {
+    "t": "Ja... ¿Me vas a matar... con ese cuchillo...?",
+    "c": "Subaru"
+  },
+  "83": {
+    "t": "Sí. No importa cuánto te hayas esforzado en aguantar, el resultado no cambia. Qué esfuerzo tan desperdiciado.",
+    "c": "Guardia gordo"
+  },
+  "84": {
+    "t": "¿Qu-Qué demonios hice yo...!",
+    "c": "Subaru"
+  },
+  "85": {
+    "t": "Dijiste cosas innecesarias y causaste problemas extra, eso es lo que hiciste.",
+    "c": "Guardia gordo"
+  },
+  "86": {
+    "t": "Qu... Corta la mi――",
+    "c": "Subaru"
+  },
+  "87": {
+    "t": "Azotando su cuerpo maltrecho, Subaru hizo un último intento desesperado de resistencia."
+  },
+  "88": {
+    "t": "Su embestida con todas sus fuerzas no logró ni desequilibrar al oponente, y sintió una ola de calor en su abdomen adormecido."
+  },
+  "89": {
+    "t": "¡Gah...!",
+    "c": "Subaru"
+  },
+  "90": {
+    "t": "Honestamente, me encantaría tomarme mi tiempo y torturarte más... pero estoy ocupado esta noche, así que te libraré de tu sufrimiento.",
+    "c": "Guardia gordo"
+  },
+  "91": {
+    "t": "(Ah…… No, no, no, no……! No quiero morir, no quiero morir, no quiero morir, no quiero morir, no quiero morir, no quiero morir)",
+    "c": "Subaru"
+  },
+  "92": {
+    "t": "No llores. De todos estás quemado por completo, no hay forma de que sobrevivas a esto. Matarte es un acto de piedad.",
+    "c": "Guardia gordo"
+  },
+  "93": {
+    "t": "¡Ghaaaahhh!",
+    "c": "Subaru"
+  },
+  "94": {
+    "t": "¿No soy demasiado amable?",
+    "c": "Guardia gordo"
+  },
+  "95": {
+    "t": "Ah, ah……!",
+    "c": "Subaru"
+  },
+  "96": {
+    "t": "Con un cuchillo clavado directo en el corazón, el cuerpo de Subaru, cubierto de sangre y vómito, dejó de moverse."
+  },
+  "97": {
+    "t": "Dilo. Di que soy amable.",
+    "c": "Guardia gordo"
+  },
+  "98": {
+    "t": "Honestamente pensé... no, estaba segura de que Barusu tenía antecedentes penales.",
+    "c": "Ram"
+  },
+  "99": {
+    "t": "¿En qué parte un manojo de pura benevolencia como yo parece tenerlos?!",
+    "c": "Subaru"
+  },
+  "74534": {
+    "t": "――¡Gh!",
+    "c": "Subaru"
+  },
+  "30225": {
+    "t": "――Ah.",
+    "c": "Subaru"
+  }
+}

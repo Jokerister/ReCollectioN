@@ -3,7 +3,7 @@
 
 # Re:Zero Lost in Memories — ReCollectioN
 
-A fan-made **Windows desktop**, **Android**, **macOS**, and **Linux / Steam Deck** edition of the offline story viewer featuring complete English and Russian localization alongside the original Japanese, redesigned launchers, and visual novel quality-of-life enhancements.
+A fan-made **Windows desktop**, **Android**, **macOS**, and **Linux / Steam Deck** edition of the offline story viewer featuring complete English, Russian, and Spanish (LatAm) localization alongside the original Japanese, redesigned launchers, and visual novel quality-of-life enhancements.
 
 Download the latest build for your platform from the **[Download Page](https://jokerister.github.io/ReCollectioN/)** or **[GitHub Releases](https://github.com/Jokerister/ReCollectioN/releases)**.
 
@@ -14,14 +14,14 @@ Download the latest build for your platform from the **[Download Page](https://j
 
 ## Features
 
-### Complete Localization (Japanese · English · Russian)
-- **Full Story Coverage:** All **724 playable sections** translated into English and Russian (all 268 main-story sections plus all 456 side-story, event, quest, tutorial, and transcendent sections), with live switching between `JP`, `EN`, and `RU` at any time. The translations were produced with AI assistance and are still being reviewed for accuracy and character voice.
+### Complete Localization (Japanese · English · Russian · Spanish)
+- **Full Story Coverage:** All **724 playable sections** translated into **English, Russian, and Spanish (LatAm)** (all 268 main-story sections plus all 456 side-story, event, quest, tutorial, and transcendent sections), with live switching between `JP`, `EN`, `RU`, and `ES` at any time. Fan translations are continuously refined for accuracy and character voice.
 - **Complete Interface & Metadata:** Localized menus, character names, gallery cards and voice captions, unlock conditions, lock keys, story video subtitles, and desktop/mobile controls.
 - **20 Unreleased Gallery Cards:** Full support for the 20 unreleased official gallery illustrations introduced in Kumiko7 `rezelos-port` v1.2 with localized tab, badges, and card titles.
 - **Proportional Cyrillic & Latin Typography:** Custom `LatinCyr` bitmap font atlases, space-aware line wrapping, localized choice auto-sizing, hold-`J` Japanese text peek, and optional dual-language backlog.
 
 ### Desktop & Android Launchers
-- **Atmospheric Launch Experience:** Memory Corridor artwork with gentle looping title music (with a mute toggle that remembers your preference) and automatic display language detection (`EN / RU / JA`), plus cross-platform notifications linking the Windows and Android builds.
+- **Atmospheric Launch Experience:** Memory Corridor artwork with gentle looping title music (with a mute toggle that remembers your preference) and automatic display language detection (`EN / RU / ES / JA`), plus cross-platform notifications linking the Windows and Android builds.
 - **Local Game Data & Verification:** Point the launcher to your local extracted game data folder, verify file integrity, and keep your game files and saves intact across updates.
 - **Automatic Add-On & Launcher Updates:** New localization releases and Windows launcher improvements update directly inside the launch screen while keeping your game files and saves intact.
 - **Android Foreground Service & Collapsible Tools:** Android setup and add-on updates run in a foreground service with notification progress and **Cancel** support; secondary utilities (**Storage**, **Open in browser**, **Choose game folder**, and **Diagnostics**) stay neatly tucked under **More ▾**.
@@ -46,12 +46,12 @@ Download the latest build for your platform from the **[Download Page](https://j
 > Your installed game, settings, and save profile live in the `Local/` folder next to `ReCollectioN.exe`. Keep `Local/` with the executable if you move the folder.
 
 > [!NOTE]
-> The v0.4.19 Windows launcher is unsigned. Windows SmartScreen may report an unknown publisher. Download from this repository's Releases page and compare the ZIP with its `.zip.sha256` file to verify that it matches the published archive. You can also use the cross-platform browser edition below with your security settings in place.
+> The v0.5.0 Windows launcher is unsigned. Windows SmartScreen may report an unknown publisher. Download from this repository's Releases page and compare the ZIP with its `.zip.sha256` file to verify that it matches the published archive. You can also use the cross-platform browser edition below with your security settings in place.
 
 ### Cross-Platform Browser Edition (Windows)
 
 1. Install [Node.js](https://nodejs.org/) if needed.
-2. Download [`ReCollectioN-0.4.19-macOS-Linux-Browser.zip`](https://github.com/Jokerister/ReCollectioN/releases/download/v0.4.19/ReCollectioN-0.4.19-macOS-Linux-Browser.zip) and extract the entire ZIP.
+2. Download [`ReCollectioN-0.5.0-macOS-Linux-Browser.zip`](https://github.com/Jokerister/ReCollectioN/releases/download/v0.5.0/ReCollectioN-0.5.0-macOS-Linux-Browser.zip) and extract the entire ZIP.
 3. Run `Play-in-browser.bat`. On first launch, enter the path to your local extracted game data folder (`viewer/public`). The path is remembered automatically for future launches.
 4. Keep the terminal window open while playing.
 
@@ -62,21 +62,26 @@ The cross-platform bundle includes the viewer and translation. Saves are stored 
 ## Quick Start (macOS, Linux & Steam Deck)
 
 > [!TIP]
-> Running on Mac, Linux, or Steam Deck requires **Node.js** and a Chromium-based browser (**Google Chrome**, **Chromium**, **Brave**, **Edge**) or **Firefox** for full `.ogg` audio and `.webm` video support *(Safari on macOS lacks Ogg audio support)*.
+> Running on Mac, Linux, or Steam Deck requires a Chromium-based browser (**Google Chrome**, **Chromium**, **Brave**, **Edge**) or **Firefox** for full `.ogg` audio and `.webm` video support *(Safari on macOS lacks Ogg audio support)*.
 
-### macOS (Apple Silicon & Intel)
+### Native Launcher (Recommended — No Node.js Required)
+
+- **macOS (Apple Silicon & Intel):** Download **`ReCollectioN-macos-universal.dmg`** from the **[Download Page](https://jokerister.github.io/ReCollectioN/)** or **[Releases](https://github.com/Jokerister/ReCollectioN/releases)**, drag **ReCollectioN.app** to Applications *(on first launch, **Right-click → Open** or allow in **System Settings → Privacy & Security**)*, choose your local `viewer/public` folder, and click **Install → Play**.
+- **Linux & Steam Deck:** Download **`ReCollectioN-linux-x64.AppImage`** from the **[Download Page](https://jokerister.github.io/ReCollectioN/)** or **[Releases](https://github.com/Jokerister/ReCollectioN/releases)**, mark it executable (`chmod +x ReCollectioN-linux-x64.AppImage`), run it, choose your local `viewer/public` folder, and click **Install → Play**. Can be added directly to Steam as a Non-Steam Game in Gaming Mode.
+
+### Cross-Platform Browser Edition (macOS — Node.js)
 
 1. Install [Node.js](https://nodejs.org/) *(or `brew install node`)* and **Google Chrome** or **Firefox**.
-2. Download [`ReCollectioN-0.4.19-macOS-Linux-Browser.zip`](https://github.com/Jokerister/ReCollectioN/releases/download/v0.4.19/ReCollectioN-0.4.19-macOS-Linux-Browser.zip) and extract it to any folder.
+2. Download [`ReCollectioN-0.5.0-macOS-Linux-Browser.zip`](https://github.com/Jokerister/ReCollectioN/releases/download/v0.5.0/ReCollectioN-0.5.0-macOS-Linux-Browser.zip) and extract it to any folder.
 3. Double-click **`Play-on-macOS.command`**.
    - *macOS 12–14*: if blocked on first launch, **Right-click → Open** once.
    - *macOS 15 Sequoia+*: click **Done** on the warning, open **System Settings → Privacy & Security → Open Anyway**, or run `xattr -d com.apple.quarantine Play-on-macOS.command` once in Terminal.
 4. On first launch, enter the path to your local extracted `viewer/public` folder. The launcher automatically opens Chrome/Firefox and remembers your game data path for all future runs.
 
-### Linux & Steam Deck
+### Cross-Platform Browser Edition (Linux & Steam Deck — Node.js)
 
 1. Install **Node.js** and a browser (`google-chrome`, `chromium`, `brave`, `microsoft-edge`, or `firefox`; Flatpak browsers are auto-detected too).
-2. Download and extract [`ReCollectioN-0.4.19-macOS-Linux-Browser.zip`](https://github.com/Jokerister/ReCollectioN/releases/download/v0.4.19/ReCollectioN-0.4.19-macOS-Linux-Browser.zip).
+2. Download and extract [`ReCollectioN-0.5.0-macOS-Linux-Browser.zip`](https://github.com/Jokerister/ReCollectioN/releases/download/v0.5.0/ReCollectioN-0.5.0-macOS-Linux-Browser.zip).
 3. Run **`./Play-on-Linux-SteamDeck.sh`** from a terminal *(or pass `--base /path/to/viewer/public`)* and provide the path to your local extracted `viewer/public` folder on first run.
 4. **Steam Deck Gaming Mode:** Add `Play-on-Linux-SteamDeck.sh` to Steam as a Non-Steam Game *(from Desktop Mode → Steam → Add a Non-Steam Game)*. When launched from Gaming Mode, it automatically opens a fullscreen Chromium `--app` window (close or exit cleanly via Steam's Stop/Exit button).
 
@@ -84,7 +89,7 @@ The cross-platform bundle includes the viewer and translation. Saves are stored 
 
 ## Quick Start (Android)
 
-1. Download **`ReCollectioN-Android-0.2.19.apk`** from **[Releases](https://github.com/Jokerister/ReCollectioN/releases)** *(requires **Android 8.0+** and an up-to-date **Android System WebView**; optionally verify the APK against `.apk.sha256`)*.
+1. Download **`ReCollectioN-Android-0.2.20.apk`** from **[Releases](https://github.com/Jokerister/ReCollectioN/releases)** *(requires **Android 8.0+** and an up-to-date **Android System WebView**; optionally verify the APK against `.apk.sha256`)*.
 2. Install the APK on your device. Installing a newer APK over an older ReCollectioN release keeps your installed game files and saves intact *(keep the same signing key across upgrades)*.
 3. Open **ReCollectioN**, import your local `viewer/public` folder via **More ▾ → Choose game folder**, and tap **Install** to apply the localization add-on. Setup runs in a foreground notification service with **Cancel** support.
 4. Tap **Play** once setup finishes — the game runs completely offline in Android WebView.
@@ -112,7 +117,7 @@ See [android/README.md](android/README.md) for additional Android details and bu
 | `V` | Replay current voice line |
 | `H` / Middle-Click | Hide / show UI |
 | `Right-drag` / `Wheel` / `R` *(Home Hide UI)* | Move, zoom (`0.2×–4.5×`), or reset character position |
-| `F2` | Cycle language (`JP` / `EN` / `RU`) |
+| `F2` | Cycle language (`JP` / `EN` / `RU` / `ES`) |
 | `F5` / `F9` | Quick Save / Quick Load |
 | `A` / `S` | Toggle Auto-Read / ×5 Speed |
 | `F` | Toggle Fullscreen |
@@ -138,7 +143,7 @@ Requires Windows x64, **.NET 8 SDK**, **Node.js + npm**, **Python 3.10+** (`tool
 
 ```powershell
 python -m pip install -r tools/requirements.txt
-.\Build-Release.ps1 -Version 0.4.19
+.\Build-Release.ps1 -Version 0.5.0
 ```
 
 The build writes the Windows and browser ZIPs and their `.sha256` files into `out/`. The Windows ZIP bundles the launcher, translated add-on, release catalog, third-party notices, and standalone `7za.exe` with its source archive. The browser ZIP bundles the viewer, translated add-on, and the two readable launch scripts. No copyrighted game media or raw game data is stored in this repository.
@@ -148,7 +153,7 @@ The build writes the Windows and browser ZIPs and their `.sha256` files into `ou
 Requires **JDK 11+**, **Android SDK Platform & Build Tools 31**, and **Node.js + npm** *(see [android/README.md](android/README.md) for signing options)*:
 
 ```powershell
-.\android\Build-Debug.ps1 -ViewerVersion 0.4.19
+.\android\Build-Debug.ps1 -ViewerVersion 0.5.0
 ```
 
 Outputs `out\ReCollectioN-Android-<version>.apk` and its `.sha256` checksum.

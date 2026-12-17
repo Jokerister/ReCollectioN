@@ -1,0 +1,975 @@
+{
+  "90": {
+    "t": "――!?",
+    "c": "Subaru"
+  },
+  "28762": {
+    "t": "――――",
+    "c": "Julius"
+  },
+  "54271": {
+    "t": "――――",
+    "c": "Wilhelm"
+  },
+  "17810": {
+    "t": "――――",
+    "c": "Ferris"
+  },
+  "61769": {
+    "t": "――――",
+    "c": "Seguidor del Culto de la Bruja"
+  },
+  "54675": {
+    "t": "――――",
+    "c": "Seguidor del Culto de la Bruja"
+  },
+  "67508": {
+    "t": "――――",
+    "c": "Seguidor del Culto de la Bruja"
+  },
+  "73985": {
+    "t": "――――――",
+    "c": "Otro seguidor del Culto de la Bruja"
+  },
+  "78760": {
+    "t": "――――――――",
+    "c": "Otro cultista de la Bruja"
+  },
+  "74968": {
+    "t": "――――",
+    "c": "Julius"
+  },
+  "12326": {
+    "t": "――――",
+    "c": "Anastasia"
+  },
+  "43093": {
+    "t": "――！",
+    "c": "Otro seguidor del Culto de la Bruja"
+  },
+  "53854": {
+    "t": "――――！",
+    "c": "Otro cultista de la Bruja"
+  },
+  "15638": {
+    "t": "――――",
+    "c": "Subaru"
+  },
+  "75254": {
+    "t": "――――",
+    "c": "Anastasia"
+  },
+  "38547": {
+    "t": "――――",
+    "c": "Subaru"
+  },
+  "61206": {
+    "t": "――――",
+    "c": "Anastasia"
+  },
+  "12556": {
+    "t": "――――",
+    "c": "Subaru"
+  },
+  "46344": {
+    "t": "――――",
+    "c": "Subaru"
+  },
+  "79330": {
+    "t": "――――",
+    "c": "Subaru"
+  },
+  "28580": {
+    "t": "――――",
+    "c": "Subaru"
+  },
+  "43080": {
+    "t": "――――",
+    "c": "Anastasia"
+  },
+  "89140": {
+    "t": "――――",
+    "c": "Subaru"
+  },
+  "35457": {
+    "t": "――――",
+    "c": "Seguidor del Culto de la Bruja"
+  },
+  "12656": {
+    "t": "――――",
+    "c": "Seguidor del Culto de la Bruja"
+  },
+  "29266": {
+    "t": "――――",
+    "c": "Seguidor del Culto de la Bruja"
+  },
+  "14119": {
+    "t": "――――",
+    "c": "Otro seguidor del Culto de la Bruja"
+  },
+  "51524": {
+    "t": "――――",
+    "c": "Otro seguidor del Culto de la Bruja"
+  },
+  "31610": {
+    "t": "――――",
+    "c": "Petelgeuse"
+  },
+  "57787": {
+    "t": "――――",
+    "c": "Petelgeuse"
+  },
+  "1": {
+    "t": "—Incluso después de cruzar testimonios del pasado, la verdadera naturaleza del Arzobispo del Pecado de Pereza sigue fuera de alcance. ¿Podrá Subaru encontrar una forma de superar esto—?"
+  },
+  "2": {
+    "t": "—Llanura de Lifaus, mañana."
+  },
+  "3": {
+    "t": "—Entonces, Natsuki-kun. ¿Exactamente qué es lo que te tiene atascado,",
+    "c": "Anastasia"
+  },
+  "4": {
+    "t": "¿Podrías intentar ponerlo en palabras para que yo también pueda entender?",
+    "c": "Anastasia"
+  },
+  "5": {
+    "t": "Bueno, que...",
+    "c": "Subaru"
+  },
+  "6": {
+    "t": "No puede hablar de 'Regreso por Muerte'."
+  },
+  "7": {
+    "t": "La cara de Emilia—quien perdió su vida la última vez que confesó 'Regreso por Muerte'—pasa por su mente."
+  },
+  "8": {
+    "t": "¿Qué palabras podría usar para hablar de esa experiencia—?"
+  },
+  "9": {
+    "t": "—Lady Anastasia, ¿puedo?",
+    "c": "Julius"
+  },
+  "10": {
+    "t": "¿Qué es, Julius... no, Yuri.",
+    "c": "Anastasia"
+  },
+  "11": {
+    "t": "Es nada. Solo me pregunto por qué le estás dando tanta importancia al relato de Subaru.",
+    "c": "Julius"
+  },
+  "12": {
+    "t": "Para la mayoría de las personas aquí, incluso el hecho de que haya conocido a Petelgeuse es difícil de aceptar de inmediato.",
+    "c": "Julius"
+  },
+  "13": {
+    "t": "Ferri-chan siente lo mismo. Para empezar, la razón por la que hay tan poco testimonio de testigos presenciales sobre los Arzobreses del Pecado es que todos los que los ven mueren, sabes.",
+    "c": "Ferris"
+  },
+  "14": {
+    "t": "Por favor, no malinterpreten. No una sola vez he dicho que no les creo.",
+    "c": "Julius"
+  },
+  "15": {
+    "t": "Yo simplemente—como caballero—perdónenme, como simple mercenario—",
+    "c": "Julius"
+  },
+  "16": {
+    "t": "Yo había pensado que había entrenado para anticipar cualquier situación y tomar el juicio correcto al momento, pero...",
+    "c": "Julius"
+  },
+  "17": {
+    "t": "¿Es esto por inmadurez propia, o significa que al luchar contra un Arzobispo del Pecado—",
+    "c": "Julius"
+  },
+  "18": {
+    "t": "—tal entrenamiento hipotético, meramente una extensión de la vida cotidiana, es inútil?",
+    "c": "Julius"
+  },
+  "19": {
+    "t": "—Es lo segundo, creo yo.",
+    "c": "Anastasia"
+  },
+  "20": {
+    "t": "¿Eh?",
+    "c": "Julius"
+  },
+  "21": {
+    "t": "No, diría que no es una mala perspectiva. Es exactamente por lo que quiero escuchar lo que tenga que decir Natsuki-kun.",
+    "c": "Anastasia"
+  },
+  "22": {
+    "t": "¿Quién es el que más destaca como no encajando aquí ahora mismo—? Es tú, Natsuki-kun.",
+    "c": "Anastasia"
+  },
+  "23": {
+    "t": "Aun así, si me preguntan quién reunió todo este encuentro y quién merece las gracias por la subyugación del Whale Blanco, sigue siendo Natsuki-kun.",
+    "c": "Anastasia"
+  },
+  "24": {
+    "t": "No parece que hubiera planeado que las cosas salieran así, pero...",
+    "c": "Anastasia"
+  },
+  "25": {
+    "t": "No hay duda de que Natsuki-kun está viendo algo que nosotros aún no podemos ver—",
+    "c": "Anastasia"
+  },
+  "26": {
+    "t": "Anastasia-san...!",
+    "c": "Subaru"
+  },
+  "27": {
+    "t": "Él quería corresponder a sus expectativas."
+  },
+  "28": {
+    "t": "Narrador, pero Subaru aún no podía poner en palabras lo que le molestaba."
+  },
+  "29": {
+    "t": "Narrador, si hablaba de todo, Anastasia podría descubrirlo, pero no estaba permitido confiarle eso."
+  },
+  "30": {
+    "t": "Narrador, sería más tranquilizador que le dijeran que estaba exagerando."
+  },
+  "31": {
+    "t": "Narrador, pero—"
+  },
+  "32": {
+    "t": "N-no acepto preguntas sobre lo que voy a decir.",
+    "c": "Subaru"
+  },
+  "33": {
+    "t": "Sé que estoy diciendo algo irrazonable. Pero—",
+    "c": "Subaru"
+  },
+  "34": {
+    "t": "No necesitas un \"pero\". Puedo decir de alguna manera que estás intentando caminar una cuerda floja muy fina.",
+    "c": "Anastasia"
+  },
+  "35": {
+    "t": "Se tragó las palabras de agradecimiento que casi se le escapaban los labios."
+  },
+  "36": {
+    "t": "Aun ahora, sentía que aquella mano negra le acariciaba el corazón."
+  },
+  "37": {
+    "t": "—Para serte sincero, cuando me encontré con Petelgeuse antes, también estaba un amigo mío.",
+    "c": "Subaru"
+  },
+  "38": {
+    "t": "—¡!?",
+    "c": "Anastasia"
+  },
+  "39": {
+    "t": "Al oír las palabras de Subaru, todos los presentes se asombraron nuevamente."
+  },
+  "40": {
+    "t": "No puedo preguntárselo directamente...",
+    "c": "Subaru"
+  },
+  "41": {
+    "t": "Porque ya están muertos...",
+    "c": "Subaru"
+  },
+  "42": {
+    "t": "Pero fui testigo de cuándo murieron.",
+    "c": "Subaru"
+  },
+  "43": {
+    "t": "Lo que voy a decirles son sus últimas palabras...",
+    "c": "Subaru"
+  },
+  "44": {
+    "t": "Todos escucharon sin interrumpir a Subaru, eligiendo sus palabras con cuidado."
+  },
+  "45": {
+    "t": "Dijeron que su cuerpo se movía por sí mismo.",
+    "c": "Subaru"
+  },
+  "46": {
+    "t": "Tal vez solo se volvieron locos por el miedo.",
+    "c": "Subaru"
+  },
+  "47": {
+    "t": "Pero realmente parecían haber cambiado de persona.",
+    "c": "Subaru"
+  },
+  "48": {
+    "t": "I-I no sigo. ¿Tu amigo estaba confundido, o fue capaz de hablar claramente sus últimas palabras...?",
+    "c": "Líder de los eruditos"
+  },
+  "49": {
+    "t": "Subaru apretó sus labios con fuerza. Si respondía a esa pregunta, aquella mano negra seguramente aparecería."
+  },
+  "50": {
+    "t": "Esta historia no debe ser entendida. Tuvo que sonar como un disparate."
+  },
+  "51": {
+    "t": "No hay prueba de que esto sea información importante.",
+    "c": "Subaru"
+  },
+  "52": {
+    "t": "Honestamente, empiezo a sentir que no merece el riesgo.",
+    "c": "Subaru"
+  },
+  "53": {
+    "t": "—¿Riesgo?",
+    "c": "Ferris"
+  },
+  "54": {
+    "t": "Nah, olvídalo. Debe haberme imaginado. Podremos descubrir la verdadera identidad de Petelgeuse de otra manera—",
+    "c": "Subaru"
+  },
+  "55": {
+    "t": "Espera.",
+    "c": "Anastasia"
+  },
+  "56": {
+    "t": "Yo decidiré si es importante.",
+    "c": "Anastasia"
+  },
+  "57": {
+    "t": "Alguien al borde de la muerte se movió contra su propia voluntad. No puedo creer que no tenga relación con cómo llegamos aquí.",
+    "c": "Anastasia"
+  },
+  "58": {
+    "t": "—Natsuki-kun, ya sea últimas palabras o palabras segundas, no me importa.",
+    "c": "Anastasia"
+  },
+  "59": {
+    "t": "No importa si la información no está organizada.",
+    "c": "Anastasia"
+  },
+  "60": {
+    "t": "Fragmentos están bien.",
+    "c": "Anastasia"
+  },
+  "61": {
+    "t": "Aun si está roto, está bien.",
+    "c": "Anastasia"
+  },
+  "62": {
+    "t": "Yo sacaré el verdadero propósito de ello adecuadamente.",
+    "c": "Anastasia"
+  },
+  "63": {
+    "t": "Anastasia-san...",
+    "c": "Subaru"
+  },
+  "64": {
+    "t": "Aun no sé ni siquiera lo que estoy tratando de decirte, ¿sabes?",
+    "c": "Subaru"
+  },
+  "65": {
+    "t": "Entonces solo tendré que entender tus palabras más profundo que tú.",
+    "c": "Anastasia"
+  },
+  "66": {
+    "t": "Probablemente era un bluff. Pero Subaru se dio cuenta."
+  },
+  "67": {
+    "t": "Anastasia—intuición de comerciante de Anastasia—había apostado por Subaru."
+  },
+  "68": {
+    "t": "Se sentía como si la voz de esa jugadora llegara también a los oídos de Subaru."
+  },
+  "69": {
+    "t": "Estaba diciéndole a este camino era correcto—"
+  },
+  "70": {
+    "t": "De acuerdo... también apostaré por ti, Anastasia-san.",
+    "c": "Subaru"
+  },
+  "71": {
+    "t": "Dejo en tus manos decidir qué hacer con mi historia.",
+    "c": "Subaru"
+  },
+  "72": {
+    "t": "Y así, Subaru siguió hablando de experiencias y memorias que no cuadraban, tal como no cuadraban—"
+  },
+  "73": {
+    "t": "Tomando cuidado de no quedar acorralado por la maldición de la Bruja—"
+  },
+  "74": {
+    "t": "—¿Un Arzobispo del Pecado murió una vez?",
+    "c": "Anastasia"
+  },
+  "75": {
+    "t": "Sí, un monstruo enorme—no, un enorme bloque lo aplastó plano, con un sonido de esguince.",
+    "c": "Subaru"
+  },
+  "76": {
+    "t": "El hecho de que todos se vieran atónitos dio a Subaru una extraña sensación de haber logrado conectar con ellos."
+  },
+  "77": {
+    "t": "Les estaba contando a sus compañeros, que iban a luchar junto a Petelgeuse, una historia que hacía sonar que se había vuelto loco."
+  },
+  "78": {
+    "t": "Pero era la única manera. Enfrentarse a un Arzobispo del Pecado del Culto de la Bruja significaba confrontar una situación incoherente."
+  },
+  "79": {
+    "t": "Subaru mismo no podía comprenderlo con su mente. Su instinto le decía—señalaría lo que los recuerdos persistentes de su alma gritaban, salpicados de pretense."
+  },
+  "80": {
+    "t": "Creyendo que aunque no llegara a Subaru mismo, Anastasia llegaría a la respuesta."
+  },
+  "81": {
+    "t": "Mi mejor amigo también murió allí. Lo tenía en brazos y le rogaba que no muriera.",
+    "c": "Subaru"
+  },
+  "82": {
+    "t": "Y entonces cacklearon—cacklearon y cacklearon—se rieron... como, como...",
+    "c": "Subaru"
+  },
+  "83": {
+    "t": "Entonces quieres decir que tu amigo era el propio Arzobispo del Pecado?",
+    "c": "Anastasia"
+  },
+  "84": {
+    "t": "...Sí. Ahora que lo mencionas, quizás fuera eso.",
+    "c": "Subaru"
+  },
+  "85": {
+    "t": "Ahora que lo pienso—se movía por sí mismo... Más que ser controlado, 'tomado por encima' encaja mejor...",
+    "c": "Subaru"
+  },
+  "86": {
+    "t": "Tomado por encima...",
+    "c": "Anastasia"
+  },
+  "87": {
+    "t": "El Arzobispo del Pecado de la Pereza usa a otras personas...",
+    "c": "Anastasia"
+  },
+  "88": {
+    "t": "—Ya lo entiendo.",
+    "c": "Anastasia"
+  },
+  "89": {
+    "t": "Anastasia: En otras palabras, tu amigo nos dejó este mensaje: el Arzobispo del Pecado de la Pereza 'domina' los cuerpos de otras personas.",
+    "c": "Anastasia"
+  },
+  "91": {
+    "t": "Dominación de otros... ¿Existe tal magia?",
+    "c": "Julius"
+  },
+  "92": {
+    "t": "No necesariamente es magia. Podría ser algo como una Protección Divina.",
+    "c": "Anastasia"
+  },
+  "93": {
+    "t": "Un Arzobispo del Pecado que sigue cambiando de forma una y otra vez.",
+    "c": "Anastasia"
+  },
+  "94": {
+    "t": "Un Arzobispo del Pecado que regresa incluso después de la muerte.",
+    "c": "Anastasia"
+  },
+  "95": {
+    "t": "Básicamente, incluso si pierde la vida, sobrevive transfiriéndose al cuerpo de alguien más...",
+    "c": "Anastasia"
+  },
+  "96": {
+    "t": "Tal vez sea más preciso llamarlo 'posesión' en lugar de 'dominación'.",
+    "c": "Anastasia"
+  },
+  "97": {
+    "t": "¡¿'Posesión'...?!",
+    "c": "Líder de los eruditos"
+  },
+  "98": {
+    "t": "Esa masa de maná dentro de Ketty-san... Si Petelgeuse la 'posee', ¿no se resolvería el problema de su Puerta?",
+    "c": "Anastasia"
+  },
+  "99": {
+    "t": "¡¿Ah—?!",
+    "c": "Ferris"
+  },
+  "100": {
+    "t": "P-pero si eso es cierto, ¿cómo supuestamente vamos a derrotar a la Pereza...?",
+    "c": "Líder de los eruditos"
+  },
+  "101": {
+    "t": "Al escuchar el murmullo del erudito, todos guardaron silencio con la misma expresión sombría."
+  },
+  "102": {
+    "t": "Era natural. Acababa de nacer la teoría de que el enemigo al que estaban a punto de enfrentar era prácticamente inmortal."
+  },
+  "103": {
+    "t": "Subaru tampoco pudo moverse de inmediato. Comprendía que este era el peor enemigo posible."
+  },
+  "104": {
+    "t": "Sin embargo—"
+  },
+  "105": {
+    "t": "No hay tiempo para estar desesperándose ni atacándose de pánico.",
+    "c": "Anastasia"
+  },
+  "106": {
+    "t": "¿Anastasia-san...?",
+    "c": "Subaru"
+  },
+  "107": {
+    "t": "Tenemos un Espejo de Comunicación que nos permite escuchar a escondidas la red de comunicación del Culto de la Bruja, y contamos con aliados confiables.",
+    "c": "Anastasia"
+  },
+  "108": {
+    "t": "El trabajo de un mercader es planificar para el peor escenario posible.",
+    "c": "Anastasia"
+  },
+  "109": {
+    "t": "La suerte todavía no nos ha abandonado.",
+    "c": "Anastasia"
+  },
+  "110": {
+    "t": "La sonrisa intrépida de Anastasia levantó los ánimos y el valor de todos los presentes."
+  },
+  "111": {
+    "t": "Si la suerte no nos ha abandonado, ¿significa que tienes algún tipo de plan?",
+    "c": "Subaru"
+  },
+  "112": {
+    "t": "Nones, ni una sola cosa. Ni siquiera yo imaginé que iría a poseer a alguien.",
+    "c": "Anastasia"
+  },
+  "113": {
+    "t": "Pero si no hubiéramos escuchado la historia de Natsuki-kun, habríamos cargado a ciegas sin siquiera saber eso.",
+    "c": "Anastasia"
+  },
+  "114": {
+    "t": "El simple hecho de poder evitar eso es prueba de que la suerte sigue de nuestro lado, ¿no crees?",
+    "c": "Anastasia"
+  },
+  "115": {
+    "t": "...Eso sí que es tener un pensamiento sumamente positivo.",
+    "c": "Subaru"
+  },
+  "116": {
+    "t": "Claro que lo es. Nosotros ya hemos invertido una buena cantidad por nuestra cuenta.",
+    "c": "Anastasia"
+  },
+  "117": {
+    "t": "Ahora tengo que averiguar cómo recuperarlo y sacar una ganancia apropiada.",
+    "c": "Anastasia"
+  },
+  "118": {
+    "t": "—¿Entonces, volvemos a la reunión de estrategia?",
+    "c": "Anastasia"
+  },
+  "119": {
+    "t": "—Por fin, Subaru y los demás pasan a la ofensiva para someter al Culto de la Bruja. ¡El acto dos de la subyugación del Culto de la Bruja al estilo mercader de Anastasia da comienzo—!"
+  },
+  "120": {
+    "t": "—Campamento en el campo de la colina, de día"
+  },
+  "121": {
+    "t": "—Anastasia-san, ya estamos listos por aquí.",
+    "c": "Subaru"
+  },
+  "122": {
+    "t": "Eso fue más rápido de lo que esperaba.",
+    "c": "Anastasia"
+  },
+  "123": {
+    "t": "—Iba a decir eso, pero te ves algo pálido.",
+    "c": "Anastasia"
+  },
+  "124": {
+    "t": "¿Vas a estar bien así?",
+    "c": "Anastasia"
+  },
+  "125": {
+    "t": "Hace que las cosas se hagan rápido, pero es una apuesta de vida o muerte...",
+    "c": "Subaru"
+  },
+  "126": {
+    "t": "Bueno, fue un gran esfuerzo, pero espero no tener que ir al frente yo mismo.",
+    "c": "Subaru"
+  },
+  "127": {
+    "t": "Esto de aquí es solo un seguro.",
+    "c": "Subaru"
+  },
+  "128": {
+    "t": "Exacto. El mejor seguro es aquel que se desecha sin que ocurra nada.",
+    "c": "Anastasia"
+  },
+  "129": {
+    "t": "Y esa parte del seguro fue en la que pasé más tiempo puliendo detalles.",
+    "c": "Subaru"
+  },
+  "130": {
+    "t": "Desecharlo es lo ideal, pero un mercader que escatima en esa parte es de segunda.",
+    "c": "Anastasia"
+  },
+  "131": {
+    "t": "El enemigo es un oponente temible y desconocido, y muchas vidas están en juego de nuestro lado también.",
+    "c": "Anastasia"
+  },
+  "132": {
+    "t": "En esta gran apuesta, no podemos darnos el lujo de perder ni a uno solo.",
+    "c": "Anastasia"
+  },
+  "133": {
+    "t": "¡Sí... sí! Yo de verdad pienso lo mismo.",
+    "c": "Subaru"
+  },
+  "134": {
+    "t": "Anastasia-sama, el maquillador ha llegado.",
+    "c": "Julius"
+  },
+  "135": {
+    "t": "Sin embargo, ¿este arreglo es realmente necesario?",
+    "c": "Julius"
+  },
+  "136": {
+    "t": "Siento que podríamos usar esa capucha también, pero como es una petición especial de Natsuki-kun, te lo dejaré a ti.",
+    "c": "Anastasia"
+  },
+  "137": {
+    "t": "No, cuando escuché tu plan, Anastasia-san, simplemente hizo clic en mi cabeza.",
+    "c": "Subaru"
+  },
+  "138": {
+    "t": "—Quiero jugarle una broma a ese tipo.",
+    "c": "Subaru"
+  },
+  "139": {
+    "t": "Además, con esta parte, tengo confianza en que podré lograrlo incluso mejor que con un seguro.",
+    "c": "Subaru"
+  },
+  "140": {
+    "t": "Bueno, si vas a decir tanto, haz lo que quieras.",
+    "c": "Anastasia"
+  },
+  "141": {
+    "t": "Yuri, repasemos los arreglos una vez más.",
+    "c": "Anastasia"
+  },
+  "142": {
+    "t": "Ahora bien, comencemos. Nuestra—",
+    "c": "Anastasia"
+  },
+  "143": {
+    "t": "—¡exterminación del Culto de la Bruja al estilo mercader!",
+    "c": "Anastasia"
+  },
+  "144": {
+    "t": "—En lo profundo del bosque, de día"
+  },
+  "145": {
+    "t": "Ahh...",
+    "c": "Petelgeuse"
+  },
+  "148": {
+    "t": "¡Ah, ah, AHH! ¡Al fin, al fin comienza—DESU! ¡La magnífica e inviolable prueba!",
+    "c": "Petelgeuse"
+  },
+  "152": {
+    "t": "¡Sí, DESU! ¡Este es precisamente nuestro sublime rito, dedicándonos al favor de la Bruja y viviendo en un amor supremo y eterno!",
+    "c": "Petelgeuse"
+  },
+  "153": {
+    "t": "¡Ya veremos si esta semielfa es apta para ser un recipiente, si es apta para hospedar a la Bruja! ¡Con nuestro amor diligente! ¡Con tu amor sincero! ¡¡Lo pondremos a prueba—DESU!!",
+    "c": "Petelgeuse"
+  },
+  "154": {
+    "t": "Los cultistas de la Bruja reunidos en un solo lugar afirmaron en silencio el gran discurso que Petelgeuse ladró con alegría."
+  },
+  "157": {
+    "t": "Se reunieron todos así en casi nada de tiempo después de que se envió el aviso... Qué admirable, DESU. ¡Su respuesta al Evangelio es verdaderamente espléndida!",
+    "c": "Petelgeuse"
+  },
+  "159": {
+    "t": "Verdaderamente, verdaderamente admirable y diligente, DESU. ¡Sí, nosotros también debemos pagar el favor de la Bruja con amor! ¡Al amor que nos ha sido otorgado! ¡Al amor derramado en nuestro interior!",
+    "c": "Petelgeuse"
+  },
+  "160": {
+    "t": "¡Nosotros! ¡Yo! ¡Todos ustedes! ¡No tenemos más opción que responder a ese amor—DESU!",
+    "c": "Petelgeuse"
+  },
+  "161": {
+    "t": "En el centro del fervor arremolinado de los cultistas de la Bruja, el Arzobispo del Pecado gritaba con más locura que nadie... pero al momento siguiente, se detuvo."
+  },
+  "163": {
+    "t": "—¿Hm? Esperen un momento, DESU. ¿No son demasiados? ¿Todos? ¿Están todos aquí, DESU?",
+    "c": "Petelgeuse"
+  },
+  "164": {
+    "t": "¿Quién está vigilando la carretera, DESU?",
+    "c": "Petelgeuse"
+  },
+  "165": {
+    "t": "¡¿Qué está pasando, DESU?! ¡Por qué, por qué, por qué, por qué! ¡Qué demonios—!",
+    "c": "Petelgeuse"
+  },
+  "166": {
+    "t": "¡Ustedes son la 'Pereza'—DESU!",
+    "c": "Petelgeuse"
+  },
+  "168": {
+    "t": "¡Abandonar un deber vital justo antes de la prueba! ¡Es así como le pagan sinceramente al Evangelio, DESU!? ¡Ahh, qué Pereza! ¡Pereza, pereza, pereciiiia!",
+    "c": "Petelgeuse"
+  },
+  "169": {
+    "t": "¿Eh? ¿Qué, DESU? ¿Simplemente siguieron las instrucciones del Arzobispo del Pecado?",
+    "c": "Petelgeuse"
+  },
+  "172": {
+    "t": "¿Qué están diciendo, DESU? Yo no di tales instrucciones, DESU. Si siguen soltando tonterías...",
+    "c": "Petelgeuse"
+  },
+  "173": {
+    "t": "¿Eh? ¿El dedo pulgar recibe comunicaciones del dedo índice? ¿El índice del medio? ¿El medio del anular, DESU? Entonces, ¿de quién recibe el anular? ¿Del meñique?",
+    "c": "Petelgeuse"
+  },
+  "174": {
+    "t": "¡¿Qué diablos está pasando, DESU?! ¡¿No está toda la información hecha un desastre?!",
+    "c": "Petelgeuse"
+  },
+  "176": {
+    "t": "—! ¡De ninguna manera! ¡De ninguna, ninguna, ninguna manera, manera, manera, manera!",
+    "c": "Petelgeuse"
+  },
+  "177": {
+    "t": "¡¿De ninguna maneeera?!",
+    "c": "Petelgeuse"
+  },
+  "178": {
+    "t": "Petelgeuse sacó un espejo de comunicación de su pecho y miró hacia su interior—"
+  },
+  "179": {
+    "t": "—¡Meñique Cuatro, cuánto tiempo piensas quedarte en la carretera, DESU! ¡Reúnanse de inmediato! ¡Esto es la Pereza, ya saben!",
+    "c": "¿Quién?"
+  },
+  "180": {
+    "t": "—Dedo Anular, la vigilancia es suficiente. Únanse al grupo principal de inmediato, DESU.",
+    "c": "¿Quién?"
+  },
+  "181": {
+    "t": "Después de unirse, formen un grupo cerrado sin importar qué. ¡Formación cerrada, DESU! ¡Tengo una idea, DESU!",
+    "c": "¿Quién?"
+  },
+  "182": {
+    "t": "¡Esto es...!",
+    "c": "Petelgeuse"
+  },
+  "183": {
+    "t": "Lo que se reflejaba allí era un hombre usando una capa, el retrato escupido de Petelgeuse."
+  },
+  "185": {
+    "t": "¡¿Hay dos de mí...?!",
+    "c": "Petelgeuse"
+  },
+  "187": {
+    "t": "¡No, eso está mal, DESU! ¡Yo soy el único aquí! ¡No hay un segundo yo en ninguna parte del mundo!",
+    "c": "Petelgeuse"
+  },
+  "188": {
+    "t": "¡¿Quién eres, DESU!? ¡¿Qué eres exactamente!?",
+    "c": "Petelgeuse"
+  },
+  "189": {
+    "t": "Soy el Arzobispo del Pecado de la 'Pereza' del Culto de la Bruja—",
+    "c": "¿Quién?"
+  },
+  "190": {
+    "t": "¡Petelgeuse Romanée-Conti... DESU!",
+    "c": "¿Quién?"
+  },
+  "191": {
+    "t": "—Es broma.",
+    "c": "¿Quién?"
+  },
+  "192": {
+    "t": "¿Qué tal? Una actuación bastante convincente, ¿eh?",
+    "c": "¿Quién?"
+  },
+  "193": {
+    "t": "Supongo que eso asegura el premio al Mejor Actor de Reparto de este año, ¿no?",
+    "c": "Subaru"
+  },
+  "194": {
+    "t": "Se limpió el maquillaje grueso con la mano y, de debajo, emergió el rostro de Subaru; Petelgeuse se quedó sin palabras."
+  },
+  "195": {
+    "t": "¡¿Por qué...?!",
+    "c": "Petelgeuse"
+  },
+  "196": {
+    "t": "¡¿Por qué algo así...?!",
+    "c": "Petelgeuse"
+  },
+  "197": {
+    "t": "Ya no tenía sentido, pero si los hubieran puesto uno al lado del otro, habría sido fácil notar las pequeñas diferencias."
+  },
+  "198": {
+    "t": "Sin embargo—."
+  },
+  "199": {
+    "t": "Eres fácil de imitar; tus gestos son exagerados y tu forma de hablar es distintiva.",
+    "c": "Subaru"
+  },
+  "200": {
+    "t": "—¡¿!?",
+    "c": "Petelgeuse"
+  },
+  "202": {
+    "t": "Déjame añadir esto también: estabas acosando bastante a tus subordinados, ¿verdad?",
+    "c": "Subaru"
+  },
+  "203": {
+    "t": "Has estado descuidando la comunicación con tus colegas y subordinados, ¿no es así?",
+    "c": "Subaru"
+  },
+  "204": {
+    "t": "Ese tipo de cosas les da una oportunidad a los enemigos, así que no creo que sea bueno.",
+    "c": "Subaru"
+  },
+  "205": {
+    "t": "—¿Descuidar? P-Pereza.",
+    "c": "Petelgeuse"
+  },
+  "207": {
+    "t": "¡¿D-dices que yo era Pereza? ¡¿Porque no fui diligente, caí completamente en tu plan!?",
+    "c": "Petelgeuse"
+  },
+  "208": {
+    "t": "¡Eso no puede ser! ¡No puede ser! ¡Imposible! ¡Es imposible, DESU!",
+    "c": "Petelgeuse"
+  },
+  "211": {
+    "t": "¡Exponer un espectáculo tan feo en medio del juicio—!",
+    "c": "Petelgeuse"
+  },
+  "213": {
+    "t": "¡A este paso, no puedo responder! ¡No puedo responder al favor de esa persona! ¡¡No puedo responderrrrr!!",
+    "c": "Petelgeuse"
+  },
+  "214": {
+    "t": "Vamos, vamos—no hay necesidad de ponerse tan triste, ¿diría yo?",
+    "c": "¿Quién?"
+  },
+  "215": {
+    "t": "Petelgeuse se agarró la cabeza y se lamentó. Esta vez, en lugar de Subaru, la chica que hablaba con el dialecto de Kararagi se dirigió a él."
+  },
+  "216": {
+    "t": "Supongo que sería pedir demasiado esperar que anticiparas esto, y te diste cuenta mucho antes de lo que planeamos.",
+    "c": "Anastasia"
+  },
+  "217": {
+    "t": "Tu perspicacia es impresionante, tengo que decirlo.",
+    "c": "Anastasia"
+  },
+  "218": {
+    "t": "Para alguien que sigue diciéndoles a los demás 'Pereza, Pereza', eres muy diligente. Eres un trabajador incansable.",
+    "c": "Anastasia"
+  },
+  "219": {
+    "t": "Pero, ¿pensar que podías enfrentarte a mí, una comerciante, solo con diligencia y una planificación cuidadosa? Ese fue tu error.",
+    "c": "Anastasia"
+  },
+  "220": {
+    "t": "Dijiste—",
+    "c": "Petelgeuse"
+  },
+  "221": {
+    "t": "――Rrrrrrr..."
+  },
+  "222": {
+    "t": "¡¿――!?, ¿qué es este sonido, DESU!?",
+    "c": "Petelgeuse"
+  },
+  "225": {
+    "t": "La diligencia es el arma de un comerciante, claro, pero no puedes seguir haciendo todo con tus propias manos para siempre, ¿sabes?",
+    "c": "Anastasia"
+  },
+  "227": {
+    "t": "Dejas lo que otros pueden hacer a ellos, y yo hago el trabajo que solo yo puedo hacer. Así es como mantienes el negocio funcionando.",
+    "c": "Anastasia"
+  },
+  "228": {
+    "t": "――Rrrrrrrrrrr..."
+  },
+  "230": {
+    "t": "¡¡Dije!! ¡¿Qué es este sonido, DESU!?",
+    "c": "Petelgeuse"
+  },
+  "232": {
+    "t": "――Echa un vistazo a la colina detrás de ti.",
+    "c": "Anastasia"
+  },
+  "233": {
+    "t": "Petelgeuse y los miembros del Culto de la Bruja se dan la vuelta, miran hacia arriba y quedan atónitos. Lo que ven es..."
+  },
+  "234": {
+    "t": "――Cañones de piedras mágicas."
+  },
+  "235": {
+    "t": "¡¿――!? Eso es... ¡no me digas...!",
+    "c": "Petelgeuse"
+  },
+  "236": {
+    "t": "――Esa es el arma secreta número dos.",
+    "c": "Anastasia"
+  },
+  "237": {
+    "t": "Es un arma definitiva diseñada para quemar viva a la bestia gigante. Y no solo una."
+  },
+  "238": {
+    "t": "Muchos cañones enormes, como las fauces de un monstruo, tenían sus bocas apuntando a los miembros del Culto de la Bruja."
+  },
+  "239": {
+    "t": "Las piedras mágicas ya estaban cargadas y esperaban impacientes el momento de disparar..."
+  },
+  "240": {
+    "t": "――Se los compré a Crusch a un precio razonable. Dijo que el mantenimiento era estúpidamente caro y que ya no los iba a usar.",
+    "c": "Anastasia"
+  },
+  "241": {
+    "t": "Y no hay escapatoria ahora, ¿sabes? El nuevo escuadrón de subyugación tiene bloqueada casi todas las rutas desde esa colina.",
+    "c": "Anastasia"
+  },
+  "242": {
+    "t": "¡¿N-no me digas que esto es una batalla de cerco y aniquilación con una potencia de fuego abrumadora, DESU!? ¡¿Quién eres tú, DESU?!",
+    "c": "Petelgeuse"
+  },
+  "243": {
+    "t": "――Anastasia Hoshin. Solo una 'comerciante' que es más diligente que tú, eso es todo.",
+    "c": "Anastasia"
+  },
+  "244": {
+    "t": "――¡¡Quemen a todos!!",
+    "c": "Anastasia"
+  },
+  "245": {
+    "t": "¡¡Uwaaaaaaaah――!?",
+    "c": "Petelgeuse"
+  },
+  "246": {
+    "t": "Después de eso――"
+  },
+  "247": {
+    "t": "Vaya, esto es increíble. Una limpieza perfecta...",
+    "c": "Subaru"
+  },
+  "248": {
+    "t": "Subaru――¿de verdad vas a ir?",
+    "c": "Julius"
+  },
+  "249": {
+    "t": "Sí. Anastasia-san nos dio un segundo acto perfecto.",
+    "c": "Subaru"
+  },
+  "250": {
+    "t": "¡¡Esta vez, les mostraremos el estilo de exterminio del Culto de la Bruja de Natsuki Subaru y terminaremos esto con un final feliz, nena!!",
+    "c": "Subaru"
+  },
+  "60911": {
+    "t": "¿Qué pasa con la guardia del pueblo?",
+    "c": "Petelgeuse"
+  },
+  "87269": {
+    "t": "Ja――",
+    "c": "Julius"
+  }
+}

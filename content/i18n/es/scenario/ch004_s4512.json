@@ -1,0 +1,643 @@
+{
+  "1": {
+    "t": "—Subaru y el Viejo Rom habían logrado rescatar a Felt. Pero ante ellos les esperaba...—"
+  },
+  "2": {
+    "t": "—Un callejón sin salida en la capital real, de día.—"
+  },
+  "3": {
+    "t": "¡Por aquí!",
+    "c": "Viejo Rom"
+  },
+  "4": {
+    "t": "Callejones, ¿eh? No hay más que tipos de aspecto rudo por aquí.",
+    "c": "Subaru"
+  },
+  "5": {
+    "t": "No tenemos otra opción si queremos evitar miradas indiscretas.",
+    "c": "Viejo Rom"
+  },
+  "6": {
+    "t": "Bueno, con tu gran tamaño, Viejo Rom, dudo que alguien quiera meterse con nosotros.",
+    "c": "Subaru"
+  },
+  "7": {
+    "t": "Je. Este olor, este paisaje. Realmente me siento más en casa aquí.",
+    "c": "Felt"
+  },
+  "8": {
+    "t": "Sinceramente, pensé que llamarlo escape era exagerado, pero... también creo que este tipo de paisaje te queda mejor. Se siente bien.",
+    "c": "Subaru"
+  },
+  "9": {
+    "t": "¿¡En serio!? ¡Tú también lo crees, hermano!",
+    "c": "Felt"
+  },
+  "10": {
+    "t": "Pero... ¡el problema es este atuendo! ¿Cuánto tiempo se supone que debo andar por ahí con esto?",
+    "c": "Felt"
+  },
+  "11": {
+    "t": "Está lleno de volantes y es difícil moverse, y me queda apretado en la cintura... es realmente incómodo, ¿sabes?",
+    "c": "Felt",
+    "b": [
+      [
+        "Te queda bien",
+        "¿Te queda bien, señorita?"
+      ],
+      [
+        "No te queda bien",
+        "No te queda nada bien, ¿verdad?"
+      ]
+    ]
+  },
+  "12": {
+    "t": "¿¡Quieres que te maten!?",
+    "c": "Felt"
+  },
+  "13": {
+    "t": "Jaja, esa eres tú, sin duda.",
+    "c": "Subaru"
+  },
+  "14": {
+    "t": "Pero definitivamente estás llamando la atención de mala manera. Vinimos a los callejones para evitar miradas, pero esto podría estar teniendo el efecto contrario, ¿eh?",
+    "c": "Subaru"
+  },
+  "15": {
+    "t": "Sí... Hay un almacén sin usar cerca, si mal no recuerdo. Es mejor cambiarse allí.",
+    "c": "Viejo Rom"
+  },
+  "16": {
+    "t": "No tengo nada para cambiarme.",
+    "c": "Felt"
+  },
+  "17": {
+    "t": "No hay de qué preocuparse. Tengo algo.",
+    "c": "Viejo Rom"
+  },
+  "18": {
+    "t": "¿En serio, Viejo Rom...? ¿Llevas ropa de mujer contigo?",
+    "c": "Subaru"
+  },
+  "19": {
+    "t": "¡No! ¡Las traje por si pasaba algo como esto!",
+    "c": "Viejo Rom"
+  },
+  "20": {
+    "t": "Pensé, ¿qué pasaría si esos monstruos de la familia Astrea te hubieran estado torturando?",
+    "c": "Viejo Rom"
+  },
+  "21": {
+    "t": "Tampoco estoy muy seguro de ese proceso de pensamiento...",
+    "c": "Subaru"
+  },
+  "22": {
+    "t": "¡No, eso fue tortura para mí!",
+    "c": "Felt"
+  },
+  "23": {
+    "t": "Para cambiarse de ropa, el grupo visita un sucio almacén abandonado más adentro de los callejones—"
+  },
+  "24": {
+    "t": "—Justo antes de tocar el pomo de la puerta, se dieron cuenta."
+  },
+  "25": {
+    "t": "Viejo Rom... este lugar no está vacío.",
+    "c": "Felt"
+  },
+  "26": {
+    "t": "Hay señales de gente detrás de la puerta. Al mirar por la pequeña ventana, dentro hay un grupo de hombres de aspecto rudo—"
+  },
+  "27": {
+    "t": "...Así que esa es la situación.",
+    "c": "Hombre con barba"
+  },
+  "28": {
+    "t": "E-eres muy listo, ¿eh?",
+    "c": "Hombre gordo y grande"
+  },
+  "29": {
+    "t": "...¿Qué pasa con esos tipos?",
+    "c": "Felt"
+  },
+  "30": {
+    "t": "Shh, no se involucren. Son Bosch y su banda; han estado haciendo de las suyas por aquí últimamente.",
+    "c": "Viejo Rom"
+  },
+  "31": {
+    "t": "Son un grupo desagradable. Si nos ven, será un problema.",
+    "c": "Viejo Rom"
+  },
+  "32": {
+    "t": "Vamos, vámonos, Felt.",
+    "c": "Subaru"
+  },
+  "33": {
+    "t": "A-ah... Sí...",
+    "c": "Felt"
+  },
+  "34": {
+    "t": "El grupo intenta ignorarlos y dejar atrás el almacén, pero..."
+  },
+  "35": {
+    "t": "—El Santo de la Espada ha dejado la mansión. Tal como estaba planeado.",
+    "c": "Bosch"
+  },
+  "36": {
+    "t": "En ese leve susurro —una conversación que Subaru, una persona común, no pudo escuchar—, Felt captó una palabra que no pudo ignorar."
+  },
+  "37": {
+    "t": "—¿? ¿Qué pasa, Felt? Te detuviste de repente.",
+    "c": "Subaru"
+  },
+  "38": {
+    "t": "No... No es nada.",
+    "c": "Felt"
+  },
+  "39": {
+    "t": "...Lo siento. Supongo que me está molestando después de todo. Tú también lo escuchaste, ¿verdad, hermano?",
+    "c": "Felt"
+  },
+  "40": {
+    "t": "No, no escuché nada.",
+    "c": "Subaru"
+  },
+  "41": {
+    "t": "Qué demonios. Eres inútil. Parece que son tipos realmente desagradables.",
+    "c": "Felt"
+  },
+  "42": {
+    "t": "¿A qué te refieres?",
+    "c": "Viejo Rom"
+  },
+  "43": {
+    "t": "Esos tipos están apuntando a la familia Astrea.",
+    "c": "Felt"
+  },
+  "44": {
+    "t": "¿¡Qué!?",
+    "c": "Subaru"
+  },
+  "45": {
+    "t": "No tengo ninguna razón para ayudar a Reinhard, pero las viejas sirvientas me dieron buena comida, así que... ¿qué debería hacer...?",
+    "c": "Felt"
+  },
+  "46": {
+    "t": "Hmph. Esos monstruos de la familia Astrea ahuyentarían a ese grupo fácilmente.",
+    "c": "Viejo Rom"
+  },
+  "47": {
+    "t": "No lo entiendes, Viejo Rom.",
+    "c": "Felt"
+  },
+  "48": {
+    "t": "Si están atacando cuando Reinhard no está, significa que tienen confianza o un plan para manejar las cosas sin él, ¿verdad?",
+    "c": "Felt"
+  },
+  "49": {
+    "t": "Y ya me escapé de ellos hace un momento. Nada me sorprendería a estas alturas.",
+    "c": "Felt"
+  },
+  "50": {
+    "t": "Felt...",
+    "c": "Viejo Rom"
+  },
+  "51": {
+    "t": "Felt, ¿de verdad te preocupan tanto esos tipos? Oye...",
+    "c": "Subaru",
+    "b": [
+      [
+        "Dudar",
+        "Aunque realmente no es el momento."
+      ],
+      [
+        "Seguirle la corriente",
+        "No se puede evitar. Si es así, iré contigo..."
+      ]
+    ]
+  },
+  "52": {
+    "t": "Apenas logramos escapar, ¿sabes?",
+    "c": "Subaru"
+  },
+  "53": {
+    "t": "Podríamos decirle a alguien sobre la casa de Reinhard después de salir de aquí.",
+    "c": "Subaru"
+  },
+  "54": {
+    "t": "Si hacemos algo tan indirecto, no llegaremos a tiempo.",
+    "c": "Felt"
+  },
+  "55": {
+    "t": "¿A quién le diríamos en primer lugar? Eso solo nos haría parecer sospechosos.",
+    "c": "Felt"
+  },
+  "56": {
+    "t": "Eso es... pero aun así...",
+    "c": "Subaru"
+  },
+  "57": {
+    "t": "Entonces puedes quedarte aquí, hermano.",
+    "c": "Felt"
+  },
+  "58": {
+    "t": "O mejor dicho, no has sido de ninguna utilidad, ¿verdad? ¿Para qué estás aquí?",
+    "c": "Felt"
+  },
+  "59": {
+    "t": "¡Estaba vigilando, ¿no?! ¡Vigilar es súper importante! ¿¡No eres demasiado dura con un tipo que acaba de ser arrastrado a esto!?",
+    "c": "Subaru"
+  },
+  "60": {
+    "t": "Mirando a través de la pequeña ventana, pudieron ver al líder, Bosch, adentro con dos o tres de sus hombres. Y entonces..."
+  },
+  "61": {
+    "t": "¿¡Qué demonios es eso!?",
+    "c": "Felt"
+  },
+  "62": {
+    "t": "Piedras mágicas de fuego... y no solo unas pocas.",
+    "c": "Viejo Rom"
+  },
+  "63": {
+    "t": "Piedras mágicas de fuego, que incluso pueden usarse como explosivos, estaban apiladas en un montón enorme."
+  },
+  "64": {
+    "t": "¿Qué planean hacer esos tipos?",
+    "c": "Subaru"
+  },
+  "65": {
+    "t": "La operación comienza ahora... Syrah, ¿entiendes lo que eso significa?",
+    "c": "Bosch"
+  },
+  "66": {
+    "t": "N-no entiendo las cosas complicadas. Pero... si ese tipo 'Jefe' lo dice, tiene que ser correcto, ¿sí? ¿Verdad?",
+    "c": "Syrah"
+  },
+  "67": {
+    "t": "—Esto no es bueno. ¿Qué están tramando esos tipos?",
+    "c": "Felt"
+  },
+  "68": {
+    "t": "No parecen muy brillantes, pero es precisamente por eso que podrían hacer algo imprudente.",
+    "c": "Viejo Rom"
+  },
+  "69": {
+    "t": "Para un robo, ¿no es esto demasiado grande?",
+    "c": "Felt"
+  },
+  "70": {
+    "t": "Escuchen bien, ustedes...",
+    "c": "Bosch"
+  },
+  "71": {
+    "t": "Tal como estaba planeado, a partir de ahora... ¡incendiamos el distrito noble!",
+    "c": "Bosch"
+  },
+  "72": {
+    "t": "—¿¡Qué!?",
+    "c": "Subaru"
+  },
+  "73": {
+    "t": "¿¡El objetivo no era la casa de Reinhard!?",
+    "c": "Felt"
+  },
+  "74": {
+    "t": "Shh, hablas demasiado fuerte.",
+    "c": "Viejo Rom"
+  },
+  "75": {
+    "t": "¡...Qué demonios se traen esos tipos entre manos?",
+    "c": "Felt"
+  },
+  "76": {
+    "t": "¿Entendido? Es esta área en el mapa. No lo arruinen.",
+    "c": "Bosch"
+  },
+  "77": {
+    "t": "Mucha gente va a morir, pero... no se puede evitar, ¿verdad? ¿Verdad?",
+    "c": "Syrah"
+  },
+  "78": {
+    "t": "Así es. De esto trata la política. Es por el bien de este país.",
+    "c": "Bosch"
+  },
+  "79": {
+    "t": "Grr... así que son radicales tratando de derrocar a la nación.",
+    "c": "Viejo Rom"
+  },
+  "80": {
+    "t": "Así que estos son terroristas. Por supuesto que este mundo también los tiene.",
+    "c": "Subaru"
+  },
+  "81": {
+    "t": "Además, el lugar del que hablan está justo cerca de la propiedad de Reinhard, ¿no es así?",
+    "c": "Felt"
+  },
+  "82": {
+    "t": "¡Mientras eso sucede, atrapamos al objetivo! ¿Me oyen, todos ustedes?",
+    "c": "Bosch"
+  },
+  "83": {
+    "t": "¡Nosotros, los 'Escorpiones de la Capital Real', vamos a cambiar este país!",
+    "c": "Bosch"
+  },
+  "84": {
+    "t": "Yeah!",
+    "c": "Secuaces"
+  },
+  "85": {
+    "t": "Hhablan en serio... ¿Qué hacemos?",
+    "c": "Subaru",
+    "b": [
+      [
+        "¿Informarles?",
+        "A estas alturas, esto nos queda grande solo a nosotros. ¿Deberíamos retirarnos por ahora e informar?"
+      ],
+      [
+        "¿Luchar contra ellos?",
+        "¿De verdad vamos a encargarnos nosotros mismos y proteger la ciudad?"
+      ]
+    ]
+  },
+  "86": {
+    "t": "Emilia está en la Capital Real ahora mismo, y hay otra gente que me ha ayudado. Si no informamos de esto pronto, será un desastre total—",
+    "c": "Subaru"
+  },
+  "87": {
+    "t": "¿A qué le tienes miedo, gran hermano?",
+    "c": "Felt"
+  },
+  "88": {
+    "t": "¿Qué quieres decir con que tengo miedo?",
+    "c": "Subaru"
+  },
+  "89": {
+    "t": "Para cuando los guardias lleguen aquí, si esos tipos se dispersan, estaremos fritos. No nos queda otra que encargarnos nosotros mismos.",
+    "c": "Felt"
+  },
+  "90": {
+    "t": "¿¡Piensas pelear contra ellos cara a cara!?",
+    "c": "Subaru"
+  },
+  "91": {
+    "t": "No seas tonto. Antes de que estén listos, solo tenemos que arrebatarles las piedras mágicas de fuego o lo que sea, rápido.",
+    "c": "Felt"
+  },
+  "92": {
+    "t": "Así es.",
+    "c": "Viejo Rom"
+  },
+  "93": {
+    "t": "Espera, ¿eso significa que no me cuentas como luchador, verdad? Sin presumir, no esperen absolutamente nada de mí, ¿de acuerdo?",
+    "c": "Subaru"
+  },
+  "94": {
+    "t": "Acción rápida será. También debemos evitar alertar a los guardias o hacer que ese tal Reinhard se entere.",
+    "c": "Viejo Rom"
+  },
+  "95": {
+    "t": "...Sí. Hay razones por las que no podemos informar de esto, ¿verdad?",
+    "c": "Subaru"
+  },
+  "96": {
+    "t": "Así es. No podemos dejar que manden a Felt de vuelta con la familia Astrea otra vez.",
+    "c": "Viejo Rom"
+  },
+  "97": {
+    "t": "Además, no son muchos. Es verdad que terminaremos más rápido si nos encargamos nosotros.",
+    "c": "Viejo Rom"
+  },
+  "98": {
+    "t": "Primero, el problema es cómo separar a esos tipos de las piedras mágicas de fuego...",
+    "c": "Viejo Rom"
+  },
+  "99": {
+    "t": "—Espera, ¿a dónde se fue Felt?",
+    "c": "Subaru"
+  },
+  "100": {
+    "t": "...!? Una voz desde afuera...",
+    "c": "Bosch"
+  },
+  "101": {
+    "t": "¡Oigan! ¡Tengo un mensaje para los 'Escorpiones de la Capital Real'!",
+    "c": "Felt"
+  },
+  "102": {
+    "t": "¡Los guardias se enteraron de este almacén! ¡La operación se cancela! ¡Retírense y reagrupense!",
+    "c": "Felt"
+  },
+  "103": {
+    "t": "E-esto es malo, ¿verdad? T-tenemos que largarnos rápido o estamos perdidos.",
+    "c": "Syrah"
+  },
+  "104": {
+    "t": "...¡No entren en pánico! ¿Quién demonios mandaría a un mensajero en un momento así?",
+    "c": "Bosch"
+  },
+  "105": {
+    "t": "T-tal vez sea 'el Jefazo'?",
+    "c": "Syrah"
+  },
+  "106": {
+    "t": "...No. En su posición, nos abandonaría sin vacilar.",
+    "c": "Bosch"
+  },
+  "107": {
+    "t": "¡Oye, mensajero! ¡Olvidaste la contraseña antes del mensaje!",
+    "c": "Bosch"
+  },
+  "108": {
+    "t": "¡El alias del 'Jefazo'!",
+    "c": "Bosch"
+  },
+  "109": {
+    "t": "U-un alias? Eh, ¿cuál era...?",
+    "c": "Felt"
+  },
+  "110": {
+    "t": "¡Idiota! ¡Mordiste el anzuelo! ¡Como si el Jefazo fuera a tener un alias!",
+    "c": "Bosch"
+  },
+  "111": {
+    "t": "¡Tch, es más astuto de lo que pensaba...!",
+    "c": "Felt"
+  },
+  "112": {
+    "t": "¡C-casi nos engañan! No dejaré que eso pase, ¡voy a aplastarlos!",
+    "c": "Syrah"
+  },
+  "113": {
+    "t": "¡Espera, Syrah! ¿Por qué harían una distracción tan obvia...?",
+    "c": "Bosch"
+  },
+  "114": {
+    "t": "—No me digas, ¡¿las piedras mágicas de fuego!?",
+    "c": "Bosch"
+  },
+  "115": {
+    "t": "¡Mierda! ¡Lo subestimé por completo! ¡No es tan tonto como creía!",
+    "c": "Felt"
+  },
+  "116": {
+    "t": "¡Cállate! ¡A quién llamas tonto! ¡Te mandaré a volar, mocoso!",
+    "c": "Bosch"
+  },
+  "117": {
+    "t": "...¡A-algo anda raro!",
+    "c": "Syrah"
+  },
+  "118": {
+    "t": "¿A-alguien se está colando desde el techo... y parece que se están llevando las piedras mágicas de fuego?",
+    "c": "Syrah"
+  },
+  "119": {
+    "t": "¡Esos tipos son ladrones! ¡Atrépenlos antes de que se las roben!",
+    "c": "Bosch"
+  },
+  "120": {
+    "t": "¡Robarle el botín a un revolucionario, qué banda de rateros!",
+    "c": "Bosch"
+  },
+  "121": {
+    "t": "¡Tch, se dieron cuenta!",
+    "c": "Viejo Rom"
+  },
+  "122": {
+    "t": "Supongo que no iba a salir tan fácil después de todo.",
+    "c": "Subaru"
+  },
+  "123": {
+    "t": "¡Viejo Rom! ...Supongo que no hay de otra, ¡acabaré con ellos rápido!",
+    "c": "Felt"
+  },
+  "124": {
+    "t": "—¡Ustedes, ni se les ocurra moverse!",
+    "c": "Felt"
+  },
+  "125": {
+    "t": "—!? ¡¿Quién demonios son ustedes!?",
+    "c": "Bosch"
+  },
+  "128": {
+    "t": "Malditos... estorbando.",
+    "c": "Bosch"
+  },
+  "129": {
+    "t": "¡Ja! Eso no fue nada.",
+    "c": "Felt"
+  },
+  "130": {
+    "t": "Solo fue un ataque sorpresa que casualmente funcionó. No se alaben tanto...",
+    "c": "Subaru"
+  },
+  "131": {
+    "t": "Atémoslos rápido. Tírenlos en la calle principal y los guardias se encargarán del resto.",
+    "c": "Viejo Rom"
+  },
+  "132": {
+    "t": "—Pero justo en ese momento..."
+  },
+  "133": {
+    "t": "Gran Hermano Bosch, ya está todo listo...",
+    "c": "Los secuaces regresaron"
+  },
+  "134": {
+    "t": "—¡Oigan, esperen! ¡Qué demonios es esto!",
+    "c": "Los secuaces regresaron"
+  },
+  "135": {
+    "t": "¡Qué demonios! ¡Es una redada! ¡Todos, vengan aquí!",
+    "c": "Ese amigo"
+  },
+  "136": {
+    "t": "¿¡Más de ellos!?",
+    "c": "Felt"
+  },
+  "137": {
+    "t": "¡Ngh, habían más de ellos!",
+    "c": "Viejo Rom"
+  },
+  "138": {
+    "t": "—En realidad, los que estaban en el almacén eran solo una pequeña parte. Cuando toda una multitud de hombres comenzó a irrumpir..."
+  },
+  "139": {
+    "t": "¿¡Cuántos de estos tipos hay!?",
+    "c": "Subaru"
+  },
+  "140": {
+    "t": "Subaru no pudo evitar gritar. Abrumados por su número, los tres quedaron completamente rodeados..."
+  },
+  "141": {
+    "t": "Olvidé que podría haber otro escuadrón... Un error de mi parte.",
+    "c": "Viejo Rom"
+  },
+  "142": {
+    "t": "Sí... tantos son un verdadero problema.",
+    "c": "Felt"
+  },
+  "143": {
+    "t": "...¡Oigan, no los maten! ¡Captúrenlos y háganlos confesar quién los mandó!",
+    "c": "Bosch"
+  },
+  "144": {
+    "t": "Nah, ¿creo que aún podemos apañárnoslas?",
+    "c": "Felt"
+  },
+  "145": {
+    "t": "Así es. Mientras no nos maten, encontraremos la forma de salir.",
+    "c": "Viejo Rom"
+  },
+  "146": {
+    "t": "¿¡Tienen el descaro de decir eso!?",
+    "c": "Subaru"
+  },
+  "147": {
+    "t": "Los tres levantaron ambas manos en señal de rendición..."
+  },
+  "148": {
+    "t": "Emilia está en la capital ahora mismo, y hay otra gente que nos ha cuidado. Si se ven envueltos en esto...",
+    "c": "Subaru"
+  },
+  "149": {
+    "t": "Je, estaba pensando en lo mismo.",
+    "c": "Felt"
+  },
+  "150": {
+    "t": "Me importa un bledo la capital o Reinhard... pero la anciana que cuida esa casa se ocupó de mí.",
+    "c": "Felt"
+  },
+  "151": {
+    "t": "Le devolveré el favor de esa buena comida aquí mismo.",
+    "c": "Felt"
+  },
+  "152": {
+    "t": "O-oigan, ustedes, no hagan nada peligroso—",
+    "c": "Viejo Rom"
+  },
+  "153": {
+    "t": "No te preocupes. Solo vamos a echar un vistazo rápido.",
+    "c": "Felt"
+  },
+  "154": {
+    "t": "No, estoy preocupado.",
+    "c": "Viejo Rom"
+  },
+  "155": {
+    "t": "Yo también tengo un muy mal presentimiento sobre esto.",
+    "c": "Subaru"
+  },
+  "156": {
+    "t": "Supongo que la ropa fina no hace al hombre, ¿eh, Viejo Rom?",
+    "c": "Subaru"
+  },
+  "157": {
+    "t": "Tienes unas formas de hablar muy extrañas, muchacho.",
+    "c": "Viejo Rom"
+  },
+  "158": {
+    "t": "Como sea, ¿dices que no le queda bien, verdad? Yo tampoco querría usarlo, pero que alguien más lo señale realmente me molesta.",
+    "c": "Felt"
+  }
+}

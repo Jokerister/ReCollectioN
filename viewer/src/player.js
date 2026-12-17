@@ -209,7 +209,7 @@ export class Player extends EventTarget {
       tell.view.x = ob.x - leftShift;
       tell.view.y = ob.y - (big ? 12 : 0);
       if (!isMonster) {
-        tell.text.c.m_fontSizeMin = big ? Math.max(ob.min, 27) : ob.min;
+        tell.text.c.m_fontSizeMin = big ? Math.max(ob.min, 24) : ob.min;
         tell.text.c.m_fontSizeMax = big ? Math.min(ob.max, 39) : ob.max;
       }
       const imgNode = !isMonster ? p.find('img_base') : null;

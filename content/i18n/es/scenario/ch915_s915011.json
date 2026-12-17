@@ -1,0 +1,606 @@
+{
+  "68": {
+    "t": "――！？",
+    "c": "Bitter"
+  },
+  "22680": {
+    "t": "――――",
+    "c": "Hombre enmascarado"
+  },
+  "60431": {
+    "t": "――――",
+    "c": "Subaru"
+  },
+  "87901": {
+    "t": "――――",
+    "c": "Sours"
+  },
+  "12682": {
+    "t": "――――",
+    "c": "Churro"
+  },
+  "41978": {
+    "t": "――！",
+    "c": "Hombre enmascarado"
+  },
+  "42004": {
+    "t": "――――",
+    "c": "Hombre enmascarado"
+  },
+  "42": {
+    "t": "¿Mmh? ¿Qué, qué? ¡Si ni siquiera han empezado a cocinar! ¿Qué pasa? ¿Qué sucedió?",
+    "c": "Mimi"
+  },
+  "43": {
+    "t": "...Desaparecieron. ¿Eh? ¡¿Por qué...?!",
+    "c": "Churro"
+  },
+  "44": {
+    "t": "¡¿Qué pasa, Churro!?",
+    "c": "Subaru"
+  },
+  "45": {
+    "t": "¡No importa por dónde mire, los ingredientes para el pastel no están aquí!",
+    "c": "Churro"
+  },
+  "46": {
+    "t": "¡¿Me estás jodiendo!?",
+    "c": "Subaru"
+  },
+  "47": {
+    "t": "Definitivamente estaban aquí cuando los trajimos esta mañana. Lo único que se me ocurre es que después de eso—",
+    "c": "Rem"
+  },
+  "48": {
+    "t": "...A este paso, no podremos hacer ni una sola cosa.",
+    "c": "Churro"
+  },
+  "49": {
+    "t": "hijo del puesto: ――¡Oye, papá, los forasteros no tienen permitido entrar aquí!",
+    "c": "Hijo de un vendedor"
+  },
+  "50": {
+    "t": "――¡Estos tipos están en una crisis! ¡Son tan de casa como cualquiera!",
+    "c": "Vendedor"
+  },
+  "51": {
+    "t": "――Y... ¡perdón por la intrusión! Oye, chico, ¿no me digas que te faltan tus ingredientes?",
+    "c": "Vendedor"
+  },
+  "52": {
+    "t": "¡Señor! ¿Vino al lugar del evento?",
+    "c": "Subaru"
+  },
+  "53": {
+    "t": "Sí. Iba a poner un puesto cerca del evento después de la final y hacer un gran regreso, ¡pero olvídate de eso!",
+    "c": "Vendedor"
+  },
+  "54": {
+    "t": "¡Lo vi! Antes de que empezara el evento, un tipo de la Compañía Comercial Bitter estaba actuando muy sospechoso cerca de su estación de trabajo.",
+    "c": "Vendedor"
+  },
+  "55": {
+    "t": "¡¿Qué fue eso!?",
+    "c": "Subaru"
+  },
+  "56": {
+    "t": "¿Cómo sabes eso? ¿Fue antes de que abrieran el evento, verdad?",
+    "c": "Rem"
+  },
+  "57": {
+    "t": "Me colé para descubrir los secretos del éxito y en su lugar vi sus ingredientes.",
+    "c": "Vendedor"
+  },
+  "58": {
+    "t": "¡¿Qué estabas haciendo!? ¡En serio, ¿qué diablos estabas haciendo!?",
+    "c": "Subaru"
+  },
+  "59": {
+    "t": "¡Solo estaba mirando, no hice nada raro! Pero lo vi al salir. Un tipo escuálido de la Compañía Comercial Bitter colándose.",
+    "c": "Vendedor"
+  },
+  "60": {
+    "t": "...Así que los robó en ese momento. Qué jugada tan cobarde.",
+    "c": "Subaru"
+  },
+  "61": {
+    "t": "――Vaya, vaya, ¿qué están haciendo todos? ¡No me digan que se acobardaron y planean dejar de hacer dulces!",
+    "c": "Bitter"
+  },
+  "62": {
+    "t": "――¡¿Bitter?!",
+    "c": "Subaru"
+  },
+  "63": {
+    "t": "――No, esperen, ¿no tienen sus ingredientes? Qué vista tan patética en medio de una final tan importante.",
+    "c": "Bitter"
+  },
+  "64": {
+    "t": "Fracasar incluso en la gestión de sus ingredientes... No son dignos de llamarse reposteros.",
+    "c": "Bitter"
+  },
+  "65": {
+    "t": "――¡Maldito bastardo!",
+    "c": "Subaru"
+  },
+  "66": {
+    "t": "¡¿Q-Qué, qué es esto...?!",
+    "c": "Bitter"
+  },
+  "67": {
+    "t": "¡Su gente los robó, ¿verdad?! ¡Hacer una jugada tan sucia!",
+    "c": "Subaru"
+  },
+  "69": {
+    "t": "¿De qué están hablando? No sé nada de esto.",
+    "c": "Bitter"
+  },
+  "70": {
+    "t": "¡No mientas, alguien te vio!",
+    "c": "Subaru"
+  },
+  "71": {
+    "t": "¡Hable con sentido! ¡Yo jamás caería tan bajo como para usar trucos sucios! ¡Robar ingredientes está fuera de discusión!",
+    "c": "Bitter"
+  },
+  "72": {
+    "t": "¡Bloqueaste el puesto de control antes, compraste todas las existencias, nos has estado saboteando todo este tiempo!",
+    "c": "Subaru"
+  },
+  "73": {
+    "t": "¡Eso se hizo para apoyar a mis propios reposteros!",
+    "c": "Bitter"
+  },
+  "74": {
+    "t": "¡Incluso anoche! ¡Consulté con mi lengua de los dioses y animé a los reposteros! ¡Los animé hasta el límite absoluto!",
+    "c": "Bitter"
+  },
+  "75": {
+    "t": "Además, mi Compañía Comercial Bitter es la que aplasta a los negocios que usan esos trucos sucios.",
+    "c": "Bitter"
+  },
+  "76": {
+    "t": "¡Lo juro por el orgullo de la Compañía Comercial Bitter, que lidera el mundo de la repostería, algo así es imposible!",
+    "c": "Bitter"
+  },
+  "77": {
+    "t": "¡Entonces, según tú, ¿quién diablos lo hizo?!",
+    "c": "Subaru"
+  },
+  "78": {
+    "t": "¡Te dije que no tengo idea!",
+    "c": "Bitter"
+  },
+  "79": {
+    "t": "――Mimi, detén el combate un momento.",
+    "c": "Anastasia"
+  },
+  "80": {
+    "t": "¿Eh? ¡Sip, entendido, milady!",
+    "c": "Mimi"
+  },
+  "81": {
+    "t": "――¡Detengan el combate! ¡Esperen un segundo!",
+    "c": "Mimi"
+  },
+  "82": {
+    "t": "Natsuki-kun, ¿qué pasó?",
+    "c": "Anastasia"
+  },
+  "1": {
+    "t": "――Las finales están a punto de comenzar. Sin embargo, un terrible problema ha ocurrido del lado de Subaru..."
+  },
+  "2": {
+    "t": "――Lugar del Festival, Tarde"
+  },
+  "3": {
+    "t": "Mimi",
+    "c": "Mimi"
+  },
+  "4": {
+    "t": "Mimi",
+    "c": "Mimi"
+  },
+  "5": {
+    "t": "Mimi",
+    "c": "Mimi"
+  },
+  "6": {
+    "t": "Mimi",
+    "c": "Mimi"
+  },
+  "7": {
+    "t": "Narrador"
+  },
+  "8": {
+    "t": "Narrador"
+  },
+  "9": {
+    "t": "hombre enmascarado",
+    "c": "Hombre enmascarado"
+  },
+  "10": {
+    "t": "Churro",
+    "c": "Churro"
+  },
+  "11": {
+    "t": "hombre enmascarado",
+    "c": "Hombre enmascarado"
+  },
+  "12": {
+    "t": "hombre enmascarado",
+    "c": "Hombre enmascarado"
+  },
+  "13": {
+    "t": "Churro",
+    "c": "Churro"
+  },
+  "14": {
+    "t": "Churro",
+    "c": "Churro"
+  },
+  "15": {
+    "t": "hombre enmascarado",
+    "c": "Hombre enmascarado"
+  },
+  "16": {
+    "t": "Churro",
+    "c": "Churro"
+  },
+  "17": {
+    "t": "hombre enmascarado",
+    "c": "Hombre enmascarado"
+  },
+  "18": {
+    "t": "Churro",
+    "c": "Churro"
+  },
+  "19": {
+    "t": "Churro",
+    "c": "Churro"
+  },
+  "20": {
+    "t": "hombre enmascarado",
+    "c": "Hombre enmascarado"
+  },
+  "21": {
+    "t": "hombre enmascarado",
+    "c": "Hombre enmascarado"
+  },
+  "22": {
+    "t": "Churro",
+    "c": "Churro"
+  },
+  "23": {
+    "t": "Anastasia",
+    "c": "Anastasia"
+  },
+  "24": {
+    "t": "Julius",
+    "c": "Julius"
+  },
+  "25": {
+    "t": "Julius",
+    "c": "Julius"
+  },
+  "26": {
+    "t": "Anastasia",
+    "c": "Anastasia"
+  },
+  "27": {
+    "t": "Anastasia",
+    "c": "Anastasia"
+  },
+  "28": {
+    "t": "Tivey",
+    "c": "Tivey"
+  },
+  "29": {
+    "t": "Anastasia",
+    "c": "Anastasia"
+  },
+  "30": {
+    "t": "Tivey",
+    "c": "Tivey"
+  },
+  "31": {
+    "t": "Bitter",
+    "c": "Bitter"
+  },
+  "32": {
+    "t": "hombre enmascarado",
+    "c": "Hombre enmascarado"
+  },
+  "33": {
+    "t": "hombre enmascarado",
+    "c": "Hombre enmascarado"
+  },
+  "35": {
+    "t": "Bitter",
+    "c": "Bitter"
+  },
+  "36": {
+    "t": "hombre enmascarado",
+    "c": "Hombre enmascarado"
+  },
+  "37": {
+    "t": "Mimi",
+    "c": "Mimi"
+  },
+  "38": {
+    "t": "Mimi",
+    "c": "Mimi"
+  },
+  "39": {
+    "t": "Mimi",
+    "c": "Mimi"
+  },
+  "40": {
+    "t": "Mimi",
+    "c": "Mimi"
+  },
+  "41": {
+    "t": "Mimi",
+    "c": "Mimi"
+  },
+  "83": {
+    "t": "Subaru",
+    "c": "Subaru"
+  },
+  "84": {
+    "t": "Bitter",
+    "c": "Bitter"
+  },
+  "85": {
+    "t": "Anastasia",
+    "c": "Anastasia"
+  },
+  "86": {
+    "t": "Bitter",
+    "c": "Bitter"
+  },
+  "87": {
+    "t": "Anastasia",
+    "c": "Anastasia"
+  },
+  "88": {
+    "t": "Julius",
+    "c": "Julius"
+  },
+  "89": {
+    "t": "Bitter",
+    "c": "Bitter"
+  },
+  "90": {
+    "t": "Bitter",
+    "c": "Bitter"
+  },
+  "91": {
+    "t": "Sours",
+    "c": "Sours"
+  },
+  "92": {
+    "t": "Anastasia",
+    "c": "Anastasia"
+  },
+  "93": {
+    "t": "Anastasia",
+    "c": "Anastasia"
+  },
+  "94": {
+    "t": "Bitter",
+    "c": "Bitter"
+  },
+  "95": {
+    "t": "Sours",
+    "c": "Sours"
+  },
+  "96": {
+    "t": "Bitter",
+    "c": "Bitter"
+  },
+  "97": {
+    "t": "Subaru",
+    "c": "Subaru"
+  },
+  "98": {
+    "t": "Anastasia",
+    "c": "Anastasia"
+  },
+  "99": {
+    "t": "Bitter",
+    "c": "Bitter"
+  },
+  "100": {
+    "t": "Bitter",
+    "c": "Bitter"
+  },
+  "101": {
+    "t": "hombre enmascarado",
+    "c": "Hombre enmascarado"
+  },
+  "102": {
+    "t": "Bitter",
+    "c": "Bitter"
+  },
+  "103": {
+    "t": "Anastasia",
+    "c": "Anastasia"
+  },
+  "104": {
+    "t": "hombre enmascarado",
+    "c": "Hombre enmascarado"
+  },
+  "105": {
+    "t": "Bitter",
+    "c": "Bitter"
+  },
+  "106": {
+    "t": "hombre enmascarado",
+    "c": "Hombre enmascarado"
+  },
+  "107": {
+    "t": "hombre enmascarado",
+    "c": "Hombre enmascarado"
+  },
+  "108": {
+    "t": "Anastasia",
+    "c": "Anastasia"
+  },
+  "109": {
+    "t": "Anastasia",
+    "c": "Anastasia"
+  },
+  "110": {
+    "t": "Churro",
+    "c": "Churro"
+  },
+  "111": {
+    "t": "Anastasia",
+    "c": "Anastasia"
+  },
+  "112": {
+    "t": "Churro",
+    "c": "Churro"
+  },
+  "113": {
+    "t": "Anastasia",
+    "c": "Anastasia"
+  },
+  "114": {
+    "t": "Subaru",
+    "c": "Subaru"
+  },
+  "115": {
+    "t": "Churro",
+    "c": "Churro"
+  },
+  "116": {
+    "t": "hombre enmascarado",
+    "c": "Hombre enmascarado"
+  },
+  "117": {
+    "t": "Churro",
+    "c": "Churro"
+  },
+  "118": {
+    "t": "hombre enmascarado",
+    "c": "Hombre enmascarado"
+  },
+  "119": {
+    "t": "Churro",
+    "c": "Churro"
+  },
+  "120": {
+    "t": "Churro",
+    "c": "Churro"
+  },
+  "121": {
+    "t": "Churro",
+    "c": "Churro"
+  },
+  "122": {
+    "t": "Anastasia",
+    "c": "Anastasia"
+  },
+  "123": {
+    "t": "Anastasia",
+    "c": "Anastasia"
+  },
+  "124": {
+    "t": "Anastasia",
+    "c": "Anastasia"
+  },
+  "125": {
+    "t": "――Gracias, señorita Churro.",
+    "c": "Bitter"
+  },
+  "126": {
+    "t": "Anastasia",
+    "c": "Anastasia"
+  },
+  "127": {
+    "t": "Namon",
+    "c": "Namon"
+  },
+  "128": {
+    "t": "Sours",
+    "c": "Sours"
+  },
+  "129": {
+    "t": "Namon",
+    "c": "Namon"
+  },
+  "130": {
+    "t": "Sours",
+    "c": "Sours"
+  },
+  "131": {
+    "t": "Namon",
+    "c": "Namon"
+  },
+  "132": {
+    "t": "Sours",
+    "c": "Sours"
+  },
+  "133": {
+    "t": "Bitter",
+    "c": "Bitter"
+  },
+  "134": {
+    "t": "Sours",
+    "c": "Sours"
+  },
+  "135": {
+    "t": "Bitter",
+    "c": "Bitter"
+  },
+  "136": {
+    "t": "Bitter",
+    "c": "Bitter"
+  },
+  "137": {
+    "t": "Sours",
+    "c": "Sours"
+  },
+  "138": {
+    "t": "Bitter",
+    "c": "Bitter"
+  },
+  "139": {
+    "t": "Bitter",
+    "c": "Bitter"
+  },
+  "140": {
+    "t": "Sours",
+    "c": "Sours"
+  },
+  "141": {
+    "t": "Bitter",
+    "c": "Bitter"
+  },
+  "142": {
+    "t": "Subaru",
+    "c": "Subaru"
+  },
+  "143": {
+    "t": "Churro",
+    "c": "Churro"
+  },
+  "144": {
+    "t": "Churro",
+    "c": "Churro"
+  },
+  "145": {
+    "t": "Subaru",
+    "c": "Subaru"
+  },
+  "146": {
+    "t": "Rem",
+    "c": "Rem"
+  },
+  "147": {
+    "t": "Churro",
+    "c": "Churro"
+  }
+}

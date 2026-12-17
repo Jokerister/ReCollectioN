@@ -1,0 +1,802 @@
+{
+  "16574": {
+    "t": "……",
+    "c": "Subaru"
+  },
+  "84445": {
+    "t": "…………",
+    "c": "Subaru"
+  },
+  "35471": {
+    "t": "――――――――",
+    "c": "Subaru"
+  },
+  "1": {
+    "t": "Tras reunirse inesperadamente con Ricardo y los demás, Subaru y Otto comenzaron su segundo día de vida en prisión mientras salía el sol."
+  },
+  "2": {
+    "t": "Prisión de Gilmore - Sala de visitas - Día"
+  },
+  "3": {
+    "t": "¡Subaru!",
+    "c": "Emilia"
+  },
+  "4": {
+    "t": "¡Subaru-kun!",
+    "c": "Rem"
+  },
+  "5": {
+    "t": "¡Emilia-tan, Rem! ¡Ambas vinieron a verme!",
+    "c": "Subaru"
+  },
+  "6": {
+    "t": "Por supuesto que sí. Me sorprendió mucho cuando escuché que te habían arrestado de la nada.",
+    "c": "Emilia"
+  },
+  "7": {
+    "t": "¡Sin importar lo que digan, creo que tú no lo hiciste, Subaru!",
+    "c": "Emilia"
+  },
+  "8": {
+    "t": "G-gracias, Emilia-tan...! *Sniff*... Nadie más me creería.",
+    "c": "Subaru"
+  },
+  "9": {
+    "t": "¡Incluso si mil jueces me sentenciaran como culpable, tus palabras por sí solas son suficientes para salvarme!",
+    "c": "Subaru"
+  },
+  "10": {
+    "t": "¡Eso no es suficiente! ¡Tenemos que asegurarnos de que todos entiendan que eres inocente, Subaru!",
+    "c": "Emilia"
+  },
+  "11": {
+    "t": "De camino aquí, estaba repartiendo volantes que decían: \"Subaru es un muy buen chico.\"",
+    "c": "Emilia"
+  },
+  "12": {
+    "t": "¿Volantes...?",
+    "c": "Subaru"
+  },
+  "13": {
+    "t": "Es este. Está dibujado muy bien, ¿verdad?",
+    "c": "Emilia",
+    "b": [
+      [
+        "Ser vaga",
+        "Ah..."
+      ],
+      [
+        "Elogiarlo",
+        "¡S-sí! ¡Está genial! ¡La mirada de los ojos se parece mucho a mí!"
+      ]
+    ]
+  },
+  "14": {
+    "t": "Así que estaban repartiendo estos...",
+    "c": "Subaru"
+  },
+  "15": {
+    "t": "Subaru-kun, Rem te esperará, ¡incluso si tarda diez o veinte años!",
+    "c": "Rem"
+  },
+  "16": {
+    "t": "¡No, deberías creer en mi inocencia!",
+    "c": "Subaru"
+  },
+  "17": {
+    "t": "Sí, Rem siempre cree en ti, Subaru-kun.",
+    "c": "Rem"
+  },
+  "18": {
+    "t": "¿Estamos teniendo la misma conversación ahora mismo!?",
+    "c": "Subaru"
+  },
+  "19": {
+    "t": "¡Ah! Además, horneé unos dulces para ti. ¡Por favor, tómalos!",
+    "c": "Rem"
+  },
+  "20": {
+    "t": "¿Oh, en serio? La comida de la prisión es bastante sosa, así que los aceptaré con gusto.",
+    "c": "Subaru"
+  },
+  "21": {
+    "t": "...Oye, Subaru. ¿Hay algo más en lo que tengas problemas?",
+    "c": "Emilia"
+  },
+  "22": {
+    "t": "Roswaal y Ram están investigando el incidente, pero va a llevar un poco más de tiempo.",
+    "c": "Emilia"
+  },
+  "23": {
+    "t": "Solo quería traerte algo para animarte...",
+    "c": "Emilia"
+  },
+  "24": {
+    "t": "Emilia-tan... solo saber que sientes eso basta para llenar mi corazón...",
+    "c": "Subaru"
+  },
+  "25": {
+    "t": "No necesitas decir cosas así. ¿Necesitas algo, o hay algo que quieras hacer cuando salgas?",
+    "c": "Emilia"
+  },
+  "26": {
+    "t": "¡Me cortas las alas al instante! Bueno, acabo de llegar, así que todavía estoy intentando orientarme.",
+    "c": "Subaru"
+  },
+  "27": {
+    "t": "Dicho esto, el alcaide de aquí es un verdadero dolor de cabeza, así que quiero salir lo antes posible...",
+    "c": "Subaru"
+  },
+  "28": {
+    "t": "¿Te ha pasado algo doloroso?",
+    "c": "Rem"
+  },
+  "29": {
+    "t": "No, por ahora estoy bien. Gracias por preocuparte.",
+    "c": "Subaru"
+  },
+  "30": {
+    "t": "Por alguna razón, conozco a bastante gente aquí, así que no estoy exactamente aislado.",
+    "c": "Subaru"
+  },
+  "31": {
+    "t": "Eso es bueno... Me alivia verte mejor de lo que pensaba.",
+    "c": "Emilia"
+  },
+  "32": {
+    "t": "Dicho esto, ¡Natsuki Subaru está listo para volver al trabajo hoy!",
+    "c": "Subaru"
+  },
+  "33": {
+    "t": "No te fuerces. ¡Haremos lo posible para sacarte de aquí pronto!",
+    "c": "Emilia"
+  },
+  "34": {
+    "t": "¡Sí!",
+    "c": "Subaru"
+  },
+  "35": {
+    "t": "El segundo día de vida en la prisión, Subaru se dirigió al taller y se encontró con otra cara conocida."
+  },
+  "36": {
+    "t": "Prisión Gilmore - Taller - Día"
+  },
+  "37": {
+    "t": "¡Oh!",
+    "c": "Subaru"
+  },
+  "38": {
+    "t": "¡Ah!",
+    "c": "Matón escuálido"
+  },
+  "39": {
+    "t": "Bueno, vivimos en el mismo lugar... pensé que terminaría topándome contigo eventualmente, número dos de Ton-Chin-Kan.",
+    "c": "Subaru"
+  },
+  "40": {
+    "t": "¿Eh? ¡No me llames así, idiota!",
+    "c": "Matón escuálido"
+  },
+  "41": {
+    "t": "Bueno, no sé tu nombre.",
+    "c": "Subaru"
+  },
+  "42": {
+    "t": "...Es Lacin. Gracias por cuidar de Gaston ayer.",
+    "c": "Matón escuálido"
+  },
+  "43": {
+    "t": "Solo para que lo sepas, yo también fui una víctima en todo ese lío.",
+    "c": "Subaru"
+  },
+  "44": {
+    "t": "No busco pelea. Si causo problemas, terminaré como ayer.",
+    "c": "Rachins"
+  },
+  "45": {
+    "t": "Si vas a mantener la cabeza baja, cooperaré. Ahora solo necesito ponerme a trabajar antes de que los guardias nos vean.",
+    "c": "Subaru"
+  },
+  "46": {
+    "t": "Sí.",
+    "c": "Rachins"
+  },
+  "47": {
+    "t": "¡Ugh! Ya basta, me duelen los brazos y la espalda...",
+    "c": "Subaru"
+  },
+  "48": {
+    "t": "Je, eres débil. ¿Acabamos de empezar, no?",
+    "c": "Rachins"
+  },
+  "49": {
+    "t": "Tú para hablar, no parece que estés trabajando muy duro tampoco.",
+    "c": "Subaru"
+  },
+  "50": {
+    "t": "¿Quién sería tan tonto de hacer esto en serio? Solo hay que parecer ocupado cuando los guardias miran.",
+    "c": "Rachins"
+  },
+  "51": {
+    "t": "*Crujido, masticar*",
+    "c": "Rachins"
+  },
+  "52": {
+    "t": "Oye, ¿eso es una Manzana!? ¿De dónde la sacaste?",
+    "c": "Subaru"
+  },
+  "53": {
+    "t": "Je, tengo contactos para conseguir cosas como esta.",
+    "c": "Rachins"
+  },
+  "54": {
+    "t": "Ajá... ¿dónde las consigues? Debería conseguir vitaminas de la fruta, o me voy a desmayar.",
+    "c": "Subaru"
+  },
+  "55": {
+    "t": "¿Vitaminas...? No sé de qué hablas, pero no te lo diré.",
+    "c": "Rachins"
+  },
+  "56": {
+    "t": "—¿Eh? No, no te pido que me des lo que comes. ¡Cuál es el problema!?",
+    "c": "Subaru"
+  },
+  "57": {
+    "t": "*Crujido... masticar...*",
+    "c": "Rachins"
+  },
+  "58": {
+    "t": "Lo hace solo para fastidiarme... bien, haz lo que quieras. Vuelvo al trabajo.",
+    "c": "Subaru"
+  },
+  "59": {
+    "t": "Vaya, qué tipo más tacaño.",
+    "c": "Subaru"
+  },
+  "60": {
+    "t": "No le costaba nada decirme dónde la consiguió...",
+    "c": "Subaru"
+  },
+  "61": {
+    "t": "¡Oye, tú ahí! ¡Qué crees que estás haciendo!!",
+    "c": "¿Quién?"
+  },
+  "62": {
+    "t": "...¿Eh?",
+    "c": "Subaru"
+  },
+  "63": {
+    "t": "guardián de prisión flaco: No están trabajando, ¿y de dónde sacaron eso!",
+    "c": "Guardia de prisión delgado"
+  },
+  "64": {
+    "t": "No, esto es, eh, ¡no es lo que parece!",
+    "c": "Rachins"
+  },
+  "65": {
+    "t": "¿Me estás respondiendo!?",
+    "c": "Guardia de prisión delgado"
+  },
+  "66": {
+    "t": "¡Gah! ¡Lo siento! ¡Lo siento, así que—!",
+    "c": "Rachins"
+  },
+  "67": {
+    "t": "¿Lo sientes? No pareces muy arrepentido para mí.",
+    "c": "Guardia de prisión delgado"
+  },
+  "68": {
+    "t": "Oye, oye, ¿de verdad se pasa tanto solo por holgazanear un poco...?",
+    "c": "Subaru"
+  },
+  "69": {
+    "t": "L-lo siento, señor... ¡Auch! ¡Maldición, si ya me estoy disculpando!",
+    "c": "Rachins"
+  },
+  "70": {
+    "t": "¿Maldición? ¡Hmph! ¡Sigues desafiante, eh!",
+    "c": "Guardia de prisión delgado"
+  },
+  "71": {
+    "t": "Definitivamente se está pasando de la raya... maldición, no me queda otra.",
+    "c": "Subaru"
+  },
+  "72": {
+    "t": "Guh... ¡Maldito...! ¡Te dije que lo siento!",
+    "c": "Rachins"
+  },
+  "73": {
+    "t": "Parece que necesitas una lección de verdad.",
+    "c": "Guardia de prisión delgado",
+    "b": [
+      [
+        "Crear distracción",
+        "¡Es una emergencia, Alcaide! ¡Hay una pelea estallando allá...!"
+      ],
+      [
+        "Delatar la fuente",
+        "¡Es una emergencia, Alcaide! ¡Hay un tipo allá con un montón de Manzanas...!"
+      ]
+    ]
+  },
+  "74": {
+    "t": "¿Qué dijiste!? ¡Un problema tras otro!",
+    "c": "Guardia de prisión delgado"
+  },
+  "75": {
+    "t": "Absolutamente vergonzoso. ¿Qué creen que es este lugar, ¡Gilmore!",
+    "c": "Guardia de prisión delgado"
+  },
+  "76": {
+    "t": "...Se fue.",
+    "c": "Subaru"
+  },
+  "77": {
+    "t": "¡¿Qué?! ¡Ese tipo está repartiendo Manzanas!",
+    "c": "Guardia de prisión delgado"
+  },
+  "78": {
+    "t": "¿Dónde está el cabecilla! ¡Salgan tranquilos!",
+    "c": "Guardia de prisión delgado"
+  },
+  "79": {
+    "t": "...Se fue.",
+    "c": "Subaru"
+  },
+  "80": {
+    "t": "Oye, ¿estás bien?",
+    "c": "Subaru"
+  },
+  "81": {
+    "t": "Ugh...",
+    "c": "Rachins"
+  },
+  "82": {
+    "t": "N-no esperes un gracias.",
+    "c": "Rachins"
+  },
+  "83": {
+    "t": "No lo hice porque quisiera que me agradecieras.",
+    "c": "Subaru"
+  },
+  "84": {
+    "t": "Hmph, maldita sea...",
+    "c": "Rachins"
+  },
+  "85": {
+    "t": "...Vaya, qué tipo tan retorcido...",
+    "c": "Subaru"
+  },
+  "86": {
+    "t": "--Vida en prisión, día tres. Emilia y Rem han venido a visitarme de nuevo hoy. Parece que probar mi inocencia va a tomar un poco más de tiempo."
+  },
+  "87": {
+    "t": "--Prisión de Gilmola - Sala de visitas - Día"
+  },
+  "88": {
+    "t": "--Así es como están las cosas, lo siento Subaru.",
+    "c": "Emilia"
+  },
+  "89": {
+    "t": "¿De verdad se está convirtiendo en un problema tan grande...?",
+    "c": "Subaru"
+  },
+  "90": {
+    "t": "Sí. Roswaal-sama y Ram-sama han solicitado una investigación repetidamente, pero no parecen tomárselo en serio...",
+    "c": "Rem"
+  },
+  "91": {
+    "t": "Parece que las cosas se están complicando bastante.",
+    "c": "Subaru"
+  },
+  "92": {
+    "t": "Voy a hacer más volantes y animarte para que la gente sepa lo buen chico que eres, Subaru.",
+    "c": "Emilia"
+  },
+  "93": {
+    "t": "¡Eso es! ¡Más allá de la efectividad, definitivamente siento el apoyo de Emilia-tan!",
+    "c": "Subaru"
+  },
+  "94": {
+    "t": "Rem y los demás continuaremos nuestra investigación también.",
+    "c": "Rem"
+  },
+  "95": {
+    "t": "¡Por favor, no te rindas, Subaru-kun! ¡Rem cree en ti!",
+    "c": "Rem"
+  },
+  "96": {
+    "t": "Bueno, solo averiguar qué está pasando es un gran paso adelante. Realmente les agradezco a ambas.",
+    "c": "Subaru"
+  },
+  "97": {
+    "t": "¡Díganle hola a Roswaal y a Ram de mi parte también!",
+    "c": "Subaru"
+  },
+  "98": {
+    "t": "--Prisión de Gilmola - Pasillo - Día"
+  },
+  "99": {
+    "t": "Mmm...",
+    "c": "Subaru"
+  },
+  "100": {
+    "t": "Ahora que digo eso, empiezo a preocuparme...",
+    "c": "Subaru"
+  },
+  "101": {
+    "t": "Si me dejan encerrado aquí por un crimen que no cometí, quién sabe qué pasará. La vida en prisión es dura, hombre.",
+    "c": "Subaru"
+  },
+  "102": {
+    "t": "???: Oye.",
+    "c": "¿Quién?"
+  },
+  "103": {
+    "t": "¿Hm?",
+    "c": "Subaru"
+  },
+  "104": {
+    "t": "Ven aquí. Date prisa.",
+    "c": "Rachins"
+  },
+  "105": {
+    "t": "Date prisa... ¿Qué haces siquiera en un lugar como este?",
+    "c": "Subaru"
+  },
+  "106": {
+    "t": "Entra a esta sala de visitas.",
+    "c": "Rachins"
+  },
+  "107": {
+    "t": "...¿Eh?",
+    "c": "Subaru"
+  },
+  "108": {
+    "t": "E-Escucha. Solo te estoy pagando lo de ayer, ¿de acuerdo? No te hagas ideas raras.",
+    "c": "Rachins"
+  },
+  "109": {
+    "t": "Eso es todo. Haz lo que te dé la gana después de esto.",
+    "c": "Rachins"
+  },
+  "110": {
+    "t": "¿Qué le pasa a este tipo...? ¿Hay alguien aquí para verme?",
+    "c": "Subaru"
+  },
+  "111": {
+    "t": "--Prisión de Gilmola - Sala de visitas - Día"
+  },
+  "112": {
+    "t": "...¿Hm? Vaya, si eres tú, cuánto tiempo sin vernos.",
+    "c": "Viejo Rom"
+  },
+  "113": {
+    "t": "¡Oh, si es el Viejo Rom! ¡Ha pasado un tiempo!",
+    "c": "Subaru"
+  },
+  "114": {
+    "t": "Nunca pensé que te vería en un lugar como este. ¿En qué tipo de problemas te metiste esta vez?",
+    "c": "Viejo Rom"
+  },
+  "115": {
+    "t": "Bueno, pasaron muchas cosas... ¿Y tú, Viejo Rom? ¿Qué haces aquí?",
+    "c": "Subaru"
+  },
+  "116": {
+    "t": "¿Yo? Solo vine a hacer un poco de negocios con los prisioneros y los guardias.",
+    "c": "Viejo Rom"
+  },
+  "117": {
+    "t": "Ya veo... Así que la conexión de la que hablaba Chin eras tú, Viejo Rom.",
+    "c": "Subaru"
+  },
+  "118": {
+    "t": "Y ya que viniste hasta aquí, eso significa que necesitas algo, ¿me equivoco?",
+    "c": "Viejo Rom"
+  },
+  "119": {
+    "t": "Los precios están un treinta por ciento por encima del mercado. No tengo una lista estricta de productos, pero dependiendo de lo que sea, podría haber una tarifa extra.",
+    "c": "Viejo Rom"
+  },
+  "120": {
+    "t": "Ya veo, así que si es algo como una Manzana, puedo conseguirla fácilmente.",
+    "c": "Subaru"
+  },
+  "121": {
+    "t": "Así que esa fue su forma de decir gracias por lo de ayer... Vaya, qué tipo tan torpe.",
+    "c": "Subaru"
+  },
+  "122": {
+    "t": "¿De qué estás hablando solo? Si no tienes pedidos, me voy.",
+    "c": "Viejo Rom"
+  },
+  "123": {
+    "t": "Ah, espera un segundo. Chin se tomó la molestia de organizar esto. Déjame hacer un pedido--",
+    "c": "Subaru"
+  },
+  "124": {
+    "t": "--Oye, por casualidad, ¿estaría bien si esto involucrara enviar un mensaje a alguien en el exterior?",
+    "c": "Subaru"
+  },
+  "125": {
+    "t": "¿Qué es? Suéltalo de una vez.",
+    "c": "Viejo Rom"
+  },
+  "126": {
+    "t": "Estoy encerrado aquí por un crimen que no cometí, y parece que las cosas se están poniendo bastante feas afuera.",
+    "c": "Subaru"
+  },
+  "127": {
+    "t": "Así que me preguntaba si podríamos hacer que Reinhard nos echara una mano.",
+    "c": "Subaru"
+  },
+  "128": {
+    "t": "¿De qué estás hablando? No hay forma de que ese 'Santo de la Espada' se tome la molestia por alguien como tú.",
+    "c": "Viejo Rom"
+  },
+  "129": {
+    "t": "¡Giro de trama: Reinhard y yo somos mejores amigos!",
+    "c": "Subaru"
+  },
+  "130": {
+    "t": "Ho... Suponiendo que esa historia sea cierta, me estás pidiendo que sea tu mensajero, ¿es eso?",
+    "c": "Viejo Rom"
+  },
+  "131": {
+    "t": "¡No estoy mintiendo! ¡Me arrastraré ante Roswaal y te pagaré una vez que salga de aquí!",
+    "c": "Subaru"
+  },
+  "132": {
+    "t": "Bueno, después de todo, sí me ayudaste en aquel entonces...",
+    "c": "Viejo Rom"
+  },
+  "133": {
+    "t": "Entendido. Acepto el trabajo.",
+    "c": "Viejo Rom"
+  },
+  "134": {
+    "t": "¡Ese es mi hombre, captas rápido!",
+    "c": "Subaru"
+  },
+  "135": {
+    "t": "Entonces, ¿qué quieres que le pida al Santo de la Espada?",
+    "c": "Viejo Rom",
+    "b": [
+      [
+        "Resolver el incidente",
+        "Encontrar al autor intelectual"
+      ],
+      [
+        "Sácame de aquí",
+        "¡Sácame de aquí!"
+      ]
+    ]
+  },
+  "136": {
+    "t": "El autor intelectual... En otras palabras, quieres que cace a la persona que te tendió la trampa.",
+    "c": "Viejo Rom"
+  },
+  "137": {
+    "t": "Exacto. Roswaal y Ram están trabajando en ello, pero parece que les falta evidencia concreta.",
+    "c": "Subaru"
+  },
+  "138": {
+    "t": "Si ellos dos tienen problemas, quien esté detrás de esto debe tener un gran poder y estar moviendo los hilos.",
+    "c": "Subaru"
+  },
+  "139": {
+    "t": "Aun así, si es Reinhard, lidiar con algún pez gordo de la capital debería ser pan comido.",
+    "c": "Subaru"
+  },
+  "140": {
+    "t": "Ya veo... Entendido. Le diré a ese joven que coopere con el Margrave Mathers.",
+    "c": "Viejo Rom"
+  },
+  "141": {
+    "t": "¡Cuento contigo, Viejo Rom!",
+    "c": "Subaru"
+  },
+  "142": {
+    "t": "¡Una vez que escuche eso, Reinhard rastreará al bastardo que me tendió la trampa y vendrá a rescatarme en poco tiempo!",
+    "c": "Subaru"
+  },
+  "143": {
+    "t": "--Después de reunirse con el Viejo Rom gracias a la presentación de Chin, Subaru se dio cuenta de que Rom tenía conexiones con Reinhard, y dejó de pensar de inmediato."
+  },
+  "144": {
+    "t": "--Prisión de Gilmola - Sala de visitas - Día"
+  },
+  "145": {
+    "t": "¡Con esto, todo está totalmente resuelto!",
+    "c": "Subaru"
+  },
+  "146": {
+    "t": "Ya veo. Supongo que ese joven encontraría la forma de manejarlo, pero...",
+    "c": "Viejo Rom"
+  },
+  "147": {
+    "t": "¿De verdad estás bien con esto?",
+    "c": "Viejo Rom"
+  },
+  "148": {
+    "t": "¿Eh?",
+    "c": "Subaru"
+  },
+  "149": {
+    "t": "Cada vez que te metes en problemas, simplemente llamas a tu amigo el 'Santo de la Espada' y él arregla todo...",
+    "c": "Viejo Rom"
+  },
+  "150": {
+    "t": "Si sigues apoyándote en otros de esa manera, eventualmente arruinarás tu propia vida.",
+    "c": "Viejo Rom"
+  },
+  "151": {
+    "t": "Vamos, Viejo Rom. ¿Por qué esa cara tan seria de repente?",
+    "c": "Subaru"
+  },
+  "152": {
+    "t": "Si se lo dejo a él y se resuelve por completo, ¿qué demonios tiene eso de malo?",
+    "c": "Subaru"
+  },
+  "153": {
+    "t": "Sí, aunque lo diga yo mismo, este es el plan definitivo. Si hay una solución mejor que esta, honestamente me encantaría escucharla, ¡jajaja!",
+    "c": "Subaru"
+  },
+  "154": {
+    "t": "Si vas a ser así de terco, no diré una palabra más... Vive con fuerza, chico.",
+    "c": "Viejo Rom"
+  },
+  "155": {
+    "t": "Puedes apostarlo, déjamelo a mí. ¡Cuídate tú también, Viejo Rom...!",
+    "c": "Subaru"
+  },
+  "156": {
+    "t": "¡Jaj, jaj, jaj...!",
+    "c": "Subaru"
+  },
+  "157": {
+    "t": "¿Por qué? ¡Acabo de dar un argumento lógico y perfecto, así que por qué me empieza a doler el pecho de repente?!",
+    "c": "Subaru",
+    "b": [
+      [
+        "Tranquilizarme",
+        "Tomé la decisión correcta..."
+      ],
+      [
+        "Dejar de pensar",
+        "Está bien. Esto me salvará."
+      ]
+    ]
+  },
+  "158": {
+    "t": "Sí, no hay error... Dicen \"haz lo humanamente posible y deja el resto al destino\", ¿no? Aunque de alguna forma se siente un poco diferente...!",
+    "c": "Subaru"
+  },
+  "159": {
+    "t": "Con eso, Subaru dejó de pensar."
+  },
+  "160": {
+    "t": "—Patio de Ejercicios de la Prisión Gilmore, Día"
+  },
+  "161": {
+    "t": "Je je je, ajajaja...",
+    "c": "Subaru"
+  },
+  "162": {
+    "t": "¡N-Natsuki-san! ¿Qu-qué te pasa?",
+    "c": "Otto"
+  },
+  "163": {
+    "t": "¡Sentado en la esquina del patio con una expresión de serenidad absoluta e inigualable!",
+    "c": "Otto"
+  },
+  "164": {
+    "t": "¿Qué cara tan larga, Otto? Mira esto. Hay un bichito bonito posado en una linda flor.",
+    "c": "Subaru"
+  },
+  "165": {
+    "t": "El cielo es azul, el aire es dulce... ¿no crees que vivir angustiándote por cada tontería es solo una molestia?",
+    "c": "Subaru"
+  },
+  "166": {
+    "t": "¿H-Hah...?",
+    "c": "Otto"
+  },
+  "167": {
+    "t": "—A la mañana siguiente."
+  },
+  "168": {
+    "t": "Zzz... snort... Je je je... Emilia-tan...",
+    "c": "Subaru"
+  },
+  "169": {
+    "t": "...Suba...",
+    "c": "¿Quién?"
+  },
+  "170": {
+    "t": "Subaru, hora de despertar.",
+    "c": "¿Quién?"
+  },
+  "171": {
+    "t": "—Nnh, nua...?",
+    "c": "Subaru"
+  },
+  "172": {
+    "t": "Buenos días, Subaru. Parece que dormiste bien incluso en la celda.",
+    "c": "Reinhard"
+  },
+  "173": {
+    "t": "¿Eh? Ah, Reinhard... b-buenos días...",
+    "c": "Subaru"
+  },
+  "174": {
+    "t": "Disculpa la espera. Me enteré por el Viejo Rom y vine a buscarte.",
+    "c": "Reinhard",
+    "b": [
+      [
+        "Elogiar su rapidez",
+        "Oh, eres rápido... Como se esperaba de Reinhard."
+      ],
+      [
+        "Elogiar su carácter",
+        "Igual que Reinhard, sabía que vendrías por mí."
+      ]
+    ]
+  },
+  "175": {
+    "t": "No, si solo me hubiera dado cuenta antes, Subaru no habría sido encarcelado en primer lugar. Esto se debe enteramente a mis propias fallas.",
+    "c": "Reinhard"
+  },
+  "176": {
+    "t": "¿De qué hablas? No hay ni una sola cosa por la que debas disculparte, Reinhard.",
+    "c": "Subaru"
+  },
+  "177": {
+    "t": "Mi nombre ha sido limpiado y puedo salir. Eso es más que suficiente.",
+    "c": "Subaru"
+  },
+  "178": {
+    "t": "Por cierto, ¿quién es esa que llevas al hombro?",
+    "c": "Subaru"
+  },
+  "179": {
+    "t": "He venido a escoltarla, Zelga-sama. Agradecería su cooperación.",
+    "c": "Reinhard"
+  },
+  "180": {
+    "t": "————Parece que no me queda más remedio que acompañarlos, entonces.",
+    "c": "Jefe de celda"
+  },
+  "181": {
+    "t": "Se lo agradezco.",
+    "c": "Reinhard"
+  },
+  "182": {
+    "t": "¿Hmm? ¿Qué? ¿Se conocen? Bueno, da igual.",
+    "c": "Subaru"
+  },
+  "183": {
+    "t": "Como era de esperar, Reinhard es un salvavidas cuando estás en un apuro~",
+    "c": "Subaru"
+  },
+  "184": {
+    "t": "Cuando Subaru salió tras los muros, se pudo ver a una pareja de dragones de agua, padre e hijo, acurrucándose cariñosamente en el lago que rodea la prisión, y un cielo azul claro y sin límites se extendía sobre sus cabezas."
+  },
+  "185": {
+    "t": "Al fin y al cabo, fue un pedido de mi querido amigo. Bueno, creo que Subaru habría podido probar su inocencia por su cuenta incluso sin mí, aunque.",
+    "c": "Reinhard"
+  },
+  "186": {
+    "t": "Ni en sueños. Me das demasiado crédito.",
+    "c": "Subaru"
+  },
+  "187": {
+    "t": "No necesito preocuparme por ni una maldita cosa... No necesito angustiarme por ni una sola cosa...",
+    "c": "Subaru"
+  },
+  "188": {
+    "t": "Esas son tus cejas, sin embargo...",
+    "c": "Emilia"
+  }
+}

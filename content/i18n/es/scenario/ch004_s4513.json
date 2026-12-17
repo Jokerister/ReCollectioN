@@ -1,0 +1,785 @@
+{
+  "12500": {
+    "t": "――――",
+    "c": "Viejo Rom"
+  },
+  "54445": {
+    "t": "――――",
+    "c": "Felt"
+  },
+  "62631": {
+    "t": "――――",
+    "c": "Subaru"
+  },
+  "48583": {
+    "t": "――¿?",
+    "c": "Bosch"
+  },
+  "70488": {
+    "t": "――¡!",
+    "c": "Vizconde Lane"
+  },
+  "89613": {
+    "t": "――¡!",
+    "c": "Bosch"
+  },
+  "81": {
+    "t": "¡No hables de mi cara! ¡Ocúpate de tus propios asuntos!",
+    "c": "Subaru"
+  },
+  "82": {
+    "t": "...Y no estoy tratando de huir. Tengo un plan completamente diferente.",
+    "c": "Subaru"
+  },
+  "83": {
+    "t": "—¿Qué tal ahora, Viejo Rom?",
+    "c": "Subaru"
+  },
+  "84": {
+    "t": "Bueno, para ti, diría que está bastante bien.",
+    "c": "Viejo Rom"
+  },
+  "85": {
+    "t": "—¡¿Oigan!? ¡¿A dónde diablos se fue ese mocoso?!",
+    "c": "Bosch"
+  },
+  "86": {
+    "t": "D-detrás de ese viejo grandulón, ¿no?",
+    "c": "Syrah"
+  },
+  "87": {
+    "t": "No, ¡¿no está aquí?! Solo la cuerda cortada...",
+    "c": "Bosch"
+  },
+  "88": {
+    "t": "¡Viejo, ¿a dónde te llevaste al mocoso?!",
+    "c": "Bosch"
+  },
+  "89": {
+    "t": "Ahora bien, ¿cómo debería decir esto...?",
+    "c": "Viejo Rom"
+  },
+  "90": {
+    "t": "Por ahora, buen trabajo ganándonos tiempo.",
+    "c": "Viejo Rom"
+  },
+  "91": {
+    "t": "No fue gran cosa.",
+    "c": "Subaru"
+  },
+  "92": {
+    "t": "—¡! No me digas que estabas llamando la atención para dejar que ese mocoso escapara desde el principio...",
+    "c": "Bosch"
+  },
+  "93": {
+    "t": "¡Son demasiado lentos para darse cuenta, idiotas!",
+    "c": "Felt"
+  },
+  "94": {
+    "t": "—¡! ¡E-es la piedra mágica de fuego! ¡Ese mocoso va a hacerla explotar!",
+    "c": "Syrah"
+  },
+  "95": {
+    "t": "¡¿Va a volar la pared y escapar?!",
+    "c": "Bosch"
+  },
+  "96": {
+    "t": "V-va a explotar, ¿verdad? ¿Verdad? Lo hará, ¿no?",
+    "c": "Syrah"
+  },
+  "97": {
+    "t": "¡Corran!",
+    "c": "Bosch"
+  },
+  "98": {
+    "t": "Cof, cof, cof... ¿Q-qué? La explosión no fue gran cosa... Solo algo de ruido y un poco de humo.",
+    "c": "Bosch"
+  },
+  "99": {
+    "t": "Jajaja, qué idiota. Tenía tanto miedo de quedar atrapada en la explosión que la hizo demasiado débil.",
+    "c": "Bosch"
+  },
+  "100": {
+    "t": "¡No, el idiota eres tú! Solo sonido y humo... ¡Eso significa que funcionó!",
+    "c": "Felt"
+  },
+  "101": {
+    "t": "¡¿Qué...?!",
+    "c": "Bosch"
+  },
+  "102": {
+    "t": "Honestamente, no quería depender del poder de ese tipo...",
+    "c": "Felt"
+  },
+  "103": {
+    "t": "¡Pasé por todos esos problemas para escapar, y ahora todo fue para nada!",
+    "c": "Felt"
+  },
+  "104": {
+    "t": "—Mansión del Vizconde Lane, durante el día"
+  },
+  "105": {
+    "t": "El reloj retrocede un poco."
+  },
+  "106": {
+    "t": "¡No, no, no, Lord Reinhard, estoy tan contento de que haya venido!",
+    "c": "Vizconde Lane"
+  },
+  "107": {
+    "t": "Venga, venga, por aquí. ¡Ustedes, traigan comida y bebida de inmediato! ¡Hacer esperar al Santo de la Espada sería una desgracia para esta casa!",
+    "c": "Vizconde Lane"
+  },
+  "108": {
+    "t": "No... Más importante aún, hay algo que me gustaría preguntar.",
+    "c": "Reinhard"
+  },
+  "109": {
+    "t": "¿Qué podría ser?",
+    "c": "Vizconde Lane"
+  },
+  "110": {
+    "t": "¿Con qué propósito me invitó aquí hoy?",
+    "c": "Reinhard"
+  },
+  "111": {
+    "t": "Creo que usted tenía una opinión negativa de Lady Felt, Vizconde Lane.",
+    "c": "Reinhard"
+  },
+  "112": {
+    "t": "Aunque públicamente ofreció apoyo a las cinco candidatas, en verdad, tras bambalinas...",
+    "c": "Reinhard"
+  },
+  "113": {
+    "t": "Aparentemente cree que una niña de los barrios bajos o una semielfa no deberían tener permitido participar en la Selección Real...",
+    "c": "Reinhard"
+  },
+  "114": {
+    "t": "Está bien informado. Así es. La semielfa no es preocupación; ella nunca podrá ser reina de todos modos. El problema es la niña.",
+    "c": "Vizconde Lane"
+  },
+  "115": {
+    "t": "Después de todo, usted —el Santo de la Espada— la está respaldando. Lo llamé aquí hoy porque quería que reconsiderara...",
+    "c": "Vizconde Lane"
+  },
+  "116": {
+    "t": "Justo cuando ambos estaban hablando..."
+  },
+  "117": {
+    "t": "¡Boom!"
+  },
+  "118": {
+    "t": "Una explosión sonó en la distancia. Mirando por la ventana, había un rastro de humo negro..."
+  },
+  "119": {
+    "t": "¿Qué fue eso hace un momento...?",
+    "c": "Reinhard"
+  },
+  "120": {
+    "t": "¿Qué importa? Todavía estamos hablando.",
+    "c": "Vizconde Lane"
+  },
+  "121": {
+    "t": "Eso probablemente fue el sonido de una piedra mágica de fuego explotando...",
+    "c": "Reinhard"
+  },
+  "122": {
+    "t": "Oh, vaya, tiene oídos agudos. No escuché nada... Más importante aún, ¿qué tal un poco de vino? Usted puede beber, ¿no?",
+    "c": "Vizconde Lane"
+  },
+  "123": {
+    "t": "...Iré a ver. A mi velocidad, no está lo suficientemente lejos como para tomar mucho tiempo...",
+    "c": "Reinhard"
+  },
+  "124": {
+    "t": "No lo permitiré.",
+    "c": "Vizconde Lane"
+  },
+  "125": {
+    "t": "Usted permanecerá aquí un poco más.",
+    "c": "Vizconde Lane"
+  },
+  "126": {
+    "t": "Lo siento mucho, pero... mi postura no cambiará.",
+    "c": "Reinhard"
+  },
+  "127": {
+    "t": "Entonces creo que ya no hay ninguna razón para que me quede aquí, ¿verdad?",
+    "c": "Reinhard"
+  },
+  "128": {
+    "t": "No. Hasta que su mente cambie... No, haré que cambie, sin importar qué.",
+    "c": "Vizconde Lane"
+  },
+  "129": {
+    "t": "...Eso es bastante contundente de su parte.",
+    "c": "Reinhard"
+  },
+  "130": {
+    "t": "La Selección Real debe ser una competencia pura entre aquellos de linaje adecuado para ser rey.",
+    "c": "Vizconde Lane"
+  },
+  "131": {
+    "t": "Nunca se debe permitir que impurezas se mezclen. Las impurezas deben ser quemadas...",
+    "c": "Vizconde Lane"
+  },
+  "132": {
+    "t": "...Ya veo.",
+    "c": "Reinhard"
+  },
+  "133": {
+    "t": "La actitud antinatural del Vizconde Lane. La luz turbia y oscura en sus ojos..."
+  },
+  "134": {
+    "t": "Reinhard se había dado cuenta de todo."
+  },
+  "135": {
+    "t": "Vizconde, si iba a tramar una conspiración, debería haberlo hecho con moderación.",
+    "c": "Reinhard"
+  },
+  "136": {
+    "t": "Debería presentarse ante la guarnición de los Caballeros de inmediato y confesar sus crímenes. El Capitán Marcos lo trataría justamente.",
+    "c": "Reinhard"
+  },
+  "137": {
+    "t": "Oh, ho, palabras tan groseras sin ninguna prueba. Seguramente el vino desconocido ha nublado su mente...",
+    "c": "Vizconde Lane"
+  },
+  "138": {
+    "t": "¡Todos ustedes, salgan! ¡Capturen a Lord Astrea!",
+    "c": "Vizconde Lane"
+  },
+  "139": {
+    "t": "Por supuesto, Reinhard no había bebido ni una gota. Pero en esta mansión, no había nadie para testificar eso."
+  },
+  "140": {
+    "t": "Debe haber sido como se planeó de antemano. Más de diez guardias irrumpieron en el salón todos a la vez..."
+  },
+  "141": {
+    "t": "Estos son élites que seleccioné yo mismo. Algunos son veteranos que se hicieron un nombre en torneos regionales de artes marciales.",
+    "c": "Vizconde Lane"
+  },
+  "142": {
+    "t": "Incluso el Santo de la Espada no puede manejarlos tan fácilmente...",
+    "c": "Vizconde Lane"
+  },
+  "143": {
+    "t": "...Perdóneme por interrumpir nuestra conversación. Tengo un poco de prisa.",
+    "c": "Reinhard"
+  },
+  "144": {
+    "t": "Diciendo eso, tomó una cuchara de la mesa..."
+  },
+  "145": {
+    "t": "Y dio un gran giro hacia el espacio vacío."
+  },
+  "146": {
+    "t": "Al momento siguiente, los soldados colapsaron donde estaban..."
+  },
+  "147": {
+    "t": "¡¿Qué?!",
+    "c": "Vizconde Lane"
+  },
+  "148": {
+    "t": "Además, la ropa en el pecho del vizconde, justo encima de su corazón, se rasgó con un pequeño corte."
+  },
+  "149": {
+    "t": "Esto fue una amenaza. Un mensaje de muerte: Podría quitarte la vida en cualquier momento..."
+  },
+  "150": {
+    "t": "Para el hombre llamado Santo de la Espada, que el arma en su mano fuera una espada o una cuchara apenas hacía la más mínima diferencia."
+  },
+  "151": {
+    "t": "—Por favor, entréguese.",
+    "c": "Reinhard"
+  },
+  "152": {
+    "t": "—Me niego. ¡Quien debería ser ofrecido a este país eres tú y ese mocoso sucio que cargas!",
+    "c": "Vizconde Lane"
+  },
+  "153": {
+    "t": "¿Planeaban una historia en la que yo perdía la cabeza en la mansión del vizconde y tenía que ser asesinado, verdad...?",
+    "c": "Reinhard"
+  },
+  "154": {
+    "t": "¿Por qué odias tanto a la señorita Felt?",
+    "c": "Reinhard"
+  },
+  "155": {
+    "t": "¿Por qué...?! ¡Como si este país pudiera dejarse en manos de una mocosa sucia de los suburbios!",
+    "c": "Vizconde Lane"
+  },
+  "156": {
+    "t": "¿Es que... no amas a este país?!",
+    "c": "Vizconde Lane"
+  },
+  "157": {
+    "t": "¡Lo amo con todo mi corazón! ¡Este país! ¡Tu hermoso país! ¡Ama a la nación! ...¡Por generaciones me han enseñado eso!",
+    "c": "Vizconde Lane"
+  },
+  "158": {
+    "t": "—Era un delirio fanático y obstinado. El vizconde, que amaba a la nación —una entidad sin sustancia—, estaba lleno de odio hacia quienes la amenazaban."
+  },
+  "159": {
+    "t": "¡Entonces mátame! ¡Si me matas, podré morir como un patriota!",
+    "c": "Vizconde Lane"
+  },
+  "160": {
+    "t": "—No te mataré.",
+    "c": "Reinhard"
+  },
+  "1": {
+    "t": "—Subaru y los demás escucharon un complot terrorista de hombres sospechosos en los callejones. Intentaron capturarlos, pero terminaron siendo capturados ellos mismos..."
+  },
+  "2": {
+    "t": "—Un almacén sucio en los callejones, de día."
+  },
+  "3": {
+    "t": "¡Oye! ¡La cuerda solo está apretada en mí! ¡Aflojala más! ¡Suéltame de una vez!",
+    "c": "Felt"
+  },
+  "4": {
+    "t": "N-no te vamos a soltar, y no te vamos a dejar escapar.",
+    "c": "Syrah"
+  },
+  "5": {
+    "t": "¿Eh...? Oye oye, esta enana rubia de ojos rojos... ¿podría ser esa Felt de la que todos hablan?",
+    "c": "Bosch"
+  },
+  "6": {
+    "t": "¿Eh? ¿Cómo demonios sabes mi nombre?",
+    "c": "Felt"
+  },
+  "7": {
+    "t": "Bueno, esto es genial. Nuestro objetivo real eras tú desde el principio.",
+    "c": "Bosch"
+  },
+  "8": {
+    "t": "¿Mi objetivo? ¿Qué demonios significa eso!?",
+    "c": "Felt"
+  },
+  "9": {
+    "t": "—Así que está relacionado con la Selección Real.",
+    "c": "Subaru"
+  },
+  "10": {
+    "t": "Exacto. Cachas rápido.",
+    "c": "Bosch"
+  },
+  "11": {
+    "t": "Ya pasé por algo así antes. Maldición.",
+    "c": "Subaru"
+  },
+  "12": {
+    "t": "¡Maldición! ¡Lo sabía! ¡Las candidatas a la Selección Real no son más que problemas!",
+    "c": "Felt"
+  },
+  "13": {
+    "t": "Tu objetivo es Felt, una candidata real. Entiendo eso, pero ¿para qué es la piedra mágica de fuego?",
+    "c": "Viejo Rom"
+  },
+  "14": {
+    "t": "¡Ja ja! ¿No es obvio? Pequeña mocosa, vamos a—",
+    "c": "Bosch"
+  },
+  "15": {
+    "t": "¡O prendemos fuego a toda la ciudad y te quemamos viva, o usamos el caos para secuestrarte! ¡Ese era el plan!",
+    "c": "Bosch"
+  },
+  "16": {
+    "t": "...Qué plan tan burdo.",
+    "c": "Viejo Rom"
+  },
+  "17": {
+    "t": "¿Van a armar todo ese lío solo para matarme?",
+    "c": "Felt"
+  },
+  "18": {
+    "t": "Están completamente locos.",
+    "c": "Felt"
+  },
+  "19": {
+    "t": "¡Cállate! ¡Esta es una santa guerra justa por una gran causa! ¡A esto se le llama política!",
+    "c": "Bosch"
+  },
+  "20": {
+    "t": "¿Una mocosa de los suburbios cree que puede ser rey? ¡Es culpa tuya, lo sabes? ¡No puedes proteger a este país!",
+    "c": "Bosch"
+  },
+  "21": {
+    "t": "¡E-eso es, eso es! ¡El Jefe lo dijo! ¡No hay error! ¿¿Verdad?? ¿¿Eh?? ¿¿Verdad??",
+    "c": "Syrah"
+  },
+  "22": {
+    "t": "...Ese tal 'Jefe' me molesta. ¿Quién demonios es?",
+    "c": "Subaru"
+  },
+  "23": {
+    "t": "Alguien que ve a Felt como un estorbo...",
+    "c": "Viejo Rom"
+  },
+  "24": {
+    "t": "En otras palabras, alguien a quien le causaría problemas que ella se volviera rey...",
+    "c": "Viejo Rom"
+  },
+  "25": {
+    "t": "¡Vamos a salvar al país! ¡Hoy el Santo de la Espada también está fuera!",
+    "c": "Bosch"
+  },
+  "26": {
+    "t": "Si hasta saben que el Santo de la Espada está fuera, eso reduce las posibilidades de quién sea el cerebro...",
+    "c": "Viejo Rom"
+  },
+  "27": {
+    "t": "...Aun así, el plan es chapucero. Los tipos que lo ejecutan también parecen raros.",
+    "c": "Subaru"
+  },
+  "28": {
+    "t": "Quizás el cerebro no cree que el plan vaya a tener éxito de todos modos.",
+    "c": "Viejo Rom"
+  },
+  "29": {
+    "t": "Así que estos tipos son peones desechables. El cerebro está enviando una amenaza: 'Estamos dispuestos a llegar tan lejos.'",
+    "c": "Subaru"
+  },
+  "30": {
+    "t": "¿Q-qué estás farfullando?",
+    "c": "Syrah"
+  },
+  "31": {
+    "t": "Cállate. De todos modos, ahora que me capturaron, ya no hace falta prenderle fuego a la ciudad, ¿no?",
+    "c": "Felt"
+  },
+  "32": {
+    "t": "No causen problemas sin razón.",
+    "c": "Felt"
+  },
+  "33": {
+    "t": "Sí... En realidad, no —ya que nos tomamos la molestia, lo haré de todos modos.",
+    "c": "Bosch"
+  },
+  "34": {
+    "t": "¿Eh?",
+    "c": "Felt"
+  },
+  "35": {
+    "t": "Vamos, ¿no quieres ver la ciudad ardiendo? Sobre todo el distrito noble. ¡Ja ja ja!",
+    "c": "Bosch"
+  },
+  "36": {
+    "t": "Además, si no hacemos un gran espectáculo, ¡quizás no nos paguen!",
+    "c": "Bosch"
+  },
+  "37": {
+    "t": "Si parece que te atrapamos por casualidad, ¡podrían regatearnos la recompensa!",
+    "c": "Bosch"
+  },
+  "38": {
+    "t": "—¡! ¡Qué demonios les pasa a estos tipos!?",
+    "c": "Felt"
+  },
+  "39": {
+    "t": "Al final, ¡solo quieren divertirse y conseguir dinero!",
+    "c": "Felt"
+  },
+  "40": {
+    "t": "Felt...",
+    "c": "Viejo Rom"
+  },
+  "41": {
+    "t": "¡No me gusta! ¡No me gusta nada de esto, Viejo Rom!",
+    "c": "Felt"
+  },
+  "42": {
+    "t": "Parece que no me voy a conformar hasta golpear a estos tipos a sangre fría!",
+    "c": "Felt"
+  },
+  "43": {
+    "t": "—Ah, ya veo. Entonces eso significa que ustedes son patriotas, ¿no?",
+    "c": "Subaru"
+  },
+  "44": {
+    "t": "¿Eh? ¿Qué le pasa a este tipo de repente?",
+    "c": "Bosch"
+  },
+  "45": {
+    "t": "P-patriota... No entiendo palabras difíciles.",
+    "c": "Syrah"
+  },
+  "46": {
+    "t": "La Capital Real está rebosante de gente pobre, pero los grandes solo corren preocupados por quién será el próximo rey.",
+    "c": "Subaru"
+  },
+  "47": {
+    "t": "Así que ustedes se unen y se levantan para cambiar el mundo... ¿eso es, no? Vaya, qué noble ambición.",
+    "c": "Subaru"
+  },
+  "48": {
+    "t": "E-ese tipo dice lo mismo que el Jefe.",
+    "c": "Syrah"
+  },
+  "49": {
+    "t": "—Y el hecho de que el señor Bosch aquí pueda mover a tantos secuaces por unas monedas también es gracias a su noble ambición.",
+    "c": "Subaru"
+  },
+  "50": {
+    "t": "S-sí... E-eso es... ¡Lo hago puramente por la causa...!",
+    "c": "Bosch"
+  },
+  "51": {
+    "t": "¿¿Monedas?? Eso no es cierto. ¡El Jefe nos va a dar una cantidad enorme, ¿verdad? ¿¿Verdad??",
+    "c": "Syrah"
+  },
+  "52": {
+    "t": "¿Eh? Pero reuniste a toda esta gente. Si lo reparten entre todos, a los subordinados solo les tocaría una miseria, ¿no?",
+    "c": "Subaru"
+  },
+  "53": {
+    "t": "¿Eh? Nunca oí nada de que íbamos a cobrar.",
+    "c": "Secuaces"
+  },
+  "54": {
+    "t": "Ahora que lo pienso, nadie habló nunca de nuestra paga.",
+    "c": "Secuaces"
+  },
+  "55": {
+    "t": "De todos modos, Hermano... ¿de verdad ibas a recibir tanta plata?",
+    "c": "Secuaces"
+  },
+  "56": {
+    "t": "Si es así, deberías habernos dicho. Lo injusto no está bien, ¿verdad? ¿Todos?",
+    "c": "Secuaces"
+  },
+  "57": {
+    "t": "¡E-espera! ¿Sobre eso...! ¡Iba a hablarlo después!",
+    "c": "Bosch"
+  },
+  "58": {
+    "t": "Hablarlo después... ¿no suena sospechoso? Es la excusa clásica que siempre usan...",
+    "c": "Subaru"
+  },
+  "59": {
+    "t": "¿Podría ser, señor Bosch, que planeaba quedarse con todo el botín?",
+    "c": "Subaru"
+  },
+  "60": {
+    "t": "El Jefe se preocupó especialmente por los pobres, así que eso no sería nada bonito, ¿verdad?",
+    "c": "Subaru"
+  },
+  "61": {
+    "t": "H-Hermano, ¿es verdad lo que dice este tipo? ¿¿Verdad?? ¿¿Eh?? ¡Si es verdad, ni tú puedes ser perdonado, Hermano!?",
+    "c": "Syrah"
+  },
+  "62": {
+    "t": "¡Idiota, no! ¡Iba a repartir el dinero justamente para todos!",
+    "c": "Bosch"
+  },
+  "63": {
+    "t": "A-ah, así era. Como se esperaba de Hermano, eres increíble.",
+    "c": "Syrah"
+  },
+  "64": {
+    "t": "¿¿Verdad??",
+    "c": "Bosch"
+  },
+  "65": {
+    "t": "Entonces, mejor pregúntenles cuánto les toca.",
+    "c": "Subaru"
+  },
+  "66": {
+    "t": "Eso los motivaría más, ¿no?",
+    "c": "Subaru"
+  },
+  "67": {
+    "t": "¡Oh, es cierto! ¡La contabilidad transparente es importante!",
+    "c": "Secuaces"
+  },
+  "68": {
+    "t": "¿Q-cuánto nos toca?",
+    "c": "Syrah"
+  },
+  "69": {
+    "t": "Y-yo les dije, eso es, um...",
+    "c": "Bosch"
+  },
+  "70": {
+    "t": "...Más o menos esta cantidad.",
+    "c": "Bosch"
+  },
+  "71": {
+    "t": "¡Eso es muy poco!",
+    "c": "Syrah"
+  },
+  "72": {
+    "t": "¡Eso es porque si les diera una gran cantidad, solo la desperdiciarían!",
+    "c": "Bosch"
+  },
+  "73": {
+    "t": "Más que eso, es mejor que yo la guarde y la ahorre para sus futuros...",
+    "c": "Bosch"
+  },
+  "74": {
+    "t": "Y-ya veo...",
+    "c": "Syrah"
+  },
+  "75": {
+    "t": "No dejes que te engañe. De donde yo vengo, a eso le llaman el 'Banco de Mamá'. El dinero nunca regresa.",
+    "c": "Subaru"
+  },
+  "76": {
+    "t": "¡¡S-sabía que estabas mintiendo!!",
+    "c": "Syrah"
+  },
+  "77": {
+    "t": "¡¡Uwaaaagh!!",
+    "c": "Syrah"
+  },
+  "78": {
+    "t": "¡O-oye! ¡No te pongas a hacer un berrinche! ¡Ya basta! ¡No le creas ni una palabra a este tipo!",
+    "c": "Bosch"
+  },
+  "79": {
+    "t": "Esto es una trampa. Está tratando de ponernos en contra el uno del otro para escapar mientras estamos distraídos.",
+    "c": "Bosch"
+  },
+  "80": {
+    "t": "Mírenle la cara. ¡Tiene la misma cara de villano que nosotros!",
+    "c": "Bosch"
+  },
+  "161": {
+    "t": "Todos aquí aman a este país; eso es algo en lo que coincidimos.",
+    "c": "Reinhard"
+  },
+  "162": {
+    "t": "Pero cada persona lo ama de forma distinta. Cada uno busca su propia 'libertad'...",
+    "c": "Reinhard"
+  },
+  "163": {
+    "t": "¡Tonterías! ¡Una nación solo existe a través de un orden hermoso!",
+    "c": "Vizconde Lane"
+  },
+  "164": {
+    "t": "¡La libertad del niño de la calle que tú defiendes no es más que inmundicia desordenada y repulsiva!",
+    "c": "Vizconde Lane"
+  },
+  "165": {
+    "t": "...Es exactamente por eso que un hombre como tú debería vivir para ver cómo termina esta Selección Real.",
+    "c": "Reinhard"
+  },
+  "166": {
+    "t": "Así como el patriotismo puede ser el escape de un tonto, la muerte también es un escape final.",
+    "c": "Reinhard"
+  },
+  "167": {
+    "t": "¿¡Escape!? ¿¡Dices que estoy huyendo!? ¿¡De qué, si se puede saber!?",
+    "c": "Vizconde Lane"
+  },
+  "168": {
+    "t": "...De tu propia debilidad. La debilidad que teme que la gente sea 'libre'...",
+    "c": "Reinhard"
+  },
+  "169": {
+    "t": "Por un instante, el vizconde buscó la daga en su pecho..."
+  },
+  "170": {
+    "t": "Es por eso que tampoco permitiré que te quites la vida.",
+    "c": "Reinhard"
+  },
+  "171": {
+    "t": "Más rápido de lo que la hoja pudo alcanzar su garganta, la cuchara de Reinhard golpeó el dorso de su mano y la daga cayó sin resistencia."
+  },
+  "172": {
+    "t": "Kh... Ni siquiera permites la muerte. Como era de esperarse del 'Santo de la Espada'...",
+    "c": "Vizconde Lane"
+  },
+  "173": {
+    "t": "Pero marca mis palabras. Por muy fuerte que seas, la fuerza de un solo hombre tiene sus límites.",
+    "c": "Vizconde Lane"
+  },
+  "174": {
+    "t": "Un día serás derrotado por las conspiraciones y el poder que pudren a esta hermosa nación... por la malicia, ¡un enemigo contra el cual ninguna espada sirve!",
+    "c": "Vizconde Lane"
+  },
+  "175": {
+    "t": "...Agradezco la advertencia.",
+    "c": "Reinhard"
+  },
+  "176": {
+    "t": "Entonces me retiro. Por favor, perdona la grosería de irme sin probar mi comida. Sin embargo...",
+    "c": "Reinhard"
+  },
+  "177": {
+    "t": "Mi señora me está llamando.",
+    "c": "Reinhard"
+  },
+  "178": {
+    "t": "—Un almacén sucio en los callejones, de día."
+  },
+  "179": {
+    "t": "¿Ese tipo...?",
+    "c": "Bosch"
+  },
+  "180": {
+    "t": "Justo en ese momento, algo atravesó el techo."
+  },
+  "181": {
+    "t": "Felt y los demás sabían qué era ese 'algo'."
+  },
+  "182": {
+    "t": "Eso me hiere. Si mi fuerza es de utilidad, eres bienvenida a confiar en mí en cualquier momento.",
+    "c": "¿Quién?"
+  },
+  "183": {
+    "t": "¿¡Tú eres...!",
+    "c": "Bosch"
+  },
+  "184": {
+    "t": "Soy el caballero de la señorita Felt, después de todo.",
+    "c": "Reinhard"
+  },
+  "185": {
+    "t": "El 'Santo de la Espada'... Reinhard van Astrea...",
+    "c": "Bosch"
+  },
+  "186": {
+    "t": "Tch. Para alguien que se hace llamar caballero, ni siquiera trajiste una espada adecuada.",
+    "c": "Felt"
+  },
+  "187": {
+    "t": "¡Reinhard, atrapa!",
+    "c": "Felt"
+  },
+  "188": {
+    "t": "Y lo que Felt lanzó fue..."
+  },
+  "189": {
+    "t": "—Una espada barata y cubierta de óxido. Se la había quitado silenciosamente a uno de los hombres aturdidos por la llegada del 'Santo de la Espada'."
+  },
+  "190": {
+    "t": "Gracias, señorita Felt. —De hecho, he recibido esta hoja en mi mano.",
+    "c": "Reinhard"
+  },
+  "191": {
+    "t": "¡No lo digas como si significara algo!",
+    "c": "Felt"
+  },
+  "192": {
+    "t": "Muy bien, ustedes...",
+    "c": "Reinhard"
+  },
+  "193": {
+    "t": "¿Bajamos el telón?",
+    "c": "Reinhard"
+  },
+  "194": {
+    "t": "¡¿Qué...?!",
+    "c": "Bosch"
+  },
+  "195": {
+    "t": "¡No, tú eres el tonto! Solo fue ruido y humo... ¡Así es como sabes que funcionó!",
+    "c": "Felt"
+  },
+  "196": {
+    "t": "Honestamente, no quiero pedir prestado el poder de ese tipo ni nada por el estilo...",
+    "c": "Felt"
+  }
+}

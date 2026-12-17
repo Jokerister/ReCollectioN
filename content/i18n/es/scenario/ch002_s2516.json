@@ -1,0 +1,540 @@
+{
+  "20605": {
+    "t": "――――",
+    "c": "Rem"
+  },
+  "61835": {
+    "t": "…………",
+    "c": "Muraosa"
+  },
+  "62818": {
+    "t": "――",
+    "c": "Subaru"
+  },
+  "69331": {
+    "t": "Rem ……",
+    "c": "Rem"
+  },
+  "40454": {
+    "t": "……",
+    "c": "Cachorro"
+  },
+  "1": {
+    "t": "――Alentado por Emilia, Subaru se siente avergonzado pero va con Beatrice para conseguir pistas sobre el usuario de la maldición."
+  },
+  "2": {
+    "t": "――Biblioteca Prohibida, Mansión Roswaal - Noche"
+  },
+  "3": {
+    "t": "Llorando a mares frente a la chica que me gusta, con la cara llena de mocos y lágrimas, y luego quedarme dormido...",
+    "c": "Subaru"
+  },
+  "4": {
+    "t": "...¿Qué clase de exhibición vergonzosa es esa? No, soy un patán...",
+    "c": "Subaru"
+  },
+  "5": {
+    "t": "...Irrumpes en la habitación de alguien a altas horas de la noche y eso es lo primero que tienes que decir, supongo.",
+    "c": "Beatrice"
+  },
+  "6": {
+    "t": "No seas así, Betty. Somos cercanos, ¿o no?",
+    "c": "Subaru"
+  },
+  "7": {
+    "t": "Qué clase de relación crees que tienes con Betty... espera. ¿Cómo acabas de llamarme, supongo?",
+    "c": "Beatrice"
+  },
+  "8": {
+    "t": "Oh, 'Betty'. Pienso que los apodos son esenciales para mostrar cercanía.",
+    "c": "Subaru"
+  },
+  "9": {
+    "t": "Así que te llamaré Betty. ¡Es la mayor prueba de afecto que puedo ofrecerte!",
+    "c": "Subaru"
+  },
+  "10": {
+    "t": "¡Qué pasa con esa buena voluntad insistente! No solo es espeluznante, es nauseabundo, de verdad.",
+    "c": "Beatrice"
+  },
+  "11": {
+    "t": "No seas tan fría, Betty.",
+    "c": "Subaru"
+  },
+  "12": {
+    "t": "...Hablando en serio, estoy arrinconado y desesperado.",
+    "c": "Subaru"
+  },
+  "13": {
+    "t": "Sin rodeos, necesito tu ayuda. Es sobre la maldición.",
+    "c": "Subaru"
+  },
+  "14": {
+    "t": "Ya te dije que una maldición que ha sido activada no se puede deshacer, supongo.",
+    "c": "Beatrice"
+  },
+  "15": {
+    "t": "Escuché eso, sí.",
+    "c": "Subaru",
+    "b": [
+      [
+        "Tratar con ella antes de activar",
+        "Entonces, ¿es posible notar el conjuro antes de que la maldición se active?"
+      ],
+      [
+        "Evitar la maldición",
+        "En primer lugar, ¿no hay forma de evitar ser maldecido por completo?"
+      ]
+    ]
+  },
+  "16": {
+    "t": "Si es un conjuro antes de que se active, es posible encontrarlo, supongo.",
+    "c": "Beatrice"
+  },
+  "17": {
+    "t": "¡De verdad...! A todo esto, ¿cómo se lanza una maldición?",
+    "c": "Subaru"
+  },
+  "18": {
+    "t": "Cambia dependiendo del contenido, pero hay una regla que debe seguirse absolutamente en la magia de maldiciones, supongo.",
+    "c": "Beatrice"
+  },
+  "19": {
+    "t": "¿Una regla que debe seguirse?",
+    "c": "Subaru"
+  },
+  "20": {
+    "t": "Contacto con el objetivo de la maldición. Esa es una condición esencial, de hecho.",
+    "c": "Beatrice"
+  },
+  "21": {
+    "t": "El contacto es una condición esencial...",
+    "c": "Subaru"
+  },
+  "22": {
+    "t": "Las únicas personas con las que he tenido contacto, aparte de todos en la mansión, son las de la Aldea Arlam.",
+    "c": "Subaru"
+  },
+  "23": {
+    "t": "...Así que el patrón es: recibo el conjuro de la maldición en la aldea, se activa esa noche en la mansión y luego muero...",
+    "c": "Subaru"
+  },
+  "24": {
+    "t": "Si ese es el caso, tiene sentido que Ram haya sido el blanco del usuario de la maldición la última vez.",
+    "c": "Subaru"
+  },
+  "25": {
+    "t": "No sé cuál fue el detonante, pero el objetivo cambió a Ram, quien estaba conmigo, y logré evitar ser maldecido...",
+    "c": "Subaru"
+  },
+  "26": {
+    "t": "...Conecta. Todo conecta. ¡Por fin atrapé el rastro, maldición!",
+    "c": "Subaru"
+  },
+  "27": {
+    "t": "Estás pidiendo la cooperación de alguien, pero ¿qué pasa con esa actitud, supongo?",
+    "c": "Beatrice"
+  },
+  "28": {
+    "t": "Si lo que dije fue útil, creo que hay algo que deberías decirle a Betty, de hecho.",
+    "c": "Beatrice"
+  },
+  "29": {
+    "t": "¡Ah, tienes razón!",
+    "c": "Subaru"
+  },
+  "30": {
+    "t": "Subaru, emocionado, levantó a Beatrice en brazos."
+  },
+  "31": {
+    "t": "¡Me salvaste, gracias a ti puedo ver la luz! ¡Te amo, Betty!",
+    "c": "Subaru"
+  },
+  "32": {
+    "t": "¿Qué—!? Sué... suéltame, supongo.",
+    "c": "Beatrice"
+  },
+  "33": {
+    "t": "¿Qué—!?",
+    "c": "Subaru"
+  },
+  "34": {
+    "t": "――Vestíbulo de entrada, Mansión Roswaal - Mañana"
+  },
+  "35": {
+    "t": "Bueno, pues, han pasado muchas cosas, pero a partir de hoy ¡voy a dar un giro de 180 grados como el nuevo yo!",
+    "c": "Subaru"
+  },
+  "36": {
+    "t": "La almohada de piernas, es decir.",
+    "c": "Rem"
+  },
+  "37": {
+    "t": "La almohada de piernas, en efecto.",
+    "c": "Ram"
+  },
+  "38": {
+    "t": "¿Eh...!? Espera, ¿todos lo saben?",
+    "c": "Subaru",
+    "b": [
+      [
+        "Con Rem",
+        "Um, ¿Rem?"
+      ],
+      [
+        "Con Ram",
+        "Eso, ¿Ram?"
+      ]
+    ]
+  },
+  "39": {
+    "t": "Sí.",
+    "c": "Rem"
+  },
+  "40": {
+    "t": "¡No me miren con esos ojos tan gentiles!",
+    "c": "Subaru"
+  },
+  "41": {
+    "t": "Fuaaam... Buenos días, Subaru.",
+    "c": "Emilia"
+  },
+  "42": {
+    "t": "¿Emilia-tan!?",
+    "c": "Subaru"
+  },
+  "43": {
+    "t": "Um, de alguna manera me da un poco de vergüenza. ...¿Te sientes bien?",
+    "c": "Emilia"
+  },
+  "44": {
+    "t": "Estaba en peligro hasta que escuché tu voz hace un momento, Emilia-tan, pero ahora estoy bien.",
+    "c": "Subaru"
+  },
+  "45": {
+    "t": "Um... bueno, lo siento por todo...",
+    "c": "Subaru"
+  },
+  "46": {
+    "t": "...No, gracias por todo.",
+    "c": "Subaru"
+  },
+  "47": {
+    "t": "No, de nada.",
+    "c": "Emilia"
+  },
+  "48": {
+    "t": "――Cocina, Mansión Roswaal - Mañana"
+  },
+  "49": {
+    "t": "Bueno, entonces, ¿empezamos con el trabajo de la mañana, Subaru-kun?",
+    "c": "Rem"
+  },
+  "50": {
+    "t": "Deberíamos empezar con las tareas de la mañana pronto, Barusu.",
+    "c": "Ram"
+  },
+  "51": {
+    "t": "Tengo una petición antes de eso.",
+    "c": "Subaru"
+  },
+  "52": {
+    "t": "¿La almohada de piernas, es?",
+    "c": "Rem"
+  },
+  "53": {
+    "t": "La almohada de piernas, en efecto.",
+    "c": "Ram"
+  },
+  "54": {
+    "t": "¡No soy tan descarado!",
+    "c": "Subaru"
+  },
+  "55": {
+    "t": "En realidad, quiero intentar ir a la aldea. Está cerca, ¿verdad? ¿Tienen planes de ir de compras?",
+    "c": "Subaru"
+  },
+  "56": {
+    "t": "Veamos, nos quedan pocas especias, así que pensaba ir a la aldea mañana, pero...",
+    "c": "Rem"
+  },
+  "57": {
+    "t": "Entonces, ¿qué tal si adelantamos ese plan a hoy? Si se nos va a acabar, mejor antes que después.",
+    "c": "Subaru"
+  },
+  "58": {
+    "t": "Suena bien, supongo.",
+    "c": "Ram"
+  },
+  "59": {
+    "t": "¿Hermana?",
+    "c": "Rem"
+  },
+  "60": {
+    "t": "De todos modos tenemos que ir de compras, y no hay asuntos urgentes.",
+    "c": "Ram"
+  },
+  "61": {
+    "t": "Y tenemos a Barusu aquí para cargar el equipaje.",
+    "c": "Ram"
+  },
+  "62": {
+    "t": "Si la Hermana lo dice.",
+    "c": "Rem"
+  },
+  "63": {
+    "t": "¡De acuerdo!",
+    "c": "Subaru"
+  },
+  "64": {
+    "t": "Sin embargo, Ram también irá. Es lo que llaman 'flores a ambos lados', Barusu.",
+    "c": "Ram"
+  },
+  "65": {
+    "t": "...Espero que esas flores no sean venenosas...",
+    "c": "Subaru"
+  },
+  "66": {
+    "t": "---Tras recuperar el equilibrio, Subaru reúne pistas sobre el brujo e inicia una investigación a gran escala sobre la amenaza que acecha la mansión de Roswaal..."
+  },
+  "67": {
+    "t": "---Plaza de la Aldea Arlam - Día"
+  },
+  "68": {
+    "t": "Bien, hora del gran final. Balancen los brazos bien abiertos. Crúcenlos al frente y tomen una buena bocanada de aire. Inhalen~, exhalen~, inhalen~, exhalen~",
+    "c": "Subaru"
+  },
+  "69": {
+    "t": "Vinimos a ver si su tiempo libre por fin se acabó, y vaya sorpresa.",
+    "c": "Ram"
+  },
+  "70": {
+    "t": "Desde luego parece animado.",
+    "c": "Rem"
+  },
+  "71": {
+    "t": "Ahora, la última parte... ¡Victoria!",
+    "c": "Subaru"
+  },
+  "72": {
+    "t": "---¡Victoria!!!",
+    "c": "Aldeanos"
+  },
+  "73": {
+    "t": "¡Yay!",
+    "c": "Niños"
+  },
+  "74": {
+    "t": "¡Buen trabajo, todos!",
+    "c": "Subaru"
+  },
+  "75": {
+    "t": "Subaru se seca el sudor de la frente y choca las manos con los aldeanos charlatanes."
+  },
+  "76": {
+    "t": "Vaya, mis balanceos de brazo estuvieron afiladísimos hoy~",
+    "c": "Subaru"
+  },
+  "77": {
+    "t": "¡Sí!",
+    "c": "Líder del grupo juvenil"
+  },
+  "78": {
+    "t": "¿Huh---!?",
+    "c": "Subaru"
+  },
+  "79": {
+    "t": "Me siento más joven por segundos. Je-je-je.",
+    "c": "Bruja rejuvenecida"
+  },
+  "80": {
+    "t": "El jefe de la aldea le da una palmada en el hombro a Subaru y asiente con una mirada de satisfacción."
+  },
+  "81": {
+    "t": "Ah, no, el placer es todo mío...",
+    "c": "Subaru"
+  },
+  "82": {
+    "t": "Uf, ya toqué a todos.",
+    "c": "Subaru"
+  },
+  "83": {
+    "t": "Barusu, ¿qué clase de número de feria es este?",
+    "c": "Ram"
+  },
+  "84": {
+    "t": "Ah, Ram, Rem. Es radio calistenia.",
+    "c": "Subaru"
+  },
+  "85": {
+    "t": "Quiero decir, el hecho de que todos, desde niños hasta ancianos, puedan disfrutarlo juntos ¡es el secreto de su popularidad duradera!",
+    "c": "Subaru"
+  },
+  "86": {
+    "t": "No lo sabría.",
+    "c": "Ram"
+  },
+  "87": {
+    "t": "Ram-chi, qué fría.",
+    "c": "Mild"
+  },
+  "88": {
+    "t": "Ram-chi, qué cruel.",
+    "c": "Dine"
+  },
+  "89": {
+    "t": "Ram-chi, da miedo.",
+    "c": "Lucas"
+  },
+  "90": {
+    "t": "¿...Les enseñaste a estos niños a llamarme así?",
+    "c": "Ram"
+  },
+  "91": {
+    "t": "¿Enseñarles? Más bien, ya sabes, intentando esparcir un poco de amabilidad.",
+    "c": "Subaru"
+  },
+  "92": {
+    "t": "A Ram no le importa, pero Rem---",
+    "c": "Ram"
+  },
+  "93": {
+    "t": "¿Rem-rin?",
+    "c": "Mild"
+  },
+  "94": {
+    "t": "¿Rem-rin?",
+    "c": "Dine"
+  },
+  "95": {
+    "t": "¿Rem-rin-rin?",
+    "c": "Lucas"
+  },
+  "96": {
+    "t": "Bueno, ¿ya disfrutaste la aldea a tu corazón contento?",
+    "c": "Ram"
+  },
+  "97": {
+    "t": "En cuanto a eso, lo clavé por completo. El jefe de la aldea me dio una palmada en el hombro al final, ¡así que está completo!",
+    "c": "Subaru"
+  },
+  "98": {
+    "t": "Um...",
+    "c": "Meili"
+  },
+  "99": {
+    "t": "Hm, ¿qué pasa? ¿Querés decir algo?",
+    "c": "Subaru"
+  },
+  "100": {
+    "t": "Um, bueno... por allá.",
+    "c": "Meili"
+  },
+  "101": {
+    "t": "¿Por allá?",
+    "c": "Subaru"
+  },
+  "102": {
+    "t": "---¿Por qué no haces lo que quieras un rato más?",
+    "c": "Ram"
+  },
+  "103": {
+    "t": "Si la Hermana lo dice.",
+    "c": "Rem"
+  },
+  "104": {
+    "t": "Bien, ¡les debo una, senpais!",
+    "c": "Subaru"
+  },
+  "105": {
+    "t": "---Afueras de la Aldea Arlam - Día"
+  },
+  "106": {
+    "t": "¡Grrr...!",
+    "c": "Cachorro"
+  },
+  "107": {
+    "t": "Ahora que lo pienso, este evento también pasa, ¿eh.",
+    "c": "Subaru"
+  },
+  "108": {
+    "t": "¡Shhh---!",
+    "c": "Cachorro"
+  },
+  "109": {
+    "t": "Me imaginaba que terminaría así...",
+    "c": "Subaru"
+  },
+  "110": {
+    "t": "Además, ella suele ser muy callada.",
+    "c": "Petra"
+  },
+  "111": {
+    "t": "Solo está enojada con Subaru~",
+    "c": "Mild"
+  },
+  "112": {
+    "t": "¿Qué hiciste, Subaru~?",
+    "c": "Lucas"
+  },
+  "113": {
+    "t": "¡Eso es lo que quiero saber! Que esto pase tres veces significa que simplemente no nos llevamos bien.",
+    "c": "Subaru"
+  },
+  "114": {
+    "t": "Oh, oportunidad perfecta. Con permiso.",
+    "c": "Subaru"
+  },
+  "115": {
+    "t": "Je, je, je, la textura que tanto deseaba. No está mal, bastante bien para un callejero.",
+    "c": "Subaru"
+  },
+  "116": {
+    "t": "Oh, tiene una calva en la parte superior de la cabeza. ¿Es una cicatriz? ¿Dónde se habrá golpeado...?",
+    "c": "Subaru"
+  },
+  "117": {
+    "t": "¡Mordisco!",
+    "c": "Cachorro"
+  },
+  "118": {
+    "t": "Ay~. La herida está casi en el mismo lugar... ¿acaso diste un salto temporal o algo así?",
+    "c": "Subaru"
+  },
+  "119": {
+    "t": "Eso te pasa por presumido~",
+    "c": "Lucas"
+  },
+  "120": {
+    "t": "Bueno, después de que te tocaron tanto~",
+    "c": "Mild"
+  },
+  "121": {
+    "t": "Además, esta es una niña, sabes.",
+    "c": "Petra"
+  },
+  "122": {
+    "t": "Siento que el punto se está desviando un poco... espera, ¿nadie va a preocuparse por mí? Voy a llorar.",
+    "c": "Subaru"
+  },
+  "123": {
+    "t": "Jajajaja",
+    "c": "Niños"
+  },
+  "124": {
+    "t": "¡Jaj!",
+    "c": "Ram"
+  },
+  "125": {
+    "t": "¡Esa mirada despectiva, como si miraran basura!",
+    "c": "Subaru"
+  },
+  "126": {
+    "t": "No es como si fuera imposible estar atento y esquivarlo, supongo.",
+    "c": "Beatrice"
+  },
+  "39481": {
+    "t": "¡Grrr...!",
+    "c": "Cachorro"
+  }
+}

@@ -1,0 +1,420 @@
+{
+  "20": {
+    "t": "――――。",
+    "c": "Subaru"
+  },
+  "41": {
+    "t": "――――。",
+    "c": "Subaru"
+  },
+  "62": {
+    "t": "――――。",
+    "c": "Subaru"
+  },
+  "96": {
+    "t": "――――。",
+    "c": "Subaru"
+  },
+  "1": {
+    "t": "—De camino hacia Emilia, Subaru fue atacado por Elsa. Con su vida amenazada por la hoja que se acercaba, justo cuando su conciencia se desvanecía..."
+  },
+  "2": {
+    "t": "—Campo de flores entre ruinas, de día"
+  },
+  "3": {
+    "t": "—Subaru-dono, ¿qué sucede? Te ves terrible de pálido.",
+    "c": "Wilhelm"
+  },
+  "4": {
+    "t": "—...¿Q-qué?",
+    "c": "Subaru"
+  },
+  "5": {
+    "t": "Subaru-dono?",
+    "c": "Wilhelm"
+  },
+  "6": {
+    "t": "Eh, Wilhelm-sa... ¿eh? ¿Qué... dónde... estoy...?",
+    "c": "Subaru"
+  },
+  "7": {
+    "t": "—Esto no está bien, ven aquí. Primero, sentémonos. Respira profundo.",
+    "c": "Wilhelm"
+  },
+  "8": {
+    "t": "Ah, eh, ah...",
+    "c": "Subaru"
+  },
+  "9": {
+    "t": "Respira profundo, Subaru-dono. Inhala hondo y exhala lentamente.",
+    "c": "Wilhelm"
+  },
+  "10": {
+    "t": "Inhalar, exhalar...",
+    "c": "Subaru"
+  },
+  "11": {
+    "t": "Sí, eso es. Tómate tu tiempo. Cálmate.",
+    "c": "Wilhelm"
+  },
+  "12": {
+    "t": "...M-muchas gracias.",
+    "c": "Subaru"
+  },
+  "13": {
+    "t": "No, quédate así un momento. Tómate todo el tiempo que necesites para calmarte.",
+    "c": "Wilhelm"
+  },
+  "14": {
+    "t": "Um, Wilhelm-san, voy a hacerte una pregunta extraña, pero...",
+    "c": "Subaru"
+  },
+  "15": {
+    "t": "Sí. ¿Qué sucede?",
+    "c": "Wilhelm"
+  },
+  "16": {
+    "t": "…¿Dónde está Ferris?",
+    "c": "Subaru"
+  },
+  "17": {
+    "t": "Ferris, ¿eh? Debería seguir en la mansión, ayudando a Lady Crusch con sus deberes.",
+    "c": "Wilhelm"
+  },
+  "18": {
+    "t": "¿No fuiste tú, Subaru-dono, quien se encargó de ir de compras?",
+    "c": "Wilhelm"
+  },
+  "19": {
+    "t": "Es cierto, ¿verdad...? Estábamos a mitad de las compras...",
+    "c": "Subaru"
+  },
+  "21": {
+    "t": "(...¿Qué? ¿Qué pasó? ¿A mitad de las compras? ¿Nosotros? ¡Pero eso es una historia de ayer, no!?)",
+    "c": "Subaru"
+  },
+  "22": {
+    "t": "(Pero este campo de flores en los suburbios y la actitud de Wilhelm-san son reales. La misma situación que ayer...)",
+    "c": "Subaru"
+  },
+  "23": {
+    "t": "(¿Por qué, cómo pudo pasar esto? Si existe tal posibilidad...)",
+    "c": "Subaru"
+  },
+  "24": {
+    "t": "¿Podría ser...?",
+    "c": "Subaru"
+  },
+  "25": {
+    "t": "Subaru-dono, ¿cómo te sientes? ¿Ya te has calmado?",
+    "c": "Wilhelm",
+    "b": [
+      [
+        "Tranquilizarlo",
+        "D-de alguna forma, estoy un poco mejor. Perdón por preocuparte..."
+      ],
+      [
+        "Verificar",
+        "Wilhelm-san, Ferri-chan nos pidió ir de compras y nos encontramos en los suburbios, ¿verdad?"
+      ]
+    ]
+  },
+  "26": {
+    "t": "No, me alegra que estés calmado. Si nada anda mal, entonces estoy aliviado.",
+    "c": "Wilhelm"
+  },
+  "27": {
+    "t": "Entonces, ¿puedes ponerte de pie? Si tardamos demasiado en este desvío, Ferri-chan se pondrá de mal humor.",
+    "c": "Wilhelm"
+  },
+  "28": {
+    "t": "Ah, es cierto... Regresemos. —A la mansión.",
+    "c": "Subaru"
+  },
+  "29": {
+    "t": "—¿? Sí, hagamos eso.",
+    "c": "Wilhelm"
+  },
+  "30": {
+    "t": "—Subaru llega a una conclusión sobre lo que le está ocurriendo. Y entonces, piensa en sus futuras contramedidas."
+  },
+  "31": {
+    "t": "—Habitación de invitados en la mansión Crusch, atardecer."
+  },
+  "32": {
+    "t": "...Ferri-chan estaba a salvo. Me dieron un pequeño sermón por llegar tarde, pero eso es todo.",
+    "c": "Subaru"
+  },
+  "33": {
+    "t": "Él no sabía nada. No, no solo él. Wilhelm-san y Crusch-san tampoco saben nada.",
+    "c": "Subaru"
+  },
+  "34": {
+    "t": "—Para ellos tres, lo que vi es un evento para mañana.",
+    "c": "Subaru"
+  },
+  "35": {
+    "t": "Mañana, iré a la mansión de Emilia con Ferri-chan en un carruaje dragón. Y allí, me encontraré con esa mujer, Elsa...",
+    "c": "Subaru"
+  },
+  "36": {
+    "t": "En otras palabras, esto es todo. —Salto temporal.",
+    "c": "Subaru"
+  },
+  "37": {
+    "t": "Morí y luego regresé en el tiempo antes de morir. —Lo llamaré 'Regreso por Muerte'.",
+    "c": "Subaru"
+  },
+  "38": {
+    "t": "...¿Soy un idiota? No, soy un idiota. Me tomó demasiado tiempo darme cuenta...",
+    "c": "Subaru"
+  },
+  "39": {
+    "t": "Las dos veces anteriores, cuando me cortaron el estómago y sentí dolor, no fue un sueño, fue realidad. Morí y 'Regresé por Muerte'.",
+    "c": "Subaru"
+  },
+  "40": {
+    "t": "Por eso mis opiniones estaban fuera de sincronía con los demás. Con Felt y el Viejo Rom, e incluso con Elsa, quien me mató...",
+    "c": "Subaru"
+  },
+  "42": {
+    "t": "Ya recogí esto. Lo recogí y me encontré con Elsa en la casa de botín.",
+    "c": "Subaru"
+  },
+  "43": {
+    "t": "Ella lo dijo en el carruaje dragón, ¿no? Que se encontró conmigo en la casa de botín y empezó a sospechar de mí...",
+    "c": "Subaru"
+  },
+  "44": {
+    "t": "Eso significa que ya me tiene marcado como objetivo. Ella vendrá a robar esta insignia.",
+    "c": "Subaru"
+  },
+  "45": {
+    "t": "…Ferris, eso debió doler. Entiendo perfectamente cómo te sientes.",
+    "c": "Subaru"
+  },
+  "46": {
+    "t": "Elsa, esa mujer es peligrosísima. No puedo ganarle en una pelea justa. Por eso...",
+    "c": "Subaru"
+  },
+  "47": {
+    "t": "...No puedo causar más problemas a la gente de esta casa.",
+    "c": "Subaru"
+  },
+  "48": {
+    "t": "Es hora, ¿no? Han sido demasiado buenos conmigo.",
+    "c": "Subaru"
+  },
+  "49": {
+    "t": "...Gracias por todo. A todos.",
+    "c": "Subaru"
+  },
+  "50": {
+    "t": "—Subaru decide abandonar la mansión Crusch para entregar la insignia a la chica de cabello plateado."
+  },
+  "51": {
+    "t": "—Patio de la mansión Crusch, noche."
+  },
+  "52": {
+    "t": "Dejé una nota, pero esto es básicamente huir en medio de la noche...",
+    "c": "Subaru"
+  },
+  "53": {
+    "t": "Mi caligrafía en la nota solo fue un intento de imitar a otros, solo espero que mi gratitud se entienda correctamente...",
+    "c": "Subaru"
+  },
+  "54": {
+    "t": "—Hm, ¿un jardín de flores?",
+    "c": "Subaru"
+  },
+  "55": {
+    "t": "Sí, sí, están brotando bien. Una vez que crezcan un poco más, florecerán, y luego darán flores... supongo.",
+    "c": "Subaru"
+  },
+  "56": {
+    "t": "...Realmente quería ver eso terminado con Wilhelm-san.",
+    "c": "Subaru"
+  },
+  "57": {
+    "t": "—Si ese es el caso, ¿es realmente demasiado tarde para empezar ahora?",
+    "c": "¿Quién?"
+  },
+  "58": {
+    "t": "—! E-esa voz...",
+    "c": "Subaru"
+  },
+  "59": {
+    "t": "Subaru-dono, es una noche hermosa. Una noche de luna perfecta para hablar con el corazón.",
+    "c": "Wilhelm"
+  },
+  "60": {
+    "t": "¡Wilhelm-san...! ¿P-por qué estás aquí...?",
+    "c": "Subaru"
+  },
+  "61": {
+    "t": "De regreso de las compras, noté que te veías bastante preocupado. También estuviste bastante callado durante la cena.",
+    "c": "Wilhelm"
+  },
+  "63": {
+    "t": "Cuando una persona en ese estado decide actuar, a menudo no consulta a quienes la rodean. —Yo también tengo experiencia con eso.",
+    "c": "Wilhelm"
+  },
+  "64": {
+    "t": "...¿Qué pasó cuando hiciste eso, Wilhelm-san? ¿Salió bien?",
+    "c": "Subaru"
+  },
+  "65": {
+    "t": "No, mis acciones imprudentes casi me cuestan la vida. Solo me salvé gracias a mi esposa y mis amigos.",
+    "c": "Wilhelm"
+  },
+  "66": {
+    "t": "No soy ninguna de esas cosas para ti, pero... corregir los errores de la juventud es el privilegio, o quizás el deber, de los ancianos.",
+    "c": "Wilhelm"
+  },
+  "67": {
+    "t": "¡Wilhelm-san! ¡No me detengas! ¡Si me quedo aquí, solo causaré problemas! Problemas irreparables. ¡Así que, por favor!",
+    "c": "Subaru"
+  },
+  "68": {
+    "t": "Entonces, ¿tienes la intención de dejar nuestra casa? Esa es una conclusión bastante apresurada.",
+    "c": "Crusch"
+  },
+  "69": {
+    "t": "Exacto, Ferri-chan está herido, ¿sabes? Que alguien a quien me tomé la molestia de curar tire su vida tan fácilmente.",
+    "c": "Ferris"
+  },
+  "70": {
+    "t": "Crusch-san, incluso Ferris...",
+    "c": "Subaru"
+  },
+  "71": {
+    "t": "Si deseas vivir como quieras, no te detendré. Pero, Natsuki Subaru, debes corregir tu forma de pensar.",
+    "c": "Crusch"
+  },
+  "72": {
+    "t": "No te impediré vivir como quieras. Sin embargo, no permitiré que mueras como quieras.",
+    "c": "Crusch"
+  },
+  "73": {
+    "t": "...Nunca dije que quisiera morir como quisiera.",
+    "c": "Subaru"
+  },
+  "74": {
+    "t": "¿Es eso realmente cierto? ¿Afirmas tener la confianza para dejar este lugar y sobrevivir?",
+    "c": "Crusch",
+    "b": [
+      [
+        "Mentir",
+        "—...Por supuesto. Ustedes tres solo están exagerando."
+      ],
+      [
+        "Contar una historia",
+        "No puedo decirlo con seguridad. Pero tengo un plan. Así que..."
+      ]
+    ]
+  },
+  "75": {
+    "t": "—Natsuki Subaru, sopla un viento de mentiras.",
+    "c": "Crusch"
+  },
+  "76": {
+    "t": "¿V-viento...? ¿Qué viento? ¿De qué estás hablando de repente?",
+    "c": "Subaru"
+  },
+  "77": {
+    "t": "Poseo la 'Protección Divina de Lectura de Viento'. Con el poder de esta protección, puedo ver el viento. Las emociones y palabras de los demás también son parte de ese viento.",
+    "c": "Crusch"
+  },
+  "78": {
+    "t": "En otras palabras, las mentiras no funcionan con Crusch-sama. Ella puede ver a través de tu bravuconería, Subaru-kyun.",
+    "c": "Ferris"
+  },
+  "79": {
+    "t": "Ugh...",
+    "c": "Subaru"
+  },
+  "80": {
+    "t": "Subaru-dono, ¿por qué no hablar de ello? No somos tus enemigos.",
+    "c": "Wilhelm"
+  },
+  "81": {
+    "t": "Lo sé... ¡Lo sé! Pero como dije, ¡causaré problemas! Si me quedo aquí, causaré...",
+    "c": "Subaru"
+  },
+  "82": {
+    "t": "Entonces, ¿por qué no buscar una solución juntos? Si se me permite decirlo, nuestra casa tiene bastante influencia.",
+    "c": "Crusch"
+  },
+  "83": {
+    "t": "Si cooperan con nosotros, tal vez encuentren la manera de resolver los problemas que enfrentan.",
+    "c": "Crusch"
+  },
+  "84": {
+    "t": "E-eso puede ser, pero...",
+    "c": "Subaru"
+  },
+  "85": {
+    "t": "¡Ay, ya basta, qué ruidoso eres! ¡¿Qué es lo que quieres hacer, Subaru-kyun?!",
+    "c": "Ferris"
+  },
+  "86": {
+    "t": "¡Resolver el problema y estar a salvo con todos! ¡O huir solo y morir en una zanja! ¡¿Qué prefieres? Vamos, respóndeme!",
+    "c": "Ferris"
+  },
+  "87": {
+    "t": "¡Esa es una opción cobarde! ¡Cualquiera preferiría que todos estén a salvo!",
+    "c": "Subaru"
+  },
+  "88": {
+    "t": "—Entonces, hagamos eso.",
+    "c": "Crusch"
+  },
+  "89": {
+    "t": "...Ah.",
+    "c": "Subaru"
+  },
+  "90": {
+    "t": "Adelante, habla. Te prestaré mi fuerza tanto como me sea posible.",
+    "c": "Crusch"
+  },
+  "91": {
+    "t": "¡Este es un favor especial, así que más te vale estar muy agradecido!",
+    "c": "Ferris"
+  },
+  "92": {
+    "t": "...Crusch-san, Ferris.",
+    "c": "Subaru"
+  },
+  "93": {
+    "t": "Subaru-dono.",
+    "c": "Wilhelm"
+  },
+  "94": {
+    "t": "Wilhelm-san...",
+    "c": "Subaru"
+  },
+  "95": {
+    "t": "Por favor, confía en mi ama, Crusch-sama. Aunque me falte habilidad, yo también te prestaré mi fuerza.",
+    "c": "Wilhelm"
+  },
+  "97": {
+    "t": "...De hecho, mientras estaba de compras, fui a un lugar llamado la Casa de la Loot.",
+    "c": "Subaru"
+  },
+  "98": {
+    "t": "Allí me topé con gente peligrosa y luego—",
+    "c": "Subaru"
+  },
+  "99": {
+    "t": "—Natsuki Subaru, pareces estar sintiendo bastante inquietud.",
+    "c": "Crusch"
+  },
+  "100": {
+    "t": "Mh, en efecto. ¿Hay algo que estés malinterpretando?",
+    "c": "Wilhelm"
+  },
+  "101": {
+    "t": "Um, solo era una simple confirmación, no tiene un significado profundo. Lo siento.",
+    "c": "Subaru"
+  }
+}

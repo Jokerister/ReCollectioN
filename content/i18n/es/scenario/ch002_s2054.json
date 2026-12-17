@@ -1,0 +1,660 @@
+{
+  "37": {
+    "t": "――！！",
+    "c": "Beatrice"
+  },
+  "61264": {
+    "t": "……",
+    "c": "Subaru"
+  },
+  "54389": {
+    "t": "……",
+    "c": "Ram y Rem"
+  },
+  "63820": {
+    "t": "……",
+    "c": "Ram y Rem"
+  },
+  "59665": {
+    "t": "――――",
+    "c": "Rem"
+  },
+  "50332": {
+    "t": "…………",
+    "c": "Subaru"
+  },
+  "25400": {
+    "t": "――――",
+    "c": "Ram"
+  },
+  "68": {
+    "t": "—Con la ayuda de Beatrice, Subaru ha identificado al culpable detrás de la maldición. Él advierte a Ram y a los demás que la aldea Arlam está en peligro."
+  },
+  "69": {
+    "t": "—Mansión Roswaal, vestíbulo - Noche"
+  },
+  "70": {
+    "t": "¿A la aldea...? ¿Para qué...?",
+    "c": "Ram"
+  },
+  "71": {
+    "t": "Beatrice me dijo que quien dejó esta cicatriz es la misma persona que me maldijo.",
+    "c": "Subaru"
+  },
+  "72": {
+    "t": "Es ese perro al que los niños estaban consintiendo.",
+    "c": "Subaru"
+  },
+  "73": {
+    "t": "Esa cosa parecida a un perro ha estado maldiciendo a todos los que muerde. Si lo dejamos así, los niños están en peligro.",
+    "c": "Subaru"
+  },
+  "74": {
+    "t": "Si no confían en mí, son libres de seguirme. Pero no puedo dejar sola a Emilia. Si vienen, solo uno de ustedes puede ir.",
+    "c": "Subaru"
+  },
+  "75": {
+    "t": "Qué exigencias tan egoístas...",
+    "c": "Rem"
+  },
+  "76": {
+    "t": "Además, si debemos seguir las órdenes de Lord Roswaal, no hay razón para que Rem o mi hermana acompañen a Subaru-kun...",
+    "c": "Rem"
+  },
+  "77": {
+    "t": "Sí, no la hay. Pero, ¿es esa la única orden que Roswaal me dio?",
+    "c": "Subaru"
+  },
+  "78": {
+    "t": "Entendido, Barusu. Permitiré tu acción independiente.",
+    "c": "Ram"
+  },
+  "79": {
+    "t": "¡¿Hermana?!",
+    "c": "Rem"
+  },
+  "80": {
+    "t": "Sin embargo, haré que Rem te acompañe.",
+    "c": "Ram"
+  },
+  "81": {
+    "t": "Eso es exactamente lo que esperaba.",
+    "c": "Subaru"
+  },
+  "82": {
+    "t": "Rem, así es como son las cosas, así que por favor ve. Yo me encargaré de confirmar las cosas con Lady Beatrice y proteger a Lady Emilia.",
+    "c": "Ram"
+  },
+  "83": {
+    "t": "—Estaré vigilando de cerca las cosas por allá también.",
+    "c": "Ram"
+  },
+  "84": {
+    "t": "Hermana, por favor no me mires con esos ojos...",
+    "c": "Rem"
+  },
+  "85": {
+    "t": "—Subaru, ¿vas a algún lado?",
+    "c": "Emilia"
+  },
+  "86": {
+    "t": "Escuché voces fuertes, así que bajé... ¿Pasó algo?",
+    "c": "Emilia"
+  },
+  "87": {
+    "t": "Tal vez pasó algo. Bueno, no tienes que preocuparte por eso.",
+    "c": "Subaru"
+  },
+  "88": {
+    "t": "Tienes esa mirada en tu rostro otra vez, como si estuvieras a punto de hacer algo peligroso.",
+    "c": "Emilia",
+    "b": [
+      [
+        "Ya terminó",
+        "La discusión sobre eso finalmente terminó, en realidad..."
+      ],
+      [
+        "En realidad...",
+        "En realidad..."
+      ]
+    ]
+  },
+  "89": {
+    "t": "Es inútil intentar detenerte, ¿verdad?",
+    "c": "Emilia"
+  },
+  "90": {
+    "t": "Bueno, supongo que sí. En todo caso, ser detenido causaría problemas de muchas maneras...",
+    "c": "Subaru"
+  },
+  "91": {
+    "t": "Sí, sí, entiendo. No te detendré.",
+    "c": "Emilia"
+  },
+  "92": {
+    "t": "Incluso si te digo que no hagas nada imprudente o imposible, probablemente no sirva de nada, ¿verdad?",
+    "c": "Emilia"
+  },
+  "93": {
+    "t": "Dependiendo de la situación... sí. No, tampoco quiero hacer nada de eso.",
+    "c": "Subaru"
+  },
+  "94": {
+    "t": "—Que los espíritus te otorguen su bendición.",
+    "c": "Emilia"
+  },
+  "95": {
+    "t": "¿Qué fue eso?",
+    "c": "Subaru"
+  },
+  "96": {
+    "t": "Es una bendición de despedida.",
+    "c": "Emilia"
+  },
+  "97": {
+    "t": "Significa, por favor regresa a salvo.",
+    "c": "Emilia"
+  },
+  "98": {
+    "t": "...Entendido, Emilia-tan.",
+    "c": "Subaru"
+  },
+  "99": {
+    "t": "¡¿Eh...?! ¡¿La gente de la aldea está en peligro?!",
+    "c": "Emilia"
+  },
+  "100": {
+    "t": "Sí, así que Emilia-tan, deberías quedarte en la mansión...",
+    "c": "Subaru"
+  },
+  "101": {
+    "t": "En ese caso, yo...",
+    "c": "Emilia"
+  },
+  "102": {
+    "t": "No, lo siento. No es nada.",
+    "c": "Emilia"
+  },
+  "103": {
+    "t": "Emilia, ¿quieres venir conmigo?",
+    "c": "Subaru"
+  },
+  "104": {
+    "t": "—Con la aldea en peligro, Subaru, conociendo los sentimientos de Emilia, le explica lo que está sucediendo en la aldea..."
+  },
+  "105": {
+    "t": "—Mansión Roswaal, vestíbulo - Noche"
+  },
+  "106": {
+    "t": "¿Eh?",
+    "c": "Emilia"
+  },
+  "107": {
+    "t": "Estás preocupada por la gente de la aldea, ¿verdad?",
+    "c": "Subaru"
+  },
+  "108": {
+    "t": "Honestamente, no quiero ponerte en peligro. Pero creo que es doloroso para ti solo esperar aquí. Así que...",
+    "c": "Subaru"
+  },
+  "109": {
+    "t": "—¡Sí! Llévame contigo.",
+    "c": "Emilia"
+  },
+  "110": {
+    "t": "Por favor espere, Lady Emilia. Si esto es una trampa destinada a hacerle daño, estaríamos cayendo directamente en sus manos.",
+    "c": "Ram"
+  },
+  "111": {
+    "t": "Mi hermana tiene razón. Por favor, deje esto en manos de Rem.",
+    "c": "Rem"
+  },
+  "112": {
+    "t": "Pero la aldea está en problemas, ¿verdad? Ahora que Roswaal no está aquí, creo que deberíamos trabajar todos juntos.",
+    "c": "Emilia"
+  },
+  "113": {
+    "t": "Es precisamente por eso que no podemos estar sin Lord Roswaal. Existe la posibilidad de que no podamos proteger a Lady Emilia en una emergencia...",
+    "c": "Ram"
+  },
+  "114": {
+    "t": "¡Ram, Rem, por favor!",
+    "c": "Emilia",
+    "b": [
+      [
+        "Argumento general",
+        "¡Yo también se los pido! Dependiendo de la situación, ¿no sería mejor si Emilia estuviera allí?"
+      ],
+      [
+        "Detalles",
+        "Mira, por ejemplo... ah, ¡es verdad, la maldición! ¿No sería mejor si Emilia estuviera allí para romper la maldición?"
+      ]
+    ]
+  },
+  "115": {
+    "t": "Una situación en la que sería mejor que la Lady Emilia estuviera presente... ¿es eso?",
+    "c": "Rem"
+  },
+  "116": {
+    "t": "Así es, por ejemplo... sí, como si necesitamos romper una maldición.",
+    "c": "Subaru"
+  },
+  "117": {
+    "t": "¿Una maldición?",
+    "c": "Emilia"
+  },
+  "118": {
+    "t": "¡Sí, una maldición! Está causando problemas en la aldea...",
+    "c": "Subaru"
+  },
+  "119": {
+    "t": "Ya veo, ¿así que por eso los aldeanos están en peligro?",
+    "c": "Emilia"
+  },
+  "120": {
+    "t": "¡Sí, así que sería mejor si estuvieras allí, Emilia!",
+    "c": "Subaru"
+  },
+  "121": {
+    "t": "¿Qué tal, ustedes dos? Con esta razón...",
+    "c": "Subaru"
+  },
+  "122": {
+    "t": "Te estás emocionando tú solo, pero si esa es la razón, no tiene sentido.",
+    "c": "Ram"
+  },
+  "123": {
+    "t": "¿Eh?",
+    "c": "Subaru"
+  },
+  "124": {
+    "t": "Subaru, lo siento. Sé que esperas mucho de mí, pero no puedo romper maldiciones.",
+    "c": "Emilia"
+  },
+  "125": {
+    "t": "¡¿Ehh?!",
+    "c": "Subaru"
+  },
+  "126": {
+    "t": "Entonces, si por casualidad terminamos en una situación donde necesitamos romper una maldición, ¿qué se supone que debemos hacer?",
+    "c": "Subaru"
+  },
+  "127": {
+    "t": "Eso es...",
+    "c": "Emilia"
+  },
+  "128": {
+    "t": "Si ese es el caso, ¿no estaría bien si presto mi poder?",
+    "c": "Puck"
+  },
+  "129": {
+    "t": "Puck, ¿está bien?",
+    "c": "Emilia"
+  },
+  "130": {
+    "t": "Por supuesto. Si eso es lo que Lia desea.",
+    "c": "Puck"
+  },
+  "131": {
+    "t": "¡Sí, por favor, Puck!",
+    "c": "Emilia"
+  },
+  "132": {
+    "t": "¡Oh! ¡Si Puck nos presta su poder, es como tener a cien hombres de nuestro lado!",
+    "c": "Subaru"
+  },
+  "133": {
+    "t": "¿Ves? Con esto, no tienes que preocuparte por Emilia-tan, ¿verdad?",
+    "c": "Subaru"
+  },
+  "134": {
+    "t": "Hermana, ¿qué haremos?",
+    "c": "Rem"
+  },
+  "135": {
+    "t": "Entendido. Gran Espíritu, por favor cuide de Lady Emilia.",
+    "c": "Ram"
+  },
+  "136": {
+    "t": "No hace falta decirlo. Bien, llámame si me necesitas.",
+    "c": "Puck"
+  },
+  "137": {
+    "t": "Gracias, Puck.",
+    "c": "Emilia"
+  },
+  "138": {
+    "t": "Sin embargo, Lady Emilia, por favor prométame una cosa.",
+    "c": "Ram"
+  },
+  "139": {
+    "t": "Por favor, nunca te esfuerces demasiado.",
+    "c": "Ram"
+  },
+  "140": {
+    "t": "Sí, lo entiendo. Lo prometo. No me esforzaré de más.",
+    "c": "Emilia"
+  },
+  "141": {
+    "t": "Rem, tú ve con ellos también.",
+    "c": "Ram"
+  },
+  "142": {
+    "t": "¡Hermana! ¿Estás segura de esto?",
+    "c": "Rem"
+  },
+  "143": {
+    "t": "Vas a acompañarlos para aliviar esa ansiedad, ¿no es así?",
+    "c": "Ram"
+  },
+  "144": {
+    "t": "Eso es... sí, supongo.",
+    "c": "Rem"
+  },
+  "145": {
+    "t": "Eh, entonces, ¿ya está todo decidido?",
+    "c": "Subaru"
+  },
+  "146": {
+    "t": "Sí, muy a mi pesar. Aún así, le informaré de esta situación a Lord Roswaal.",
+    "c": "Ram"
+  },
+  "147": {
+    "t": "También lo confirmaré con Lady Beatrice y manejaré la situación en consecuencia.",
+    "c": "Ram"
+  },
+  "148": {
+    "t": "Por favor, hazlo.",
+    "c": "Emilia"
+  },
+  "149": {
+    "t": "¡Muy bien, entonces démonos prisa!",
+    "c": "Subaru"
+  },
+  "150": {
+    "t": "¡Sí!",
+    "c": "Emilia"
+  },
+  "1": {
+    "t": "――Subaru regresa a la mansión después de terminar sus compras y buscar al usuario de maldiciones en la Aldea Arlam. Con una secuencia de eventos como nunca antes, siente una sensación de progreso..."
+  },
+  "2": {
+    "t": "――Frente a la Mansión de Roswaal - Atardecer"
+  },
+  "3": {
+    "t": "¡Por fin logramos regresar a la mansión... Amigo, este barril estaba maldito pesad الأطفال!",
+    "c": "Subaru"
+  },
+  "4": {
+    "t": "Subaru, habiendo dejado finalmente sus bolsas de compras, respira pesadamente mientras se elogia a sí mismo."
+  },
+  "5": {
+    "t": "Aún así, ¡gran trabajo para mí, GJ! ¡En serio, GJ!",
+    "c": "Subaru"
+  },
+  "6": {
+    "t": "Sí, sí, buen trabajo.",
+    "c": "Rem"
+  },
+  "7": {
+    "t": "Sí, sí, gracias por tu duro trabajo.",
+    "c": "Ram"
+  },
+  "8": {
+    "t": "Vaya, los tr~es estaban jun~tos. Eso me ah~orra algunos proble~mas, ¿no?",
+    "c": "Roswaal"
+  },
+  "9": {
+    "t": "Roswaal-sama.",
+    "c": "Ram"
+  },
+  "10": {
+    "t": "¿Es eso... ropa formal?",
+    "c": "Subaru"
+  },
+  "11": {
+    "t": "Bien observado.",
+    "c": "Roswaal"
+  },
+  "12": {
+    "t": "En mi atuendo habi~tual, siempre hay algunas perso~nas molestas con las que lidiar, así que me veo obli~gado a usar ropa ceremonial me guste o no.",
+    "c": "Roswaal"
+  },
+  "13": {
+    "t": "¿Un visitante?",
+    "c": "Rem"
+  },
+  "14": {
+    "t": "¿Vas a salir?",
+    "c": "Ram"
+  },
+  "15": {
+    "t": "Ram tiene razón, voy a salir.",
+    "c": "Roswaal"
+  },
+  "16": {
+    "t": "Recibí albu~nas no~ticias bastante molestas, ya sabes. Solo haré una ràpida vuelta afuera.",
+    "c": "Roswaal"
+  },
+  "17": {
+    "t": "Si~endo ese el caso, no creo que vuelva es~ta noche, así que... Ram, Rem, les dejo las cosas a ustedes.",
+    "c": "Roswaal"
+  },
+  "18": {
+    "t": "Entendido, si esa es su orden.",
+    "c": "Ram"
+  },
+  "19": {
+    "t": "Sí, incluso si nos cuesta la vida.",
+    "c": "Rem"
+  },
+  "20": {
+    "t": "(Que Roswaal salga es un acontecimiento que jamás habíamos visto).",
+    "c": "Subaru"
+  },
+  "21": {
+    "t": "Te dejo las cosas en tus manos también, Subaru-kun.",
+    "c": "Roswaal"
+  },
+  "22": {
+    "t": "¡Cuento con que cuides de Emilia-sama por encima de todo, ¿de acuerdo~?",
+    "c": "Roswaal"
+  },
+  "23": {
+    "t": "――Cierto, tengo esto completamente bajo control.",
+    "c": "Subaru"
+  },
+  "24": {
+    "t": "Bien entonces, les dejo la mansión a su cu~idado...",
+    "c": "Roswaal"
+  },
+  "25": {
+    "t": "¡! ¡¿V-Vuela?!",
+    "c": "Subaru"
+  },
+  "26": {
+    "t": "Eso es de locos, la magia es increíble.",
+    "c": "Subaru"
+  },
+  "27": {
+    "t": "(...La razón por la cual la situación está cambiando debe ser indudablemente provocada por la visita de hoy a la aldea).",
+    "c": "Subaru"
+  },
+  "28": {
+    "t": "(En otras palabras, mi estrategia de señuelo está funcionando tal como lo planeé).",
+    "c": "Subaru"
+  },
+  "29": {
+    "t": "――Biblioteca Prohibida de la Mansión de Roswaal - Noche"
+  },
+  "30": {
+    "t": "Y así, es la tan esperada Hora de Betty de todos.",
+    "c": "Subaru"
+  },
+  "31": {
+    "t": "...Tienes una mirada diferente en los ojos a la de hace medio día, supongo. Eres un tipo ocupado, de hecho.",
+    "c": "Beatrice"
+  },
+  "32": {
+    "t": "Tampoco quiero estar ocupado. Pero hay algo que necesito que revises por mí, de hecho.",
+    "c": "Subaru",
+    "b": [
+      [
+        "Decirlo casualmente",
+        "Creo que podría estar maldito, ¿te importaría revisar por mí?"
+      ],
+      [
+        "Decirlo en serio",
+        "Estoy bastante seguro de que estoy maldito, así que necesito que lo revises."
+      ]
+    ]
+  },
+  "33": {
+    "t": "...¿Qué diablos estás diciendo, supongo?",
+    "c": "Beatrice"
+  },
+  "34": {
+    "t": "Creo que podría estar maldito, ¿te importaría revisar por mí?",
+    "c": "Subaru"
+  },
+  "35": {
+    "t": "¡Quién te dijo que dijeras exactamente lo mismo dos veces, de hecho!",
+    "c": "Beatrice"
+  },
+  "36": {
+    "t": "¡Solo ha pasado medio día desde que hablamos en detalle sobre los usuarios de maldiciones, supongo! Hay un límite para lo fácilmente influenciable que puedes ser...",
+    "c": "Beatrice"
+  },
+  "38": {
+    "t": "La presencia de un hechizo... De verdad estás maldito, de hecho.",
+    "c": "Beatrice"
+  },
+  "39": {
+    "t": "Como pensé, había un usuario de maldiciones entre los aldeanos...",
+    "c": "Subaru"
+  },
+  "40": {
+    "t": "¿Puedes decir qué clase de maldición es?",
+    "c": "Subaru"
+  },
+  "41": {
+    "t": "No puedo decir mucho con solo mirar la hechicería. Sin embargo, como te dije, una vez activada, nueve de cada diez veces es una maldición que te quitará la vida, supongo.",
+    "c": "Beatrice"
+  },
+  "42": {
+    "t": "――Parece que ni siquiera te da miedo morir, de hecho.",
+    "c": "Beatrice"
+  },
+  "43": {
+    "t": "¿Eh? ¿Eres idiota? ¡Morir da muchísimo miedo, sabes! Apenas hay algo más aterrador que morir en este mundo.",
+    "c": "Subaru"
+  },
+  "44": {
+    "t": "Me gustaría que la gente que dice cosas como \"la muerte es mejor que esto\" intente morir antes de hablar.",
+    "c": "Subaru"
+  },
+  "45": {
+    "t": "¡Por eso voy a salir de esta esta vez... Destino!",
+    "c": "Subaru"
+  },
+  "46": {
+    "t": "En fin, date prisa y quítame la maldición. No tengo mucho tiempo.",
+    "c": "Subaru"
+  },
+  "47": {
+    "t": "...¿Por qué diablos tiene Betty que salvarte la vida, supongo?",
+    "c": "Beatrice"
+  },
+  "48": {
+    "t": "Me imaginé que dirías algo desalmado, así que vine preparado con una estrategia de persuasión. Si estiro la pata, Puck se va a poner triste.",
+    "c": "Subaru"
+  },
+  "49": {
+    "t": "...El corazón de mi hermano mayor no se va a perturbar tanto solo porque mueras, de hecho.",
+    "c": "Beatrice"
+  },
+  "50": {
+    "t": "No, no, si muero, Emilia se va a llevar al menos un pequeño golpe.",
+    "c": "Subaru"
+  },
+  "51": {
+    "t": "Y cuando Emilia se lleva un golpe, ese daño se transfiere a Puck.",
+    "c": "Subaru"
+  },
+  "52": {
+    "t": "¡Lo que significa que, imagínate lo que le pasará a tu propia reputación si pudiste haberlo evitado!",
+    "c": "Subaru"
+  },
+  "53": {
+    "t": "Urgh... Supongo que dejaré que me convenzas esta vez.",
+    "c": "Beatrice"
+  },
+  "54": {
+    "t": "¡Sin embargo, después de esto, Betty no tendrá nada que ver contigo, de hecho!",
+    "c": "Beatrice"
+  },
+  "55": {
+    "t": "¡Genial! Pero si alguna vez estoy en apuros, definitivamente volveré para pedirte ayuda.",
+    "c": "Subaru"
+  },
+  "56": {
+    "t": "Voy a destruir el sortilegio de la maldición ahora, supongo. El lugar que el hechicero tocó directamente es donde se grabó el hechizo, así que tenlo en cuenta, de hecho.",
+    "c": "Beatrice"
+  },
+  "57": {
+    "t": "El terreno ya está preparado, quédate tranquilo.",
+    "c": "Subaru"
+  },
+  "58": {
+    "t": "(El líder juvenil de cabello plano y la bruja rejuvenecida que no paraban de tocarme el trasero).",
+    "c": "Subaru"
+  },
+  "59": {
+    "t": "(Y el falso jefe de la aldea Muraosa me dio una palmada en el hombro...)",
+    "c": "Subaru"
+  },
+  "60": {
+    "t": "(Me aseguré de que los lugares que tocaron los sospechosos fueran todos diferentes...).",
+    "c": "Subaru"
+  },
+  "61": {
+    "t": "¿Niebla... negra...?",
+    "c": "Subaru"
+  },
+  "62": {
+    "t": "Vaya abominación, supongo.",
+    "c": "Beatrice"
+  },
+  "63": {
+    "t": "Listo, de hecho. Con esto deberías estar bien ahora, supongo.",
+    "c": "Beatrice"
+  },
+  "64": {
+    "t": "...El lugar de donde salió esa bruma es donde me tocó el hechicero, ¿verdad?",
+    "c": "Subaru"
+  },
+  "65": {
+    "t": "Así es, de hecho.",
+    "c": "Beatrice"
+  },
+  "66": {
+    "t": "No me digas que ese cachorro—",
+    "c": "Subaru"
+  },
+  "67": {
+    "t": "¡Tengo que llegar a la aldea...! No importa dónde, no importa qué tan lejos... ¡Estás jodidamente bromeando!",
+    "c": "Subaru"
+  },
+  "151": {
+    "t": "...Has dicho suficientes tonterías, supongo.",
+    "c": "Beatrice"
+  },
+  "152": {
+    "t": "Si mi pronóstico es correcto, definitivamente estoy maldito ahora mismo. Por favor, Beako.",
+    "c": "Subaru"
+  },
+  "83979": {
+    "t": "——¿Hm?",
+    "c": "Subaru"
+  }
+}

@@ -1,9 +1,9 @@
-// Non-destructive runtime i18n helper (ja / en / ru).
+// Non-destructive runtime i18n helper (ja / en / ru / es).
 // Base Japanese data files and scenario scripts stay untouched; translations are loaded
 // from /i18n/<lang>/ui.json, /i18n/<lang>/data.json, and /i18n/<lang>/scenario/<file>.
 
-export const LANGS = ['ja', 'en', 'ru'];
-export const LANG_LABELS = { ja: '日本語', en: 'English', ru: 'Русский' };
+export const LANGS = ['ja', 'en', 'ru', 'es'];
+export const LANG_LABELS = { ja: '日本語', en: 'English', ru: 'Русский', es: 'Español' };
 
 const SETTINGS_KEY = 'rezelos.settings';
 const CJK_RE = /[\u3040-\u309F\u30A0-\u30FF\u4E00-\u9FFF]/;
@@ -178,6 +178,30 @@ const BUILTIN_FALLBACKS = {
     movie_hd_skip_hint_mobile: 'もう一度タップでスキップ',
     movie_hd_fit: '16:9',
     movie_hd_fill: '全画面',
+  },
+  es: {
+    shell_quickload: 'Carga rápida',
+    shell_quicksave_done_mobile: 'Guardado rápido listo',
+    shell_mobile_hint: 'Desliza arriba: Historial · Abajo: Ocultar UI · Atrás: Menú',
+    shell_render_quality: 'Calidad gráfica',
+    shell_quality_low: 'Eco (0.75×)',
+    shell_quality_std: 'Estándar (1×)',
+    shell_quality_high: 'Alta',
+    shell_opt_immersive: 'Pantalla completa (Inmersivo)',
+    shell_opt_portrait_fit: 'Ajuste vertical 9:16 en móvil',
+    shell_home_show_ui: 'Mostrar UI',
+    shell_home_save_pos: 'Guardar',
+    shell_home_reset_pos: 'Restablecer',
+    shell_home_pos_saved: 'Posición del personaje guardada',
+    shell_home_pos_reset: 'Posición del personaje restablecida',
+    shell_home_pose_hint_pc: 'Clic der.: Mover · Rueda: Zoom · R: Restablecer',
+    shell_home_pose_hint_mobile: 'Arrastrar: Mover · Pellizcar: Zoom',
+    shell_opt_hd_movies: 'Videos anime HD (1080p)',
+    shell_opt_hd_crop: 'Llenar pantalla en videos HD (recorte 16:9)',
+    movie_hd_skip_hint: 'Haz clic de nuevo para saltar',
+    movie_hd_skip_hint_mobile: 'Toca de nuevo para saltar',
+    movie_hd_fit: '16:9',
+    movie_hd_fill: 'Llenar',
   },
 };
 

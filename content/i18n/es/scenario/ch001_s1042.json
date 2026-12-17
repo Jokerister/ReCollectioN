@@ -1,0 +1,637 @@
+{
+  "37": {
+    "t": "————。",
+    "c": "Subaru"
+  },
+  "74": {
+    "t": "――！！",
+    "c": "Todos"
+  },
+  "90": {
+    "t": "――――！？",
+    "c": "Niña de Cabello Plateado"
+  },
+  "110": {
+    "t": "――――",
+    "c": "Felt"
+  },
+  "119": {
+    "t": "――！",
+    "c": "Elsa"
+  },
+  "1": {
+    "t": "—Mientras siente terror de que Elsa ya pueda estar en los barrios bajos, Subaru logra localizar el escondite de Felt."
+  },
+  "2": {
+    "t": "—Escondite de Felt, atardecer"
+  },
+  "3": {
+    "t": "¿Es este... un lugar donde vive gente? Si vives en un lugar así, supongo que querrías ganarte la vida robando... Pobre.",
+    "c": "Subaru"
+  },
+  "4": {
+    "t": "¡Oye, tú! ¡No andes husmeando en la casa de alguien y compadeciéndote por tu cuenta!",
+    "c": "¿Quién?"
+  },
+  "5": {
+    "t": "Qué mal por ti, pero no hay nada que valga la pena robar en mi casa. ¡Lárgate, ahora!",
+    "c": "Felt"
+  },
+  "6": {
+    "t": "¡Espera, espera, espera! ¡No! ¡Eso no es! ¡Escúchame, Felt!",
+    "c": "Subaru"
+  },
+  "7": {
+    "t": "¡Cállate! ¡Sin preguntas! ¡Te dije que te largaras, ¿no?!",
+    "c": "Felt"
+  },
+  "8": {
+    "t": "Además, ¿cómo sabes mi nombre? ¿Qué asuntos tienes viniendo aquí?",
+    "c": "Felt",
+    "b": [
+      [
+        "Trato de negocios",
+        "En realidad, tengo una propuesta de negocios seria para ti."
+      ],
+      [
+        "Compra",
+        "¡Tengo un propósito! ¡Quiero comprar la insignia que robaste!"
+      ]
+    ]
+  },
+  "9": {
+    "t": "¿Eh? ¿Un trato de negocios? Será mejor que valga la pena escucharlo, ¿no?",
+    "c": "Felt"
+  },
+  "10": {
+    "t": "Escucha, no dejaré que pierdas. Véndeme la insignia que tienes. Negociemos la compra aquí mismo.",
+    "c": "Subaru"
+  },
+  "11": {
+    "t": "Tú y esa dama que me contrató son diferentes, ¿verdad? ¿Son rivales de negocios o algo así?",
+    "c": "Felt",
+    "b": [
+      [
+        "Enemigo de todos",
+        "Rival de negocios... Más bien enemigos mortales, o mejor dicho, se siente como si fuera mi némesis personal."
+      ],
+      [
+        "Una especie de desastre",
+        "En todo caso, solo quiero asegurarme de no tener que verla nunca más. Preferiría no involucrarme."
+      ]
+    ]
+  },
+  "12": {
+    "t": "Realmente no lo entiendo, ¿es un rencor personal? No quiero problemas, ¿sabes?",
+    "c": "Felt"
+  },
+  "13": {
+    "t": "Yo tampoco quiero ninguno. Como sea, quiero terminar esta transacción antes de que se ponga el sol.",
+    "c": "Subaru"
+  },
+  "14": {
+    "t": "Tienes mucha prisa... Bueno, está bien. ¿Entonces? ¿Cuánto ofreces, hermano mayor?",
+    "c": "Felt",
+    "b": [
+      [
+        "Con impacto",
+        "No ofrezco dinero. Escucha y sorpréndete, mira y emociónate... ¡este es el 'Meteor' que está de moda!"
+      ],
+      [
+        "Por valoración",
+        "¡Ofrezco esto! ¡Vale más que veinte monedas de oro sagradas!"
+      ]
+    ]
+  },
+  "15": {
+    "t": "¿'Meteor'? Nunca había visto uno antes, ¿esta cosa es realmente increíble?",
+    "c": "Felt"
+  },
+  "16": {
+    "t": "Hay una casa de empeño en lo profundo de los barrios bajos. Es justo que el Viejo Rom, el viejo excéntrico de ahí, lo tase.",
+    "c": "Felt"
+  },
+  "17": {
+    "t": "N-no, la casa de empeño es un poco...",
+    "c": "Subaru"
+  },
+  "18": {
+    "t": "¿Qué? ¿Hay alguna razón por la que no puedas ir a la casa de empeño?",
+    "c": "Felt"
+  },
+  "19": {
+    "t": "No me digas, ¿no quieres que lo tase?",
+    "c": "Felt"
+  },
+  "20": {
+    "t": "¡Q-qué! ¡Eso no es! ...Está bien, lo que sea.",
+    "c": "Subaru"
+  },
+  "21": {
+    "t": "Muy bien, entiendo. Vamos. Vamos ahora mismo. Vamos rápido. ¡Terminemos con esto!",
+    "c": "Subaru"
+  },
+  "22": {
+    "t": "¡Pero solo vamos a hacer que él lo vea, luego terminaré con esto y saldré de ahí!",
+    "c": "Subaru"
+  },
+  "23": {
+    "t": "—Barrios bajos, atardecer"
+  },
+  "24": {
+    "t": "Hermano mayor, ¿por qué tienes tanta prisa? Estás sudando a mares, vive un poco más fuerte.",
+    "c": "Felt",
+    "b": [
+      [
+        "Responder a la primera parte",
+        "Déjame en paz. Solo no tomes desvíos ni caminos largos hacia el lugar del Viejo Rom, ¿de acuerdo?"
+      ],
+      [
+        "Preocuparse por la segunda parte",
+        "Todos en los barrios bajos dicen eso, ¿es algún tipo de eslogan?"
+      ]
+    ]
+  },
+  "25": {
+    "t": "Está bien, está bien. —Si pasa algo, simplemente se lo dejaré al Viejo Rom.",
+    "c": "Felt"
+  },
+  "26": {
+    "t": "Eso es una confianza muy clara en los demás... Aun así, al final, es la casa de empeño...",
+    "c": "Subaru"
+  },
+  "27": {
+    "t": "No andes por ahí mirando hacia abajo todo el tiempo, hermano mayor. Te contagiarás del espíritu miserable de este lugar.",
+    "c": "Felt"
+  },
+  "28": {
+    "t": "¿Miserable, dices...?",
+    "c": "Subaru"
+  },
+  "29": {
+    "t": "Es obvio, ¿no? Hablo de los perdedores de la vida que viven aquí.",
+    "c": "Felt"
+  },
+  "30": {
+    "t": "¿No es eso un poco demasiado duro?",
+    "c": "Subaru"
+  },
+  "31": {
+    "t": "Yo soy diferente a la gente de aquí. No tengo la intención de pasar toda mi vida en un callejón sin salida como este.",
+    "c": "Felt"
+  },
+  "32": {
+    "t": "...¿Y? ¿Ese sueño tuyo se va a cumplir con el dinero que consigas vendiendo la insignia?",
+    "c": "Subaru"
+  },
+  "33": {
+    "t": "...Definitivamente me acercará a mi objetivo. Si fuera solo yo, tal vez podría arreglármelas si me esfuerzo, pero...",
+    "c": "Felt"
+  },
+  "34": {
+    "t": "¿Si estuvieras... sola?",
+    "c": "Subaru"
+  },
+  "35": {
+    "t": "...Tch. No es nada.",
+    "c": "Felt"
+  },
+  "36": {
+    "t": "(¿Acaso será, la de Viejo Rom...?)",
+    "c": "Subaru"
+  },
+  "38": {
+    "t": "¿¡Qué pasa con esa sonrisita!? ¡Es molesta, eh!",
+    "c": "Felt"
+  },
+  "39": {
+    "t": "No te preocupes por eso. Apresurémonos.",
+    "c": "Subaru"
+  },
+  "40": {
+    "t": "¡Oye, no me toques la cabeza! ¿Qué estás haciendo?, ¡dije que pares!",
+    "c": "Felt"
+  },
+  "41": {
+    "t": "Tengo que hacer esto bien. Es algo que solo yo puedo hacer...",
+    "c": "Subaru"
+  },
+  "42": {
+    "t": "¡No te pongas sentimental diciendo cosas que no entiendo! ¡Te voy a morder!",
+    "c": "Felt"
+  },
+  "43": {
+    "t": "No es solo por ella. Cambiaré el destino que nos espera. Para eso, yo—",
+    "c": "Subaru"
+  },
+  "44": {
+    "t": "¡¡Dije que ya basta!!",
+    "c": "Felt"
+  },
+  "45": {
+    "t": "¡¡Gyaaaah!!",
+    "c": "Subaru"
+  },
+  "46": {
+    "t": "—Debido a la insistencia de Felt, Subaru y los demás terminan dirigiéndose a la casa de empeño. Subaru está ansioso por el inminente límite de tiempo, pero..."
+  },
+  "47": {
+    "t": "—Casa de Empeños, Atardecer"
+  },
+  "48": {
+    "t": "Mmm... Así que esto es un 'Meteor'.",
+    "c": "Viejo Rom"
+  },
+  "49": {
+    "t": "Es una máquina bastante delicada, así que por favor manéjala con cuidado, ¿sí?",
+    "c": "Subaru"
+  },
+  "50": {
+    "t": "Estoy muy impresionado.",
+    "c": "Viejo Rom"
+  },
+  "51": {
+    "t": "Si yo tuviera que manejarlo, podría venderlo por no menos de veinte monedas de oro sagradas. Vale al menos eso.",
+    "c": "Viejo Rom"
+  },
+  "52": {
+    "t": "¡Muy bien! ¡Con eso, el trato está cerrado!",
+    "c": "Subaru"
+  },
+  "53": {
+    "t": "¡Ahora que la charla terminó, vayamos todos a tomar algo para celebrar nuestra exitosa negociación!",
+    "c": "Subaru"
+  },
+  "54": {
+    "t": "Espera un segundo. ¿Por qué tienes tanta prisa?",
+    "c": "Felt",
+    "b": [
+      [
+        "Obtenla rápido",
+        "¿Eh? Obviamente, quiero poner mis manos en ella rápida y seguramente."
+      ],
+      [
+        "Huir rápido",
+        "Este lugar es peligroso. Es mejor terminar con esto y seguir adelante."
+      ]
+    ]
+  },
+  "55": {
+    "t": "Eso tampoco podría ser una mentira. Pero no pareces alguien que solo tiene prisa.",
+    "c": "Felt"
+  },
+  "56": {
+    "t": "De verdad, eres un joven sospechoso, pero es natural que cualquiera tenga un secreto o dos.",
+    "c": "Viejo Rom"
+  },
+  "57": {
+    "t": "¡Buen análisis, Viejo Rom!",
+    "c": "Subaru"
+  },
+  "58": {
+    "t": "De todos modos, ¿por qué siquiera quieres esta insignia en primer lugar?",
+    "c": "Felt"
+  },
+  "59": {
+    "t": "¿Qué es esta insignia? Debe valer más de lo que parece, ¿verdad?",
+    "c": "Felt",
+    "b": [
+      [
+        "Farolear",
+        "¡Yo tampoco sé el valor de esta insignia! ¡Solo la quiero mucho!"
+      ],
+      [
+        "Decir la verdad",
+        "Yo... ¡Quiero devolvérsela a su dueña. Eso es todo!"
+      ]
+    ]
+  },
+  "60": {
+    "t": "¿Esperas que me conforme con esa lógica? ¿No sabes su valor, pero aun así la quieres?",
+    "c": "Felt"
+  },
+  "61": {
+    "t": "Si no sé el verdadero valor de esta insignia, no puedo tomar una decisión aquí mismo.",
+    "c": "Felt"
+  },
+  "62": {
+    "t": "¡Ugh...! ¡No tengo tiempo! ¡Por favor, Felt!",
+    "c": "Subaru"
+  },
+  "63": {
+    "t": "Sigues hablando de tiempo... Tengo un cliente, ya sabes. Tengo que hablar con ellos también, o no será justo.",
+    "c": "Felt",
+    "b": [
+      [
+        "Advertir con firmeza",
+        "¡N-no hagas eso! ¡Solo decide aquí mismo!"
+      ],
+      [
+        "Contraatacar con info",
+        "¡No importa cuánto regatees, el otro lado solo pagará veinte monedas de oro sagradas! ¡Cierra el trato aquí!"
+      ]
+    ]
+  },
+  "64": {
+    "t": "No sé a qué le temes tanto, pero tú no eres quien decide eso. Ya me cansé de escuchar tus mentiras.",
+    "c": "Felt"
+  },
+  "65": {
+    "t": "De todos modos, ¡no estoy mintiendo! Por favor... ¡créeme!",
+    "c": "Subaru"
+  },
+  "66": {
+    "t": "...Felt. Sin embargo, este chico no parece estar mintiendo.",
+    "c": "Viejo Rom"
+  },
+  "67": {
+    "t": "No dejes que te influencie, Viejo Rom. No me dejaré engañar.",
+    "c": "Felt"
+  },
+  "68": {
+    "t": "—Mientras las negociaciones en la casa de empeño se estancan, alguien llega. Todavía es muy temprano para Elsa, pero..."
+  },
+  "69": {
+    "t": "—Casa de Empeños, Atardecer"
+  },
+  "70": {
+    "t": "...¿Quién es?",
+    "c": "Viejo Rom"
+  },
+  "71": {
+    "t": "Tal vez sea mi cliente. Aunque se siente un poco temprano.",
+    "c": "Felt"
+  },
+  "72": {
+    "t": "¡No la abras! ¡¡Te matarán!!",
+    "c": "Subaru"
+  },
+  "75": {
+    "t": "Me alegro de que estés aquí. —No dejaré que escapes esta vez.",
+    "c": "Niña de Cabello Plateado"
+  },
+  "76": {
+    "t": "P-¿por qué está aquí? Todavía es de día...",
+    "c": "Subaru"
+  },
+  "77": {
+    "t": "¿Podría ser que, si yo no estuviera aquí, ella habría llegado tan temprano?",
+    "c": "Subaru"
+  },
+  "78": {
+    "t": "Ya que sabías que la dueña venía, ¡tú... me tendiste una trampa!",
+    "c": "Felt",
+    "b": [
+      [
+        "Inesperado",
+        "¿Eh? ¡Para mí también es inesperado! ¡Especialmente el momento!"
+      ],
+      [
+        "Falsa acusación",
+        "¡Eso es una falsa acusación! ¡Lo he estado diciendo desde el principio! ¡Solo quiero hacer un trato justo y honesto!"
+      ]
+    ]
+  },
+  "79": {
+    "t": "Sigues diciendo tiempo, tiempo... ¡¿Eso significa que la hora de la reunión estaba mal?!",
+    "c": "Felt"
+  },
+  "80": {
+    "t": "Además, dijiste cosas raras como devolvérsela al dueño, ¡así que pensé que eras sospechoso!",
+    "c": "Felt"
+  },
+  "81": {
+    "t": "¿Devolverla...? ¿Qué quieres decir? ¿No están trabajando juntos?",
+    "c": "Niña de Cabello Plateado",
+    "b": [
+      [
+        "Muy ofendido",
+        "Como puedes ver, no estamos juntos. Actualmente sospechan que soy un infiltrado."
+      ],
+      [
+        "Comprensible",
+        "¡Es comprensible que sospeches eso, pero no es verdad, por favor créeme!"
+      ]
+    ]
+  },
+  "82": {
+    "t": "Escuchándote, suena verdad, pero... entonces, ¿qué eres tú?",
+    "c": "Niña de Cabello Plateado"
+  },
+  "83": {
+    "t": "De todos modos, ya es la hora, ¿verdad? Felt, devuelve la insignia. Y Sate... tú, sal de aquí rápido.",
+    "c": "Subaru"
+  },
+  "84": {
+    "t": "—La chica de cabello plateado apareció antes que Elsa. Subaru está impaciente por terminar el trato mientras Felt lo mira con sospecha, pero..."
+  },
+  "85": {
+    "t": "—Casa de Empeños, Atardecer"
+  },
+  "86": {
+    "t": "De todos modos, todavía no estoy convencida...",
+    "c": "Niña de Cabello Plateado"
+  },
+  "87": {
+    "t": "¡Yo tampoco estoy convencida! ¡¿Cuál es tu problema, de todos modos?!",
+    "c": "Felt"
+  },
+  "88": {
+    "t": "Eso es difícil de explicar...",
+    "c": "Subaru"
+  },
+  "89": {
+    "t": "—! ¡Puck! ¡Bloquealo!!",
+    "c": "Subaru"
+  },
+  "91": {
+    "t": "Vaya, eso estuvo cerca por un pelo. Gracias por salvarme.",
+    "c": "Puck",
+    "b": [
+      [
+        "Sobre la defensa",
+        "Bien, Puck. Todavía antes de la fecha límite, dentro del horario laboral. Gracias."
+      ],
+      [
+        "Sobre el ataque",
+        "¡Con que lanzó un ataque sorpresa! ¡Y mucho antes de lo esperado!"
+      ]
+    ]
+  },
+  "92": {
+    "t": "De nada. Solo me alegra poder proteger a mi hija.",
+    "c": "Puck"
+  },
+  "93": {
+    "t": "Un espíritu... un espíritu, ¿eh? Qué maravilla. Nunca antes había intentado abrir en canal a un espíritu.",
+    "c": "Elsa"
+  },
+  "94": {
+    "t": "¡Oye! ¡¿Qué significa esto?! ¡¿Por qué nos atacaste de repente?!",
+    "c": "Felt"
+  },
+  "95": {
+    "t": "Ahora que el dueño fue traído hasta aquí, la negociación es... bastante imposible. Así que decidí cambiar mis planes.",
+    "c": "Elsa"
+  },
+  "96": {
+    "t": "Todos los involucrados en este lugar van a morir, ¿verdad?",
+    "c": "Elsa",
+    "b": [
+      [
+        "Insulto",
+        "¡Supe desde el principio que planeabas eso! ¡Mujer sádica que ama las tripas!"
+      ],
+      [
+        "Lamento",
+        "Por eso quería cerrar el trato antes de que ella llegara..."
+      ]
+    ]
+  },
+  "97": {
+    "t": "¿Oh? Eres la niña que estaba asustada hace un rato, ¿cierto? ¿Cómo lo sabes?",
+    "c": "Elsa"
+  },
+  "98": {
+    "t": "...Uf, me esforcé muchísimo para evitar exactamente esta situación...",
+    "c": "Subaru"
+  },
+  "99": {
+    "t": "Eso no debería concernirte, ¿no? ¿Por qué se metió un forastero?",
+    "c": "Elsa",
+    "b": [
+      [
+        "No soy un forastero",
+        "¡Aunque para ti sea un forastero, ya dejé eso muy atrás!"
+      ],
+      [
+        "Quiero seguir siendo un forastero",
+        "Yo también quería seguir siendo un forastero, si pudiera..."
+      ]
+    ]
+  },
+  "100": {
+    "t": "Ya veo... sí, es cierto. Ya estás involucrado, no hay nada que hacer.",
+    "c": "Elsa"
+  },
+  "101": {
+    "t": "¡E-espera un momento!",
+    "c": "Felt"
+  },
+  "102": {
+    "t": "Ya veo... en otras palabras, eres una tonta.",
+    "c": "Elsa"
+  },
+  "103": {
+    "t": "¡E-espera un momento!",
+    "c": "Felt"
+  },
+  "104": {
+    "t": "No lograste completar tu trabajo. Mucha charla y poco resultado.",
+    "c": "Elsa"
+  },
+  "105": {
+    "t": "Simplemente acabaré contigo junto con el resto de ellos.",
+    "c": "Elsa"
+  },
+  "106": {
+    "t": "¡¿Qué—?!",
+    "c": "Felt"
+  },
+  "107": {
+    "t": "¡Ugh...!!",
+    "c": "Felt"
+  },
+  "108": {
+    "t": "¡Oye, no te metas conmigo!!",
+    "c": "Subaru"
+  },
+  "109": {
+    "t": "¡Atacando a una niña pequeña así, te estás divirtiendo, verdad?!",
+    "c": "Subaru"
+  },
+  "111": {
+    "t": "¿Porque las cosas no salieron como querías, volteas la mesa y arruinas todo? ¿¡Eres una niña!?",
+    "c": "Subaru"
+  },
+  "112": {
+    "t": "¡Valora la vida! ¿Acaso sabes lo que duele que te abran el estómago de un tajo? ¡Yo lo sé!",
+    "c": "Subaru"
+  },
+  "113": {
+    "t": "...¿De qué estás hablando?",
+    "c": "Elsa"
+  },
+  "114": {
+    "t": "¡Actualmente estoy denunciando las injusticias de este mundo, impulsado por un inesperado sentido de la justicia y la caballería!",
+    "c": "Subaru"
+  },
+  "115": {
+    "t": "¡La injusticia que sufro ahora mismo eres tú y esta situación!",
+    "c": "Subaru"
+  },
+  "116": {
+    "t": "¡Los juegos están limitados a una hora al día!",
+    "c": "Subaru"
+  },
+  "117": {
+    "t": "¡Bien! Se acabó el ganar tiempo. ¡Hazlo, Puck—!",
+    "c": "Subaru"
+  },
+  "118": {
+    "t": "Fue una exhibición verdaderamente patética, digna de quedar para la posteridad. Supongo que cumpliré con tus expectativas.",
+    "c": "Puck"
+  },
+  "120": {
+    "t": "Aún no te has presentado, joven señorita. Mi nombre es Puck.",
+    "c": "Puck"
+  },
+  "121": {
+    "t": "—Trata de recordar mi nombre... ¡antes de morir!",
+    "c": "Puck"
+  },
+  "123": {
+    "t": "Parece que no quieres, pero bueno, ya nos volvimos a encontrar.",
+    "c": "Elsa"
+  },
+  "124": {
+    "t": "Notar ese ataque sorpresa... eres bastante aguda, ¿no? Estoy impresionado, de verdad.",
+    "c": "Puck"
+  },
+  "125": {
+    "t": "Aunque me pidas que confíe en ti... conoces la insignia, estás con la niña que la robó, ¿y esperas que confíe en ti? Eso es imposible.",
+    "c": "Niña de Cabello Plateado"
+  },
+  "126": {
+    "t": "¡Claro que sí! Si fueras tan honesto, ¿no deberías estar compitiendo con el cliente?",
+    "c": "Felt"
+  },
+  "127": {
+    "t": "¿Cómo sabes eso, hermano? Si estás involucrado, el verdadero valor de la insignia se vuelve aún más sospechoso.",
+    "c": "Felt"
+  },
+  "128": {
+    "t": "¿Ah, sí? ¿Devolvérsela al dueño? Si vas a mentir, inventa una mejor.",
+    "c": "Felt"
+  },
+  "129": {
+    "t": "¿Ah, sí? ¿Qué quieres decir con que es peligroso? ...Algo no me cuadra desde el principio. Viejo Rom, ¿este tipo no es sospechoso?",
+    "c": "Felt"
+  },
+  "130": {
+    "t": "No me pongas en el mismo saco que gente como ellos.",
+    "c": "Felt"
+  },
+  "131": {
+    "t": "¿Más de veinte monedas de oro sagrado? ¿Por esto? Sinceramente, no me creo esa historia solo con tu palabra.",
+    "c": "Felt"
+  },
+  "132": {
+    "t": "Suena a que estás diciendo que mi cliente te hizo algo, hermano. Yo tampoco quiero problemas, ¿sabes?",
+    "c": "Felt"
+  },
+  "133": {
+    "t": "Oye, ¿cómo sabes sobre la insignia?",
+    "c": "Felt"
+  }
+}

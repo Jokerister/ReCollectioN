@@ -1,0 +1,501 @@
+{
+  "53442": {
+    "t": "……",
+    "c": "Emilia"
+  },
+  "54284": {
+    "t": "…………",
+    "c": "Beatrice"
+  },
+  "38320": {
+    "t": "……",
+    "c": "Ram y Rem"
+  },
+  "78101": {
+    "t": "……！？",
+    "c": "Subaru"
+  },
+  "1": {
+    "t": "El primer día de Subaru en la mansión de Roswaal finalmente ha llegado a su fin. Justo cuando se queja de la dura realidad del trabajo manual, ¿quién viene a llamar a la puerta...?"
+  },
+  "2": {
+    "t": "--Habitación de Subaru - Noche"
+  },
+  "3": {
+    "t": "Estoy... tan... agotado.",
+    "c": "Subaru"
+  },
+  "4": {
+    "t": "Vaya, el trabajo físico no es broma. Tengo un nivel completamente nuevo de respeto por los padres trabajadores allá afuera.",
+    "c": "Subaru"
+  },
+  "5": {
+    "t": "Soy Rem. Subaru-kun, ¿estás despierto?",
+    "c": "Voz de Rem",
+    "b": [
+      [
+        "Casual",
+        "Oh, sí, totalmente bien. No estoy haciendo nada raro aquí, ¡así que siéntete libre de entrar!"
+      ],
+      [
+        "Dramático",
+        "¡¿Quéee?! ¡Qué atrevida a estas horas! ¡No estoy mentalmente preparado para esto todavía!"
+      ]
+    ]
+  },
+  "6": {
+    "t": "Eso hace que confíe aún menos en tu permiso. Disculpa la intrusión.",
+    "c": "Rem"
+  },
+  "7": {
+    "t": "El uniforme de mayordomo que medimos esta mañana está terminado, así que te lo traje.",
+    "c": "Rem"
+  },
+  "8": {
+    "t": "¿Ya está hecho? ¡Eso fue increíblemente rápido!",
+    "c": "Subaru"
+  },
+  "9": {
+    "t": "Si fuera el atuendo de Roswaal-sama, priorizaríamos la meticulosidad. Pero como solo era el de Subaru-kun...",
+    "c": "Rem"
+  },
+  "10": {
+    "t": "¿Acabas de insinuar que te esforzaste lo mínimo posible?",
+    "c": "Subaru"
+  },
+  "11": {
+    "t": "Ngh... Por mucho que me duela admitirlo, la mano de obra es impecable. Es fácil mover mis brazos y la talla es perfecta.",
+    "c": "Subaru"
+  },
+  "12": {
+    "t": "¿Cómo te gustaría el dobladillo?",
+    "c": "Rem"
+  },
+  "13": {
+    "t": "De esto me encargo yo. ¿Tienes aguja e hilo?",
+    "c": "Subaru"
+  },
+  "14": {
+    "t": "Los traje. ¿Lo hacemos ahora?",
+    "c": "Rem"
+  },
+  "15": {
+    "t": "No, lo haré yo mismo. No subestimes mis habilidades de costura, ¿sabes?",
+    "c": "Subaru"
+  },
+  "16": {
+    "t": "La-la-la-lá-lá~♪",
+    "c": "Subaru"
+  },
+  "17": {
+    "t": "...Estoy sorprendida. Tu costura es de primer nivel.",
+    "c": "Rem"
+  },
+  "18": {
+    "t": "Aunque, igual que Subaru-kun, no tiene muchos usos prácticos.",
+    "c": "Rem"
+  },
+  "19": {
+    "t": "--Cocina de la mansión Roswaal - Día"
+  },
+  "20": {
+    "t": "Pelar papas esta vez, ¿eh?... Es hora de despertar a mi genio culinario interno y terminar esto de una--",
+    "c": "Subaru"
+  },
+  "21": {
+    "t": "¡Gah--!",
+    "c": "Subaru"
+  },
+  "22": {
+    "t": "...Tu costura puede ser de primer nivel, pero tu manejo del cuchillo es pura basura, Barusu.",
+    "c": "Ram"
+  },
+  "23": {
+    "t": "Como era de esperarse de Ram, hasta pelar verduras parece una obra de arte.",
+    "c": "Rem"
+  },
+  "24": {
+    "t": "¡Eso es favoritismo descarado! ¡Yo también quiero que me critiques mi ética de trabajo, ya sabes!",
+    "c": "Subaru"
+  },
+  "25": {
+    "t": "Siento lástima por el dueño del campo donde crecieron esas verduras.",
+    "c": "Rem"
+  },
+  "26": {
+    "t": "¡Me duele el corazón, así que por favor, ¡basta!",
+    "c": "Subaru"
+  },
+  "27": {
+    "t": "Barusu, estás sosteniendo mal el cuchillo. Mantienes el cuchillo firme y giras la verdura.",
+    "c": "Ram"
+  },
+  "28": {
+    "t": "No por presumir, pero la especialidad de Ram son las papas al vapor.",
+    "c": "Ram"
+  },
+  "29": {
+    "t": "¡¿De qué estás tan segura?! Maldita sea, solo mira. ¡Mi confiable hoja, 'Estrella Fugaz', te va a dejar sin palabras!",
+    "c": "Subaru"
+  },
+  "30": {
+    "t": "¡Whoa-whoa-whoa! ¡Lo arruiné! ¡Me cortó un pedazo del dedo--!",
+    "c": "Subaru"
+  },
+  "31": {
+    "t": "--Han pasado cinco días desde que Subaru llegó a la mansión de Roswaal. Roswaal le pide a Ram su opinión sobre él..."
+  },
+  "32": {
+    "t": "--Oficina de Roswaal - Noche"
+  },
+  "33": {
+    "t": "Entonces, ¿cómo ha estado Subaru-kun?",
+    "c": "Roswaal"
+  },
+  "34": {
+    "t": "Han pasado cinco días desde que llegó a la mansión. ¿No es hora ya de que empiece a mostrar sus verdaderos colores~?",
+    "c": "Roswaal"
+  },
+  "35": {
+    "t": "Cocinar, lavar ropa, limpiar... Nada de eso sirve para algo.",
+    "c": "Ram"
+  },
+  "36": {
+    "t": "Qué ha~rsh. ¿Y qué hay de la posibilidad de que sea un espía?",
+    "c": "Roswaal"
+  },
+  "37": {
+    "t": "No puedo descartarlo por completo, pero las probabilidades son muy bajas. Para bien o para mal... bueno, sobre todo para mal, simplemente destaca demasiado.",
+    "c": "Ram"
+  },
+  "38": {
+    "t": "Si destacas demasiado, podrías traer tu propia ruina~, y sin embargo él se toma todo con una actit~ud tan relajada.",
+    "c": "Roswaal"
+  },
+  "39": {
+    "t": "Desde mi posición, supongo que probablemente debería inter~ponerme en su camino~.",
+    "c": "Roswaal"
+  },
+  "40": {
+    "t": "Los dos solo son niños, así que no pasará nada aunque los dejemos en paz.",
+    "c": "Ram"
+  },
+  "41": {
+    "t": "--Subaru está decidido a acortar la distancia entre él y Emilia, pero al verla conversando con los espíritus menores en el patio, se queda sin palabras ante su belleza."
+  },
+  "42": {
+    "t": "--Jardín de la mansión Roswaal - Noche"
+  },
+  "44": {
+    "t": "No es realmente interesante de mirar, ¿verdad?",
+    "c": "Emilia"
+  },
+  "45": {
+    "t": "¡Por favor! ¡Pasar el rato con Emilia-tan nunca puede ser aburrido!",
+    "c": "Subaru"
+  },
+  "46": {
+    "t": "Además, vamos, estos últimos días no hemos tenido la oportunidad de platicar tranquilos, ¿cierto?",
+    "c": "Subaru"
+  },
+  "47": {
+    "t": "Es verdad. Probablemente has tenido las manos llenas solo aprendiendo cómo funcionan las cosas en la mansión.",
+    "c": "Emilia"
+  },
+  "48": {
+    "t": "Sí, de verdad le diste todo... sí, trabajaste durísimo.",
+    "c": "Emilia"
+  },
+  "49": {
+    "t": "Tu intento de consolarme es tan dulce que me dan ganas de llorar.",
+    "c": "Subaru"
+  },
+  "50": {
+    "t": "Debe ser difícil todos los días, ¿no?",
+    "c": "Emilia"
+  },
+  "51": {
+    "t": "Súper difícil, totalmente agonizante. ¡Solo mira mis dos manos, cubiertas de cortes frescos!",
+    "c": "Subaru"
+  },
+  "52": {
+    "t": "A este ritmo, quiero pedir prestados los brazos, el pecho y el regazo de Emilia-tan en un horario rotativo para que me curen.",
+    "c": "Subaru"
+  },
+  "53": {
+    "t": "Sí, sí. Mientras tengas energía para hacer bromas, estarás bien.",
+    "c": "Emilia"
+  },
+  "54": {
+    "t": "...La luna es preciosa, ¿no crees?",
+    "c": "Subaru"
+  },
+  "55": {
+    "t": "Después de todo, está en un lugar al que nunca podremos llegar.",
+    "c": "Emilia"
+  },
+  "56": {
+    "t": "¡Ni siquiera estaba intentando ser poético, así que ¿por qué tenías que darme justo en el corazón?!",
+    "c": "Subaru"
+  },
+  "57": {
+    "t": "...¿Pero no crees que te falta un poquito de ambición, Subaru?",
+    "c": "Emilia"
+  },
+  "58": {
+    "t": "Cuando estabas con Puck, e incluso cuando preguntaste mi nombre en la capital...",
+    "c": "Emilia"
+  },
+  "59": {
+    "t": "Emilia-tan, simplemente no me entiendes.",
+    "c": "Subaru"
+  },
+  "60": {
+    "t": "Cuando deseo algo, lo digo con todo mi corazón y mi alma. Siempre pido exactamente lo que de verdad quiero en ese preciso momento, ¿sabes?",
+    "c": "Subaru"
+  },
+  "61": {
+    "t": "--¿Eh?",
+    "c": "Emilia"
+  },
+  "62": {
+    "t": "En ese momento, solo quería saber tu nombre. No tenía idea de qué depararía el mañana, estaba en un lugar nuevo, completamente presa del pánico y la ansiedad.",
+    "c": "Subaru"
+  },
+  "63": {
+    "t": "Seguro que si me hubiera calmado y lo hubiera pensado, había todo tipo de otras cosas que debería haber pedido.",
+    "c": "Subaru"
+  },
+  "64": {
+    "t": "--Pero soy un chico que no se miente a sí mismo.",
+    "c": "Subaru"
+  },
+  "65": {
+    "t": "Mi petición a Ros-chi es lo mismo. Ahora mismo estoy completamente y absolutamente en la ruina.",
+    "c": "Subaru"
+  },
+  "66": {
+    "t": "Claro, conseguir un montón de dinero para vivir a lo grande es una opción, pero conseguir una base estable para vivir es otra, ¿no?",
+    "c": "Subaru"
+  },
+  "67": {
+    "t": "(Bueno, aunque por un segundo se me pasó algo un poco turbio por la cabeza...)",
+    "c": "Subaru"
+  },
+  "68": {
+    "t": "...Si es así, ¿no podrías haberte quedado como huésped de honor en lugar de sirviente?",
+    "c": "Emilia"
+  },
+  "69": {
+    "t": "¡¿Por qué no se me ocurrió...?!",
+    "c": "Subaru"
+  },
+  "70": {
+    "t": "Hablando de manos, esas heridas... ¿Quieres que use magia de curación en ellas?",
+    "c": "Emilia"
+  },
+  "71": {
+    "t": "Nah, está bien. Déjalas así.",
+    "c": "Subaru"
+  },
+  "72": {
+    "t": "¿Por?",
+    "c": "Emilia"
+  },
+  "73": {
+    "t": "Hmm, es difícil de explicar... pero veamos. Estas son pruebas de mi esfuerzo.",
+    "c": "Subaru"
+  },
+  "74": {
+    "t": "Resulta que no odio trabajar duro tanto como pensaba. Poder hacer algo que antes no podía es, como... no es una sensación nada mala.",
+    "c": "Subaru"
+  },
+  "75": {
+    "t": "Ya veo... sí, supongo que tienes razón. Ay, en serio, eres un idiota, Subaru.",
+    "c": "Emilia"
+  },
+  "76": {
+    "t": "Espera, espera, ¡¿esa es la reacción equivocada?! ¡Este es el momento exacto en el que deberías enamorarte de mí otra vez, ya sabes!",
+    "c": "Subaru"
+  },
+  "77": {
+    "t": "No es que estuviera enamorada de ti desde un principio, ¿sabes? En serio, de verdad eres un idiota...",
+    "c": "Emilia"
+  },
+  "78": {
+    "t": "¿Hm?",
+    "c": "Emilia"
+  },
+  "79": {
+    "t": "Significa: Emilia-tan es seriamente un ángel.",
+    "c": "Subaru"
+  },
+  "80": {
+    "t": "Solo estaba intentando darte las gracias, y tienes que convertirlo en una broma.",
+    "c": "Emilia"
+  },
+  "81": {
+    "t": "Esto aside... Sé que estás trabajando duro, pero ¿cómo demonios lograste quedarte con las manos tan maltratadas?",
+    "c": "Emilia"
+  },
+  "82": {
+    "t": "Me corté con un cuchillo en la cocina... y esta es de cuando fui a la village a hacer mandados esta tarde, y unos bichitos con los que jugaban los niños me mordieron bien fuerte.",
+    "c": "Subaru"
+  },
+  "83": {
+    "t": "¡¿No eran esos los resultados de tu esfuerzo?!",
+    "c": "Emilia"
+  },
+  "84": {
+    "t": "Esos mocosos de la aldea tampoco tuvieron piedad: me pegaron, me patearon, se limpiaron el moco encima... Fue lo peor de lo peor, maldita sea.",
+    "c": "Subaru"
+  },
+  "85": {
+    "t": "De verdad parece que serías bastante bueno cuidando niños pequeños, Subaru.",
+    "c": "Emilia"
+  },
+  "86": {
+    "t": "Ah, sí. Si te animas, ¿quieres venir conmigo a la aldea mañana para vengarnos de esos mocosos... digo, para ir a ver a esos animalitos?",
+    "c": "Subaru"
+  },
+  "87": {
+    "t": "No me molesta ir contigo, pero...",
+    "c": "Emilia"
+  },
+  "88": {
+    "t": "¡Entonces vamos!",
+    "c": "Subaru"
+  },
+  "89": {
+    "t": "Pero, si te acompaño, me preocupa que termine siendo una molestia para ti, Subaru...",
+    "c": "Emilia"
+  },
+  "90": {
+    "t": "¡Muy bien, entendido, vamos!",
+    "c": "Subaru"
+  },
+  "91": {
+    "t": "...¿Estás escuchándome de verdad?",
+    "c": "Emilia"
+  },
+  "92": {
+    "t": "¡Te estoy escuchando totalmente! ¡No hay manera de que se me escape una sola palabra de lo que dice Emilia-tan!",
+    "c": "Subaru"
+  },
+  "93": {
+    "t": "En serio... Iremos después de que termine mis estudios y de que hayas terminado por completo tus tareas, ¿de acuerdo?",
+    "c": "Emilia"
+  },
+  "94": {
+    "t": "¡Siii~! ¡Mensaje recibido!",
+    "c": "Subaru"
+  },
+  "95": {
+    "t": "Jeje, ¿qué se supone que significa eso?",
+    "c": "Emilia"
+  },
+  "96": {
+    "t": "¡Uooooooooh!",
+    "c": "Subaru"
+  },
+  "97": {
+    "t": "——Roswaal Manner - Pasillo - Noche"
+  },
+  "98": {
+    "t": "Hm hm fu fu~n!",
+    "c": "Subaru"
+  },
+  "99": {
+    "t": "——Roswaal Manner - Biblioteca Prohibida - Noche"
+  },
+  "100": {
+    "t": "Hola, lilibet. ¿Todavía despierta, supongo?",
+    "c": "Subaru"
+  },
+  "101": {
+    "t": "...Te has vuelto demasiado confianzudo al cruzar mi Salto de Puerta sin permiso, supongo.",
+    "c": "Beatrice"
+  },
+  "102": {
+    "t": "Bueno, solo pensé en pasar a saludar antes de dormir. No te preocupes.",
+    "c": "Subaru"
+  },
+  "103": {
+    "t": "Además, si te desvelas así, nunca vas a crecer grande y alta.",
+    "c": "Subaru"
+  },
+  "104": {
+    "t": "...None of your business, I suppose. That's enough, now get lost!",
+    "c": "Beatrice"
+  },
+  "105": {
+    "t": "Gahhh!",
+    "c": "Subaru"
+  },
+  "106": {
+    "t": "Eso no tiene nada que ver con Betty, de hecho.",
+    "c": "Beatrice"
+  },
+  "107": {
+    "t": "—Subaru's Room - Noche"
+  },
+  "108": {
+    "t": "Para la cita de mañana iremos a la aldea, así que debo inventar una excusa para despistar a los niños.",
+    "c": "Subaru"
+  },
+  "109": {
+    "t": "Ah, cierto, antes de eso necesito explorar un lugar con buena vista, o tal vez revisar dónde están los campos de flores... ¡Caray, pensar en eso me quita el sueño... Oh, ya sé!",
+    "c": "Subaru"
+  },
+  "110": {
+    "t": "One Puck, two Pucks...",
+    "c": "Subaru"
+  },
+  "111": {
+    "t": "Ciento un Pucks... *zzzz*",
+    "c": "Subaru"
+  },
+  "112": {
+    "t": "—Roswaal Mansion Guest Room - Mañana"
+  },
+  "113": {
+    "t": "¡Ha llegado una nueva mañana! ¡Una mañana llena de esperanza!",
+    "c": "Subaru"
+  },
+  "114": {
+    "t": "¡Natsuki Subaru, el momento de mi gran salto hacia adelante ha llegado!",
+    "c": "Subaru"
+  },
+  "115": {
+    "t": "¡¿Pero qué?! ¡¿Estabas aquí?! ¡Qué vergüenza, hombre! ¡Di algo cuando entres!",
+    "c": "Subaru"
+  },
+  "116": {
+    "t": "Hermana, hermana. Parece que nuestro invitado sufre de un leve ataque de confusión.",
+    "c": "Rem"
+  },
+  "117": {
+    "t": "Rem, Rem. Parece que tu mente se ha vuelto un poco extraña, nuestro invitado.",
+    "c": "Ram"
+  },
+  "118": {
+    "t": "Oigan, no me llamen \"nuestro invitado\"... Jaja, seguro que les encantan sus bromas pesadas...",
+    "c": "Subaru"
+  },
+  "119": {
+    "t": "¡Mis heridas... desaparecieron?!",
+    "c": "Subaru"
+  },
+  "120": {
+    "t": "Disculpa la intrusión.",
+    "c": "Rem"
+  },
+  "121": {
+    "t": "¡Me ignoró por completo y luego entró como si nada!",
+    "c": "Subaru"
+  },
+  "68004": {
+    "t": "...E.M.T.",
+    "c": "Subaru"
+  }
+}

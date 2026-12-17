@@ -1,0 +1,1022 @@
+{
+  "30": {
+    "t": "――――。",
+    "c": "Subaru"
+  },
+  "49": {
+    "t": "――――。",
+    "c": "Subaru"
+  },
+  "56": {
+    "t": "――――。",
+    "c": "Subaru"
+  },
+  "92": {
+    "t": "――――。",
+    "c": "Subaru"
+  },
+  "104": {
+    "t": "――――。",
+    "c": "Subaru"
+  },
+  "137": {
+    "t": "――――。",
+    "c": "Crusch"
+  },
+  "148": {
+    "t": "――――",
+    "c": "Crusch"
+  },
+  "206": {
+    "t": "――――。",
+    "c": "Ferris"
+  },
+  "209": {
+    "t": "――――。",
+    "c": "Ferris"
+  },
+  "1": {
+    "t": "—Las semillas que plantó estaban creciendo bien, y habiendo terminado de construir el arriero, a Subaru le pidieron ir a comprar comestibles y aceptó la tarea."
+  },
+  "2": {
+    "t": "—Mansión de Crusch, Pasillo, Día"
+  },
+  "3": {
+    "t": "Así que esa es la situación. ¿Crees que podrías manejar tanto?",
+    "c": "Ferris"
+  },
+  "4": {
+    "t": "Hmm, hmm... Bueno, es bastante, ¿no? Pero me las arreglaré de alguna manera.",
+    "c": "Subaru"
+  },
+  "5": {
+    "t": "Ferris y Lord Subaru. ¿Qué están discutiendo ustedes dos?",
+    "c": "Wilhelm"
+  },
+  "6": {
+    "t": "Oh, viejo Wil. Solo le pedí a Subaru-kyun que fuera de compras, pero decía que podría ser demasiado para él.",
+    "c": "Ferris"
+  },
+  "7": {
+    "t": "No, no, está bien, de verdad. Si descubro cómo cargarlo, estaré totalmente bien.",
+    "c": "Subaru"
+  },
+  "8": {
+    "t": "Ya veo. Lord Subaru, ¿puedo ver la lista?",
+    "c": "Wilhelm"
+  },
+  "9": {
+    "t": "...En efecto. Esto sería bastante difícil para una sola persona.",
+    "c": "Wilhelm"
+  },
+  "10": {
+    "t": "¿Ves?",
+    "c": "Ferris"
+  },
+  "11": {
+    "t": "Entiendo. Si le parece bien, Lord Subaru, lo acompañaré.",
+    "c": "Wilhelm"
+  },
+  "12": {
+    "t": "Oh, ¿está seguro? Sería de gran ayuda, pero...",
+    "c": "Subaru"
+  },
+  "13": {
+    "t": "Sí. Después de todo, has estado ayudando con el arriero.",
+    "c": "Wilhelm",
+    "b": [
+      [
+        "De gran ayuda",
+        "Eso es una exageración, ¡pero es de gran ayuda! ¡Gracias!"
+      ],
+      [
+        "Fuerza de cien hombres",
+        "Para ser honesto, estaba un poco preocupado, ¡así que tenerlo conmigo es como tener a cien hombres de mi lado!"
+      ]
+    ]
+  },
+  "14": {
+    "t": "En ese caso, viejo Wil, se lo dejo a usted y a Subaru-kyun.",
+    "c": "Ferris"
+  },
+  "15": {
+    "t": "Sí. Entonces, Lord Subaru, vámonos.",
+    "c": "Wilhelm"
+  },
+  "16": {
+    "t": "Entendido. Bueno, ya me voy, Ferris.",
+    "c": "Subaru"
+  },
+  "17": {
+    "t": "Sí, sí~ Cuídate y ten un buen viaje~",
+    "c": "Ferris"
+  },
+  "18": {
+    "t": "…Aun así, el viejo Wil, ¿eh? Pensar que se ofreció a ir él mismo, ¿me pregunto si le habrá tomado cariño a Subaru-kyun?",
+    "c": "Ferris"
+  },
+  "19": {
+    "t": "El 'Demonio de la Espada', Wilhelm van Astrea.",
+    "c": "Ferris"
+  },
+  "20": {
+    "t": "Ser observado por él… Subaru-kyun podría ser un chico con mucho peso sobre sus hombros, ¿eh?",
+    "c": "Ferris"
+  },
+  "21": {
+    "t": "—Distrito Comercial, día"
+  },
+  "22": {
+    "t": "Comprar esto, esto y esto… Muy bien, eso es lo último.",
+    "c": "Subaru"
+  },
+  "23": {
+    "t": "En efecto. Terminamos más rápido de lo que esperaba.",
+    "c": "Wilhelm"
+  },
+  "24": {
+    "t": "Todo es gracias a usted, Wilhelm-san. Si hubiera estado solo, habría estado vagando por todas partes.",
+    "c": "Subaru"
+  },
+  "25": {
+    "t": "Me alegra haber sido de ayuda. ¿Nos dirigimos de regreso entonces?",
+    "c": "Wilhelm"
+  },
+  "26": {
+    "t": "—Afueras de la ciudad, día"
+  },
+  "27": {
+    "t": "¿Hmm? Siento que la atmósfera de la ciudad ha cambiado…",
+    "c": "Subaru"
+  },
+  "28": {
+    "t": "Ah, es probable que sea cierto. Pasando esta calle están los barrios bajos… Casi se podría decir que es una ciudad completamente distinta.",
+    "c": "Wilhelm"
+  },
+  "29": {
+    "t": "Los barrios bajos…",
+    "c": "Subaru"
+  },
+  "31": {
+    "t": "¿Lord Subaru? ¿Pasa algo?",
+    "c": "Wilhelm"
+  },
+  "32": {
+    "t": "Oh, no, no es nada…",
+    "c": "Subaru"
+  },
+  "33": {
+    "t": "(Los barrios bajos… el lugar donde está la casa de botín. No, el lugar donde estaba. Porque el tiempo que pasé allí—)",
+    "c": "Subaru"
+  },
+  "34": {
+    "t": "(Lo recuerdo tan claramente, pero las piezas simplemente no encajan… Las piezas del tiempo que pasé.)",
+    "c": "Subaru"
+  },
+  "35": {
+    "t": "(Porque si ese no fuera el caso, habría muerto—)",
+    "c": "Subaru"
+  },
+  "36": {
+    "t": "—¿Lord Subaru?",
+    "c": "Wilhelm"
+  },
+  "37": {
+    "t": "…Wilhelm-san, lo siento. Hay un lugar al que me gustaría pasar, ¿estaría bien si entro a los barrios bajos?",
+    "c": "Subaru"
+  },
+  "38": {
+    "t": "¿A los barrios bajos, dice? Estoy un poco dudoso, pero…",
+    "c": "Wilhelm"
+  },
+  "39": {
+    "t": "—Por favor.",
+    "c": "Subaru"
+  },
+  "40": {
+    "t": "…Entiendo. ¿Puedo acompañarlo?",
+    "c": "Wilhelm"
+  },
+  "41": {
+    "t": "Eso es… bueno, lo siento.",
+    "c": "Subaru"
+  },
+  "42": {
+    "t": "—Ya veo. Entonces, en media hora, aquí. Todavía hay luz, así que creo que estará bien, pero por favor, tenga mucho cuidado.",
+    "c": "Wilhelm"
+  },
+  "43": {
+    "t": "Entendido. Volveré en un momento.",
+    "c": "Subaru"
+  },
+  "44": {
+    "t": "—Pensando en la chica de cabello plateado, Subaru se dirigió hacia la casa de botín. Cuando entró, la encontró en un estado de desorden total."
+  },
+  "45": {
+    "t": "—Casa de botín, día"
+  },
+  "46": {
+    "t": "Finalmente llegué aquí, y entonces… ¡¿Qué es esto, qué pasó aquí…?!",
+    "c": "Subaru"
+  },
+  "47": {
+    "t": "El interior de la tienda es un desastre… ¿Qué pasó aquí—",
+    "c": "Subaru"
+  },
+  "48": {
+    "t": "—No puede ser.",
+    "c": "Subaru"
+  },
+  "50": {
+    "t": "¿Es eso la verdad? No fue un sueño… Si ese es el caso, ¿están sus cadáveres aquí en alguna parte…?",
+    "c": "Subaru"
+  },
+  "51": {
+    "t": "—!?",
+    "c": "Subaru",
+    "b": [
+      [
+        "Sorprendido",
+        "¡¿Whoa?!"
+      ],
+      [
+        "Alerta",
+        "¡¿Hay alguien ahí?!"
+      ]
+    ]
+  },
+  "52": {
+    "t": "Q-qué… Solo algo cayéndose, ¿eh…?",
+    "c": "Subaru"
+  },
+  "53": {
+    "t": "Cierto, eso tiene sentido. ¿Cuántos días creen que han pasado desde entonces? Todo eso… realmente debe haber sido un sueño.",
+    "c": "Subaru"
+  },
+  "54": {
+    "t": "El lugar completamente destrozado, algún ladrón de malos modales entrando… es demasiado irónico que le pasara a la casa de botín. Jaja.",
+    "c": "Subaru"
+  },
+  "55": {
+    "t": "Jaja, ja…",
+    "c": "Subaru"
+  },
+  "57": {
+    "t": "Nada. No hay nadie aquí. Si ese es el caso, ¿no debería haber desaparecido el peso en mi pecho? Entonces, ¿por qué todavía me siento tan mal?",
+    "c": "Subaru"
+  },
+  "58": {
+    "t": "¡Maldita sea! ¡¿Qué es esto?!",
+    "c": "Subaru"
+  },
+  "59": {
+    "t": "—¿Q-qué? Acabo de escuchar un sonido extraño en las tablas del suelo… ¿Eh? ¿Se puede quitar esta tabla del suelo?",
+    "c": "Subaru"
+  },
+  "60": {
+    "t": "…Detente, detente, yo. Es obvio que es mejor no hacer nada. Si me retiro ahora, ese es el final.",
+    "c": "Subaru"
+  },
+  "61": {
+    "t": "¡Aunque diga que ese es el final…!",
+    "c": "Subaru"
+  },
+  "62": {
+    "t": "¡Ah, maldita sea! ¿Soy un idiota? ¡No, soy un idiota! ¡Maldita sea, bien, lo entiendo!",
+    "c": "Subaru"
+  },
+  "63": {
+    "t": "Solo lo haré, ¿no es así?",
+    "c": "Subaru"
+  },
+  "64": {
+    "t": "E-esto es…",
+    "c": "Subaru"
+  },
+  "65": {
+    "t": "La insignia que tenía Felt… ¿Por qué está en un lugar como este?",
+    "c": "Subaru"
+  },
+  "66": {
+    "t": "Debajo de las tablas del suelo… ¿así que estaba escondida? ¿Por quién? ¿Y con qué propósito?",
+    "c": "Subaru"
+  },
+  "67": {
+    "t": "…¿Entonces para que Felt no la tuviera robada? ¿Pero robada por quién?",
+    "c": "Subaru"
+  },
+  "68": {
+    "t": "—!",
+    "c": "Subaru"
+  },
+  "69": {
+    "t": "¿Eso no fue un sueño? Si es así, entonces por qué estoy aquí de esta manera…",
+    "c": "Subaru"
+  },
+  "70": {
+    "t": "…¿Por qué esta cosa está en mis manos ahora de todos los momentos?",
+    "c": "Subaru"
+  },
+  "71": {
+    "t": "Felt, gran idiota. Por eso te dije que no fueras tan codiciosa…",
+    "c": "Subaru"
+  },
+  "72": {
+    "t": "—Habiendo obtenido accidentalmente la insignia, Subaru decidió dirigirse al punto de encuentro con Wilhelm, mientras albergaba muchas preguntas…"
+  },
+  "73": {
+    "t": "—Distrito de los barrios bajos, día"
+  },
+  "74": {
+    "t": "…Si me quedo aquí demasiado tiempo, oscurecerá. De todos modos, necesito reunirme con Wilhelm.",
+    "c": "Subaru"
+  },
+  "75": {
+    "t": "Todo es tan confuso, mi cabeza va a explotar si esto continúa…",
+    "c": "Subaru"
+  },
+  "76": {
+    "t": "—Oye, tú de ahí.",
+    "c": "¿Quién?"
+  },
+  "77": {
+    "t": "—!?",
+    "c": "Subaru"
+  },
+  "78": {
+    "t": "Parece que acabas de salir de ese edificio. ¿Conoces a las personas que estaban allí?",
+    "c": "Elsa"
+  },
+  "79": {
+    "t": "¡¿Q-qué…?!",
+    "c": "Subaru"
+  },
+  "80": {
+    "t": "—? ¿Pasa algo?",
+    "c": "Elsa"
+  },
+  "81": {
+    "t": "(¿Pasa algo? ¿'Pasa algo', dice? ¿Qué, de qué está hablando esta mujer?)",
+    "c": "Subaru"
+  },
+  "82": {
+    "t": "(¡Esta cara, esta voz, y sobre todo, estos ojos! No hay forma de que pudiera olvidar, no hay forma de que pudiera olvidar jamás…)",
+    "c": "Subaru"
+  },
+  "83": {
+    "t": "(Esto no es un sueño ni nada. ¡Ya he tenido mi estómago abierto por esta mujer una vez…!)",
+    "c": "Subaru"
+  },
+  "84": {
+    "t": "(Oh no, oh no, oh no, oh no. Rápido, tengo que hacer algo… salir de aquí ahora mismo… correr, correr… rápido, rápido, rápido, rápido…!)",
+    "c": "Subaru"
+  },
+  "85": {
+    "t": "Oye, ¿qué pasa? No tienes que estar tan asustado, no te voy a comer.",
+    "c": "Elsa",
+    "b": [
+      [
+        "Poner cara de valiente",
+        "N-no estoy asustado… para nada. ¿Qué te hace pensar eso…?"
+      ],
+      [
+        "Poner una excusa",
+        "S-solo vi a una mujer hermosa de repente, así que estoy sorprendido."
+      ]
+    ]
+  },
+  "86": {
+    "t": "El aroma.",
+    "c": "Elsa"
+  },
+  "87": {
+    "t": "Cuando alguien está asustado, desprende un aroma a miedo.",
+    "c": "Elsa"
+  },
+  "88": {
+    "t": "Y tú estás asustado ahora mismo.",
+    "c": "Elsa"
+  },
+  "89": {
+    "t": "Oh, qué astuto. Pero eso es una mentira.",
+    "c": "Elsa"
+  },
+  "90": {
+    "t": "Incluso si no fuera yo, cualquiera podría decir que es una mentira solo con mirar tu expresión.",
+    "c": "Elsa"
+  },
+  "91": {
+    "t": "Pero es extraño. No sé por qué me tienes tanto miedo si apenas acabamos de conocernos.",
+    "c": "Elsa"
+  },
+  "93": {
+    "t": "En fin, no importa. Entonces, ¿responderás a mi pregunta? ¿Conoces a la gente de por aquí?",
+    "c": "Elsa"
+  },
+  "94": {
+    "t": "¡N-no! ¡Para nada! ¡Solo me asomé a una casa vacía! ¡No conozco a ningún viejo ni a ninguna chica!",
+    "c": "Subaru"
+  },
+  "95": {
+    "t": "Lo siento, pero tengo prisa. ¡P-perdón...!",
+    "c": "Subaru"
+  },
+  "96": {
+    "t": "Oh, qué frío. Y aun así—,",
+    "c": "Elsa"
+  },
+  "97": {
+    "t": "Si no los conoces, ¿cómo sabías lo del viejo y la chica sin que yo dijera nada, eh?",
+    "c": "Elsa"
+  },
+  "98": {
+    "t": "—Tras encontrarse con Elsa y sentir terror, Subaru huyó. Corrió a ciegas y el lugar donde terminó fue un simple campo de flores."
+  },
+  "99": {
+    "t": "—Campo de flores entre ruinas, de día"
+  },
+  "100": {
+    "t": "Jaa, jaa... ¿La habré perdido? ¿Estaré ya lejos de esa mujer...?",
+    "c": "Subaru"
+  },
+  "101": {
+    "t": "Jaa, ¡maldición...! ¿Por qué estaba esa mujer ahí...? ¿Qué está pasando? ¿Qué demonios sucede?",
+    "c": "Subaru"
+  },
+  "102": {
+    "t": "¡La insignia estaba ahí, esa mujer estaba ahí, la casa de loot estaba destrozada y tanto Felt como el Viejo Rom han desaparecido...!",
+    "c": "Subaru"
+  },
+  "103": {
+    "t": "¡¿Entonces qué es real y qué es mentira?! ¡¿No fue eso un sueño!? ¡Alguien... alguien díganme!",
+    "c": "Subaru"
+  },
+  "105": {
+    "t": "...Por favor, alguien díganme...",
+    "c": "Subaru"
+  },
+  "106": {
+    "t": "……Quedarse sentado lamentándose no hará que las respuestas broten del suelo……",
+    "c": "Subaru"
+  },
+  "107": {
+    "t": "Por ahora, solo…… ¿eh?",
+    "c": "Subaru"
+  },
+  "108": {
+    "t": "Esta flor es…… no, ¿un campo de flores? En los suburbios, un lugar así……",
+    "c": "Subaru"
+  },
+  "109": {
+    "t": "――¿Eres tú, Subaru-dono?",
+    "c": "Wilhelm"
+  },
+  "110": {
+    "t": "¿Eh? ¿Wilhelm-san? P-por qué estás en un lugar así……",
+    "c": "Subaru"
+  },
+  "111": {
+    "t": "Qué coincidencia. Este lugar…… este campo de flores es un lugar de recuerdos para mi esposa y para mí.",
+    "c": "Wilhelm"
+  },
+  "112": {
+    "t": "Con su esposa…… Ya veo. No lo sabía……",
+    "c": "Subaru"
+  },
+  "113": {
+    "t": "――Subaru-dono, ¿sucede algo? Te ves bastante pálido.",
+    "c": "Wilhelm"
+  },
+  "114": {
+    "t": "Ah, bueno, vera…… Hay algunas cosas que todavía no he podido procesar.",
+    "c": "Subaru"
+  },
+  "115": {
+    "t": "Me tomará un tiempo calmarme…… Lo siento. Ni siquiera sé cómo explicarlo yo mismo……",
+    "c": "Subaru"
+  },
+  "116": {
+    "t": "――Ya veo. No, entiendo muy bien esos sentimientos.",
+    "c": "Wilhelm"
+  },
+  "117": {
+    "t": "¿Usted también ha experimentado algo así, Wilhelm-san?",
+    "c": "Subaru"
+  },
+  "118": {
+    "t": "Si uno vive lo suficiente, ocurre de manera natural. ……Cuando estés listo para hablar, Subaru-dono, por favor dime, o incluso a Ferris.",
+    "c": "Wilhelm"
+  },
+  "119": {
+    "t": "Bien, volvamos. Si tardamos demasiado, Ferris nos regañará.",
+    "c": "Wilhelm"
+  },
+  "120": {
+    "t": "……Sí. Um, Wilhelm-san. Muchas gracias.",
+    "c": "Subaru"
+  },
+  "121": {
+    "t": "No, no es nada.",
+    "c": "Wilhelm"
+  },
+  "122": {
+    "t": "—Mansión de Crusch, habitación de invitados, noche"
+  },
+  "123": {
+    "t": "De regreso otra vez, y ni siquiera puedo cenar, eh……",
+    "c": "Subaru"
+  },
+  "124": {
+    "t": "Wilhelm-san dijo todo eso, pero mi cabeza sigue dando vueltas……",
+    "c": "Subaru"
+  },
+  "125": {
+    "t": "Al final, ¿qué es esto?",
+    "c": "Subaru"
+  },
+  "126": {
+    "t": "Si la insignia, la casa de loot y Elsa fueron reales…… entonces, ¿por qué sigo vivo de esta manera?",
+    "c": "Subaru"
+  },
+  "127": {
+    "t": "――No sirve. Jamás lo entenderé.",
+    "c": "Subaru"
+  },
+  "128": {
+    "t": "Pero hay una cosa que puedo decir…… Conozco al dueño de esta insignia.",
+    "c": "Subaru"
+  },
+  "129": {
+    "t": "No entiendo nada más, pero si al menos puedo hacer una cosa correcta……",
+    "c": "Subaru"
+  },
+  "130": {
+    "t": "Es devolverle esta insignia a la chica que le pertenece.",
+    "c": "Subaru"
+  },
+  "131": {
+    "t": "—Mansión de Crusch, salón principal, noche"
+  },
+  "132": {
+    "t": "Dijiste que tenías algo que decirme. ¿Tiene algo que ver con tu actitud desde que regresaste del exterior?",
+    "c": "Crusch"
+  },
+  "133": {
+    "t": "Como era de esperarse, viste a través de mí. ……En realidad, hay algo que quiero que veas.",
+    "c": "Subaru"
+  },
+  "134": {
+    "t": "Es esto……",
+    "c": "Subaru"
+  },
+  "135": {
+    "t": "――! Esto es……",
+    "c": "Crusch"
+  },
+  "136": {
+    "t": "Parece que se llama insignia. Quiero devolvérsela a cierta chica. Necesito tu ayuda para lograrlo.",
+    "c": "Subaru"
+  },
+  "138": {
+    "t": "Sé que es una petición egoísta. Me ayudaste, me dejas quedarme en la mansión y, sin embargo, aquí estoy, pidiendo más……",
+    "c": "Subaru"
+  },
+  "139": {
+    "t": "――Natsuki Subaru. Déjame corregir una cosa.",
+    "c": "Crusch"
+  },
+  "140": {
+    "t": "No me quedé callada porque me disgustara tu petición. Hay otra razón.",
+    "c": "Crusch"
+  },
+  "141": {
+    "t": "¿Otra razón……?",
+    "c": "Subaru"
+  },
+  "142": {
+    "t": "Esa insignia es un objeto con el que tengo una profunda conexión. Me sorprendió que la tuvieras en tu poder.",
+    "c": "Crusch"
+  },
+  "143": {
+    "t": "¿Una conexión con Crusch-san……? ¡¿Eso significa que conoces a la dueña!?",
+    "c": "Subaru"
+  },
+  "144": {
+    "t": "Antes de responder a eso, déjame hacerte una pregunta.",
+    "c": "Crusch"
+  },
+  "145": {
+    "t": "¿Conoces el valor de esa insignia? ¿Sabes lo que significa poseerla?",
+    "c": "Crusch"
+  },
+  "146": {
+    "t": "No, sé que la chica que la tiene la atesora muchísimo, pero fuera de eso……",
+    "c": "Subaru"
+  },
+  "147": {
+    "t": "¿Cuáles son las características de la dueña?",
+    "c": "Crusch",
+    "b": [
+      [
+        "Crusch",
+        "Tiene cabello plateado, es una chica súper hermosa y……"
+      ],
+      [
+        "Crusch",
+        "Es una chica súper hermosa y tiene un espíritu gatuno llamado Puck con ella……"
+      ]
+    ]
+  },
+  "149": {
+    "t": "Entonces sí la conoces, ¿verdad? ¡Por favor! ¡Dime!",
+    "c": "Subaru"
+  },
+  "150": {
+    "t": "……Crusch-sama, me pesa pensar mal, pero ¿podría Subaru-kyun ser un espía de ese bando?",
+    "c": "Ferris"
+  },
+  "151": {
+    "t": "No, a juzgar por sus acciones hasta ahora, no lo creo para nada.",
+    "c": "Wilhelm"
+  },
+  "152": {
+    "t": "Opino lo mismo que Wilhelm. Además, Natsuki Subaru no está mintiendo. De eso no hay duda.",
+    "c": "Crusch"
+  },
+  "153": {
+    "t": "Si Crusch-sama lo dice, entonces por supuesto que no hay duda~",
+    "c": "Ferris"
+  },
+  "154": {
+    "t": "Sobre lo que acaban de decir…… ¿Estaban sospechando algo de mí?",
+    "c": "Subaru"
+  },
+  "155": {
+    "t": "No era exactamente una sospecha. Y dadas tus acciones y palabras hasta hoy, puedo decir que quedó aclarado de inmediato.",
+    "c": "Crusch"
+  },
+  "156": {
+    "t": "Ahora bien, dijiste que devolverías la insignia. ¿Qué clase de relación tienes con la dueña?",
+    "c": "Crusch"
+  },
+  "157": {
+    "t": "……Es mi benefactora. Es una gran benefactora para mí, tanto como tú lo eres, Crusch-san.",
+    "c": "Subaru"
+  },
+  "210": {
+    "t": "De ninguna manera... Ferris, tú...",
+    "c": "Subaru"
+  },
+  "211": {
+    "t": "—Me pregunto si ya es hora.",
+    "c": "¿Quién?"
+  },
+  "212": {
+    "t": "¿¡Qué!?",
+    "c": "Subaru"
+  },
+  "213": {
+    "t": "Quiero que me lo cuentes todo. Y ya que estás, me gustaría oírte gritar también.",
+    "c": "Elsa"
+  },
+  "214": {
+    "t": "¡Gaaahhh! ¡Ahhh!",
+    "c": "Subaru"
+  },
+  "215": {
+    "t": "...Ah, tienes una voz tan encantadora cuando lloras. Presentía que sería así.",
+    "c": "Elsa"
+  },
+  "216": {
+    "t": "¡T-tú...! ¡¿Por qué estás aquí...?!",
+    "c": "Subaru"
+  },
+  "217": {
+    "t": "Ah, es verdad. ¿Sorprendido? Actuaste de forma muy sospechosa cuando nos conocimos en los suburbios, ¿no crees?",
+    "c": "Elsa"
+  },
+  "218": {
+    "t": "Por eso pensé que tal vez sabías algo sobre mí... o más específicamente, sobre lo que estoy buscando.",
+    "c": "Elsa"
+  },
+  "219": {
+    "t": "Aunque me da pena por el niño con orejas de gato y el conductor del carruaje dragón.",
+    "c": "Elsa"
+  },
+  "220": {
+    "t": "Lo que estás... buscando... *cof*. ¿Podría ser...?",
+    "c": "Subaru"
+  },
+  "221": {
+    "t": "—La insignia. Tienes alguna idea de dónde está, ¿verdad?",
+    "c": "Elsa"
+  },
+  "222": {
+    "t": "...Haa, haa.",
+    "c": "Subaru"
+  },
+  "223": {
+    "t": "Lo sabía, tú eras quien la tenía. Sí, fue la decisión correcta seguirte.",
+    "c": "Elsa"
+  },
+  "224": {
+    "t": "E-esto... ¡n-no te lo daré...!",
+    "c": "Subaru"
+  },
+  "225": {
+    "t": "Es adorable que te esfuerces tanto, pero tu voz está temblando.",
+    "c": "Elsa"
+  },
+  "226": {
+    "t": "Je, je... M-mira de cerca... Tomaré esta insignia, la apretaré fuerte...",
+    "c": "Subaru"
+  },
+  "227": {
+    "t": "Y entonces, abro mi mano. Y luego... ¿v-ves?",
+    "c": "Subaru"
+  },
+  "228": {
+    "t": "Desapareció.",
+    "c": "Subaru"
+  },
+  "229": {
+    "t": "Subaru apretó la insignia y luego volvió a abrir la mano. La insignia había desaparecido de su palma."
+  },
+  "230": {
+    "t": "...¿Dónde la pusiste?",
+    "c": "Elsa"
+  },
+  "231": {
+    "t": "Q-quién sabe... Sin trampa ni cartón... o eso dicen.",
+    "c": "Subaru"
+  },
+  "232": {
+    "t": "Bien... Le seguiré el juego a tu jueguito.",
+    "c": "Elsa"
+  },
+  "233": {
+    "t": "¡Gaaah!",
+    "c": "Subaru"
+  },
+  "234": {
+    "t": "Si está escondida, tendré que encontrarla. Seguiré abriendo tus escondites hasta que la encuentre.",
+    "c": "Elsa"
+  },
+  "235": {
+    "t": "(¡Ugh! M-mi estómago... ¿está caliente...? Caliente, caliente, caliente... muy caliente. ...La sangre, no se detiene...)",
+    "c": "Subaru"
+  },
+  "236": {
+    "t": "Te abriré de pies a cabeza hasta que la encuentre... Fufu.",
+    "c": "Elsa"
+  },
+  "237": {
+    "t": "(D-duele, duele, duele, duele, duele, duele, duele, duele, duele, duele...)",
+    "c": "Subaru"
+  },
+  "238": {
+    "t": "Asegúrate de mantenerte consciente hasta que vea los resultados, ¿de acuerdo?",
+    "c": "Elsa"
+  },
+  "239": {
+    "t": "(¿E-estoy muriendo...? ¿Voy a morir así? ¿Otra vez? ¿Muriendo? ¿Muriendo otra vez...? Fe-Ferris... muriendo... ah...)",
+    "c": "Subaru"
+  },
+  "240": {
+    "t": "(Maldición... maldición... no quiero esto... no quiero esto... Wil-Wilhelm-san... no quiero esto... Crusch-san... no quiero esto, no quiero esto...)",
+    "c": "Subaru"
+  },
+  "241": {
+    "t": "(¡Alguien, alguien, ayúdeme...! ¡¡Alguien, alguien, alguien, alguien, alguien, alguien, alguien!!)",
+    "c": "Subaru"
+  },
+  "242": {
+    "t": "¿Qué tal aquí?",
+    "c": "Elsa"
+  },
+  "243": {
+    "t": "¡Gaaaaahhh...!",
+    "c": "Subaru"
+  },
+  "244": {
+    "t": "Fufu. Tus entrañas tienen un color tan vívido y hermoso.",
+    "c": "Elsa"
+  },
+  "245": {
+    "t": "(N-no... No quiero... morir... Emilia... la insignia... Yo... en un lugar... como este—)",
+    "c": "Subaru"
+  },
+  "246": {
+    "t": "(Ahhh... duele, duele... muriendo, muriendo. No quiero, no quiero, no quiero, no quiero, no quiero, no quiero... muriendo, muriendo, muriendo, muriendo...)",
+    "c": "Subaru"
+  },
+  "247": {
+    "t": "Ugh...",
+    "c": "Subaru"
+  },
+  "248": {
+    "t": "—Te encontré.",
+    "c": "Elsa"
+  },
+  "249": {
+    "t": "...¿No hay nadie? ¿Acaso acaba de derrumbarse algo...?",
+    "c": "Subaru"
+  },
+  "158": {
+    "t": "Así que, aunque ya sea muy tarde, quiero devolverle esto a esa chica. Definitivamente tengo que hacerlo.",
+    "c": "Subaru"
+  },
+  "159": {
+    "t": "…Ya veo.",
+    "c": "Crusch"
+  },
+  "160": {
+    "t": "No sé qué pasó en este corto tiempo, pero tienes los ojos de alguien que ha encontrado lo que debe hacer.",
+    "c": "Crusch"
+  },
+  "161": {
+    "t": "Subaru Natsuki, responderé a tu primera pregunta. Conozco al dueño de esa insignia.",
+    "c": "Crusch"
+  },
+  "162": {
+    "t": "¡¿De verdad!?",
+    "c": "Subaru"
+  },
+  "163": {
+    "t": "Sí, la dueña de esa insignia es Emilia. Está en la mansión del margrave Mathers.",
+    "c": "Crusch"
+  },
+  "164": {
+    "t": "Emilia. Emilia, ¿eh...? Así que ese es el nombre de esa chica.",
+    "c": "Subaru"
+  },
+  "165": {
+    "t": "En efecto. Yo misma conozco al margrave. Si deseas devolvérsela a Emilia, te proporcionaré un carruaje de dragón hacia la mansión.",
+    "c": "Crusch"
+  },
+  "166": {
+    "t": "¿Un carruaje de dragón a la mansión? ¿De verdad puedes hacer tanto por mí?",
+    "c": "Subaru"
+  },
+  "167": {
+    "t": "Simplemente estoy reconociendo tus sentimientos sinceros. Sobre todo, para mí también es mejor que esa insignia esté en manos de Emilia.",
+    "c": "Crusch"
+  },
+  "168": {
+    "t": "Organizaré el carruaje de inmediato. Ferris, acompaña a Subaru Natsuki y condúcelo hasta allí.",
+    "c": "Crusch"
+  },
+  "169": {
+    "t": "Como ordene, Lady Crusch.",
+    "c": "Ferris"
+  },
+  "170": {
+    "t": "Todo está saliendo tan bien que ni me lo creo... Ferris, cuento contigo.",
+    "c": "Subaru"
+  },
+  "171": {
+    "t": "No hay de qué. Es una orden de Lady Crusch, y me preocuparía que si dejo ir a Subaru-kyun solo, le pasara algo grosero.",
+    "c": "Ferris"
+  },
+  "172": {
+    "t": "Esa preocupación es... bueno, no puedo decir que sea infundada...",
+    "c": "Subaru"
+  },
+  "173": {
+    "t": "—Habiéndosele concedido un viaje a la mansión de la dueña de la insignia, Emilia, Subaru partió de la finca de Crusch junto con Ferris..."
+  },
+  "174": {
+    "t": "—Dentro del carruaje de dragón, de día."
+  },
+  "175": {
+    "t": "Inquieto, inquieto...",
+    "c": "Subaru"
+  },
+  "176": {
+    "t": "Vaya, ¿no puedes calmarte un poco? Sé que estás emocionado porque crees que vas a ver a esa chica tan amada tuya.",
+    "c": "Ferris"
+  },
+  "177": {
+    "t": "N-no es así. Es mi benefactora, y solo una chica súper, súper hermosa.",
+    "c": "Subaru"
+  },
+  "178": {
+    "t": "No suena a 'solo' eso, pero bueno, Ferri-chan ha decidido no indagar más.",
+    "c": "Ferris"
+  },
+  "179": {
+    "t": "Cállate. ...Entonces, ¿cuánto falta para llegar?",
+    "c": "Subaru"
+  },
+  "180": {
+    "t": "Mmm, veamos. Ni siquiera nos tomará medio día llegar al territorio Mathers, así que deberíamos llegar al atardecer, ¿no?",
+    "c": "Ferris"
+  },
+  "181": {
+    "t": "Ya veo... Entonces, en solo unas horas.",
+    "c": "Subaru"
+  },
+  "182": {
+    "t": "…¿Estás nervioso?",
+    "c": "Ferris"
+  },
+  "183": {
+    "t": "¡Cállate! ¡No me hagas decirlo otra vez! ¡Es mi benefactora! ¡Una súper hermosa benefactora! ¡Eso es todo!",
+    "c": "Subaru"
+  },
+  "184": {
+    "t": "Sí, sí. Qué historia de amor tan conmovedora.",
+    "c": "Ferris"
+  },
+  "185": {
+    "t": "Maldición... pero en serio, gracias. A ti y a Lady Crusch, por ayudarme de nuevo...",
+    "c": "Subaru"
+  },
+  "186": {
+    "t": "Si lo piensas, asegúrate de recordarlo. Haré que pagues esta deuda algún día.",
+    "c": "Ferris"
+  },
+  "187": {
+    "t": "Sí. Será a mi manera de devolver el favor, pero me aseguraré de pagarte.",
+    "c": "Subaru"
+  },
+  "188": {
+    "t": "Mmm, bien. Estoy deseando ver a cuál eliges, a Lady Crusch o a Lady Emilia, Subaru-kyun~",
+    "c": "Ferris"
+  },
+  "189": {
+    "t": "…Esa forma de decirlo, ayer también me molestó, pero ¿qué clase de relación tienen esa chica y Lady Crusch?",
+    "c": "Subaru"
+  },
+  "190": {
+    "t": "¿Tú qué crees, Subaru-kyun?",
+    "c": "Ferris"
+  },
+  "191": {
+    "t": "Me gustaría decir 'no respondas a una pregunta con otra pregunta', pero veamos. No creo que haya sido una mala relación.",
+    "c": "Subaru"
+  },
+  "192": {
+    "t": "No parecía que a Lady Crusch le desagradara la chica llamada Emilia.",
+    "c": "Subaru"
+  },
+  "193": {
+    "t": "Sip, sip, máxima puntuación. A Lady Crusch no le desagrada Lady Emilia. ...Y al revés, probablemente tampoco, ¿verdad?",
+    "c": "Ferris"
+  },
+  "194": {
+    "t": "Eso suena un poco complicado, ¿no?",
+    "c": "Subaru"
+  },
+  "195": {
+    "t": "Bueno, hay muchas cosas pasando. Pero no tienes que preocuparte tanto—",
+    "c": "Ferris"
+  },
+  "196": {
+    "t": "—¿¡Qué es esto!? ¡Este temblor... Whoa—!?",
+    "c": "Subaru"
+  },
+  "197": {
+    "t": "—¿¡Kyaaaaaa!?",
+    "c": "Ferris"
+  },
+  "198": {
+    "t": "—Un camino en el bosque, de día."
+  },
+  "199": {
+    "t": "...Ah, d-duele... ¿Qué? ¿Qué pasó...?",
+    "c": "Subaru"
+  },
+  "200": {
+    "t": "¿El carruaje de dragón... se volcó...? ¡O-oye, Ferris! ¡Ferris! ¿Me oyes? ¡Oye!",
+    "c": "Subaru"
+  },
+  "201": {
+    "t": "¡Cochero! ¡Por favor, venga aquí! ¡Oye! ¿¡Alguien me escucha!?",
+    "c": "Subaru"
+  },
+  "202": {
+    "t": "Maldición, qué está pasando... ¿eh?",
+    "c": "Subaru"
+  },
+  "203": {
+    "t": "¿L-la cabeza del dragón terrestre está... d-desaparecida? ¡Por qué pasaría algo así solo por volcarse...!",
+    "c": "Subaru"
+  },
+  "204": {
+    "t": "—¡Ferris! ¡Respóndeme! ¡Nos atacaron! ¡Ferris!",
+    "c": "Subaru"
+  },
+  "205": {
+    "t": "¡Oye! Ferri—",
+    "c": "Subaru"
+  },
+  "207": {
+    "t": "…¿Ferris? ¡Oye, oye! ¡Deja de bromear! ¡Esto no es gracioso! ¡Hazlo como siempre...!",
+    "c": "Subaru"
+  },
+  "208": {
+    "t": "¡Si vas a molestarme, no lo hagas de una forma tan poco graciosa como esta!",
+    "c": "Subaru"
+  }
+}

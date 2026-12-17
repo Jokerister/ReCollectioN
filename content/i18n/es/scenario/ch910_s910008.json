@@ -1,0 +1,489 @@
+{
+  "39826": {
+    "t": "――――",
+    "c": "¿Quién?"
+  },
+  "162785": {
+    "t": "――――",
+    "c": "Beatrice"
+  },
+  "175727": {
+    "t": "――――",
+    "c": "Subaru"
+  },
+  "13": {
+    "t": "La superficie del agua enfurecida se arremolinaba salvajemente, girando con ferocidad."
+  },
+  "14": {
+    "t": "Los restos a los que Subaru y los demás se aferraban fueron arrastrados hacia el centro—"
+  },
+  "15": {
+    "t": "¡¿Uooooohhh—?!",
+    "c": "Subaru"
+  },
+  "16": {
+    "t": "Al ser tragado por el vórtice, la conciencia de Subaru fue engullida por el agua y se apagó."
+  },
+  "17": {
+    "t": "—Aquellos que fueron tragados por el vórtice creado por el enorme octópodo, Subaru y los demás…"
+  },
+  "18": {
+    "t": "—Isla deshabitada, atardecer."
+  },
+  "19": {
+    "t": "Tos… ¿dónde estoy?",
+    "c": "Subaru"
+  },
+  "20": {
+    "t": "Por fin despertaste. Quedarse dormido solo en esta emergencia... Barusu realmente se ha vuelto algo especial, ¿eh?",
+    "c": "Ram"
+  },
+  "21": {
+    "t": "¡¿Ram...? ¡¿Qué—!",
+    "c": "Subaru"
+  },
+  "22": {
+    "t": "¡¿Todos?! *tos*",
+    "c": "Subaru"
+  },
+  "23": {
+    "t": "No alces la voz. Cálmate y respira lento.",
+    "c": "Ram"
+  },
+  "24": {
+    "t": "Ah, sí… Entonces, ¿qué pasó con todos?",
+    "c": "Subaru"
+  },
+  "1": {
+    "t": "—Subaru, quien salió corriendo a buscar algo de qué agarrarse para ayudar a Ram y Beatrice, que estaban luchando contra el enorme octópodo, pero…"
+  },
+  "2": {
+    "t": "—En una playa cerca del muelle, mediodía."
+  },
+  "3": {
+    "t": "Eso... eso es",
+    "c": "Subaru",
+    "b": [
+      [
+        "Agarrar los restos",
+        "¡Si tan solo pudiera agarrarlo de alguna manera...!"
+      ],
+      [
+        "Evitar los restos",
+        "¡Si algo así me golpea, moriré!"
+      ]
+    ]
+  },
+  "4": {
+    "t": "Ugh, ooo—",
+    "c": "Subaru"
+  },
+  "5": {
+    "t": "¡Es imposible! ¡Moriría golpeándome antes de siquiera poder agarrarlo!",
+    "c": "Subaru"
+  },
+  "6": {
+    "t": "¡Barusu! ¡Agárrate de eso!",
+    "c": "Ram"
+  },
+  "7": {
+    "t": "¡¿Ram?! ... ¡Lo siento, me salvaste!",
+    "c": "Subaru"
+  },
+  "8": {
+    "t": "¡¿Qué pasó con todos los demás?!",
+    "c": "Subaru"
+  },
+  "9": {
+    "t": "Las olas dificultaban la visión. ... Más importante aún, Barusu, aférrate fuerte a esto.",
+    "c": "Ram"
+  },
+  "10": {
+    "t": "¿Eh? ¿A qué te refieres—",
+    "c": "Subaru"
+  },
+  "11": {
+    "t": "¡La corriente se está volviendo más fuerte! ¡Voy a ser tragada…!",
+    "c": "Ram"
+  },
+  "12": {
+    "t": "¡¿N—ah?!",
+    "c": "Subaru"
+  },
+  "25": {
+    "t": "Cuando desperté, solo estábamos Ram y Barusu aquí. No tengo idea de dónde están Rem y los demás.",
+    "c": "Ram"
+  },
+  "26": {
+    "t": "...Ya veo.",
+    "c": "Subaru"
+  },
+  "27": {
+    "t": "Pero al menos Rem está a salvo. Por ahora, parece que estamos en una situación segura.",
+    "c": "Ram"
+  },
+  "28": {
+    "t": "Sinestesia, ¿eh... Me alegra que Rem esté bien.",
+    "c": "Subaru"
+  },
+  "29": {
+    "t": "Así es... Parece que terminamos en alguna isla.",
+    "c": "Ram"
+  },
+  "30": {
+    "t": "¿Una isla? Vaya, ¿en serio? Ni siquiera puedo ver tierra... ¿Qué tan lejos nos arrastró?",
+    "c": "Subaru"
+  },
+  "31": {
+    "t": "Mientras Barusu dormía despreocupado, exploré un poco, pero no había señales de nadie viviendo aquí.",
+    "c": "Ram"
+  },
+  "32": {
+    "t": "Fuimos arrastrados y terminamos en una isla desierta... Esto es una locura.",
+    "c": "Subaru"
+  },
+  "33": {
+    "t": "Solo nosotros dos, Barusu y yo, en una isla desierta... es algo espeluznante.",
+    "c": "Ram"
+  },
+  "34": {
+    "t": "Incluso ahora, poder mantener la calma ante ese comentario malicioso me hace sentir que he perdido... Es increíblemente frustrante.",
+    "c": "Subaru"
+  },
+  "35": {
+    "t": "Ja. No es que sienta que he perdido, es un hecho. Siempre estoy por encima de Barusu.",
+    "c": "Ram"
+  },
+  "36": {
+    "t": "Entendido, entendido... Entonces, ¿qué hacemos ahora?",
+    "c": "Subaru"
+  },
+  "49": {
+    "t": "Ram está bien. Balu está bien, excepto por su cabeza.",
+    "c": "Ram"
+  },
+  "50": {
+    "t": "¡No digas cosas que causen malentendidos! ¡Mi cabeza también está bien!",
+    "c": "Subaru"
+  },
+  "51": {
+    "t": "Ya veo... Es congénito, qué lamentable.",
+    "c": "Ram"
+  },
+  "52": {
+    "t": "Jeje. Ambos parecen estar bien, me siento aliviada.",
+    "c": "Rem"
+  },
+  "53": {
+    "t": "Se siente raro pensar que estamos a salvo después de ese intercambio... Así es, Rem. ¿Qué hay de los otros dos—",
+    "c": "Subaru"
+  },
+  "54": {
+    "t": "¡Rem! De repente empezaste a correr, ¿qué pasa?",
+    "c": "Emilia"
+  },
+  "55": {
+    "t": "¡Subaru! ¡Y Ram también! ¡Ambos están a salvo!",
+    "c": "Emilia"
+  },
+  "56": {
+    "t": "…Nunca imaginé que todos terminaríamos varados juntos en esta isla; eso no es motivo de risa, supongo.",
+    "c": "Beatrice"
+  },
+  "57": {
+    "t": "Parece que Emilia y Beatrice también están a salvo.",
+    "c": "Ram"
+  },
+  "58": {
+    "t": "¡Emilia! ¿Estás herida? ¿Estás bien?",
+    "c": "Subaru"
+  },
+  "59": {
+    "t": "Sí, estoy bien. Rem y Beatrice tampoco resultaron heridas.",
+    "c": "Emilia"
+  },
+  "60": {
+    "t": "…Qué alivio.",
+    "c": "Subaru"
+  },
+  "37": {
+    "t": "Hagamos lo que hagamos, primero deberíamos comprobar si alguien más ha llegado a la orilla.",
+    "c": "Ram"
+  },
+  "38": {
+    "t": "Estoy de acuerdo. Por ahora, recorramos el perímetro de la isla y verifiquemos.",
+    "c": "Subaru"
+  },
+  "39": {
+    "t": "Sí... Hay una buena posibilidad de que una Mabestia viva aquí. Decírselo a Barusu no ayudará, pero ten cuidado.",
+    "c": "Ram"
+  },
+  "40": {
+    "t": "Entendido. Entendido—",
+    "c": "Subaru"
+  },
+  "41": {
+    "t": "—¡Atrás, Ram!",
+    "c": "Subaru"
+  },
+  "42": {
+    "t": "—¡Atrás, Barusu!",
+    "c": "Ram"
+  },
+  "43": {
+    "t": "¡No, por ahora tú quédate atrás!",
+    "c": "Subaru"
+  },
+  "44": {
+    "t": "No digas tonterías mientras duermes. Incluso si el no combatiente Barusu da un paso al frente, solo será un estorbo.",
+    "c": "Ram"
+  },
+  "45": {
+    "t": "—¡¿Esa voz es de Subaru‑kun y su hermana?!",
+    "c": "¿Quién?"
+  },
+  "46": {
+    "t": "¡Me alegra que estén a salvo!",
+    "c": "Rem"
+  },
+  "47": {
+    "t": "¡Vaya! ¡Es Rem!",
+    "c": "Subaru"
+  },
+  "48": {
+    "t": "¿Están ambos bien? ¿Sin heridas?",
+    "c": "Rem"
+  },
+  "61": {
+    "t": "Por cierto, Rem, ¿cómo supiste que estábamos aquí?",
+    "c": "Ram"
+  },
+  "62": {
+    "t": "Olí su aroma desde este lado.",
+    "c": "Rem"
+  },
+  "63": {
+    "t": "Entonces, solo por esta vez, tenemos que agradecer el olor corporal de Barusu. Barusu, tu fuerte olor corporal nos salvó.",
+    "c": "Ram"
+  },
+  "64": {
+    "t": "No sigas mencionando el olor corporal. No es algo que me haga feliz en absoluto.",
+    "c": "Subaru"
+  },
+  "65": {
+    "t": "Todos se sintieron aliviados de que estuvieran a salvo, y una atmósfera amable se extendió."
+  },
+  "66": {
+    "t": "Así, todos se reunieron de nuevo, y la historia de verano trasladó su escenario desde la entrada de la Gran Cascada a la isla desierta."
+  },
+  "66360": {
+    "t": "—!",
+    "c": "Ram"
+  },
+  "12219": {
+    "t": "—ah",
+    "c": "Subaru"
+  },
+  "100004": {
+    "t": "¡Vaya...! ¡Eso estuvo cerca...!",
+    "c": "Subaru"
+  },
+  "100005": {
+    "t": "Ugh, maldición. Esquivar estuvo bien, pero a este paso me ahogaré.",
+    "c": "Subaru"
+  },
+  "100006": {
+    "t": "Mientras es arrastrado, un rubio familiar parpadea en la vista de Subaru."
+  },
+  "100007": {
+    "t": "¡Bea... Tris...!",
+    "c": "Subaru"
+  },
+  "100008": {
+    "t": "¡Espera, Beatrice...!",
+    "c": "Subaru"
+  },
+  "100009": {
+    "t": "Fue justo cuando el brazo de Subaru agarró el pequeño brazo de Beatrice."
+  },
+  "100010": {
+    "t": "La superficie del agua enfurecida se arremolinaba salvajemente, girando con ferocidad."
+  },
+  "100011": {
+    "t": "¿¡De ninguna manera...!?",
+    "c": "Subaru"
+  },
+  "100012": {
+    "t": "Absorbida por el vórtice, la conciencia de Subaru fue consumida por el agua y cortada."
+  },
+  "100013": {
+    "t": "—Subaru y los demás, quienes fueron engullidos por el vórtice creado por el enorme octópodo..."
+  },
+  "100014": {
+    "t": "—Isla desierta, atardecer."
+  },
+  "100015": {
+    "t": "No te quedes durmiendo para siempre.",
+    "c": "Beatrice"
+  },
+  "100016": {
+    "t": "¿¡Paraíso!?",
+    "c": "Subaru"
+  },
+  "100017": {
+    "t": "Ugh, cof, cof. Este lugar es...",
+    "c": "Subaru"
+  },
+  "100018": {
+    "t": "Me pregunto si Beatrice quiere saberlo. Parece que fuimos tragados por el vórtice y terminamos a la deriva en alguna isla.",
+    "c": "Beatrice"
+  },
+  "100019": {
+    "t": "¿Isla...? ¡Así es, ¿dónde están todos!?",
+    "c": "Subaru"
+  },
+  "100020": {
+    "t": "...Supongo que no lo sé. Cuando me di cuenta, los únicos que habían llegado aquí éramos Beatrice y tú, supongo.",
+    "c": "Beatrice"
+  },
+  "100021": {
+    "t": "Ya veo... Bueno, al menos es bueno que Beako esté a salvo por ahora.",
+    "c": "Subaru"
+  },
+  "100022": {
+    "t": "Qué horror, qué momento tan terrible has pasado.",
+    "c": "Beatrice"
+  },
+  "100023": {
+    "t": "...Por ahora, buscaré si Emilia y los demás han llegado a esta isla.",
+    "c": "Subaru"
+  },
+  "100036": {
+    "t": "Estar a solas contigo en una isla desierta no es ninguna broma.",
+    "c": "Beatrice"
+  },
+  "100037": {
+    "t": "Sí... Estaría bien con Emilia, pero contigo...",
+    "c": "Subaru"
+  },
+  "100038": {
+    "t": "No es culpa de Beatrice, así que ¿por qué tengo que recibir esas miradas de resentimiento?",
+    "c": "Beatrice"
+  },
+  "100039": {
+    "t": "Pero, ¿qué tan lejos nos arrastraron? Ese pulpo dejó un regalo de despedida absurdamente grande. Qué molestia, en serio.",
+    "c": "Subaru"
+  },
+  "100040": {
+    "t": "¡Y además de eso, simplemente sigue adelante y hace lo que quiere!",
+    "c": "Beatrice"
+  },
+  "100041": {
+    "t": "¿Qué pasa, Beako? De repente estás enojada tú sola. ¿Te sientes bien?",
+    "c": "Subaru"
+  },
+  "100042": {
+    "t": "¡Soy yo la que se siente mal!",
+    "c": "Beatrice"
+  },
+  "100043": {
+    "t": "—Eh, esa voz de hace un momento...",
+    "c": "¿Quién?"
+  },
+  "100044": {
+    "t": "¡Subaru! ¡Y Beatrice también!",
+    "c": "Emilia"
+  },
+  "100045": {
+    "t": "¡Emilia! ¿Estás bien? ¿No tienes heridas? ¿Te duele algo?",
+    "c": "Subaru"
+  },
+  "100046": {
+    "t": "Sí, estoy bien. Beatrice, ¿estás bien?",
+    "c": "Emilia"
+  },
+  "100047": {
+    "t": "Aparte de sentirme ofendida por ese hombre, no hay ningún problema en absoluto.",
+    "c": "Beatrice"
+  },
+  "100024": {
+    "t": "Recién despertaste y ya te estás moviendo sin sentido; incluso si te desplomas, yo, Beatrice, ni siquiera me daré cuenta, supongo.",
+    "c": "Beatrice"
+  },
+  "100025": {
+    "t": "¿Qué pasa, Beatrice? ¿De verdad estás preocupada por mí?",
+    "c": "Subaru"
+  },
+  "100026": {
+    "t": "Tal vez. No importa lo que te pase, no me incumbe.",
+    "c": "Beatrice"
+  },
+  "100027": {
+    "t": "Dices eso, pero en realidad me lanzaste un hechizo de curación, ¿no? Me estaba ahogando violentamente y, sin embargo, no siento dolor.",
+    "c": "Subaru"
+  },
+  "100028": {
+    "t": "…No lo sé. Simplemente eres innecesariamente resistente, supongo.",
+    "c": "Beatrice"
+  },
+  "100029": {
+    "t": "Gracias.",
+    "c": "Subaru"
+  },
+  "100030": {
+    "t": "...No es como si yo...",
+    "c": "Beatrice"
+  },
+  "100031": {
+    "t": "Bueno... hablar con esa pequeña tsundere me tranquilizó, así que ¿vamos a buscar a Emilia y a los demás?",
+    "c": "Subaru"
+  },
+  "100032": {
+    "t": "¡Aunque no lo entiendas, pude notar que te estabas burlando de mí! Además, tal vez debería dejar de ser llamada pequeña.",
+    "c": "Beatrice"
+  },
+  "100033": {
+    "t": "Entendido, entendido. Ya has hecho suficiente de tsundere, ¿verdad? Vámonos, Beako.",
+    "c": "Subaru"
+  },
+  "100034": {
+    "t": "¡Este no entiende nada! ¡Qué persona tan exasperante es!",
+    "c": "Beatrice"
+  },
+  "100035": {
+    "t": "Todo alrededor es agua, no hay tierra a la vista. Y no hay señales de nadie en la isla... ¿Es esto realmente una isla desierta?",
+    "c": "Subaru"
+  },
+  "100048": {
+    "t": "Ya veo. Estoy tan, tan aliviada de que ambos parezcan estar bien.",
+    "c": "Emilia"
+  },
+  "100049": {
+    "t": "---Emilia-sama, ¿sucede algo?",
+    "c": "Rem"
+  },
+  "100050": {
+    "t": "¡Rem! ¡Ram! Gracias a Dios, parece que todos están a salvo.",
+    "c": "Subaru"
+  },
+  "100051": {
+    "t": "¡Subaru-kun, Subaru-kun, Subaru-kun! ¿Estás herido? ¿Te duele algo?",
+    "c": "Rem"
+  },
+  "100052": {
+    "t": "Sí, estoy bien. ¿Ves? Estoy tan en forma como siempre.",
+    "c": "Subaru"
+  },
+  "100053": {
+    "t": "...Gracias a Dios.",
+    "c": "Rem"
+  },
+  "100054": {
+    "t": "Jeje. Rem, sonaste igual que Subaru hace un momento.",
+    "c": "Emilia"
+  },
+  "100055": {
+    "t": "...Honestamente. No importa a dónde vayamos, siempre son un grupo tan ruidoso.",
+    "c": "Beatrice"
+  }
+}

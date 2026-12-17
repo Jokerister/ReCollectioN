@@ -1,0 +1,432 @@
+{
+  "1": {
+    "t": "――Tras Anastasia, Subaru y los demás se dirigen al campo de práctica. Lo que les espera allí es..."
+  },
+  "2": {
+    "t": "――Páramo en las afueras de la Capital Real - Día"
+  },
+  "3": {
+    "t": "¡Ey, pasen, pasen y acérquense! ¡Coman su daiskiyaki recién horneado aquí mismo!",
+    "c": "Bestia humana"
+  },
+  "4": {
+    "t": "¡Tenemos jugo de Manzana recién exprimido! ¡A buen precio hoy!",
+    "c": "Otra bestia humana"
+  },
+  "5": {
+    "t": "¿Es este... el campo de entrenamiento?",
+    "c": "Emilia",
+    "b": [
+      [
+        "Sorpresa",
+        "¡Esto parece el lugar de un festival, lo mires por donde lo mires!"
+      ],
+      [
+        "Alegría",
+        "¡Oh, parece que las cosas se están animando!"
+      ]
+    ]
+  },
+  "6": {
+    "t": "Ah, c-cierto... De alguna manera, se ve suuuuper divertido.",
+    "c": "Emilia"
+  },
+  "7": {
+    "t": "Aun así, no se parece en nada al ambiente de una batalla de práctica que me imaginaba, así que estoy un poco sorprendida.",
+    "c": "Emilia"
+  },
+  "8": {
+    "t": "Un combate entre el \"Caballero más distinguido\" y un \"Gran Espíritu\" no es algo que se vea todos los días, ¿sabes? ¿No crees que sería un desperdicio no convertirlo en un festival?",
+    "c": "Anastasia"
+  },
+  "9": {
+    "t": "¿Eres muy buena para los negocios o qué...?",
+    "c": "Subaru"
+  },
+  "10": {
+    "t": "Si ves una oportunidad de oro para ganar dinero, la aprovechas. Ese es el estilo de Kararagi.",
+    "c": "Anastasia"
+  },
+  "11": {
+    "t": "Aunque, como todo fue tan repentino, nos faltaba personal para montar los puestos. Por eso los \"Colmillos de Hierro\" también están ayudando.",
+    "c": "Anastasia"
+  },
+  "13": {
+    "t": "¿Espera, los \"Colmillos de Hierro\"? ¿Qué es eso?",
+    "c": "Subaru"
+  },
+  "14": {
+    "t": "Un grupo de mercenarios contratado por nuestra compañía comercial.",
+    "c": "Anastasia"
+  },
+  "15": {
+    "t": "Así que por eso hay un montón de hombres bestia musculosos que no parecen comerciantes atendiendo los puestos de comida.",
+    "c": "Subaru"
+  },
+  "16": {
+    "t": "Pensé que los tenderos musculosos eran el estándar en este mundo, considerando que el vendedor de frutas era igual...",
+    "c": "Subaru"
+  },
+  "18": {
+    "t": "¡Mi señora, está a punto de empezar! Como nos esforzamos en preparar asientos de primera, ¡se perderá de mucho si no mira desde cerca!",
+    "c": "Semihumano perro grande"
+  },
+  "19": {
+    "t": "¡Vaya, qué ruidoso!",
+    "c": "Subaru"
+  },
+  "20": {
+    "t": "V-vaya, en serio. Y es gigaaante.",
+    "c": "Emilia"
+  },
+  "21": {
+    "t": "Honestamente, Ricardo. Gritar de la nada así solo va a asustar a nuestros invitados.",
+    "c": "Anastasia"
+  },
+  "22": {
+    "t": "¿Hm? ¡Oh, mala mía, mala mía! ¡Hola, amigo y señorita!",
+    "c": "Ricardo"
+  },
+  "23": {
+    "t": "Estoy en la nómina como mercenario trabajando para la jefa, así que como ustedes son sus invitados, ¡probablemente nos veremos mucho!",
+    "c": "Ricardo"
+  },
+  "24": {
+    "t": "¡Bueno, espero que trabajemos bien juntos! ¡Gahahahahahaha!",
+    "c": "Ricardo"
+  },
+  "25": {
+    "t": "¡Suelta mi mano! ¡Agarrarme la cabeza y sacudirla así no es forma de saludar cuando acabamos de conocernos, sabes!",
+    "c": "Subaru"
+  },
+  "26": {
+    "t": "Mucho gusto, Ricardo... ¿señor?",
+    "c": "Emilia"
+  },
+  "27": {
+    "t": "¡Claro, mucho gusto, amigos! ¡Aprovechen al máximo y disfruten hoy!",
+    "c": "Ricardo"
+  },
+  "28": {
+    "t": "¡Bueno, mi señora! ¡Mimi y yo tenemos preparativos que atender, así que me adelantaré!",
+    "c": "Ricardo"
+  },
+  "29": {
+    "t": "Ese tipo era inusualmente animado... Pero esos \"asientos de primera\" que mencionó son para la batalla de práctica de Puck y Julius, ¿verdad?",
+    "c": "Subaru"
+  },
+  "30": {
+    "t": "Exacto. Es el evento principal del día, después de todo.",
+    "c": "Anastasia"
+  },
+  "31": {
+    "t": "Solo ver el combate no ganaría ni una moneda, ¿sabes? ¿No sería un desperdicio?",
+    "c": "Anastasia"
+  },
+  "32": {
+    "t": "Ugh, odio decir esto, pero... ¿realmente va a funcionar como espectáculo?",
+    "c": "Subaru"
+  },
+  "33": {
+    "t": "¿Oh? ¿Y qué se supone que significa eso?",
+    "c": "Anastasia"
+  },
+  "34": {
+    "t": "Bueno, mi amigo Puck puede parecer lindo y esponjoso, pero golpea muy fuerte. ¿Acaso ese caballero Julius puede seguirle el ritmo?",
+    "c": "Subaru"
+  },
+  "35": {
+    "t": "Hmm, ¿quién sabe? Pero si tienes tanta curiosidad, Natsuki-kun, ¿por qué no ven ustedes y los demás desde los asientos de primera?",
+    "c": "Anastasia"
+  },
+  "37": {
+    "t": "¿En serio? ¡Gracias, Anastasia!",
+    "c": "Emilia"
+  },
+  "38": {
+    "t": "No te preocupes. Aunque me aseguraré de cobrarles adecuadamente por la reserva del asiento.",
+    "c": "Anastasia"
+  },
+  "39": {
+    "t": "――Espera, ¿¡nos vas a cobrar dinero!?",
+    "c": "Subaru"
+  },
+  "40": {
+    "t": "Vaya, qué joven tan educada. Tu maestro es alguien especial, ¿no?",
+    "c": "Puck"
+  },
+  "41": {
+    "t": "Nunca pensé que terminaría peleando frente a una multitud tan grande tampoco.",
+    "c": "Puck"
+  },
+  "42": {
+    "t": "En efecto. Bajo su fragilidad similar a una flor yace un núcleo tan firme como un gran árbol――",
+    "c": "Julius"
+  },
+  "43": {
+    "t": "Esa es la persona a la que admiro como mi maestra, Lady Anastasia Hoshin.",
+    "c": "Julius"
+  },
+  "44": {
+    "t": "Aunque, cuando escuché que pretendía hacer un evento de esta magnitud, incluso yo me sorprendí.",
+    "c": "Julius"
+  },
+  "45": {
+    "t": "Ella es simplemente alguien cuya visión trasciende sin esfuerzo los límites de mi propia imaginación.",
+    "c": "Julius"
+  },
+  "46": {
+    "t": "Bueno, mírate, lanzando cumplidos tan elegantes y fluidos.",
+    "c": "Puck"
+  },
+  "47": {
+    "t": "Me he estado preguntando... ¿Este acto tuyo tiene la intención de encantarme, por casualidad?",
+    "c": "Puck"
+  },
+  "48": {
+    "t": "Poner esa cara como si fueras la esencia de la cortesía―― ¿no es un poco indecente, por no mencionar bastante grosero con un espíritu que ya tiene un contratista?",
+    "c": "Puck"
+  },
+  "49": {
+    "t": "Disculpa mi grosería. Incluso la \"Protección Divina de Atracción de Espíritus\" que poseo falla en otorgarme inmunidad ante tales reproches en un momento como este.",
+    "c": "Julius"
+  },
+  "50": {
+    "t": "Me disculpo sinceramente. Estaba bien consciente de que actuar descortésmente hacia un Gran Espíritu era inapropiado,",
+    "c": "Julius"
+  },
+  "51": {
+    "t": "y aun así, confío en que un Gran Espíritu de tu calibre encontrará esto como un agravio menor. Pido tu perdón.",
+    "c": "Julius"
+  },
+  "52": {
+    "t": "Sabes bien cómo adular. Realmente eres un encantador de espíritus, ¿no?",
+    "c": "Puck"
+  },
+  "53": {
+    "t": "――Tomaré eso como un cumplido.",
+    "c": "Julius"
+  },
+  "54": {
+    "t": "Aunque tengo toda la intención de pedir prestada tu fuerza para esta próxima batalla――",
+    "c": "Julius"
+  },
+  "55": {
+    "t": "――Habiendo sido ordenado por mi maestra a \"liberar todo mi poder\", solo hay una cosa que debo hacer.",
+    "c": "Julius"
+  },
+  "56": {
+    "t": "Yo, Julius Juukulius, daré una actuación digna del caballero principal de Anastasia-sama.",
+    "c": "Julius"
+  },
+  "57": {
+    "t": "--La batalla entre Julius y Puck está por comenzar. Julius, enfrentando esto con una determinación desesperada..."
+  },
+  "58": {
+    "t": "--Desierto en las afueras de la capital - Día"
+  },
+  "59": {
+    "t": "El aluvión de fragmentos de hielo de Puck asalta incesantemente a Julius."
+  },
+  "60": {
+    "t": "Un ataque que sería imposible de seguir incluso para una persona común, el caballero más distinguido continuó esquivando con un movimiento mínimo."
+  },
+  "61": {
+    "t": "Ya veo, ¿estás prediciendo mis movimientos a través del espíritu menor con el que hiciste el contrato?",
+    "c": "Puck"
+  },
+  "62": {
+    "t": "Los espíritus menores también están haciendo su mejor esfuerzo, pero no podrías hacer esto a menos que realmente confiaras en los espíritus tú mismo, ¿verdad?",
+    "c": "Puck"
+  },
+  "63": {
+    "t": "Nada mal. Diría que es una gran cooperación.",
+    "c": "Puck"
+  },
+  "64": {
+    "t": "Me siento honrado por tu elogio. ¡Pero—!",
+    "c": "Julius"
+  },
+  "65": {
+    "t": "Una estocada aguda. ¡Un destello de una espada envuelta en un resplandor arcoíris alcanza a Puck—!"
+  },
+  "67": {
+    "t": "¡Vaya, qué golpe tan pesado! ¡Julius, quien había estado puramente a la defensiva, ha pasado a la ofensiva por primera vez!",
+    "c": "Ricardo"
+  },
+  "68": {
+    "t": "Julius probablemente querría mantener esta contraofensiva desde aquí, ¡pero su oponente es un Gran Espíritu! ¡No será tan fácil, eh!",
+    "c": "Ricardo"
+  },
+  "69": {
+    "t": "¡Qué opinas de eso! ¡Mimi la comentarista! ¡Diles!",
+    "c": "Ricardo"
+  },
+  "70": {
+    "t": "¡Soy Mimi la comentarista! ¡Vaya, el ataque de Julius fue bloqueado! ¡El hielo vuela ZAS—!!",
+    "c": "Mimi"
+  },
+  "71": {
+    "t": "¿¡...No están ambos simplemente narrando la jugada!? ¿¡Es esto un error de casting o qué!?",
+    "c": "Subaru"
+  },
+  "72": {
+    "t": "Eso también es parte del lado lindo de la hermana mayor, sabes...",
+    "c": "Hetaro"
+  },
+  "73": {
+    "t": "Además, comentar sobre una batalla entre esos dos requiere reconocer el maná que vuela por ahí, así que no es tan fácil, fácil.",
+    "c": "Tivey"
+  },
+  "74": {
+    "t": "Hetaro y Tivey, ¿verdad? ¿No son ustedes dos más adecuados para comentar que su hermana mayor?",
+    "c": "Subaru"
+  },
+  "75": {
+    "t": "¡Dejando a Tivey de lado, ese trabajo es demasiado para Hetaro!",
+    "c": "Ricardo"
+  },
+  "76": {
+    "t": "¿¡No están los comentaristas molestando a la audiencia!?",
+    "c": "Subaru"
+  },
+  "77": {
+    "t": "Aun así, reconocer el maná... Si alguien como yo mirara, no tendría ni idea de lo que está pasando de todos modos...",
+    "c": "Subaru"
+  },
+  "78": {
+    "t": "Aunque puedo decir que este tipo Julius es bastante capaz.",
+    "c": "Subaru"
+  },
+  "79": {
+    "t": "Julius ha hecho contratos con múltiples espíritus menores, permitiéndole usar varias magias.",
+    "c": "Tivey"
+  },
+  "80": {
+    "t": "A través de su conexión con los espíritus menores, creo que también está leyendo los movimientos del Gran Espíritu.",
+    "c": "Tivey"
+  },
+  "82": {
+    "t": "Heh, así que es como un espadachín mágico. ¿Ese tipo de cosas no te convierte en un aprendiz de todo, maestro de nada?",
+    "c": "Subaru"
+  },
+  "83": {
+    "t": "Para nada.",
+    "c": "Anastasia"
+  },
+  "84": {
+    "t": "Emilia-san también lo dijo, ¿verdad? Julius es el 'Caballero más distinguido'.",
+    "c": "Anastasia"
+  },
+  "85": {
+    "t": "No dejarse llevar por los propios movimientos y acertar cuando importa. Así es como se hace.",
+    "c": "Anastasia"
+  },
+  "86": {
+    "t": "El golpe de poder total de Julius es bloqueado por un muro de hielo."
+  },
+  "87": {
+    "t": "Incluso después de que bloquearan su ataque a máxima potencia, el elegante porte del caballero no se desmoronó."
+  },
+  "88": {
+    "t": "—Vaya que es un muro grueso.",
+    "c": "Julius"
+  },
+  "89": {
+    "t": "Vaya, diría que fue un golpe bastante bueno, ¿no crees? Personalmente, te doy una calificación aprobatoria.",
+    "c": "Puck"
+  },
+  "90": {
+    "t": "No, Gran Espíritu, incluso en medio de la batalla, algo acaba de cruzar por mi mente...",
+    "c": "Julius"
+  },
+  "91": {
+    "t": "¿Podríamos charlar un momento?",
+    "c": "Julius"
+  },
+  "92": {
+    "t": "Oh, tienes tiempo de sobra. ¿Qué es, qué es~?",
+    "c": "Puck"
+  },
+  "93": {
+    "t": "Por supuesto, al enfrentarse a una brecha de fuerza así, no había espacio para la relajación."
+  },
+  "94": {
+    "t": "Aun así, Julius seguía charlando casualmente mientras desviaba todos los fragmentos de hielo que se aproximaban."
+  },
+  "95": {
+    "t": "Es una historia transmitida por mi abuelo, quien alguna vez perteneció al Cuerpo de Caballeros Reales.",
+    "c": "Julius"
+  },
+  "96": {
+    "t": "Hace varias décadas, cerca de la frontera con el Sagrado Reino de Gusteko, mi abuelo y sus compañeros quedaron varados en una feroz ventisca.",
+    "c": "Julius"
+  },
+  "97": {
+    "t": "Ajá, ajá.",
+    "c": "Puck"
+  },
+  "98": {
+    "t": "A medida que los camaradas caían uno por uno, sin darse cuenta, el abuelo se había adentrado profundamente en el bosque.",
+    "c": "Julius"
+  },
+  "99": {
+    "t": "En la tormenta de nieve que oscurecía incluso la visibilidad, los ojos de Puck se entrecerraron ligeramente."
+  },
+  "100": {
+    "t": "Me han dicho que lo que salvó a mi abuelo y a sus compañeros fue una aparición del bosque. La ilusión les dijo esto:",
+    "c": "Julius"
+  },
+  "101": {
+    "t": "«No perdonaré a nadie que cause disturbios cerca de mi amada hija»—",
+    "c": "Julius"
+  },
+  "102": {
+    "t": "Antes de darse cuenta, el abuelo y los demás se encontraron de pie en una llanura desconocida.",
+    "c": "Julius"
+  },
+  "103": {
+    "t": "Ya veo, ¿es una historia de fantasmas?",
+    "c": "Puck"
+  },
+  "104": {
+    "t": "Nadie se tomó nunca en serio esta historia de mi abuelo,",
+    "c": "Julius"
+  },
+  "105": {
+    "t": "pero desde que era niño, sospeché que esta aparición en realidad podría ser un espíritu. Es una de las razones por las que aspiré a convertirme en un usuario de artes espirituales.",
+    "c": "Julius"
+  },
+  "106": {
+    "t": "Mientras cruzaba espadas con el Gran Espíritu, extrañamente recordé ese mismo recuerdo. Esa es la esencia.",
+    "c": "Julius"
+  },
+  "107": {
+    "t": "Vaya, esa fue una historia bastante fascinante.",
+    "c": "Puck"
+  },
+  "108": {
+    "t": "Bueno, he vivido mucho tiempo, ya ves~. Algo similar podría haber pasado en alguna parte, pero no lo recuerdo bien.",
+    "c": "Puck"
+  },
+  "109": {
+    "t": "En efecto, y para mí, no tiene mayor significado que algo que simplemente cruzó por mi mente.",
+    "c": "Julius"
+  },
+  "110": {
+    "t": "Bien entonces, hemos consumido una buena cantidad de maná, supongo que tú también estás llegando a tu límite, ¿no?",
+    "c": "Puck"
+  },
+  "111": {
+    "t": "¿Qué tal si resolvemos esto con el siguiente golpe—!",
+    "c": "Puck"
+  },
+  "112": {
+    "t": "Hay tantos puestos por ahí... No se siente para nada como si estuviéramos a punto de pelear.",
+    "c": "Emilia"
+  },
+  "113": {
+    "t": "De algún modo, todos se ven como si se estuvieran divirtiendo.",
+    "c": "Emilia"
+  }
+}

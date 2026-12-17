@@ -59,7 +59,7 @@ public final class MainActivity extends Activity {
     private String pendingExportJson;
     private static final String SETUP_HOST = "recollection.invalid";
     private static final String SETUP_URL = "https://" + SETUP_HOST + "/startup.html";
-    private static final String VERSION = "0.2.19";
+    private static final String VERSION = "0.2.20";
     private String installedVersion = VERSION;
     private int installedVersionCode;
     private File pendingInstallApk;
@@ -270,7 +270,8 @@ public final class MainActivity extends Activity {
 
     private String language() {
         String device = java.util.Locale.getDefault().getLanguage();
-        return prefs.getString("language", device.equals("ru") || device.equals("ja") ? device : "en");
+        String fallback = (device.equals("ru") || device.equals("ja") || device.equals("es")) ? device : "en";
+        return prefs.getString("language", fallback);
     }
 
     private final class LauncherBridge {
@@ -307,7 +308,7 @@ public final class MainActivity extends Activity {
                         break;
                     case "open-releases": openReleasesPage(); break;
                     case "toggle-music": prefs.edit().putBoolean("muted", !prefs.getBoolean("muted", false)).apply(); refresh(); break;
-                    case "lang:en": case "lang:ru": case "lang:ja":
+                    case "lang:en": case "lang:ru": case "lang:es": case "lang:ja":
                         prefs.edit().putString("language", action.substring(5)).apply(); refresh(); break;
                     default: break;
                 }
@@ -566,6 +567,10 @@ public final class MainActivity extends Activity {
                 title = "アプリの更新を許可";
                 msg = "ReCollectioNから直接アップデートをインストールするには、Androidの設定で「この提供元を許可」を一度有効にする必要があります。";
                 btn = "設定を開く";
+            } else if ("es".equals(lang)) {
+                title = "Permitir actualizaciones";
+                msg = "Android requiere activar \"Permitir desde esta fuente\" una sola vez para que ReCollectioN pueda instalar actualizaciones directamente.";
+                btn = "Abrir ajustes";
             } else {
                 title = "Allow app updates";
                 msg = "Android requires enabling \"Allow from this source\" once so ReCollectioN can install updates directly.";

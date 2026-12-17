@@ -1,0 +1,411 @@
+{
+  "60393": {
+    "t": "――",
+    "c": "Subaru"
+  },
+  "57763": {
+    "t": "…………",
+    "c": "Hetaro"
+  },
+  "1": {
+    "t": "――Habiendo asegurado la cooperación del jefe de los reclusos, Subaru todavía no tiene suficiente. Escapar todavía requiere más. Mientras le da vueltas a las cosas en su mente..."
+  },
+  "2": {
+    "t": "――Prisión de Gilmore - Sala de visitas, Día"
+  },
+  "3": {
+    "t": "¿Una fuga?",
+    "c": "Ram"
+  },
+  "4": {
+    "t": "Sí. Supongo que es la única forma en que vamos a sobrevivir a esto.",
+    "c": "Subaru"
+  },
+  "5": {
+    "t": "Para alguien que raspa el fondo de un barril vacío, es un pensamiento notablemente sensato. Aunque es un método drástico.",
+    "c": "Ram",
+    "b": [
+      [
+        "Dar una sonrisa irónica",
+        "Tienes la lengua tan afilada como siempre. ¿No podrías intentar alabarme un poco más sinceramente?"
+      ],
+      [
+        "Caer en la cuenta",
+        "Bueno, no nos quedan otras opciones. Aún así, hombre..."
+      ]
+    ]
+  },
+  "6": {
+    "t": "¡Ja!",
+    "c": "Ram"
+  },
+  "7": {
+    "t": "Te falta tu energía habitual. ¿Siguiendo dándole vueltas a algo?",
+    "c": "Ram"
+  },
+  "8": {
+    "t": "Estamos hablando de una fuga de prisión. Así que sí, solo me preguntaba si hay algo más que podamos hacer...",
+    "c": "Subaru"
+  },
+  "9": {
+    "t": "(La última vez, los guardias nos descubrieron demasiado rápido...)",
+    "c": "Subaru"
+  },
+  "10": {
+    "t": "(Incluso si logramos salir a gatas más allá de los muros, probablemente seremos blancos fáciles desde las torres de vigilancia).",
+    "c": "Subaru"
+  },
+  "11": {
+    "t": "(No ser atrapado... es imposible. En ese caso, ¿debería crear algún tipo de distracción como durante la calistenia en la radio...?)",
+    "c": "Subaru"
+  },
+  "12": {
+    "t": "Pero caramba... cómo diablos voy a lograr eso...",
+    "c": "Subaru"
+  },
+  "13": {
+    "t": "No hay nada tan desagradable como alguien que habla consigo mismo y responde a sus propias preguntas.",
+    "c": "Ram"
+  },
+  "14": {
+    "t": "Si no tienes nada que pedirle o solicitarle a Ram, me retiraré.",
+    "c": "Ram"
+  },
+  "15": {
+    "t": "Ah, perdón por hacerte perder el tiempo. Dale saludos a Emilia-tan— ¿espera?",
+    "c": "Subaru"
+  },
+  "16": {
+    "t": "Ah, claro, Emilia-tan... ¡En ese caso...!",
+    "c": "Subaru"
+  },
+  "17": {
+    "t": "Separarse de Barusu para siempre aquí mismo tal vez no sea tan mala idea después de todo—",
+    "c": "Ram"
+  },
+  "18": {
+    "t": "¡E-E-Espera un segundo! ¡A mis pequeñas células grises acampa de llegarles un brillante destello de inspiración!",
+    "c": "Subaru"
+  },
+  "19": {
+    "t": "Ya veo... De verdad te las arreglaste para exprimir una idea a medias.",
+    "c": "Ram"
+  },
+  "20": {
+    "t": "Tú lo dijiste. ¿Crees que puedas encargarte de esto por mí?",
+    "c": "Subaru"
+  },
+  "21": {
+    "t": "Muy bien... Al menos les sondearé el terreno. Aunque imagino que la respuesta será un sí inmediato.",
+    "c": "Ram"
+  },
+  "22": {
+    "t": "Sé que soy quién para hablar, pero por favor no te esfuerces demasiado.",
+    "c": "Subaru"
+  },
+  "23": {
+    "t": "Naturalmente. Ram será quien juzgue eso sin piedad.",
+    "c": "Ram"
+  },
+  "24": {
+    "t": "Jaja... ¿Se supone que esto debería hacerme sentir seguro o intranquilo...?",
+    "c": "Subaru"
+  },
+  "25": {
+    "t": "――Mientras usa una vez más la calistenia en la radio para captar la atención de los guardias, Subaru y los demás avanzan firmemente con sus preparativos para la fuga."
+  },
+  "26": {
+    "t": "――Prisión de Gilmore - Patio de ejercicios, Día"
+  },
+  "27": {
+    "t": "Muy bien, lo siguiente es abrir los brazos desde el frente y hacer círculos――",
+    "c": "Subaru"
+  },
+  "28": {
+    "t": "¡Uno, dos, tres, cuatro――",
+    "c": "Ricardo"
+  },
+  "29": {
+    "t": "¡Cinco, seis, siete, ocho――",
+    "c": "Prisionero calvo"
+  },
+  "30": {
+    "t": "¿Qué demonios están haciendo esos tipos...?",
+    "c": "Godorov"
+  },
+  "31": {
+    "t": "¡Q-Quién sabe――",
+    "c": "Guardia gordo"
+  },
+  "32": {
+    "t": "――Prisión de Gilmore - Comedor, Noche"
+  },
+  "33": {
+    "t": "¡Tivey, tienes suficiente para comer? ¿Quieres un poco de mi pan?",
+    "c": "Hetaro"
+  },
+  "34": {
+    "t": "Estoy bien, de verdad. Hermano mayor, tú también tienes que comer bien.",
+    "c": "Tivey"
+  },
+  "35": {
+    "t": "Ah, sí...",
+    "c": "Hetaro"
+  },
+  "36": {
+    "t": "Buen trabajo, chicos. ¿Cómo va todo?",
+    "c": "Subaru"
+  },
+  "37": {
+    "t": "S-Sí. Va aún más fluido de lo que esperábamos.",
+    "c": "Hetaro"
+  },
+  "38": {
+    "t": "A este ritmo, tendremos suficientes llaves para todos para el día de la fuga.",
+    "c": "Tivey"
+  },
+  "39": {
+    "t": "Mala mía. Descargar todo el trabajo pesado como cavar y copiar llaves en ustedes.",
+    "c": "Subaru"
+  },
+  "40": {
+    "t": "N-No, el Capitán realmente no está hecho para este tipo de trabajo detallado de todos modos...",
+    "c": "Hetaro"
+  },
+  "41": {
+    "t": "Creo que el momento de brillar del Capitán comienza una vez que la fuga realmente comience.",
+    "c": "Tivey"
+  },
+  "42": {
+    "t": "¡Hombre, si tan solo me lo hubieras dicho, también habría ayudado!",
+    "c": "Ricardo"
+  },
+  "43": {
+    "t": "Ah, Capitán, buen trabajo.",
+    "c": "Hetaro"
+  },
+  "44": {
+    "t": "Nah, Ricardo, destacas demasiado para bien o para mal. Mantener la calistenia en la radio es lo mejor que puedes hacer por nosotros.",
+    "c": "Subaru"
+  },
+  "45": {
+    "t": "Bueno, sí... Mover el cuerpo está bien y todo, pero deja a uno un poco insatisfecho.",
+    "c": "Ricardo"
+  },
+  "46": {
+    "t": "Seguro que para ti sí, pero... cuento contigo.",
+    "c": "Subaru"
+  },
+  "47": {
+    "t": "¿Hay algo más en lo que podamos ayudar ahora mismo?",
+    "c": "Tivey"
+  },
+  "48": {
+    "t": "Hmm... El pequeño escuadrón de ratas de Otto todavía no ha podido encontrar las llaves de estos collares...",
+    "c": "Subaru"
+  },
+  "49": {
+    "t": "(Todavía no tengo pruebas, pero probablemente hay una debilidad en estos collares. Si golpeamos eso, tal vez de alguna manera nos las arreglemos...)",
+    "c": "Subaru"
+  },
+  "50": {
+    "t": "A ver, aparte de eso...",
+    "c": "Subaru"
+  },
+  "51": {
+    "t": "¿No es el toque teatral definitivo? La emoción de estar tan cerca de escapar, instantáneamente aplastada en la desesperación por un solo movimiento de nuestra parte...",
+    "c": "Godorov"
+  },
+  "52": {
+    "t": "Un puente levadizo, eh...",
+    "c": "Subaru"
+  },
+  "53": {
+    "t": "¿Un puente levadizo...? ¿De qué estás hablando?",
+    "c": "Ricardo"
+  },
+  "54": {
+    "t": "Ah, es cierto, olvidé mencionar lo importante. Al parecer, esta prisión está justo en el centro de un lago.",
+    "c": "Subaru"
+  },
+  "55": {
+    "t": "¡Estás bromeando!",
+    "c": "Ricardo"
+  },
+  "56": {
+    "t": "¡Eso es una noticia demasiado impactante como para soltarla así como así!",
+    "c": "Tivey"
+  },
+  "57": {
+    "t": "O-Oh, sí, cuando nos trajeron aquí, nos vendaron los ojos con mucho cuidado...",
+    "c": "Hetaro"
+  },
+  "58": {
+    "t": "¿Entonces quieres decir que el problema es averiguar cómo vamos a cruzar el lago?",
+    "c": "Ricardo",
+    "b": [
+      [
+        "Esa parte está bien",
+        "Hay una forma. Hay un puente, así que podemos usarlo."
+      ],
+      [
+        "Más importante aún...",
+        "No, estamos bien en ese aspecto ya que hay un puente, pero..."
+      ]
+    ]
+  },
+  "59": {
+    "t": "Bueno, supongo que tiene sentido. No usaron botes ni nada para trasladarnos, así que un puente tiene sentido.",
+    "c": "Ricardo"
+  },
+  "60": {
+    "t": "Cierto, ¿pero como dije? Parece ser un puente levadizo. Lo que significa que en cuanto nuestro escape sea descubierto, lo levantarán y estaremos totalmente perdidos.",
+    "c": "Subaru"
+  },
+  "61": {
+    "t": "Por supuesto. Si está construido en medio de un lago específicamente para evitar escapes, un puente levadizo tendría sentido...",
+    "c": "Hetaro"
+  },
+  "62": {
+    "t": "Exacto. Así que si planeamos cruzar ese puente, necesitamos averiguar cómo superarlo.",
+    "c": "Subaru"
+  },
+  "63": {
+    "t": "Lógicamente hablando, debería haber algún tipo de mecanismo en alguna parte para operar el puente levadizo.",
+    "c": "Tivey"
+  },
+  "64": {
+    "t": "¡Una vez que sepamos dónde está, solo tenemos que averiguar cómo lidiar con él!",
+    "c": "Ricardo"
+  },
+  "65": {
+    "t": "Entendido. Iré a revisar algunas ideas que tengo.",
+    "c": "Subaru"
+  },
+  "66": {
+    "t": "¡Déjanoslo a nosotros, amigo!",
+    "c": "Ricardo"
+  },
+  "67": {
+    "t": "—Patio de ejercicios de la Prisión Gilmore - Día"
+  },
+  "68": {
+    "t": "Balanceando los brazos y girando el cuerpo...",
+    "c": "Subaru"
+  },
+  "69": {
+    "t": "Uno, dos, tres, cuatro...",
+    "c": "Otto"
+  },
+  "70": {
+    "t": "Dos-dos, tres, cuatro...",
+    "c": "Ricardo"
+  },
+  "71": {
+    "t": "¿Qué rayos están haciendo esos tipos girando sus cuerpos?",
+    "c": "Godorov"
+  },
+  "72": {
+    "t": "N-No sé...",
+    "c": "Guardia gordo"
+  },
+  "73": {
+    "t": "¿Hmm?",
+    "c": "Godorov"
+  },
+  "74": {
+    "t": "¡Hyo! ¡Arriba!",
+    "c": "Ricardo"
+  },
+  "75": {
+    "t": "Ricardo, esto es un ejercicio de estiramiento, ¡no tienes que ponerle tanto músculo!",
+    "c": "Subaru"
+  },
+  "76": {
+    "t": "No, no, mi cuerpo ya está completamente caliente, así que solo estoy añadiendo un poco de mi propia rutina de entrenamiento.",
+    "c": "Ricardo"
+  },
+  "77": {
+    "t": "No inventes tus propias interpretaciones ni crees una nueva rutina de calistenia...",
+    "c": "Subaru"
+  },
+  "78": {
+    "t": "¡Esa definición muscular...! Deben haber pasado por un entrenamiento serio y riguroso.",
+    "c": "Godorov"
+  },
+  "79": {
+    "t": "S-Sí...",
+    "c": "Guardia de prisión delgado"
+  },
+  "80": {
+    "t": "Pensar que habría alguien entre los prisioneros con un físico como ese.",
+    "c": "Godorov"
+  },
+  "81": {
+    "t": "Aun así, es una lástima... No importa cuánto entrenen, muy pronto, bueno, ¿sabes?",
+    "c": "Godorov"
+  },
+  "82": {
+    "t": "Sí. En cuanto a ese asunto, todo está procediendo sin contratiempos.",
+    "c": "Guardia gordo"
+  },
+  "83": {
+    "t": "—Alcantarillas subterráneas - Día"
+  },
+  "84": {
+    "t": "¡Lo logramos! ¡Nos hemos conectado a la tubería del alcantarillado...!",
+    "c": "Hetaro"
+  },
+  "85": {
+    "t": "Finalmente lo logramos... ¡uf!",
+    "c": "Tivey"
+  },
+  "86": {
+    "t": "E-Esto apesta mucho más de lo que anticipamos.",
+    "c": "Tivey"
+  },
+  "87": {
+    "t": "Usemos este paño que traje por si acaso...",
+    "c": "Hetaro"
+  },
+  "88": {
+    "t": "Bueno, es mejor que nada, ¿supongo?",
+    "c": "Hetaro"
+  },
+  "89": {
+    "t": "Más bien tenemos que decirnos a nosotros mismos que es mejor que nada, o no sobreviviremos a esto.",
+    "c": "Tivey"
+  },
+  "90": {
+    "t": "De todos modos, vamos a avisarle al Capitán y a los demás...",
+    "c": "Hetaro"
+  },
+  "91": {
+    "t": "Así es. Si no regresamos antes del pase de lista, todo nuestro arduo trabajo se irá por el drenaje.",
+    "c": "Tivey"
+  },
+  "92": {
+    "t": "¿Crees que la Hermana Mayor me felicitará si las cosas salen bien...?",
+    "c": "Hetaro"
+  },
+  "93": {
+    "t": "Solo me preocupa que piense que es divertido y exija que la encierren en una celda ella misma...",
+    "c": "Tivey"
+  },
+  "94": {
+    "t": "No me asustes así, chico. Bueno, entonces, ¿no podemos simplemente usar eso?",
+    "c": "Ricardo"
+  },
+  "95": {
+    "t": "Dices eso, pero tu tono sugiere que todavía te falta algo, ¿no es así?",
+    "c": "Ram"
+  },
+  "96": {
+    "t": "Solo quiero tener tantos planes de respaldo listos como sea posible, por si acaso.",
+    "c": "Subaru"
+  },
+  "97": {
+    "t": "Ciertamente eres precavido. ¿Qué es exactamente lo que estás planeando?",
+    "c": "Ram"
+  }
+}

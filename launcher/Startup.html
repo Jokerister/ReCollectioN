@@ -648,6 +648,7 @@
     <div class="lang-pills" role="group" aria-label="Language">
       <button type="button" data-lang="en">EN</button>
       <button type="button" data-lang="ru">RU</button>
+      <button type="button" data-lang="es">ES</button>
       <button type="button" data-lang="ja">日本語</button>
     </div>
   </div>
@@ -719,7 +720,7 @@
       <button type="button" class="promo-close" id="promo-close" aria-label="Dismiss">×</button>
     </div>
     <div class="patch-note" id="patch-note" hidden>
-      <span class="patch-note-icon" aria-hidden="true">🔊</span>
+      <span class="patch-note-icon" aria-hidden="true">✨</span>
       <span class="patch-note-text" id="patch-note-text"></span>
       <button type="button" class="promo-close" id="patch-note-close" aria-label="Dismiss">×</button>
     </div>
@@ -741,9 +742,9 @@ const labels = {
     hdMovies: 'HD Videos',
     musicOn: 'Mute music', musicOff: 'Unmute music',
     more: 'More', resume: 'Resume after interruption', browser: 'Open in browser', storage: 'Storage', diagnostics: 'Diagnostics',
-    promoNew: 'NEW', noticeBadge: 'NOTICE', promoAndroid: 'Android version available (v0.2.19)', promoPc: 'Windows PC version is also available',
+    promoNew: 'NEW', noticeBadge: 'NOTICE', promoAndroid: 'Android version available (v0.2.20)', promoPc: 'Windows PC version is also available',
     promoAction: 'Download ↗', promoDismiss: 'Dismiss',
-    audioFixNote: 'v0.2.19 — In-app Android APK updates + story black-screen, audio, and 9:16 fixes.',
+    audioFixNote: 'v0.2.20 — Full Spanish (LatAm) localization across all 724 sections + in-app Android APK updates.',
   },
   ru: {
     language: 'Язык', launcher: 'Лаунчер', base: 'База игры', addOn: 'Дополнение', missing: 'Не установлено', local: 'Локальная папка',
@@ -758,9 +759,9 @@ const labels = {
     hdMovies: 'HD-видео',
     musicOn: 'Выключить музыку', musicOff: 'Включить музыку',
     more: 'Дополнительно', resume: 'Продолжить после сбоя', browser: 'Открыть в браузере', storage: 'Хранилище', diagnostics: 'Диагностика',
-    promoNew: 'NEW', noticeBadge: 'ВАЖНО', promoAndroid: 'Доступна версия для Android (v0.2.19)', promoPc: 'Также доступна версия для ПК (Windows)',
+    promoNew: 'NEW', noticeBadge: 'ВАЖНО', promoAndroid: 'Доступна версия для Android (v0.2.20)', promoPc: 'Также доступна версия для ПК (Windows)',
     promoAction: 'Скачать ↗', promoDismiss: 'Скрыть',
-    audioFixNote: 'v0.2.19 — Обновление Android APK прямо из лаунчера + исправления чёрных экранов, звука и 9:16.',
+    audioFixNote: 'v0.2.20 — Полная локализация на испанский (LatAm) для всех 724 секций + автообновление APK внутри приложения.',
   },
   ja: {
     language: '言語', launcher: 'ランチャー', base: 'ゲーム本体', addOn: '追加パック', missing: '未インストール', local: 'ローカルフォルダー',
@@ -775,9 +776,26 @@ const labels = {
     hdMovies: 'HD動画',
     musicOn: 'BGMをオフ', musicOff: 'BGMをオン',
     more: 'その他', resume: '中断した場面から再開', browser: 'ブラウザーで開く', storage: 'ストレージ', diagnostics: '診断',
-    promoNew: 'NEW', noticeBadge: 'お知らせ', promoAndroid: 'Android版が利用可能（v0.2.19）', promoPc: 'Windows PC版も利用できます',
+    promoNew: 'NEW', noticeBadge: 'お知らせ', promoAndroid: 'Android版が利用可能（v0.2.20）', promoPc: 'Windows PC版も利用できます',
     promoAction: 'ダウンロード ↗', promoDismiss: '閉じる',
-    audioFixNote: 'v0.2.19 — アプリ内からのAndroid APK更新に対応し、暗転・音声・9:16表示を修正しました。',
+    audioFixNote: 'v0.2.20 — 全724セクションのスペイン語（LatAm）完全ローカライズ＋アプリ内APK更新に対応。',
+  },
+  es: {
+    language: 'Idioma', launcher: 'Lanzador', base: 'Base del juego', addOn: 'Complemento', missing: 'No instalado', local: 'Carpeta local',
+    play: 'Jugar', install: 'Instalar', update: 'Actualizar', choose: 'Elegir carpeta del juego', check: 'Buscar actualizaciones', cancel: 'Cancelar',
+    checking: 'Comprobando versiones…', preparing: 'Preparando instalación…', opening: 'Abriendo el juego…', restarting: 'Reiniciando el lanzador…',
+    ready: 'Listo para jugar.', apkReady: 'Actualización lista. Confirma la instalación en Android.', start: 'Instala el juego o elige una copia existente.', available: 'Actualización disponible',
+    size: 'Tamaño de descarga', offline: 'Servidor de actualizaciones no disponible. Usando catálogo incluido.',
+    cancelled: 'Detenido. Pulsa Instalar o Actualizar para reanudar.',
+    checkError: 'No se pudo comprobar si hay actualizaciones.', folderError: 'No se encontraron archivos compatibles en esa carpeta.',
+    installError: 'Error en la instalación. Puedes reintentar.', playError: 'No se pudo iniciar el juego.',
+    extractBase: 'Extrayendo recursos del juego…', extractAddOn: 'Extrayendo el complemento…', extractLauncher: 'Actualizando el lanzador…', extractHd: 'Descomprimiendo videos HD…', verify: 'Verificando', download: 'Descargando',
+    hdMovies: 'Videos HD',
+    musicOn: 'Silenciar música', musicOff: 'Activar música',
+    more: 'Más', resume: 'Reanudar tras interrupción', browser: 'Abrir en navegador', storage: 'Almacenamiento', diagnostics: 'Diagnóstico',
+    promoNew: 'NUEVO', noticeBadge: 'AVISO', promoAndroid: 'Versión Android disponible (v0.2.20)', promoPc: 'Versión para Windows PC también disponible',
+    promoAction: 'Descargar ↗', promoDismiss: 'Cerrar',
+    audioFixNote: 'v0.2.20 — Localización completa al español (LatAm) en las 724 secciones + actualizaciones APK dentro de la app.',
   },
 };
 
@@ -813,7 +831,7 @@ byId('promo-close').onclick = () => {
   try { localStorage.setItem(PROMO_KEY, '1'); } catch {}
   byId('promo').hidden = true;
 };
-const PATCH_NOTE_KEY = 'recollection.notice.0219';
+const PATCH_NOTE_KEY = 'recollection.notice.0220';
 let patchDismissed = false;
 try { patchDismissed = localStorage.getItem(PATCH_NOTE_KEY) === '1'; } catch {}
 byId('patch-note-close').onclick = () => {

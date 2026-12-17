@@ -1,0 +1,799 @@
+{
+  "84040": {
+    "t": "――――",
+    "c": "Subaru"
+  },
+  "72710": {
+    "t": "――？",
+    "c": "Subaru"
+  },
+  "63894": {
+    "t": "――――",
+    "c": "Conductor de carruaje dragón"
+  },
+  "1": {
+    "t": "—La aldea Arlam había recuperado su paz. Para levantar el ánimo de los aldeanos, Subaru se había esforzado en difundir la radio-gimnasia. Y en su camino de vuelta..."
+  },
+  "2": {
+    "t": "—Plaza de la Aldea Arlam, Mañana"
+  },
+  "3": {
+    "t": "¡Bien, el último! ¡Estiren los brazos al cielo y terminen!",
+    "c": "Subaru"
+  },
+  "4": {
+    "t": "¡Victoria!",
+    "c": "Subaru"
+  },
+  "5": {
+    "t": "¡¡VICTORIA!!",
+    "c": "Aldeanos"
+  },
+  "6": {
+    "t": "La radio-gimnasia con los aldeanos —ahora una rutina matutina diaria— había terminado, y Subaru se secó el sudor que perlaba en su frente."
+  },
+  "7": {
+    "t": "La radio-gimnasia había sido idea de Subaru, pensada para una aldea que aún sanaba las heridas del incidente de las mabestias, pero..."
+  },
+  "8": {
+    "t": "Resultó inesperadamente popular —para entonces ya era un movimiento a gran escala en la aldea."
+  },
+  "9": {
+    "t": "¡Bien, formen fila, formen fila! ¡Hora de conseguir sus sellos!",
+    "c": "Subaru"
+  },
+  "10": {
+    "t": "¡El gatito es tan lindo!",
+    "c": "Petra"
+  },
+  "11": {
+    "t": "¡El gatito es adorable!",
+    "c": "Lucas"
+  },
+  "12": {
+    "t": "¡Pobre gatito, qué lástima!",
+    "c": "Mild"
+  },
+  "13": {
+    "t": "Sí, sí, ya todos tienen su sello, ¿no? Ahh, estoy agotado... totalmente agotado.",
+    "c": "Subaru"
+  },
+  "14": {
+    "t": "Bueno entonces, Emilia-tan, perdón por la espera.",
+    "c": "Subaru"
+  },
+  "15": {
+    "t": "No, está bien. Gracias por tu arduo trabajo también, Subaru.",
+    "c": "Emilia"
+  },
+  "16": {
+    "t": "Los aldeanos parecen haber recuperado la energía.",
+    "c": "Emilia"
+  },
+  "17": {
+    "t": "Y todo es gracias a ti, Subaru.",
+    "c": "Emilia",
+    "b": [
+      [
+        "Sácale pecho",
+        "Je, bueno... quiero decir, esta vez sí puse mi cuerpo en juego por todos, eso seguro."
+      ],
+      [
+        "Actúa con modestia",
+        "No, no, deja eso. No hice nada tan grande."
+      ]
+    ]
+  },
+  "18": {
+    "t": "Entré al bosque a salvar a los niños y me mordió un perro.",
+    "c": "Subaru"
+  },
+  "19": {
+    "t": "Luego intenté salvar a Rem cuando entró al bosque, y me mordió un perro otra vez.",
+    "c": "Subaru"
+  },
+  "20": {
+    "t": "Y al final, justo cuando ese perro gigante iba a morderme de nuevo, Roswaal me salvó...",
+    "c": "Subaru"
+  },
+  "21": {
+    "t": "¿Eh? ¿No es que en realidad hice mucho menos de lo que creía?",
+    "c": "Subaru"
+  },
+  "22": {
+    "t": "De veras. No te preocupes por tonterías así.",
+    "c": "Emilia"
+  },
+  "23": {
+    "t": "La gente que entiende sabe perfectamente cuánto te esforzaste, Subaru.",
+    "c": "Emilia"
+  },
+  "24": {
+    "t": "Roswaal, y Ram, y Rem especialmente... ¿no son todos iguales? Y por supuesto...",
+    "c": "Emilia"
+  },
+  "25": {
+    "t": "...yo también, ¿sabes?",
+    "c": "Emilia"
+  },
+  "26": {
+    "t": "Quince minutos caminando junto a Emilia, del pueblo a la mansión."
+  },
+  "27": {
+    "t": "Ese pequeño momento matutino fue, para el Subaru de ahora, la mayor recompensa de todas."
+  },
+  "28": {
+    "t": "¿Oh, un carruaje dragón?",
+    "c": "Subaru"
+  },
+  "29": {
+    "t": "Bienvenido de nuevo, señor.",
+    "c": "Conductor de carruaje dragón"
+  },
+  "30": {
+    "t": "Disculpe por esperar frente a la mansión a esta hora.",
+    "c": "Conductor de carruaje dragón"
+  },
+  "31": {
+    "t": "¿Usted es...?",
+    "c": "Emilia"
+  },
+  "32": {
+    "t": "Vengo de la capital real. El enviado ya está dentro.",
+    "c": "Conductor de carruaje dragón"
+  },
+  "33": {
+    "t": "Un enviado de la capital... ¿Eso significa que...?",
+    "c": "Emilia"
+  },
+  "34": {
+    "t": "No me corresponde a mí decirlo. Por favor, escuche los detalles directamente del enviado.",
+    "c": "Conductor de carruaje dragón"
+  },
+  "35": {
+    "t": "(Este viejo no parece un hombre común. Pero un enviado de la capital significa...)",
+    "c": "Subaru"
+  },
+  "36": {
+    "t": "Así que este tiempo tranquilo finalmente se acabó de verdad, ¿eh.",
+    "c": "Subaru"
+  },
+  "37": {
+    "t": "—Un enviado de la capital real en la mansión de Roswaal... La situación estaba a punto de moverse en grande."
+  },
+  "38": {
+    "t": "—Mansión Roswaal, Vestíbulo, Mañana"
+  },
+  "39": {
+    "t": "Bienvenida de vuelta, Lady Emilia.",
+    "c": "Ram"
+  },
+  "40": {
+    "t": "Hace poco llegó un enviado de la capital real.",
+    "c": "Ram"
+  },
+  "41": {
+    "t": "Lord Roswaal lo está recibiendo, pero pide que se una a ellos, Lady Emilia.",
+    "c": "Ram"
+  },
+  "42": {
+    "t": "Sí, lo oí afuera. Un enviado de la capital significa...",
+    "c": "Emilia"
+  },
+  "43": {
+    "t": "Sí.",
+    "c": "Ram"
+  },
+  "44": {
+    "t": "Debe concernir a la Selección Real.",
+    "c": "Ram"
+  },
+  "45": {
+    "t": "¡Así que finalmente llegó...!",
+    "c": "Subaru"
+  },
+  "46": {
+    "t": "¡Bien! Con lo que está en juego mi corazón late fuerte, pero tengo que asegurarme de no hacer ninguna estupidez.",
+    "c": "Subaru"
+  },
+  "47": {
+    "t": "Um...",
+    "c": "Emilia"
+  },
+  "48": {
+    "t": "Lo siento, Subaru, pero de aquí en adelante es un lugar para discusiones importantes, así que...",
+    "c": "Emilia"
+  },
+  "49": {
+    "t": "Lady Emilia, por aquí.",
+    "c": "Ram"
+  },
+  "50": {
+    "t": "Lo siento, Subaru.",
+    "c": "Emilia"
+  },
+  "51": {
+    "t": "¡Nooo, de ninguna maneeera...!",
+    "c": "Subaru"
+  },
+  "52": {
+    "t": "¿Me dejan fuera en el frío?",
+    "c": "Subaru"
+  },
+  "53": {
+    "t": "¿Qué onda, Emilia-tan? Eso es frío.",
+    "c": "Subaru"
+  },
+  "54": {
+    "t": "Quiero decir, claro, con mi pobre conocimiento de otro mundo, probablemente no serviría de nada aunque estuviera ahí.",
+    "c": "Subaru"
+  },
+  "55": {
+    "t": "Pero aceptar que no soy suficiente y rendirme son dos cosas totalmente distintas.",
+    "c": "Subaru"
+  },
+  "56": {
+    "t": "Bueno, ¿qué hago? Aunque honestamente, mis opciones son bien limitadas. Lo que significa—",
+    "c": "Subaru"
+  },
+  "57": {
+    "t": "Ese viejo cochero de antes, ¿no...?",
+    "c": "Subaru"
+  },
+  "58": {
+    "t": "—Tengo un presentimiento.",
+    "c": "Subaru"
+  },
+  "59": {
+    "t": "Oye, disculpa. ¿Tienes un minuto ahora?",
+    "c": "Subaru"
+  },
+  "60": {
+    "t": "¿Necesita algo?",
+    "c": "Conductor de carruaje dragón"
+  },
+  "61": {
+    "t": "¿No se aburre esperando aquí todo este tiempo? ¿Qué tal una taza de té para pasar el rato?",
+    "c": "Subaru",
+    "b": [
+      [
+        "Es té de primera",
+        "¿Qué dice?"
+      ],
+      [
+        "Le puse el corazón",
+        "Adelante, sírvase."
+      ]
+    ]
+  },
+  "62": {
+    "t": "Aceptaré. En efecto, tenía un poco de sed.",
+    "c": "Conductor de carruaje dragón"
+  },
+  "63": {
+    "t": "Por favor, por favor.",
+    "c": "Subaru"
+  },
+  "64": {
+    "t": "Hmm... un sabor fino. Supongo que gastó bastante en esto.",
+    "c": "Conductor de carruaje dragón"
+  },
+  "65": {
+    "t": "Es en serio el té más caro de toda esta mansión.",
+    "c": "Subaru"
+  },
+  "144": {
+    "t": "—Al mismo tiempo."
+  },
+  "145": {
+    "t": "Los enviados, tras cumplir su deber, volvían a la capital real en un carruaje dragón."
+  },
+  "146": {
+    "t": "Pero pero, solo me sorprendió un poco que el Abuelo Wil charlara con ese chico, ¿sabes?",
+    "c": "Chica con orejas de gato"
+  },
+  "147": {
+    "t": "Aunque le gusta cortar cosas mucho más que hablar con gente.",
+    "c": "Chica con orejas de gato"
+  },
+  "148": {
+    "t": "Es un terrible malentendido.",
+    "c": "Conductor de carruaje dragón"
+  },
+  "149": {
+    "t": "Solo hallé los ojos de ese chico un poco... preocupantes.",
+    "c": "Conductor de carruaje dragón"
+  },
+  "150": {
+    "t": "—¿? ¿Qué tienen sus ojos?",
+    "c": "Chica con orejas de gato"
+  },
+  "151": {
+    "t": "Son los ojos de quien ha pisado el dominio de la muerte más de una vez.",
+    "c": "Conductor de carruaje dragón"
+  },
+  "152": {
+    "t": "Es raro ver ojos así. ¿Qué experiencias harían que los ojos de una persona se vieran así?",
+    "c": "Conductor de carruaje dragón"
+  },
+  "153": {
+    "t": "Hmm, no lo entiendo bien, nya. Pero—",
+    "c": "Chica con orejas de gato"
+  },
+  "154": {
+    "t": "Si el 'Demonio de la Espada', Wilhelm van Astrea, dice tanto...",
+    "c": "Chica con orejas de gato"
+  },
+  "155": {
+    "t": "Ese chico definitivamente no va a transitar un camino llano...",
+    "c": "Chica con orejas de gato"
+  },
+  "156": {
+    "t": "Sí. Por favor, siga dejándolo en manos de Rem, la sirvienta todoterreno y confiable de Subaru-kun.",
+    "c": "Rem"
+  },
+  "157": {
+    "t": "Sí. Es un asunto muy importante.",
+    "c": "Emilia"
+  },
+  "158": {
+    "t": "Lo sé. Tiene que ver con la Selección Real, ¿verdad? Soy consciente de que es algo enorme que podría sacudir al país entero.",
+    "c": "Subaru"
+  },
+  "159": {
+    "t": "Pero—aun así, ¡por favor! ¡Llévenme con ustedes!",
+    "c": "Subaru"
+  },
+  "160": {
+    "t": "Pero...",
+    "c": "Emilia"
+  },
+  "161": {
+    "t": "Ah, pagame~ nada. Creo que lo mejor es que elijas según lo que tu corazón desee.",
+    "c": "Roswaal"
+  },
+  "162": {
+    "t": "Pero aun así...",
+    "c": "Emilia"
+  },
+  "163": {
+    "t": "A~hí está, ¿lo ves?",
+    "c": "Roswaal"
+  },
+  "164": {
+    "t": "Yo supongo...",
+    "c": "Emilia"
+  },
+  "165": {
+    "t": "Cuán infinitas serán las dificultades para convertirte en la reina de este país...",
+    "c": "Subaru"
+  },
+  "166": {
+    "t": "...No sé realmente eso, aunque.",
+    "c": "Subaru"
+  },
+  "167": {
+    "t": "Pero apoyaré a Emilia. No importa qué pase, no importa cuándo.",
+    "c": "Subaru"
+  },
+  "168": {
+    "t": "Incluso tú, conductor de carruaje, debiste pasar por todo tipo de cosas antes de casarte con tu esposa, ¿verdad?",
+    "c": "Subaru"
+  },
+  "169": {
+    "t": "—Sí, así fue.",
+    "c": "Conductor de carruaje dragón"
+  },
+  "170": {
+    "t": "Estoy profundamente agradecido por tu preocupación.",
+    "c": "Conductor de carruaje dragón"
+  },
+  "171": {
+    "t": "Sin embargo, no he sido entrenado tan débilmente como para cansarme de algo así.",
+    "c": "Conductor de carruaje dragón"
+  },
+  "172": {
+    "t": "Vámonos, no digas eso. Lo preparé con mis manos torpes. Por favor, pruébatelo~",
+    "c": "Subaru"
+  },
+  "173": {
+    "t": "Veo. Entonces no podría negarme fácilmente.",
+    "c": "Conductor de carruaje dragón"
+  },
+  "174": {
+    "t": "Hmm... ciertamente está bueno.",
+    "c": "Conductor de carruaje dragón"
+  },
+  "175": {
+    "t": "¡En serio? ¿Mi preparación fue demoniamente buena? ¡Vaya, supongo que valió la pena poner todo de mi parte.",
+    "c": "Subaru"
+  },
+  "176": {
+    "t": "Fue solo un poco de radio ejercicios para ayudar un poco a la circulación de sangre de todos.",
+    "c": "Subaru"
+  },
+  "177": {
+    "t": "Perdón por hacerte acompañar a Emilia-tan cada mañana, aunque.",
+    "c": "Subaru"
+  },
+  "178": {
+    "t": "Está bien. Tampoco te has recuperado del todo, Subaru.",
+    "c": "Emilia"
+  },
+  "179": {
+    "t": "Además, no me importa hacer esto tampoco.",
+    "c": "Emilia"
+  },
+  "180": {
+    "t": "¿No te importa? Quieres decir pasar la mañana conmigo?",
+    "c": "Subaru"
+  },
+  "181": {
+    "t": "¡Puf! Eso no es lo que quiero decir.",
+    "c": "Emilia"
+  },
+  "182": {
+    "t": "Más bien... poder interactuar aunque sea un poco con los villanos con los que nunca había tenido contacto.",
+    "c": "Emilia"
+  },
+  "183": {
+    "t": "Porque creo que yo misma me estaba trazando una línea, solo un poco.",
+    "c": "Emilia"
+  },
+  "184": {
+    "t": "Emilia-tan...",
+    "c": "Subaru"
+  },
+  "185": {
+    "t": "Escucha, Subaru. No vamos allá por diversión. Recibí una citación importante, así que...",
+    "c": "Emilia"
+  },
+  "50471": {
+    "t": "Veo...",
+    "c": "Emilia"
+  },
+  "48279": {
+    "t": "¿Eh?",
+    "c": "Subaru"
+  },
+  "66": {
+    "t": "Tan caro que si la maidita de cabello rosa se entera de que lo bebí sin preguntar, ¡estaría seriamente furiosa!",
+    "c": "Subaru"
+  },
+  "67": {
+    "t": "Y así, usando este té como cebo, ¿qué podrías querer de esta vieja bolsa de huesos?",
+    "c": "Conductor de carruaje dragón"
+  },
+  "68": {
+    "t": "¡Quiero saber la razón de la visita de hoy! Aunque sea solo la idea general...",
+    "c": "Subaru"
+  },
+  "69": {
+    "t": "Aunque lo digas...",
+    "c": "Conductor de carruaje dragón"
+  },
+  "70": {
+    "t": "Para alguien como yo, que no sabe qué posición ocupas aquí, no puedo permitirme decir nada descuidado.",
+    "c": "Conductor de carruaje dragón"
+  },
+  "71": {
+    "t": "Te pido comprensión.",
+    "c": "Conductor de carruaje dragón"
+  },
+  "72": {
+    "t": "Ugh, veo...",
+    "c": "Subaru"
+  },
+  "73": {
+    "t": "Sin embargo... pude dar cuenta de que tú y la Señora Emilia están en términos cercanos.",
+    "c": "Conductor de carruaje dragón"
+  },
+  "74": {
+    "t": "¡Oh, oh, en serio?",
+    "c": "Subaru"
+  },
+  "75": {
+    "t": "¿Emilia-tan y yo parecíamos más que amigos?",
+    "c": "Subaru"
+  },
+  "76": {
+    "t": "¿Tan?",
+    "c": "Conductor de carruaje dragón"
+  },
+  "77": {
+    "t": "Veo, así es... Aun así, te embarcas en un camino peligroso.",
+    "c": "Conductor de carruaje dragón"
+  },
+  "78": {
+    "t": "¿Eh?",
+    "c": "Subaru"
+  },
+  "79": {
+    "t": "Podría bien convertirse en la próxima reina de Lugunica, sabías?",
+    "c": "Conductor de carruaje dragón",
+    "b": [
+      [
+        "No importa",
+        "No, no, realmente no importa."
+      ],
+      [
+        "Eso me anima más",
+        "Dicen que el amor arde más brillante cuanto más obstáculos haya, ¿verdad?"
+      ]
+    ]
+  },
+  "80": {
+    "t": "Ahora mismo, es solo una chica súper linda y un sirviente no tan impresionante.",
+    "c": "Subaru"
+  },
+  "81": {
+    "t": "¿No pensaste alguna vez que tu esposa podría ser la más linda del mundo, y...",
+    "c": "Subaru"
+  },
+  "82": {
+    "t": "...¿preguntarle que te case contigo?",
+    "c": "Subaru"
+  },
+  "83": {
+    "t": "Mi esposa fue—",
+    "c": "Conductor de carruaje dragón"
+  },
+  "84": {
+    "t": "Veo. Tienes razón. Yo también creía que mi esposa era la más bella del mundo.",
+    "c": "Conductor de carruaje dragón"
+  },
+  "85": {
+    "t": "¿Verdad?",
+    "c": "Subaru"
+  },
+  "86": {
+    "t": "Eres una persona interesante. Sentí que me gustaría hablar un poco más contigo, pero...",
+    "c": "Conductor de carruaje dragón"
+  },
+  "87": {
+    "t": "—Se ve que nuestro tiempo se acabó.",
+    "c": "Conductor de carruaje dragón"
+  },
+  "88": {
+    "t": "¿Se acabó el tiempo?",
+    "c": "Subaru"
+  },
+  "89": {
+    "t": "—Volví, Gramps Wil~",
+    "c": "Chica con orejas de gato"
+  },
+  "90": {
+    "t": "¡Eh!? ¿Un nuevo personaje!?",
+    "c": "Subaru"
+  },
+  "91": {
+    "t": "A-a belleza misteriosa de orejas de gato... ¡Es esa sensación nostálgica de fantasía!",
+    "c": "Subaru"
+  },
+  "92": {
+    "t": "Perdón por hacerte esperar fuera, Gramps Wil. ¿Te aburrías, no?",
+    "c": "Chica con orejas de gato"
+  },
+  "93": {
+    "t": "No, no. Este caballero fue amable suficiente para mantenerme compañía a un anciano.",
+    "c": "Conductor de carruaje dragón"
+  },
+  "94": {
+    "t": "Fumyu?",
+    "c": "Chica con orejas de gato"
+  },
+  "95": {
+    "t": "Funyunya? Fumyu?",
+    "c": "Chica con orejas de gato"
+  },
+  "96": {
+    "t": "W-qué es? Una belleza de orejas de gato mirándome tan intensamente...",
+    "c": "Subaru"
+  },
+  "97": {
+    "t": "Ahh, nyah veo, así que es, es.",
+    "c": "Chica con orejas de gato"
+  },
+  "98": {
+    "t": "Así que eres el niño de quien hablaba la Señora Emilia.",
+    "c": "Chica con orejas de gato"
+  },
+  "99": {
+    "t": "¿Emilia lo estaba?",
+    "c": "Subaru"
+  },
+  "100": {
+    "t": "Parece que no te han contado nada en absoluto. Veo, veo~",
+    "c": "Chica con orejas de gato"
+  },
+  "101": {
+    "t": "Bueno, si es así, está bien. Ahora bien, ¿nos vamos, Gramps Wil?",
+    "c": "Chica con orejas de gato"
+  },
+  "102": {
+    "t": "Sí, ciertamente.",
+    "c": "Conductor de carruaje dragón"
+  },
+  "103": {
+    "t": "Nos vemos~, Subaru-kyun. Nos volvemos a ver en la capital real.",
+    "c": "Chica con orejas de gato"
+  },
+  "104": {
+    "t": "¿En la capital real? Oye, oye, ¿de qué estás hablando?",
+    "c": "Subaru"
+  },
+  "105": {
+    "t": "¿Por qué no preguntas los detalles tú mismo? Nos vemos~",
+    "c": "Chica con orejas de gato"
+  },
+  "106": {
+    "t": "Gracias por el té. Cuídate bien.",
+    "c": "Conductor de carruaje dragón"
+  },
+  "107": {
+    "t": "Vamos a preguntarle a Emilia y los demás qué quiso decir!",
+    "c": "Subaru"
+  },
+  "108": {
+    "t": "¡Maldición, sin pistas... No, al final dijeron algo que me preocupa!",
+    "c": "Subaru"
+  },
+  "109": {
+    "t": "—Subaru se ilusiona al oír hablar del viaje a la capital real. Sin embargo, algo inesperado está a punto de..."
+  },
+  "110": {
+    "t": "—Roswaal Manor, pasillo, día"
+  },
+  "111": {
+    "t": "Emilia-tan, Emilia-tan!",
+    "c": "Subaru"
+  },
+  "112": {
+    "t": "Emilia-tan!!",
+    "c": "Subaru"
+  },
+  "113": {
+    "t": "W-qué pasa, Subaru? Estás tan apurado...",
+    "c": "Emilia",
+    "b": [
+      [
+        "Sobre la capital real",
+        "¿Vas a la capital real, verdad? Yo voy contigo."
+      ],
+      [
+        "Quiero ir a la capital real",
+        "¡Oíste! ¿Vas a la capital real, verdad! Entonces yo también voy. ¡Por favor! ¡Llévale conmigo!"
+      ]
+    ]
+  },
+  "114": {
+    "t": "Escucha, no voy a ir por diversión. Tengo un llamado importante, así que...",
+    "c": "Emilia"
+  },
+  "115": {
+    "t": "Si es importante, con más razón. ¿Tiene que ver con la Selección Real, verdad?",
+    "c": "Subaru"
+  },
+  "116": {
+    "t": "¡Quiero serte útil, Emilia-tan. Por favor!",
+    "c": "Subaru"
+  },
+  "117": {
+    "t": "Pero...",
+    "c": "Emilia"
+  },
+  "118": {
+    "t": "Creo que estaría bien.",
+    "c": "Rem"
+  },
+  "119": {
+    "t": "Parece que en la capital real también hay personas que han cuidado de Subaru-kun.",
+    "c": "Rem"
+  },
+  "120": {
+    "t": "Creo que sería bueno aprovechar esta oportunidad para ir a agradecerles, pero...",
+    "c": "Rem"
+  },
+  "121": {
+    "t": "¡Muy bien, excelente asistencia, Rem!",
+    "c": "Subaru",
+    "b": [
+      [
+        "Acariciar su cabeza",
+        "Rem, Re~m, ven aquí."
+      ],
+      [
+        "Elogiarla",
+        "¡Esa es mi Rem! Eres la doncella más confiable que hay."
+      ]
+    ]
+  },
+  "122": {
+    "t": "Jejeje...",
+    "c": "Rem"
+  },
+  "123": {
+    "t": "Así es. Hay mucha gente en la capital real que me ha cuidado. Tengo que dar la cara y dejarlos tranquilos.",
+    "c": "Subaru"
+  },
+  "124": {
+    "t": "Pero, Subaru...",
+    "c": "Emilia"
+  },
+  "125": {
+    "t": "¿No sería genial~? Es un asunto totalmente separado de la Selección Real y todo eso.",
+    "c": "Roswaal"
+  },
+  "126": {
+    "t": "Así que digamos que Subaru-kun va a la capital real en una visita de agradecimiento y para recibir tratamiento, ¿te parece?",
+    "c": "Roswaal"
+  },
+  "127": {
+    "t": "¿Eh? ¿Tratamiento? ¿Exactamente para qué?",
+    "c": "Subaru"
+  },
+  "128": {
+    "t": "Porque sobrecargaste tu Puerta después de agotarla en la pelea con la Mabestia. Se trata de tratar esa lesión.",
+    "c": "Roswaal"
+  },
+  "129": {
+    "t": "¿Subaru-kun conoció al mensajero de antes?",
+    "c": "Roswaal"
+  },
+  "130": {
+    "t": "¿Te refieres al tipo orejas de gato que se hace el lindo?",
+    "c": "Subaru"
+  },
+  "131": {
+    "t": "A pesar de las apariencias, es uno de los mejores usuarios de magia de agua —magia curativa— en la capital real.",
+    "c": "Roswaal"
+  },
+  "132": {
+    "t": "Es un tipo peculiar, ¡así que a la Lady Emilia le costó mucho conseguir su cooperación, sabeees?",
+    "c": "Roswaal"
+  },
+  "133": {
+    "t": "¡Roswaal, en serio! Eso es...",
+    "c": "Emilia"
+  },
+  "134": {
+    "t": "...¿Emilia-tan, en serio? ¡¿Por mí!?",
+    "c": "Subaru"
+  },
+  "135": {
+    "t": "Q-Quiero decir, también es culpa mía que tu cuerpo no sane, Subaru.",
+    "c": "Emilia"
+  },
+  "136": {
+    "t": "¡Así que esto es como devolverte un favor... o mejor dicho, una compensación adecuada por la pérdida!",
+    "c": "Emilia"
+  },
+  "137": {
+    "t": "De alguna manera, tu forma de ocultar tu vergüenza dio toda una vuelta y terminó sonando menos agradecida.",
+    "c": "Subaru"
+  },
+  "138": {
+    "t": "Biiien entonces, parece que hemos llegado a un acuerdo.",
+    "c": "Roswaal"
+  },
+  "139": {
+    "t": "Subaru-kun nos acompañará a la capital real. Partimos pasado mañana. ¿Están todos de acuerdo?",
+    "c": "Roswaal"
+  },
+  "140": {
+    "t": "¡Sin objeciones!",
+    "c": "Subaru"
+  },
+  "141": {
+    "t": "Subaru. Esto es estrictamente para recibir tratamiento, ¿de acuerdo? ¿Entendido?",
+    "c": "Emilia"
+  },
+  "142": {
+    "t": "¡Lo sé, lo sé! ¡Espere ver mi gran actuación!",
+    "c": "Subaru"
+  },
+  "143": {
+    "t": "Ay... No creo que hayas entendido nada.",
+    "c": "Emilia"
+  }
+}

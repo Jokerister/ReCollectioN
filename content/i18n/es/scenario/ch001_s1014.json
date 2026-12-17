@@ -1,0 +1,404 @@
+{
+  "17": {
+    "t": "…………",
+    "c": "Todos"
+  },
+  "41": {
+    "t": "――！？",
+    "c": "Subaru"
+  },
+  "76": {
+    "t": "…………",
+    "c": "Niña de Cabello Plateado"
+  },
+  "77": {
+    "t": "…………",
+    "c": "Subaru"
+  },
+  "1": {
+    "t": "—Dejando atrás el puesto de manzanas, Subaru deambula por las calles de la ciudad con la esperanza de reunir información. Sin embargo, al ser un ignorante y no tener dinero, la gente lo trata con frialdad..."
+  },
+  "2": {
+    "t": "—Un callejón de la Capital Real, de día"
+  },
+  "3": {
+    "t": "...¡Esto no es lo que firmé! ¿No se suponía que esto era una invocación a otro mundo? O sea, si es una historia de invocación, entonces...",
+    "c": "Subaru"
+  },
+  "4": {
+    "t": "¡¿Dónde está la chica hermosa que me invocó?! ¡No me digan que me invocó y luego simplemente me abandonó! ¡¿Eso no es un mero incumplimiento de deberes?!",
+    "c": "Subaru"
+  },
+  "5": {
+    "t": "¡¿Oh, por fin apareció?! La chica hermosa que me invocó—",
+    "c": "Subaru"
+  },
+  "6": {
+    "t": "Oye, ¿de qué estás murmurando?",
+    "c": "Matón bajo"
+  },
+  "7": {
+    "t": "Si no quieres que te lastimen, entrega lo que tengas.",
+    "c": "Matón escuálido"
+  },
+  "8": {
+    "t": "Oh, mierda, se activó un evento forzado.",
+    "c": "Subaru"
+  },
+  "9": {
+    "t": "¡Abran paso, abran paso, fuera del camino!!",
+    "c": "Niña Rubia Menuda"
+  },
+  "10": {
+    "t": "¿Hm?",
+    "c": "Todos"
+  },
+  "12": {
+    "t": "¿Alguien viene? No sé quién es, pero—",
+    "c": "Subaru",
+    "b": [
+      [
+        "Llamarle la atención",
+        "¡E-eh, espera un segundo! ¡Por favor!!"
+      ],
+      [
+        "Hacerles creer algo",
+        "¿Será... la chica hermosa que me invocó, por fin!?"
+      ]
+    ]
+  },
+  "13": {
+    "t": "¿Eh? ¿Invocación? No sé de qué hablas, ¡pero estoy ocupada!",
+    "c": "Niña Rubia Menuda"
+  },
+  "14": {
+    "t": "¡Lo siento! ¡Resiste!",
+    "c": "Niña Rubia Menuda"
+  },
+  "16": {
+    "t": "—¡Espera, qué!? ¡¿En serio?!",
+    "c": "Subaru"
+  },
+  "18": {
+    "t": "...Ahora que ella rompió la tensión, ¿crees que quizá cambiaron de opinión?",
+    "c": "Subaru"
+  },
+  "19": {
+    "t": "Si algo, solo interrumpió y me arruinó el ánimo.",
+    "c": "Matón corpulento"
+  },
+  "20": {
+    "t": "Sí, lo imaginaba.",
+    "c": "Subaru"
+  },
+  "21": {
+    "t": "(...Pero mantén la calma, Natsuki Subaru. Es un cliché que la gente invocada a otro mundo manifiesta poderes sobrenaturales...)",
+    "c": "Subaru"
+  },
+  "22": {
+    "t": "¡Los derribaré a todos y los convertiré en peldaños de mi glorioso futuro, puntos de experiencia!!",
+    "c": "Subaru"
+  },
+  "23": {
+    "t": "No sé qué estás diciendo, pero sé que te estás burlando de nosotros. ¡Voy a matarte!",
+    "c": "Matón corpulento",
+    "b": [
+      [
+        "Ponerse bravucón",
+        "Esa es mi línea... ¡Haré que te arrepientas de esto!"
+      ],
+      [
+        "Dejarse llevar",
+        "¡Siento que la gravedad de este mundo es la décima parte de mi mundo original, o algo así!"
+      ]
+    ]
+  },
+  "24": {
+    "t": "¡Guh!",
+    "c": "Matón corpulento"
+  },
+  "25": {
+    "t": "¡Le pegué a alguien por primera vez! Duele más de lo que pensaba. —¡Uno más!",
+    "c": "Subaru"
+  },
+  "26": {
+    "t": "¡Gueh!!",
+    "c": "Matón bajo"
+  },
+  "27": {
+    "t": "¡Así que de verdad tengo una configuración de «fuerte» en este mundo! La adrenalina me corre, esto ya está ganado—",
+    "c": "Subaru"
+  },
+  "28": {
+    "t": "¡Vas a pagar por eso!",
+    "c": "Matón escuálido"
+  },
+  "30": {
+    "t": "¡Lo siento, fue culpa mía por completo, por favor perdóname, te lo suplico, solo déjame con vida—!",
+    "c": "Subaru"
+  },
+  "31": {
+    "t": "¡¿Crees que agachar la cabeza basta para que te perdonemos?!",
+    "c": "Matón escuálido"
+  },
+  "32": {
+    "t": "¡Gwah! ¡Gyaaaa!",
+    "c": "Subaru"
+  },
+  "33": {
+    "t": "Hmph, ahora sí te metiste en problemas.",
+    "c": "Matón corpulento"
+  },
+  "34": {
+    "t": "¿Jugando a los juegos, eh? Te voy a matar.",
+    "c": "Matón bajo"
+  },
+  "35": {
+    "t": "¡No creas que vas a morir fácilmente!",
+    "c": "Matón escuálido"
+  },
+  "36": {
+    "t": "¡Gah! ¡Guh! ¡Gaaaaaaah!",
+    "c": "Subaru"
+  },
+  "37": {
+    "t": "(Esto está mal, mal, mal...! Esto duele de verdad, esto está mal...)",
+    "c": "Subaru"
+  },
+  "38": {
+    "t": "(¿De verdad voy a terminar aquí? En un lugar como este, sin haber hecho nada todavía...)",
+    "c": "Subaru"
+  },
+  "39": {
+    "t": "(Absolutamente nada—)",
+    "c": "Subaru"
+  },
+  "40": {
+    "t": "Ya basta, maleantes.",
+    "c": "¿Quién?"
+  },
+  "43": {
+    "t": "¿Objeto robado...?",
+    "c": "Matón corpulento"
+  },
+  "44": {
+    "t": "Por favor, eso es algo muy importante para mí. Podría renunciar a otras cosas, pero con esa no puedo, ¡de ninguna manera!",
+    "c": "Niña de Cabello Plateado"
+  },
+  "45": {
+    "t": "Sé un buen niño y entrégalo sin hacer ruido.",
+    "c": "Niña de Cabello Plateado"
+  },
+  "46": {
+    "t": "¿No viniste aquí a salvar a este tipo?",
+    "c": "Matón corpulento"
+  },
+  "47": {
+    "t": "...Qué persona tan extraña. Si me preguntan si tengo alguna relación con él, tendría que decir que no nos conocemos en lo absoluto.",
+    "c": "Niña de Cabello Plateado"
+  },
+  "48": {
+    "t": "¡Si e-if es así, entonces no tenemos nada que ver con él! ¡Si buscas algo robado, ¡fue ese mocoso rubio de antes!",
+    "c": "Matón corpulento"
+  },
+  "49": {
+    "t": "Sí. ¡Por ahí! ¡Huyó en esa dirección!",
+    "c": "Matón bajo"
+  },
+  "50": {
+    "t": "...No parece que estén mintiendo. En ese caso, debo apresurarme a perseguirla.",
+    "c": "Niña de Cabello Plateado"
+  },
+  "51": {
+    "t": "—Al darse cuenta de que los maleantes no tenían nada que ver con el robo, la chica de cabello plateado pareció marcharse al principio, pero por alguna razón, dio media vuelta..."
+  },
+  "52": {
+    "t": "—Un callejón de la Capital Real, de día"
+  },
+  "53": {
+    "t": "...Pero, dejando eso de lado, no puedo simplemente pasar por alto esta situación.",
+    "c": "Niña de Cabello Plateado"
+  },
+  "54": {
+    "t": "¡Gwaaaaaah!",
+    "c": "Matón bajo"
+  },
+  "55": {
+    "t": "¿¡Magia...!?",
+    "c": "Subaru"
+  },
+  "56": {
+    "t": "Tú... tú lo hiciste de verdad.",
+    "c": "Matón escuálido",
+    "b": [
+      [
+        "Observar la situación",
+        "¡Derribó a uno! Pero todavía quedan..."
+      ],
+      [
+        "Observar la magia",
+        "No se ve tan fantástica como pensaba..."
+      ]
+    ]
+  },
+  "57": {
+    "t": "¡No te confíes tanto! Si te quedas ahí, el próximo en peligro serás tú.",
+    "c": "Niña de Cabello Plateado"
+  },
+  "58": {
+    "t": "¡No me estás tomando en serio...! ¡No creas que saldrás impune con esto, ¿me oyes?!",
+    "c": "Matón escuálido"
+  },
+  "59": {
+    "t": "¡A estas alturas, no me importa si eres mago o noble! ¡Te voy a matar! ¡¿De verdad crees que pueden ganar 2 contra 1?!",
+    "c": "Matón escuálido"
+  },
+  "60": {
+    "t": "—Bueno, ¿qué tal 2 contra 2? ¿Sería un combate justo?",
+    "c": "¿Quién?"
+  },
+  "62": {
+    "t": "Ese tipo, no puede ser...! —¡Tú, eres un usuario de artes espirituales!",
+    "c": "Matón escuálido",
+    "b": [
+      [
+        "Mirar al gatito",
+        "¿Eh? ¿De dónde salió ese gato? Esperen, ¿ese gato acaba de hablar?"
+      ],
+      [
+        "Mirar a los maleantes",
+        "¿Eh? ¿Por qué tienen tanto miedo? ¿Ese gato es en serio súper peligroso?"
+      ]
+    ]
+  },
+  "63": {
+    "t": "Este niño es un espíritu muy, muy fuerte. No deberías subestimarlo.",
+    "c": "Niña de Cabello Plateado"
+  },
+  "64": {
+    "t": "...Ustedes, si se retiran ahora, no los perseguiré. Decidan rápido. Tengo prisa.",
+    "c": "Niña de Cabello Plateado"
+  },
+  "65": {
+    "t": "Maldita sea. ¡La próxima vez que nos veamos, vas a pagar!",
+    "c": "Matón escuálido"
+  },
+  "66": {
+    "t": "Si le hacen algo a este niño, los maldeciré hasta el fin de su linaje. Aunque, en este caso, ustedes son el fin del linaje.",
+    "c": "Gatito parlante"
+  },
+  "67": {
+    "t": "¡Aaah...! ¡E-esto no ha terminado!!",
+    "c": "Tres Matones"
+  },
+  "68": {
+    "t": "Me salvaste. Gra...",
+    "c": "Subaru"
+  },
+  "69": {
+    "t": "No te muevas. ¿Estás relacionado con esa gente?",
+    "c": "Niña de Cabello Plateado"
+  },
+  "70": {
+    "t": "Ugh...",
+    "c": "Subaru"
+  },
+  "71": {
+    "t": "¿Ves? Desviaste la mirada porque tienes algo que ocultar. Mis ojos no me engañan.",
+    "c": "Niña de Cabello Plateado",
+    "b": [
+      [
+        "Tartamudear",
+        "¡¿Eh?! No, no es eso, esto es...!"
+      ],
+      [
+        "Buscar una excusa",
+        "Niña de cabello plateado"
+      ]
+    ]
+  },
+  "72": {
+    "t": "Gatito parlanchín",
+    "c": "Gatito parlante"
+  },
+  "73": {
+    "t": "Niña de cabello plateado",
+    "c": "Niña de Cabello Plateado"
+  },
+  "74": {
+    "t": "Niña de cabello plateado",
+    "c": "Niña de Cabello Plateado"
+  },
+  "75": {
+    "t": "Subaru",
+    "c": "Subaru"
+  },
+  "78": {
+    "t": "Niña de cabello plateado",
+    "c": "Niña de Cabello Plateado"
+  },
+  "79": {
+    "t": "Subaru",
+    "c": "Subaru"
+  },
+  "80": {
+    "t": "Subaru",
+    "c": "Subaru"
+  },
+  "81": {
+    "t": "Gatito parlanchín",
+    "c": "Gatito parlante"
+  },
+  "82": {
+    "t": "Gatito parlanchín",
+    "c": "Gatito parlante"
+  },
+  "83": {
+    "t": "Niña de cabello plateado",
+    "c": "Niña de Cabello Plateado"
+  },
+  "84": {
+    "t": "Gatito parlanchín",
+    "c": "Gatito parlante"
+  },
+  "85": {
+    "t": "Niña de cabello plateado",
+    "c": "Niña de Cabello Plateado"
+  },
+  "86": {
+    "t": "Gatito parlanchín",
+    "c": "Gatito parlante"
+  },
+  "87": {
+    "t": "Niña de cabello plateado",
+    "c": "Niña de Cabello Plateado"
+  },
+  "88": {
+    "t": "Subaru",
+    "c": "Subaru"
+  },
+  "89": {
+    "t": "Gatito parlanchín",
+    "c": "Gatito parlante"
+  },
+  "90": {
+    "t": "Gatito parlanchín",
+    "c": "Gatito parlante"
+  },
+  "91": {
+    "t": "Niña de cabello plateado",
+    "c": "Niña de Cabello Plateado"
+  },
+  "92": {
+    "t": "Matón bajito",
+    "c": "Matón bajo"
+  },
+  "93": {
+    "t": "Subaru",
+    "c": "Subaru"
+  },
+  "94": {
+    "t": "Niña rubia y menuda",
+    "c": "Niña Rubia Menuda"
+  }
+}

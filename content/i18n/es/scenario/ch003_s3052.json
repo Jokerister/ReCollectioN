@@ -1,0 +1,946 @@
+{
+  "51540": {
+    "t": "――――.",
+    "c": "Otto"
+  },
+  "30852": {
+    "t": "――――.",
+    "c": "Ricardo"
+  },
+  "13035": {
+    "t": "――――.",
+    "c": "Subaru"
+  },
+  "84970": {
+    "t": "――――.",
+    "c": "Subaru"
+  },
+  "28184": {
+    "t": "――――.",
+    "c": "Zelga"
+  },
+  "16040": {
+    "t": "――――.",
+    "c": "Zelga"
+  },
+  "63669": {
+    "t": "――――.",
+    "c": "Zelga"
+  },
+  "47809": {
+    "t": "――――.",
+    "c": "Zelga"
+  },
+  "69375": {
+    "t": "――――.",
+    "c": "Zelga"
+  },
+  "1": {
+    "t": "—Al día siguiente de sobrevivir a la noche de interrogatorios con Zelga, Subaru se volvió a encontrar con Emilia y los demás que habían venido a visitarlo..."
+  },
+  "2": {
+    "t": "—Sala de visitas de la Prisión de Gilmore, Día"
+  },
+  "3": {
+    "t": "¡Subaru, qué le pasó a tu cara...!",
+    "c": "Emilia"
+  },
+  "4": {
+    "t": "¿Eh? ¿Mi cara...?",
+    "c": "Subaru"
+  },
+  "5": {
+    "t": "¡E-esto es terrible! ¡La cara de Subaru-kun está hecha un desastre!",
+    "c": "Rem"
+  },
+  "6": {
+    "t": "¡Decir que está hecha un desastre es exagerar un poco! Mi cara... Ah, es que me tropecé un poquito. Estoy bien, estoy bien, se ve peor de lo que es en realidad.",
+    "c": "Subaru"
+  },
+  "7": {
+    "t": "¿Te pones así de mal solo por tropezarte?",
+    "c": "Emilia"
+  },
+  "8": {
+    "t": "¡Como dije, eso es una exageración!",
+    "c": "Subaru"
+  },
+  "9": {
+    "t": "Subaru-kun... Como pensaba, Rem debe hacer algo al respecto...",
+    "c": "Rem"
+  },
+  "10": {
+    "t": "Con ese entusiasmo, Rem, parece que estás a punto de atravesar una pared a golpes, así que cálmate por favor.",
+    "c": "Subaru"
+  },
+  "11": {
+    "t": "...¿Estás bien de verdad?",
+    "c": "Emilia"
+  },
+  "12": {
+    "t": "Sí, de verdad, de verdad. Si le miento a Emilia-tan, voy a explotar, ¿sabes?",
+    "c": "Subaru"
+  },
+  "13": {
+    "t": "De verdad que eres muy terco... Te desmayaste así ayer, ¡y tanto Rem como yo estábamos muy preocupadas, sabes?",
+    "c": "Emilia"
+  },
+  "14": {
+    "t": "Emilia-tan...",
+    "c": "Subaru"
+  },
+  "15": {
+    "t": "Roswaal y Ram están trabajando duro para que puedas salir de aquí lo antes posible.",
+    "c": "Emilia"
+  },
+  "16": {
+    "t": "Yo también haré todo lo posible... así que no te rindas.",
+    "c": "Emilia"
+  },
+  "17": {
+    "t": "Puede que pienses que soy irresponsable, pero quiero volver a la mansión contigo, Subaru.",
+    "c": "Emilia"
+  },
+  "18": {
+    "t": "Quiero volver a salir contigo, hacer calistenia radiofónica con los niños de la aldea e ir a ver una obra de teatro juntos en nuestro día libre.",
+    "c": "Emilia"
+  },
+  "19": {
+    "t": "¡Rem siente lo mismo! Quiero volver a pasar tiempo contigo en la mansión lo antes posible, Subaru-kun.",
+    "c": "Rem"
+  },
+  "20": {
+    "t": "Incluso si estamos separados, el corazón de Rem siempre estará a tu lado.",
+    "c": "Rem"
+  },
+  "21": {
+    "t": "Si tienes algún problema, por favor cuéntame lo que sea y confía en Rem para todo.",
+    "c": "Rem"
+  },
+  "22": {
+    "t": "Por favor, te lo ruego. Subaru-kun, cuídate mucho.",
+    "c": "Rem"
+  },
+  "23": {
+    "t": "Rem, tú también...",
+    "c": "Subaru"
+  },
+  "24": {
+    "t": "Ya veo... Sí, haciendo que dos chicas hermosas se preocupen tanto, supongo que es natural que terminara en la cárcel.",
+    "c": "Subaru"
+  },
+  "25": {
+    "t": "Pero no soy del tipo que deja que eso lo derrote. Así que perdón por hacer que se preocuparan.",
+    "c": "Subaru"
+  },
+  "26": {
+    "t": "No, está bien. Más importante aún, ¿hay algo que quieras pedirnos, Subaru?",
+    "c": "Emilia"
+  },
+  "27": {
+    "t": "A ver, hay algunas cosas. Primero, quiero que investiguen a ese noble... Rudal Iglesia.",
+    "c": "Subaru"
+  },
+  "28": {
+    "t": "Rudal Iglesia... ¿El conde Iglesia? Entendido.",
+    "c": "Rem"
+  },
+  "29": {
+    "t": "Y hay una cosa más... Una vez que salga de aquí sano y salvo, ¿qué les parece si nos vamos todos de vacaciones?",
+    "c": "Subaru"
+  },
+  "30": {
+    "t": "¿Unas... vacaciones?",
+    "c": "Emilia"
+  },
+  "31": {
+    "t": "Bueno, en resumen, un pequeño viaje... ¡Sí! ¡Un viaje conmemorativo postliberación!",
+    "c": "Subaru"
+  },
+  "32": {
+    "t": "Pasar el tiempo relajándonos y estirándonos en un espacio abierto... ¡Eso son unas vacaciones!",
+    "c": "Subaru"
+  },
+  "33": {
+    "t": "Suena maravilloso. Debes haberla pasado muy mal cumpliendo tu condena, ¡así que Rem cuidará muy bien de ti!",
+    "c": "Rem"
+  },
+  "34": {
+    "t": "...Mmm, entiendo. Entonces, una vez que salgas, vayamos todos. ¡De vacaciones!",
+    "c": "Emilia"
+  },
+  "35": {
+    "t": "¡Muy bien, es una promesa! Ahora pues, lucharé con esa promesa en el corazón.",
+    "c": "Subaru"
+  },
+  "36": {
+    "t": "—¡Prepárate, destino!",
+    "c": "Subaru"
+  },
+  "37": {
+    "t": "—Cafetería de la Prisión de Gilmore, Día"
+  },
+  "38": {
+    "t": "—Y ese es todo el alcance del objetivo del enemigo. ¿Entendieron hasta este punto?",
+    "c": "Subaru"
+  },
+  "39": {
+    "t": "Al escuchar la historia de Subaru, Otto, Ricardo, Hetaro y Tivey, quienes estaban reunidos alrededor de la misma mesa, pusieron expresiones de preocupación."
+  },
+  "40": {
+    "t": "Al igual que la última vez, les había contado sobre el plan de masacre que ocurriría dentro de la prisión."
+  },
+  "41": {
+    "t": "Un plan de masacre para los prisioneros, dices... Es un asunto tan grande que es difícil de creer al principio, pero...",
+    "c": "Otto"
+  },
+  "42": {
+    "t": "Teniendo en cuenta las circunstancias de cómo los atraparon y la posición del alto noble que fue asesinado, no es imposible, supongo.",
+    "c": "Ricardo"
+  },
+  "43": {
+    "t": "Estoy de acuerdo. También coincide con lo que la joven nos dijo durante la visita.",
+    "c": "Hetaro"
+  },
+  "44": {
+    "t": "Parece que la razón por la que los trámites de liberación no avanzan es porque alguien quiere evitar que los prisioneros salgan de la Prisión de Gilmore.",
+    "c": "Tivey"
+  },
+  "45": {
+    "t": "Esos serían los guardias, el alcaide y aquellos en posición de comandarlos...",
+    "c": "Otto"
+  },
+  "46": {
+    "t": "—Rudal Iglesia.",
+    "c": "Subaru"
+  },
+  "47": {
+    "t": "Un de línea dura de la facción de nobles conservadores, eh... Ser el blanco de un oponente tan problemático... ¿Por qué tenemos que pasar por esto?",
+    "c": "Otto"
+  },
+  "48": {
+    "t": "El oponente está en contra de la Selección Real. Probablemente planearon incriminarme, a alguien del campamento de Emilia, desde el principio. Por eso...",
+    "c": "Subaru"
+  },
+  "49": {
+    "t": "¿Por eso?",
+    "c": "Otto"
+  },
+  "50": {
+    "t": "No, de verdad creo que tú eres del tipo \"daño colateral\", ¿sabes? Como alguien que simplemente pasó por ahí en el momento equivocado.",
+    "c": "Subaru"
+  },
+  "51": {
+    "t": "¡¡Pensé que ese podría ser el caso, maldita sea!!",
+    "c": "Otto"
+  },
+  "52": {
+    "t": "Otto se lamentó mientras se agarraba la cabeza, pero es probable que su presencia fuera en efecto una irregularidad inesperada para el otro lado."
+  },
+  "53": {
+    "t": "Que Otto estuviera por casualidad en la escena de la conspiración es verdaderamente un golpe de mala suerte apropiado para él, pero—"
+  },
+  "54": {
+    "t": "Ya que esa irregularidad se convertirá en un comodín para mí cuando esté arrinconado, es un verdadero error del oponente, ¿no?",
+    "c": "Subaru"
+  },
+  "55": {
+    "t": "¿Cómo exactamente me estabas evaluando hace un momento?",
+    "c": "Otto"
+  },
+  "56": {
+    "t": "Estaba diciendo que un \"comodín\" es difícil de manejar porque puede ser fuerte o débil dependiendo del juego.",
+    "c": "Subaru"
+  },
+  "57": {
+    "t": "De todos modos, entiendo tu punto, chaval. Así que quieres que cooperemos contigo. —En ese plan de fuga.",
+    "c": "Ricardo"
+  },
+  "58": {
+    "t": "Sí. Todos en esta prisión están en peligro inminente. Por eso...",
+    "c": "Subaru"
+  },
+  "59": {
+    "t": "Sí, sí, no hace falta que lo digas. Tranquilo, participaremos en ese plan. ¿Ustedes dos están bien con eso, verdad?",
+    "c": "Ricardo"
+  },
+  "60": {
+    "t": "Sí. No tengo objeciones.",
+    "c": "Tivey"
+  },
+  "61": {
+    "t": "¡Yo también ayudaré! Si dejamos solo a ese conde Iglesia, ¡podría hacerle daño a la señorita o a mi hermana!",
+    "c": "Hetaro"
+  },
+  "62": {
+    "t": "¡Gracias! ¡Eso ayuda! Entonces, Otto, ¿qué hay de ti...?",
+    "c": "Subaru"
+  },
+  "63": {
+    "t": "...De todos modos, digas lo que digas, ya me habías incluido en tus planes, ¿verdad, Natsuki-san?",
+    "c": "Otto"
+  },
+  "64": {
+    "t": "Sí, no tienes derecho a negarte. Si quieres culpar a alguien, culpa a tu propio juicio por pasar por ese camino esa noche.",
+    "c": "Subaru"
+  },
+  "65": {
+    "t": "¡Eres refrescantemente autoritario! ¡Bien! ¡Entiendo! ¡Yo tampoco quiero morir aquí!",
+    "c": "Otto"
+  },
+  "66": {
+    "t": "¡Sabía que dirías eso!",
+    "c": "Subaru"
+  },
+  "67": {
+    "t": "¡Qué ironía que lo digas, ya que fuiste tú quien me obligó a decirlo!",
+    "c": "Otto"
+  },
+  "68": {
+    "t": "Entonces, incluso si lo llamas fuga, ¿qué vamos a hacer? Necesitamos hablar de los detalles, ¿no?",
+    "c": "Ricardo"
+  },
+  "69": {
+    "t": "Sí, estoy pensando en usar el clásico método de cavar para la fuga. El plan es conectar un hoyo desde el patio de ejercicios hasta el alcantarillado y escapar por ahí.",
+    "c": "Subaru"
+  },
+  "70": {
+    "t": "Duplicaré las llaves de cada celda que robé de la sala de espera de los guardias. Para eso, necesito que recolecten jabón.",
+    "c": "Subaru"
+  },
+  "71": {
+    "t": "Escapar por el alcantarillado... Es simple, pero ¿crees que saldrá tan bien?",
+    "c": "Otto"
+  },
+  "72": {
+    "t": "No te preocupes. Mi gente me dijo la ubicación de las tuberías durante la visita.",
+    "c": "Subaru"
+  },
+  "73": {
+    "t": "E-estás bastante bien preparado. Las conexiones de Natsuki-san tenían la firme intención de sacar a Natsuki-san de la prisión...",
+    "c": "Tivey"
+  },
+  "74": {
+    "t": "Pero yo haría lo mismo si algo le pasara a mi hermana...",
+    "c": "Hetaro"
+  },
+  "75": {
+    "t": "Pareces el \"normal\", pero en realidad también eres silenciosamente peligroso, eh.",
+    "c": "Subaru"
+  },
+  "76": {
+    "t": "La ubicación de las tuberías, los preparativos para duplicar las llaves... Tal vez necesitemos afinar los detalles, pero en general debería estar bien.",
+    "c": "Otto"
+  },
+  "77": {
+    "t": "Los problemas que quedan son los collares y la mano de obra, supongo.",
+    "c": "Ricardo"
+  },
+  "78": {
+    "t": "—No, en realidad hay otro problema. Honestamente, resolver ese podría ser el mayor obstáculo.",
+    "c": "Subaru"
+  },
+  "79": {
+    "t": "El mayor obstáculo... ¿Qué es exactamente lo que nos espera?",
+    "c": "Hetaro"
+  },
+  "80": {
+    "t": "Cavar un agujero y salir fuera de los muros. Ese plan en sí es factible, pero el problema está afuera.",
+    "c": "Subaru"
+  },
+  "81": {
+    "t": "En realidad, esta prisión está construida rodeada por un lago fuera de los muros.",
+    "c": "Subaru"
+  },
+  "82": {
+    "t": "¿¿Rodeada por un lago—!?",
+    "c": "Otto"
+  },
+  "83": {
+    "t": "Había oído que se decía que la Prisión Gilmore era imposible de escapar, pero...",
+    "c": "Hetaro"
+  },
+  "84": {
+    "t": "El exterior de la prisión es enteramente un lago... Por eso el carruaje dragón no tenía ventanas cuando nos trajeron aquí.",
+    "c": "Ricardo"
+  },
+  "85": {
+    "t": "Para que ese hecho no se descubriera, ¿eh?",
+    "c": "Tivey"
+  },
+  "86": {
+    "t": "Aun así, incluso si está rodeada por un lago, debería haber un puente para entrar y salir, ¿no? Si controlamos eso, una fuga debería ser posible...",
+    "c": "Otto"
+  },
+  "87": {
+    "t": "¿Y si hay dragones de agua gigantes en el lago para impedir que los prisioneros escapen?",
+    "c": "Subaru"
+  },
+  "88": {
+    "t": "¡Dragones de agua gigantes...!",
+    "c": "Hetaro"
+  },
+  "89": {
+    "t": "Así que esa es la plaga que estorbará nuestra fuga.",
+    "c": "Ricardo"
+  },
+  "90": {
+    "t": "La seguridad es realmente estricta.",
+    "c": "Tivey"
+  },
+  "181": {
+    "t": "Incluso si me consideraba un hombre derrotado y muerto, tenía cosas que cargaba sobre mis hombros por mi cuenta.",
+    "c": "Zelga"
+  },
+  "182": {
+    "t": "Y no puedo simplemente tirarlas, ¿verdad...?",
+    "c": "Zelga"
+  },
+  "183": {
+    "t": "Parece que realmente fui un tonto enorme. Ríete de mí, hermano mayor—",
+    "c": "Zelga"
+  },
+  "184": {
+    "t": "Al desenmascarar el plan del cerebro, Subaru y los demás arreglan y preparan desesperadamente su fuga. En ese momento..."
+  },
+  "185": {
+    "t": "—Patio de Ejercicios de la Prisión Gilmore - Día"
+  },
+  "186": {
+    "t": "—Otto, ¿qué tal va?",
+    "c": "Subaru"
+  },
+  "187": {
+    "t": "Creo que la ubicación de la tubería de alcantarillado es tal como Natsuki-san dedujo de su información. También lo confirmé con las ratas.",
+    "c": "Otto"
+  },
+  "188": {
+    "t": "Sin embargo, si hay un problema...",
+    "c": "Otto"
+  },
+  "189": {
+    "t": "Mano de obra y tiempo, ¿eh? No importa cuánto tengamos, nunca es suficiente.",
+    "c": "Ricardo"
+  },
+  "190": {
+    "t": "Incluso si intentamos cavar por turnos, tenemos que evadir la mirada de los guardias. No nos podemos dar el lujo de desperdiciar manos extra. ¿Qué haremos?",
+    "c": "Ricardo"
+  },
+  "191": {
+    "t": "Natsuki-san lo dijo como si tuviera un plan, aunque...",
+    "c": "Otto"
+  },
+  "192": {
+    "t": "—Sí, lo sé. Ahora no es momento para decir que da vergüenza o que esperaré.",
+    "c": "Subaru"
+  },
+  "193": {
+    "t": "Olvídate de convencer al tipo en sí, si no pedimos prestada al menos algo de mano de obra...",
+    "c": "Subaru"
+  },
+  "194": {
+    "t": "—Oye, oye, vaya llegada tardía, 459.",
+    "c": "Zelga"
+  },
+  "195": {
+    "t": "Te esforzaste tanto en calmarnos, no puedes simplemente descartarnos a mitad de camino.",
+    "c": "Zelga"
+  },
+  "196": {
+    "t": "¡Viejo! ¿Y... ustedes también!",
+    "c": "Subaru"
+  },
+  "197": {
+    "t": "Jeje, nos enteramos de todo.",
+    "c": "Prisionero calvo"
+  },
+  "198": {
+    "t": "Estos novatos creen que pueden hacer lo que les dé la gana en la Prisión Gilmore.",
+    "c": "Prisionero delgado"
+  },
+  "199": {
+    "t": "¡¡Nos rodearon!?",
+    "c": "Otto"
+  },
+  "200": {
+    "t": "Vaya, vaya, no me digas que juntan gente para darnos una paliza. Si es así—",
+    "c": "Ricardo"
+  },
+  "201": {
+    "t": "¡Espera, Ricardo! Estos tipos no vienen por eso. ¿Verdad?",
+    "c": "Subaru"
+  },
+  "202": {
+    "t": "Hmph...",
+    "c": "Zelga"
+  },
+  "203": {
+    "t": "¿Mi persuasión arriesgando el cuerpo finalmente caló en ti?",
+    "c": "Subaru"
+  },
+  "204": {
+    "t": "¿Crees que tu cara vale tanto? Solo...",
+    "c": "Zelga"
+  },
+  "205": {
+    "t": "¿Solo?",
+    "c": "Subaru"
+  },
+  "206": {
+    "t": "Solo decidí que quería un pedazo de esa tarta que trae tu familiar.",
+    "c": "Zelga"
+  },
+  "207": {
+    "t": "...Je, ¿es eso? Tienes razón, ¡las tartas de Rem son la perfección absoluta!",
+    "c": "Subaru"
+  },
+  "208": {
+    "t": "Riendo, Subaru da un paso al frente y extiende su mano hacia Zelga."
+  },
+  "209": {
+    "t": "No soy el número 459. Soy Natsuki Subaru.",
+    "c": "Subaru"
+  },
+  "210": {
+    "t": "...Idiota. ¿Quién va a dar la mano? Si los guardias nos ven, el plan se va al garete. Por eso—",
+    "c": "Zelga"
+  },
+  "211": {
+    "t": "Dicho esto, Zelga golpeó bruscamente la mano que Subaru había extendido hacia un lado."
+  },
+  "212": {
+    "t": "Considera eso como que sellamos el trato.",
+    "c": "Zelga"
+  },
+  "213": {
+    "t": "¿Ah, sí? Entonces hagámoslo, ustedes—!",
+    "c": "Subaru"
+  },
+  "214": {
+    "t": "¡Diablos que sí! ¡Entendido!",
+    "c": "Prisionero calvo"
+  },
+  "215": {
+    "t": "¡Bien, ¿con qué empezamos!?",
+    "c": "Prisionero delgado"
+  },
+  "216": {
+    "t": "¡¿Qué creen! ¡Todos, síganme!",
+    "c": "Subaru"
+  },
+  "217": {
+    "t": "¡Todos, levanten los brazos y estírenlos bien ancho—!!",
+    "c": "Subaru"
+  },
+  "218": {
+    "t": "¡Uno, dos, tres, cuatro—!",
+    "c": "Prisionero calvo"
+  },
+  "219": {
+    "t": "¡Cinco, seis, siete, ocho—!!",
+    "c": "Prisionero delgado"
+  },
+  "220": {
+    "t": "¿Qué demonios están haciendo esos tipos...?",
+    "c": "Godorov"
+  },
+  "221": {
+    "t": "N-No sé...",
+    "c": "Guardia gordo"
+  },
+  "222": {
+    "t": "¡Con la cooperación de Zelga y los demás, el plan de fuga de los prisioneros, unidos como uno, avanza sin problemas—!"
+  },
+  "223": {
+    "t": "A veces evadiendo las miradas de los guardias, a veces tragándose las quejas sueltas, a veces hablando del futuro tras la fuga—"
+  },
+  "224": {
+    "t": "Y entonces, al sexto día desde que Subaru y Otto fueron encarcelados... llegó la noche de la ejecución del plan de fuga."
+  },
+  "225": {
+    "t": "Buena noche, buen momento, buen ánimo... —¡Hoy es un gran día para una fuga!",
+    "c": "Subaru"
+  },
+  "226": {
+    "t": "Dicho esto, todavía es muy pronto para ser optimista.",
+    "c": "Ram"
+  },
+  "227": {
+    "t": "¿En qué demonios basas esa confianza?!",
+    "c": "Otto"
+  },
+  "228": {
+    "t": "Nuestro viaje hasta aquí, y mi evaluación de sus habilidades. ¿Añadir una pizca secreta de expectativa y esperanza, supongo?",
+    "c": "Subaru"
+  },
+  "35144": {
+    "t": "Oh...",
+    "c": "Subaru"
+  },
+  "91": {
+    "t": "Ese voraz dragón de agua es un gran problema. No podemos escapar todos a salvo a menos que lo superemos. Así que, aquí está el plan.",
+    "c": "Subaru"
+  },
+  "92": {
+    "t": "Quiero confiar esta misión mayor de conquistar al dragón de agua a cierta persona.",
+    "c": "Subaru"
+  },
+  "93": {
+    "t": "Cierta...",
+    "c": "Tivey"
+  },
+  "94": {
+    "t": "¿Persona...?",
+    "c": "Hetaro"
+  },
+  "95": {
+    "t": "Subaru asiente ante sus cabezas inclinadas, y luego dirige su mirada hacia una persona específica."
+  },
+  "96": {
+    "t": "Sabes a quién me refiero, Otto. ¡Es hora de que brille tu Protección Divina de las Palabras del Alma!",
+    "c": "Subaru"
+  },
+  "97": {
+    "t": "¡No, no, no, no! ¡No me endilgues tan casualmente un papel tan grande!",
+    "c": "Otto"
+  },
+  "98": {
+    "t": "¡Además, es un dragón de agua famoso por ser feroz! ¡Incluso si puedo hablar con él, si realmente podemos negociar es otra historia totalmente distinta!",
+    "c": "Otto",
+    "b": [
+      [
+        "Tímidamente",
+        "¿Seguro que esto es demasiado difícil...?"
+      ],
+      [
+        "Valientemente",
+        "¡Tú puedes, Otto!"
+      ]
+    ]
+  },
+  "99": {
+    "t": "Honestamente, tú eres en quien confío aquí. Por supuesto, si es imposible, tendremos que idear otra estrategia antes de intentarlo...",
+    "c": "Subaru"
+  },
+  "100": {
+    "t": "Y no tenemos ese tiempo. ...Realmente es necesario, ¿no?",
+    "c": "Otto"
+  },
+  "101": {
+    "t": "De verdad te encanta darme tareas imposibles... Entendido. Exploraré las opciones que pueda.",
+    "c": "Otto"
+  },
+  "102": {
+    "t": "¡Sabía que dirías eso! ¡Eso prácticamente resuelve nuestro problema del dragón de agua!",
+    "c": "Subaru"
+  },
+  "103": {
+    "t": "¡Tus expectativas son tan pesadas que me voy a aplastar!",
+    "c": "Otto"
+  },
+  "104": {
+    "t": "Bueno, antes de que el hermanito menor termine aplastado, más nos vale tener listos unos cuantos planes de respaldo.",
+    "c": "Ricardo"
+  },
+  "105": {
+    "t": "Sí, en el peor de los casos, aunque a Otto lo aplasten, seguimos necesitando a alguien que se encargue del dragón de agua.",
+    "c": "Subaru"
+  },
+  "106": {
+    "t": "¡Preocúpense de verdad por si me aplastan a mí!",
+    "c": "Otto"
+  },
+  "107": {
+    "t": "Broma, broma. De todos modos—",
+    "c": "Subaru"
+  },
+  "108": {
+    "t": "Interrumpiéndose a sí mismo, Subaru mira hacia una esquina del comedor, hacia un grupo distinto al suyo."
+  },
+  "109": {
+    "t": "Zelga, sentado en el centro, debió notar la mirada de Subaru, pero la ignoró por completo."
+  },
+  "110": {
+    "t": "...¿Todavía necesitas más tiempo, eh? Pero no contamos con ese lujo, viejo.",
+    "c": "Subaru"
+  },
+  "111": {
+    "t": "...Necesito tu valor.",
+    "c": "Subaru"
+  },
+  "112": {
+    "t": "—El plan de fuga de la prisión comienza de nuevo. Subaru se entera por Ram del plan de rebelión del Duque Iglesia."
+  },
+  "113": {
+    "t": "—Sala de Visitas de la Prisión Gilmore - Día"
+  },
+  "114": {
+    "t": "Rudahl Iglesia... Has logrado dar en el clavo por una vez, Barusu.",
+    "c": "Ram"
+  },
+  "115": {
+    "t": "Lo de \"por una vez\" sobra totalmente. De todos modos, si dices que di en el blanco...",
+    "c": "Subaru"
+  },
+  "116": {
+    "t": "Es una facción centrada en el Duque Iglesia... parte del bando conservador que muestra reticencia a celebrar la Selección Real. Y estos últimos días han estado tramando algo turbio.",
+    "c": "Ram"
+  },
+  "117": {
+    "t": "¿Crees que está relacionado con el asesinato del Conde Keol?",
+    "c": "Subaru"
+  },
+  "118": {
+    "t": "Ciertamente hay una fuerte sospecha de su implicación, juzgando por el interrogatorio cuando te atraparon y la rapidez con la que te enviaron a la cárcel.",
+    "c": "Ram"
+  },
+  "119": {
+    "t": "Gracias a eso, la panorámica general empieza a encajar. ...Aunque la verdadera pregunta es cómo demonios logró Barusu desenterrar este tipo de información.",
+    "c": "Ram"
+  },
+  "120": {
+    "t": "Sobre eso, bueno... El Conde Keol lo masculló con su último aliento. Solo recordé haberlo escuchado.",
+    "c": "Subaru"
+  },
+  "121": {
+    "t": "...Entiendo. Ese influyente moderado había anticipado el plan de rebelión del Duque Iglesia. Por eso fue asesinado.",
+    "c": "Ram"
+  },
+  "122": {
+    "t": "Sí, exactamente... Espera, ¿un plan de rebelión? ¿P-por qué das un salto tan grande...?",
+    "c": "Subaru"
+  },
+  "123": {
+    "t": "¿Un salto? Es una deducción natural. Llevaron a cabo el asesinato de un rival político y el descrédito de un bando de la Selección Real simultáneamente.",
+    "c": "Ram"
+  },
+  "124": {
+    "t": "Si usan ese impulso para cancelar la Selección Real por completo e instalar un rey títere de su elección, los conservadores obtienen todo lo que quieren. ...Un cambio político, nacido del derramamiento de sangre.",
+    "c": "Ram"
+  },
+  "125": {
+    "t": "...Recuérdame no hacerme enemigo de Ram. Da la sensación de que lo tendrías todo rodando en la palma de la mano.",
+    "c": "Subaru"
+  },
+  "126": {
+    "t": "¿Y qué te hace pensar que no lo eres ya?",
+    "c": "Ram"
+  },
+  "127": {
+    "t": "¡Deja de decir cosas aterradoras!",
+    "c": "Subaru"
+  },
+  "128": {
+    "t": "De todos modos, ya me hago a la idea. Mantengan una vigilancia muy estrecha sobre los movimientos de la facción del Duque Iglesia.",
+    "c": "Subaru"
+  },
+  "129": {
+    "t": "No hace falta que me lo digas. ...Buen trabajo en esta, Barusu.",
+    "c": "Ram"
+  },
+  "130": {
+    "t": "Si hubieras llegado más tarde, el peligro podría haber alcanzado a Emilia-sama y a los otros candidatos de la Selección Real.",
+    "c": "Ram",
+    "b": [
+      [
+        "De broma",
+        "Ajá, ¿así es? Si ayuda a Emilia-tan, que me arrestaran valió totalmente la pena."
+      ],
+      [
+        "Aliviado",
+        "Entonces supongo que fue por los pelos. Aunque fue por poco, me alegra que llegáramos a tiempo."
+      ]
+    ]
+  },
+  "131": {
+    "t": "En efecto. Lo hiciste bien. Ahora disfruta el resto de tu juventud dentro de una jaula.",
+    "c": "Ram"
+  },
+  "132": {
+    "t": "¡Espera, espera, espera! ¡Ayúdame aquí! ¡Todavía tenemos la promesa de irnos de vacaciones juntos, no pienso pudrirme aquí!",
+    "c": "Subaru"
+  },
+  "133": {
+    "t": "En cuanto al Duque Iglesia en cuestión, se ha escondido y no hemos podido rastrear sus pasos.",
+    "c": "Ram"
+  },
+  "134": {
+    "t": "Así que lo tiene todo atado, ¿eh? Siempre se oye que cuando la gente rica y poderosa desaparece, es prácticamente imposible encontrarla.",
+    "c": "Subaru"
+  },
+  "135": {
+    "t": "Por eso el enfrentamiento es en cuatro días... Se dice que tiene programado asistir a la asamblea en el castillo real. Roswaal-sama también asistirá.",
+    "c": "Ram"
+  },
+  "136": {
+    "t": "Entonces si lo presionamos allí—",
+    "c": "Subaru"
+  },
+  "137": {
+    "t": "Pero nos falta prueba definitiva. Como están las cosas, no tenemos suficiente para acorralarlo.",
+    "c": "Ram"
+  },
+  "138": {
+    "t": "...¿Prueba definitiva, eh?",
+    "c": "Subaru"
+  },
+  "139": {
+    "t": "¿Tienes algo en mente?",
+    "c": "Ram"
+  },
+  "140": {
+    "t": "No puedo asegurarlo aún. Yo me las arreglaré por mi cuenta.",
+    "c": "Subaru"
+  },
+  "141": {
+    "t": "Ya veo. Entonces esfuérzate lo mejor que puedas. Para eso es lo único que sirves de todos modos.",
+    "c": "Ram"
+  },
+  "142": {
+    "t": "Sí, lo sé. Ah, y hay algo que quiero que le transmitas a Emilia-tan.",
+    "c": "Subaru"
+  },
+  "143": {
+    "t": "Si es una confesión de amor, hazla tú mismo. Si es una nota de suicidio, me aseguraré de que la reciba.",
+    "c": "Ram"
+  },
+  "144": {
+    "t": "¡No digas cosas tan ominosas!! No es eso, lo que quería preguntar es—",
+    "c": "Subaru"
+  },
+  "145": {
+    "t": "—Pasillo de la Prisión Gilmore - Día"
+  },
+  "146": {
+    "t": "Viendo la espalda de Subaru al salir de la sala de visitas, Zelga soltó un suspiro profundo y largo."
+  },
+  "147": {
+    "t": "Desde el incidente de la otra noche, Zelga no ha dejado de pensar."
+  },
+  "148": {
+    "t": "Rudahl Iglesia—los pensamientos y acciones de su propia carne y sangre, y la razón de su propia existencia tras ser derrotado por él."
+  },
+  "149": {
+    "t": "Tch, ¿qué le importa a un perdedor... Como si un tipo como yo tuviera alguna gran razón para existir.",
+    "c": "Zelga"
+  },
+  "150": {
+    "t": "Perdí. Así que obedezco al vencedor. Esa debería ser la forma correcta...",
+    "c": "Zelga"
+  },
+  "151": {
+    "t": "Si es así, ¿qué es esto que me roe el pecho? ¿Por qué debo seguir soportando un tormento tan agonizante—?"
+  },
+  "152": {
+    "t": "—¿Eh? Jefe, ¿qué haces por aquí tan lejos?",
+    "c": "Prisionero calvo"
+  },
+  "153": {
+    "t": "...Eres tú.",
+    "c": "Zelga"
+  },
+  "154": {
+    "t": "Jefe, dijiste que no tenías familiares de visita, ¿verdad? Raro verte deambulando tan abajo.",
+    "c": "Prisionero calvo"
+  },
+  "155": {
+    "t": "No es nada. Solo un capricho. Estaba perdido en mis pensamientos y terminé aquí.",
+    "c": "Zelga"
+  },
+  "156": {
+    "t": "Vaya, no suena a ti, Jefe. ¿Hablas de ese mocoso de tu celda? ¿Quieres que vaya a enderezarlo un poco?",
+    "c": "Prisionero calvo"
+  },
+  "157": {
+    "t": "No hagas nada innecesario. Déjalo estar. Más importante...",
+    "c": "Zelga"
+  },
+  "158": {
+    "t": "—¿? ¿Qué pasa?",
+    "c": "Prisionero calvo"
+  },
+  "159": {
+    "t": "¿Tuviste visita de la familia?",
+    "c": "Zelga"
+  },
+  "160": {
+    "t": "¿Eh? Ah, sí, la tuve. Mi esposa y mi hijo vinieron a verme, así que... jeje.",
+    "c": "Prisionero calvo"
+  },
+  "161": {
+    "t": "El niño ha crecido un montón desde la última vez que lo vi... los niños crecen rápido. A este ritmo, será todo un adulto en un abrir y cerrar de ojos.",
+    "c": "Prisionero calvo"
+  },
+  "162": {
+    "t": "...¿Por qué terminaste aquí otra vez?",
+    "c": "Zelga"
+  },
+  "163": {
+    "t": "Ah, me metí en una pelea con un funcionario de impuestos. No pude pagar los impuestos por una mala cosecha, y un funcionario arrogante me sacó de quicio así que nos agarramos a golpes...",
+    "c": "Prisionero calvo"
+  },
+  "164": {
+    "t": "Por mi mal genio, solo he causado problemas a mi esposa e hijos desde entonces.",
+    "c": "Prisionero calvo"
+  },
+  "165": {
+    "t": "Por suerte, fui el único que no alcanzó a escapar a tiempo. Los otros que lograron huir cuidan a mi familia, así que de alguna manera salen adelante.",
+    "c": "Prisionero calvo"
+  },
+  "166": {
+    "t": "—. La única razón por la que no escapaste fue probablemente porque hiciste de señuelo, si se dice la verdad.",
+    "c": "Zelga"
+  },
+  "167": {
+    "t": "Vaya, no se le escapa nada al Jefe. Mantenlo en secreto, ¿vale? Queda totalmente mal.",
+    "c": "Prisionero calvo"
+  },
+  "168": {
+    "t": "...¿Cuánto tiempo te queda?",
+    "c": "Zelga"
+  },
+  "169": {
+    "t": "Quién sabe, uno o dos años tal vez... Pueden extenderlo como les dé la gana por capricho, así que no se puede confiar mucho. Jeje.",
+    "c": "Prisionero calvo"
+  },
+  "170": {
+    "t": "No te preocupes, Jefe. Aunque yo o los otros no estemos, hay muchos más que te seguirán.",
+    "c": "Prisionero calvo"
+  },
+  "171": {
+    "t": "Bueno, aunque es mucho más probable que tú salgas de este lugar antes que cualquiera de nosotros, ¿no?",
+    "c": "Prisionero calvo"
+  },
+  "172": {
+    "t": "El hombre ríe despreocupado. Fue uno de los primeros en seguir a Zelga cuando este empezó a mandar en la prisión."
+  },
+  "173": {
+    "t": "Poner orden en una prisión sin ley. Uno de los pocos que no se burlaron de él por empezar esto como una mísera forma de expiación, sino que le tendieron la mano."
+  },
+  "174": {
+    "t": "Cuando salga de aquí, será un nuevo comienzo. Le he mostrado al niño solo mi lado patético por demasiado tiempo, tengo que compensarlo.",
+    "c": "Prisionero calvo"
+  },
+  "175": {
+    "t": "—No puedo andar por ahí con cara de perdedor.",
+    "c": "Prisionero calvo"
+  },
+  "176": {
+    "t": "¿Jefe?",
+    "c": "Prisionero calvo"
+  },
+  "177": {
+    "t": "—Ja. Jajaja, jajajajaja!",
+    "c": "Zelga"
+  },
+  "178": {
+    "t": "El hombre se sobresalta cuando Zelga estalla en risas de repente. No solo él, sino los otros prisioneros cercanos miran atónitos la carcajada atronadora de Zelga."
+  },
+  "179": {
+    "t": "Naturalmente. Después de todo, Zelga—su jefe y hermano mayor—era un hombre que nunca siquiera esbozaba una sonrisa."
+  },
+  "180": {
+    "t": "No puedes seguir siendo un perdedor, ¿eh? Ya veo, sí. Así es.",
+    "c": "Zelga"
+  }
+}

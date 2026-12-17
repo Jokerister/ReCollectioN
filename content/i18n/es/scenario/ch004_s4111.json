@@ -1,0 +1,519 @@
+{
+  "28862": {
+    "t": "Emilia",
+    "c": "Emilia"
+  },
+  "70853": {
+    "t": "Emilia",
+    "c": "Emilia"
+  },
+  "33097": {
+    "t": "――――――――",
+    "c": "Emilia"
+  },
+  "87682": {
+    "t": "Emilia",
+    "c": "Emilia"
+  },
+  "72602": {
+    "t": "――！",
+    "c": "Subaru"
+  },
+  "74916": {
+    "t": "――？",
+    "c": "Emilia"
+  },
+  "47210": {
+    "t": "Emilia",
+    "c": "Emilia"
+  },
+  "74248": {
+    "t": "Emilia",
+    "c": "Emilia"
+  },
+  "17760": {
+    "t": "Emilia",
+    "c": "Emilia"
+  },
+  "1": {
+    "t": "—Emilia ha regresado a la residencia de invitados. Pero está visiblemente desanimada, y Subaru piensa que debe hacer algo para animarla."
+  },
+  "2": {
+    "t": "—La residencia de invitados de la capital real, mediodía."
+  },
+  "3": {
+    "t": "Bueno, bueno, lamento haberlos hecho esperar~. ¿Han sido buenos niños, eh~?",
+    "c": "Roswaal"
+  },
+  "4": {
+    "t": "Lord Roswaal, Lady Emilia, bienvenidos de nuevo.",
+    "c": "Rem"
+  },
+  "5": {
+    "t": "¡Emilia-tan! ¡Has vuelto!",
+    "c": "Subaru"
+  },
+  "6": {
+    "t": "¡Elogiame por ser un buen chico y quedarme quieto! No dar ni un solo paso fuera de mi habitación ya es un milagro—",
+    "c": "Subaru"
+  },
+  "7": {
+    "t": "…¿Emilia-tan?",
+    "c": "Subaru"
+  },
+  "8": {
+    "t": "Ah, lo siento. En este momento estoy un poco—",
+    "c": "Emilia"
+  },
+  "9": {
+    "t": "Voy a volver a mi habitación…",
+    "c": "Emilia"
+  },
+  "10": {
+    "t": "Subaru",
+    "c": "Subaru"
+  },
+  "11": {
+    "t": "Oye, oye, ella está muy deprimida… ¡Roswaal! ¿Qué pasó en el castillo?",
+    "c": "Subaru"
+  },
+  "12": {
+    "t": "Ahh, realmente me atacas, ¿no es así~?",
+    "c": "Roswaal"
+  },
+  "13": {
+    "t": "¡Por supuesto que sí! ¡Incluso si no pude ir con ella, contaba con que estuvieras allí con ella, Roswaal!",
+    "c": "Subaru"
+  },
+  "14": {
+    "t": "La recepción en el castillo real fue más dura de lo esperado. Incluso Lady Emilia quedó bastante conmocionada por ello, diría yo~.",
+    "c": "Roswaal"
+  },
+  "15": {
+    "t": "Nombrar a una semielfa de cabello plateado… Qué repulsivo. ¿Por qué no pueden ver que incluso permitirle entrar en la sala del trono es demasiado presuntuoso?",
+    "c": "Sabio calvo"
+  },
+  "16": {
+    "t": "Lord Bordeaux, vas demasiado lejos.",
+    "c": "Sabio de cabello blanco"
+  },
+  "17": {
+    "t": "Lord Miklotov, ¿no lo entiendes? ¡La semielfa de cabello plateado tiene la misma apariencia que se transmite en los cuentos de la 'Bruja de la Envidia'!",
+    "c": "Sabio bordeaux"
+  },
+  "18": {
+    "t": "…Y así fue como sucedió~.",
+    "c": "Roswaal"
+  },
+  "19": {
+    "t": "Gracias a eso, Lady Emilia ha quedado completamente desanimada.",
+    "c": "Roswaal"
+  },
+  "20": {
+    "t": "¡Maldición, así que era justo como pensaba...!",
+    "c": "Subaru"
+  },
+  "21": {
+    "t": "Subaru-kun...",
+    "c": "Rem"
+  },
+  "22": {
+    "t": "Si las cosas terminaban así, de verdad debí—",
+    "c": "Subaru",
+    "b": [
+      [
+        "Haber decidido no ir",
+        "...No, tal vez no."
+      ],
+      [
+        "Haber ido de todos modos",
+        "Debí ir con ella... sin importar qué tan en contra estuviera Emilia..."
+      ]
+    ]
+  },
+  "23": {
+    "t": "¿Y crees que tu presencia allí habría cambiado algo~?",
+    "c": "Roswaal"
+  },
+  "24": {
+    "t": "¡Eso es... pero tal vez yo también habría podido hacer algo, no creen?!",
+    "c": "Subaru"
+  },
+  "25": {
+    "t": "¡Al menos no me habría quedado de brazos cruzados mirando en silencio!",
+    "c": "Subaru"
+  },
+  "26": {
+    "t": "Tampoco es que me haya quedado de brazos cruzados mirando, pero decir eso ahora no suena muy convincente, ¿verdad~?",
+    "c": "Roswaal"
+  },
+  "27": {
+    "t": "¡Me aguanté y me contuve muchísimo cumpliendo la promesa como loco, y este es el resultado?",
+    "c": "Subaru"
+  },
+  "28": {
+    "t": "¡Maldición, si se llegó a esto, la forma de hacer que esa gente del castillo se trague sus palabras es—",
+    "c": "Subaru"
+  },
+  "29": {
+    "t": "??? —No hay necesidad de eso.",
+    "c": "¿Quién?"
+  },
+  "30": {
+    "t": "Ya me encargué de amenazar debidamente a la gente del castillo.",
+    "c": "Puck"
+  },
+  "31": {
+    "t": "¡Puck!",
+    "c": "Subaru"
+  },
+  "32": {
+    "t": "¿Dónde estabas todo este tiempo... no, más importante, qué? ¿Amenazaste a los del castillo?",
+    "c": "Subaru"
+  },
+  "33": {
+    "t": "Sí, sí. Es que Lia se veía muy desamparada, ¿sabes? A mí tampoco me gusta dejar pasar las cosas así como así. Así que los amenacé bien y bonito.",
+    "c": "Puck"
+  },
+  "34": {
+    "t": "Cuando dices 'debidamente'...",
+    "c": "Subaru"
+  },
+  "35": {
+    "t": "Bueno, fue bastante impresionante, la verdad~. Me atrevo a decir que los distinguidos caballeros del castillo sintieron un escalofrío recorriendo sus espaldas.",
+    "c": "Roswaal"
+  },
+  "36": {
+    "t": "O-oh, ya veo...",
+    "c": "Subaru"
+  },
+  "37": {
+    "t": "Lo olvidaba, pero después de todo no eres solo una mascota, ¿verdad?",
+    "c": "Subaru"
+  },
+  "38": {
+    "t": "¡Ejem—!",
+    "c": "Puck"
+  },
+  "39": {
+    "t": "Además, además... lo que Subaru debería estar haciendo por Lia ahora mismo no es vengarse, ¿o sí?",
+    "c": "Puck"
+  },
+  "40": {
+    "t": "Sí, tienes razón...",
+    "c": "Subaru"
+  },
+  "41": {
+    "t": "Lo que puedo hacer por Emilia ahora mismo es—",
+    "c": "Subaru",
+    "b": [
+      [
+        "Hacerla sonreír",
+        "¡Muy bien, Puck! ¡Ven conmigo! ¡Vamos a hacer sonreír a Emilia-tan!"
+      ],
+      [
+        "Estar a su lado",
+        "...Iré."
+      ]
+    ]
+  },
+  "42": {
+    "t": "Parece que se te ocurrió algo, Subaru.",
+    "c": "Puck"
+  },
+  "43": {
+    "t": "¡Sí, por fin llegó el momento de liberar mis conocimientos del mundo moderno y arrasar con todo!",
+    "c": "Subaru"
+  },
+  "44": {
+    "t": "No lo entiendo muy bien, pero los planes malvados de Subaru siempre son divertidos.",
+    "c": "Puck"
+  },
+  "45": {
+    "t": "¡Muy bien, entonces yo también ayudaré!",
+    "c": "Puck"
+  },
+  "46": {
+    "t": "Una media elfa de cabello plateado... Creía que lo entendía, pero—",
+    "c": "Emilia"
+  },
+  "47": {
+    "t": "—Susurro, susurro, susurro."
+  },
+  "48": {
+    "t": "(Susurro) ¿Esta parte tal vez es un poco difícil de entender?",
+    "c": "Subaru"
+  },
+  "49": {
+    "t": "(Susurro) Está bien, está bien. Funcionará.",
+    "c": "Puck"
+  },
+  "50": {
+    "t": "¿Hay alguien ahí?",
+    "c": "Emilia"
+  },
+  "51": {
+    "t": "¡Muy bien, ahora!",
+    "c": "Subaru"
+  },
+  "52": {
+    "t": "¡De acuerdo!",
+    "c": "Puck"
+  },
+  "53": {
+    "t": "¡Hola, hola! ¡Gracias por recibirnos!",
+    "c": "Subaru y Puck"
+  },
+  "54": {
+    "t": "¿Subaru? ¿Puck?",
+    "c": "Emilia"
+  },
+  "55": {
+    "t": "¡Hola, hola! ¡Hoy escucharán nuestra rutina de manzai!",
+    "c": "Subaru"
+  },
+  "56": {
+    "t": "Sí, sí.",
+    "c": "Puck"
+  },
+  "57": {
+    "t": "...¿Manzai?",
+    "c": "Emilia"
+  },
+  "58": {
+    "t": "Puck-kun, ¿hay algo que te gustaría hacer?",
+    "c": "Subaru"
+  },
+  "59": {
+    "t": "De hecho, siempre he admirado a los taxistas.",
+    "c": "Puck"
+  },
+  "60": {
+    "t": "¿Taxi?",
+    "c": "Emilia"
+  },
+  "61": {
+    "t": "Yo seré el conductor, ¿así que podrías ser el pasajero?",
+    "c": "Puck"
+  },
+  "62": {
+    "t": "De acuerdo, taxi, entendido. ¡Oye, taxi!",
+    "c": "Subaru"
+  },
+  "63": {
+    "t": "¡Iiiiiiiih!",
+    "c": "Puck"
+  },
+  "64": {
+    "t": "¿Y usted quién se supone que es?",
+    "c": "Puck"
+  },
+  "65": {
+    "t": "¡Un cliente! ¡¿Por qué preguntas eso?! ¡Si lo vas a decir, debería ser '¿A dónde lo llevo?'!",
+    "c": "Subaru"
+  },
+  "66": {
+    "t": "Sí, sí, ya entendí, ya entendí. Vamos, conductor, pon el auto en marcha.",
+    "c": "Puck"
+  },
+  "67": {
+    "t": "¡¿Entonces tú quién eres?! ¡¿No eras el conductor?!",
+    "c": "Subaru"
+  },
+  "68": {
+    "t": "Basta ya, solo llévame a la estación.",
+    "c": "Subaru"
+  },
+  "69": {
+    "t": "Sí, a la estación, claro—Rrum.",
+    "c": "Puck"
+  },
+  "70": {
+    "t": "Rrum...",
+    "c": "Puck"
+  },
+  "71": {
+    "t": "...Hay una abeja en el auto.",
+    "c": "Puck"
+  },
+  "72": {
+    "t": "¡Espera, ¡¿ni siquiera habías puesto en marcha el auto?!",
+    "c": "Subaru"
+  },
+  "73": {
+    "t": "Por cierto, ese 'iiiiiiih' de antes no fue un freno repentino... fue un mono.",
+    "c": "Puck"
+  },
+  "74": {
+    "t": "¡¿Era un mono?! ¡¿Entonces el auto no se detuvo en ningún momento?! ¡¿Qué fue todo ese intercambio de hace un rato?!",
+    "c": "Subaru"
+  },
+  "75": {
+    "t": "Jajaja, ¿qué es eso, ustedes dos?",
+    "c": "Emilia"
+  },
+  "76": {
+    "t": "¡Sí! ¡Se rió!",
+    "c": "Subaru"
+  },
+  "77": {
+    "t": "¿Ves? Te lo dije. Esto la haría reír.",
+    "c": "Puck"
+  },
+  "78": {
+    "t": "¡Jajaja, ay, por favor! Manzai, taxi, todo eso—",
+    "c": "Emilia"
+  },
+  "79": {
+    "t": "Son palabras que nunca antes había escuchado... jajaja, es muy divertido.",
+    "c": "Emilia"
+  },
+  "80": {
+    "t": "¿Eh? ¿De alguna manera se está riendo por un motivo diferente?",
+    "c": "Subaru"
+  },
+  "81": {
+    "t": "Gracias, a los dos... Están intentando animarme, ¿verdad?",
+    "c": "Emilia"
+  },
+  "82": {
+    "t": "Mjum... Sí, bueno, algo así...",
+    "c": "Subaru"
+  },
+  "83": {
+    "t": "Mjum, gracias. Me siento mejor ahora gracias a ustedes.",
+    "c": "Emilia"
+  },
+  "84": {
+    "t": "¡Voy a esforzarme aún más!",
+    "c": "Emilia"
+  },
+  "85": {
+    "t": "Emilia-tan...",
+    "c": "Subaru"
+  },
+  "86": {
+    "t": "—Hasta Subaru lo entendía."
+  },
+  "87": {
+    "t": "La risa de Emilia no se debía a que Subaru y los demás fueran graciosos."
+  },
+  "88": {
+    "t": "El hecho de que hubiera dos personas dispuestas a hacer algo por su bien—"
+  },
+  "89": {
+    "t": "eso era lo que la hacía feliz. Incluso Subaru, que no sabía leer el ambiente, al menos entendía eso."
+  },
+  "90": {
+    "t": "Y eso era—"
+  },
+  "91": {
+    "t": "Ya estoy bien.",
+    "c": "Emilia"
+  },
+  "92": {
+    "t": "Ya veo...",
+    "c": "Subaru"
+  },
+  "93": {
+    "t": "Fue una alegría para Subaru también."
+  },
+  "94": {
+    "t": "Media elfa de cabello plateado... Siempre me han llamado así, pero...",
+    "c": "Emilia"
+  },
+  "95": {
+    "t": "—Toc, toc."
+  },
+  "96": {
+    "t": "¿...Quién es?",
+    "c": "Emilia"
+  },
+  "97": {
+    "t": "Soy yo.",
+    "c": "Subaru"
+  },
+  "98": {
+    "t": "¿Subaru...?",
+    "c": "Emilia"
+  },
+  "99": {
+    "t": "Lo siento, quiero estar sola ahora mismo...",
+    "c": "Emilia"
+  },
+  "100": {
+    "t": "...Ya veo. Lo siento.",
+    "c": "Subaru"
+  },
+  "101": {
+    "t": "Entonces estaré afuera de la puerta...",
+    "c": "Subaru"
+  },
+  "102": {
+    "t": "No tienes que esperar...",
+    "c": "Emilia"
+  },
+  "103": {
+    "t": "No, quiero hacerlo.",
+    "c": "Subaru"
+  },
+  "104": {
+    "t": "Aunque Emilia-tan quiera estar sola, aun así quiero quedarme a tu lado...",
+    "c": "Subaru"
+  },
+  "105": {
+    "t": "Porque quiero que sepas que hay alguien que se siente así...",
+    "c": "Subaru"
+  },
+  "106": {
+    "t": "¿Estoy estorbando?",
+    "c": "Subaru"
+  },
+  "107": {
+    "t": "No, está bien...",
+    "c": "Emilia"
+  },
+  "108": {
+    "t": "Y así, el tiempo pasó..."
+  },
+  "109": {
+    "t": "¿Subaru, sigues ahí...?",
+    "c": "Emilia"
+  },
+  "110": {
+    "t": "...Sí. Estoy aquí, Emilia-tan.",
+    "c": "Subaru"
+  },
+  "111": {
+    "t": "Um, Subaru...",
+    "c": "Emilia"
+  },
+  "112": {
+    "t": "—Gracias.",
+    "c": "Emilia"
+  },
+  "113": {
+    "t": "...Sí.",
+    "c": "Subaru"
+  },
+  "114": {
+    "t": "Eso es sobre mí. Si acaso, podría haberte causado problemas, Emilia.",
+    "c": "Subaru"
+  },
+  "115": {
+    "t": "Si alguien se hubiera burlado de ti, le habría devuelto los insultos y probablemente habría convertido todo el lugar en un caos.",
+    "c": "Subaru"
+  },
+  "116": {
+    "t": "Estás sorprendentemente tranquilo al respecto, ¿no es así~?",
+    "c": "Roswaal"
+  },
+  "117": {
+    "t": "Nah, no estoy tranquilo en lo más mínimo... Mis tripas hierven tanto que podría preparar té con ellas.",
+    "c": "Subaru"
+  },
+  "60223": {
+    "t": "¡Muy bien, definitivamente vamos a hacer que nos dé esa sonrisa E-M-T, compañera!",
+    "c": "Subaru"
+  }
+}

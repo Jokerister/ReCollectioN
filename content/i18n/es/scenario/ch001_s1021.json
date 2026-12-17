@@ -1,0 +1,421 @@
+{
+  "51": {
+    "t": "Bueno, las monedas de oro sagradas están hechas de materiales raros, ¿sabes? Diez monedas de oro sagradas valen casi veinte monedas de oro.",
+    "c": "Viejo Rom"
+  },
+  "52": {
+    "t": "Ajá. Entonces, ¿qué significa eso para el precio de venta de esta insignia?",
+    "c": "Subaru"
+  },
+  "53": {
+    "t": "Bueno, diría que aproximadamente cuatro veces el valor de mercado.",
+    "c": "Viejo Rom"
+  },
+  "54": {
+    "t": "¡¿Cuatro veces el valor?!",
+    "c": "Subaru"
+  },
+  "55": {
+    "t": "¿Por qué te sorprendes tanto? Tu 'Metia' por sí sola alcanzaría al menos veinte monedas de oro sagradas. O quizás incluso más de parte de un verdadero entusiasta.",
+    "c": "Viejo Rom"
+  },
+  "56": {
+    "t": "¿E-es así?",
+    "c": "Subaru"
+  },
+  "57": {
+    "t": "Bueno, no te preocupes tanto, hermano mayor.",
+    "c": "Felt"
+  },
+  "58": {
+    "t": "Aquí es donde ocurre la negociación con el cliente. Si estás en total desventaja, mi ganancia podría reducirse también, así que...",
+    "c": "Felt"
+  },
+  "59": {
+    "t": "¿Entonces me dejas sentarme en la mesa de negociaciones contigo?",
+    "c": "Subaru"
+  },
+  "60": {
+    "t": "Bueno, obviamente.",
+    "c": "Felt"
+  },
+  "61": {
+    "t": "...Oh. Probablemente sea mi cliente. Iré a revisar.",
+    "c": "Felt"
+  },
+  "62": {
+    "t": "—Se reveló que Felt tenía un cliente que encargó el robo, y Subaru decidió pujar contra ellos por la insignia. Pronto, el cliente apareció..."
+  },
+  "63": {
+    "t": "—Casa de botín, atardecer"
+  },
+  "64": {
+    "t": "Siento que hay demasiados extraños aquí.",
+    "c": "Mujer de Negro",
+    "b": [
+      [
+        "Sorpréndete por su belleza",
+        "¡Guau, qué belleza! Me siento completamente fuera de lugar aquí..."
+      ],
+      [
+        "Sacar el tema",
+        "Ah, no, no soy una extraña..."
+      ]
+    ]
+  },
+  "65": {
+    "t": "¿Qué se supone que significa eso?",
+    "c": "Mujer de Negro"
+  },
+  "66": {
+    "t": "Estaría en problemas si me estafaran. Es solo la sabiduría de nosotros los débiles.",
+    "c": "Felt"
+  },
+  "67": {
+    "t": "Entiendo lo del viejo, ¿pero quién es este joven?",
+    "c": "Mujer de Negro"
+  },
+  "68": {
+    "t": "Este chico es el socio de negociación de Felt. En otras palabras, tu rival.",
+    "c": "Viejo Rom",
+    "b": [
+      [
+        "Pedir justicia",
+        "¡Viejo, sé justo!"
+      ],
+      [
+        "Pedir una ventaja",
+        "Viejo, estás de mi lado, ¿verdad?"
+      ]
+    ]
+  },
+  "69": {
+    "t": "Por supuesto. En este negocio, la confianza lo es todo.",
+    "c": "Viejo Rom"
+  },
+  "70": {
+    "t": "...Ya veo, entiendo la situación ahora.",
+    "c": "Mujer de Negro"
+  },
+  "71": {
+    "t": "Bueno, con eso, comencemos las negociaciones. ¡Le venderé a quien pague más, así que sigan pujando!",
+    "c": "Felt",
+    "b": [
+      [
+        "Suplicar",
+        "Por favor, no seas tan codiciosa. Vayamos con el precio de mercado."
+      ],
+      [
+        "Advertir",
+        "Eres realmente despiadada... ¡Te van a apuñalar un día de estos!"
+      ]
+    ]
+  },
+  "72": {
+    "t": "¡No seas cobarde! Mi sustento está en juego aquí. ¡He trabajado duro por esto!",
+    "c": "Felt"
+  },
+  "73": {
+    "t": "Me gusta tu personalidad. Comencemos las negociaciones.",
+    "c": "Mujer de Negro"
+  },
+  "74": {
+    "t": "¡Ja! ¡No hago esto por diversión! Además, no soy tan torpe como para que me apuñalen.",
+    "c": "Felt"
+  },
+  "75": {
+    "t": "No digas cosas tan ingenuas. Bueno, solo confía en mi juicio y negocia con confianza.",
+    "c": "Viejo Rom"
+  },
+  "76": {
+    "t": "Oh, qué inteligente. Pero se supone que estamos teniendo una discusión de negocios importante, ¿no es así?",
+    "c": "Mujer de Negro"
+  },
+  "77": {
+    "t": "Hay una forma correcta de hacer las cosas, ¿no? Aunque me encantaría que esa 'Metia' se vendiera por más que esta insignia.",
+    "c": "Felt"
+  },
+  "78": {
+    "t": "No soy tan codiciosa. Es un asunto aparte, así de simple.",
+    "c": "Felt"
+  },
+  "79": {
+    "t": "Yo mismo no conozco los detalles, pero es un objeto raro que no ves todos los días.",
+    "c": "Anciano gigante"
+  },
+  "80": {
+    "t": "Viejo Rom, ¿te refieres a esa 'Metia'?",
+    "c": "Felt"
+  },
+  "81": {
+    "t": "¡¿O-oh?!",
+    "c": "Anciano gigante"
+  },
+  "82": {
+    "t": "¡Guau! ¿Qué fue ese sonido? ¡Es tan brillante!",
+    "c": "Felt"
+  },
+  "83": {
+    "t": "¿Trueque? Solo acepto dinero.",
+    "c": "Felt"
+  },
+  "72149": {
+    "t": "Veneno",
+    "c": "Felt"
+  },
+  "1": {
+    "t": "Habiéndose abierto con el dueño de la casa de botín, Subaru decidió esperar a Felt afuera."
+  },
+  "2": {
+    "t": "—Frente a la casa de botín, atardecer"
+  },
+  "3": {
+    "t": "Oye, señor, ¿qué haces en un lugar como este?",
+    "c": "¿Quién?"
+  },
+  "4": {
+    "t": "Estás estorbando, es molesto.",
+    "c": "Felt"
+  },
+  "5": {
+    "t": "¡Felt!",
+    "c": "Subaru"
+  },
+  "6": {
+    "t": "¿Eh? ¿Me conoces?",
+    "c": "Felt"
+  },
+  "7": {
+    "t": "¿Conocerte? ¡Te estaba esperando!",
+    "c": "Subaru"
+  },
+  "8": {
+    "t": "O mejor dicho, ¿no me recuerdas?",
+    "c": "Subaru"
+  },
+  "9": {
+    "t": "—¿? ¿Nos hemos visto en algún lugar? Aun así, a menos que haya sido un encuentro bastante impactante, no tengo tiempo para recordar cada cara.",
+    "c": "Felt"
+  },
+  "10": {
+    "t": "Fue bastante impactante, pero... bueno, olvida eso. Quiero negociar sobre la insignia que tienes.",
+    "c": "Subaru"
+  },
+  "11": {
+    "t": "Oh, ¿es eso? En ese caso, te escucharé. Solo espera un segundo...",
+    "c": "Felt"
+  },
+  "12": {
+    "t": "Una rata gigante,",
+    "c": "Anciano gigante"
+  },
+  "13": {
+    "t": "La Ballena Blanca,",
+    "c": "Anciano gigante"
+  },
+  "14": {
+    "t": "Un anzuelo de pesca.",
+    "c": "Felt"
+  },
+  "15": {
+    "t": "Nuestro dragón azul,",
+    "c": "Anciano gigante"
+  },
+  "16": {
+    "t": "Maldita sea.",
+    "c": "Felt"
+  },
+  "17": {
+    "t": "Muy bien, entra.",
+    "c": "Anciano gigante"
+  },
+  "18": {
+    "t": "Siento hacerte esperar, Viejo Rom. El tipo era sorprendentemente persistente. Tomó un tiempo quitármelo de encima.",
+    "c": "Felt"
+  },
+  "19": {
+    "t": "—Casa de botín, atardecer"
+  },
+  "20": {
+    "t": "Entonces, quieres esta insignia, ¿verdad? ¿Cuánto vas a pagar, señor?",
+    "c": "Felt",
+    "b": [
+      [
+        "No tengo dinero",
+        "Honestamente, no tengo dinero. ¡Pero tengo algo que puedo cambiar por ella!"
+      ],
+      [
+        "Tengo mercancía",
+        "Lo siento, pero actualmente estoy en bancarrota. ¡Hagamos un trato de trueque! ¡Te prometo que no te arrepentirás!"
+      ]
+    ]
+  },
+  "21": {
+    "t": "¿Eh? ¿Qué se supone que significa eso?",
+    "c": "Felt"
+  },
+  "22": {
+    "t": "Solo espera.",
+    "c": "Subaru"
+  },
+  "23": {
+    "t": "Contempla, la herramienta mágica que congela el tiempo de todas las cosas: ¡el 'Teléfono Móvil'!",
+    "c": "Subaru"
+  },
+  "24": {
+    "t": "¿Qué es eso...?",
+    "c": "Felt"
+  },
+  "25": {
+    "t": "El tiempo de todas las cosas... Has empezado a decir cosas extrañas otra vez.",
+    "c": "Anciano gigante",
+    "b": [
+      [
+        "Sorpréndelos",
+        "¡Toma esto! ¡Modo de ráfaga de 9 disparos!"
+      ],
+      [
+        "Dar una advertencia",
+        "Voy a capturar tu tiempo y mostrártelo, así que mira con atención."
+      ]
+    ]
+  },
+  "26": {
+    "t": "¡¿Q-qué fue eso?! ¡Deja de hacer cosas sospechosas!",
+    "c": "Felt"
+  },
+  "27": {
+    "t": "¡¿Tú, estás tratando de matarme?! ¡No subestimes a un viejo!",
+    "c": "Anciano gigante"
+  },
+  "28": {
+    "t": "Mala mía, mala mía, te sorprendí demasiado. Es inofensivo, así que cálmate, respira profundo, relájate un segundo y luego mira esto.",
+    "c": "Subaru"
+  },
+  "29": {
+    "t": "Esto es... nuestras caras, la de Felt y la mía. ¿Qué clase de truco de magia es este?",
+    "c": "Anciano gigante"
+  },
+  "30": {
+    "t": "Te lo dije, ¿no? Usé esta herramienta para capturar tu tiempo y atraparlo dentro.",
+    "c": "Subaru"
+  },
+  "31": {
+    "t": "Nunca había visto algo así, pero... ¿es esto lo que llaman un 'Meteor'?",
+    "c": "Anciano gigante",
+    "b": [
+      [
+        "Confirmar",
+        "...¿'Meteor'? ¿Es así como se llama?"
+      ],
+      [
+        "Seguir la corriente",
+        "¡Has oído hablar de él! ¡Sí, eso es! ¿Qué te parece? Vale un precio alto, ¿verdad?"
+      ]
+    ]
+  },
+  "32": {
+    "t": "Hmm, de hecho, esto es raro. No hay duda de que se venderá por un precio alto.",
+    "c": "Anciano gigante"
+  },
+  "33": {
+    "t": "Viejo Rom, un 'Meteor', ¿te refieres a ese?",
+    "c": "Felt"
+  },
+  "34": {
+    "t": "Sí, es una herramienta que permite usar magia incluso a aquellos que no son magos, aquellos cuyas puertas no están abiertas.",
+    "c": "Viejo Rom"
+  },
+  "35": {
+    "t": "— Con la aparición de Felt y la aceptación del 'teléfono móvil' como un valioso 'Meteor', las negociaciones de intercambio parecían ir sobre ruedas, pero..."
+  },
+  "36": {
+    "t": "—Casa de botín, atardecer"
+  },
+  "37": {
+    "t": "Incluso para mí, esta es la primera vez que manejo un 'Meteor'...",
+    "c": "Viejo Rom"
+  },
+  "38": {
+    "t": "Para ser franco, no hay comparación. Creo que esta insignia vale mucho dinero, pero no hay duda de que el 'Meteor' vale aún más.",
+    "c": "Viejo Rom"
+  },
+  "39": {
+    "t": "¡¿En serio?!",
+    "c": "Felt"
+  },
+  "40": {
+    "t": "Entonces está decidido. ¡Cambiaré este 'teléfono móvil' por la insignia! ¡Sí! Negociación completada.",
+    "c": "Subaru"
+  },
+  "41": {
+    "t": "Nop, todavía no.",
+    "c": "Felt",
+    "b": [
+      [
+        "Codicia",
+        "¿Todavía intentas sacarme más? Aunque me sacudas boca abajo, no saldrá nada más."
+      ],
+      [
+        "Deshonesto",
+        "Oye, oye, ¿estás dudando de la evaluación del Viejo Rom?"
+      ]
+    ]
+  },
+  "42": {
+    "t": "Admito que esa cosa 'Meteor' vale dinero. Pero...",
+    "c": "Felt"
+  },
+  "43": {
+    "t": "No eres la única persona con la que estoy negociando.",
+    "c": "Felt"
+  },
+  "44": {
+    "t": "En primer lugar, la razón por la que robé esta insignia fue porque me lo pidieron.",
+    "c": "Felt",
+    "b": [
+      [
+        "Sorprendido",
+        "¿Hablas en serio? Así que el encargo de robo era un compromiso previo..."
+      ],
+      [
+        "Incitar",
+        "Un encargo... ¿no puedes cancelarlo? Ya sabes, inventar alguna excusa o algo así."
+      ]
+    ]
+  },
+  "45": {
+    "t": "Así es como funciona. Para mí, solo significa una persona más con quien negociar.",
+    "c": "Felt"
+  },
+  "46": {
+    "t": "En resumen, se lo vas a vender a quien pague más, ¿verdad? Eres dura de roer. ...Entonces, Viejo Rom, ¿cuáles son mis posibilidades?",
+    "c": "Subaru"
+  },
+  "47": {
+    "t": "Eso depende de cuánto acordó Felt con ese cliente.",
+    "c": "Viejo Rom"
+  },
+  "48": {
+    "t": "Da la casualidad de que el trato es cambiar esto por diez monedas de oro sagradas.",
+    "c": "Felt",
+    "b": [
+      [
+        "Valor de las monedas de oro",
+        "Diez monedas de oro sagradas... No estoy muy segura del precio de mercado, pero..."
+      ],
+      [
+        "Valor de la insignia",
+        "¿Es mucho para el precio de venta de esta insignia?"
+      ]
+    ]
+  },
+  "49": {
+    "t": "Bueno, si fuera yo, probablemente lo cerraría por cuatro o cinco monedas de oro.",
+    "c": "Viejo Rom"
+  },
+  "50": {
+    "t": "Entonces el precio de compra simplemente se duplica. La otra parte también es bastante seria.",
+    "c": "Subaru"
+  }
+}

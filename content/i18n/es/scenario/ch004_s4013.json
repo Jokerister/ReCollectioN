@@ -1,0 +1,753 @@
+{
+  "28163": {
+    "t": "――――",
+    "c": "Comandante de los Caballeros Marcos"
+  },
+  "18279": {
+    "t": "――――",
+    "c": "Subaru"
+  },
+  "75524": {
+    "t": "――――",
+    "c": "Subaru"
+  },
+  "60074": {
+    "t": "――――",
+    "c": "Subaru"
+  },
+  "69245": {
+    "t": "――――",
+    "c": "Emilia"
+  },
+  "82345": {
+    "t": "――――。",
+    "c": "Crusch"
+  },
+  "13914": {
+    "t": "――！！",
+    "c": "Todos"
+  },
+  "1": {
+    "t": "—Subaru se dirige al castillo real. Está preocupado por cómo entrará, pero..."
+  },
+  "2": {
+    "t": "—Capital Real, Calle Principal, Día"
+  },
+  "3": {
+    "t": "Vaya, soy lo peor, siempre apoyándome en Rem...",
+    "c": "Subaru"
+  },
+  "4": {
+    "t": "—Solo unos minutos después."
+  },
+  "5": {
+    "t": "Subaru corría hacia el castillo real."
+  },
+  "6": {
+    "t": "Pero el problema es cómo entrar al castillo. ...En momentos como este, tiene que ser eso, ¿eh?",
+    "c": "Subaru",
+    "b": [
+      [
+        "¡Hacer autostop!",
+        "¡Hacer autostop!"
+      ],
+      [
+        "¿Escabullirse?",
+        "¿Escabullirse... o algo así?"
+      ]
+    ]
+  },
+  "7": {
+    "t": "¡Oye! Tú, en ese carruaje, ¡dame un aventón!",
+    "c": "Subaru"
+  },
+  "8": {
+    "t": "Jaja, ¿no puede ser...? Realmente se detuvo.",
+    "c": "Subaru"
+  },
+  "9": {
+    "t": "¿Necesitas un aventón?",
+    "c": "Al"
+  },
+  "10": {
+    "t": "Pero por mi cuenta, ni siquiera puedo escabullirme al castillo; rayos, ni siquiera puedo encontrar una ruta para entrar.",
+    "c": "Subaru"
+  },
+  "11": {
+    "t": "Cuando se trata de alguien que sepa sobre ese tipo de cosas, mis contactos en la capital son... limitados.",
+    "c": "Subaru"
+  },
+  "12": {
+    "t": "El que tiene más probabilidades aparentemente está bajo custodia de Reinhard ahora mismo, así que, ¿qué se supone que debo hacer...?",
+    "c": "Subaru"
+  },
+  "13": {
+    "t": "¡Maldita sea, ¿alguien me ayudará?!",
+    "c": "Subaru"
+  },
+  "14": {
+    "t": "—¡Oye, hermano! ¿Qué haces en un lugar como este?",
+    "c": "¿Quién?"
+  },
+  "15": {
+    "t": "¿Eh?",
+    "c": "Subaru"
+  },
+  "16": {
+    "t": "Q-qué demonios es este carruaje de dragón, ¿¡es tan llamativo que da vergüenza!?",
+    "c": "Subaru"
+  },
+  "17": {
+    "t": "¿Necesitas un aventón?",
+    "c": "Al"
+  },
+  "18": {
+    "t": "Tú eres... ¡del día de ayer...!",
+    "c": "Subaru"
+  },
+  "19": {
+    "t": "Este carruaje de dragón, lujoso hasta el punto de ser chillón, pertenecía a ese amo y sirviente de ayer."
+  },
+  "20": {
+    "t": "Con la chica del vestido y el hombre con casco, Subaru se dirige al castillo real en su carruaje de dragón..."
+  },
+  "21": {
+    "t": "Tuviste suerte, hermano. Agradece que fue una coincidencia.",
+    "c": "Al"
+  },
+  "22": {
+    "t": "Nosotros también íbamos de camino al castillo real por casualidad.",
+    "c": "Al"
+  },
+  "23": {
+    "t": "Ustedes también se dirigen al castillo... ¿para qué?",
+    "c": "Subaru"
+  },
+  "24": {
+    "t": "Solo puede haber una razón para ir al castillo real en un día como hoy.",
+    "c": "Niña de vestido rojo"
+  },
+  "25": {
+    "t": "Eso significa que... en verdad eres...",
+    "c": "Subaru"
+  },
+  "26": {
+    "t": "¿Eh? ¿No lo sabías?",
+    "c": "Al"
+  },
+  "27": {
+    "t": "Quien nos honra con su presencia no es nada menos que una de las candidatas al trono del Reino de Lugunica...",
+    "c": "Al"
+  },
+  "28": {
+    "t": "la única e inigualable Lady Priscilla Barielle.",
+    "c": "Al"
+  },
+  "29": {
+    "t": "¡¿Una candidata a la Selección Real...?! Tiene sentido, ¿pero por qué yo? No hay razón para tomarte la molestia de llevarme.",
+    "c": "Subaru"
+  },
+  "30": {
+    "t": "No es más que un capricho nacido de la diversión. Un mero pasatiempo.",
+    "c": "Priscilla"
+  },
+  "31": {
+    "t": "Traerte a la Selección Real hará que las cosas sean más \"interesantes\".",
+    "c": "Priscilla"
+  },
+  "32": {
+    "t": "I-interesantes, dices...",
+    "c": "Subaru"
+  },
+  "33": {
+    "t": "Todo en este mundo está dispuesto para conveniencia mía. Por lo tanto, el resultado de todas las cosas está determinado para beneficiarme.",
+    "c": "Priscilla"
+  },
+  "34": {
+    "t": "Así que simplemente elijo basándome en si me divierte o no.",
+    "c": "Priscilla"
+  },
+  "35": {
+    "t": "Bueno, en mi caso es solidaridad de paisanos, ya sabes.",
+    "c": "Al"
+  },
+  "36": {
+    "t": "—¿Eh?",
+    "c": "Subaru"
+  },
+  "37": {
+    "t": "¿Qué pasa con esa cara, eh? No me digas que no te has dado cuenta.",
+    "c": "Al"
+  },
+  "38": {
+    "t": "De que soy el único camarada que puede comprender tus penas, hermano.",
+    "c": "Al"
+  },
+  "39": {
+    "t": "—¿Eh?",
+    "c": "Subaru"
+  },
+  "40": {
+    "t": "Espera. ...Espera. ¿Comprender mis penas...? ¿Tú... en serio?",
+    "c": "Subaru"
+  },
+  "41": {
+    "t": "Entonces, ¿eso significa que este hombre también —igual que Subaru— fue convocado a este mundo como humano?"
+  },
+  "42": {
+    "t": "Normalmente, Subaru debería haberse alegrado muchísimo de conocer a alguien en su misma situación, pero..."
+  },
+  "43": {
+    "t": "Así es. A mí me convocaron hace ya dieciocho años... cuando tenía más o menos tu edad actual, hermano.",
+    "c": "Al"
+  },
+  "44": {
+    "t": "¡¿Di-dieciocho...?!",
+    "c": "Subaru"
+  },
+  "45": {
+    "t": "Al escuchar semejante y desconcertante cantidad de años, se quedó sin palabras."
+  },
+  "46": {
+    "t": "¿Sabes... la causa... o algo...?",
+    "c": "Subaru"
+  },
+  "47": {
+    "t": "Nél... la verdad no he estado buscando activamente la razón por la que me trajeron a este mundo. ...Estaba muy ocupado sobreviviendo.",
+    "c": "Al"
+  },
+  "48": {
+    "t": "Incluso después de todos esos años, no sabía cómo regresar, ni siquiera por qué había sido convocado..."
+  },
+  "49": {
+    "t": "Para colmo, estaban las cicatrices por todo el cuerpo de Al. ¿Acaso era tan duro vivir en otro mundo sin nadie en quien apoyarse...?"
+  },
+  "50": {
+    "t": "Subaru había tenido suerte. Si nunca hubiera conocido a Emilia, él también habría... Se dio cuenta de eso muy claramente."
+  },
+  "51": {
+    "t": "—Déjenme sola por un momento, y dos hombres se quedan sentados haciendo caras de miserables el uno frente al otro.",
+    "c": "Priscilla"
+  },
+  "52": {
+    "t": "Payasos que afirman que el otro lado de la Gran Catarata es su tierra natal... al menos hablen de algo que me entretenga más.",
+    "c": "Priscilla"
+  },
+  "53": {
+    "t": "¿Más allá de la Gran Catarata...?",
+    "c": "Subaru"
+  },
+  "54": {
+    "t": "¿No lo sabes? En los bordes del mapa continental, en las cuatro esquinas del mundo, la tierra se corta y allí yace un torrente de agua furioso que arrasa con todo... eso es la Gran Catarata.",
+    "c": "Priscilla"
+  },
+  "55": {
+    "t": "De vez en ch cuando hay quienes andan presumiento que vinieron de más allá, como tú y Al. Aunque la mayoría es pura tontería...",
+    "c": "Priscilla"
+  },
+  "56": {
+    "t": "Al es diferente. Puedo notarlo por intuición. Y tú... al parecer eres igual.",
+    "c": "Priscilla"
+  },
+  "57": {
+    "t": "Eres diferente a la chusma corriente que no puede decir nada más que mentiras aburridas. —Una rara y fina raza de payaso.",
+    "c": "Priscilla"
+  },
+  "58": {
+    "t": "...¿Es por eso también que me llevas al castillo real? ¿Porque soy un \"buen payaso\"?",
+    "c": "Subaru"
+  },
+  "59": {
+    "t": "En efecto. ¿Acaso no lo dije? Llevarte hará que las cosas sean \"interesantes\". Lo sé.",
+    "c": "Priscilla"
+  },
+  "60": {
+    "t": "—Pero si hay otra razón además de esa...",
+    "c": "Priscilla"
+  },
+  "61": {
+    "t": "Manzana, entonces.",
+    "c": "Priscilla"
+  },
+  "62": {
+    "t": "¿Te refieres al vendedor de Manzanas?",
+    "c": "Capitán Caballero Marcos"
+  },
+  "63": {
+    "t": "Efectivamente. Uno de esos payasos patéticos cuya suprema misión es ofrecerte Manzanas rojas, agridulces.",
+    "c": "Priscilla"
+  },
+  "64": {
+    "t": "¡¿Qué...?!",
+    "c": "Subaru"
+  },
+  "65": {
+    "t": "Entendido. Todos ya están esperando adentro. Por favor, dense prisa.",
+    "c": "Capitán Caballero Marcos"
+  },
+  "66": {
+    "t": "Hacer esperar a la chusma común también es prueba de mi superioridad.",
+    "c": "Priscilla"
+  },
+  "67": {
+    "t": "—Guiado por Priscilla, Subaru llegó a la sala del trono. Y allí él..."
+  },
+  "68": {
+    "t": "—El castillo real, sala del trono — día."
+  },
+  "69": {
+    "t": "Cuando Subaru y los demás cruzaron la puerta, se encontraron en la sala del trono."
+  },
+  "70": {
+    "t": "Era un espacio magnífico y resplandeciente, pavimentado con baldosas de mármol y una alfombra roja."
+  },
+  "71": {
+    "t": "Y de pie en el centro de la sala estaba..."
+  },
+  "72": {
+    "t": "—¿Subaru...?",
+    "c": "Emilia"
+  },
+  "73": {
+    "t": "¿Por qué...?",
+    "c": "Emilia"
+  },
+  "74": {
+    "t": "Um, Emilia... yo...",
+    "c": "Subaru"
+  },
+  "75": {
+    "t": "Hmph. ¿Qué pasa, desgraciado?",
+    "c": "Priscilla"
+  },
+  "77": {
+    "t": "¡¿Pero qué...?!",
+    "c": "Subaru"
+  },
+  "78": {
+    "t": "Mirando con tanta intensidad a mi sirvienta... ¿ha pasado algo, imbécil?",
+    "c": "Priscilla"
+  },
+  "79": {
+    "t": "¡¿Qué...?! ¡S-suéltame! ¡Emilia-tan va a malinterpretar las cosas!",
+    "c": "Subaru"
+  },
+  "80": {
+    "t": "Va~aya, va~aya, Lady Priscilla. Debo disculparme por el terrible problema que el sirviente de mi hogar le ha causado esta vez.",
+    "c": "Roswaal"
+  },
+  "81": {
+    "t": "Hmph. Conque el charlatán mayor ha venido a dar ínfulas.",
+    "c": "Priscilla"
+  },
+  "82": {
+    "t": "Bueno, no importa. Gracias al espectáculo retorcido de ese payaso y ese imbécil de allá, logré ahuyentar el aburrimiento del viaje bastante bien.",
+    "c": "Priscilla"
+  },
+  "83": {
+    "t": "¿Por qué...? ¿Por qué está Subaru aquí?",
+    "c": "Emilia"
+  },
+  "84": {
+    "t": "Te lo dije, ¿verdad? Que esperaras allí obedientemente. ¿Acaso no te acuerdas?",
+    "c": "Emilia"
+  },
+  "85": {
+    "t": "Me acuerdo. Claro que me acuerdo. Pero yo...",
+    "c": "Subaru"
+  },
+  "86": {
+    "t": "—Todos, guarden silencio, por favor. Los miembros del Consejo de Sabios van a entrar ahora.",
+    "c": "Capitán Caballero Marcos"
+  },
+  "87": {
+    "t": "El Consejo de Sabios... ellos son los que gobiernan el país en lugar del rey, ¿verdad...?",
+    "c": "Subaru"
+  },
+  "88": {
+    "t": "Hola. Nos vamos a alinear por allá, hermano.",
+    "c": "Al"
+  },
+  "89": {
+    "t": "¿Puedo formarme yo también?",
+    "c": "Subaru"
+  },
+  "90": {
+    "t": "Yo creo que sí~. Será divertido, así que puedes acompañar a ese caballero de ahí.",
+    "c": "Roswaal"
+  },
+  "91": {
+    "t": "¡Espera, Roswaal! Si a Subaru se le permite estar presente en un lugar así, él...",
+    "c": "Emilia"
+  },
+  "92": {
+    "t": "Lady Emilia, el consejo va a comenzar. Al centro, si es tan amable.",
+    "c": "Roswaal"
+  },
+  "93": {
+    "t": "—¡Subaru! Definitivamente... vamos a hablar muy bien de esto más tarde, ¿entendido?",
+    "c": "Emilia"
+  },
+  "94": {
+    "t": "Emilia, Priscilla y dos más —cuatro chicas en total—"
+  },
+  "95": {
+    "t": "dan un paso al frente ante el trono vacante."
+  },
+  "96": {
+    "t": "Así que esas cuatro de ahí son las participantes de la Selección Real... las candidatas para ser el próximo rey.",
+    "c": "Subaru"
+  },
+  "97": {
+    "t": "Y como para rodear a las candidatas por ambos lados,"
+  },
+  "98": {
+    "t": "los funcionarios civiles y nobles formaron una línea a la derecha, mientras que los oficiales militares y caballeros formaron otra a la izquierda."
+  },
+  "99": {
+    "t": "—La fila a la que se unió Subaru fue la de la izquierda."
+  },
+  "100": {
+    "t": "La fila donde estaban formados los caballeros."
+  },
+  "101": {
+    "t": "—Subaru.",
+    "c": "Reinhard"
+  },
+  "102": {
+    "t": "Sabía que vendrías. Cuando escuché que la Lady Emilia asistiría, pensé que serías el primero en aparecer.",
+    "c": "Reinhard"
+  },
+  "103": {
+    "t": "¡Reinhard! ¡Te he estado buscando!",
+    "c": "Subaru"
+  },
+  "104": {
+    "t": "Jo, jo, Subaru-kyun.",
+    "c": "Chica con orejas de gato"
+  },
+  "105": {
+    "t": "¿Tú también?",
+    "c": "Subaru"
+  },
+  "106": {
+    "t": "¿Qué pasa, Subaru? ¿Así que lo conocías?",
+    "c": "Reinhard"
+  },
+  "107": {
+    "t": "¿É-él...? ¿No querrás decir...?",
+    "c": "Subaru",
+    "b": [
+      [
+        "¿Las orejas de gato?",
+        "No me digas que llamaste «él» a esta tierna criatura con orejas de gato, ¿o sí?"
+      ],
+      [
+        "¿Te refieres a Al?",
+        "Ah, te refieres a Al, ¿verdad? ¿Verdad? ¡Dime que a eso te refieres!"
+      ]
+    ]
+  },
+  "108": {
+    "t": "Sí. Ferris... o mejor dicho, el caballero Felix Argyle. A pesar de las apariencias, es un hombre excelente.",
+    "c": "Reinhard"
+  },
+  "109": {
+    "t": "¡¿Estás bromeando?! ¡Luciendo así, con orejas de gato y todo, y resulta que es un chico... para quién es todo esto, eh!",
+    "c": "Subaru"
+  },
+  "110": {
+    "t": "Aunque nya digas eso, Subaru-kyun, el que fue y malinterpretó todo solito fuiste tú, nya.",
+    "c": "Ferris"
+  },
+  "111": {
+    "t": "—Disculpen.",
+    "c": "¿Quién?"
+  },
+  "112": {
+    "t": "¡Que en realidad sea un chico... para quién se supone que es eso!",
+    "c": "Subaru"
+  },
+  "113": {
+    "t": "No estoy seguro de lo que nya quieres decir, pe~ro no lo se~. El que está equivocado es quien va y malinterpreta por su cuenta, nya.",
+    "c": "Ferris"
+  },
+  "114": {
+    "t": "—Disculpen.",
+    "c": "¿Quién?"
+  },
+  "115": {
+    "t": "Permítanme pasar.",
+    "c": "Julius"
+  },
+  "116": {
+    "t": "—¡! ¡T-tú eres el de ayer...!",
+    "c": "Subaru"
+  },
+  "117": {
+    "t": "Mh... con que eres tú.",
+    "c": "Julius"
+  },
+  "118": {
+    "t": "Grrr...",
+    "c": "Subaru"
+  },
+  "119": {
+    "t": "Subaru, de repente pusiste cara de amargura. ¿Qué pasa?",
+    "c": "Reinhard",
+    "b": [
+      [
+        "No me cae bien.",
+        "De donde vengo, cuando encuentras un bicho llamado «rival de amores», esta es la cara que se supone debes poner."
+      ],
+      [
+        "Me saca de quicio.",
+        "De donde vengo, así es como miramos fijamente y espantamos a los niños bonitos y presumidos."
+      ]
+    ]
+  },
+  "120": {
+    "t": "No te lo tomes como algo personal, Julius. Subaru tiene la costumbre de hacerse el pequeño así para medir a alguien que acaba de conocer.",
+    "c": "Reinhard"
+  },
+  "121": {
+    "t": "No había ninguna intención oculta detrás de esa cara hace un rato. ¿Podrías dejar de inventarme trasfondos tan mañosos?",
+    "c": "Subaru"
+  },
+  "122": {
+    "t": "No importa, Reinhard. También es deber de un caballero mostrar un calibre acorde a su posición y conducta.",
+    "c": "Julius"
+  },
+  "123": {
+    "t": "—Permítanme presentarme una vez más.",
+    "c": "Julius"
+  },
+  "124": {
+    "t": "Soy Julius Juukulius, de la Guardia Real. Espero que lleguemos a conocernos mejor.",
+    "c": "Julius"
+  },
+  "125": {
+    "t": "Entonces, si me permite el atrevimiento—",
+    "c": "Capitán Caballero Marcos"
+  },
+  "126": {
+    "t": "Yo, Marcos, capitán de la Guardia Real, presidiré los procedimientos.",
+    "c": "Capitán Caballero Marcos"
+  },
+  "127": {
+    "t": "El asunto comenzó hace aproximadamente medio año, cuando el difunto rey y el resto de la familia real fallecieron uno tras otro—",
+    "c": "Capitán Caballero Marcos"
+  },
+  "128": {
+    "t": "—¿Pero qué pasa?",
+    "c": "¿Quién?"
+  },
+  "129": {
+    "t": "Entiendo que quiera hacer avanzar la discusión de forma clara y ordenada, Capitán, pero yo también soy una mujer ocupada.",
+    "c": "¿Quién?"
+  },
+  "130": {
+    "t": "Lady Anastasia...",
+    "c": "Capitán Caballero Marcos"
+  },
+  "131": {
+    "t": "En Kararagi decimos que el tiempo y el dinero tienen el mismo valor, ¿sabe?",
+    "c": "Anastasia"
+  },
+  "132": {
+    "t": "Vaya... ¿acento de Kansai? Me tienes que estar jodiendo.",
+    "c": "Subaru"
+  },
+  "133": {
+    "t": "Aparentemente en ese país occidental, Kararagi, ese acento es totalmente normal, hermano.",
+    "c": "Al"
+  },
+  "134": {
+    "t": "Un buen punto.",
+    "c": "¿Quién?"
+  },
+  "135": {
+    "t": "Lady Crusch. Que la cabeza de la casa Karsten diga algo así...",
+    "c": "Capitán Caballero Marcos"
+  },
+  "136": {
+    "t": "Valorar la formalidad es importante, pero también es cierto que el tiempo es finito.",
+    "c": "Crusch"
+  },
+  "137": {
+    "t": "Deberíamos abordar la razón por la que fuimos reunidos sin demora.",
+    "c": "Crusch"
+  },
+  "138": {
+    "t": "Aunque puedo adivinar la razón general.",
+    "c": "Crusch"
+  },
+  "139": {
+    "t": "Como era de esperarse de la cabeza de la familia del duque Karsten.",
+    "c": "Anciano de barba blanca"
+  },
+  "140": {
+    "t": "¿Ya comprende el significado de esta citación?",
+    "c": "Anciano de barba blanca"
+  },
+  "141": {
+    "t": "Sí, Lord Miklotov.",
+    "c": "Crusch"
+  },
+  "142": {
+    "t": "¿Un banquete, acaso?",
+    "c": "Crusch"
+  },
+  "143": {
+    "t": "Quizá seamos rivales eventualmente, pero si compartimos una mesa e intercambiamos copas, naturalmente llegaremos a conocer el carácter de los demás, y así...",
+    "c": "Crusch"
+  },
+  "144": {
+    "t": "...No, ese no es el caso.",
+    "c": "Sabio Miklotov"
+  },
+  "145": {
+    "t": "Ferris, eso no fue lo que me dijiste.",
+    "c": "Crusch"
+  },
+  "146": {
+    "t": "Ay, cielos, miau.",
+    "c": "Ferris"
+  },
+  "147": {
+    "t": "Todo lo que dijo Ferri-chan fue: «Tal vez estén celebrando un banquete o algo, miau», ¿no es así?",
+    "c": "Ferris"
+  },
+  "148": {
+    "t": "Ya veo. Entonces fui demasiado impaciente.",
+    "c": "Crusch"
+  },
+  "149": {
+    "t": "Mis disculpas. Permítanme retractarme de lo que acabo de decir.",
+    "c": "Crusch"
+  },
+  "150": {
+    "t": "Ahora, ahora.",
+    "c": "Anastasia"
+  },
+  "151": {
+    "t": "Incluso si Crusch-san se echa para atrás, mi opinión no va a cambiar.",
+    "c": "Anastasia"
+  },
+  "152": {
+    "t": "No hay necesidad de repasar las cosas superficiales sobre la Selección Real ahora; todos ya lo saben. ¿No es así?",
+    "c": "Anastasia"
+  },
+  "153": {
+    "t": "C-creo que aún deberíamos escuchar con atención...",
+    "c": "Emilia"
+  },
+  "154": {
+    "t": "Lo siento, pero no estaba pidiendo tu opinión, linda.",
+    "c": "Anastasia"
+  },
+  "155": {
+    "t": "¡¿Qué...?!",
+    "c": "Subaru"
+  },
+  "156": {
+    "t": "Tú... qué pasa con esa actitud—",
+    "c": "Subaru"
+  },
+  "157": {
+    "t": "¡Jajaja!",
+    "c": "Al"
+  },
+  "158": {
+    "t": "¡No sé nada de nada sobre la Selección Real, así que tal vez quiera escuchar lo que sigue!",
+    "c": "Al"
+  },
+  "159": {
+    "t": "Lady Priscilla, escuché que él es su caballero... ¿Le ha explicado la Selección Real?",
+    "c": "Sabio Miklotov"
+  },
+  "160": {
+    "t": "A ustedes les encantan los discursos largos, así que lo harían tanto si lo hubiera hecho como si no, ¿verdad? Continúa, Marcos.",
+    "c": "Priscilla"
+  },
+  "161": {
+    "t": "...Entonces volvamos al asunto en cuestión.",
+    "c": "Capitán Caballero Marcos"
+  },
+  "162": {
+    "t": "La razón por la cual todos ustedes que poseen las cualificaciones de Sacerdotisa del Dragón han sido reunidos aquí es una profecía recién inscrita en la Piedra de la Historia del Dragón.",
+    "c": "Capitán Caballero Marcos"
+  },
+  "163": {
+    "t": "Dice: «Cinco que pueden convertirse en los guías de una nueva nación: elijan a una sacerdotisa de entre ellos y enfrenten el pacto con el dragón».",
+    "c": "Capitán Caballero Marcos"
+  },
+  "164": {
+    "t": "¿Cinco personas...?",
+    "c": "Subaru"
+  },
+  "165": {
+    "t": "Sí. Cinco.",
+    "c": "Reinhard"
+  },
+  "166": {
+    "t": "En la actualidad, solo hay cuatro candidatas; la Selección Real ni siquiera había comenzado todavía.",
+    "c": "Reinhard"
+  },
+  "167": {
+    "t": "Pero hoy, la historia se moverá—",
+    "c": "Reinhard"
+  },
+  "168": {
+    "t": "¿La historia... se mueve...?",
+    "c": "Subaru"
+  },
+  "169": {
+    "t": "¡Caballero Reinhard van Astrea! ¡Preséntese!",
+    "c": "Capitán Caballero Marcos"
+  },
+  "170": {
+    "t": "¡Sí, señor!",
+    "c": "Reinhard"
+  },
+  "171": {
+    "t": "Entonces, Reinhard, da tu informe.",
+    "c": "Capitán Caballero Marcos"
+  },
+  "172": {
+    "t": "Reinhard van Astrea, de la Guardia Real, informa la conclusión de su misión.",
+    "c": "Reinhard"
+  },
+  "173": {
+    "t": "La quinta y última Sacerdotisa del Dragón y candidata al trono ha sido encontrada.",
+    "c": "Reinhard"
+  },
+  "174": {
+    "t": "Aquella a quien miraré con respeto como rey—",
+    "c": "Reinhard"
+  },
+  "175": {
+    "t": "Su nombre es Lady Felt.",
+    "c": "Reinhard"
+  },
+  "176": {
+    "t": "No te ofendas, Julius. Esta es la forma de saludar de Subaru.",
+    "c": "Reinhard"
+  },
+  "177": {
+    "t": "¡Esa es una suposición demasiado optimista!",
+    "c": "Subaru"
+  },
+  "178": {
+    "t": "Nah, creo que arrastrarme a esa conversación es demasiado.",
+    "c": "Al"
+  },
+  "179": {
+    "t": "¡Lo sé! ¡Déjame escapar de la realidad un poco más!",
+    "c": "Subaru"
+  },
+  "180": {
+    "t": "Sí... Ferris, también conocido como el caballero Felix Argyle. A pesar de su apariencia, es un gran hombre.",
+    "c": "Reinhard"
+  }
+}

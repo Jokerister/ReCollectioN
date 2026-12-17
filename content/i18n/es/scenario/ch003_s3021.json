@@ -1,0 +1,945 @@
+{
+  "89552": {
+    "t": "――――",
+    "c": "Guardia gordo"
+  },
+  "62867": {
+    "t": "――――",
+    "c": "Jefe de celda"
+  },
+  "55779": {
+    "t": "――――",
+    "c": "Subaru"
+  },
+  "40262": {
+    "t": "――――。",
+    "c": "Subaru"
+  },
+  "37585": {
+    "t": "――――。",
+    "c": "Rem"
+  },
+  "47296": {
+    "t": "――！",
+    "c": "Subaru"
+  },
+  "72214": {
+    "t": "――――。",
+    "c": "Prisionero calvo"
+  },
+  "61304": {
+    "t": "――――。",
+    "c": "Subaru"
+  },
+  "1": {
+    "t": "――Subaru murió en la celda de castigo la séptima noche. Cuando recobró el sentido, estaba en la sala de visitas."
+  },
+  "2": {
+    "t": "――Prisión Gilmore: Sala de Visitas - Día"
+  },
+  "3": {
+    "t": "――Me sorprendí muchísimo, muchísimo, cuando supe que Subaru había sido arrestado de repente.",
+    "c": "Emilia"
+  },
+  "4": {
+    "t": "¡No importa lo que digan, yo creo que Subaru nunca haría algo así!",
+    "c": "Emilia"
+  },
+  "5": {
+    "t": "――Ah.",
+    "c": "Subaru"
+  },
+  "6": {
+    "t": "……¿Subaru?",
+    "c": "Emilia"
+  },
+  "7": {
+    "t": "Se toca la cara. Toca su cuello. Una sensación fría: el collar está ahí."
+  },
+  "8": {
+    "t": "――El dolor espantoso y el entumecimiento regresan de golpe, junto con el terror de su vida siendo destrozada a mordiscos."
+  },
+  "9": {
+    "t": "Guh, eh……! Gl-, ughhhhh……!",
+    "c": "Subaru"
+  },
+  "10": {
+    "t": "¡¿Subaru?! ¡Oh, no! ¡Subaru está...!",
+    "c": "Emilia"
+  },
+  "11": {
+    "t": "¡Subaru-kun! ¡Alguien! ¡Alguien, por favor vengan! ¡Subaru-kun está...!",
+    "c": "Rem"
+  },
+  "12": {
+    "t": "Qué cosa......! ¡Si vuelven a ensuciar la sala de visitas, les prohíbo las visitas!",
+    "c": "Guardia de prisión delgado"
+  },
+  "13": {
+    "t": "H, Hmph......! ¡Escuchen bien, no esperen una próxima vez!",
+    "c": "Guardia de prisión delgado"
+  },
+  "14": {
+    "t": "……Sí, sí, entendido. Disculpen por causar problemas......",
+    "c": "Subaru"
+  },
+  "15": {
+    "t": "No digas cosas así...... ¿Estás realmente bien, Subaru?",
+    "c": "Emilia"
+  },
+  "16": {
+    "t": "……Sí, estoy bien. Estoy totalmente bien, solo me mareé un poco.",
+    "c": "Subaru"
+  },
+  "17": {
+    "t": "Pero estabas sentado...",
+    "c": "Emilia"
+  },
+  "18": {
+    "t": "Es solo una forma de hablar, ya sabes. Jaja, jajaja......",
+    "c": "Subaru"
+  },
+  "19": {
+    "t": "Al responder en ese tono, la realidad se impone poco a poco. ――Que ha usado el 'Regreso por Muerte'."
+  },
+  "20": {
+    "t": "(Este intercambio... es el momento exacto en que Emilia y Rem vinieron a verme por primera vez...)",
+    "c": "Subaru"
+  },
+  "21": {
+    "t": "(¿Morí de nuevo...? ¿Y me mandaron de vuelta a este momento...)",
+    "c": "Subaru"
+  },
+  "22": {
+    "t": "(En la celda de castigo, escuché un alboroto a media noche, y de repente el collar se activó...)",
+    "c": "Subaru"
+  },
+  "23": {
+    "t": "(¿Alguien me observaba a través de la ventanilla de la puerta?)",
+    "c": "Subaru"
+  },
+  "24": {
+    "t": "¿Quién demonios era ese...?",
+    "c": "Subaru"
+  },
+  "25": {
+    "t": "(No hay forma de que fuera un accidente. Fui asesinado. Usaron el collar para hacerlo...)",
+    "c": "Subaru"
+  },
+  "26": {
+    "t": "(Pero, ¿quién diablos haría algo así? ¿Dónde me gané un enemigo tan grande?)",
+    "c": "Subaru"
+  },
+  "27": {
+    "t": "Maldición, no puedo ordenar mis pensamientos......",
+    "c": "Subaru"
+  },
+  "28": {
+    "t": "De verdad estás en tu límite, ¿no...? Subaru, ¿hay algo en lo que podamos ayudar?",
+    "c": "Emilia"
+  },
+  "29": {
+    "t": "¡Rem vendrá a visitar todos los días! Pero solo eso no me tranquiliza......",
+    "c": "Rem"
+  },
+  "30": {
+    "t": "Sí, agradezco cómo se sienten ustedes dos. ……De todos modos, quiero salir de aquí.",
+    "c": "Subaru"
+  },
+  "31": {
+    "t": "Soy inocente. Alguien me tendió una trampa. ¡Quiero demostrarlo!",
+    "c": "Subaru"
+  },
+  "32": {
+    "t": "¡Por favor, sáquenme de aquí lo antes posible!",
+    "c": "Subaru"
+  },
+  "33": {
+    "t": "Subaru...... Sí, entiendo. No eres el tipo de persona que haría algo así.",
+    "c": "Emilia"
+  },
+  "34": {
+    "t": "Ahora mismo, Roswaal-sama está trabajando en una reinvestigación del incidente. Por favor, esperen solo un poco más.",
+    "c": "Rem"
+  },
+  "35": {
+    "t": "Sí, cuento con ustedes. ¡No puedo dejar que termine en un lugar como este!",
+    "c": "Subaru"
+  },
+  "36": {
+    "t": "――Tras usar el 'Regreso por Muerte', Subaru comienza a investigar qué llevó a su muerte."
+  },
+  "37": {
+    "t": "――Pasillo de la Prisión Gilmore - Día"
+  },
+  "38": {
+    "t": "De todos modos, hay dos problemas frente a mí ahora mismo.",
+    "c": "Subaru",
+    "b": [
+      [
+        "¿Por qué me mataron?",
+        "¿Por qué demonios me asesinaron...?"
+      ],
+      [
+        "¿Quién es el culpable?",
+        "¿Quién es el culpable en primer lugar...?"
+      ]
+    ]
+  },
+  "39": {
+    "t": "Honestamente, no veo por qué alguien querría matarme estando yo encerrado en la cárcel.",
+    "c": "Subaru"
+  },
+  "40": {
+    "t": "Además, ¿quién me mató? ¿Hay alguien que se beneficie de matarme?",
+    "c": "Subaru"
+  },
+  "41": {
+    "t": "Sea como sea, tiene que conllevar un riesgo enorme. Cometer un asesinato en un lugar sin escapatoria como este......",
+    "c": "Subaru"
+  },
+  "42": {
+    "t": "Hum......",
+    "c": "Subaru"
+  },
+  "43": {
+    "t": "¿Será hora de trabajar...? No tengo muchas ganas dada la situación, pero no puedo holgazanear......",
+    "c": "Subaru"
+  },
+  "44": {
+    "t": "――Patio de la Prisión Gilmore - Día"
+  },
+  "45": {
+    "t": "¡Casi es hora del descanso! ¡Échenle ganas hasta el final!",
+    "c": "Guardia de prisión delgado"
+  },
+  "46": {
+    "t": "¡El temido pintado de paredes......!",
+    "c": "Subaru"
+  },
+  "47": {
+    "t": "Que se reinicie el progreso de mi trabajo anterior y tener que hacerlo todo de nuevo es bastante brutal......!",
+    "c": "Subaru"
+  },
+  "48": {
+    "t": "Me hace sentir como si estuviera apilando piedras a la orilla del río Sanzu.",
+    "c": "Subaru"
+  },
+  "49": {
+    "t": "En serio, ¿por qué terminaron las cosas así......!",
+    "c": "Subaru"
+  },
+  "50": {
+    "t": "Pensándolo bien, estoy encerrado por un crimen que no cometí......",
+    "c": "Subaru"
+  },
+  "51": {
+    "t": "El solo hecho de estar aquí ya es una anomalía, lo que significa que alguien ya sacaba provecho de esto en esta etapa......",
+    "c": "Subaru"
+  },
+  "52": {
+    "t": "Hay una razón para matarme......",
+    "c": "Subaru"
+  },
+  "53": {
+    "t": "Entonces, el culpable que desea eso es......",
+    "c": "Subaru"
+  },
+  "54": {
+    "t": "¡Prisionero 459! ¿Qué estás soñando despierto? ¡¿Quieres trabajar durante tu descanso?!",
+    "c": "Guardia de prisión delgado"
+  },
+  "55": {
+    "t": "¡Ay nanita! ¡Volveré al trabajo!",
+    "c": "Subaru"
+  },
+  "56": {
+    "t": "Uf... Por fin la hora del descanso. Ah, estoy agotado...",
+    "c": "Subaru"
+  },
+  "57": {
+    "t": "Me encantaría tomar un respiro, pero esta no es una situación en la que pueda relajarme...",
+    "c": "Subaru"
+  },
+  "58": {
+    "t": "El tiempo de descanso es limitado. Para usarlo de forma eficaz...",
+    "c": "Subaru",
+    "b": [
+      [
+        "Ir con un amigo",
+        "No sirve de nada atormentarme solo. ¿Debería ir a hablar con Otto o Ricardo y los demás?"
+      ],
+      [
+        "Quedarse quieto",
+        "No, primero no debo entrar en pánico y en su lugar ordenar mis pensamientos."
+      ]
+    ]
+  },
+  "59": {
+    "t": "Sí... Las acciones hablan más que las palabras, después de todo. ¡A mover esas piernas, Natsuki Subaru!",
+    "c": "Subaru"
+  },
+  "60": {
+    "t": "――Subaru contempla la idea de recopilar información. Su destino es..."
+  },
+  "61": {
+    "t": "――Patio de la Prisión Gilmore - Día"
+  },
+  "62": {
+    "t": "Ya que está decidido, ¿con quién debería hablar...? Si mal no recuerdo, el grupo de Otto y el de Ricardo están trabajando en diferentes áreas hoy.",
+    "c": "Subaru"
+  },
+  "63": {
+    "t": "Si voy, solo puedo elegir a uno. ¿Quién sería más confiable en un momento así...?",
+    "c": "Subaru",
+    "b": [
+      [
+        "Otto",
+        "Otto... Como terminó arrastrado a esto conmigo, tal vez haya notado algo."
+      ],
+      [
+        "Ricardo y los demás",
+        "Ricardo y los demás... La fuerza bruta es en lo que confías en un apuro."
+      ]
+    ]
+  },
+  "64": {
+    "t": "Debería contar con alguien ingenioso, como un mercader. ¿No era la pintura de la pared oeste hoy?",
+    "c": "Subaru"
+  },
+  "65": {
+    "t": "Subaru se dirige a la pared oeste para buscar la ayuda de Otto."
+  },
+  "66": {
+    "t": "Prisión Gilmore, Patio de Ejercicios - Día"
+  },
+  "67": {
+    "t": "A ver... Otto debería estar por aquí en alguna parte...",
+    "c": "Subaru"
+  },
+  "68": {
+    "t": "Oye, ¿qué estás haciendo? ¡Esta no es tu área asignada!",
+    "c": "Guardia de prisión delgado"
+  },
+  "69": {
+    "t": "¡Ay nanita!",
+    "c": "Subaru"
+  },
+  "70": {
+    "t": "Eres el número 459... ¿Por qué estás aquí?",
+    "c": "Guardia de prisión delgado"
+  },
+  "71": {
+    "t": "Esto, bueno... Solo tenía un asunto por aquí.",
+    "c": "Subaru"
+  },
+  "72": {
+    "t": "(Mierda. Solo vine a buscar a Otto, no quería llamar la atención de un guardia.)",
+    "c": "Subaru"
+  },
+  "73": {
+    "t": "¿Holgazaneando? La tienes fácil, ¿no? Si tienes tanto tiempo libre, te daré más trabajo.",
+    "c": "Guardia de prisión delgado"
+  },
+  "74": {
+    "t": "N-No estaba holgazaneando... Además, se supone que ahora es la hora del descanso, ¿no?",
+    "c": "Subaru"
+  },
+  "75": {
+    "t": "¡No me contestes! ¡Si digo que estás holgazaneando, estás holgazaneando!",
+    "c": "Guardia de prisión delgado"
+  },
+  "76": {
+    "t": "E-Eso es muy injusto—",
+    "c": "Subaru"
+  },
+  "77": {
+    "t": "(No, si le contesto, me fichará. Y entonces me matarán de nuevo—)",
+    "c": "Subaru"
+  },
+  "78": {
+    "t": "Chirrido, chirrido.",
+    "c": "Rata"
+  },
+  "79": {
+    "t": "¿Mh?",
+    "c": "Guardia de prisión delgado"
+  },
+  "80": {
+    "t": "¡Iiih! ¡Un ratón! ¡Fuera! ¡Lárgate de aquí!",
+    "c": "Guardia de prisión delgado"
+  },
+  "81": {
+    "t": "¡Squee, squee, squee!",
+    "c": "Rata"
+  },
+  "82": {
+    "t": "¡Guau! ¡N-no te acerques por aquí!",
+    "c": "Guardia de prisión delgado"
+  },
+  "83": {
+    "t": "¿Q-Qué es esto?",
+    "c": "Subaru"
+  },
+  "84": {
+    "t": "Espera, ¿ese guardia le tenía miedo a un ratón de verdad?",
+    "c": "Subaru"
+  },
+  "85": {
+    "t": "Bueno, un hámster o algo así, claro, pero casi nadie dice que le gusten los ratones.",
+    "c": "Subaru"
+  },
+  "86": {
+    "t": "¿Squeak?",
+    "c": "Rata"
+  },
+  "87": {
+    "t": "De cualquier forma, gracias por la ayuda, Duque Ratón. Te lo agradezco.",
+    "c": "Subaru"
+  },
+  "88": {
+    "t": "En efecto. Salió mejor de lo que esperaba.",
+    "c": "Otto"
+  },
+  "89": {
+    "t": "Espera, ¿Otto? Dices que salió bien... ¿entonces este ratón?",
+    "c": "Subaru"
+  },
+  "90": {
+    "t": "Sí, se lo pedí. Le pedí que corriera por los pies de ese caballero.",
+    "c": "Otto"
+  },
+  "91": {
+    "t": "Ya veo, con razón apareció en un momento tan oportuno.",
+    "c": "Subaru"
+  },
+  "92": {
+    "t": "Amigo, de verdad me salvaste... Gracias. No sé qué habría pasado si no...",
+    "c": "Subaru"
+  },
+  "93": {
+    "t": "No seas tan dramático... Estamos aquí para ayudarnos cuando tenemos problemas.",
+    "c": "Otto"
+  },
+  "94": {
+    "t": "Ayudarnos cuando tenemos problemas, eh. *Sniff*, esa es una buena frase...",
+    "c": "Subaru"
+  },
+  "95": {
+    "t": "¡¿E-Estás llorando?! ¡Qué pasa, Natsuki-san! ¡Eso no es para nada propio de ti!",
+    "c": "Otto"
+  },
+  "96": {
+    "t": "No... jaja... Si te arrojan a un lugar como este, dejas de ser tú mismo, ¿verdad?",
+    "c": "Subaru"
+  },
+  "97": {
+    "t": "Bueno, supongo que eso podría ser cierto. Es natural sentirse deprimido cuando te acosan tanto los prisioneros como los guardias.",
+    "c": "Otto"
+  },
+  "98": {
+    "t": "¡Pero no podemos dejar que nos derroten en un lugar así! ¡Verdad, Natsuki-san!",
+    "c": "Otto"
+  },
+  "99": {
+    "t": "S-Sí... tienes razón. ¡Tienes toda la razón!",
+    "c": "Subaru"
+  },
+  "100": {
+    "t": "¡No hicimos nada...! ¡Después de todo, somos inocentes!",
+    "c": "Subaru"
+  },
+  "101": {
+    "t": "¡Exacto! ¡Trabajemos juntos y superemos esta difícil situación!",
+    "c": "Otto"
+  },
+  "102": {
+    "t": "¡Sí! ...A todo esto, ¿alguna vez has sentido que tu vida corría peligro desde que viniste a esta prisión?",
+    "c": "Subaru"
+  },
+  "103": {
+    "t": "No creo que 'peligro para tu vida' sea un tema del que hables como si fuera una ocurrencia tardía...",
+    "c": "Otto"
+  },
+  "104": {
+    "t": "Y sinceramente, si hablas de peligro físico, lo siento constantemente por las miradas de los guardias y prisioneros...",
+    "c": "Otto"
+  },
+  "105": {
+    "t": "No, no así, más bien como... no, ni siquiera sé si hay una diferencia yo mismo...",
+    "c": "Subaru"
+  },
+  "106": {
+    "t": "¿Tuviste algún tipo de experiencia peligrosa?",
+    "c": "Otto"
+  },
+  "107": {
+    "t": "No, no sé explicarlo muy bien...",
+    "c": "Subaru"
+  },
+  "108": {
+    "t": "Ah, hablando de esto, ¿la hora del descanso ya terminó...?",
+    "c": "Subaru"
+  },
+  "109": {
+    "t": "Por ahora, quedémonos callados y seamos prisioneros modelo hasta que el margrave Mathers haga algo al respecto.",
+    "c": "Otto"
+  },
+  "110": {
+    "t": "Sí, tienes razón. Pero voy a seguir suplicando mi inocencia.",
+    "c": "Subaru"
+  },
+  "111": {
+    "t": "¡Por supuesto, yo soy igual!",
+    "c": "Otto"
+  },
+  "112": {
+    "t": "(Otto en realidad no sabe nada... Bueno, apenas es el segundo día, después de todo...)",
+    "c": "Subaru"
+  },
+  "113": {
+    "t": "(Le pedí a Emilia y a los demás que volvieran a investigar, pero la situación no ha cambiado mucho desde la última vez.)",
+    "c": "Subaru"
+  },
+  "114": {
+    "t": "(El lugar donde me mataron... La razón por la que me enviaron a la celda de castigo probablemente fue porque me metí en una pelea con ese tipo jefe de prisión.)",
+    "c": "Subaru"
+  },
+  "115": {
+    "t": "(¿Podría estar involucrado ese tipo en esto...?)",
+    "c": "Subaru"
+  },
+  "116": {
+    "t": "(No, eso probablemente sea sacar conclusiones precipitadas.)",
+    "c": "Subaru"
+  },
+  "117": {
+    "t": "(Pero no hay duda de que la celda de castigo es un lugar donde es fácil matarme...)",
+    "c": "Subaru"
+  },
+  "118": {
+    "t": "(Es mejor no causar ningún problema con ese tipo...)",
+    "c": "Subaru"
+  },
+  "119": {
+    "t": "(De todos modos, no hay nadie con quien pueda hablar de esto en esta etapa...)",
+    "c": "Subaru"
+  },
+  "120": {
+    "t": "Subaru decide ordenar sus pensamientos. Entonces, lo que llama su atención es..."
+  },
+  "121": {
+    "t": "Prisión Gilmore, Patio de Ejercicios - Día"
+  },
+  "122": {
+    "t": "¡Buen trabajo, jefe! ¿Quieres que te masajee los hombros?",
+    "c": "Prisionero delgado"
+  },
+  "123": {
+    "t": "No lo necesito. Haz tus propias cosas tú mismo. Asegúrate de descansar durante la hora del descanso.",
+    "c": "Jefe de celda"
+  },
+  "124": {
+    "t": "(Ese es el jefe de la prisión... Otra vez con sus achichincles... ¿Por qué un tipo así es tan admirado por todos a su alrededor?)",
+    "c": "Subaru"
+  },
+  "125": {
+    "t": "Oye, número 231. No veo al número 408, ¿sabes dónde está?",
+    "c": "Guardia de prisión delgado"
+  },
+  "126": {
+    "t": "¿Él? Cayó enfermo con fiebre esta mañana. Debería estar en la enfermería. Deberían haberlo reportado.",
+    "c": "Jefe de celda"
+  },
+  "127": {
+    "t": "Ya veo, entendido. Iré a revisar.",
+    "c": "Guardia de prisión delgado"
+  },
+  "128": {
+    "t": "(La respuesta del guardia también es normal... O sea, ¿de verdad lo están tratando como a un ser humano?)",
+    "c": "Subaru"
+  },
+  "129": {
+    "t": "(Supongo que ser el jefe de la celda significa que lo tienen en alta estima...)",
+    "c": "Subaru"
+  },
+  "130": {
+    "t": "(...Mi causa de muerte la última vez fue electrocución por el collar, pero antes de eso, me enviaron a la celda de castigo por una pelea con él.)",
+    "c": "Subaru"
+  },
+  "131": {
+    "t": "(¿Debería considerar eso como el detonante de mi muerte también?)",
+    "c": "Subaru"
+  },
+  "132": {
+    "t": "(No creo que los ojos que me observaban desde afuera en aquel entonces fueran los de ese tipo...)",
+    "c": "Subaru"
+  },
+  "133": {
+    "t": "(No sé si están relacionados. En primer lugar, como fui electrocutado por el collar, el culpable está en una posición que le permite controlar el collar.)",
+    "c": "Subaru"
+  },
+  "134": {
+    "t": "(Si alguien con control sobre los collares está involucrado, entonces alguien relacionado con la prisión es sospechoso. Y tal vez las personas cercanas a ellos también estén involucradas...)",
+    "c": "Subaru"
+  },
+  "135": {
+    "t": "(...¿Estoy sacando conclusiones precipitadas?)",
+    "c": "Subaru"
+  },
+  "136": {
+    "t": "(Pero no hay duda de que la celda de castigo es un lugar donde es fácil matarme.)",
+    "c": "Subaru"
+  },
+  "137": {
+    "t": "(Es mejor no causar ningún problema con ese tipo...)",
+    "c": "Subaru"
+  },
+  "138": {
+    "t": "—Celda de Subaru, noche"
+  },
+  "139": {
+    "t": "(Esta es la cuarta noche... Todo está ocurriendo exactamente igual que la última vez. Nada ha cambiado...)",
+    "c": "Subaru"
+  },
+  "140": {
+    "t": "(Por ahora, estoy siendo cuidadoso con mi comportamiento para no destacar, pero no puedo decir que eso sea suficiente...)",
+    "c": "Subaru"
+  },
+  "141": {
+    "t": "(Pensando en la última vez, tengo que evitar a toda costa ser enviado a la celda de castigo. Para lograrlo...)",
+    "c": "Subaru"
+  },
+  "142": {
+    "t": "...¿Qué pasa?",
+    "c": "Jefe de celda"
+  },
+  "143": {
+    "t": "¿Ah?",
+    "c": "Subaru"
+  },
+  "144": {
+    "t": "Es molesto que se me queden mirando. Si tienes algo que decir, dilo.",
+    "c": "Jefe de celda"
+  },
+  "145": {
+    "t": "Ah, no, mala mía. Es solo que, estamos en la misma celda, pero apenas hablamos, ¿verdad? Solo me siento un poco inquieto.",
+    "c": "Subaru"
+  },
+  "146": {
+    "t": "Ya que tengo la oportunidad, ¿puedo preguntarte algo?",
+    "c": "Subaru",
+    "b": [
+      [
+        "¿Cuándo llegaste aquí?",
+        "¿Has estado aquí mucho tiempo?"
+      ],
+      [
+        "¿Cuál era tu trabajo?",
+        "¿Qué hacías antes de venir aquí?"
+      ]
+    ]
+  },
+  "147": {
+    "t": "No tengo intención de compartir la historia de mi vida. Todos aquí tienen sus propias circunstancias para terminar en este lugar.",
+    "c": "Jefe de celda"
+  },
+  "148": {
+    "t": "Aunque, en una prisión, intercambiar viejas historias es una forma de matar el tiempo, supongo.",
+    "c": "Jefe de celda"
+  },
+  "149": {
+    "t": "No intento ser entrometido ni nada. Es solo por pura curiosidad.",
+    "c": "Subaru"
+  },
+  "150": {
+    "t": "Eres el jefe de la celda, todos parecen respetarte e incluso los guardias te tratan con normalidad. Así que, solo me preguntaba si había una razón para eso...",
+    "c": "Subaru"
+  },
+  "151": {
+    "t": "Soy el número 231. Eso es todo lo que soy, nada más y nada menos.",
+    "c": "Jefe de celda"
+  },
+  "152": {
+    "t": "Estoy aquí ahora... eso es todo lo que hay al respecto.",
+    "c": "Jefe de celda"
+  },
+  "153": {
+    "t": "...Eres bastante filosófico. No puedo evitar ser tan distante.",
+    "c": "Subaru"
+  },
+  "154": {
+    "t": "Eso he oído. Escuché que te has estado quejando de una acusación falsa con la doncella que viene a visitarte todos los días. Los guardias estaban refunfuñando al respecto.",
+    "c": "Jefe de celda"
+  },
+  "155": {
+    "t": "Es la verdad. Ni Otto ni yo lo hicimos. Alguien nos tendió una trampa.",
+    "c": "Subaru"
+  },
+  "156": {
+    "t": "Esa es tu responsabilidad por haber caído en la trampa. No busques las razones de las injusticias del mundo en quienes te rodean. Hazte responsable de ti mismo.",
+    "c": "Jefe de celda"
+  },
+  "157": {
+    "t": "¡¿Qué dijiste...?!",
+    "c": "Subaru"
+  },
+  "158": {
+    "t": "¿Qué? ¿Quieres pelear?",
+    "c": "Jefe de celda"
+  },
+  "159": {
+    "t": "(Vaya, espera, no lo hagas... Si le respondo aquí, será una repetición de la última vez...)",
+    "c": "Subaru"
+  },
+  "160": {
+    "t": "—. Está bien. La gente tiene diferentes formas de pensar. No llevemos esto más lejos.",
+    "c": "Subaru"
+  },
+  "161": {
+    "t": "Es la primera vez que estamos de acuerdo en algo.",
+    "c": "Jefe de celda"
+  },
+  "162": {
+    "t": "(No parece un villano total, pero definitivamente se siente como si cargara con algo...)",
+    "c": "Subaru"
+  },
+  "163": {
+    "t": "(Como dijo el viejo, todos tienen sus propias circunstancias, pero uno pensaría que al menos daría un nombre...)",
+    "c": "Subaru"
+  },
+  "164": {
+    "t": "(Independientemente de si está relacionado conmigo, definitivamente es alguien de quien cuidarse...)",
+    "c": "Subaru"
+  },
+  "165": {
+    "t": "No tengo ni idea... ¿Qué gano matándome?",
+    "c": "Subaru"
+  },
+  "166": {
+    "t": "Y de todos modos, ¿cuál es la razón para esforzarse tanto en matar a alguien que ya está encerrado en prisión?",
+    "c": "Subaru"
+  },
+  "167": {
+    "t": "Incluso si son de un bando opuesto en la Selección Real, son buenas personas, ¡así que deberían estar dispuestos a ayudarme en una situación como esta...!",
+    "c": "Subaru"
+  },
+  "168": {
+    "t": "—Con la esperanza de contar con Ricardo, Subaru se dirige al muro sur."
+  },
+  "169": {
+    "t": "—Patio de ejercicios de la Prisión de Gilmore, de día"
+  },
+  "170": {
+    "t": "Ugh, esto es un fastidio...",
+    "c": "Subaru"
+  },
+  "171": {
+    "t": "Escuché que estaba trabajando por aquí hoy, pero es más difícil encontrar a alguien cuando realmente lo buscas.",
+    "c": "Subaru"
+  },
+  "172": {
+    "t": "Oye, tú. ¿Qué estás buscando?",
+    "c": "Prisionero calvo"
+  },
+  "173": {
+    "t": "Esta no es tu área asignada, ¿o sí?",
+    "c": "Prisionero delgado"
+  },
+  "174": {
+    "t": "No, lo sé. Solo estoy buscando a alguien.",
+    "c": "Subaru"
+  },
+  "175": {
+    "t": "¿Conocen a un tipo llamado Ricardo? Creo que está asignado a esta área.",
+    "c": "Subaru"
+  },
+  "176": {
+    "t": "¿Eh? Nunca he oído hablar de él. ¿Quién es?",
+    "c": "Prisionero calvo"
+  },
+  "177": {
+    "t": "¿No será ese tipo? El semi-humano que llegó el otro día...",
+    "c": "Prisionero delgado"
+  },
+  "178": {
+    "t": "¡Sí, ese es! ¡El tipo con la voz muy fuerte!",
+    "c": "Subaru"
+  },
+  "179": {
+    "t": "Oh. Si es él, creo que...",
+    "c": "Prisionero calvo"
+  },
+  "180": {
+    "t": "¡Ni hablar! ¿Crees que te lo diríamos?",
+    "c": "Prisionero delgado"
+  },
+  "181": {
+    "t": "¿Eh? Vamos, eso no es justo. No sean así.",
+    "c": "Subaru"
+  },
+  "182": {
+    "t": "¿No es justo? ¡No me hagas reír! ¿Por qué demonios deberíamos ayudarte con algo?",
+    "c": "Prisionero calvo"
+  },
+  "183": {
+    "t": "¿Qué le pasa a este tipo? Parece tener un problema con lo que decimos.",
+    "c": "Prisionero delgado"
+  },
+  "184": {
+    "t": "Eso parece.",
+    "c": "Prisionero calvo"
+  },
+  "185": {
+    "t": "¡Esperen, esperen, cálmense! ¡¿Por qué son tan agresivos?!",
+    "c": "Subaru"
+  },
+  "186": {
+    "t": "No pareces entender la posición en la que estás.",
+    "c": "Prisionero calvo"
+  },
+  "187": {
+    "t": "La primera lección es la más importante. Te la enseñaremos.",
+    "c": "Prisionero delgado"
+  },
+  "188": {
+    "t": "¡Váyanse al diablo, no inventen acusaciones raras!",
+    "c": "Subaru"
+  },
+  "189": {
+    "t": "Qué mal, novato. Por aquí, la fuerza lo es todo.",
+    "c": "Prisionero calvo"
+  },
+  "190": {
+    "t": "Así es como funciona. Deberías culpar a tu propia debilidad.",
+    "c": "Prisionero delgado"
+  },
+  "191": {
+    "t": "Jo jo, ¿la fuerza lo es todo? Bueno, he aprendido algo interesante hoy.",
+    "c": "¿Quién?"
+  },
+  "192": {
+    "t": "En ese caso, no les importaría si uso un poco de fuerza para arreglar las cosas, ¿verdad?",
+    "c": "Ricardo"
+  },
+  "193": {
+    "t": "¡Gah! ¡T-tú!",
+    "c": "Prisionero delgado"
+  },
+  "194": {
+    "t": "¡Ricardo! ¡Viniste! ¡Te estuve buscando por todas partes!",
+    "c": "Subaru"
+  },
+  "195": {
+    "t": "Oh, parece que te has metido en problemas, chico.",
+    "c": "Ricardo"
+  },
+  "196": {
+    "t": "—¿Necesitas una mano?",
+    "c": "Ricardo"
+  },
+  "197": {
+    "t": "Maldición, no me gusta este tipo. ¡Pagarás por esto, chucho!",
+    "c": "Prisionero calvo"
+  },
+  "198": {
+    "t": "¡Tch!",
+    "c": "Prisionero delgado"
+  },
+  "199": {
+    "t": "G-gracias, Ricardo... Sabía que podía contar con un tipo grande como tú.",
+    "c": "Subaru"
+  },
+  "200": {
+    "t": "¡Gahahaha! ¡No me sentiría tan feliz por ser llamado confiable solo por eso!",
+    "c": "Ricardo"
+  },
+  "201": {
+    "t": "De todos modos, chico, ¿qué haces en un lugar como este?",
+    "c": "Ricardo"
+  },
+  "202": {
+    "t": "¡Oh, cierto! Te estaba buscando.",
+    "c": "Subaru"
+  },
+  "203": {
+    "t": "En realidad, hay algo de lo que quería hablar contigo. Si es posible...",
+    "c": "Subaru"
+  },
+  "204": {
+    "t": "Espera un segundo, chico.",
+    "c": "Ricardo"
+  },
+  "205": {
+    "t": "Tengo curiosidad por lo que tienes que decir, pero parece que será mejor dejarlo para otra ocasión.",
+    "c": "Ricardo"
+  },
+  "206": {
+    "t": "¿Eh? ¿Por qué?",
+    "c": "Subaru"
+  },
+  "207": {
+    "t": "Mira hacia allá. Los guardias nos están vigilando de cerca por el alboroto de hace un momento.",
+    "c": "Ricardo"
+  },
+  "208": {
+    "t": "¡Si nos quedamos más tiempo, quién sabe qué dirán!",
+    "c": "Ricardo"
+  },
+  "209": {
+    "t": "Ugh, supongo que tienes razón...",
+    "c": "Subaru"
+  },
+  "210": {
+    "t": "Entonces nos vemos luego. Gracias por la ayuda, Ricardo.",
+    "c": "Subaru"
+  },
+  "211": {
+    "t": "No hay de qué. No hice nada que merezca agradecimiento.",
+    "c": "Ricardo"
+  },
+  "212": {
+    "t": "¡Nos vemos!",
+    "c": "Ricardo"
+  },
+  "213": {
+    "t": "Maldición, ese era mi único descanso. ¿Todo fue en vano?",
+    "c": "Subaru"
+  },
+  "214": {
+    "t": "—No sirve de nada darle vueltas. Necesito despejar la mente.",
+    "c": "Subaru"
+  },
+  "215": {
+    "t": "Le pedí a Emilia y a los demás que investigaran de nuevo, pero la situación no es muy distinta a la vez anterior.",
+    "c": "Subaru"
+  },
+  "216": {
+    "t": "El lugar donde me mataron... la razón por la que me enviaron a la celda de castigo probablemente fue porque me peleé con el jefe de la celda.",
+    "c": "Subaru"
+  },
+  "217": {
+    "t": "¿Podría ser que ese viejo esté involucrado...?",
+    "c": "Subaru"
+  },
+  "218": {
+    "t": "No, probablemente me esté adelantando a los hechos.",
+    "c": "Subaru"
+  },
+  "219": {
+    "t": "Pero no cabe duda de que la celda de castigo es el lugar más fácil para que me maten...",
+    "c": "Subaru"
+  },
+  "220": {
+    "t": "Mejor evito cualquier problema con ese viejo...",
+    "c": "Subaru"
+  },
+  "55452": {
+    "t": "Otto……",
+    "c": "Subaru"
+  },
+  "10417": {
+    "t": "Guh……!",
+    "c": "Subaru"
+  }
+}

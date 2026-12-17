@@ -1,0 +1,442 @@
+{
+  "40": {
+    "t": "¿¿¿?",
+    "c": "Rem"
+  },
+  "65": {
+    "t": "――！?",
+    "c": "Subaru"
+  },
+  "41091": {
+    "t": "…………",
+    "c": "Niña con coletas"
+  },
+  "84271": {
+    "t": "............",
+    "c": "Subaru"
+  },
+  "1": {
+    "t": "--Subaru reflexiona sobre cómo derrotar al misterioso agresor. Es entonces cuando recuerda la existencia del Santo de la Espada, Reinhard."
+  },
+  "2": {
+    "t": "--Calle principal de la capital - Día"
+  },
+  "3": {
+    "t": "Llegué a la capital a salvo, pero... Aun así, ¿a dónde se supone que debo ir para encontrarlo?",
+    "c": "Subaru"
+  },
+  "4": {
+    "t": "Sigo llamándolo mi mejor amigo, pero ni siquiera sé dónde vive...",
+    "c": "Subaru"
+  },
+  "5": {
+    "t": "Quién sabe, tal vez si lo llamo, simplemente aparezca...",
+    "c": "Subaru",
+    "b": [
+      [
+        "Llamarlo",
+        "Más vale intentarlo. ¡Ayúdame, Rein!"
+      ],
+      [
+        "No llamarlo",
+        "De ninguna manera, no importa lo ridículamente poderoso que sea, no aparecerá solo porque lo llamé. Tengo que hacer esto de la manera honesta y constante..."
+      ]
+    ]
+  },
+  "6": {
+    "t": "Hola, Subaru. ¿Me llamaste?",
+    "c": "Reinhard"
+  },
+  "7": {
+    "t": "¡¿Ni siquiera había terminado de llamar?!",
+    "c": "Subaru"
+  },
+  "8": {
+    "t": "¡¿No es un poco pronto para que aparezcas?!",
+    "c": "Subaru"
+  },
+  "9": {
+    "t": "Ciertamente, yo tampoco esperaba reunirme con Subaru tan pronto.",
+    "c": "Reinhard"
+  },
+  "10": {
+    "t": "...Bueno, lo que sea. Me ahorra la molestia de buscarte...",
+    "c": "Subaru"
+  },
+  "11": {
+    "t": "En realidad, Reinhard. Tengo un gran favor que pedirte...",
+    "c": "Subaru"
+  },
+  "12": {
+    "t": "Entendido. Ayudaré.",
+    "c": "Reinhard"
+  },
+  "13": {
+    "t": "¡Ni siquiera he explicado nada todavía!",
+    "c": "Subaru"
+  },
+  "14": {
+    "t": "Saber que estás en problemas es suficiente para mí. Además, tenemos prisa, ¿no?",
+    "c": "Reinhard"
+  },
+  "15": {
+    "t": "Es súper útil que seas tan perceptivo, pero ¿eres algún tipo de psíquico o algo así?",
+    "c": "Subaru"
+  },
+  "16": {
+    "t": "No estoy del todo seguro de qué es un psíquico, pero si un amigo me pide ayuda, le prestaré toda la asistencia que pueda.",
+    "c": "Reinhard"
+  },
+  "17": {
+    "t": "Toda la asistencia... espera, ¡no! ¡Si me detengo a señalar cada pequeña cosa, el día se habrá terminado!",
+    "c": "Subaru"
+  },
+  "18": {
+    "t": "Te explicaré los detalles en el camino, pero de todos modos, necesito que vengas conmigo a la mansión de Roswaal.",
+    "c": "Subaru"
+  },
+  "19": {
+    "t": "Si nos dirigimos a la mansión del Margrave Mathers, tomará algo de tiempo llegar en carruaje de dragón. ¿Te importaría sostenerte de mí?",
+    "c": "Reinhard"
+  },
+  "20": {
+    "t": "¿Eh? Espera, un segundo. ¿Por qué me estás metiendo debajo de tu brazo?",
+    "c": "Subaru"
+  },
+  "21": {
+    "t": "Tengo un muy mal presentimiento sobre esta situación, ¿sabes?",
+    "c": "Subaru"
+  },
+  "22": {
+    "t": "Aquí vamos.",
+    "c": "Reinhard"
+  },
+  "23": {
+    "t": "A-aquí vamos, no querrás decir...",
+    "c": "Subaru"
+  },
+  "24": {
+    "t": "¡¡Waaaaaaaaaaah!!",
+    "c": "Subaru"
+  },
+  "25": {
+    "t": "--Bajo el brazo de Reinhard, Subaru se dirige hacia el dominio Mathers. Esperándolo allí estaba..."
+  },
+  "26": {
+    "t": "--Bosque - Día"
+  },
+  "27": {
+    "t": "Subaru, entraremos al dominio Mathers en breve.",
+    "c": "Reinhard"
+  },
+  "28": {
+    "t": "¡¿D-de verdad?!",
+    "c": "Subaru"
+  },
+  "29": {
+    "t": "¿Qué pasa, Subaru? Tienes una mirada de total desconcierto en el rostro.",
+    "c": "Reinhard"
+  },
+  "30": {
+    "t": "¡Por supuesto que luzco desconcertado!",
+    "c": "Subaru"
+  },
+  "31": {
+    "t": "¡¿Por qué corres a pie y aun así llegas más rápido que una carroza de dragón?!",
+    "c": "Subaru"
+  },
+  "32": {
+    "t": "Aun así, me contuve bastante para que tú, que acabas de recuperarte, no sufrieras mareos.",
+    "c": "Reinhard"
+  },
+  "33": {
+    "t": "¿A esto lo llamas contenerte? Si hubieras ido en serio, probablemente empezarías a curvar el espacio... ¡¿Mercado?!",
+    "c": "Subaru"
+  },
+  "34": {
+    "t": "Ah, esta zona me resulta familiar. Si mal no recuerdo, está cerca de la Aldea Arlam...",
+    "c": "Subaru"
+  },
+  "35": {
+    "t": "¿Qué significa esto, invitado?",
+    "c": "¿Quién?"
+  },
+  "36": {
+    "t": "¡¿Esa voz...?!",
+    "c": "Subaru"
+  },
+  "37": {
+    "t": "Aun después de irte, has vuelto directo... ¡Exactamente qué es lo que—!",
+    "c": "Rem",
+    "b": [
+      [
+        "¡Es un malentendido!",
+        "¡E-espera, Rem! Lo tienes todo mal..."
+      ],
+      [
+        "Es Reinhard",
+        "¡Espera! Yo tampoco quería volver tan rápido, pero es porque Reinhard es demasiado rápido..."
+      ]
+    ]
+  },
+  "38": {
+    "t": "¡Sin excusas! No puedo dejarte pasar...",
+    "c": "Rem"
+  },
+  "39": {
+    "t": "Mis disculpas. Tenemos un poco de prisa.",
+    "c": "Reinhard"
+  },
+  "41": {
+    "t": "¡Oye, estás bien! ¡Te lanzaron hacia atrás con bastante fuerza!",
+    "c": "Subaru"
+  },
+  "42": {
+    "t": "Ella no es tan frágil como para que tengas que preocuparte, Subaru.",
+    "c": "Reinhard"
+  },
+  "43": {
+    "t": "Aunque tendré que explicarle la situación más tarde.",
+    "c": "Reinhard"
+  },
+  "44": {
+    "t": "—Subaru y Reinhard llegan a la Aldea Arlam. Reinhard baja a Subaru, y llegan al bosque adyacente a la aldea..."
+  },
+  "45": {
+    "t": "—Dentro del bosque, de día"
+  },
+  "46": {
+    "t": "Oh, esa niña es... ¡de la aldea...! Oye, ¿qué haces en un lugar así?",
+    "c": "Subaru"
+  },
+  "47": {
+    "t": "¿Eh?",
+    "c": "Niña con coletas"
+  },
+  "48": {
+    "t": "Eso es una barrera para alejar a las Mabestias. No deberías jugar con ella.",
+    "c": "Reinhard"
+  },
+  "49": {
+    "t": "—!? ¡Iik!",
+    "c": "Niña con coletas"
+  },
+  "50": {
+    "t": "Salió corriendo con cara de estar aterrada...",
+    "c": "Subaru"
+  },
+  "51": {
+    "t": "...... Parece que la asusté...",
+    "c": "Reinhard"
+  },
+  "52": {
+    "t": "Bueno, es normal que te espantes si dos tipos grandes te hablan mientras intentas hacer una travesura.",
+    "c": "Subaru"
+  },
+  "53": {
+    "t": "Puede que tengas razón... Dime, Subaru, ¿podrías ponerte detrás de mí, por favor?",
+    "c": "Reinhard"
+  },
+  "54": {
+    "t": "Eh, ¿por qué...?",
+    "c": "Subaru"
+  },
+  "55": {
+    "t": "Grrrrrrr...",
+    "c": "Monstruo perro"
+  },
+  "56": {
+    "t": "Ugh... ¡ese perrito claramente no tiene buenas intenciones...!",
+    "c": "Subaru"
+  },
+  "57": {
+    "t": "Una Mabestia tipo perro... un Ulgarm.",
+    "c": "Reinhard"
+  },
+  "58": {
+    "t": "Uuuuu...",
+    "c": "Ulgarm"
+  },
+  "59": {
+    "t": "Rrrrrrr...!",
+    "c": "Ulgarm"
+  },
+  "60": {
+    "t": "Había una gran cantidad de ellos. Me alegra haberlos notado gracias a ti, Subaru.",
+    "c": "Reinhard",
+    "b": [
+      [
+        "Pánico",
+        "¡¿Es este momento para dar las gracias?! ¡¿Estamos completamente rodeados?!"
+      ],
+      [
+        "Confiar en él",
+        "¡Pues listo, trabajo terminado! Reinhard, cuento contigo."
+      ]
+    ]
+  },
+  "61": {
+    "t": "No hay de qué preocuparse. El control de plagas es uno de mis deberes.",
+    "c": "Reinhard"
+  },
+  "62": {
+    "t": "Me encargaré de ellos con esto.",
+    "c": "Reinhard"
+  },
+  "63": {
+    "t": "Por supuesto. Después de todo, para eso vine aquí.",
+    "c": "Reinhard"
+  },
+  "64": {
+    "t": "Me encargaré de ellos con esto.",
+    "c": "Reinhard"
+  },
+  "66": {
+    "t": "¡O-oh, ya veo...! ¡Vas a arrojar esa rama de árbol para apelar a sus instintos caninos y llamar su atención, verdad!",
+    "c": "Subaru"
+  },
+  "67": {
+    "t": "Ciertamente se te ocurren ideas interesantes, Subaru.",
+    "c": "Reinhard"
+  },
+  "68": {
+    "t": "Estaba pensando en usarla así—",
+    "c": "Reinhard"
+  },
+  "69": {
+    "t": "¡Awoooooooo!",
+    "c": "Ulgarm y otros"
+  },
+  "70": {
+    "t": "El destello producido por el Santo de la Espada creó un vórtice de luz, eliminando sin dejar rastro a las Mabestias que rodeaban a Subaru y a los demás."
+  },
+  "71": {
+    "t": "No, no estoy a tu nivel...",
+    "c": "Subaru"
+  },
+  "72": {
+    "t": "Terminé usándola de una forma para la que no estaba destinada. Lo siento...",
+    "c": "Reinhard"
+  },
+  "73": {
+    "t": "La rama de árbol que Reinhard usó como arma se hizo trizas y regresó a la tierra."
+  },
+  "74": {
+    "t": "Subaru tuvo la ilusión de que los espíritus menores que habitaban en los árboles parpadeaban, como si quisieran consolar al Santo de la Espada que se encontraba allí con aire de disculpa."
+  },
+  "75": {
+    "t": "Mierda, ni siquiera sé por dónde empezar a señalar esto, ya ni yo mismo puedo entenderlo...",
+    "c": "Subaru"
+  },
+  "76": {
+    "t": "Subaru, por ahora, creo que con esto basta.",
+    "c": "Reinhard"
+  },
+  "77": {
+    "t": "Si Reinhard lo dice, supongo que será así...",
+    "c": "Subaru"
+  },
+  "78": {
+    "t": "Haa, haa, haa...",
+    "c": "Rem"
+  },
+  "79": {
+    "t": "Q-qué es esto...? ¿Qué diablos pasó aquí?",
+    "c": "Rem"
+  },
+  "80": {
+    "t": "Ah, bueno... cómo debería explicar esto...",
+    "c": "Subaru"
+  },
+  "81": {
+    "t": "Pensé que había aparecido un número masivo de firmas de Mabestias y luego desaparecieron... ¿Fueron ustedes, invitados?",
+    "c": "Rem"
+  },
+  "82": {
+    "t": "Subaru me advirtió sobre el peligro en la aldea, y vine aquí por esa razón.",
+    "c": "Reinhard"
+  },
+  "83": {
+    "t": "Ah... cabello rojo ardiente y ojos azul cielo... ¡Además, la espada de un caballero con la garra de dragón grabada en la vaina...!",
+    "c": "Rem"
+  },
+  "84": {
+    "t": "¿Podría ser... el Santo de la Espada, Reinhard-sama?",
+    "c": "Rem"
+  },
+  "85": {
+    "t": "Me d-disculpo por mi rudeza anterior, aunque haya sido una situación repentina.",
+    "c": "Rem"
+  },
+  "86": {
+    "t": "No, soy yo quien debe disculparse por ser tan poco refinado como para arrojar a una dama por ahí.",
+    "c": "Reinhard"
+  },
+  "87": {
+    "t": "Además, como pueden ver, estoy ileso y me alegra saber que la aldea está protegida.",
+    "c": "Reinhard"
+  },
+  "88": {
+    "t": "Agradezco que hayas exterminado a las Mabestias.",
+    "c": "Rem"
+  },
+  "89": {
+    "t": "Pero... ¿exactamente qué negocios tienes con nuestra familia?",
+    "c": "Rem"
+  },
+  "90": {
+    "t": "No necesitas estar tan a la defensiva; no tengo intención de pelear.",
+    "c": "Reinhard"
+  },
+  "91": {
+    "t": "Ah, si debo expresar un deseo... ¿podrías escuchar lo que mi querido amigo Subaru tiene que decir?",
+    "c": "Reinhard"
+  },
+  "92": {
+    "t": "Si Subaru no me hubiera advertido, la aldea sin duda habría estado en peligro.",
+    "c": "Reinhard"
+  },
+  "93": {
+    "t": "¿E-es eso cierto?",
+    "c": "Rem"
+  },
+  "94": {
+    "t": "Hm... s-sí, supongo...",
+    "c": "Subaru"
+  },
+  "95": {
+    "t": "Parece que mi labor aquí ha terminado.",
+    "c": "Reinhard"
+  },
+  "96": {
+    "t": "Bien entonces, Subaru. Regresaré a la capital. Salúdame a Emilia-sama de mi parte.",
+    "c": "Reinhard"
+  },
+  "97": {
+    "t": "Es súper refrescante justo hasta el momento en que se va...",
+    "c": "Subaru"
+  },
+  "98": {
+    "t": "Mmm, ¿te importaría darme los detalles?",
+    "c": "Rem"
+  },
+  "99": {
+    "t": "Ah, sí, tienes razón. ¿P-puedo ir a la mansión entonces?",
+    "c": "Subaru"
+  },
+  "100": {
+    "t": "S-sí. Te guiaré...",
+    "c": "Rem"
+  },
+  "101": {
+    "t": "Y así, el incidente del ataque a la Mansión Roswaal llegó a su fin."
+  },
+  "102": {
+    "t": "Incluso si pides refuerzos, no darás ni un paso más allá de este punto.",
+    "c": "Rem"
+  },
+  "103": {
+    "t": "¡¿A quién iba a pedir refuerzos?! ¡Solo lo pensé en mi mente!",
+    "c": "Subaru"
+  }
+}

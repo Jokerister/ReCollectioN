@@ -1,0 +1,1310 @@
+{
+  "62883": {
+    "t": "――？",
+    "c": "Subaru"
+  },
+  "37159": {
+    "t": "――――",
+    "c": "Crusch"
+  },
+  "27448": {
+    "t": "――――",
+    "c": "Crusch"
+  },
+  "52353": {
+    "t": "――――",
+    "c": "Subaru"
+  },
+  "48663": {
+    "t": "――――",
+    "c": "Subaru"
+  },
+  "69871": {
+    "t": "――？",
+    "c": "Crusch"
+  },
+  "28487": {
+    "t": "――――",
+    "c": "Crusch"
+  },
+  "66453": {
+    "t": "――――",
+    "c": "Ferris"
+  },
+  "42978": {
+    "t": "――――",
+    "c": "Subaru"
+  },
+  "27228": {
+    "t": "――？",
+    "c": "Rem"
+  },
+  "72513": {
+    "t": "――――",
+    "c": "Rem"
+  },
+  "79485": {
+    "t": "――――",
+    "c": "Subaru"
+  },
+  "12266": {
+    "t": "――――",
+    "c": "Rem"
+  },
+  "1": {
+    "t": "—Esa noche, Subaru y Crusch bebieron juntos, solo los dos..."
+  },
+  "2": {
+    "t": "—Mansión de Crusch, Noche"
+  },
+  "3": {
+    "t": "—Natsuki Subaru.",
+    "c": "¿Quién?"
+  },
+  "4": {
+    "t": "¿Hm?",
+    "c": "Subaru"
+  },
+  "5": {
+    "t": "¿Me harías compañía un momento?",
+    "c": "¿Quién?",
+    "b": [
+      [
+        "¿A qué te refieres con compañía?",
+        "¿Hacerme compañía?"
+      ],
+      [
+        "¿Quién eres?",
+        "...No, no conozco a ninguna mujer tan hermosa y elegante."
+      ]
+    ]
+  },
+  "6": {
+    "t": "Ah... ¿Podrías ser Crusch-san?",
+    "c": "Subaru"
+  },
+  "7": {
+    "t": "Así es. ¿Qué pasa con eso?",
+    "c": "Crusch"
+  },
+  "8": {
+    "t": "Es que, esa ropa...",
+    "c": "Subaru"
+  },
+  "9": {
+    "t": "Ya veo. Es la primera vez que te muestro cómo me veo fuera de mis deberes, ¿no?",
+    "c": "Crusch"
+  },
+  "10": {
+    "t": "Nunca antes había usado este tipo de prendas. Pero no están nada mal como ropa de dormir.",
+    "c": "Crusch"
+  },
+  "11": {
+    "t": "Volviendo a mi primera pregunta... ¿tienes tiempo?",
+    "c": "Crusch"
+  },
+  "12": {
+    "t": "La brisa nocturna está fresca y agradable hoy.",
+    "c": "Crusch"
+  },
+  "13": {
+    "t": "Es una tarde perfecta para disfrutar de un trago mientras contemplamos el cielo nocturno.",
+    "c": "Crusch"
+  },
+  "14": {
+    "t": "...Aunque yo no puedo beber alcohol.",
+    "c": "Subaru"
+  },
+  "15": {
+    "t": "Puedes limitarte a tomar agua. Tampoco tengo la intención de beber lo suficiente como para embriagarme.",
+    "c": "Crusch"
+  },
+  "16": {
+    "t": "¿Cómo va el tratamiento de tu puerta mágica?",
+    "c": "Crusch"
+  },
+  "17": {
+    "t": "Ah—bueno, más o menos...",
+    "c": "Subaru"
+  },
+  "18": {
+    "t": "Va sobre ruedas...",
+    "c": "Subaru"
+  },
+  "19": {
+    "t": "Mmh.",
+    "c": "Crusch"
+  },
+  "20": {
+    "t": "Bueno, Ferris es un sanador excelente. Puedes dejarlo en sus manos.",
+    "c": "Crusch"
+  },
+  "21": {
+    "t": "...Tú también has estado muy ocupada todo este tiempo, Crusch-san.",
+    "c": "Subaru"
+  },
+  "22": {
+    "t": "Mi casa actualmente está reuniendo personas y bienes para cierto evento.",
+    "c": "Crusch"
+  },
+  "23": {
+    "t": "Además de eso, desde que se difundió la noticia de la Selección Real, las propuestas de matrimonio han estado llegando todos los días.",
+    "c": "Crusch"
+  },
+  "24": {
+    "t": "(¿Cierto evento? ¡¿Propuestas de matrimonio?! Ambos son temas que me intrigan, pero—)",
+    "c": "Subaru"
+  },
+  "25": {
+    "t": "(¿Sobre cuál debería preguntar?)",
+    "c": "Subaru",
+    "b": [
+      [
+        "Cierto evento",
+        "¿De qué trata ese evento?"
+      ],
+      [
+        "Propuestas de matrimonio",
+        "Propuestas de matrimonio... o sea que hablamos de casarse, ¿no?"
+      ]
+    ]
+  },
+  "26": {
+    "t": "¿Qué crees que es?",
+    "c": "Crusch"
+  },
+  "27": {
+    "t": "Esta mansión... últimamente parece que hay mucha gente y mercancía entrando y saliendo. ¿Tiene algo que ver con eso?",
+    "c": "Subaru"
+  },
+  "28": {
+    "t": "Eres inesperadamente perceptivo... No, si fuimos tan obvios al respecto, es natural que lo hayas notado.",
+    "c": "Crusch"
+  },
+  "29": {
+    "t": "Aun así, te atreves a indagar en nuestros asuntos sin pena, ¿eh?",
+    "c": "Crusch"
+  },
+  "30": {
+    "t": "Mi desfachatez natural y mi falta de tacto son mis mayores virtudes, ya sabes.",
+    "c": "Subaru"
+  },
+  "31": {
+    "t": "Entonces, ¿de qué trata ese evento?",
+    "c": "Subaru"
+  },
+  "32": {
+    "t": "¿Has oído cómo fue que Wilhelm pasó a estar a mi servicio?",
+    "c": "Crusch"
+  },
+  "33": {
+    "t": "¿Eh? No, no he oído nada...",
+    "c": "Subaru"
+  },
+  "34": {
+    "t": "¡Ah—!",
+    "c": "Ferris"
+  },
+  "35": {
+    "t": "¡¿Qué demonios hace Subaru-kyun aquí?! ¡Y Crusch-sama con unas ropas tan descuidadas!",
+    "c": "Ferris"
+  },
+  "36": {
+    "t": "¿Te parece extraño? No es diferente a cuando suelo beber contigo por la noche, ¿o sí?",
+    "c": "Crusch"
+  },
+  "37": {
+    "t": "¡Eso—es—exactamente de lo que hablo, no se vale! ¡Los hombres son unos lobos, nya!",
+    "c": "Ferris"
+  },
+  "38": {
+    "t": "Tú también eres un hombre, que conste...",
+    "c": "Subaru"
+  },
+  "39": {
+    "t": "Deja de decir tonterías, Ferris. Todos los presentes en la Selección Real saben a quién le pertenece el corazón de Natsuki Subaru.",
+    "c": "Crusch"
+  },
+  "40": {
+    "t": "Bueno, parece que ustedes dos tuvieron una pelea, ¿no?",
+    "c": "Ferris",
+    "b": [
+      [
+        "Quedarse en silencio",
+        "—!"
+      ],
+      [
+        "Negarlo",
+        "¡No tuvimos ninguna pelea!"
+      ]
+    ]
+  },
+  "41": {
+    "t": "¡Vaya, Subaru-kyun es tan fácil de leer que da risa!",
+    "c": "Ferris"
+  },
+  "42": {
+    "t": "—No bajes la mirada, Natsuki Subaru.",
+    "c": "Crusch",
+    "b": [
+      [
+        "Levantar la cabeza",
+        "...¿Eh?"
+      ],
+      [
+        "Mantener la cabeza baja",
+        "...Pero"
+      ]
+    ]
+  },
+  "43": {
+    "t": "Cuando actúas conforme a lo que crees que es correcto, ¿cuánto puedes lograr si vas mirando hacia abajo?",
+    "c": "Crusch"
+  },
+  "44": {
+    "t": "Levanta el rostro, mira al frente y extiende la mano.",
+    "c": "Crusch"
+  },
+  "45": {
+    "t": "No quiero pensar en ti como en un enemigo insignificante.",
+    "c": "Crusch"
+  },
+  "46": {
+    "t": "Si Crusch-sama lo dice, supongo que no hay de otra, nya.",
+    "c": "Ferris"
+  },
+  "47": {
+    "t": "En fin, Subaru-kyun, más te vale hacer las pases con Emilia-sama muy pronto.",
+    "c": "Ferris"
+  },
+  "48": {
+    "t": "Lo que puedas hacer por ella, lo que seas capaz de hacer...",
+    "c": "Ferris"
+  },
+  "49": {
+    "t": "Esfuérzate al máximo y entrégate por completo a ella.",
+    "c": "Ferris"
+  },
+  "50": {
+    "t": "¿Qué es lo que puedo hacer...?",
+    "c": "Subaru"
+  },
+  "51": {
+    "t": "—Algo que solo Natsuki Subaru puede hacer."
+  },
+  "52": {
+    "t": "Un fuerte latido resonó en el pecho de Subaru. Se sintió como una revelación divina, algo de lo que por fin se había dado cuenta."
+  },
+  "53": {
+    "t": "...Si es algo que yo puedo hacer.",
+    "c": "Subaru"
+  },
+  "54": {
+    "t": "Entonces existe.",
+    "c": "Subaru"
+  },
+  "55": {
+    "t": "Si es algo que solo yo puedo hacer, entonces existe. Ah, claro que sí. Nadie tenía que decírmelo.",
+    "c": "Subaru"
+  },
+  "56": {
+    "t": "La única y máxima arma que solo Subaru poseía. —Desde el principio, había estado en las manos de Subaru."
+  },
+  "57": {
+    "t": "Con una sensación similar a la de unas nubes oscuras disipándose, Subaru halló certeza en medio de la confusión de su corazón."
+  },
+  "197": {
+    "t": "—La posada, habitación de Subaru, noche."
+  },
+  "198": {
+    "t": "No puedo dormir...",
+    "c": "Subaru"
+  },
+  "199": {
+    "t": "Su preocupación por Emilia y su impaciencia ahuyentan el sueño obstinadamente. No deja de dar vueltas en la cama de un lado a otro."
+  },
+  "200": {
+    "t": "Apunta rápido, sol de la mañana. Ya no necesita más tiempo para pensar. Lo único que Subaru necesita es llevar a la acción la conclusión que ha imaginado."
+  },
+  "201": {
+    "t": "¿Subaru-kun, puedo pasar?",
+    "c": "Rem"
+  },
+  "202": {
+    "t": "Hay unos golpes en la puerta. Levanta la vista y ve a Rem, asomándose medio cuerpo por el umbral."
+  },
+  "203": {
+    "t": "No podía dormir, así que...",
+    "c": "Rem"
+  },
+  "204": {
+    "t": "Entonces, ¿estaría bien si hablamos por un momento?",
+    "c": "Rem",
+    "b": [
+      [
+        "Yo también quiero hablar",
+        "Ya veo. ¿Tú también, Rem?"
+      ],
+      [
+        "Quiero escucharte",
+        "Claro. Yo tampoco podía dormir. Pensé que esta era una buena oportunidad para preguntarte sobre muchas cosas."
+      ]
+    ]
+  },
+  "205": {
+    "t": "Como te enteraste a través del vínculo de sentidos compartidos, debes estar increíblemente preocupada por la mansión también, ¿verdad?",
+    "c": "Subaru"
+  },
+  "206": {
+    "t": "Sí.",
+    "c": "Rem"
+  },
+  "207": {
+    "t": "Por supuesto que me preocupo por todos, pero...",
+    "c": "Rem"
+  },
+  "208": {
+    "t": "Hay una persona más por la que Rem está preocupada...",
+    "c": "Rem"
+  },
+  "209": {
+    "t": "¿Eh? ¿Dijiste algo?",
+    "c": "Subaru"
+  },
+  "210": {
+    "t": "No.",
+    "c": "Rem"
+  },
+  "211": {
+    "t": "Oye, está bien. De verdad.",
+    "c": "Subaru"
+  },
+  "212": {
+    "t": "No sé qué es lo que se interpone en nuestro camino ahora mismo, pero...",
+    "c": "Subaru"
+  },
+  "213": {
+    "t": "Nuestro equipo no es del tipo de gente débil que se rendiría tan fácilmente.",
+    "c": "Subaru"
+  },
+  "214": {
+    "t": "Regresaremos pronto y yo me encargaré de todo.",
+    "c": "Subaru"
+  },
+  "215": {
+    "t": "Subaru le dedica una sonrisa especialmente brillante, como para aliviar aunque sea un poco la presión que carga Rem y hacer que se sienta tranquila."
+  },
+  "216": {
+    "t": "Como siempre, las palabras de Subaru no tienen fundamento. No ofrece ninguna solución concreta al difícil problema. Y aun así..."
+  },
+  "217": {
+    "t": "Sí.",
+    "c": "Rem"
+  },
+  "218": {
+    "t": "—Rem cree en ti, Subaru-kun.",
+    "c": "Rem"
+  },
+  "219": {
+    "t": "Con una mirada de alivio, como si hubiera ganado la lealtad de un vasto ejército, Rem le sonríe."
+  },
+  "220": {
+    "t": "Al darse cuenta de que la está mirando, cautivado por esa sonrisa, Subaru se sonroja y mira hacia otro lado."
+  },
+  "221": {
+    "t": "Había dicho algo vergonzoso y recibió una afirmación igual de vergonzosa. Incapaz de continuar de inmediato, Subaru le da la espalda."
+  },
+  "222": {
+    "t": "Al ver a Subaru así, sin importar lo que Rem pensara..."
+  },
+  "223": {
+    "t": "ella se presionó suavemente contra su espalda."
+  },
+  "224": {
+    "t": "—!? ¿R-Rem-san? Um... ¿tengo algo que quiero preguntar!?",
+    "c": "Subaru"
+  },
+  "225": {
+    "t": "¿Por qué, exactamente, te estás aferrando a mí...?",
+    "c": "Subaru"
+  },
+  "226": {
+    "t": "...Porque quería hacerlo.",
+    "c": "Rem"
+  },
+  "227": {
+    "t": "¿Eh? Espera... esta sensación es...",
+    "c": "Subaru"
+  },
+  "228": {
+    "t": "Es el mismo tipo de tratamiento de puerta que el de Ferris-sama, Subaru-kun.",
+    "c": "Rem"
+  },
+  "229": {
+    "t": "Ah, sí, ¡tratamiento! ¡Tratamiento, claro! Por supuesto, jaja.",
+    "c": "Subaru"
+  },
+  "230": {
+    "t": "Fufu...",
+    "c": "Rem"
+  },
+  "231": {
+    "t": "Jaja...",
+    "c": "Subaru"
+  },
+  "232": {
+    "t": "Avergonzado por su propia imaginación inapropiada, Subaru lo cubre con una risa hueca."
+  },
+  "233": {
+    "t": "Porque querías, ¿eh?",
+    "c": "Subaru"
+  },
+  "234": {
+    "t": "Como pensaba... supongo que ella se enojará al principio, ¿eh...?",
+    "c": "Subaru"
+  },
+  "235": {
+    "t": "¿Con Emilia-sama?",
+    "c": "Rem"
+  },
+  "236": {
+    "t": "Fufu, supongo que sí.",
+    "c": "Rem"
+  },
+  "237": {
+    "t": "Tal vez.",
+    "c": "Subaru"
+  },
+  "238": {
+    "t": "Pero si te tomas tu tiempo, la enfrentas adecuadamente y pones tus sentimientos en palabras...",
+    "c": "Rem"
+  },
+  "239": {
+    "t": "Estoy segura de que ella lo entenderá. Porque eres una persona maravillosa, Subaru-kun.",
+    "c": "Rem"
+  },
+  "240": {
+    "t": "¿Tú crees...?",
+    "c": "Subaru"
+  },
+  "241": {
+    "t": "Sí, es verdad... Sin mí, Emilia no puede arreglárselas...",
+    "c": "Subaru"
+  },
+  "242": {
+    "t": "Quiero decir, me importa tanto...",
+    "c": "Subaru"
+  },
+  "243": {
+    "t": "El sonido se vuelve distante. —No, la conciencia de Subaru ha comenzado a alejarse de la realidad. La somnolencia pasa de ser placentera a ser, como una maldición..."
+  },
+  "244": {
+    "t": "sus párpados se convierten en una jaula que atrapa su conciencia..."
+  },
+  "245": {
+    "t": "Así que, por favor, en un pequeño rincón de ella, mantén a Rem en tus pensamientos también...",
+    "c": "Rem"
+  },
+  "246": {
+    "t": "Por favor, no vayas a ninguna parte, Subaru-kun...",
+    "c": "Rem"
+  },
+  "247": {
+    "t": "Al final, sigue siendo vago qué tipo de amenaza se está acercando a Emilia.",
+    "c": "Subaru"
+  },
+  "248": {
+    "t": "Lamento que la información sea tan vaga.",
+    "c": "Rem"
+  },
+  "249": {
+    "t": "Pero el hecho de que haya roto los sentidos compartidos que mi hermana normalmente mantiene suprimidos significa que debe ser una emergencia extraordinaria.",
+    "c": "Rem"
+  },
+  "250": {
+    "t": "Crusch-san parecía haber obtenido algo de información también. Aunque sonaba como si no supiera los detalles...",
+    "c": "Subaru"
+  },
+  "251": {
+    "t": "Así que el hecho de que Emilia sea una semielfa de cabello plateado es la chispa del conflicto, ¿eh?",
+    "c": "Subaru"
+  },
+  "252": {
+    "t": "Eso es estúpido...",
+    "c": "Subaru"
+  },
+  "253": {
+    "t": "Sin embargo, dado que Roswaal-sama ha respaldado a Emilia-sama, las miradas prejuiciosas son inevitables.",
+    "c": "Rem"
+  },
+  "254": {
+    "t": "Emilia-sama debe haber estado preparada para eso. Por supuesto, Rem y mi hermana también.",
+    "c": "Rem"
+  },
+  "255": {
+    "t": "...Rem.",
+    "c": "Subaru"
+  },
+  "137": {
+    "t": "—Hubo un sonido. Un pequeño chasquido, dentro de su cabeza. La boca de la bolsa que contenía su rabia."
+  },
+  "138": {
+    "t": "Una rabia tan intensa que casi se muerde el labio por la humillación. Una pasión ardiente y la vergüenza de que su confianza presuntuosa fuera traicionada corrieron por él."
+  },
+  "139": {
+    "t": "¡He tomado una decisión...!",
+    "c": "Subaru",
+    "b": [
+      [
+        "Ignorarlo e irse",
+        "He decidido. Voy a regresar con Emilia."
+      ],
+      [
+        "Escuchar su consejo",
+        "¡Gracias por el consejo...! ¿Algún otro consejo tan útil, Ferris?"
+      ]
+    ]
+  },
+  "140": {
+    "t": "¿Hmm?",
+    "c": "Ferris"
+  },
+  "141": {
+    "t": "Solo fue por un corto tiempo, pero gracias por cuidarme.",
+    "c": "Subaru"
+  },
+  "142": {
+    "t": "¡Subaru!",
+    "c": "Rem"
+  },
+  "143": {
+    "t": "¿Aceptar consejos honestamente no es también una virtud de un hombre?",
+    "c": "Ferris"
+  },
+  "144": {
+    "t": "Tu consejo me ayudó a tomar una decisión.",
+    "c": "Subaru"
+  },
+  "145": {
+    "t": "Gracias.",
+    "c": "Subaru"
+  },
+  "147": {
+    "t": "—Al enterarse de la emergencia, Subaru y Rem intentaron dirigirse al dominio de Mathers en un carruaje de dragón. Pero tomaría más tiempo de lo que Subaru esperaba..."
+  },
+  "148": {
+    "t": "—Ante las puertas de la propiedad de Crusch, durante el día."
+  },
+  "149": {
+    "t": "Rem, ¿cuánto falta para llegar a la mansión?",
+    "c": "Subaru"
+  },
+  "150": {
+    "t": "...Probablemente unos dos días y medio.",
+    "c": "Rem"
+  },
+  "151": {
+    "t": "¿¡Más de dos días!? ¡Ni siquiera tomó medio día llegar aquí!",
+    "c": "Subaru"
+  },
+  "152": {
+    "t": "No es bueno. La carretera se ha llenado de niebla...",
+    "c": "Rem"
+  },
+  "153": {
+    "t": "Tendremos que tomar un desvío.",
+    "c": "Rem"
+  },
+  "154": {
+    "t": "¿¡A quién le importa un poco de niebla!? Podemos simplemente seguir adelante...",
+    "c": "Subaru"
+  },
+  "155": {
+    "t": "Quien crea la niebla es la Ballena Blanca.",
+    "c": "Rem"
+  },
+  "156": {
+    "t": "Si nos topamos con ella, perderemos la vida.",
+    "c": "Rem"
+  },
+  "157": {
+    "t": "¿Ballena...?",
+    "c": "Subaru"
+  },
+  "158": {
+    "t": "—Ustedes dos, ¿si me permiten?",
+    "c": "Wilhelm"
+  },
+  "159": {
+    "t": "Lord Wilhelm—",
+    "c": "Rem"
+  },
+  "160": {
+    "t": "Muchas gracias por prestarnos el carruaje de dragón.",
+    "c": "Rem"
+  },
+  "161": {
+    "t": "En nombre de mi amo, le ofrezco mi gratitud por su amabilidad hasta el día de hoy...",
+    "c": "Rem"
+  },
+  "162": {
+    "t": "...No. Que te mantengas con buena salud.",
+    "c": "Wilhelm"
+  },
+  "163": {
+    "t": "El carruaje de dragón abandona la propiedad de Crusch y sale a toda velocidad de la capital real—"
+  },
+  "164": {
+    "t": "¿Ha llegado algo de parte de Ram?",
+    "c": "Subaru"
+  },
+  "165": {
+    "t": "No. Después de todo, podemos controlar conscientemente nuestra sinestesia hasta cierto punto.",
+    "c": "Rem"
+  },
+  "166": {
+    "t": "Creo que esta mañana fue un caso en el que el autocontrol de mi hermana se vio superado y llegó hasta Rem.",
+    "c": "Rem"
+  },
+  "167": {
+    "t": "...¿Entonces dices que Ram nunca tuvo la intención de dejarnos saber desde el principio?",
+    "c": "Subaru"
+  },
+  "168": {
+    "t": "¿Está tratando de evitar que nos involucremos... o algo así?",
+    "c": "Subaru"
+  },
+  "169": {
+    "t": "Sí... Eso es muy propio de mi hermana.",
+    "c": "Rem"
+  },
+  "170": {
+    "t": "...¿Por qué?",
+    "c": "Subaru"
+  },
+  "171": {
+    "t": "...Ella no puede hacerlo sin mí, y aun así.",
+    "c": "Subaru"
+  },
+  "172": {
+    "t": "Si Emilia enfrentaba dificultades, Subaru podría ayudarla. —No, él tenía que ser capaz de hacerlo."
+  },
+  "173": {
+    "t": "Para que Subaru descubriera su propio valor, y para dar a conocer su valor, Emilia—"
+  },
+  "174": {
+    "t": "—necesitaba estar en un aprieto."
+  },
+  "175": {
+    "t": "Podría salvarla. Y entonces ella debería entenderlo. ¡Absolutamente...!",
+    "c": "Subaru"
+  },
+  "176": {
+    "t": "Después de eso, el carruaje de dragón continuó a lo largo de la carretera."
+  },
+  "177": {
+    "t": "Dirigiéndose al dominio de Roswaal—no, hacia donde estaba Emilia."
+  },
+  "178": {
+    "t": "Sin embargo—"
+  },
+  "179": {
+    "t": "...Hasta aquí llegamos por hoy.",
+    "c": "Rem"
+  },
+  "180": {
+    "t": "...¿Por qué nos detenemos? Tenemos que darnos prisa—",
+    "c": "Subaru"
+  },
+  "181": {
+    "t": "Lo siento, Subaru.",
+    "c": "Rem"
+  },
+  "182": {
+    "t": "Si seguimos más allá, agotaremos al dragón de tierra hasta el límite...",
+    "c": "Rem"
+  },
+  "183": {
+    "t": "(Kh—¿qué hacemos?)",
+    "c": "Subaru",
+    "b": [
+      [
+        "Contenerse",
+        "...Supongo que aquí es donde tengo que ser paciente. Si agotamos al dragón de tierra, perderemos más de lo que ganaremos."
+      ],
+      [
+        "Ir de todos modos",
+        "No. Deberíamos hacerlo correr incluso si tenemos que—"
+      ]
+    ]
+  },
+  "184": {
+    "t": "Sí, creo que esa es una decisión sabia.",
+    "c": "Rem"
+  },
+  "185": {
+    "t": "¡Maldita sea, en un momento en el que cada segundo cuenta!",
+    "c": "Subaru"
+  },
+  "186": {
+    "t": "Estás eligiendo la mejor opción posible, Subaru. Por favor, no te atormentes por ello.",
+    "c": "Rem"
+  },
+  "187": {
+    "t": "¡Lo sé!",
+    "c": "Subaru"
+  },
+  "188": {
+    "t": "...Sí.",
+    "c": "Rem"
+  },
+  "189": {
+    "t": "—La habitación de Subaru en la posada, de noche."
+  },
+  "190": {
+    "t": "...Subaru, viajar de noche aumenta la posibilidad de encontrar bandidos o mabestias.",
+    "c": "Rem"
+  },
+  "191": {
+    "t": "Además, en lugar de arruinar al dragón de tierra y continuar a pie desde mitad de camino—",
+    "c": "Rem"
+  },
+  "192": {
+    "t": "Descansar aquí una vez debería hacernos llegar antes al final.",
+    "c": "Rem"
+  },
+  "193": {
+    "t": "Eso podría ser cierto, pero—",
+    "c": "Subaru"
+  },
+  "194": {
+    "t": "Quedémonos en una posada aquí esta noche y salgamos a primera hora mañana por la mañana.",
+    "c": "Rem"
+  },
+  "195": {
+    "t": "Si las cosas salen bien, podríamos llegar a la mansión mañana por la noche.",
+    "c": "Rem"
+  },
+  "196": {
+    "t": "...Está bien.",
+    "c": "Subaru"
+  },
+  "58": {
+    "t": "El viento ha arreciado.",
+    "c": "Crusch"
+  },
+  "59": {
+    "t": "Parece que el clima de mañana será un poco difícil de nuevo.",
+    "c": "Crusch"
+  },
+  "60": {
+    "t": "—A la mañana siguiente, Subaru entrenaba con la espada de nuevo. Pero entonces, llegó un mensaje de Rem..."
+  },
+  "61": {
+    "t": "—Propiedad de Crusch, Jardín — Día"
+  },
+  "62": {
+    "t": "¡Una ronda más! ¡Por favor, instrúyeme!",
+    "c": "Subaru"
+  },
+  "63": {
+    "t": "...Hmm.",
+    "c": "Wilhelm"
+  },
+  "64": {
+    "t": "Al día siguiente, Subaru se dedicó a la práctica de la espada también. Sin embargo—"
+  },
+  "65": {
+    "t": "El brillo en sus ojos era diferente al de antes."
+  },
+  "66": {
+    "t": "...Aunque no necesariamente de una buena manera."
+  },
+  "67": {
+    "t": "¿Terminamos las cosas pronto?",
+    "c": "Wilhelm"
+  },
+  "68": {
+    "t": "Estás bromeando. ¿Viste cuánto han mejorado mis movimientos defensivos?",
+    "c": "Subaru"
+  },
+  "69": {
+    "t": "...Pareces tener una disposición diferente esta mañana que antes.",
+    "c": "Wilhelm"
+  },
+  "70": {
+    "t": "Anoche, Lady Crusch escuchó mis preocupaciones.",
+    "c": "Subaru"
+  },
+  "71": {
+    "t": "(—Con solo un detonante, cada problema puede ser eliminado...)",
+    "c": "Subaru"
+  },
+  "72": {
+    "t": "...Hmm. Entonces dejémoslo por hoy.",
+    "c": "Wilhelm"
+  },
+  "73": {
+    "t": "¿Eh?",
+    "c": "Subaru"
+  },
+  "74": {
+    "t": "No. Para alguien que ha dejado de lado la opción de volverse más fuerte, predicar sobre la espada para volverse más fuerte es...",
+    "c": "Wilhelm"
+  },
+  "75": {
+    "t": "Simplemente pensé que sería bastante insignificante.",
+    "c": "Wilhelm"
+  },
+  "76": {
+    "t": "¿Qué se supone que significa eso—",
+    "c": "Subaru"
+  },
+  "77": {
+    "t": "Subaru-kun.",
+    "c": "Rem"
+  },
+  "78": {
+    "t": "...¿Rem? ¿Qué pasa? Te ves tan seria...",
+    "c": "Subaru"
+  },
+  "79": {
+    "t": "—Hay algo importante que Rem debe decirte.",
+    "c": "Rem"
+  },
+  "80": {
+    "t": "—Su rostro mostraba impaciencia e inquietud. Bajo esa mirada seria, Subaru sintió que su corazón palpitaba."
+  },
+  "81": {
+    "t": "—Subaru se aseguró de que nadie pudiera notar que era un sentimiento de anticipación."
+  },
+  "82": {
+    "t": "Has escuchado la historia de Rem, ¿verdad?",
+    "c": "Crusch",
+    "b": [
+      [
+        "No.",
+        "No... nada. Aunque puedo notar por el ambiente que es algo serio."
+      ],
+      [
+        "Solo un poco.",
+        "Solo un poco. Aún no tengo los detalles. Rem parece saber solo algo vago ella misma."
+      ]
+    ]
+  },
+  "83": {
+    "t": "Rem parecía tener mucha prisa, así que hice que mostrar mi cara aquí fuera la prioridad.",
+    "c": "Subaru"
+  },
+  "84": {
+    "t": "Ya veo. Para Subaru-kyun, esa podría no ser una mala decisión, nya.",
+    "c": "Ferris"
+  },
+  "85": {
+    "t": "Entonces escuchemos de nuevo, Rem.",
+    "c": "Crusch"
+  },
+  "86": {
+    "t": "Lo que Rem sintió fue algo como una presencia a través de sus sentidos compartidos con mi hermana...",
+    "c": "Rem"
+  },
+  "87": {
+    "t": "Si fuera la 'Clarividencia' de mi hermana, ella debería haber sido capaz de captar circunstancias más detalladas, pero...",
+    "c": "Rem"
+  },
+  "88": {
+    "t": "Por lo que suena, ¿tuviste un presentimiento ominoso a través de tus sentidos compartidos, nya?",
+    "c": "Ferris"
+  },
+  "89": {
+    "t": "Tampoco podemos determinar los detalles por nuestra parte. Sin embargo—",
+    "c": "Crusch"
+  },
+  "90": {
+    "t": "El dominio Mathers—es decir, el territorio del Margrave Mathers.",
+    "c": "Crusch"
+  },
+  "91": {
+    "t": "Parece que ha habido movimientos problemáticos alrededor de su propiedad. Partes del dominio ya están en alerta máxima.",
+    "c": "Crusch"
+  },
+  "92": {
+    "t": "¿Movimientos problemáticos?",
+    "c": "Subaru"
+  },
+  "93": {
+    "t": "También era una situación prevista desde el principio: el margrave apoyando a Emilia...",
+    "c": "Crusch"
+  },
+  "94": {
+    "t": "En otras palabras, el momento en que declaró que apoyaría a una medio elfo.",
+    "c": "Crusch"
+  },
+  "95": {
+    "t": "¿...Estás diciendo que se está armando un problema por esa clase de prejuicios?",
+    "c": "Subaru"
+  },
+  "96": {
+    "t": "Hablando en términos generales, eso sería correcto. También explica que Rem comparta sus sentidos.",
+    "c": "Crusch"
+  },
+  "97": {
+    "t": "Y esto pasa... justo después de que me voy...",
+    "c": "Subaru"
+  },
+  "98": {
+    "t": "(Todos a mi alrededor son enemigos, ¿no? Quien puede ser su aliado es...)",
+    "c": "Subaru",
+    "b": [
+      [
+        "Yo.",
+        "...No hay nadie más que yo, ¿verdad?"
+      ],
+      [
+        "¿A quién más hay?",
+        "(¿Quién está ahí? ¿Quién le echará una mano a Emilia?)"
+      ]
+    ]
+  },
+  "99": {
+    "t": "¿Subaru-kun...?",
+    "c": "Rem"
+  },
+  "100": {
+    "t": "Entonces... tengo que ir a salvarla.",
+    "c": "Subaru"
+  },
+  "101": {
+    "t": "¿Cuántas personas hay exactamente en este momento, bajo estas circunstancias, que se pondrían del lado de Emilia sin ningún motivo oculto?"
+  },
+  "102": {
+    "t": "No puede haber ninguna. Porque el aliado absoluto de Emilia no está a su lado en este momento..."
+  },
+  "103": {
+    "t": "Ha sido dejado atrás aquí tal cual. Si Emilia se diera cuenta de eso, sin duda se arrepentiría."
+  },
+  "104": {
+    "t": "¡E-Eso no se puede hacer, Subaru-kun...!",
+    "c": "Rem"
+  },
+  "105": {
+    "t": "Debemos obedecer las instrucciones de la Lady Emilia. Debes concentrarte en tu tratamiento. Rem también opina lo mismo. Por ahora...",
+    "c": "Rem"
+  },
+  "106": {
+    "t": "—Rem.",
+    "c": "Subaru"
+  },
+  "107": {
+    "t": "Es igual que aquella vez en el Bosque de las Mabestias. No nos queda más remedio que encargarnos nosotros mismos.",
+    "c": "Subaru"
+  },
+  "108": {
+    "t": "La expresión de Rem se tensó dolorosamente. Antes, Subaru le había dicho lo mismo a Rem cuando ella intentó detenerlo. Y ahí estuvo el resultado de esa ocasión."
+  },
+  "109": {
+    "t": "Fue gracias a esa decisión que los niños fueron rescatados a salvo. Así que Rem también entenderá pronto el juicio de Subaru."
+  },
+  "110": {
+    "t": "Oyó eso, Lady Crusch.",
+    "c": "Subaru"
+  },
+  "111": {
+    "t": "Regresaremos a la mansión... con Emilia.",
+    "c": "Subaru"
+  },
+  "112": {
+    "t": "El tratamiento tendrá que esperar hasta que esto se resuelva...",
+    "c": "Subaru"
+  },
+  "113": {
+    "t": "—Natsuki Subaru.",
+    "c": "Crusch"
+  },
+  "114": {
+    "t": "¿Hm?",
+    "c": "Subaru"
+  },
+  "115": {
+    "t": "Si te vas de este lugar, entonces te convertirás en mi enemigo.",
+    "c": "Crusch"
+  },
+  "116": {
+    "t": "...¿Eh?",
+    "c": "Subaru"
+  },
+  "117": {
+    "t": "Déjame corregir una de tus suposiciones.",
+    "c": "Crusch"
+  },
+  "118": {
+    "t": "La única razón por la que eres tratado como un invitado y se te permite recibir tratamiento es porque hay un contrato.",
+    "c": "Crusch"
+  },
+  "119": {
+    "t": "...¿Un contrato?",
+    "c": "Subaru"
+  },
+  "120": {
+    "t": "En cuanto a tu tratamiento, se ha hecho cierto contrato entre Emilia y yo. Sin embargo...",
+    "c": "Crusch"
+  },
+  "121": {
+    "t": "Si tu lado es el que abandona el contrato, entonces no tengo la obligación de seguir cumpliéndolo.",
+    "c": "Crusch"
+  },
+  "122": {
+    "t": "En el momento en que dejes esta casa, Emilia y yo seremos enemigas sin ningún resentimiento.",
+    "c": "Crusch"
+  },
+  "123": {
+    "t": "...Estaba equivocado.",
+    "c": "Subaru"
+  },
+  "124": {
+    "t": "Pensé que tal vez tú y yo podríamos llevarnos bien.",
+    "c": "Subaru"
+  },
+  "125": {
+    "t": "Incluso Subaru entendía, en un sentido literal, que Crusch y los demás eran \"enemigos\". Y aun así..."
+  },
+  "126": {
+    "t": "Aun así, todavía no lo había asimilado por completo. El hecho de que la persona frente a él fuera una poderosa enemiga interponiéndose entre él y Emilia."
+  },
+  "127": {
+    "t": "...Claro. Eso fue pura tontería de borracho. Tomar en serio las palabras de un enemigo sobre hacer lo que pueda... soy un idiota.",
+    "c": "Subaru"
+  },
+  "128": {
+    "t": "Básicamente, te meterías en problemas si yo salvara a Emilia en su momento de necesidad. No quieres que vaya, ¿verdad?",
+    "c": "Subaru"
+  },
+  "129": {
+    "t": "...Me gustaría que no te hagas una idea equivocada, ¿nya?",
+    "c": "Ferris"
+  },
+  "130": {
+    "t": "Ferris, basta.",
+    "c": "Crusch"
+  },
+  "131": {
+    "t": "No, lo voy a decir. Su malentendido es demasiado grave.",
+    "c": "Ferris"
+  },
+  "132": {
+    "t": "Incluso si Subaru-kyun va, la situación no va a cambiar.",
+    "c": "Ferris"
+  },
+  "133": {
+    "t": "Ir sería inútil.",
+    "c": "Ferris"
+  },
+  "134": {
+    "t": "Qué...",
+    "c": "Subaru"
+  },
+  "135": {
+    "t": "Después de hacer el ridículo de esa manera en el castillo real y salir completamente vapuleado por Julius, ¿todavía no lo entiendes, nya?",
+    "c": "Ferris"
+  },
+  "136": {
+    "t": "Quedarte aquí y concentrarte en tu tratamiento es mucho más una cuestión de conocer tu lugar...",
+    "c": "Ferris"
+  },
+  "256": {
+    "t": "¿Poderes nyO ponerte tan terco y chasquearme los dientes?",
+    "c": "Ferris"
+  },
+  "257": {
+    "t": "¿De verdad te parece bien desperdiciar el contrato por el que Emilia-sama pagó el precio? ¿No te hace sentir al menos un poquito de pena?",
+    "c": "Ferris"
+  },
+  "258": {
+    "t": "¡El que está mal aquí eres tú! ¡Esto ya no es a ese nivel, eh?!",
+    "c": "Subaru"
+  },
+  "259": {
+    "t": "¿Curar mi cuerpo? ¡¿De verdad es momento para eso?!",
+    "c": "Subaru"
+  },
+  "260": {
+    "t": "¡Cuando Emilia está en peligro ahora mismo, crees que puedo quedarme de brazos cruzados muy tranquilo?!",
+    "c": "Subaru"
+  },
+  "261": {
+    "t": "¡Vamos, Rem!",
+    "c": "Subaru"
+  },
+  "262": {
+    "t": "S-Sí...",
+    "c": "Rem"
+  },
+  "263": {
+    "t": "—Natsuki Subaru.",
+    "c": "Crusch"
+  },
+  "264": {
+    "t": "¿Qué pasa ahora, Crusch-san?",
+    "c": "Subaru"
+  },
+  "265": {
+    "t": "Lo siento, pero los únicos carruajes de dragón que puedo prestarte en este momento son unos de transporte lento y otros de relevo de media distancia.",
+    "c": "Crusch"
+  },
+  "266": {
+    "t": "...¿Eh?",
+    "c": "Subaru"
+  },
+  "267": {
+    "t": "¿—? Ferris, ¿dije algo extraño?",
+    "c": "Crusch"
+  },
+  "268": {
+    "t": "No, no. Seguro que Subaru-kyun simplemente no esperaba que le prestaran un carruaje de dragón en absoluto, miau.",
+    "c": "Ferris"
+  },
+  "269": {
+    "t": "Ya veo... Natsuki Subaru.",
+    "c": "Crusch"
+  },
+  "270": {
+    "t": "Respetaré tu decisión. Sea cual sea el juicio que tomes y la responsabilidad que termines cargando por ello.",
+    "c": "Crusch"
+  },
+  "271": {
+    "t": "Mientras no tengas nada de qué avergonzarte ante tu propia alma.",
+    "c": "Crusch"
+  },
+  "272": {
+    "t": "...Gracias.",
+    "c": "Subaru"
+  },
+  "273": {
+    "t": "Muy bien. Cuídate.",
+    "c": "Crusch"
+  },
+  "274": {
+    "t": "¡Bleh!",
+    "c": "Ferris"
+  },
+  "275": {
+    "t": "¡Rem, vamos a salvar a Emilia!",
+    "c": "Subaru"
+  },
+  "276": {
+    "t": "(Crusch-san es justa y directa. Pero cuando se trata de la Selección Real, no necesariamente nos prestará su fuerza...)",
+    "c": "Subaru"
+  },
+  "277": {
+    "t": "(Si ese es el caso, ¿en quién más podemos confiar...)",
+    "c": "Subaru"
+  },
+  "278": {
+    "t": "(...No, no, espera, espera.)",
+    "c": "Subaru"
+  },
+  "279": {
+    "t": "(¿Por qué diablos pedirle ayuda a alguien más es lo primero en lo que pienso?)",
+    "c": "Subaru"
+  },
+  "280": {
+    "t": "(¿Quién es el caballero número uno de Emilia? ¿Crusch-san? No.)",
+    "c": "Subaru"
+  },
+  "281": {
+    "t": "Soy yo.",
+    "c": "Subaru"
+  },
+  "282": {
+    "t": "Pero el hecho de que Crusch-san y los demás se hayan reunido de esta manera significa...",
+    "c": "Subaru"
+  },
+  "283": {
+    "t": "Está relacionado con la Selección Real... Nueve de cada diez veces, se trata de Emilia, ¿verdad?",
+    "c": "Subaru"
+  },
+  "284": {
+    "t": "Sí...",
+    "c": "Rem"
+  },
+  "285": {
+    "t": "Entonces escuchemos lo que tienes que decir. ¿Rem?",
+    "c": "Crusch"
+  },
+  "286": {
+    "t": "Emilia y yo... no somos como Crusch-san y los demás. Todo es diferente.",
+    "c": "Subaru"
+  },
+  "287": {
+    "t": "Eso es obvio. ¿Pero qué hay de eso?",
+    "c": "Crusch"
+  },
+  "288": {
+    "t": "Si tus ojos se nublan, tu alma se oscurece. Eso significa cerrar el futuro y perder tu razón de vivir.",
+    "c": "Crusch"
+  },
+  "289": {
+    "t": "Nunca, jamás comprometas quién eres.",
+    "c": "Crusch"
+  },
+  "290": {
+    "t": "Los vientos de las mentiras y el dolor están soplando, Natsuki Subaru.",
+    "c": "Crusch"
+  },
+  "291": {
+    "t": "¿Viento...? No entiendo a qué te refieres, pero yo...",
+    "c": "Subaru"
+  },
+  "292": {
+    "t": "¿Estás abierta a esa propuesta de matrimonio, Crusch-san?",
+    "c": "Subaru"
+  },
+  "293": {
+    "t": "¿Quién puede decirlo? Dependiendo de con quién me case, también podría ayudar a avanzar la Selección Real a mi favor.",
+    "c": "Crusch"
+  },
+  "294": {
+    "t": "Todas las demás candidatas también están solteras, así que las condiciones son las mismas, ¿no?",
+    "c": "Crusch"
+  },
+  "295": {
+    "t": "Cierto, todas están solteras...",
+    "c": "Subaru"
+  },
+  "296": {
+    "t": "(—¡Espera, entonces eso significa que también podría haber conversaciones de matrimonio para Emilia!)",
+    "c": "Subaru"
+  },
+  "297": {
+    "t": "¿Eso te preocupa?",
+    "c": "Crusch"
+  },
+  "298": {
+    "t": "N-no realmente... Solo...",
+    "c": "Subaru"
+  },
+  "299": {
+    "t": "Oh, cierto, cierto... Wilhelm-san mencionó antes que tiene una esposa hermosa, ¿no es así?",
+    "c": "Subaru"
+  },
+  "300": {
+    "t": "Lo siento, pero no estoy de humor para eso ahora mismo...",
+    "c": "Subaru"
+  },
+  "301": {
+    "t": "Me lo imaginé. Pregunté sabiendo eso.",
+    "c": "Crusch"
+  },
+  "60135": {
+    "t": "—¡!",
+    "c": "Rem"
+  },
+  "28115": {
+    "t": "—!!",
+    "c": "Subaru"
+  },
+  "64696": {
+    "t": "—!",
+    "c": "Subaru"
+  }
+}

@@ -1,0 +1,663 @@
+{
+  "62761": {
+    "t": "――――.",
+    "c": "¿Quién?"
+  },
+  "57600": {
+    "t": "――――!",
+    "c": "¿Quién?"
+  },
+  "32674": {
+    "t": "――――!",
+    "c": "¿Quién?"
+  },
+  "65733": {
+    "t": "――――!",
+    "c": "¿Quién?"
+  },
+  "70160": {
+    "t": "――――.",
+    "c": "Subaru"
+  },
+  "45778": {
+    "t": "……………",
+    "c": "Subaru"
+  },
+  "79": {
+    "t": "—Subaru, repentinamente convocado a otro mundo. Deambula por la ciudad, comparándola con su conocimiento de los clichés isekai, pero..."
+  },
+  "80": {
+    "t": "—La calle principal de la Capital Real, de día"
+  },
+  "81": {
+    "t": "La civilización es de estilo medieval estándar. Probablemente un mundo de espadas, magia y aventuras... Ahora, ¿qué debería hacer?",
+    "c": "Subaru"
+  },
+  "82": {
+    "t": "Por lo que parece, hay un montón de semihumanos, así que probablemente también haya muchas guerras y aventuras.",
+    "c": "Subaru"
+  },
+  "83": {
+    "t": "Y en este mundo, yo soy—",
+    "c": "Subaru"
+  },
+  "84": {
+    "t": "¡¡Waaaaah!!",
+    "c": "Niño Torpe"
+  },
+  "85": {
+    "t": "—¡Ya llegó! ¡Probablemente este sea mi primer evento de activación de magia! ¡Salvaré al niño y me convertiré en un héroe local!",
+    "c": "Subaru",
+    "b": [
+      [
+        "Mover al niño",
+        "¡Hyaaaaaah!"
+      ],
+      [
+        "Detener el carruaje",
+        "¡Detente—!"
+      ]
+    ]
+  },
+  "86": {
+    "t": "¡Cuidado!",
+    "c": "Peatón Acorazado"
+  },
+  "87": {
+    "t": "¡Ohhh! ¡Bien hecho!",
+    "c": "Peatones"
+  },
+  "88": {
+    "t": "Ah, eh... sí. ¿Supongo que la magia era pedir demasiado por ahora?",
+    "c": "Subaru"
+  },
+  "89": {
+    "t": "—Frente a un puesto de frutas, de día"
+  },
+  "90": {
+    "t": "Oye, chico, vas vestido muy raro. ¿De viaje? ¿Qué tal si echas un vistazo a esto?",
+    "c": "Vendedor de manzanas",
+    "b": [
+      [
+        "Ver la fruta",
+        "¡Por este color y forma, definitivamente son manzanas! ¿Tienen ese sabor agridulce como el primer amor de casa?"
+      ],
+      [
+        "Mirar el letrero",
+        "Puedo entender el idioma, pero no puedo leer ni una sola palabra escrita ahí."
+      ]
+    ]
+  },
+  "92": {
+    "t": "¿El primer amor? Dices cosas muy graciosas, chico. Esas son Appas, Appas.",
+    "c": "Vendedor de manzanas"
+  },
+  "93": {
+    "t": "Entonces, ¿qué tal unas Appas?",
+    "c": "Vendedor de manzanas",
+    "b": [
+      [
+        "Puedo comprarlas",
+        "¡Oh, las compraré! Solo tengo... 230 yenes en suelto, pero con eso debería bastar, ¿no?"
+      ],
+      [
+        "Los yenes no sirven",
+        "Lo siento, viejo. Como ves, soy un extranjero. Ahora mismo, no tengo un centavo."
+      ]
+    ]
+  },
+  "94": {
+    "t": "¿De dónde es este dinero? No puedes usar estas cosas en el Reino de Lugunica.",
+    "c": "Vendedor de manzanas"
+  },
+  "95": {
+    "t": "El viento frío de un mundo diferente —no solo un lugar diferente, sino una realidad diferente— realmente cala hondo... ¿Podrías ser un poco más amable?",
+    "c": "Subaru"
+  },
+  "96": {
+    "t": "—Esta es la escena de una posibilidad que pudo haber sido. Un fragmento."
+  },
+  "97": {
+    "t": "...¿Por qué esa persona está aquí?",
+    "c": "Subaru"
+  },
+  "98": {
+    "t": "Vaya, vaya, Natsuki-kun, te ves sorprendido. ¿Tengo algo en la cara?",
+    "c": "Anastasia"
+  },
+  "99": {
+    "t": "—Anastasia-san, ¿sabes lo que estoy a punto de hacer...?",
+    "c": "Subaru"
+  },
+  "100": {
+    "t": "Lo sé. Vas a acabar con el Culto de la Bruja, ¿verdad?",
+    "c": "Anastasia"
+  },
+  "101": {
+    "t": "¡Ugh...! No es alguien con quien se deba bajar la guardia...",
+    "c": "Subaru"
+  },
+  "102": {
+    "t": "Vaya, qué miedo. No hay necesidad de mirarme así.",
+    "c": "Anastasia"
+  },
+  "103": {
+    "t": "Vine porque pensé en ayudarte. Incluso he preparado un plan para ello.",
+    "c": "Anastasia"
+  },
+  "104": {
+    "t": "¡Ah, ah, ahhh! ¡Por fin, por fin comienza! ¡Una prueba maravillosa e inviolable!",
+    "c": "Petelgeuse"
+  },
+  "105": {
+    "t": "¡Sí! ¡Este es nuestro sublime ritual, donde nos entregamos al amor de la Bruja y vivimos por el amor supremo y eterno!",
+    "c": "Petelgeuse"
+  },
+  "106": {
+    "t": "Si esta semidemonio es digna como recipiente, ¡digna de hacer descender a la Bruja! ¡Lo probaremos con nuestro amor diligente! ¡¡Con tu amor sincero!!",
+    "c": "Petelgeuse"
+  },
+  "107": {
+    "t": "Subaru, ¿de verdad vas a seguir adelante con esto?",
+    "c": "Julius"
+  },
+  "108": {
+    "t": "Sí. Anastasia-san me dio el segundo acto perfecto.",
+    "c": "Subaru"
+  },
+  "109": {
+    "t": "¡Ahora, apuntemos a un final feliz con mi propio estilo de exterminio del Culto de la Bruja al estilo Natsuki Subaru!",
+    "c": "Subaru"
+  },
+  "110": {
+    "t": "¿Qué opinas, Rem? ¿Se me ve bien?",
+    "c": "Emilia"
+  },
+  "111": {
+    "t": "¡Sí! Le queda a la perfección, Lady Emilia.",
+    "c": "Rem"
+  },
+  "112": {
+    "t": "Gracias. ¡Tú también te ves muy, muy tierna con el tuyo, Rem!",
+    "c": "Emilia"
+  },
+  "113": {
+    "t": "Muchas gracias. Estoy muy feliz.",
+    "c": "Rem"
+  },
+  "114": {
+    "t": "Pero, ¿de verdad está bien que hasta Rem use un atuendo tan hermoso?",
+    "c": "Rem"
+  },
+  "115": {
+    "t": "Sí. Escuché que esta es la ropa para un festival en la ciudad natal de Subaru llamado 'Hinamatsuri', donde se reza por el crecimiento de las niñas.",
+    "c": "Emilia"
+  },
+  "116": {
+    "t": "¡Como Rem también es una chica muy tierna, creo que es perfecto!",
+    "c": "Emilia"
+  },
+  "117": {
+    "t": "Escucharla decir eso, Lady Emilia, le permite a Rem afrontar esta ocasión con tranquilidad.",
+    "c": "Rem"
+  },
+  "118": {
+    "t": "Pero, si ese es el caso, de verdad desearía que su hermana también hubiera podido usar uno.",
+    "c": "Rem"
+  },
+  "119": {
+    "t": "Tienes razón.",
+    "c": "Emilia"
+  },
+  "120": {
+    "t": "Alguien tenía que quedarse con Roswaal por trabajo, y Subaru tuvo que quedarse por el 'Hinamatsuri'...",
+    "c": "Emilia"
+  },
+  "121": {
+    "t": "Cuando ambos regresen, pidamos que nos vistamos todos juntos otra vez.",
+    "c": "Emilia"
+  },
+  "122": {
+    "t": "Sí, hagamos eso.",
+    "c": "Rem"
+  },
+  "123": {
+    "t": "En ese caso, ¡Rem se acostumbrará a este atuendo para poder ayudar a vestir a su hermana más tarde!",
+    "c": "Rem"
+  },
+  "124": {
+    "t": "Sí, me parece una buena idea.",
+    "c": "Emilia"
+  },
+  "125": {
+    "t": "Aun así, el sol está muy fuerte hoy... hace bastante calor, ¿no?",
+    "c": "Emilia"
+  },
+  "126": {
+    "t": "En ese caso, por favor tome esta sombrilla. Hará que se sienta un poco más fresca.",
+    "c": "Rem"
+  },
+  "127": {
+    "t": "¡Oh, no! Entonces tú tendrás calor, Rem.",
+    "c": "Emilia"
+  },
+  "128": {
+    "t": "No, por favor, no te preocupes. ¡Rem estará bien!",
+    "c": "Rem"
+  },
+  "129": {
+    "t": "Entonces, hagamos esto.",
+    "c": "Emilia"
+  },
+  "130": {
+    "t": "—¡Hup!",
+    "c": "Emilia"
+  },
+  "131": {
+    "t": "Si nos mantenemos cerca así, ambas podemos caber bajo la sombra de la sombrilla.",
+    "c": "Emilia"
+  },
+  "132": {
+    "t": "¿Ves? ¿No es una gran idea?",
+    "c": "Emilia"
+  },
+  "133": {
+    "t": "¡Es muy fresco y refrescante! Gracias, Lady Emilia.",
+    "c": "Rem"
+  },
+  "134": {
+    "t": "Jeje. De nada.",
+    "c": "Emilia"
+  },
+  "135": {
+    "t": "Hmm. Mi postura flaqueó ligeramente en el momento de soltar la flecha. Aunque sabía que me estaban observando, no pensé que fuera tan descuidada...",
+    "c": "Crusch"
+  },
+  "136": {
+    "t": "¿Cómo se ven nuestros atuendos hoy? ¿Se ven festivos?",
+    "c": "Anastasia"
+  },
+  "138": {
+    "t": "Ugh, qué malicia tan poderosa...",
+    "c": "Lirio plateado"
+  },
+  "41": {
+    "t": "Uff, menos mal. ¡Si también hubieras olvidado eso, no habría sabido por dónde empezar a explicar!",
+    "c": "Shion"
+  },
+  "42": {
+    "t": "...Pero eso es todo lo que puedo recordar. Todo lo demás simplemente... desapareció.",
+    "c": "Subaru"
+  },
+  "43": {
+    "t": "---. No se puede evitar, supongo.",
+    "c": "Shion"
+  },
+  "44": {
+    "t": "¿No se puede evitar? ¿A qué te refieres? Shion, ¿qué sabes? ¿Dónde demonios estoy?",
+    "c": "Subaru"
+  },
+  "45": {
+    "t": "Sí, te explicaré todo en orden. Pero por favor, no te sorprendas.",
+    "c": "Shion"
+  },
+  "46": {
+    "t": "*Glup... glup*",
+    "c": "Subaru"
+  },
+  "47": {
+    "t": "Primero, en cuanto a este lugar... este es el mundo dentro de los recuerdos de Subaru-san.",
+    "c": "Shion"
+  },
+  "48": {
+    "t": "...¿Eh? No estás sorprendido. ¿Acaso tienes un corazón de acero?",
+    "c": "Shion"
+  },
+  "49": {
+    "t": "¡Estaba tan sorprendido que ni siquiera podía hablar! Y para que conste, ¡no estoy tan tranquilo como parezco!",
+    "c": "Subaru"
+  },
+  "50": {
+    "t": "¡Lo siento mucho, lo siento mucho! En ese caso, um, ¿debería continuar con la explicación?",
+    "c": "Shion"
+  },
+  "51": {
+    "t": "Creo que ya lo has notado, pero por favor mira a tu alrededor. Hay muchos fragmentos de espejos flotando.",
+    "c": "Shion"
+  },
+  "52": {
+    "t": "Esos son los recuerdos de Subaru-san. Han sido visualizados para hacerlos más fáciles de entender.",
+    "c": "Shion"
+  },
+  "53": {
+    "t": "Entiendo la idea, pero están bastante destrozados, ¿no?",
+    "c": "Subaru"
+  },
+  "54": {
+    "t": "No, no se supone que estén destrozados. Normalmente, este lugar debería estar lleno de recuerdos y rememoraciones intactas.",
+    "c": "Shion"
+  },
+  "55": {
+    "t": "Pero ahora mismo, solo unos pocos recuerdos flotan aquí, y todos están destrozados...",
+    "c": "Shion"
+  },
+  "56": {
+    "t": "¿Puedes dejar de decir 'destrozados' tantas veces? Está matando la tensión...",
+    "c": "Subaru"
+  },
+  "57": {
+    "t": "¡Como sea! ¡Los espejos, las rememoraciones, los recuerdos, todo está roto!",
+    "c": "Shion"
+  },
+  "58": {
+    "t": "Lo que significa que los recuerdos de Subaru-san, el dueño de este mundo, se han perdido.",
+    "c": "Shion"
+  },
+  "59": {
+    "t": "Así que este estado vacío es... mi memoria...",
+    "c": "Subaru"
+  },
+  "60": {
+    "t": "Sí. Subaru-san, tus recuerdos fueron borrados por el poder de cierto individuo.",
+    "c": "Shion"
+  },
+  "61": {
+    "t": "¡Y de hecho, todavía los estás perdiendo a un ritmo acelerado en este momento!",
+    "c": "Shion"
+  },
+  "62": {
+    "t": "¿¡Todavía los estoy perdiendo ahora mismo!?",
+    "c": "Subaru"
+  },
+  "63": {
+    "t": "¡Sí! ¡Sí! ...¿Estás sorprendido?",
+    "c": "Shion"
+  },
+  "64": {
+    "t": "¡Estoy sorprendido! ¡Estoy más que impactado! ¿¡Eso siquiera está bien!?",
+    "c": "Subaru"
+  },
+  "65": {
+    "t": "¡No, para nada! ¡Si esto continúa, será una amenaza para tu vida!",
+    "c": "Shion"
+  },
+  "66": {
+    "t": "¡Lo sabía!",
+    "c": "Subaru"
+  },
+  "67": {
+    "t": "¡Por eso tenemos que recuperar tus recuerdos perdidos lo más rápido posible!",
+    "c": "Shion"
+  },
+  "68": {
+    "t": "¡Muy bien, entendido! ¡Vamos a recuperarlos! ...Entonces, ¿cómo hacemos eso?",
+    "c": "Subaru"
+  },
+  "69": {
+    "t": "Ahí es donde entra la 'Reviviscencia'... ¡Al usar mi poder para acceder a los recuerdos perdidos, deberíamos poder recuperarlos!",
+    "c": "Shion"
+  },
+  "70": {
+    "t": "Por favor, no te preocupes. A pesar de cómo me veo, en realidad soy bastante hábil como Tejedora de Sueños, ¿sabes?",
+    "c": "Shion"
+  },
+  "71": {
+    "t": "H-huh, es así...",
+    "c": "Subaru"
+  },
+  "72": {
+    "t": "Soy bastante hábil, ¿sabes?",
+    "c": "Shion"
+  },
+  "73": {
+    "t": "¡Deja de presionarme! ¡Mi error! ¡Solo no sabía cómo reaccionar porque nunca había oído hablar de ese trabajo antes!",
+    "c": "Subaru"
+  },
+  "74": {
+    "t": "Ah, es cierto. Las Tejedoras de Sueños son bastante desconocidas...",
+    "c": "Shion"
+  },
+  "75": {
+    "t": "D-de todos modos, el plan es: antes de que mis recuerdos fragmentados sean borrados por completo, usaremos el poder de Shion para recuperarlos.",
+    "c": "Subaru"
+  },
+  "76": {
+    "t": "¡Sí! ¡Exactamente!",
+    "c": "Shion"
+  },
+  "77": {
+    "t": "Para ser honesto, hay mucho que no tiene sentido... pero cuento contigo, Shion. Eres la única en quien puedo confiar.",
+    "c": "Subaru"
+  },
+  "78": {
+    "t": "¡Por favor, intenta esa cosa de la 'Reviviscencia'!",
+    "c": "Subaru"
+  },
+  "1": {
+    "t": "—Subaru despertó en medio de un bosque denso. ¿Dónde demonios estaba?"
+  },
+  "2": {
+    "t": "—Dentro del Bosque"
+  },
+  "3": {
+    "t": "...Ugh, ¿eh? ¿Ah? Ah, ah, ah...",
+    "c": "¿Quién?"
+  },
+  "4": {
+    "t": "Ah... ¿Qué está pasando? ¿Dónde estoy? ¿Qué estaba haciendo en un lugar como este...?",
+    "c": "¿Quién?"
+  },
+  "5": {
+    "t": "...No puedo recordar.",
+    "c": "¿Quién?"
+  },
+  "6": {
+    "t": "Espera, un momento, ¿por qué? ¿Qué estaba haciendo antes de llegar aquí? No, y además, ¿quién soy siquiera...?",
+    "c": "¿Quién?"
+  },
+  "7": {
+    "t": "...Mi nombre es Natsuki Subaru. Un hombre sin un centavo de principio a fin.",
+    "c": "¿Quién?"
+  },
+  "8": {
+    "t": "¡Espera, ¿qué pasa con esa presentación?! ¡¿Me estoy burlando de mí mismo?!",
+    "c": "Subaru"
+  },
+  "9": {
+    "t": "No, de todos modos, solo cálmate... Recordé mi nombre. Si tan solo puedo rastrear mi vida desde el principio, debería ser capaz de entender la situación naturalmente.",
+    "c": "Subaru"
+  },
+  "10": {
+    "t": "Es una estrategia que requiere demasiada paciencia, así que agradecería un atajo, pero—",
+    "c": "Subaru"
+  },
+  "11": {
+    "t": "—! Ese sonido de hace un momento... ¿Podría ser la aparición de una hermosa chica salvadora que viene a ayudar a un tipo en problemas...?",
+    "c": "Subaru"
+  },
+  "12": {
+    "t": "...Probablemente no. Espera, ¿¡viene hacia aquí—?!",
+    "c": "Subaru",
+    "b": [
+      [
+        "Correr",
+        "¡Espera, espera, espera! ¡Tienes que estar bromeando! ¡No vengas hacia aquí!"
+      ],
+      [
+        "Pedir ayuda",
+        "¡Oye, oye, oye, ¿qué es esto?! ¡A-ayuda! ¿¡Hay alguien ahí!? ¡¡Alguien ayúdeme—!!"
+      ]
+    ]
+  },
+  "13": {
+    "t": "—¡Agáchate! ¡Subaru-san!",
+    "c": "¿Quién?"
+  },
+  "14": {
+    "t": "¡¿Eh, ah, woah—?!",
+    "c": "Subaru"
+  },
+  "15": {
+    "t": "¿¡Estás bien, Subaru-san!? ¡Oh, no! ¡Esto es terrible! ¡Tu cara es un desastre total!",
+    "c": "Chica de cabello verde"
+  },
+  "16": {
+    "t": "¡Tú no le hiciste nada! ¡Esta es solo mi cara por defecto! No, más importante aún, ¿quién eres...?",
+    "c": "Subaru"
+  },
+  "17": {
+    "t": "¡Podemos hablar después! ¡Primero, acabemos con esa cosa con un ¡Zubaaan!!",
+    "c": "Chica de cabello verde"
+  },
+  "18": {
+    "t": "¿¡Acabar con ella!? ¡Dices acabar con ella, pero ¿cómo se supone que tú y yo hagamos eso?! ¡¿Con amor y coraje?!",
+    "c": "Subaru"
+  },
+  "19": {
+    "t": "¡Con un método más concreto! ¡Por favor, préstame tu fuerza, Subaru-san!",
+    "c": "Chica de cabello verde",
+    "b": [
+      [
+        "Entendido",
+        "¡Bien! ¡Ya estoy en este barco! ¡Más vale que lo vea hasta el final! ¡¿Qué tengo que hacer?!"
+      ],
+      [
+        "Imposible",
+        "¡No puedes simplemente improvisar así! ¡De ninguna manera, de ninguna manera, de ninguna manera, deberíamos simplemente correr!"
+      ]
+    ]
+  },
+  "20": {
+    "t": "¡Como esperaba! ¡Incluso sin tus recuerdos, tu adaptabilidad es perfecta!",
+    "c": "Chica de cabello verde"
+  },
+  "21": {
+    "t": "Ahora, ¡vamos a por ello con un ¡Ba-baan!!",
+    "c": "Chica de cabello verde"
+  },
+  "22": {
+    "t": "Haa, haa, *jadeo*... ¿L-la vencimos...?",
+    "c": "Subaru"
+  },
+  "23": {
+    "t": "¡Sí, como puedes ver! ¡La convertí en polvo con un ¡Shwaaa!!",
+    "c": "Chica de cabello verde"
+  },
+  "24": {
+    "t": "Pero es peligroso quedarse aquí. ¡Vamos, movámonos rápido a un lugar seguro!",
+    "c": "Chica de cabello verde"
+  },
+  "25": {
+    "t": "¡Eh, ah, espera...! ¡No tienes que jalarme tan fuerte, ya voy!",
+    "c": "Subaru"
+  },
+  "26": {
+    "t": "¿Qué le pasa a esta chica...? No, ¡¿qué es este lugar...?!",
+    "c": "Subaru"
+  },
+  "27": {
+    "t": "—Tierra de la Reminiscencia"
+  },
+  "28": {
+    "t": "¿...El ambiente a nuestro alrededor cambió? Oye, ¿es este lugar...?",
+    "c": "Subaru"
+  },
+  "29": {
+    "t": "Ahora que estamos aquí, estás a salvo y sano. ¡Por fin he podido conocer al verdadero Subaru-san!",
+    "c": "Chica de cabello verde"
+  },
+  "30": {
+    "t": "¿El verdadero yo? ¿Me conociste...? ¡Espera, espera, deja de acumular confusión sobre confusión!",
+    "c": "Subaru"
+  },
+  "31": {
+    "t": "Vamos a aclarar esto uno por uno. Primero, lo que más curiosidad me da es—",
+    "c": "Subaru"
+  },
+  "32": {
+    "t": "Ah, mi nombre es Shion. No es mucho, ¡pero espero que nos llevemos bien!",
+    "c": "Shion"
+  },
+  "33": {
+    "t": "¡Eso no es! Digo, ¡tenía curiosidad por eso también, pero!",
+    "c": "Subaru"
+  },
+  "34": {
+    "t": "¡Gaan...! ¿Fue esa una respuesta que no te importaba...?",
+    "c": "Shion"
+  },
+  "35": {
+    "t": "¡No, no, no! ¡Lo siento! ¡Es un gran nombre! ¡Shion! ¡Ya lo tengo!",
+    "c": "Subaru"
+  },
+  "36": {
+    "t": "—Gracias. Me hace feliz que te guste mi nombre.",
+    "c": "Shion"
+  },
+  "37": {
+    "t": "—¿? Bueno, mientras el malentendido esté aclarado... Así que, eh, perdón por interrumpirte. Por favor, continúa.",
+    "c": "Subaru"
+  },
+  "38": {
+    "t": "Sí, déjamelo a mí. Entonces, como primer paso, ¿recuerdas tu propio nombre, Subaru-san?",
+    "c": "Shion"
+  },
+  "39": {
+    "t": "Esa es una pregunta extraña... ¿no? Considerando lo confundido que me he sentido hasta ahora.",
+    "c": "Subaru"
+  },
+  "40": {
+    "t": "Sí. Entonces, ¿cuál es tu respuesta? ¿Podría ser que tu nombre también se haya desvanecido por completo...?",
+    "c": "Shion",
+    "b": [
+      [
+        "Lo recuerdo",
+        "—Es Natsuki Subaru."
+      ],
+      [
+        "¿Lo recuerdo?",
+        "—Es Francisco Xavier."
+      ]
+    ]
+  },
+  "139": {
+    "t": "¡Varita de Limón Azul!",
+    "c": "Rem"
+  },
+  "140": {
+    "t": "¡Si voy a ser el villano, seré uno de verdad, Maestro!",
+    "c": "Lima roja"
+  },
+  "141": {
+    "t": "¡Vamos todos, ya casi es la hora!",
+    "c": "Gloxinia blanca"
+  },
+  "86299": {
+    "t": "—¡Sí!",
+    "c": "Shion"
+  },
+  "100021": {
+    "t": "¡Este no es momento para eso! ¡No tienes derecho a negarte!",
+    "c": "Chica de cabello verde"
+  },
+  "200042": {
+    "t": "¡Entendido, Sr. Xavier! ¡Sigamos con eso de ahora en adelante!",
+    "c": "Shion"
+  },
+  "200043": {
+    "t": "¡Eso no es! ¡Mi error! ¡Y oye, me has estado llamando Subaru-san desde hace rato! ¡Es Natsuki Subaru!",
+    "c": "Subaru"
+  },
+  "300088": {
+    "t": "¡¡Idiota!!",
+    "c": "Conductor de carruaje dragón"
+  },
+  "400093": {
+    "t": "La manzana cuesta dos monedas de cobre. ¿De verdad puedes manejar esto si ni siquiera sabes leer?",
+    "c": "Vendedor de manzanas"
+  },
+  "500095": {
+    "t": "¿Eh? ¿Sin dinero? Lo siento, pero esto es un negocio. Si solo vas a mirar, lárgate. ¡Fuera, fuera!",
+    "c": "Vendedor de manzanas"
+  }
+}

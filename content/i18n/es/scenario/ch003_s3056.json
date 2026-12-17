@@ -1,0 +1,388 @@
+{
+  "27202": {
+    "t": "…………",
+    "c": "Hetaro"
+  },
+  "1": {
+    "t": "Subaru ha asegurado la cooperación del jefe de la prisión. Sin embargo, aún le falta lo necesario para fugarse. Subaru se rompe la cabeza, pero..."
+  },
+  "2": {
+    "t": "Prisión Gilmore - Sala de Visitas - Día"
+  },
+  "3": {
+    "t": "¿Una fuga?",
+    "c": "Ram"
+  },
+  "4": {
+    "t": "Sí. Creo que es la única forma de sobrevivir a este momento.",
+    "c": "Subaru"
+  },
+  "5": {
+    "t": "Ya veo... Es un movimiento audaz, pero creo que tu juicio es acertado.",
+    "c": "Ram",
+    "b": [
+      [
+        "Alegrarse",
+        "Escuchar eso de ti, que sueles tener la lengua tan afilada, me da confianza."
+      ],
+      [
+        "Preocuparse",
+        "Hmm, yo también lo creo, pero..."
+      ]
+    ]
+  },
+  "6": {
+    "t": "No te ves muy contento para alguien que dice eso. El plan marcha viento en popa, ¿no?",
+    "c": "Ram"
+  },
+  "7": {
+    "t": "Sí... Estoy intentando todo lo que se me ocurre, pero me pregunto si hay algo más que pueda hacer...",
+    "c": "Subaru"
+  },
+  "8": {
+    "t": "(La vez pasada, me atraparon los guardias demasiado pronto...)",
+    "c": "Subaru"
+  },
+  "9": {
+    "t": "(Incluso si logro salir de los muros, probablemente estaré a la vista de las torres de vigilancia.)",
+    "c": "Subaru"
+  },
+  "10": {
+    "t": "(Es imposible no ser visto. En ese caso, ¿debería crear otra distracción, como hice con la radio gimnasia...?)",
+    "c": "Subaru"
+  },
+  "11": {
+    "t": "Pero hombre... ¿cómo demonios haría eso...?",
+    "c": "Subaru"
+  },
+  "12": {
+    "t": "No hay nada más desagradable que los murmullos para uno mismo.",
+    "c": "Ram"
+  },
+  "13": {
+    "t": "Si no tienes nada que preguntarle o pedirle a Ram, ¿puedo irme?",
+    "c": "Ram"
+  },
+  "14": {
+    "t": "Sí, sorry por hacerte perder el tiempo. Dale saludos a Emilia-tan—¿hm?",
+    "c": "Subaru"
+  },
+  "15": {
+    "t": "Espera, Emilia-tan... ¡Eso es...!",
+    "c": "Subaru"
+  },
+  "16": {
+    "t": "Quizás no esté tan mal si esta fuera mi despedida final de Barusu—",
+    "c": "Ram"
+  },
+  "17": {
+    "t": "¡Whoa, whoa, espera un segundo! ¡Mis neuronas acaban de tener un destello de genialidad!",
+    "c": "Subaru"
+  },
+  "18": {
+    "t": "Ya veo... Así que lograste rascar una idea superficial, entonces.",
+    "c": "Ram"
+  },
+  "19": {
+    "t": "Exacto. ¿Puedo contar contigo?",
+    "c": "Subaru"
+  },
+  "20": {
+    "t": "Bueno... Intentaré negociarlo. Aunque, seguro que aceptan de inmediato.",
+    "c": "Ram"
+  },
+  "21": {
+    "t": "Es raro que yo diga esto, pero por favor, no te esfuerces demasiado.",
+    "c": "Subaru"
+  },
+  "22": {
+    "t": "En efecto. Ram será quien juzgue eso sin piedad.",
+    "c": "Ram"
+  },
+  "23": {
+    "t": "Jaja... No sé si eso es tranquilizador o inquietante...",
+    "c": "Subaru"
+  },
+  "24": {
+    "t": "Subaru y los demás se preparan constantemente para su fuga."
+  },
+  "25": {
+    "t": "Prisión Gilmore - Cafetería - Noche"
+  },
+  "26": {
+    "t": "Otto, ¿cómo fue la excavación hoy?",
+    "c": "Subaru"
+  },
+  "27": {
+    "t": "Sí, según los topos que nos ayudan, parece que va bien.",
+    "c": "Otto"
+  },
+  "28": {
+    "t": "Gracias a que Natsuki-san aseguró la mano de obra, hemos podido desechar la tierra excavada sin problemas.",
+    "c": "Otto"
+  },
+  "29": {
+    "t": "Eso no es solo gracias a mí, sino también al viejo.",
+    "c": "Subaru"
+  },
+  "30": {
+    "t": "No seas modesto. Quien negoció fue ni más ni menos que Natsuki-san.",
+    "c": "Otto"
+  },
+  "31": {
+    "t": "Tivey y los demás cooperan, así que eso está resuelto. Pero pensar en usar jabón para hacer un molde... fue ingenioso.",
+    "c": "Otto"
+  },
+  "32": {
+    "t": "Solo estoy agradecido por las enseñanzas de los grandes predecesores. Ahora, ¿qué hay de persuadir al Dragón de Agua...?",
+    "c": "Subaru"
+  },
+  "33": {
+    "t": "Ah, sobre eso. En realidad, hice un descubrimiento interesante usando la red de información de las ratas.",
+    "c": "Otto"
+  },
+  "34": {
+    "t": "¿Va a ser útil?",
+    "c": "Subaru"
+  },
+  "35": {
+    "t": "Sí. En realidad, cuando investigaban las tuberías de alcantarillado, las ratas vieron algo.",
+    "c": "Otto"
+  },
+  "36": {
+    "t": "¿Vieron algo? ¿Qué?",
+    "c": "Subaru"
+  },
+  "37": {
+    "t": "Un Dragón de Agua.",
+    "c": "Otto"
+  },
+  "38": {
+    "t": "¿En serio?! ¿Esa cosa vive en las tuberías de alcantarillado también?",
+    "c": "Subaru"
+  },
+  "39": {
+    "t": "No, no lo vieron en las tuberías, sino en un área más allá de ellas.",
+    "c": "Otto"
+  },
+  "40": {
+    "t": "Y por lo que escuché, no parece ser el Dragón de Agua del que hablabas.",
+    "c": "Otto"
+  },
+  "41": {
+    "t": "¿Eh? ¿Entonces qué? ¿Significa que hay dos Dragones de Agua aquí?",
+    "c": "Subaru"
+  },
+  "42": {
+    "t": "Así es. Pero parece que ese Dragón de Agua es una cría y lo tienen encerrado en una jaula.",
+    "c": "Otto"
+  },
+  "43": {
+    "t": "Un bebé Dragón de Agua... ¿Podría ser la cría del que está en el lago?",
+    "c": "Subaru"
+  },
+  "44": {
+    "t": "Sí, es probable. Deben haberlo capturado para obligar al dragón padre a obedecerles.",
+    "c": "Otto"
+  },
+  "45": {
+    "t": "¿Entonces no es un rehén, sino un 'dragón-rehén'?",
+    "c": "Subaru"
+  },
+  "46": {
+    "t": "Espera un minuto. Eso significa que si logramos salvar a la cría, podríamos hacer algo con el padre, ¿verdad?",
+    "c": "Subaru"
+  },
+  "47": {
+    "t": "Podría ser cierto, pero ¿cómo piensas salvarlo? El bebé dragón está encerrado en una jaula, ¿sabes?",
+    "c": "Otto"
+  },
+  "48": {
+    "t": "Hmm, tienes razón. Por ejemplo...",
+    "c": "Subaru",
+    "b": [
+      [
+        "Conseguir la llave",
+        "¿Podemos conseguir la llave de alguna manera?"
+      ],
+      [
+        "Romper la cerradura",
+        "¿Podemos romper la cerradura de alguna manera?"
+      ]
+    ]
+  },
+  "49": {
+    "t": "¿Tienes alguna idea de dónde podría estar?",
+    "c": "Otto"
+  },
+  "50": {
+    "t": "Ambas opciones requieren una llave, así que apuesto a que está cerca de las llaves de las celdas.",
+    "c": "Subaru"
+  },
+  "51": {
+    "t": "Ya veo. Vale la pena buscarla.",
+    "c": "Otto"
+  },
+  "52": {
+    "t": "En fin, sigamos con el plan de salvar al bebé dragón primero y luego negociar con el padre.",
+    "c": "Otto"
+  },
+  "53": {
+    "t": "Sí... El problema es dónde tienen retenido a ese bebé dragón.",
+    "c": "Subaru"
+  },
+  "54": {
+    "t": "Ah, eso ya está resuelto. Ya lo investigué.",
+    "c": "Otto"
+  },
+  "55": {
+    "t": "Eres rápido. ¡Como se esperaba de ti, Otto!",
+    "c": "Subaru"
+  },
+  "56": {
+    "t": "Jeje, ¡los negocios siempre se tratan de leer dos o tres pasos adelante!",
+    "c": "Otto"
+  },
+  "57": {
+    "t": "Es un milagro que no seas millonario con lo bien que manejas las cosas.",
+    "c": "Subaru"
+  },
+  "58": {
+    "t": "Por favor, no digas eso... Ya soy consciente de mi falta de suerte.",
+    "c": "Otto"
+  },
+  "59": {
+    "t": "Si no tuviera mala suerte, no me habrían encerrado en un lugar como este para empezar.",
+    "c": "Otto"
+  },
+  "60": {
+    "t": "Bueno, supongo que es verdad.",
+    "c": "Subaru"
+  },
+  "61": {
+    "t": "¿Entonces? ¿Dónde tienen retenido al bebé dragón?",
+    "c": "Subaru"
+  },
+  "62": {
+    "t": "Eso es...",
+    "c": "Otto"
+  },
+  "63": {
+    "t": "Prisión de Gilmore - Patio de ejercicios - Día"
+  },
+  "64": {
+    "t": "Ejercicios de estiramiento.",
+    "c": "Subaru"
+  },
+  "65": {
+    "t": "Uno, dos, tres, cuatro...",
+    "c": "Otto"
+  },
+  "66": {
+    "t": "Dos, dos, tres, cuatro...",
+    "c": "Ricardo"
+  },
+  "67": {
+    "t": "Oigan, ¿por qué esos tipos se inclinan hacia atrás de esa manera?",
+    "c": "Godorov"
+  },
+  "68": {
+    "t": "Bueno, han estado trabajando en la misma posición, ¿quizás les duele la espalda?",
+    "c": "Guardia de prisión delgado"
+  },
+  "69": {
+    "t": "Honestamente, no entrenan regularmente, así que se rinden a la menor provocación.",
+    "c": "Godorov"
+  },
+  "70": {
+    "t": "¡Ay, ay! ¡R-Ricardo-san, no, no! ¡No puedo inclinarme tanto!",
+    "c": "Otto"
+  },
+  "71": {
+    "t": "Oye, oye, Ricardo, ¿estás tratando de doblar a Otto por la mitad?",
+    "c": "Subaru"
+  },
+  "72": {
+    "t": "¡Oh, perdón, perdón! Pensé que podías llegar un poco más lejos.",
+    "c": "Ricardo"
+  },
+  "73": {
+    "t": "¡Qué quieres decir con 'un poco más lejos'! ¡Mi cuerpo no es tan flexible!",
+    "c": "Otto"
+  },
+  "74": {
+    "t": "Además, la gimnasia radiofónica ni siquiera es ese tipo de ejercicio...",
+    "c": "Subaru"
+  },
+  "75": {
+    "t": "Están jugando juntos... ¿Qué deberíamos hacer? ¿Debería ir a advertirles?",
+    "c": "Guardia de prisión delgado"
+  },
+  "76": {
+    "t": "Déjalos. Que disfruten de su libertad limitada mientras puedan.",
+    "c": "Godorov"
+  },
+  "77": {
+    "t": "Porque muy pronto, ni siquiera podrán reír.",
+    "c": "Godorov"
+  },
+  "78": {
+    "t": "— Tubería de drenaje subterránea / Día"
+  },
+  "79": {
+    "t": "¡Lo logramos! ¡Se conecta con la tubería de drenaje...!",
+    "c": "Hetaro"
+  },
+  "80": {
+    "t": "Finalmente lo logramos... ¡*jadeo*!",
+    "c": "Tivey"
+  },
+  "81": {
+    "t": "E-Esto apesta mucho más de lo que esperaba.",
+    "c": "Tivey"
+  },
+  "82": {
+    "t": "Con esta tela que preparamos por si acaso...",
+    "c": "Hetaro"
+  },
+  "83": {
+    "t": "Um, es mejor que nada, ¿verdad...?",
+    "c": "Hetaro"
+  },
+  "84": {
+    "t": "Más bien, si no nos decimos a nosotros mismos que es mejor que nada, no sobreviviremos a esto.",
+    "c": "Tivey"
+  },
+  "85": {
+    "t": "En fin, regresemos y avisemos al Capitán y a los demás...",
+    "c": "Hetaro"
+  },
+  "86": {
+    "t": "Así es. Si no regresamos antes del pase de lista, todo nuestro arduo trabajo se irá por el drenaje.",
+    "c": "Tivey"
+  },
+  "87": {
+    "t": "¿Crees que la Hermana Mayor me felicitará si las cosas salen bien...?",
+    "c": "Hetaro"
+  },
+  "88": {
+    "t": "Solo me preocupa que piense que es divertido y exija que la encierren en una celda ella misma...",
+    "c": "Tivey"
+  },
+  "89": {
+    "t": "Si fuera tan fácil de romper, ¿no habría roto la jaula el dragón padre hace mucho tiempo?",
+    "c": "Otto"
+  },
+  "90": {
+    "t": "Cuando lo pones así, supongo que tienes razón. ¿Deberíamos buscar la llave de la manera convencional?",
+    "c": "Subaru"
+  },
+  "91": {
+    "t": "¿La vida en prisión te está afectando, o Barusu está mostrando un raro rastro de cobardía? ¿Hay algo que te preocupe del plan?",
+    "c": "Ram"
+  },
+  "92": {
+    "t": "Jeje... ¿Cómo va todo con las llaves de repuesto de las celdas?",
+    "c": "Subaru"
+  }
+}

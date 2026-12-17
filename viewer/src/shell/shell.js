@@ -3072,8 +3072,8 @@ export class Shell {
           this.openMenu();
         }
         this.openSettings(0);
-      }, { kind: active ? 'purple' : 'white', w: 236, h: 72, size: 32 });
-      b.position.set((i - 1) * 256, y + 36);
+      }, { kind: active ? 'purple' : 'white', w: 184, h: 72, size: 28 });
+      b.position.set((i - (LANGS.length - 1) / 2) * 198, y + 36);
       body.addChild(b);
     });
     y += 105;

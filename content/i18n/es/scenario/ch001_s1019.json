@@ -1,0 +1,765 @@
+{
+  "112": {
+    "t": "……",
+    "c": "Subaru"
+  },
+  "105": {
+    "t": "Ferri-chan es un caballero, después de todo. Si encuentro a una persona extraña en la ciudad, tengo que revisarla.",
+    "c": "Chica con orejas de gato"
+  },
+  "106": {
+    "t": "¡Eso es duro! ¿Realmente soy tan extraño?",
+    "c": "Subaru"
+  },
+  "107": {
+    "t": "...¿Realmente estás bien, verdad?",
+    "c": "Ferri-chan"
+  },
+  "108": {
+    "t": "¡Yo, Subaru Natsuki, juro ante los cielos que no he hecho nada malo!",
+    "c": "Subaru"
+  },
+  "109": {
+    "t": "Definitivamente eres alguien extraño, pero supongo que no eres alguien sospechoso...",
+    "c": "Ferri-chan"
+  },
+  "110": {
+    "t": "Bueno, entonces está bien. No hagas nada demasiado sospechoso. Nos vemos.",
+    "c": "Ferri-chan"
+  },
+  "111": {
+    "t": "¡Sí, perdón por hacerte preocupar!",
+    "c": "Subaru"
+  },
+  "113": {
+    "t": "Ferri-chan, ¿era? Esa chica de orejas de gato. Pensar que es un caballero... realmente no puedes juzgar un libro por su portada.",
+    "c": "Subaru"
+  },
+  "114": {
+    "t": "Bueno, eso no tiene nada que ver conmigo. ¡De cualquier forma, será mejor que regrese rápido!",
+    "c": "Subaru"
+  },
+  "115": {
+    "t": "—Subaru y la chica de cabello plateado deambulan por la ciudad buscando a la persona que robó la insignia. Pero no encuentran pistas, y están agotados tanto física como mentalmente..."
+  },
+  "116": {
+    "t": "—Calle principal de la Capital Real, durante el día"
+  },
+  "117": {
+    "t": "Hablé mucho antes, pero ¿no es esta ciudad demasiado grande para encontrar algo?",
+    "c": "Subaru"
+  },
+  "118": {
+    "t": "Bueno, esta es la Capital Real del Reino de Lugunica. Es natural que sea grande y esté llena de gente, ¿no es así?",
+    "c": "Niña de Cabello Plateado"
+  },
+  "119": {
+    "t": "...Espera, ¿ni siquiera sabías dónde estabas? Um...",
+    "c": "Niña de Cabello Plateado"
+  },
+  "120": {
+    "t": "Ahora que lo pienso, ni siquiera hemos intercambiado nombres. ¿Deberíamos presentarnos?",
+    "c": "Gatito parlante"
+  },
+  "121": {
+    "t": "Ahora que lo mencionas, tienes razón. En ese caso, ¡déjame ir primero!",
+    "c": "Subaru"
+  },
+  "122": {
+    "t": "¡Mi nombre es Subaru Natsuki! ¡Ignorante, tonto y eternamente sin un centavo! ¡Mucho gusto!",
+    "c": "Subaru"
+  },
+  "123": {
+    "t": "Solo escuchar eso hace que suene como si estuvieras en una situación desesperada. Sí, y yo soy Puck. Mucho gusto también.",
+    "c": "Gatito parlante"
+  },
+  "124": {
+    "t": "Es realmente raro ver a alguien interactuar con un espíritu tan a la ligera. Y hablando de rarezas, no solo tu nombre, sino también tu cabello negro y tus ojos negros...",
+    "c": "Niña de Cabello Plateado"
+  },
+  "125": {
+    "t": "Es realmente raro ver a alguien interactuar con un espíritu tan a la ligera. Y hablando de rarezas, no solo tu nombre, sino también tu cabello negro y tus ojos negros...\nAdemás, nunca había visto ropa como la tuya, pero está bien hecha... ¿De dónde vienes?",
+    "c": "Niña de Cabello Plateado",
+    "b": [
+      [
+        "Responder con un cliché",
+        "Siguiendo el patrón, diría que de una pequeña nación insular en el este."
+      ],
+      [
+        "Responder con honestidad",
+        "Soy un viajero y vine a parar aquí por casualidad."
+      ]
+    ]
+  },
+  "126": {
+    "t": "Lo sabía, eras un viajero. Aun así...",
+    "c": "Niña de Cabello Plateado"
+  },
+  "127": {
+    "t": "No sabes dónde estás, no tienes dinero, no puedes leer el idioma y no tienes a nadie en quien confiar.",
+    "c": "Niña de Cabello Plateado"
+  },
+  "128": {
+    "t": "¿Podría ser que estás en una posición aún más peligrosa que yo...? Em, ¿Subaru, era?",
+    "c": "Niña de Cabello Plateado"
+  },
+  "129": {
+    "t": "¿Eh? Oh, sí, ese es mi nombre.",
+    "c": "Subaru"
+  },
+  "130": {
+    "t": "Dejando eso de lado, al verte ahora, parece que has entrenado bastante tu cuerpo, Subaru.",
+    "c": "Puck"
+  },
+  "131": {
+    "t": "Pero tus músculos no parecen ser de haber trabajado duro. Subaru, debes venir de una muy buena familia, ¿verdad?",
+    "c": "Niña de Cabello Plateado"
+  },
+  "132": {
+    "t": "Tus dedos también son así, son muy hermosos. Estas no son las manos de alguien que lleva una vida ordinaria.",
+    "c": "Niña de Cabello Plateado",
+    "b": [
+      [
+        "Burlarse de ella",
+        "Vaya, oye, espera... Que me toquen así hace que mi corazón se acelere..."
+      ],
+      [
+        "Ser humilde",
+        "No, en serio vengo de una familia de clase media común..."
+      ]
+    ]
+  },
+  "133": {
+    "t": "¿Una familia de clase media... común? ¿De verdad? Entonces debo haberme equivocado de nuevo...",
+    "c": "Niña de Cabello Plateado"
+  },
+  "134": {
+    "t": "Ah, no te desanimes tanto. Tampoco es que hayas dicho algo malo.",
+    "c": "Subaru"
+  },
+  "135": {
+    "t": "Ah, ahora que lo pienso, escuché el nombre de tu gato mascota, pero aún no he escuchado el tuyo.",
+    "c": "Subaru"
+  },
+  "136": {
+    "t": "¿Mi nombre?",
+    "c": "Niña de Cabello Plateado"
+  },
+  "137": {
+    "t": "Sí.",
+    "c": "Subaru"
+  },
+  "138": {
+    "t": "Yo soy...",
+    "c": "Niña de Cabello Plateado"
+  },
+  "139": {
+    "t": "—Satella.",
+    "c": "Niña de Cabello Plateado"
+  },
+  "140": {
+    "t": "¿Eh?",
+    "c": "Subaru"
+  },
+  "141": {
+    "t": "No tengo apellido. Puedes llamarme Satella.",
+    "c": "Satella"
+  },
+  "142": {
+    "t": "Ya veo, Satella. —¡Sí! ¡Es un gran nombre!",
+    "c": "Subaru"
+  },
+  "143": {
+    "t": "¿Eh...?",
+    "c": "Satella"
+  },
+  "144": {
+    "t": "Tienes mal gusto...",
+    "c": "Puck"
+  },
+  "145": {
+    "t": "¿Pasa algo malo?",
+    "c": "Subaru"
+  },
+  "146": {
+    "t": "No, es solo que... me sorprendí un poco.",
+    "c": "Satella"
+  },
+  "147": {
+    "t": "¿Eh? ¿Dije algo sorprendente?",
+    "c": "Subaru"
+  },
+  "148": {
+    "t": "No te preocupes, está bien. No es, este, nada importante.",
+    "c": "Satella"
+  },
+  "150": {
+    "t": "Ya veo... ¡Bien, entonces reanudemos la búsqueda!",
+    "c": "Subaru"
+  },
+  "151": {
+    "t": "Sí, hagamos eso.",
+    "c": "Satella"
+  },
+  "152": {
+    "t": "—? Con solo tocar mi mano, qué chico tan extraño.",
+    "c": "Niña de Cabello Plateado"
+  },
+  "153": {
+    "t": "Mirando el mapa del mundo, Lugunica es el país más oriental, así que no hay nada al este de este país...",
+    "c": "Niña de Cabello Plateado"
+  },
+  "154": {
+    "t": "¡¿De verdad, en serio?! ¡¿Entonces este es el borde del este?! ¡¿Zipang?!",
+    "c": "Subaru"
+  },
+  "155": {
+    "t": "¿Sorprendido...? No lo entiendo muy bien, pero perdona por dudar de ti.",
+    "c": "Chica con orejas de gato"
+  },
+  "156": {
+    "t": "¡P-por qué tendrías algo tan peligroso! ...Es broma, solo parece un objeto un poco inusual.",
+    "c": "Chica con orejas de gato"
+  },
+  "157": {
+    "t": "M-um... Parecía que acababas de caerte, ¿no...?",
+    "c": "Niña de Cabello Plateado"
+  },
+  "158": {
+    "t": "Ugh... Me veo tan patético...",
+    "c": "Subaru"
+  },
+  "159": {
+    "t": "Pero, sí, lo entiendo. ¿Te refieres a que no sabes leer, verdad?",
+    "c": "Niña de Cabello Plateado"
+  },
+  "160": {
+    "t": "¿Buscas algo? ¡Lo siento, pero intenta preguntarle a alguien más!",
+    "c": "Cliente semihumano"
+  },
+  "161": {
+    "t": "¿Buscas a alguien? Me encantaría escuchar los detalles, pero estoy ocupado ahora mismo. Si vas a la estación de la guardia, deberían poder ayudarte.",
+    "c": "Hombre Bien Vestido"
+  },
+  "162": {
+    "t": "Oye, espera un segundo... Vamos, al menos podrías detenerte un momento.",
+    "c": "Subaru"
+  },
+  "163": {
+    "t": "Oh... ahora que lo dices... ¿Pero por qué? Dije que eso era parte de la compensación...",
+    "c": "Niña de Cabello Plateado"
+  },
+  "164": {
+    "t": "Eres muy insistente, ¿no...? Pero no creo que «tal vez» sea muy confiable...",
+    "c": "Niña de Cabello Plateado"
+  },
+  "165": {
+    "t": "Ah, me expresé mal. Lo siento. Lo juro por el cielo y la tierra, sin una sola mentira, vi la cara del culpable.",
+    "c": "Subaru"
+  },
+  "166": {
+    "t": "...Oh, eso es...",
+    "c": "Niña de Cabello Plateado"
+  },
+  "167": {
+    "t": "Mmm, con que me escuchaste. Pero tus heridas ya están sanadas, ¿no? Por cierto, yo no te dije nada, ¿sabes?",
+    "c": "Gatito parlante"
+  },
+  "168": {
+    "t": "Miau, qué fría reacción.",
+    "c": "Gatito parlante"
+  },
+  "169": {
+    "t": "Puck, ¿ya terminaste?",
+    "c": "Niña de Cabello Plateado"
+  },
+  "1": {
+    "t": "—Después de que la chica de cabello plateado y el gatito repelieran a los matones, Subaru se desmayó de alivio. Y ahora, mientras por fin recupera la conciencia..."
+  },
+  "2": {
+    "t": "—Un callejón de la Capital Real, de día"
+  },
+  "3": {
+    "t": "Ah, ¿estás despierto?",
+    "c": "¿Quién?"
+  },
+  "4": {
+    "t": "¿…Mi cabeza… está en el regazo de alguien? Eh, las chicas lindas son más peludas de lo que pensaba... ¡Espera, eso no puede estar bien!",
+    "c": "Subaru"
+  },
+  "5": {
+    "t": "Es un gesto elegante dejarte pasar el tiempo felizmente hasta que despiertes.",
+    "c": "Gatito parlante"
+  },
+  "6": {
+    "t": "El gatito de antes... no, ¿un gato grande...?",
+    "c": "Subaru",
+    "b": [
+      [
+        "Decepcionado de que sea un gato",
+        "...Para empezar, deja ese falsete molesto. Es imposible confundir a un gato con una heroína."
+      ],
+      [
+        "Tal vez un gato esté bien",
+        "...Oh, esto es en realidad... Vaya, esto es pura dicha. ¿Qué es este placer? Puedo entender por qué alguien querría amar a un gato hasta quedarse calvo."
+      ]
+    ]
+  },
+  "7": {
+    "t": "Je, cuando estás así de feliz, hace que valga la pena la molestia de crecer a este tamaño.",
+    "c": "Gatito parlante"
+  },
+  "8": {
+    "t": "Puck, ¿ya terminaste?",
+    "c": "Niña de Cabello Plateado"
+  },
+  "9": {
+    "t": "Eh, tú eres... Cierto, fui salvado por ustedes...",
+    "c": "Subaru"
+  },
+  "10": {
+    "t": "Lo siento por eso. Parece que te quedaste conmigo hasta que desperté...",
+    "c": "Subaru"
+  },
+  "11": {
+    "t": "No te hagas ideas equivocadas. Solo tenía algo que quería preguntarte. Sanar tus heridas fue solo para ese propósito.",
+    "c": "Niña de Cabello Plateado"
+  },
+  "12": {
+    "t": "Así que tendrás que compensarme como corresponde.",
+    "c": "Niña de Cabello Plateado",
+    "b": [
+      [
+        "Pensarlo bien",
+        "¿No es eso... solo una petición normal mientras intentas actuar como si me estuvieras haciendo un gran favor?"
+      ],
+      [
+        "Deprimirse",
+        "Ya veo... bueno, sí, tiene sentido. Antes de desmayarme, te escuché decir: «Definitivamente no te salvaré»..."
+      ]
+    ]
+  },
+  "13": {
+    "t": "Eso no es verdad. Es una orden unilateral.",
+    "c": "Niña de Cabello Plateado"
+  },
+  "14": {
+    "t": "Dices eso, pero ¿cuál es la realidad? ¿Compañero, señor Puck?",
+    "c": "Subaru"
+  },
+  "15": {
+    "t": "Fufu. Tienes buen ojo.",
+    "c": "Gatito parlante"
+  },
+  "17": {
+    "t": "¡Puck! De cualquier manera, ¡tenemos prisa! Responde a la pregunta.",
+    "c": "Niña de Cabello Plateado"
+  },
+  "18": {
+    "t": "¿Sabes algo sobre la insignia robada? Tiene una gema en el centro y es del tamaño de la palma de una mano...",
+    "c": "Niña de Cabello Plateado"
+  },
+  "19": {
+    "t": "¿Eh, deja vu? Lo siento, pero no creo tener ninguna pista.",
+    "c": "Subaru"
+  },
+  "20": {
+    "t": "Ya veo. Entonces no se puede hacer nada.",
+    "c": "Niña de Cabello Plateado"
+  },
+  "21": {
+    "t": "Se supone que estaba ocupada buscando su insignia robada, y aun así lo salvó. Subaru no pudo responder a la pregunta de la chica..."
+  },
+  "22": {
+    "t": "—Un callejón de la Capital Real, de día"
+  },
+  "23": {
+    "t": "¡De verdad lo siento por haberte causado problemas con mi tratamiento y, aun así, no tengo ninguna pista que ofrecerte!",
+    "c": "Subaru"
+  },
+  "24": {
+    "t": "No necesitas disculparte.",
+    "c": "Niña de Cabello Plateado"
+  },
+  "25": {
+    "t": "Me diste la información de que no sabes nada, ¿verdad? Ya recibí mi pago por el tratamiento.",
+    "c": "Niña de Cabello Plateado"
+  },
+  "26": {
+    "t": "Bueno, tengo prisa, así que me voy. Esto no es por preocupación, sino una advertencia: es peligroso entrar a callejones tan desiertos a solas.",
+    "c": "Niña de Cabello Plateado"
+  },
+  "27": {
+    "t": "La próxima vez que te encuentres en una situación similar, no tengo ninguna razón para salvarte. Así que no lo esperes.",
+    "c": "Niña de Cabello Plateado"
+  },
+  "28": {
+    "t": "...Ah...",
+    "c": "Subaru"
+  },
+  "29": {
+    "t": "Perdona por eso. Ella no es muy honesta que digamos, nuestra chica. Por favor, no pienses mal de ella.",
+    "c": "Gatito parlante"
+  },
+  "30": {
+    "t": "No es muy honesta... qué manera tan suave de decirlo.",
+    "c": "Subaru"
+  },
+  "31": {
+    "t": "Le robaron algo preciado y tenía prisa, y aun así me salvó...",
+    "c": "Subaru"
+  },
+  "32": {
+    "t": "Y encima de eso, para evitar que me sintiera en deuda con un extraño, ¡hasta intentó disimularlo de una forma tan torpe...",
+    "c": "Subaru"
+  },
+  "33": {
+    "t": "¡Vivir así es simplemente una gran pérdida para ella!",
+    "c": "Subaru"
+  },
+  "34": {
+    "t": "—Distrito comercial de la Capital Real, día"
+  },
+  "35": {
+    "t": "¡Oye! ¡Espera!",
+    "c": "Subaru"
+  },
+  "36": {
+    "t": "¿Qué? Te digo que solo puedo apartar un poco más de tiempo para ti.",
+    "c": "Niña de Cabello Plateado"
+  },
+  "37": {
+    "t": "¡Estás mostrando un poco de tu lado amable, eh!",
+    "c": "Subaru"
+  },
+  "38": {
+    "t": "Pero dijiste que no sabías nada...",
+    "c": "Niña de Cabello Plateado",
+    "b": [
+      [
+        "Afirmar con moderación",
+        "Ah... bueno, eso es verdad. Pero dos cabezas piensan mejor que una, ¿no? ¡Además, creo que vi la cara del culplable!"
+      ],
+      [
+        "Afirmar con firmeza",
+        "¡Claro, no sé el nombre del ladrón ni de dónde es, pero al menos recuerdo su cara! ¡Lo reconoceré si lo veo de nuevo!"
+      ]
+    ]
+  },
+  "39": {
+    "t": "Recuerdas su cara... ¿Es verdad? ¿Puedo confiar en ti?",
+    "c": "Niña de Cabello Plateado"
+  },
+  "40": {
+    "t": "Es la absoluta verdad, tan claro como el hecho de que estoy sin un centavo.",
+    "c": "Subaru"
+  },
+  "41": {
+    "t": "—Qué persona tan extraña. Te digo que de verdad no puedo darte ninguna recompensa.",
+    "c": "Niña de Cabello Plateado"
+  },
+  "42": {
+    "t": "No te preocupes, no necesito una recompensa. Si acaso, quiero agradecerte. Por eso quiero ayudar.",
+    "c": "Subaru"
+  },
+  "43": {
+    "t": "No he hecho nada por lo que deba ser agradecida. Te dije que ya recibí mi pago por la herida.",
+    "c": "Niña de Cabello Plateado",
+    "b": [
+      [
+        "Insistir con emoción",
+        "¡Quiero ayudarte por mi propio bien también!"
+      ],
+      [
+        "Insistir con lógica",
+        "¡No, no, te debo más que eso! ¡El pago por la herida es una cosa, pero salvarme de esos matones es otra!"
+      ]
+    ]
+  },
+  "44": {
+    "t": "¿Por... tu propio bien? Lo que dices no tiene sentido... ¿Por qué llegarías tan lejos?",
+    "c": "Niña de Cabello Plateado"
+  },
+  "45": {
+    "t": "Bueno, mi propósito. ...A ver... ¡Sí! ¡Una buena acción al día!",
+    "c": "Subaru"
+  },
+  "46": {
+    "t": "¿Una buena acción al día?",
+    "c": "Niña de Cabello Plateado"
+  },
+  "47": {
+    "t": "Sí, hacer una buena acción al día. Luego, cuando mueras, vas al cielo. Y ahí puedes disfrutar de la vida de ensueño de comer y dormir.",
+    "c": "Subaru"
+  },
+  "48": {
+    "t": "Así que te estoy ayudando por mi propio beneficio egoísta.",
+    "c": "Subaru"
+  },
+  "49": {
+    "t": "Está hablando de esta niña, pero no siento ninguna malicia, así que creo que está bien aceptarlo.",
+    "c": "Gatito parlante"
+  },
+  "50": {
+    "t": "...Entiendo. Pero de verdad, no puedo darte ninguna recompensa.",
+    "c": "Niña de Cabello Plateado"
+  },
+  "51": {
+    "t": "Sí, yo de verdad quiero agradecerte también. Está bien. ¡Déjamelo a mí!",
+    "c": "Subaru"
+  },
+  "52": {
+    "t": "Ay, por favor... Entonces, ¿qué planeas hacer primero?",
+    "c": "Niña de Cabello Plateado",
+    "b": [
+      [
+        "A la calle principal",
+        "Preguntemos a tantas personas como sea posible en la calle concurrida."
+      ],
+      [
+        "A la taberna",
+        "Vayamos a algún lugar como una taberna donde se reúne información."
+      ]
+    ]
+  },
+  "53": {
+    "t": "Preguntar por ahí... Sí, tiene sentido. Muy bien, vayamos a la calle principal.",
+    "c": "Niña de Cabello Plateado"
+  },
+  "54": {
+    "t": "—La única pista para encontrar la insignia robada es la apariencia del culpable que vio Subaru. Confiando en pocas pistas, Subaru y los demás comienzan su búsqueda, pero..."
+  },
+  "55": {
+    "t": "—Calle principal de la Capital Real, durante el día"
+  },
+  "56": {
+    "t": "Bueno, encontrar al culpable está bien y todo, pero ese chico de antes parecía tener estadísticas de evasión más altas que su poder de ataque.",
+    "c": "Subaru"
+  },
+  "57": {
+    "t": "A juzgar por eso, probablemente sea menor que yo, así que alguien de su edad o menor podría saber algo.",
+    "c": "Subaru"
+  },
+  "58": {
+    "t": "Supongo que debería preguntarle a un joven.",
+    "c": "Subaru",
+    "b": [
+      [
+        "Chico llamativo",
+        "Disculpa, ¿tienes un momento?"
+      ],
+      [
+        "Chico bien vestido",
+        "Disculpa, estoy buscando a alguien..."
+      ]
+    ]
+  },
+  "59": {
+    "t": "¿Mmh? ¿Me hablas a mí? ¿Qué pasa, chaval?",
+    "c": "Hombre vestido llamativamente"
+  },
+  "60": {
+    "t": "De hecho, estoy buscando a alguien. Cabello rubio corto, más o menos hasta la barbilla. Tiene un diente torcido como rasgo distintivo. ¿Los conoces?",
+    "c": "Subaru"
+  },
+  "62": {
+    "t": "Nah, no me suena. Pero con alguien tan pequeño, va a ser difícil encontrarle en esta multitud, ¿no?",
+    "c": "Hombre vestido llamativamente"
+  },
+  "63": {
+    "t": "—Uf, qué mal, ¡tomemos un descanso! Hay demasiada gente en la calle principal, es imposible. La gente de verdad no recuerda las caras tan bien como uno creería.",
+    "c": "Subaru"
+  },
+  "64": {
+    "t": "Ya veo, es difícil... Entonces, ¿intentamos cambiar de ubicación?",
+    "c": "Niña de Cabello Plateado"
+  },
+  "65": {
+    "t": "Sí. Probemos en esa calle bastante ancha de allá, o tal vez por la esquina en la intersección.",
+    "c": "Subaru"
+  },
+  "66": {
+    "t": "Sí, hagamos eso.",
+    "c": "Niña de Cabello Plateado"
+  },
+  "68": {
+    "t": "Mmh, supongo que podrías escuchar información sospechosa en una taberna, pero...",
+    "c": "Gatito parlante"
+  },
+  "69": {
+    "t": "Si vas a llevar a mi chica a un lugar así, tendrás que actuar como escudo humano contra los matones, supongo.",
+    "c": "Gatito parlante"
+  },
+  "70": {
+    "t": "—La única pista para encontrar la insignia robada es la memoria de Subaru. Los dos comienzan su búsqueda, pero como Subaru puede entender el idioma pero no puede leer el texto..."
+  },
+  "71": {
+    "t": "—Esquina de la Capital Real, Día"
+  },
+  "72": {
+    "t": "(¿Q-qué debería hacer?)",
+    "c": "Subaru"
+  },
+  "73": {
+    "t": "¿Qué pasa? ¿No estabas buscando una taberna?",
+    "c": "Gatito parlante"
+  },
+  "74": {
+    "t": "¿Eh? Ah, s-sí, así es.",
+    "c": "Subaru"
+  },
+  "75": {
+    "t": "(No puedo leer el texto, así que ni siquiera puedo leer los letreros).",
+    "c": "Subaru"
+  },
+  "76": {
+    "t": "¿Eh? ¿Podría ser que no sabes leer?",
+    "c": "Gatito parlante"
+  },
+  "77": {
+    "t": "¡N-no, para nada!",
+    "c": "Subaru"
+  },
+  "78": {
+    "t": "¡Ah... Encontrado, encontrado! ¡Esa marca en el letrero es definitivamente una taberna!",
+    "c": "Subaru"
+  },
+  "79": {
+    "t": "¡Disculpe!",
+    "c": "Subaru"
+  },
+  "80": {
+    "t": "Esta es una tienda para semihumanos. ¿No puedes leer el letrero de la entrada?",
+    "c": "Cliente semihumano",
+    "b": [
+      [
+        "Disculparse e irse",
+        "P-perdón, no fue mi intención."
+      ],
+      [
+        "Seguir adelante",
+        "Ah, perdón, mala mía, disculpe. Pero ya que estoy aquí, ¿puedo preguntarle algo? Estoy buscando algo..."
+      ]
+    ]
+  },
+  "81": {
+    "t": "¡Si entiendes, lárgate de aquí—!",
+    "c": "Cliente semihumano"
+  },
+  "83": {
+    "t": "Ah, ¡cuidado! Eso es un canal—",
+    "c": "Niña de Cabello Plateado"
+  },
+  "84": {
+    "t": "Glu, glu, glu...",
+    "c": "Subaru"
+  },
+  "85": {
+    "t": "Estar tan sorprendido como para perder el equilibrio y caer en un canal... Tienes talento para ser payaso, supongo.",
+    "c": "Gatito parlante",
+    "b": [
+      [
+        "Preocuparse por el equipaje",
+        "¡Vaya, hasta mis bolsas están empapadas!"
+      ],
+      [
+        "Disimular",
+        "Solo tenía ganas de nadar un poco..."
+      ]
+    ]
+  },
+  "86": {
+    "t": "¿Había algo en tu equipaje que no debiera mojarse?",
+    "c": "Niña de Cabello Plateado"
+  },
+  "87": {
+    "t": "No, debería estar bien. Pero me gustaría secar un poco mi ropa y mis bolsas.",
+    "c": "Subaru"
+  },
+  "88": {
+    "t": "Sí, sería mejor. En ese caso, iré a preguntar por los alrededores mientras haces eso.",
+    "c": "Niña de Cabello Plateado"
+  },
+  "89": {
+    "t": "—Subaru cayó al canal y su bolsa de la tienda de conveniencia se mojó, pero parece que el contenido está a salvo. Subaru soltó un suspiro de alivio, pero..."
+  },
+  "90": {
+    "t": "—Esquina de la Capital Real, Día"
+  },
+  "91": {
+    "t": "El agua... no entró. Eso estuvo cerca, eso estuvo cerca.",
+    "c": "Subaru"
+  },
+  "92": {
+    "t": "¿Hmm~? ¿No acabo de escuchar un sonido extraño al que no estoy acostumbrada?",
+    "c": "Chica con orejas de gato"
+  },
+  "93": {
+    "t": "¡Oh! ¡Esas orejas esponjosas! ¡Una cola del largo justo! ¡Ha aparecido una chica bestia con orejas de gato!",
+    "c": "Subaru"
+  },
+  "94": {
+    "t": "Vaya... ¿qué pasa con esa reacción exagerada? Las orejas de gato no son precisamente raras en la Capital Real, ¿sabes?",
+    "c": "Chica con orejas de gato"
+  },
+  "95": {
+    "t": "E-e-es verdad, mala mía. Es normal aquí. Perdón, perdón, no me hagas caso.",
+    "c": "Subaru"
+  },
+  "96": {
+    "t": "Mirada fija~",
+    "c": "Chica con orejas de gato"
+  },
+  "97": {
+    "t": "Oh, ¿qué pasa?",
+    "c": "Subaru"
+  },
+  "98": {
+    "t": "Eso que tienes ahí, nunca lo había visto antes, pero no es peligroso, ¿verdad?",
+    "c": "Chica con orejas de gato",
+    "b": [
+      [
+        "Responder con honestidad",
+        "Claro que no. Lo que hay dentro es solo comida."
+      ],
+      [
+        "Asustarla",
+        "En realidad, si le das un golpe, ¡hace BOOM! ...¿Qué harías si explotara?"
+      ]
+    ]
+  },
+  "99": {
+    "t": "Hmm, es extraño, sin embargo. Nunca había visto una bolsa hecha de ese material en la Capital Real.",
+    "c": "Chica con orejas de gato"
+  },
+  "100": {
+    "t": "Bueno, sí. Esto es algo que traje de mi ciudad natal... es especial, podrías decir. No creo que lo veas por aquí.",
+    "c": "Subaru"
+  },
+  "101": {
+    "t": "¿Especial, eh~? ¿Es tan raro?",
+    "c": "Chica con orejas de gato"
+  },
+  "102": {
+    "t": "¡Apuesta a que sí! Es ligero y duradero, y además, repele el agua incluso bajo una lluvia repentina. Lo creas o no, es un artículo conveniente y excelente.",
+    "c": "Subaru"
+  },
+  "103": {
+    "t": "Ya veo. Entre la ropa que llevas y tus pertenencias, era tan inusual que estaba un poco preocupada, pero parece que no es un problema. Estoy aliviada.",
+    "c": "Chica con orejas de gato",
+    "b": [
+      [
+        "Quejarme un poco",
+        "Sé que tengo una mirada algo ruda, pero que me traten como a una persona peligrosa es un impacto."
+      ],
+      [
+        "Presumir",
+        "¡Déjamelo a mí! ¡Soy un ciudadano perfectamente común!"
+      ]
+    ]
+  },
+  "104": {
+    "t": "El hecho de que insistas en ser un ciudadano común te hace aún más sospechoso... pero bueno.",
+    "c": "Chica con orejas de gato"
+  }
+}
