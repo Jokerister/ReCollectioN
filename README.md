@@ -3,12 +3,12 @@
 
 # Re:Zero Lost in Memories — ReCollectioN
 
-🌐 **[Download Page — ReCollectioN Portal](https://jokerister.github.io/ReCollectioN/)** *(auto-detects Windows, Android, macOS, Linux & Steam Deck)*
+A fan-made **Windows desktop**, **Android**, **macOS**, and **Linux / Steam Deck** edition of the offline story viewer featuring complete English and Russian localization alongside the original Japanese, redesigned launchers, and visual novel quality-of-life enhancements.
+
+Download the latest build for your platform from the **[Download Page](https://jokerister.github.io/ReCollectioN/)** or **[GitHub Releases](https://github.com/Jokerister/ReCollectioN/releases)**.
 
 > [!NOTE]
 > **Thank you to [Kumiko7](https://github.com/Kumiko7), creator of [rezelos-port](https://github.com/Kumiko7/rezelos-port), for reconstructing and preserving *Re:Zero − Starting Life in Another World: Lost in Memories*.** ReCollectioN builds directly on that work—this edition would not exist without it.
-
-A fan-made **Windows desktop**, **Android**, **macOS**, and **Linux / Steam Deck** edition of the offline story viewer featuring complete English and Russian localization alongside the original Japanese, redesigned launchers, and visual novel quality-of-life enhancements.
 
 ---
 
