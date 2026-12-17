@@ -612,6 +612,7 @@ sealed class SetupWindow : Form
             hdMoviesAvailable = feed?.Data.Base.HdMovies?.Version,
             hdMoviesSize = feed?.Data.Base.HdMovies?.Size ?? 0L,
             canInstallHd = feed?.Data.Base.HdMovies is { } hd && canPlay && !installer.HasHdMovies(hd.Version) && !checking && activeInstall is null && !opening,
+            serverNotice = feed?.Data.Notice,
         }, PacketOptions));
     }
 

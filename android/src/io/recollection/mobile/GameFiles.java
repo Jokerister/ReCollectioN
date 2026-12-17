@@ -19,9 +19,12 @@ import org.json.JSONObject;
 
 final class GameFiles {
     static final String RELEASES = "https://github.com/Jokerister/ReCollectioN/releases/";
+    static final String APK_UPDATES_DIR = "apk-updates";
     private static final long MAX_ARCHIVE = 256L * 1024 * 1024;
+    private static final long MAX_APK = 128L * 1024 * 1024;
     private static final long MAX_EXTRACTED = 512L * 1024 * 1024;
     private static final Pattern CONTENT_RANGE = Pattern.compile("bytes ([0-9]+)-([0-9]+)/([0-9]+)");
+    private static final Pattern APK_NAME = Pattern.compile("^ReCollectioN-Android-([0-9]{1,8}\\.[0-9]{1,8}\\.[0-9]{1,8})\\.apk$");
     private static final String[] BASE_FILES = {"data/index.json", "ui/sprites.json", "lib/live2dcubismcore.min.js", "live2d/index.json"};
     private static volatile HttpURLConnection activeConnection;
 
@@ -149,6 +152,165 @@ final class GameFiles {
         } finally {
             if (deleteDownload) remove(download);
             remove(stage);
+        }
+    }
+
+    private static final class AndroidUpdate {
+        final String version;
+        final int versionCode;
+        final String name;
+        final String url;
+        final long size;
+        final String sha256;
+
+        AndroidUpdate(String version, int versionCode, String name, String url, long size, String sha256) {
+            this.version = version;
+            this.versionCode = versionCode;
+            this.name = name;
+            this.url = url;
+            this.size = size;
+            this.sha256 = sha256;
+        }
+    }
+
+    private static AndroidUpdate parseAndroidUpdate(JSONObject feed) {
+        if (feed == null) return null;
+        JSONObject android = feed.optJSONObject("android");
+        if (android == null) return null;
+        JSONObject archive = android.optJSONObject("archive");
+        if (archive == null) return null;
+        String version = android.optString("version");
+        if (!version.matches("[0-9]{1,8}\\.[0-9]{1,8}\\.[0-9]{1,8}")) return null;
+        String expectedName = "ReCollectioN-Android-" + version + ".apk";
+        String name = archive.optString("name");
+        String archiveUrl = archive.optString("url");
+        long size = archive.optLong("size");
+        String hash = archive.optString("sha256").toLowerCase(Locale.ROOT);
+        int versionCode = android.optInt("versionCode", 0);
+        if (!expectedName.equals(name) || size <= 0 || size > MAX_APK || !hash.matches("[0-9a-f]{64}")) {
+            return null;
+        }
+        try {
+            URL parsedUrl = new URL(archiveUrl);
+            if (!"https".equals(parsedUrl.getProtocol()) ||
+                    !"github.com".equals(parsedUrl.getHost()) ||
+                    !parsedUrl.getPath().matches("/Jokerister/ReCollectioN/releases/download/v[0-9.]+/" + Pattern.quote(expectedName))) {
+                return null;
+            }
+        } catch (MalformedURLException invalid) {
+            return null;
+        }
+        return new AndroidUpdate(version, versionCode, name, archiveUrl, size, hash);
+    }
+
+    static boolean hasAndroidUpdate(JSONObject feed, String currentVersion, int currentVersionCode) {
+        AndroidUpdate u = parseAndroidUpdate(feed);
+        if (u == null) return false;
+        if (u.versionCode > 0 && currentVersionCode > 0) {
+            return u.versionCode > currentVersionCode;
+        }
+        return BaseInstaller.newer(u.version, currentVersion == null ? "" : currentVersion);
+    }
+
+    static String androidUpdateVersion(JSONObject feed) {
+        AndroidUpdate u = parseAndroidUpdate(feed);
+        return u == null ? "" : u.version;
+    }
+
+    static long androidUpdateSize(JSONObject feed) {
+        AndroidUpdate u = parseAndroidUpdate(feed);
+        return u == null ? 0L : u.size;
+    }
+
+    static File downloadAndroidApk(File updatesDir, JSONObject feed, BaseInstaller.Progress progress, BooleanSupplier cancelled) throws Exception {
+        AndroidUpdate u = parseAndroidUpdate(feed);
+        if (u == null) throw new IOException("Invalid Android update catalog.");
+        mkdir(updatesDir);
+        File target = new File(updatesDir, u.name);
+        if (target.isFile() && target.length() == u.size) {
+            progress.show("Verifying app " + u.version + "…", -1);
+            if (u.sha256.contentEquals(sha256(target, cancelled))) {
+                cleanupOldApks(updatesDir, u.name);
+                return target;
+            }
+            remove(target);
+        }
+        File part = new File(updatesDir, u.name + ".part");
+        boolean deletePart = false;
+        try {
+            checkCancelled(cancelled);
+            long offset = part.length();
+            if (offset > u.size) {
+                if (!part.delete()) throw new IOException("Could not replace an invalid app update download.");
+                offset = 0;
+            }
+            if (offset < u.size) {
+                HttpURLConnection connection = openRange(u.url, offset, u.size, false);
+                setActiveConnection(connection);
+                try {
+                    boolean resumed = connection.getResponseCode() == 206;
+                    long done = resumed ? offset : 0;
+                    byte[] buffer = new byte[64 * 1024];
+                    long last = 0;
+                    try (InputStream in = connection.getInputStream(); OutputStream out = new FileOutputStream(part, resumed)) {
+                        for (int count; (count = in.read(buffer)) != -1;) {
+                            checkCancelled(cancelled);
+                            if (count > u.size - done) throw new IOException("App update exceeded declared size.");
+                            out.write(buffer, 0, count);
+                            done += count;
+                            long now = System.nanoTime();
+                            if (now - last > 300000000L) {
+                                int percent = (int) (done * 100 / u.size);
+                                progress.show("Downloading app " + u.version + " · " + percent + "%", percent);
+                                last = now;
+                            }
+                        }
+                    }
+                    if (done != u.size) throw new IOException("Incomplete app update download.");
+                } finally {
+                    clearActiveConnection(connection);
+                    connection.disconnect();
+                }
+            }
+            progress.show("Verifying app " + u.version + "…", -1);
+            if (!u.sha256.contentEquals(sha256(part, cancelled))) {
+                deletePart = true;
+                throw new IOException("App update checksum did not match.");
+            }
+            if (target.exists()) remove(target);
+            if (!part.renameTo(target)) {
+                deletePart = true;
+                throw new IOException("Could not save the app update.");
+            }
+            cleanupOldApks(updatesDir, u.name);
+            return target;
+        } catch (CancelledException cancelledError) {
+            throw cancelledError;
+        } catch (IOException | RuntimeException error) {
+            if (deletePart) remove(part);
+            throw error;
+        }
+    }
+
+    static void cleanupOldApks(File updatesDir, String keepName) {
+        File[] children = updatesDir == null ? null : updatesDir.listFiles();
+        if (children == null) return;
+        for (File child : children) {
+            if (!child.getName().equals(keepName)) remove(child);
+        }
+    }
+
+    static void cleanupInstalledApks(File updatesDir, String currentVersion) {
+        if (updatesDir == null || !updatesDir.isDirectory() || currentVersion == null || currentVersion.isEmpty()) return;
+        File[] children = updatesDir.listFiles();
+        if (children == null) return;
+        for (File child : children) {
+            String name = child.getName();
+            String apkName = name.endsWith(".part") ? name.substring(0, name.length() - 5) : name;
+            Matcher m = APK_NAME.matcher(apkName);
+            if (m.matches() && compareVersions(m.group(1), currentVersion) <= 0) {
+                remove(child);
+            }
         }
     }
 

@@ -8,7 +8,9 @@ import android.app.Service;
 import android.content.Context;
 import android.content.Intent;
 import android.content.SharedPreferences;
+import android.content.pm.PackageInfo;
 import android.net.Uri;
+import android.os.Build;
 import android.os.Handler;
 import android.os.IBinder;
 import android.os.Looper;
@@ -21,6 +23,7 @@ import org.json.JSONObject;
 public final class InstallService extends Service {
     private static final String CHANNEL_ID = "install-progress";
     private static final int NOTIFICATION_ID = 52956;
+    private static final int READY_NOTIFICATION_ID = 52957;
     private static final String ACTION_INSTALL = "io.recollection.mobile.INSTALL";
     private static final String ACTION_IMPORT = "io.recollection.mobile.IMPORT";
     private static final String ACTION_INSTALL_HD = "io.recollection.mobile.INSTALL_HD";
@@ -37,6 +40,7 @@ public final class InstallService extends Service {
     private static volatile String progressText;
     private static volatile int progressPercent = -1;
     private static volatile JSONObject latestCatalog;
+    private static volatile File pendingApk;
     private static AtomicBoolean cancelFlag = new AtomicBoolean(false);
     private static long lastNotifyNs;
     private static int activeStartId;
@@ -68,6 +72,20 @@ public final class InstallService extends Service {
         }
     }
 
+    static File consumePendingApk() {
+        synchronized (LOCK) {
+            File apk = pendingApk;
+            pendingApk = null;
+            return apk;
+        }
+    }
+
+    static void clearReadyNotification(Context context) {
+        if (context == null) return;
+        NotificationManager manager = context.getSystemService(NotificationManager.class);
+        if (manager != null) manager.cancel(READY_NOTIFICATION_ID);
+    }
+
     static boolean startInstall(Context context) {
         synchronized (LOCK) {
             if (busy) return false;
@@ -76,8 +94,10 @@ public final class InstallService extends Service {
             problem = null;
             progressText = null;
             progressPercent = -1;
+            pendingApk = null;
             cancelFlag = new AtomicBoolean(false);
         }
+        clearReadyNotification(context);
         notifyListener();
         try {
             context.startForegroundService(new Intent(context, InstallService.class).setAction(ACTION_INSTALL));
@@ -229,7 +249,17 @@ public final class InstallService extends Service {
             if (!prefs.edit().putString("addon", installed.getName()).commit()) {
                 throw new IOException("Could not save the selected update.");
             }
-            finalStatus = "ready";
+            if (GameFiles.hasAndroidUpdate(feed, installedVersionName(), installedVersionCode())) {
+                File apk = GameFiles.downloadAndroidApk(new File(getFilesDir(), GameFiles.APK_UPDATES_DIR), feed,
+                        (msg, pct) -> updateProgress(msg, pct, false), cancelled::get);
+                synchronized (LOCK) {
+                    pendingApk = apk;
+                }
+                finalStatus = "apkReady";
+                showReadyNotification(GameFiles.androidUpdateVersion(feed));
+            } else {
+                finalStatus = "ready";
+            }
         } catch (GameFiles.CancelledException cancelled) {
             finalStatus = "cancelled";
         } catch (Exception error) {
@@ -333,6 +363,43 @@ public final class InstallService extends Service {
                 .setProgress(100, Math.max(0, percent), percent < 0)
                 .addAction(new Notification.Action.Builder(null, "Cancel", cancelPending).build())
                 .build();
+    }
+
+    private String installedVersionName() {
+        try {
+            PackageInfo info = getPackageManager().getPackageInfo(getPackageName(), 0);
+            return info.versionName == null ? "" : info.versionName;
+        } catch (Throwable ignored) {
+            return "";
+        }
+    }
+
+    @SuppressWarnings("deprecation")
+    private int installedVersionCode() {
+        try {
+            PackageInfo info = getPackageManager().getPackageInfo(getPackageName(), 0);
+            return Build.VERSION.SDK_INT >= 28 ? (int) info.getLongVersionCode() : info.versionCode;
+        } catch (Throwable ignored) {
+            return 0;
+        }
+    }
+
+    private void showReadyNotification(String version) {
+        NotificationManager manager = getSystemService(NotificationManager.class);
+        if (manager == null) return;
+        manager.createNotificationChannel(new NotificationChannel(CHANNEL_ID, "Game installation", NotificationManager.IMPORTANCE_LOW));
+        Intent openIntent = new Intent(this, MainActivity.class)
+                .addFlags(Intent.FLAG_ACTIVITY_SINGLE_TOP | Intent.FLAG_ACTIVITY_CLEAR_TOP);
+        PendingIntent openPending = PendingIntent.getActivity(this, 1, openIntent, PendingIntent.FLAG_IMMUTABLE);
+        String verText = version == null || version.isEmpty() ? "" : " " + version;
+        Notification note = new Notification.Builder(this, CHANNEL_ID)
+                .setContentTitle("ReCollectioN update ready")
+                .setContentText("Tap to install app update" + verText)
+                .setSmallIcon(android.R.drawable.stat_sys_download_done)
+                .setContentIntent(openPending)
+                .setAutoCancel(true)
+                .build();
+        manager.notify(READY_NOTIFICATION_ID, note);
     }
 
     private static void notifyListener() {

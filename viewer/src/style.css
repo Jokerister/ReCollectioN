@@ -383,3 +383,93 @@ html[lang="ja"] #startup[data-skipped] .startup-loading[lang="ja"] { display: bl
   #picview .pv-voices { top: auto; left: 12px; right: 12px; bottom: calc(64px + env(safe-area-inset-bottom, 0px)); width: auto; max-height: 38vh; }
   #picview.voices .pv-next { right: 10px; }
 }
+
+#android-apk-notice {
+  position: fixed;
+  inset: 0;
+  z-index: 9500;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  background: rgba(6, 4, 14, 0.78);
+  backdrop-filter: blur(6px);
+}
+#android-apk-notice .apk-notice-card {
+  width: min(92vw, 460px);
+  padding: 22px 22px 18px;
+  border-radius: 16px;
+  border: 2px solid rgba(255, 211, 102, 0.55);
+  background: rgba(14, 11, 26, 0.97);
+  color: #f3f0fa;
+  box-shadow: 0 18px 48px rgba(0, 0, 0, 0.72);
+  font-family: system-ui, -apple-system, sans-serif;
+}
+#android-apk-notice .apk-notice-badge {
+  display: inline-block;
+  margin-bottom: 10px;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: #ffd366;
+  color: #1a1226;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+#android-apk-notice h2 {
+  margin: 0 0 12px;
+  font-size: 20px;
+  font-weight: 800;
+  line-height: 1.28;
+  color: #ffe07d;
+}
+#android-apk-notice .apk-notice-callout {
+  padding: 11px 13px;
+  margin-bottom: 12px;
+  border-radius: 10px;
+  border-left: 4px solid #ffd366;
+  background: rgba(255, 211, 102, 0.13);
+  color: #fff6d6;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.45;
+}
+#android-apk-notice p {
+  margin: 0 0 12px;
+  font-size: 13.5px;
+  line-height: 1.5;
+  color: #e4dff2;
+}
+#android-apk-notice .apk-notice-url {
+  padding: 9px 12px;
+  margin-bottom: 14px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: #b7cffb;
+  font: 12px/1.4 ui-monospace, SFMono-Regular, Consolas, monospace;
+  word-break: break-all;
+  user-select: all;
+}
+#android-apk-notice .apk-notice-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+#android-apk-notice button {
+  flex: 1 1 140px;
+  min-height: 44px;
+  padding: 10px 14px;
+  border-radius: 10px;
+  font: 600 14px/1.2 system-ui, -apple-system, sans-serif;
+  cursor: pointer;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+#android-apk-notice .apk-notice-copy {
+  background: linear-gradient(180deg, #8f74d9, #6048ad);
+  color: #fff;
+}
+#android-apk-notice .apk-notice-close {
+  background: rgba(255, 255, 255, 0.08);
+  color: #ece8f7;
+}

@@ -10,6 +10,7 @@ import shutil
 import subprocess
 from tempfile import TemporaryDirectory
 from urllib.request import Request, urlopen
+import xml.etree.ElementTree as ET
 from zipfile import ZipFile, ZipInfo, ZIP_DEFLATED, ZIP_STORED
 
 from build_fonts import build_fonts
@@ -120,6 +121,8 @@ def build(
     addon_only=False,
     keep_launcher_json=None,
     migrate_url=None,
+    android_apk=None,
+    notice_json=None,
 ):
     if re.fullmatch(r"[0-9]+\.[0-9]+\.[0-9]+", version) is None:
         raise ValueError("Use a numeric version such as 0.3.0")
@@ -192,6 +195,32 @@ def build(
                     remote_feed["launcher"] = kept
             if migrate_url:
                 remote_feed["updateUrl"] = migrate_url.strip()
+            if android_apk is not None:
+                apk_path = Path(android_apk)
+                if not apk_path.is_file():
+                    raise FileNotFoundError(apk_path)
+                ns = "{http://schemas.android.com/apk/res/android}"
+                manifest = ET.parse(ROOT / "android/AndroidManifest.xml").getroot()
+                android_version = manifest.attrib[f"{ns}versionName"]
+                android_version_code = int(manifest.attrib[f"{ns}versionCode"])
+                expected_apk_name = f"ReCollectioN-Android-{android_version}.apk"
+                if apk_path.name != expected_apk_name:
+                    raise ValueError(f"Expected APK filename {expected_apk_name}, got {apk_path.name}")
+                remote_feed["android"] = {
+                    "version": android_version,
+                    "versionCode": android_version_code,
+                    "archive": {
+                        "name": apk_path.name,
+                        "url": f"{base_url}/{apk_path.name}",
+                        "size": apk_path.stat().st_size,
+                        "sha256": sha256(apk_path),
+                    },
+                }
+            if notice_json is not None:
+                notice_path = Path(notice_json)
+                if not notice_path.is_file():
+                    raise FileNotFoundError(notice_path)
+                remote_feed["notice"] = json.loads(notice_path.read_text(encoding="utf-8-sig"))
             (OUT / "feed-remote.json").write_text(json.dumps(remote_feed, indent=2) + "\n", encoding="utf-8")
 
         if addon_only:
@@ -244,6 +273,8 @@ if __name__ == "__main__":
     parser.add_argument("--addon-only", action="store_true")
     parser.add_argument("--keep-launcher-json", type=Path)
     parser.add_argument("--migrate-url")
+    parser.add_argument("--android-apk", type=Path)
+    parser.add_argument("--notice-json", type=Path)
     args = parser.parse_args()
     build(
         args.version,
@@ -253,4 +284,6 @@ if __name__ == "__main__":
         addon_only=args.addon_only,
         keep_launcher_json=args.keep_launcher_json,
         migrate_url=args.migrate_url,
+        android_apk=args.android_apk,
+        notice_json=args.notice_json,
     )

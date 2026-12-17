@@ -7,7 +7,9 @@ param(
     [string]$ReleaseBaseUrl,
     [switch]$AddOnOnly,
     [string]$KeepLauncherJson,
-    [string]$MigrateUrl
+    [string]$MigrateUrl,
+    [string]$AndroidApk,
+    [string]$NoticeJson
 )
 
 $ErrorActionPreference = 'Stop'
@@ -42,6 +44,8 @@ try {
     if ($AddOnOnly) { $pyArgs += '--addon-only' }
     if ($KeepLauncherJson) { $pyArgs += @('--keep-launcher-json', $KeepLauncherJson) }
     if ($MigrateUrl) { $pyArgs += @('--migrate-url', $MigrateUrl) }
+    if ($AndroidApk) { $pyArgs += @('--android-apk', $AndroidApk) }
+    if ($NoticeJson) { $pyArgs += @('--notice-json', $NoticeJson) }
 
     python @pyArgs
     if ($LASTEXITCODE -ne 0) { throw "Packaging failed ($LASTEXITCODE)" }

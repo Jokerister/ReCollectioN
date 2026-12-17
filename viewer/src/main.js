@@ -833,6 +833,8 @@ async function main() {
     }
     if (android) window.recollectionBack = () => {
       if (opening && opening.isConnected && !opening.hidden) { skipOpening?.(); return true; }
+      const apkNotice = $('#android-apk-notice');
+      if (apkNotice) { apkNotice.querySelector('.apk-notice-close')?.click(); return true; }
       if (startup && startup.isConnected && !('waiting' in startup.dataset)) {
         startup.dispatchEvent(new CustomEvent('startupskip'));
         return true;
@@ -867,6 +869,7 @@ async function main() {
     }
     startup?.remove();
     $('#stage-wrap').inert = false;
+    showLegacyAndroidUpdateNotice();
     if (desktopWindow || window.ReCollectioNAndroid || navigator.userActivation?.hasBeenActive) shell.unlockAudio();
     if (resuming) await shell.loadSave(shell.saves.auto);
     else shell.warm();
@@ -973,3 +976,98 @@ main().catch(e => {
   error.textContent = e.stack || String(e);
   document.body.append(error);
 });
+
+function showLegacyAndroidUpdateNotice() {
+  if (!android || !window.ReCollectioNAndroid || typeof window.ReCollectioNAndroid.getAppVersion === 'function') return;
+  try {
+    if (sessionStorage.getItem('recollection.notice.apk.0219') === '1') return;
+  } catch {}
+  if (document.getElementById('android-apk-notice')) return;
+  const RELEASE_URL = 'https://github.com/Jokerister/ReCollectioN/releases/latest';
+  const copyText = {
+    ru: {
+      badge: 'ВАЖНО',
+      title: 'Скачайте и установите новый APK (v0.2.19)',
+      callout: 'СКАЧАЙТЕ И УСТАНОВИТЕ НОВЫЙ APK ПОВЕРХ ТЕКУЩЕГО (НЕ УДАЛЯЙТЕ ПРИЛОЖЕНИЕ)',
+      body: 'Чтобы в игру пришли все исправления (а не только перевод), установите ReCollectioN-Android-0.2.19.apk поверх старого — все сохранения и файлы игры останутся на месте. Следующие обновления будут приходить уже внутри приложения.',
+      copy: 'Скопировать ссылку',
+      copied: 'Скопировано!',
+      close: 'Понятно',
+    },
+    ja: {
+      badge: '重要',
+      title: '新しいAPKをダウンロードして上書きインストール（v0.2.19）',
+      callout: '現在のアプリを削除せず、新しいAPKを上書きインストールしてください',
+      body: '翻訳だけでなくゲーム本体の修正をすべて反映するため、ReCollectioN-Android-0.2.19.apk をそのまま上書きインストールしてください（セーブデータとゲームファイルは保持されます）。次回からはアプリ内で直接アップデートが届きます。',
+      copy: 'リンクをコピー',
+      copied: 'コピーしました',
+      close: '閉じる',
+    },
+    en: {
+      badge: 'IMPORTANT',
+      title: 'Download & Install the New APK (v0.2.19)',
+      callout: 'DOWNLOAD & INSTALL THE NEW APK OVER YOUR CURRENT APP (DO NOT UNINSTALL)',
+      body: 'To apply all game & engine fixes (not just translations), install ReCollectioN-Android-0.2.19.apk directly over your current version — your saves and game files will stay intact. Future updates will arrive automatically inside the app.',
+      copy: 'Copy Releases Link',
+      copied: 'Copied!',
+      close: 'Got it',
+    },
+  };
+  const msg = copyText[getLang()] || copyText.en;
+  const overlayEl = document.createElement('div');
+  overlayEl.id = 'android-apk-notice';
+  overlayEl.setAttribute('role', 'dialog');
+  overlayEl.setAttribute('aria-modal', 'true');
+  const card = document.createElement('div');
+  card.className = 'apk-notice-card';
+  const badge = document.createElement('span');
+  badge.className = 'apk-notice-badge';
+  badge.textContent = msg.badge;
+  const heading = document.createElement('h2');
+  heading.textContent = msg.title;
+  const callout = document.createElement('div');
+  callout.className = 'apk-notice-callout';
+  callout.textContent = msg.callout;
+  const body = document.createElement('p');
+  body.textContent = msg.body;
+  const urlBox = document.createElement('div');
+  urlBox.className = 'apk-notice-url';
+  urlBox.textContent = RELEASE_URL;
+  const actions = document.createElement('div');
+  actions.className = 'apk-notice-actions';
+  const copyBtn = document.createElement('button');
+  copyBtn.type = 'button';
+  copyBtn.className = 'apk-notice-copy';
+  copyBtn.textContent = msg.copy;
+  copyBtn.onclick = () => {
+    const done = () => { copyBtn.textContent = msg.copied; };
+    if (navigator.clipboard?.writeText) {
+      navigator.clipboard.writeText(RELEASE_URL).then(done, fallbackCopy);
+    } else {
+      fallbackCopy();
+    }
+    function fallbackCopy() {
+      const ta = document.createElement('textarea');
+      ta.value = RELEASE_URL;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.append(ta);
+      ta.select();
+      try { document.execCommand('copy'); } catch {}
+      ta.remove();
+      done();
+    }
+  };
+  const closeBtn = document.createElement('button');
+  closeBtn.type = 'button';
+  closeBtn.className = 'apk-notice-close';
+  closeBtn.textContent = msg.close;
+  closeBtn.onclick = () => {
+    try { sessionStorage.setItem('recollection.notice.apk.0219', '1'); } catch {}
+    overlayEl.remove();
+  };
+  actions.append(copyBtn, closeBtn);
+  card.append(badge, heading, callout, body, urlBox, actions);
+  overlayEl.append(card);
+  document.body.append(overlayEl);
+}

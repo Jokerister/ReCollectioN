@@ -573,6 +573,40 @@
     line-height: 1.32;
     color: #d9f9e8;
   }
+  .server-notice {
+    margin-top: 10px;
+    padding: 10px 12px;
+    border-radius: 11px;
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    background: rgba(255, 204, 92, 0.14);
+    border: 1px solid rgba(255, 204, 92, 0.45);
+    font-size: 0.84rem;
+    line-height: 1.38;
+    color: #fff3d1;
+  }
+  .server-notice-badge {
+    flex-shrink: 0;
+    padding: 3px 8px;
+    border-radius: 999px;
+    background: #ffd366;
+    color: #1b1224;
+    font-size: 0.68rem;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+  .server-notice-text {
+    flex: 1;
+    min-width: 0;
+    font-weight: 500;
+  }
+  .server-notice .promo-close {
+    width: 24px;
+    height: 24px;
+    font-size: 16px;
+  }
   .patch-note-icon {
     flex-shrink: 0;
     font-size: 0.92rem;
@@ -649,6 +683,11 @@
     </div>
     <p class="detail" id="detail" hidden></p>
     <p class="version-note" id="note" hidden></p>
+    <div class="server-notice" id="server-notice" hidden>
+      <span class="server-notice-badge" id="server-notice-badge">NOTICE</span>
+      <span class="server-notice-text" id="server-notice-text"></span>
+      <button type="button" class="promo-close" id="server-notice-close" aria-label="Dismiss">×</button>
+    </div>
 
     <div class="bar-track" id="bar-track" hidden>
       <div class="bar-fill" id="bar-fill"></div>
@@ -693,7 +732,7 @@ const labels = {
     language: 'Language', launcher: 'Launcher', base: 'Base game', addOn: 'Add-on', missing: 'Not installed', local: 'Local folder',
     play: 'Play', install: 'Install', update: 'Update', choose: 'Choose game folder', check: 'Check for updates', cancel: 'Cancel',
     checking: 'Checking versions…', preparing: 'Preparing installation…', opening: 'Opening the game…', restarting: 'Restarting the launcher…',
-    ready: 'Ready to play.', start: 'Install the game or choose an existing copy.', available: 'Update ready',
+    ready: 'Ready to play.', apkReady: 'App update ready. Confirm installation in Android.', start: 'Install the game or choose an existing copy.', available: 'Update ready',
     size: 'Download size', offline: 'Update server unavailable. Using the bundled release catalog.',
     cancelled: 'Stopped. Click Install or Update to resume.',
     checkError: 'Could not check for updates.', folderError: 'No compatible game files found in that folder.',
@@ -702,15 +741,15 @@ const labels = {
     hdMovies: 'HD Videos',
     musicOn: 'Mute music', musicOff: 'Unmute music',
     more: 'More', resume: 'Resume after interruption', browser: 'Open in browser', storage: 'Storage', diagnostics: 'Diagnostics',
-    promoNew: 'NEW', promoAndroid: 'Android version available (v0.2.18)', promoPc: 'Windows PC version is also available',
+    promoNew: 'NEW', noticeBadge: 'NOTICE', promoAndroid: 'Android version available (v0.2.19)', promoPc: 'Windows PC version is also available',
     promoAction: 'Download ↗', promoDismiss: 'Dismiss',
-    audioFixNote: 'v0.2.18 — Fixes story black screens, Android audio stability, 9:16 portrait layout, and gallery/UI bugs.',
+    audioFixNote: 'v0.2.19 — In-app Android APK updates + story black-screen, audio, and 9:16 fixes.',
   },
   ru: {
     language: 'Язык', launcher: 'Лаунчер', base: 'База игры', addOn: 'Дополнение', missing: 'Не установлено', local: 'Локальная папка',
     play: 'Играть', install: 'Установить', update: 'Обновить', choose: 'Выбрать папку игры', check: 'Проверить обновления', cancel: 'Отменить',
     checking: 'Проверяем версии…', preparing: 'Подготовка установки…', opening: 'Запускаем игру…', restarting: 'Перезапускаем лаунчер…',
-    ready: 'Игра готова к запуску.', start: 'Установите игру или выберите уже распакованную копию.', available: 'Доступно обновление',
+    ready: 'Игра готова к запуску.', apkReady: 'Обновление приложения готово. Подтвердите установку в Android.', start: 'Установите игру или выберите уже распакованную копию.', available: 'Доступно обновление',
     size: 'Объём загрузки', offline: 'Сервер обновлений недоступен. Используется комплектный каталог.',
     cancelled: 'Загрузка остановлена. Нажмите кнопку установки или обновления, чтобы продолжить.',
     checkError: 'Не удалось проверить обновления.', folderError: 'В выбранной папке не найдены файлы игры.',
@@ -719,15 +758,15 @@ const labels = {
     hdMovies: 'HD-видео',
     musicOn: 'Выключить музыку', musicOff: 'Включить музыку',
     more: 'Дополнительно', resume: 'Продолжить после сбоя', browser: 'Открыть в браузере', storage: 'Хранилище', diagnostics: 'Диагностика',
-    promoNew: 'NEW', promoAndroid: 'Доступна версия для Android (v0.2.18)', promoPc: 'Также доступна версия для ПК (Windows)',
+    promoNew: 'NEW', noticeBadge: 'ВАЖНО', promoAndroid: 'Доступна версия для Android (v0.2.19)', promoPc: 'Также доступна версия для ПК (Windows)',
     promoAction: 'Скачать ↗', promoDismiss: 'Скрыть',
-    audioFixNote: 'v0.2.18 — Исправлены чёрные экраны в сюжете, стабильность звука на Android, формат 9:16 и ошибки галереи/UI.',
+    audioFixNote: 'v0.2.19 — Обновление Android APK прямо из лаунчера + исправления чёрных экранов, звука и 9:16.',
   },
   ja: {
     language: '言語', launcher: 'ランチャー', base: 'ゲーム本体', addOn: '追加パック', missing: '未インストール', local: 'ローカルフォルダー',
     play: 'プレイ', install: 'インストール', update: '更新', choose: 'ゲームフォルダーを選択', check: '更新を確認', cancel: 'キャンセル',
     checking: 'バージョンを確認中…', preparing: 'インストールを準備中…', opening: 'ゲームを起動中…', restarting: 'ランチャーを再起動中…',
-    ready: 'プレイできます。', start: 'ゲームをインストールするか、既存のフォルダーを選択してください。', available: '利用可能な更新',
+    ready: 'プレイできます。', apkReady: 'アプリの更新が準備できました。Androidでインストールを確認してください。', start: 'ゲームをインストールするか、既存のフォルダーを選択してください。', available: '利用可能な更新',
     size: 'ダウンロード容量', offline: '更新サーバーに接続できません。同梱のカタログを使用しています。',
     cancelled: '停止しました。インストールまたは更新を押すと再開します。',
     checkError: '更新を確認できませんでした。', folderError: '選択したフォルダーにゲームが見つかりません。',
@@ -736,9 +775,9 @@ const labels = {
     hdMovies: 'HD動画',
     musicOn: 'BGMをオフ', musicOff: 'BGMをオン',
     more: 'その他', resume: '中断した場面から再開', browser: 'ブラウザーで開く', storage: 'ストレージ', diagnostics: '診断',
-    promoNew: 'NEW', promoAndroid: 'Android版が利用可能（v0.2.18）', promoPc: 'Windows PC版も利用できます',
+    promoNew: 'NEW', noticeBadge: 'お知らせ', promoAndroid: 'Android版が利用可能（v0.2.19）', promoPc: 'Windows PC版も利用できます',
     promoAction: 'ダウンロード ↗', promoDismiss: '閉じる',
-    audioFixNote: 'v0.2.18 — ストーリーの暗転、Android音声の安定性、9:16縦画面表示、ギャラリー/UIの不具合を修正しました。',
+    audioFixNote: 'v0.2.19 — アプリ内からのAndroid APK更新に対応し、暗転・音声・9:16表示を修正しました。',
   },
 };
 
@@ -774,7 +813,7 @@ byId('promo-close').onclick = () => {
   try { localStorage.setItem(PROMO_KEY, '1'); } catch {}
   byId('promo').hidden = true;
 };
-const PATCH_NOTE_KEY = 'recollection.notice.hdmovies.0217';
+const PATCH_NOTE_KEY = 'recollection.notice.0219';
 let patchDismissed = false;
 try { patchDismissed = localStorage.getItem(PATCH_NOTE_KEY) === '1'; } catch {}
 byId('patch-note-close').onclick = () => {
@@ -1056,6 +1095,26 @@ function render(s) {
   byId('patch-note-close').setAttribute('aria-label', l.promoDismiss);
   byId('patch-note-close').title = l.promoDismiss;
   byId('patch-note').hidden = !s.mobile || patchDismissed || Boolean(s.busy) || Boolean(s.opening);
+
+  const sn = s.serverNotice;
+  const snEl = byId('server-notice');
+  const snPlatform = sn && typeof sn.platform === 'string' ? sn.platform.toLowerCase() : 'all';
+  const snMatches = !sn ? false : (snPlatform === 'all' || !snPlatform || (snPlatform === 'android' ? Boolean(s.mobile) : snPlatform === 'windows' ? !s.mobile : false));
+  const snText = sn && snMatches ? String(sn[s.language] || sn.en || sn.ru || sn.ja || '').trim() : '';
+  const snKey = snText ? 'recollection.feed-notice.' + String(sn.id || snText.slice(0, 48)) : '';
+  let snDismissed = false;
+  if (snKey) {
+    try { snDismissed = localStorage.getItem(snKey) === '1'; } catch {}
+  }
+  byId('server-notice-badge').textContent = l.noticeBadge || 'NOTICE';
+  byId('server-notice-text').textContent = snText;
+  byId('server-notice-close').setAttribute('aria-label', l.promoDismiss);
+  byId('server-notice-close').title = l.promoDismiss;
+  byId('server-notice-close').onclick = () => {
+    if (snKey) { try { localStorage.setItem(snKey, '1'); } catch {} }
+    snEl.hidden = true;
+  };
+  snEl.hidden = !snText || snDismissed || Boolean(s.opening);
 }
 
 requestAnimationFrame(() => document.body.classList.add('ready'));

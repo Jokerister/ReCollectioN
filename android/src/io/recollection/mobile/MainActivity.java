@@ -3,8 +3,10 @@ package io.recollection.mobile;
 import android.app.Activity;
 import android.app.ActivityManager;
 import android.app.AlertDialog;
+import android.content.ActivityNotFoundException;
 import android.content.ClipData;
 import android.content.ClipboardManager;
+import android.content.pm.PackageInfo;
 import android.content.pm.PackageManager;
 import android.content.res.AssetManager;
 import android.media.AudioManager;
@@ -14,6 +16,7 @@ import android.graphics.Color;
 import android.content.SharedPreferences;
 import android.net.Uri;
 import android.os.Bundle;
+import android.provider.Settings;
 import android.view.View;
 import android.view.ViewGroup;
 import android.view.Window;
@@ -41,6 +44,7 @@ public final class MainActivity extends Activity {
     private static final int PICK_SAVE_EXPORT = 21;
     private static final int PICK_SAVE_IMPORT = 22;
     private static final int REQ_NOTIFICATIONS = 23;
+    private static final int REQ_UNKNOWN_SOURCES = 24;
     private static final String PERMISSION_POST_NOTIFICATIONS = "android.permission.POST_NOTIFICATIONS";
     private static final Pattern RANGE = Pattern.compile("bytes=(\\d*)-(\\d*)", Pattern.CASE_INSENSITIVE);
     private static final AtomicBoolean CRASH_LOGGER_INSTALLED = new AtomicBoolean(false);
@@ -55,7 +59,10 @@ public final class MainActivity extends Activity {
     private String pendingExportJson;
     private static final String SETUP_HOST = "recollection.invalid";
     private static final String SETUP_URL = "https://" + SETUP_HOST + "/startup.html";
-    private static final String VERSION = "0.2.18";
+    private static final String VERSION = "0.2.19";
+    private String installedVersion = VERSION;
+    private int installedVersionCode;
+    private File pendingInstallApk;
     private static final Pattern GAME_TRACE = Pattern.compile("RECOLLECTION_(?:VIEWER_READY|TAP|CONTEXT_LOST|CONTEXT_RESTORED|LINE [0-9]{1,9} [0-9]{1,9})");
     private WebView game, launcher;
     private JSONObject catalog;
@@ -95,6 +102,9 @@ public final class MainActivity extends Activity {
         }
         updateKeepScreenOn();
         refresh();
+        if (!InstallService.isBusy() && foreground) {
+            maybeLaunchPendingApk();
+        }
     };
 
     private static final class Api28 {
@@ -126,9 +136,11 @@ public final class MainActivity extends Activity {
         media = new File(getFilesDir(), "media");
         BaseInstaller.recover(base);
         prefs = getSharedPreferences("install", MODE_PRIVATE);
+        readInstalledPackageInfo();
+        GameFiles.cleanupInstalledApks(new File(getFilesDir(), GameFiles.APK_UPDATES_DIR), installedVersion);
         immersive = prefs.getBoolean("immersive", true);
-        if (!VERSION.equals(prefs.getString("render_trace_version", ""))) {
-            prefs.edit().putString("render_trace_version", VERSION).remove("render_trace").apply();
+        if (!installedVersion.equals(prefs.getString("render_trace_version", ""))) {
+            prefs.edit().putString("render_trace_version", installedVersion).remove("render_trace").apply();
         }
         installCrashLogger(prefs);
         Window win = getWindow();
@@ -345,6 +357,10 @@ public final class MainActivity extends Activity {
             return immersive;
         }
 
+        @JavascriptInterface public String getAppVersion() {
+            return installedVersion;
+        }
+
         @JavascriptInterface public void setImmersive(boolean on) {
             runOnUiThread(() -> {
                 if (game == null || game.getUrl() == null || !local(Uri.parse(game.getUrl()))) return;
@@ -403,6 +419,8 @@ public final class MainActivity extends Activity {
         boolean hasLatestHd = !hdAvailable.isEmpty() && GameFiles.validHdMovies(media, hdAvailable);
         boolean needBase = !hasBase || (!baseVersion.isEmpty() && BaseInstaller.newer(baseAvailable, baseVersion));
         boolean needAddon = !hasAddon || BaseInstaller.newer(addonAvailable, addonVersion);
+        boolean needApk = GameFiles.hasAndroidUpdate(catalog, installedVersion, installedVersionCode);
+        String apkAvailable = GameFiles.androidUpdateVersion(catalog);
         boolean canInstallHd = hasBase && hasAddon && !busy && !checking && !hdAvailable.isEmpty() && !hasLatestHd;
         long bytes = 0;
         if (needBase && baseInfo != null && baseInfo.optJSONArray("parts") != null) {
@@ -413,20 +431,24 @@ public final class MainActivity extends Activity {
             }
         }
         if (needAddon && addonInfo != null && addonInfo.optJSONObject("archive") != null) bytes += addonInfo.optJSONObject("archive").optLong("size");
+        if (needApk) bytes += GameFiles.androidUpdateSize(catalog);
         try {
             JSONObject state = new JSONObject();
             state.put("language", language()).put("musicMuted", prefs.getBoolean("muted", false))
                     .put("hasBg", launcherBgFile() != null).put("hasBgm", launcherBgmFile() != null)
-                    .put("launcherVersion", VERSION).put("baseVersion", baseVersion).put("addOnVersion", addonVersion)
+                    .put("launcherVersion", installedVersion).put("baseVersion", baseVersion).put("addOnVersion", addonVersion)
+                    .put("launcherUpdate", needApk).put("launcherAvailable", apkAvailable)
                     .put("mobile", true).put("canResume", canResume)
                     .put("hasLocalBase", hasBase && baseVersion.isEmpty()).put("baseAvailable", baseAvailable)
                     .put("addOnAvailable", addonAvailable).put("packageBytes", bytes)
                     .put("hasHdMovies", hasHd).put("hdMoviesAvailable", hdAvailable).put("hdMoviesSize", hdSize)
                     .put("canInstallHd", canInstallHd)
-                    .put("canPlay", hasBase && hasAddon && !busy).put("canInstall", !busy && !checking && (needBase || needAddon))
+                    .put("canPlay", hasBase && hasAddon && !busy).put("canInstall", !busy && !checking && (needBase || needAddon || needApk))
                     .put("checking", checking).put("busy", busy).put("cancelAvailable", installBusy)
                     .put("status", currentStatus).put("statusText", busy ? currentProgress : null).put("error", currentProblem);
             if (installBusy && currentPercent >= 0) state.put("transfer", new JSONObject().put("current", currentPercent).put("total", 100));
+            JSONObject serverNotice = catalog == null ? null : catalog.optJSONObject("notice");
+            if (serverNotice != null) state.put("serverNotice", serverNotice);
             launcher.evaluateJavascript("window.dispatchEvent(new CustomEvent('recollection-launcher-state',{detail:JSON.parse(" + JSONObject.quote(state.toString()) + ")}));", null);
         } catch (JSONException impossible) { throw new IllegalStateException(impossible); }
     }
@@ -497,6 +519,95 @@ public final class MainActivity extends Activity {
             } else {
                 callback.onReceiveValue(new Uri[]{data.getData()});
             }
+        } else if (request == REQ_UNKNOWN_SOURCES) {
+            if (pendingInstallApk != null) {
+                File apk = pendingInstallApk;
+                pendingInstallApk = null;
+                if (apk.isFile() && getPackageManager().canRequestPackageInstalls()) {
+                    startApkInstallIntent(apk);
+                }
+            }
+        }
+    }
+
+    @SuppressWarnings("deprecation")
+    private void readInstalledPackageInfo() {
+        try {
+            PackageInfo info = getPackageManager().getPackageInfo(getPackageName(), 0);
+            if (info.versionName != null && !info.versionName.isEmpty()) installedVersion = info.versionName;
+            installedVersionCode = Build.VERSION.SDK_INT >= 28 ? (int) info.getLongVersionCode() : info.versionCode;
+        } catch (Throwable ignored) {
+            installedVersion = VERSION;
+            installedVersionCode = 0;
+        }
+    }
+
+    private void maybeLaunchPendingApk() {
+        File apk = InstallService.consumePendingApk();
+        if (apk != null) {
+            InstallService.clearReadyNotification(this);
+            launchApkInstaller(apk);
+        }
+    }
+
+    private void launchApkInstaller(File apk) {
+        if (apk == null || !apk.isFile() || isFinishing() || isDestroyed()) return;
+        if (!getPackageManager().canRequestPackageInstalls()) {
+            pendingInstallApk = apk;
+            String lang = language();
+            String title;
+            String msg;
+            String btn;
+            if ("ru".equals(lang)) {
+                title = "Разрешить обновления";
+                msg = "Для установки обновлений напрямую из ReCollectioN нужно один раз включить разрешение «Установка из этого источника» в настройках Android.";
+                btn = "Открыть настройки";
+            } else if ("ja".equals(lang)) {
+                title = "アプリの更新を許可";
+                msg = "ReCollectioNから直接アップデートをインストールするには、Androidの設定で「この提供元を許可」を一度有効にする必要があります。";
+                btn = "設定を開く";
+            } else {
+                title = "Allow app updates";
+                msg = "Android requires enabling \"Allow from this source\" once so ReCollectioN can install updates directly.";
+                btn = "Open Settings";
+            }
+            new AlertDialog.Builder(this)
+                    .setTitle(title)
+                    .setMessage(msg)
+                    .setPositiveButton(btn, (d, w) -> openUnknownSourcesSettings())
+                    .setNegativeButton(android.R.string.cancel, (d, w) -> { pendingInstallApk = null; })
+                    .setOnCancelListener(d -> { pendingInstallApk = null; })
+                    .show();
+            return;
+        }
+        startApkInstallIntent(apk);
+    }
+
+    private void openUnknownSourcesSettings() {
+        Uri pkg = Uri.parse("package:" + getPackageName());
+        try {
+            startActivityForResult(new Intent(Settings.ACTION_MANAGE_UNKNOWN_APP_SOURCES, pkg), REQ_UNKNOWN_SOURCES);
+        } catch (ActivityNotFoundException unused) {
+            try {
+                startActivityForResult(new Intent(Settings.ACTION_APPLICATION_DETAILS_SETTINGS, pkg), REQ_UNKNOWN_SOURCES);
+            } catch (RuntimeException ignored) {
+                pendingInstallApk = null;
+            }
+        }
+    }
+
+    private void startApkInstallIntent(File apk) {
+        try {
+            Uri apkUri = ApkUpdateProvider.uriFor(apk);
+            Intent intent = new Intent(Intent.ACTION_VIEW)
+                    .setDataAndType(apkUri, "application/vnd.android.package-archive")
+                    .addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION | Intent.FLAG_ACTIVITY_NEW_TASK);
+            startActivity(intent);
+            trace("APK_INSTALL_PROMPT " + apk.getName());
+        } catch (RuntimeException error) {
+            status = "installError";
+            problem = "Could not open Android package installer: " + error.getMessage();
+            refresh();
         }
     }
 
@@ -527,7 +638,8 @@ public final class MainActivity extends Activity {
         if (baseVer.isEmpty() && GameFiles.validBase(base)) baseVer = "local";
         File addon = installedAddOn();
         String addonVer = GameFiles.validAddOn(addon) ? addon.getName() : "none";
-        String log = "ReCollectioN " + VERSION + " | Android " + Build.VERSION.RELEASE + " (API " + Build.VERSION.SDK_INT + ") | WebView " +
+        String log = "ReCollectioN " + installedVersion + (installedVersionCode > 0 ? " (" + installedVersionCode + ")" : "") +
+                " | Android " + Build.VERSION.RELEASE + " (API " + Build.VERSION.SDK_INT + ") | WebView " +
                 (webview == null ? "unknown" : webview.versionName) +
                 "\nRAM avail: " + formatBytes(mem.availMem) + " / " + formatBytes(mem.totalMem) + (mem.lowMemory ? " (LOW)" : "") +
                 " | Free storage: " + formatBytes(getFilesDir().getUsableSpace()) +
@@ -581,7 +693,8 @@ public final class MainActivity extends Activity {
                 if (children != null) {
                     for (File child : children) {
                         String name = child.getName();
-                        if (name.startsWith("base-downloads-") || name.equals("base-stage") || name.equals("base-previous")) {
+                        if (name.startsWith("base-downloads-") || name.equals("base-stage") ||
+                                name.equals("base-previous") || name.equals(GameFiles.APK_UPDATES_DIR)) {
                             tempBytes += GameFiles.directorySize(child);
                         }
                     }
@@ -693,7 +806,8 @@ public final class MainActivity extends Activity {
         if (children != null) {
             for (File child : children) {
                 String name = child.getName();
-                if (name.startsWith("base-downloads-") || name.equals("base-stage") || name.equals("base-previous")) {
+                if (name.startsWith("base-downloads-") || name.equals("base-stage") ||
+                        name.equals("base-previous") || name.equals(GameFiles.APK_UPDATES_DIR)) {
                     GameFiles.remove(child);
                 }
             }
@@ -1316,6 +1430,7 @@ public final class MainActivity extends Activity {
     @Override protected void onResume() {
         super.onResume();
         foreground = true;
+        InstallService.clearReadyNotification(this);
         if (game != null) {
             game.onResume();
             applySystemBars(true);
@@ -1326,5 +1441,15 @@ public final class MainActivity extends Activity {
         syncMedia(game);
         syncMedia(launcher);
         refresh();
+        if (pendingInstallApk != null) {
+            if (pendingInstallApk.isFile() && getPackageManager().canRequestPackageInstalls()) {
+                File apk = pendingInstallApk;
+                pendingInstallApk = null;
+                startApkInstallIntent(apk);
+            } else if (!pendingInstallApk.isFile()) {
+                pendingInstallApk = null;
+            }
+        }
+        maybeLaunchPendingApk();
     }
 }
