@@ -3,6 +3,8 @@
 
 # Re:Zero Lost in Memories — ReCollectioN
 
+🌐 **[Download Page — ReCollectioN Portal](https://jokerister.github.io/ReCollectioN/)** *(auto-detects Windows, Android, macOS, Linux & Steam Deck)*
+
 > [!NOTE]
 > **Thank you to [Kumiko7](https://github.com/Kumiko7), creator of [rezelos-port](https://github.com/Kumiko7/rezelos-port), for reconstructing and preserving *Re:Zero − Starting Life in Another World: Lost in Memories*.** ReCollectioN builds directly on that work—this edition would not exist without it.
 

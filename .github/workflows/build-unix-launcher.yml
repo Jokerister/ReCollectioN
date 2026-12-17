@@ -1,0 +1,164 @@
+name: Build Linux & macOS Launchers
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: 'Launcher version (e.g. 0.4.19)'
+        required: true
+        default: '0.4.19'
+      attach_to_tag:
+        description: 'Optional existing GitHub Release tag (e.g. v0.4.19) to upload artifacts onto'
+        required: false
+        default: ''
+
+permissions:
+  contents: write
+
+jobs:
+  test-unix-launcher:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version: '1.22'
+      - name: Verify embedded Startup.html matches launcher/Startup.html and run unit tests
+        run: |
+          cmp -s launcher/Startup.html launcher-unix/startup.html
+          cd launcher-unix
+          go test -v ./...
+
+  build-linux-appimage:
+    needs: test-unix-launcher
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version: '1.22'
+
+      - name: Build Go binary (linux/amd64)
+        env:
+          CGO_ENABLED: '0'
+          GOOS: linux
+          GOARCH: amd64
+        run: |
+          mkdir -p dist-linux
+          cd launcher-unix
+          go build -trimpath -ldflags="-s -w -X main.launcherVersion=${{ inputs.version }}" -o ../dist-linux/recollection .
+
+      - name: Package AppImage
+        run: |
+          set -euo pipefail
+          mkdir -p AppDir/usr/bin AppDir/usr/share/icons/hicolor/scalable/apps
+          cp dist-linux/recollection AppDir/usr/bin/recollection
+          chmod +x AppDir/usr/bin/recollection
+
+          cat > AppDir/recollection.desktop <<'EOF'
+          [Desktop Entry]
+          Type=Application
+          Name=ReCollectioN
+          Comment=Re:Zero Lost in Memories Offline Story Viewer
+          Exec=recollection
+          Icon=recollection
+          Categories=Game;
+          Terminal=false
+          EOF
+
+          cat > AppDir/recollection.svg <<'EOF'
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108">
+            <path fill="#191126" d="M12,0H96Q108,0 108,12V96Q108,108 96,108H12Q0,108 0,96V12Q0,0 12,0Z"/>
+            <path fill="none" stroke="#886390" stroke-width="2.5" d="M54,7L101,54L54,101L7,54Z"/>
+            <path fill="#F5BADB" d="M32,29H56C69,29 77,36 77,48C77,57 72,63 65,66L78,82H65L51,65H43V82H32ZM43,39V55H56C63,55 66,53 66,47C66,42 63,39 56,39Z"/>
+            <path fill="#F6CF7E" d="M54,13L59,20L54,27L49,20Z"/>
+          </svg>
+          EOF
+          cp AppDir/recollection.svg AppDir/usr/share/icons/hicolor/scalable/apps/recollection.svg
+
+          cat > AppDir/AppRun <<'EOF'
+          #!/bin/sh
+          HERE="$(dirname "$(readlink -f "$0")")"
+          exec "$HERE/usr/bin/recollection" "$@"
+          EOF
+          chmod +x AppDir/AppRun
+
+          curl -fsSL -o appimagetool.AppImage https://github.com/AppImage/appimagetool/releases/download/continuous/appimagetool-x86_64.AppImage
+          chmod +x appimagetool.AppImage
+          ARCH=x86_64 ./appimagetool.AppImage --appimage-extract-and-run AppDir ReCollectioN-linux-x64.AppImage
+          sha256sum ReCollectioN-linux-x64.AppImage > ReCollectioN-linux-x64.AppImage.sha256
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: recollection-linux-appimage
+          path: |
+            ReCollectioN-linux-x64.AppImage
+            ReCollectioN-linux-x64.AppImage.sha256
+
+      - name: Attach to release tag if requested
+        if: inputs.attach_to_tag != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release upload "${{ inputs.attach_to_tag }}" ReCollectioN-linux-x64.AppImage ReCollectioN-linux-x64.AppImage.sha256 --clobber
+
+  build-macos-dmg:
+    needs: test-unix-launcher
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version: '1.22'
+
+      - name: Build Universal macOS Binary (arm64 + amd64)
+        env:
+          CGO_ENABLED: '0'
+          GOOS: darwin
+        run: |
+          mkdir -p dist-macos
+          cd launcher-unix
+          GOARCH=arm64 go build -trimpath -ldflags="-s -w -X main.launcherVersion=${{ inputs.version }}" -o ../dist-macos/recollection-arm64 .
+          GOARCH=amd64 go build -trimpath -ldflags="-s -w -X main.launcherVersion=${{ inputs.version }}" -o ../dist-macos/recollection-amd64 .
+          lipo -create -output ../dist-macos/recollection ../dist-macos/recollection-arm64 ../dist-macos/recollection-amd64
+          chmod +x ../dist-macos/recollection
+
+      - name: Package .app and .dmg
+        run: |
+          set -euo pipefail
+          APP="dmg-stage/ReCollectioN.app"
+          mkdir -p "$APP/Contents/MacOS" "$APP/Contents/Resources"
+          cp dist-macos/recollection "$APP/Contents/MacOS/ReCollectioN"
+          cat > "$APP/Contents/Info.plist" <<EOF
+          <?xml version="1.0" encoding="UTF-8"?>
+          <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+          <plist version="1.0">
+          <dict>
+            <key>CFBundleName</key><string>ReCollectioN</string>
+            <key>CFBundleDisplayName</key><string>ReCollectioN</string>
+            <key>CFBundleIdentifier</key><string>io.recollection.desktop</string>
+            <key>CFBundleVersion</key><string>${{ inputs.version }}</string>
+            <key>CFBundleShortVersionString</key><string>${{ inputs.version }}</string>
+            <key>CFBundleExecutable</key><string>ReCollectioN</string>
+            <key>CFBundlePackageType</key><string>APPL</string>
+            <key>NSHighResolutionCapable</key><true/>
+          </dict>
+          </plist>
+          EOF
+          ln -s /Applications dmg-stage/Applications
+          hdiutil create -volname "ReCollectioN" -srcfolder dmg-stage -ov -format UDZO ReCollectioN-macos-universal.dmg
+          shasum -a 256 ReCollectioN-macos-universal.dmg > ReCollectioN-macos-universal.dmg.sha256
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: recollection-macos-dmg
+          path: |
+            ReCollectioN-macos-universal.dmg
+            ReCollectioN-macos-universal.dmg.sha256
+
+      - name: Attach to release tag if requested
+        if: inputs.attach_to_tag != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release upload "${{ inputs.attach_to_tag }}" ReCollectioN-macos-universal.dmg ReCollectioN-macos-universal.dmg.sha256 --clobber

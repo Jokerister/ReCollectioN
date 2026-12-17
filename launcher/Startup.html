@@ -782,7 +782,7 @@ const labels = {
 };
 
 const byId = id => document.getElementById(id);
-const host = window.chrome?.webview ?? {
+const host = window.chrome?.webview ?? window.ReCollectioNUnixBridge ?? {
   postMessage: message => window.ReCollectioNLauncher.postMessage(message),
   addEventListener: (type, listener) => window.addEventListener('recollection-launcher-state', listener),
 };
@@ -838,7 +838,8 @@ let bgmVersion = 0;
 let bgLoaded = false;
 let bgLoading = false;
 let bgVersion = 0;
-const androidLauncher = !window.chrome?.webview;
+const androidLauncher = !window.chrome?.webview && !window.ReCollectioNUnixBridge;
+const mediaOrigin = window.ReCollectioNUnixBridge ? '' : 'https://recollection.invalid';
 let foreground = true;
 
 function bgmAllowed() {
@@ -906,7 +907,7 @@ function syncLauncherMedia(s, muted) {
   if (hasBg && !bgLoaded && !bgLoading) {
     bgLoading = true;
     const ver = ++bgVersion;
-    const url = 'https://recollection.invalid/bg.jpg?v=' + ver;
+    const url = mediaOrigin + '/bg.jpg?v=' + ver;
     const img = new Image();
     img.onload = () => {
       if (ver !== bgVersion) return;
@@ -935,7 +936,7 @@ function syncLauncherMedia(s, muted) {
   if (hasBgm && !bgmAvailable) {
     bgmAvailable = true;
     bgmVersion++;
-    bgm.src = 'https://recollection.invalid/bgm.ogg?v=' + bgmVersion;
+    bgm.src = mediaOrigin + '/bgm.ogg?v=' + bgmVersion;
     bgm.load();
   } else if (!hasBgm && bgmAvailable) {
     bgmAvailable = false;

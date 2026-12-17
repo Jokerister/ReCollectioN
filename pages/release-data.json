@@ -1,0 +1,58 @@
+{
+  "generated_at": "2026-12-17T17:09:06Z",
+  "tag_name": "v0.4.19",
+  "name": "ReCollectioN v0.4.19 / Android v0.2.19 \u2014 In-App Android Updates & Launcher Notices",
+  "published_at": "2026-12-17T17:09:06Z",
+  "html_url": "https://github.com/Jokerister/ReCollectioN/releases/tag/v0.4.19",
+  "body": "> [!IMPORTANT]\n> **Android users:** Download `ReCollectioN-Android-0.2.19.apk` and install it **directly over your existing app** (do **NOT** uninstall \u2014 your saves and local game files stay intact) to receive all recent engine & audio fixes and unlock automatic in-app APK updates going forward.\n\n### What's New in ReCollectioN v0.4.19 / Android v0.2.19\n\n- **In-App Android APK Updates:** Android launcher now automatically detects newer APK releases via the release catalog, downloads & verifies SHA-256 hashes in the foreground service, guides one-time Android install permission setup, and launches Android's package installer directly when you tap **Update**.\n- **Server-Driven Launcher Notices (Windows & Android):** Added support for optional localized announcement banners in the launcher UI.\n- **In-Game Upgrade Prompt for v0.2.18 Android Users:** Users updating the Add-On on `v0.2.18` now see a clear localized upgrade notice reminding them to install `v0.2.19` over their existing app.\n",
+  "assets": [
+    {
+      "name": "feed.json",
+      "size": 2223,
+      "browser_download_url": "https://github.com/Jokerister/ReCollectioN/releases/download/v0.4.19/feed.json"
+    },
+    {
+      "name": "ReCollectioN-0.4.19-macOS-Linux-Browser.zip",
+      "size": 7258895,
+      "browser_download_url": "https://github.com/Jokerister/ReCollectioN/releases/download/v0.4.19/ReCollectioN-0.4.19-macOS-Linux-Browser.zip",
+      "sha256": "dc491d384d9baca2b7fb69848f0e5620e156f4ce039fffd5b65fd150facd79cd"
+    },
+    {
+      "name": "ReCollectioN-0.4.19-macOS-Linux-Browser.zip.sha256",
+      "size": 111,
+      "browser_download_url": "https://github.com/Jokerister/ReCollectioN/releases/download/v0.4.19/ReCollectioN-0.4.19-macOS-Linux-Browser.zip.sha256"
+    },
+    {
+      "name": "ReCollectioN-0.4.19-win-x64.zip",
+      "size": 86836729,
+      "browser_download_url": "https://github.com/Jokerister/ReCollectioN/releases/download/v0.4.19/ReCollectioN-0.4.19-win-x64.zip",
+      "sha256": "e953325b0603e208499b31402a5a0c9366ca874fe4902f10c546b690151f8c70"
+    },
+    {
+      "name": "ReCollectioN-0.4.19-win-x64.zip.sha256",
+      "size": 99,
+      "browser_download_url": "https://github.com/Jokerister/ReCollectioN/releases/download/v0.4.19/ReCollectioN-0.4.19-win-x64.zip.sha256"
+    },
+    {
+      "name": "ReCollectioN-AddOn-0.4.19.zip",
+      "size": 7102195,
+      "browser_download_url": "https://github.com/Jokerister/ReCollectioN/releases/download/v0.4.19/ReCollectioN-AddOn-0.4.19.zip"
+    },
+    {
+      "name": "ReCollectioN-Android-0.2.19.apk",
+      "size": 1542338,
+      "browser_download_url": "https://github.com/Jokerister/ReCollectioN/releases/download/v0.4.19/ReCollectioN-Android-0.2.19.apk",
+      "sha256": "ebe6491d7ec23ef7b016e5449c4377ddcf7587d99ceb13021ebaa36da3ed0964"
+    },
+    {
+      "name": "ReCollectioN-Android-0.2.19.apk.sha256",
+      "size": 99,
+      "browser_download_url": "https://github.com/Jokerister/ReCollectioN/releases/download/v0.4.19/ReCollectioN-Android-0.2.19.apk.sha256"
+    },
+    {
+      "name": "ReCollectioN-Launcher-0.4.19.zip",
+      "size": 77398335,
+      "browser_download_url": "https://github.com/Jokerister/ReCollectioN/releases/download/v0.4.19/ReCollectioN-Launcher-0.4.19.zip"
+    }
+  ]
+}

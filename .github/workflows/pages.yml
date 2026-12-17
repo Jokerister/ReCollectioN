@@ -1,0 +1,96 @@
+name: Deploy ReCollectioN Download Portal
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'pages/**'
+      - '.github/workflows/pages.yml'
+  release:
+    types: [published, edited]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Refresh release-data.json from latest GitHub release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+        run: |
+          python3 - <<'PY'
+          import json, os, urllib.request
+          from pathlib import Path
+
+          repo = os.environ['REPO']
+          token = os.environ['GH_TOKEN']
+          headers = {
+              'Accept': 'application/vnd.github+json',
+              'Authorization': f'Bearer {token}',
+              'User-Agent': 'ReCollectioN-Pages-Builder',
+          }
+          try:
+              req = urllib.request.Request(f'https://api.github.com/repos/{repo}/releases/latest', headers=headers)
+              with urllib.request.urlopen(req, timeout=20) as resp:
+                  rel = json.loads(resp.read().decode('utf-8'))
+          except Exception as err:
+              print(f'Warning: using committed pages/release-data.json ({err})')
+              raise SystemExit(0)
+
+          sha_map = {}
+          for asset in rel.get('assets', []):
+              if asset.get('name', '').endswith('.sha256'):
+                  try:
+                      sreq = urllib.request.Request(asset['browser_download_url'], headers={'User-Agent': 'ReCollectioN-Pages-Builder'})
+                      with urllib.request.urlopen(sreq, timeout=20) as sresp:
+                          digest = sresp.read().decode('ascii', errors='ignore').strip().split()[0].lower()
+                          if len(digest) == 64:
+                              sha_map[asset['name'][:-7]] = digest
+                  except Exception:
+                      pass
+
+          assets = []
+          for asset in rel.get('assets', []):
+              item = {
+                  'name': asset['name'],
+                  'size': asset['size'],
+                  'browser_download_url': asset['browser_download_url'],
+              }
+              if asset['name'] in sha_map:
+                  item['sha256'] = sha_map[asset['name']]
+              assets.append(item)
+
+          snapshot = {
+              'generated_at': rel.get('published_at'),
+              'tag_name': rel.get('tag_name'),
+              'name': rel.get('name'),
+              'published_at': rel.get('published_at'),
+              'html_url': rel.get('html_url'),
+              'body': rel.get('body', ''),
+              'assets': assets,
+          }
+          Path('pages/release-data.json').write_text(json.dumps(snapshot, indent=2) + '\n', encoding='utf-8')
+          print(f"Updated pages/release-data.json for {snapshot.get('tag_name')} ({len(assets)} assets)")
+          PY
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: pages
+      - id: deployment
+        uses: actions/deploy-pages@v4
