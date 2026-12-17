@@ -68,6 +68,10 @@ let skipOpening = null;
 if (android) {
   window.recollectionBack = () => {
     if (opening && opening.isConnected && !opening.hidden) { skipOpening?.(); return true; }
+    if (startup && startup.isConnected && !('waiting' in startup.dataset)) {
+      startup.dispatchEvent(new CustomEvent('startupskip'));
+      return true;
+    }
     return false;
   };
 }
@@ -76,9 +80,23 @@ const openingReady = (opening && !opening.hidden) ? new Promise(resolve => {
   const skipBtn = $('#opening-skip');
   const unmuteBtn = $('#opening-unmute');
   let settled = false;
+  let lastOpenTime = 0, lastOpenProgress = performance.now();
+  const openWatchdog = setInterval(() => {
+    if (settled || !video) return;
+    const cur = video.currentTime || 0;
+    if (cur > lastOpenTime + 0.01) {
+      lastOpenTime = cur;
+      lastOpenProgress = performance.now();
+    } else if (document.hidden) {
+      lastOpenProgress = performance.now();
+    } else if (performance.now() - lastOpenProgress >= 7000) {
+      finish();
+    }
+  }, 250);
   const finish = () => {
     if (settled) return;
     settled = true;
+    clearInterval(openWatchdog);
     skipOpening = null;
     window.removeEventListener('keydown', onKey, true);
     window.ReCollectioNAndroid?.setKeepScreenOn?.(false);
@@ -199,7 +217,7 @@ async function main() {
   app.stage.addChild(stage.root, ui);
   const player = new Player(app, stage, ui);
   // play mode: the talk log over the scene (backlog.js) and the history of lines shown (stepping back, the log's content)
-  const backlog = new Backlog(app);
+  const backlog = new Backlog(app, stage);
   player.backlog = backlog;
   let movies = [];
   const gameReady = (async () => {
@@ -261,6 +279,7 @@ async function main() {
     player.tapSkips = !dev;                // a tap between lines fast-forwards the transitions
     player.preloadAhead = dev || android ? 0 : 6; // avoid decoding several full-size textures simultaneously on phones
     if (!dev) {
+      if (!opts.backStep) { navigating = false; backQueued = 0; }
       hideOverlay();
       backlog.close();
       // a fresh start from the menu begins a new history; continuing, stepping back and going back to a choice keep it
@@ -418,7 +437,8 @@ async function main() {
         buttons.map(([l, fn, cls]) => [l.en || l, fn, cls]), autoMs);
     }
     const body = [kicker, jpText ?? text.replace(/<[^>]+>/g, '')].filter(Boolean).join('\n');
-    shell.confirm(jpTitle || title, body, buttons.map(([l, fn, cls]) => [l.jp || l, fn, cls === 'primary' ? 'purple' : 'white']), { autoMs });
+    shell.confirm(jpTitle || title, body, buttons.map(([l, fn, cls]) => [l.jp || l, fn, cls === 'primary' ? 'purple' : 'white']),
+      { autoMs, onCancel: () => shell.goHome({ autosave: false }) });
   }
   // the last choice the player made, to go back to when a path breaks off
   let lastChoice = null;
@@ -444,13 +464,14 @@ async function main() {
   });
   let navigating = false, backQueued = 0;
   function stepBack() {
-    if (dev || backlog.isOpen) return;
+    if (dev || backlog.isOpen || shell?.screen !== 'game') return;
     if (navigating) { backQueued++; return; }            // presses during a step land one after another
     if (history.length < 2) return;
     history.pop();                                       // the line on screen
     const to = history.pop();                            // the one before: replayed, its 'line' event pushes it again
     navigating = true;
-    play(to.section, to.id, null, { points: to.points, keepHistory: true, resume: true });
+    play(to.section, to.id, null, { points: to.points, keepHistory: true, resume: true, backStep: true })
+      .catch(() => { navigating = false; backQueued = 0; });
   }
 
   // ---- backlog (Stella.Scenes.ADV2.Log): this section's lines so far ----
@@ -544,7 +565,10 @@ async function main() {
                jpTitle: t('notice_break_title'), jpText: t('notice_break_text') },
         [...(back ? [[L('Back to the last choice', t('notice_back_choice')), () => {
           // the history goes back to before that choice line, which is replayed
-          const k = history.findLastIndex(h => h.section?.id === section.id && h.id === back.id);
+          let k = -1;
+          for (let i = history.length - 1; i >= 0; i--) {
+            if (history[i].section?.id === section.id && history[i].id === back.id) { k = i; break; }
+          }
           if (k >= 0) history.length = k;
           play(section, back.id, null, { points: back.points, keepHistory: k >= 0 });
         }, 'primary']] : []),
@@ -556,7 +580,10 @@ async function main() {
     // the sections that this opens (or that were open) are offered
     if (shell) {
       // the scenes of this play of the section (the history back to where it entered it): the route it is cleared on
-      const k = history.findLastIndex(h => h.section?.id !== section.id);
+      let k = -1;
+      for (let i = history.length - 1; i >= 0; i--) {
+        if (history[i].section?.id !== section.id) { k = i; break; }
+      }
       const played = history.slice(k + 1).map(h => h.line?._src?.scene);
       shell.markCleared(s, last, played);
       const open = x => shell.prog.sectionOpen(x);
@@ -803,10 +830,13 @@ async function main() {
       });
       app.stage.on('pointertap', () => { probe.taps++; console.info('RECOLLECTION_TAP'); });
       console.info('RECOLLECTION_VIEWER_READY');
-      if (params.get('resume') === '1' && shell.saves.auto) shell.loadSave(shell.saves.auto);
     }
     if (android) window.recollectionBack = () => {
       if (opening && opening.isConnected && !opening.hidden) { skipOpening?.(); return true; }
+      if (startup && startup.isConnected && !('waiting' in startup.dataset)) {
+        startup.dispatchEvent(new CustomEvent('startupskip'));
+        return true;
+      }
       if (player.skipActiveHdMovie?.()) return true;
       if (app.renderer.gl?.isContextLost()) return false;
       if (backlog.isOpen) { backlog.close(); return true; }
@@ -829,15 +859,17 @@ async function main() {
     });
     // choice options that need a key (shell/progress.js): the player shows them locked and does not let them be picked
     player.choiceLock = line => shell.prog.choiceLocks(current, line, player.points);
-    await shell.show('home');
+    const resuming = android && params.get('resume') === '1' && !!shell.saves.auto;
+    if (!resuming) await shell.show('home');
     await startupReady;
     if (startup && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
-      await startup.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 220, fill: 'forwards' }).finished;
+      await startup.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 220, fill: 'forwards' }).finished.catch(() => {});
     }
     startup?.remove();
     $('#stage-wrap').inert = false;
     if (desktopWindow || window.ReCollectioNAndroid || navigator.userActivation?.hasBeenActive) shell.unlockAudio();
-    shell.warm();
+    if (resuming) await shell.loadSave(shell.saves.auto);
+    else shell.warm();
   }
 
   // ---- Ctrl & hold-to-peek JP in the story (play mode) ----
@@ -934,6 +966,7 @@ async function main() {
 main().catch(e => {
   if (probe) probe.phase = 'startup-error';
   console.error(e);
+  skipOpening?.();
   startup?.remove();
   const error = document.createElement('pre');
   error.id = 'startup-error';

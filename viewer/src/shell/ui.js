@@ -121,20 +121,20 @@ export function button(view, onTap, { hit = null, press = view, sound = 'decide'
   view.buttonMode = true;
   if (hit) view.hitArea = hit;
   let down = null;
-  const base = { y: press.y };
-  const release = () => { press.y = base.y; press.alpha = 1; };
+  const baseY = press.y;
+  const release = () => { press.y = baseY; press.alpha = 1; };
   view.on('pointerdown', e => {
     if (e.data.button === 2 || disabled()) return;
-    e.stopPropagation();
     down = { x: e.data.global.x, y: e.data.global.y };
-    base.y = press.y;
-    press.y = base.y + 6;
+    press.y = baseY + 6;
     press.alpha = 0.92;
   });
   view.on('pointermove', e => {
     if (down && Math.hypot(e.data.global.x - down.x, e.data.global.y - down.y) > 12) { down = null; release(); }
   });
-  view.on('pointerupoutside', () => { if (down) release(); down = null; });
+  const cancel = () => { if (down) release(); down = null; };
+  view.on('pointerupoutside', cancel);
+  view.on('pointercancel', cancel);
   view.on('pointerup', e => {
     if (!down) return;
     e.stopPropagation();
@@ -248,7 +248,12 @@ export class ScrollList {
     this.view.interactive = true;
     this.view.hitArea = new PIXI.Rectangle(0, 0, w + GRIP, h);
     let drag = null;
-    this.view.on('pointerdown', e => { drag = { y: e.data.global.y, t: performance.now() }; this.v = 0; });
+    this.view.on('pointerdown', e => {
+      if (e.data.button === 2) return;
+      e.stopPropagation();
+      drag = { y: e.data.global.y, t: performance.now() };
+      this.v = 0;
+    });
     this.view.on('pointermove', e => {
       if (!drag) return;
       const dy = (e.data.global.y - drag.y) / K;
@@ -260,6 +265,7 @@ export class ScrollList {
     const end = () => { drag = null; };
     this.view.on('pointerup', end);
     this.view.on('pointerupoutside', end);
+    this.view.on('pointercancel', end);
     this.tick = () => {
       if (drag || Math.abs(this.v) < 0.2) return;
       this.scrollTo(this.y - this.v);
@@ -301,6 +307,7 @@ export class ScrollList {
     const release = () => { grab = null; lit(false); };
     bar.on('pointerup', release);
     bar.on('pointerupoutside', release);
+    bar.on('pointercancel', release);
     bar.on('pointertap', e => e.stopPropagation());
   }
 

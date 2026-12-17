@@ -72,6 +72,7 @@ export class CommandRunner {
   constructor(player) {
     this.player = player;
     this.wipe = { prefab: '', texture: '' };          // what the previous wipe set (wipein reuses it, CommandUtil.Wipe)
+    this.wipeSeq = 0;
     this.layer = null;
     this.epoch = 0;                                   // counts lines: a delayed effect checks it
     this.junction = false;                            // View.mIsShowJunction: the choice UI shows the 分岐発生 telop
@@ -96,7 +97,7 @@ export class CommandRunner {
     for (const args of cmds) {
       if (token !== this.player.token) return;
       const h = this.handlers[args[0]];
-      if (h) await h.call(this, args, line);
+      if (h) await h.call(this, args, line, token);
       // unknown name: ignored (the line goes on)
     }
   }
@@ -107,6 +108,13 @@ export class CommandRunner {
     this.epoch = (this.epoch || 0) + 1;
     this.cutin?.destroy({ children: true });
     this.cutin = null;
+  }
+
+  stop() {
+    this.wipeSeq = (this.wipeSeq || 0) + 1;
+    this.wipe = { prefab: '', texture: '' };
+    this.coverAll(false);
+    this.reset();
   }
 
   // playfx,<name>[,x,y,z]: item cut-ins (adv_cutin_item<NNN>), the black fog (stage.setEffect: it lasts this line, as playfxstate
@@ -121,10 +129,10 @@ export class CommandRunner {
     if (!/^adv_cutin_item\d+$/.test(name)) { this.player.stage.playFx(name); return; }
     const epoch = this.epoch;
     const [anim, tex] = await Promise.all([
-      fetch('/cutin/adv_cutin_item.json').then(r => r.json()),
+      fetch('/cutin/adv_cutin_item.json').then(r => (r.ok ? r.json() : null)).catch(() => null),
       PIXI.Texture.fromURL(`/cutin/${name}.png`).catch(() => null),
     ]);
-    if (!tex || epoch !== this.epoch) return;                                  // the line was left while loading
+    if (!anim || !tex || epoch !== this.epoch) return;                                  // the line was left while loading
     this.cutin?.destroy({ children: true });
     const sp = new PIXI.Sprite(tex);
     sp.anchor.set(0.5);
@@ -164,8 +172,8 @@ export class CommandRunner {
         if (!(ms > 0) || this.player.speed) return;
         await sleep(ms);
       },
-      wipeout: args => this.doWipe(true, args),
-      wipein: args => this.doWipe(false, args),
+      wipeout: (args, _line, token) => this.doWipe(true, args, token),
+      wipein: (args, _line, token) => this.doWipe(false, args, token),
     };
   }
 
@@ -173,12 +181,14 @@ export class CommandRunner {
   // (CommandUtil.Wipe): a side wipe (wipe_side_l / _r) is drawn from its rule; wipe_adv_effect plays the bundle prefab named in the
   // texture field through WipeMediator (adv_ef_flower_wipe; not drawn here, the data has none); any other or empty name draws nothing
   // and the line goes on at once (bare `wipeout` shows nothing in the real client). n is parsed by the client and ignored here.
-  async doWipe(out, args) {
+  async doWipe(out, args, token = null) {
+    const seq = ++this.wipeSeq;
     const a = args.map(x => x.trim());
     if (a[1] === 'off') { this.setCover(0); this.ensureLayer().visible = false; return; }
     if (a[1]) this.wipe.prefab = a[1];
     if (a[2]) this.wipe.texture = a[2];
     const wipes = await loadWipes();
+    if (seq !== this.wipeSeq || (token != null && token !== this.player.token)) return;
     const rule = this.wipe.prefab ? wipes[this.wipe.prefab] : null;
     if (this.wipe.prefab && !rule) return;
     this.rule = rule;
@@ -197,11 +207,13 @@ export class CommandRunner {
     await new Promise(resolve => {
       const t0 = performance.now();
       everyTick(() => {
+        if (seq !== this.wipeSeq || (token != null && token !== this.player.token)) { resolve(); return false; }
         const s = skipping() ? dur : Math.min(dur, (performance.now() - t0) / 1000);
         this.setCover(out ? pAt(s) : pAt(dur - s));
         if (s >= dur) { resolve(); return false; }
       });
     });
+    if (seq !== this.wipeSeq || (token != null && token !== this.player.token)) return;
     if (!out) { this.setCover(0); layer.visible = false; }
   }
 
@@ -225,8 +237,10 @@ export class CommandRunner {
 
   // black out immediately, no animation (line start of a wipe-out that is already running)
   coverAll(on) {
+    if (!on) this.wipeSeq = (this.wipeSeq || 0) + 1;
     const layer = this.ensureLayer();
     layer.visible = on;
     if (on) this.setCover(1);
+    else this.setCover(0);
   }
 }

@@ -68,6 +68,13 @@ internal sealed class GameHost : IAsyncDisposable
             await server.StartAsync(token);
             return host;
         }
+        catch (Exception ex) when (ex is IOException or System.Net.Sockets.SocketException)
+        {
+            await host.DisposeAsync();
+            throw new InvalidOperationException(
+                $"Could not start the local game server on port {Port}. Close any other running instance or free port {Port} and try again.",
+                ex);
+        }
         catch
         {
             await host.DisposeAsync();

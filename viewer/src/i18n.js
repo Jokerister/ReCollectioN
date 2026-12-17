@@ -183,14 +183,17 @@ const BUILTIN_FALLBACKS = {
 
 export function t(key, ...args) {
   const lang = getLang();
-  const s = (lang !== 'ja' ? uiCache.get(lang)?.[key] : undefined) ?? baseText[key] ?? BUILTIN_FALLBACKS[lang]?.[key];
+  const s = (lang !== 'ja' ? uiCache.get(lang)?.[key] ?? BUILTIN_FALLBACKS[lang]?.[key] : undefined)
+    ?? baseText[key]
+    ?? BUILTIN_FALLBACKS[lang]?.[key];
   if (s == null) return key;
   return String(s).replace(/\{(\d+)\}/g, (_, i) => args[+i] ?? '');
 }
 
 export function hasText(key) {
   const lang = getLang();
-  return (lang !== 'ja' && uiCache.get(lang) && key in uiCache.get(lang)) || key in baseText;
+  return (lang !== 'ja' && ((uiCache.get(lang) && key in uiCache.get(lang)) || (BUILTIN_FALLBACKS[lang] && key in BUILTIN_FALLBACKS[lang])))
+    || key in baseText;
 }
 
 const cleanKey = s => String(s || '').replace(/\[♪\]/g, '').trim();

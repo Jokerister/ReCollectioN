@@ -135,6 +135,7 @@ final class BaseInstaller {
             offset = 0;
         }
         HttpURLConnection connection = connect(volume.url, offset, volume.size);
+        GameFiles.setActiveConnection(connection);
         try {
             boolean resumed = connection.getResponseCode() == 206;
             long done = resumed ? offset : 0;
@@ -155,7 +156,10 @@ final class BaseInstaller {
                 }
             }
             if (done != volume.size) throw new IOException("Base download was interrupted. Tap Install to continue.");
-        } finally { connection.disconnect(); }
+        } finally {
+            GameFiles.clearActiveConnection(connection);
+            connection.disconnect();
+        }
         progress.show("Verifying " + volume.file.getName() + "…", -1);
         if (!validHash(volume, cancelled)) {
             Files.deleteIfExists(volume.file.toPath());

@@ -702,9 +702,9 @@ const labels = {
     hdMovies: 'HD Videos',
     musicOn: 'Mute music', musicOff: 'Unmute music',
     more: 'More', resume: 'Resume after interruption', browser: 'Open in browser', storage: 'Storage', diagnostics: 'Diagnostics',
-    promoNew: 'NEW', promoAndroid: 'Android version available (v0.2.17)', promoPc: 'Windows PC version is also available',
+    promoNew: 'NEW', promoAndroid: 'Android version available (v0.2.18)', promoPc: 'Windows PC version is also available',
     promoAction: 'Download ↗', promoDismiss: 'Dismiss',
-    audioFixNote: 'v0.2.17 — Optional 1080p HD anime videos (in More ▾) + upgraded EN/RU anime subtitles.',
+    audioFixNote: 'v0.2.18 — Fixes story black screens, Android audio stability, 9:16 portrait layout, and gallery/UI bugs.',
   },
   ru: {
     language: 'Язык', launcher: 'Лаунчер', base: 'База игры', addOn: 'Дополнение', missing: 'Не установлено', local: 'Локальная папка',
@@ -719,9 +719,9 @@ const labels = {
     hdMovies: 'HD-видео',
     musicOn: 'Выключить музыку', musicOff: 'Включить музыку',
     more: 'Дополнительно', resume: 'Продолжить после сбоя', browser: 'Открыть в браузере', storage: 'Хранилище', diagnostics: 'Диагностика',
-    promoNew: 'NEW', promoAndroid: 'Доступна версия для Android (v0.2.17)', promoPc: 'Также доступна версия для ПК (Windows)',
+    promoNew: 'NEW', promoAndroid: 'Доступна версия для Android (v0.2.18)', promoPc: 'Также доступна версия для ПК (Windows)',
     promoAction: 'Скачать ↗', promoDismiss: 'Скрыть',
-    audioFixNote: 'v0.2.17 — Опциональные HD-видео из аниме (в меню «Дополнительно ▾») и обновлённые EN/RU субтитры.',
+    audioFixNote: 'v0.2.18 — Исправлены чёрные экраны в сюжете, стабильность звука на Android, формат 9:16 и ошибки галереи/UI.',
   },
   ja: {
     language: '言語', launcher: 'ランチャー', base: 'ゲーム本体', addOn: '追加パック', missing: '未インストール', local: 'ローカルフォルダー',
@@ -736,9 +736,9 @@ const labels = {
     hdMovies: 'HD動画',
     musicOn: 'BGMをオフ', musicOff: 'BGMをオン',
     more: 'その他', resume: '中断した場面から再開', browser: 'ブラウザーで開く', storage: 'ストレージ', diagnostics: '診断',
-    promoNew: 'NEW', promoAndroid: 'Android版が利用可能（v0.2.17）', promoPc: 'Windows PC版も利用できます',
+    promoNew: 'NEW', promoAndroid: 'Android版が利用可能（v0.2.18）', promoPc: 'Windows PC版も利用できます',
     promoAction: 'ダウンロード ↗', promoDismiss: '閉じる',
-    audioFixNote: 'v0.2.17 — 1080p HDアニメ動画の追加ダウンロード（「その他 ▾」）とEN/RU字幕の改善に対応しました。',
+    audioFixNote: 'v0.2.18 — ストーリーの暗転、Android音声の安定性、9:16縦画面表示、ギャラリー/UIの不具合を修正しました。',
   },
 };
 
@@ -850,6 +850,7 @@ function updateBgm(shouldPlay) {
       bgm.volume = 0;
       bgm.play().then(() => {
         if (bgmAllowed()) fadeBgm(BGM_VOLUME, 2800);
+        else bgm.pause();
       }).catch(() => {});
     } else if (Math.abs(bgm.volume - BGM_VOLUME) > 0.01) {
       fadeBgm(BGM_VOLUME, 1200);
@@ -914,6 +915,19 @@ function resumeOnGesture() {
 window.addEventListener('pointerdown', resumeOnGesture, { passive: true });
 window.addEventListener('keydown', resumeOnGesture);
 
+function compareVersions(a, b) {
+  if (!a || !b) return 0;
+  const pa = String(a).trim().split('.').map(Number);
+  const pb = String(b).trim().split('.').map(Number);
+  const len = Math.max(pa.length, pb.length);
+  for (let i = 0; i < len; i++) {
+    const va = pa[i] || 0, vb = pb[i] || 0;
+    if (Number.isNaN(va) || Number.isNaN(vb)) return 0;
+    if (va !== vb) return va - vb;
+  }
+  return 0;
+}
+
 function setDot(id, state) {
   const el = byId(id);
   el.className = 'dot' + (state ? ' ' + state : '');
@@ -953,11 +967,11 @@ function render(s) {
   setDot('dot-launcher', s.launcherUpdate ? 'warn' : s.launcherVersion ? 'ok' : '');
 
   const hasBase = s.hasLocalBase || Boolean(s.baseVersion);
-  const baseNeedUpdate = Boolean(!s.hasLocalBase && s.baseVersion && s.baseAvailable && s.baseAvailable !== s.baseVersion);
+  const baseNeedUpdate = Boolean(!s.hasLocalBase && s.baseVersion && s.baseAvailable && compareVersions(s.baseAvailable, s.baseVersion) > 0);
   byId('val-base').textContent = (s.hasLocalBase ? l.local : (s.baseVersion || l.missing)) + (s.hasHdMovies ? ' · HD' : '');
   setDot('dot-base', baseNeedUpdate ? 'warn' : hasBase ? 'ok' : '');
 
-  const addOnNeedUpdate = Boolean(s.addOnVersion && s.addOnAvailable && s.addOnAvailable !== s.addOnVersion);
+  const addOnNeedUpdate = Boolean(s.addOnVersion && s.addOnAvailable && compareVersions(s.addOnAvailable, s.addOnVersion) > 0);
   byId('val-addon').textContent = (s.addOnVersion || l.missing) +
     (addOnNeedUpdate ? ' → ' + s.addOnAvailable : '');
   setDot('dot-addon', addOnNeedUpdate ? 'warn' : s.addOnVersion ? 'ok' : '');
@@ -983,7 +997,7 @@ function render(s) {
   byId('status').textContent = s.statusText || (transfer
     ? l[transfer.phase] + (transfer.name ? ' ' + transfer.name : '') +
       (transfer.total ? ' · ' + format(transfer.current) + ' / ' + format(transfer.total) : '')
-    : l[s.status] || (s.canInstall ? l.available + ' · ' + l.size + ' ' + format(s.packageBytes)
+    : l[s.status] || (s.canInstall ? (s.packageBytes > 0 ? l.available + ' · ' + l.size + ' ' + format(s.packageBytes) : l.available)
                                    : s.canPlay ? l.ready : l.start));
 
   byId('detail').hidden = !s.error;
@@ -993,8 +1007,8 @@ function render(s) {
   byId('note').textContent = [
     s.canInstall ? [
       s.launcherUpdate && s.launcherAvailable ? l.launcher + ' ' + s.launcherAvailable : '',
-      l.base + ' ' + s.baseAvailable,
-      l.addOn + ' ' + s.addOnAvailable,
+      s.baseAvailable ? l.base + ' ' + s.baseAvailable : '',
+      s.addOnAvailable ? l.addOn + ' ' + s.addOnAvailable : '',
     ].filter(Boolean).join(' · ') : '',
     s.offline ? l.offline : '',
   ].filter(Boolean).join(' · ');

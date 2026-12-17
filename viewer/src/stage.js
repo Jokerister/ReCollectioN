@@ -30,7 +30,8 @@ Live2DModel.registerTicker(PIXI.Ticker);
 // two above it (128 MB asked gives 256 MB; on Android 32 MB gives 64 MB). ?cubismmb=16: the core's default, to test the move.
 const Q = new URLSearchParams(typeof location === 'undefined' ? '' : location.search);
 const ANDROID = Q.get('platform') === 'android';
-const MAX_CACHED_MODELS = ANDROID ? 5 : Infinity;
+const MAX_CACHED_MODELS = ANDROID ? 5 : 24;
+const MAX_BG_TEXTURES = ANDROID ? 6 : 16;
 Live2DCubismCore.Memory.initializeAmountOfMemory(
   (+Q.get('cubismmb') || (ANDROID ? 32 : 128)) * 1024 * 1024);
 const LIVE_MODELS = new Set();                        // loaded models, for Stage.rebindHeap
@@ -215,14 +216,21 @@ export class Stage {
     this.cardFilter.uniforms.linearIn = globalThis.__L2D_LINEAR ? 1 : 0;
     if (globalThis.__L2D_LINEAR) app.renderer.filter.texturePool.textureOptions = { type: PIXI.TYPES.HALF_FLOAT };
     this.bgName = null;
+    this.bgLru = new Map();
+    this.currentBgUrl = null;
     this.models = new Map();      // character id -> Live2DModel (cached)
     this.modelInstances = new Map();
+    this.pinnedModels = new Set();
+    this.castEpoch = 0;
     this.current = null;          // { id, model }: the first card on screen
     this.cast = [];               // every card on screen: { id, model, slot }
     this.castKey = '';
+    this.blurFilter = new PIXI.filters.BlurFilter(0, 4);
+    this.dimFilter = new PIXI.filters.ColorMatrixFilter();
+    this.seLoops = [];
+    this.seOneshot = new Set();
     this.setFraming(CLIENT_FRAME);
     this.loops = {};
-    fetch('/bgm/loops.json').then(r => r.json()).then(l => { this.loops = l; });
     this.timeScale = 1;
     this.card = { ...CARD };      // default placement
     // per-character placement fitted against the recordings (detect.js); outfits share their family's
@@ -232,12 +240,25 @@ export class Stage {
     // Used first; the fitted family placements only for a model without one. ?placesrc=fit uses the fitted ones.
     this.placementClient = {};
     this.lighting = {};
-    const json = url => fetch(url).then(r => r.json()).catch(() => ({}));
-    this.ready = Promise.all([json('/live2d/placement.json'), json('/clut/index.json'), json('/bgfx/index.json'), json('/live2d/placement_client.json')])
-      .then(([p, l, fx, pc]) => {
-        this.placement = p; this.lighting = l; this.fxNames = new Set(fx); this.setLighting(null);
+    const json = url => fetch(url).then(r => (r.ok ? r.json() : {})).catch(() => ({}));
+    this.ready = Promise.all([json('/live2d/placement.json'), json('/clut/index.json'), json('/bgfx/index.json'), json('/live2d/placement_client.json'), json('/bgm/loops.json')])
+      .then(([p, l, fx, pc, loops]) => {
+        this.placement = p; this.lighting = l; this.fxNames = new Set(fx); this.loops = loops || {}; this.setLighting(null);
         if (Q.get('placesrc') !== 'fit') this.placementClient = pc.models || {};
       });
+    this.app?.view?.addEventListener?.('webglcontextrestored', () => {
+      const activeIds = (this.cast || []).map(c => c.id);
+      for (const m of this.modelInstances.values()) {
+        try { if (!m.destroyed) m.destroy({ children: true, texture: true, baseTexture: true }); } catch {}
+      }
+      this.models.clear();
+      this.modelInstances.clear();
+      this.cardLayer.removeChildren();
+      this.cast = [];
+      this.current = null;
+      this.castKey = '';
+      if (activeIds.length) this.setCharacter(activeIds);
+    });
     // background effects run on game time (the shared ticker carries the speed mode); playfx effects and quakes on
     // real time: the x5 recordings show a quake as long as at x1 (about 9 frames), so Unity's clock is not scaled
     PIXI.Ticker.shared.add(() => {
@@ -276,10 +297,11 @@ export class Stage {
     this.effect?.destroy();
     this.effect = null;
     if (!name) return;
-    this.effectDef = fetch(`/bgfx/${prefab}.json`).then(r => r.json()).catch(() => null);
+    this.effectDef = fetch(`/bgfx/${prefab}.json`).then(r => (r.ok ? r.json() : null)).catch(() => null);
     const def = await this.effectDef;
-    if (!def || name !== this.effectName) return;
+    if (!def || prefab !== (this.effectName || '').split(':')[0]) return;
     this.effect = new BackgroundFx(def, H / this.effectUnits, this.wideStage ? [-180, 0, 1440, H] : [0, 0, W, H]);
+    if (this.effectState) this.effect.setState?.(def, this.effectState);
     const targetLayer = /^adv_ef_invisible_(big_)?dark_smoke$/.test(prefab) ? this.bgEffectLayer : this.effectLayer;
     targetLayer.addChild(this.effect.view);
   }
@@ -401,6 +423,16 @@ export class Stage {
     this.bgSprite = null;
     this.bgLayer.removeChildren().forEach(c => c.destroy({ children: true }));
     if (!tex) return;
+    this.currentBgUrl = url;
+    this.bgLru.delete(url);
+    this.bgLru.set(url, tex);
+    while (this.bgLru.size > MAX_BG_TEXTURES) {
+      const oldestKey = this.bgLru.keys().next().value;
+      if (oldestKey === this.currentBgUrl) break;
+      const oldTex = this.bgLru.get(oldestKey);
+      this.bgLru.delete(oldestKey);
+      if (oldTex && oldTex !== tex && !oldTex.destroyed) oldTex.destroy(true);
+    }
     setAmbientBg(url);
     if (pic) {
       this.bgIsSquare = false;
@@ -490,11 +522,11 @@ export class Stage {
   }
 
   pruneModels(protectedKeys = null) {
-    if (!ANDROID || this.models.size <= MAX_CACHED_MODELS) return;
+    if (this.models.size <= MAX_CACHED_MODELS) return;
     const active = new Set((this.cast || []).map(c => c.model));
     for (const key of [...this.models.keys()]) {
       if (this.models.size <= MAX_CACHED_MODELS) break;
-      if (protectedKeys?.has(key)) continue;
+      if (protectedKeys?.has(key) || this.pinnedModels?.has(key)) continue;
       const m = this.modelInstances.get(key);
       if (!m || m.parent != null || active.has(m)) continue;
       this.models.delete(key);
@@ -533,27 +565,35 @@ export class Stage {
   }
 
   // ids: one id, a list (the line's `character` entries, as the client shows them all), or null for nobody
-  async setCharacter(ids) {
+  async setCharacter(ids, fromSwap = false) {
     ids = (Array.isArray(ids) ? ids : [ids]).filter(Boolean);
     const key = ids.join('\n');
     if (key === this.castKey) return;
+    const epoch = fromSwap ? this.castEpoch : ++this.castEpoch;
     await this.ready;
+    if (epoch !== this.castEpoch) return;
     const requestedKeys = new Set(ids.map((id, i) => {
       const copy = ids.slice(0, i).filter(x => x === id).length;
       return copy ? `${id}#${copy}` : id;
     }));
-    const models = await Promise.all(ids.map((id, i) => this.model(id, ids.slice(0, i).filter(x => x === id).length)));
-    this.cardLayer.removeChildren();
-    this.castKey = key;
-    const before = new Set((this.cast || []).map(c => c.model));
-    this.cast = ids.map((id, slot) => ({ id, model: models[slot], slot })).filter(c => c.model);
-    // a card that comes on starts in the controller's default state, the idle loop; one that stays keeps its motion
-    for (const c of this.cast) if (!before.has(c.model)) c.model.animator?.idle();
-    this.current = this.cast[0] || null;
-    for (const c of this.cast) {
-      if (c.slot >= 3) continue;                       // Pos4/Pos5: parked off screen
-      this.place(c.model, c.id, c.slot, ids.length);
-      this.cardLayer.addChild(c.model);
+    for (const k of requestedKeys) this.pinnedModels.add(k);
+    try {
+      const models = await Promise.all(ids.map((id, i) => this.model(id, ids.slice(0, i).filter(x => x === id).length)));
+      if (epoch !== this.castEpoch) return;
+      this.cardLayer.removeChildren();
+      this.castKey = key;
+      const before = new Set((this.cast || []).map(c => c.model));
+      this.cast = ids.map((id, slot) => ({ id, model: models[slot], slot })).filter(c => c.model && !c.model.destroyed);
+      // a card that comes on starts in the controller's default state, the idle loop; one that stays keeps its motion
+      for (const c of this.cast) if (!before.has(c.model)) c.model.animator?.idle();
+      this.current = this.cast[0] || null;
+      for (const c of this.cast) {
+        if (c.slot >= 3) continue;                       // Pos4/Pos5: parked off screen
+        this.place(c.model, c.id, c.slot, ids.length);
+        this.cardLayer.addChild(c.model);
+      }
+    } finally {
+      for (const k of requestedKeys) this.pinnedModels.delete(k);
     }
     this.pruneModels(requestedKeys);
   }
@@ -590,16 +630,27 @@ export class Stage {
     this.root.filters = [this.profileFilter];
   }
 
+  destroyPressCard() {
+    const p = this.pressCard;
+    this.pressCard = null;
+    if (!p) return;
+    if (p.card && !p.card.destroyed) p.card.destroy({ children: true });
+    p.shot?.destroy(true);
+  }
+
   clear() {
+    this.castEpoch++;
     this.setProfile(null);
     this.pendingBg = null;
     this.bgName = null;
     this.fx?.destroy();
     this.fx = null;
+    this.destroyPressCard();
     this.bgLayer.removeChildren().forEach(c => c.destroy({ children: true }));
-    this.bgLayer.filters = [];
+    this.bgLayer.filters = null;
     this.cardLayer.removeChildren();
     this.cardLayer.alpha = 1;
+    this.effectLayer.alpha = 1;
     this.cast = [];
     this.current = null;
     this.castKey = '';
@@ -618,27 +669,23 @@ export class Stage {
     this.pendingBg = null;
     if (key === this.castKey && !bg) return false;
     if (Array.isArray(id) && !id.length) id = null;
-    const blur = new PIXI.filters.BlurFilter(0, 4);
+    const epoch = ++this.castEpoch;
+    const blur = this.blurFilter;
+    blur.blur = 0;
     this.bgLayer.filters = [blur];
-    const tween = (ms, f) => new Promise(resolve => {
-      let t = 0;
-      const step = () => {
-        t += PIXI.Ticker.shared.deltaMS;
-        if (skipping()) t = ms;                        // fast-forward (clock.js): straight to the end
-        f(Math.min(1, t / ms));
-        if (t >= ms) { PIXI.Ticker.shared.remove(step); resolve(); }
-      };
-      PIXI.Ticker.shared.add(step);
-    });
     const BLUR = 24;
-    await tween(67, k => { blur.blur = BLUR * k; this.cardLayer.alpha = 1 - k; });
-    await Promise.all([tween(300, () => {}), bg ? this.setBackground(bg) : null,
+    await this.tween(67, k => { if (epoch === this.castEpoch) { blur.blur = BLUR * k; this.cardLayer.alpha = 1 - k; } });
+    if (epoch !== this.castEpoch) { this.bgLayer.filters = null; this.cardLayer.alpha = 1; return false; }
+    await Promise.all([this.tween(300, () => {}), bg ? this.setBackground(bg) : null,
       ...(Array.isArray(id) ? id : [id]).filter(Boolean).map(i => this.model(i))]);
+    if (epoch !== this.castEpoch) { this.bgLayer.filters = null; this.cardLayer.alpha = 1; return false; }
     if (key === this.castKey) this.castKey = null;                  // a forced dissolve sets the same cast again
-    await this.setCharacter(id);
+    await this.setCharacter(id, true);
+    if (epoch !== this.castEpoch) { this.bgLayer.filters = null; this.cardLayer.alpha = 1; return false; }
     onSet?.();
-    await tween(133, k => { blur.blur = BLUR * (1 - k); this.cardLayer.alpha = k; });
-    this.bgLayer.filters = [];
+    await this.tween(133, k => { if (epoch === this.castEpoch) { blur.blur = BLUR * (1 - k); this.cardLayer.alpha = k; } });
+    if (epoch !== this.castEpoch) { this.bgLayer.filters = null; this.cardLayer.alpha = 1; return false; }
+    this.bgLayer.filters = null;
     this.cardLayer.alpha = 1;
     return !!onSet;
   }
@@ -649,6 +696,7 @@ export class Stage {
   // Geometry from the recordings (02 10:00.2): the card shows panel rows 188-1005 at 0.661,
   // framed at x 140, y 360 (814x1080 panel px).
   async cardPress() {
+    this.destroyPressCard();
     const shot = PIXI.RenderTexture.create({ width: W, height: H });
     this.app.renderer.render(this.root, { renderTexture: shot });
     const k = 0.661, top = 188 * REC, rows = 817 * REC;
@@ -660,12 +708,15 @@ export class Stage {
     card.pivot.set(W * k / 2, rows * k / 2);
     card.position.set(W / 2, 360 * REC + rows * k / 2);
     this.pressCard = { card, shot, prevFilters: this.bgLayer.filters };
-    const blur = new PIXI.filters.BlurFilter(0, 4), dim = new PIXI.filters.ColorMatrixFilter();
+    const blur = this.blurFilter, dim = this.dimFilter;
+    blur.blur = 0;
+    dim.brightness(1, false);
     this.bgLayer.filters = [blur, dim];
     this.cardLayer.alpha = 0;
     this.effectLayer.alpha = 0;
     this.root.addChild(card);
     await this.tween(100, t => {
+      if (this.pressCard?.card !== card || card.destroyed) return;
       blur.blur = 24 * t;
       dim.brightness(1 - 0.4 * t, false);
       card.scale.set(1 / k + (1 - 1 / k) * t);
@@ -681,13 +732,14 @@ export class Stage {
     const [blur, dim] = this.bgLayer.filters || [];
     const k = 0.661;
     await this.tween(100, t => {
+      if (p.card.destroyed) return;
       if (blur) blur.blur = 24 * (1 - t);
       dim?.brightness?.(0.6 + 0.4 * t, false);
       p.card.scale.set(1 + (1 / k - 1) * t);
     });
-    this.bgLayer.filters = p.prevFilters || [];
+    this.bgLayer.filters = p.prevFilters || null;
     this.cardLayer.alpha = this.effectLayer.alpha = 1;
-    p.card.destroy({ children: true });
+    if (!p.card.destroyed) p.card.destroy({ children: true });
     p.shot.destroy(true);
   }
 
@@ -695,21 +747,27 @@ export class Stage {
   async cardDrop(side) {
     const p = this.pressCard;
     if (!p) return;
+    this.pressCard = null;
     const x0 = p.card.x, y0 = p.card.y, dir = side ? 1 : -1;
-    await this.tween(200, t => {
+    const run = this.tween(200, t => {
+      if (p.card.destroyed) return;
       p.card.position.set(x0 + dir * 60 * t, y0 + 40 * t);
       p.card.rotation = dir * 0.06 * t;
       p.card.alpha = 1 - t;
+    }).then(() => {
+      if (!p.card.destroyed) p.card.destroy({ children: true });
+      p.shot.destroy(true);
+      if (this.cardDropping === run) this.cardDropping = null;
     });
-    p.card.destroy({ children: true });
-    p.shot.destroy(true);
-    this.pressCard = null;
+    this.cardDropping = run;
+    await run;
   }
 
   // the next line brings the card back as the blur clears (02 10:04.0), with its own
   // character if it changes
   async cardReturn(id) {
     if (this.pressCard) await this.cardDrop(0);
+    else if (this.cardDropping) await this.cardDropping;
     if (id !== undefined && (this.current?.id ?? null) !== (id ?? null)) await this.setCharacter(id);
     const [blur, dim] = (this.bgLayer.filters || []).slice(-2);
     await this.tween(133, t => {
@@ -717,7 +775,7 @@ export class Stage {
       dim?.brightness?.(0.6 + 0.4 * t, false);
       this.cardLayer.alpha = this.effectLayer.alpha = t;
     });
-    this.bgLayer.filters = [];
+    this.bgLayer.filters = null;
   }
 
   tween(ms, f) {
@@ -726,7 +784,8 @@ export class Stage {
       const step = () => {
         t += PIXI.Ticker.shared.deltaMS;
         if (skipping()) t = ms;                        // fast-forward (clock.js): straight to the end
-        f(Math.min(1, t / ms));
+        const k = ms > 0 ? Math.min(1, t / ms) : 1;
+        f(k);
         if (t >= ms) { PIXI.Ticker.shared.remove(step); resolve(); }
       };
       PIXI.Ticker.shared.add(step);
@@ -842,7 +901,10 @@ export class Stage {
 
   stopMovie() {
     if (this.movie) { releaseMedia(this.movie); this.movie = null; }
-    this.movieLayer.removeChildren();
+    if (this.movieSprite) { this.movieSprite.texture?.destroy(true); this.movieSprite = null; }
+    for (const c of this.movieLayer.removeChildren()) {
+      if (!c.destroyed) c.destroy({ children: true });
+    }
     this.onMovieChange?.();
   }
 
@@ -863,6 +925,7 @@ export class Stage {
 
   // an audio element buffering ahead; takeAudio hands it out once (an element plays once, and a voice's is wired to its analyser)
   preloadAudio(url) {
+    if (ANDROID) return;
     const cache = this.audioCache ||= new Map();
     if (cache.has(url)) return;
     const a = new Audio();
@@ -885,33 +948,55 @@ export class Stage {
   }
 
   // ---- audio -------------------------------------------------------------------
+  retryPendingBgm() {
+    const name = this.pendingBgm;
+    if (!name || this.bgm) return;
+    this.pendingBgm = null;
+    this.playBgm(name);
+  }
+
   playBgm(name) {
-    if (!name || name === this.bgmName) return;
+    if (!name) return;
+    if (name === this.bgmName && this.bgm) return;
     this.bgmName = name;
+    this.pendingBgm = null;
     releaseMedia(this.bgm);
     const a = this.takeAudio(`/bgm/${name}.ogg`);
-    const loop = this.loops[name];
     a.volume = 0.5;
     a.addEventListener('timeupdate', () => {
+      const loop = this.loops?.[name];
       if (this.bgm === a && loop && a.currentTime >= loop.end - 0.05) a.currentTime = loop.start;
     });
     a.addEventListener('ended', () => {
       if (this.bgm !== a) return;
+      const loop = this.loops?.[name];
       a.currentTime = loop ? loop.start : 0;
-      playMedia(a).catch(() => {});
+      playMedia(a, { retryOnGesture: true }).catch(() => {});
     });
-    a.addEventListener('error', () => {
-      console.error('AUDIO_ERR bgm', name, a.error?.code, a.error?.message || '');
+    const failBgm = () => {
       if (this.bgm === a) {
         this.bgm = null;
         this.bgmName = null;
       }
+      releaseMedia(a);
+    };
+    a.addEventListener('error', () => {
+      console.error('AUDIO_ERR bgm', name, a.error?.code, a.error?.message || '');
+      failBgm();
     }, { once: true });
-    playMedia(a).catch(err => {
+    playMedia(a, { retryOnGesture: true }).catch(err => {
       if (err?.name !== 'AbortError') console.error('AUDIO_PLAY_ERR bgm', name, err?.name || err);
-      if (this.bgm === a) {
-        this.bgm = null;
-        this.bgmName = null;
+      const wasActive = this.bgm === a;
+      failBgm();
+      if (wasActive && err?.name === 'NotAllowedError') {
+        this.pendingBgm = name;
+        const retry = () => {
+          window.removeEventListener('pointerdown', retry, true);
+          window.removeEventListener('keydown', retry, true);
+          this.retryPendingBgm();
+        };
+        window.addEventListener('pointerdown', retry, true);
+        window.addEventListener('keydown', retry, true);
       }
     });
     this.bgm = a;
@@ -924,42 +1009,65 @@ export class Stage {
     a.volume = volume;
     a.loop = name.endsWith('_loop');
     if (a.loop) {
-      (this.seLoops ||= []).push(a);
-      playMedia(a).catch(() => {});
+      this.seLoops.push(a);
+      const cleanupLoop = () => {
+        const i = this.seLoops.indexOf(a);
+        if (i >= 0) this.seLoops.splice(i, 1);
+        releaseMedia(a);
+      };
+      a.addEventListener('error', cleanupLoop, { once: true });
+      playMedia(a, { retryOnGesture: true, onResumeError: cleanupLoop }).catch(cleanupLoop);
     } else {
-      const cleanup = () => releaseMedia(a);
+      this.seOneshot.add(a);
+      const cleanup = () => { this.seOneshot.delete(a); releaseMedia(a); };
       a.addEventListener('ended', cleanup, { once: true });
       a.addEventListener('error', cleanup, { once: true });
-      playMedia(a).catch(cleanup);
+      playMedia(a, { onResumeError: cleanup }).catch(cleanup);
     }
   }
 
   stopSe() {
     for (const a of this.seLoops || []) releaseMedia(a);
     this.seLoops = [];
+    for (const a of this.seOneshot || []) releaseMedia(a);
+    this.seOneshot?.clear();
   }
 
-  // stopbgm fades the music out (AudioManager.StopBGM(fade = 1))
+  // stopbgm fades the music out (AudioManager.StopBGM(fade = 1)) on wall-clock time so
+  // pausing PIXI tickers during full-screen movies never leaves BGM playing at full volume.
   stopBgm(fade = 1) {
     const a = this.bgm;
-    this.bgm = null; this.bgmName = null;
+    this.bgm = null; this.bgmName = null; this.pendingBgm = null;
     if (!a) return;
+    if (!(fade > 0)) { releaseMedia(a); return; }
     const v0 = a.volume;
-    this.tween(fade * 1000, t => { a.volume = v0 * (1 - t); }).then(() => releaseMedia(a));
+    const ms = fade * 1000;
+    const t0 = performance.now();
+    const id = setInterval(() => {
+      const k = Math.min(1, (performance.now() - t0) / ms);
+      try { a.volume = v0 * (1 - k); } catch {}
+      if (k >= 1) {
+        clearInterval(id);
+        releaseMedia(a);
+      }
+    }, 30);
+    const prevRelease = a.__release;
+    a.__release = () => {
+      clearInterval(id);
+      prevRelease?.();
+    };
   }
 
-  // A voice's level for lip sync (RMS over the last 512 samples; 0 once paused). The element plays as any <audio> does,
-  // and the level is read off a copy of its sound (captureStream). It used to be routed through Web Audio
-  // (createMediaElementSource -> analyser -> output) to be measured, and in play it sounded worse than the same file
-  // opened on its own, with the music off too (2026-11-19): what it then played through was Web Audio's own output.
-  // Firefox's mozCaptureStream takes the element's sound away from its output, so there it is routed as before, and
-  // sounds worse: a silent twin element metered through Web Audio and no AudioContext at all (the mouth on a rhythm) were
-  // tried and did not help or were not acceptable (2026-11-19). run.bat opens the game in Chrome when it is installed.
+  // A voice's level for lip sync (RMS over the last 512 samples; 0 once paused). On Android WebView, captureStream()
+  // can mute or stall HTMLAudioElement output, so mobile uses a lightweight rhythm while the audio element plays.
   voiceMeter(a) {
+    const rhythm = () => (!a || a.paused || a.ended ? 0 : 0.14 + 0.09 * Math.abs(Math.sin(performance.now() * 0.018)));
+    if (ANDROID) return rhythm;
     let an = null, buf = null, src = null, stream = null, released = false;
     try {
       const ctx = this.audioCtx ||= new AudioContext({ latencyHint: 'playback' });
       if (ctx.state === 'suspended') ctx.resume().catch(() => {});
+      if (typeof a.captureStream !== 'function' && ctx.state !== 'running') return rhythm;
       an = ctx.createAnalyser();
       an.fftSize = 512;
       buf = new Float32Array(an.fftSize);
@@ -992,7 +1100,7 @@ export class Stage {
         }
         prevRelease?.();
       };
-    } catch { return null; }
+    } catch { return rhythm; }
     return () => {
       if (released || a.paused || !src || !an) return 0;
       an.getFloatTimeDomainData(buf);
@@ -1023,9 +1131,22 @@ export class Stage {
     const anim = this.animator;
     return new Promise(resolve => {
       let settled = false;
+      let watchdog = null;
+      const armWatchdog = ms => {
+        clearTimeout(watchdog);
+        watchdog = setTimeout(() => {
+          if (!settled && a.paused) { done(0); return; }
+          if (!settled && !a.ended && isFinite(a.duration) && a.currentTime < a.duration - 0.1) {
+            armWatchdog(5000);
+          } else {
+            done(a.duration || 0);
+          }
+        }, ms);
+      };
       const done = d => {
         if (settled) return;
         settled = true;
+        clearTimeout(watchdog);
         if (this.voiceFinish === done) this.voiceFinish = null;
         if (this.voice === a) this.voice = null;
         if (anim?.voiceLevel === level) anim.stopTalk();
@@ -1033,9 +1154,16 @@ export class Stage {
         resolve(d);
       };
       this.voiceFinish = done;
+      armWatchdog(30000);
+      a.addEventListener('loadedmetadata', () => {
+        if (!settled && isFinite(a.duration) && a.duration > 0) armWatchdog((a.duration + 6) * 1000);
+      }, { once: true });
+      a.addEventListener('abort', () => done(0), { once: true });
       a.onended = () => done(a.duration || 0);
       a.onerror = () => { console.error('AUDIO_ERR voice', clip, a.error?.code); done(0); };
-      playMedia(a).then(() => { if (!settled && this.voice === a) anim?.startTalk(null, level); }).catch(() => done(0));
+      playMedia(a, { onResumeError: () => done(0) })
+        .then(() => { if (!settled && this.voice === a) anim?.startTalk(null, level); })
+        .catch(() => done(0));
     });
   }
 
@@ -1047,7 +1175,7 @@ export class Stage {
     const cleanup = () => { if (this.voice === a) this.voice = null; releaseMedia(a); };
     a.onended = cleanup;
     a.onerror = cleanup;
-    playMedia(a).catch(cleanup);
+    playMedia(a, { onResumeError: cleanup }).catch(cleanup);
   }
 
   // the speed mode scales the game's clock (text, waits, motions, effects); clips, music,

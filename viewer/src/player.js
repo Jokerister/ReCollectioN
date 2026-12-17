@@ -286,7 +286,7 @@ export class Player extends EventTarget {
 
   replayVoice() {
     if (!this.lastVoice) return false;
-    if (this.lastVoice.type === 'full') this.stage.playVoice(this.lastVoice.clip);
+    if (this.lastVoice.type === 'full') this._replayingVoice = this.stage.playVoice(this.lastVoice.clip);
     else if (this.lastVoice.type === 'cue') this.stage.playVoiceCue(this.lastVoice.cue);
     return true;
   }
@@ -455,13 +455,17 @@ export class Player extends EventTarget {
       let timer = null;
       // the line is ready: the fast-forward a tap started ends here; with instant text the tap that advances starts the next one
       if (this.tapSkips && !this.holdSkip) setSkipping(false);
+      let doneCalled = false;
       const done = why => {
+        if (doneCalled) return;
+        doneCalled = true;
         timer?.();
-        this.wake = null;
+        if (this.wake === wakeFn) this.wake = null;
         if (why === 'tap' && this.tapSkips && this.textOption === 2) setSkipping(true);
         resolve(why);
       };
-      this.wake = why => { if (why === 'tap' || this.auto) done(why || 'auto'); };
+      const wakeFn = why => { if (why === 'tap' || why === 'stop' || this.auto) done(why || 'auto'); };
+      this.wake = wakeFn;
       if (this.skipLine) { this.skipLine = false; setSkipping(true); done('tap'); }
       else if (this.holdSkip) timer = after(HOLD_SKIP_MS, () => { setSkipping(true); done('tap'); });
       else if (this.auto && ms != null) timer = after(ms, () => done('auto'));
@@ -473,11 +477,13 @@ export class Player extends EventTarget {
     this.currentLine = null;
     this.activePanel = null;
     this.lastVoice = null;
+    this._replayingVoice = null;
     if (this.uiHidden) this.toggleHideUi(false);
     setSkipping(false);
     this.syncWakeLock();
     this.lineUp = this.skipLine = false;
     this.wake?.('stop');
+    this.wake = null;
     // a choice waiting for the player: release it (its coroutine sees the new token) and take the slider down
     this.pendingChoice?.(0);
     this.pendingChoice = null;
@@ -486,12 +492,19 @@ export class Player extends EventTarget {
     if (this.titleCancel) { this.titleCancel.stop = true; this.titleCancel = null; }
     this.choose?.show(false);
     this.gui?.find('root_appearance_branch')?.show(false);
+    this.gui?.find('adv_tell_large_l')?.show(false);
+    this.gui?.find('adv_tell_large_r')?.show(false);
+    this.largeShown = null;
+    this.heldPanel?.show(false);
+    this.heldPanel = null;
+    this.pendingGain = null;
     const rw = this.gui?.find('root_reward');
     if (rw) {
       rw.show(false);
       rw.find('root_01')?.view.removeChildren().forEach(c => c.destroy({ children: true }));
     }
     this.pendingRoute = null;
+    this.menu?.show(true);
     this.stage.playVoice(null);
     this.stage.stopMovie();
     this.skipActiveHdMovie?.();
@@ -500,8 +513,7 @@ export class Player extends EventTarget {
     this.stage.clearFx();
     this.stage.stopQuake();
     this.stage.stopSe();
-    this.cmds.coverAll(false);
-    this.cmds.reset();
+    this.cmds.stop();
   }
 
   // opts.titleCard: show the start line's scene title card even when the line before it (file order) is in the same scene;
@@ -513,6 +525,7 @@ export class Player extends EventTarget {
     const token = this.token;
     this.section = section;
     this.overlay = await loadScenarioOverlay(section.file);
+    if (token !== this.token) return;
     this.reloadOverlay = async () => {
       const section = this.section, lang = getLang();
       const overlay = await loadScenarioOverlay(section?.file);
@@ -536,6 +549,7 @@ export class Player extends EventTarget {
       const before = lines.slice(0, lines.indexOf(line));
       const last = f => [...before].reverse().find(x => x[f])?.[f];
       if (last('bg_picture')) await this.stage.setBackground(last('bg_picture'));
+      if (token !== this.token) return;
       // the music playing then: the latest track started, unless a stopbgm came after it
       const lastMusic = [...before].reverse().find(x => x.bg_music || hasCommand(x, 'stopbgm'));
       if (lastMusic?.bg_music) this.stage.playBgm(lastMusic.bg_music);
@@ -586,8 +600,10 @@ export class Player extends EventTarget {
     const st = this.stage;
     if (line.scenario_type === 4 || line.battle_stage_id) {
       // battles aren't simulated; note it and move on
+      this.cmds.coverAll(false);
       this.status(`battle stage ${line.battle_stage_id} (skipped)`);
       await sleep(600 / this.timeScale);
+      if (token !== this.token) return null;
       return this.nextOf(line, 0);
     }
     // command[0] (stopbgm / stopse from detect_bgm.py / detect_sfx.py, wipeout, ... from detect_commands.py): the client runs it after
@@ -613,6 +629,7 @@ export class Player extends EventTarget {
     // swap from the previous line is still running, or for a clip, it is set at once
     if (line.bg_picture && st.bgName && line.bg_picture !== st.bgName && !this.swapping && !line.video) st.deferBackground(line.bg_picture);
     else if (line.bg_picture) await st.setBackground(line.bg_picture);
+    if (token !== this.token) return null;
     if (line.se) st.playSe(line.se);
     if (line.bg_music) st.playBgm(line.bg_music);
     if (line.video) return this.showMovie(line, token);
@@ -629,6 +646,7 @@ export class Player extends EventTarget {
     if ((st.pendingBg || st.bgName)?.startsWith('adv_pic_')) {
       // an anime picture fills the scene: no character card over it
       await this.swapping;
+      if (token !== this.token) return null;
       this.swapping = null;
       await st.swapCharacter(null);
     } else if (rebuilt && line._src.shown) {
@@ -638,6 +656,7 @@ export class Player extends EventTarget {
       const ids = chars.map(c => c.split(':')[0].trim().toLowerCase());
       const before = this.swapping ? this.cardBefore : st.current?.id;
       await this.swapping;
+      if (token !== this.token) return null;
       this.swapping = null;
       const id = ids[0], m = motions[0]?.trim();
       await withMotions(f => st.swapCharacter(ids, f), () => {
@@ -661,8 +680,10 @@ export class Player extends EventTarget {
       // detected from the recording (detect.js): who is on screen, and the motion it starts
       const before = this.swapping ? this.cardBefore : st.current?.id;
       await this.swapping;
+      if (token !== this.token) return null;
       this.swapping = null;
       await st.swapCharacter(line._src.card);
+      if (token !== this.token) return null;
       if (line._src.card_motion) st.playMotion('AC_' + line._src.card_motion.slice(3));
       // card_idle: the idle motion starts on this line (detection's idle candidate is exactly that)
       else if (line._src.card && (line._src.card_idle || line._src.card !== before)) st.playMotion(`AC_${line._src.card}__default`);
@@ -672,6 +693,7 @@ export class Player extends EventTarget {
       // entries in order
       const ids = chars.map(c => c.split(':')[0].trim().toLowerCase());
       await this.swapping;
+      if (token !== this.token) return null;
       this.swapping = null;
       await withMotions(f => st.swapCharacter(ids, f),
         () => ids.forEach((id, i) => { if (motions[i]?.trim()) st.playMotion(motions[i], i); }));
@@ -684,11 +706,13 @@ export class Player extends EventTarget {
         if (motion) st.playMotion(motion);
       });
     }
+    if (token !== this.token) return null;
     // the option layer (a collar off, 2026-11-24): every option name in the line's motion entries, whatever the branch
     // above played of the act (a rebuilt line with no detected act plays the idle pose and would drop it)
     motions.forEach((m, i) => st.playOptions(m, i));
 
     if (st.pendingBg) await st.swapCharacter(st.cast.map(c => c.id));     // no branch above swapped: the dissolve for the background
+    if (token !== this.token) return null;
     await sleep(CARD_IN * 1000 / this.timeScale);
     if (token !== this.token) return null;
     await this.cmds.run(line, 1, token);          // command[1]: the card is in, the text is not (wipein)
@@ -763,7 +787,8 @@ export class Player extends EventTarget {
       body.text.reveal(0);
       const start = lineStart;
       let skipped = false;
-      this.wake = () => { skipped = true; };
+      const myWake = why => { if (why === 'tap' || why === 'stop') skipped = true; };
+      this.wake = myWake;
       while (token === this.token && !skipped) {
         // the first character shows with the bubble's entry (client: ink 0.03-0.05 s into the entry clip)
         const n = 1 + Math.floor((performance.now() - start) / 1000 * cps * this.timeScale);
@@ -771,7 +796,8 @@ export class Player extends EventTarget {
         if (n >= len) break;
         await sleep(16);
       }
-      this.wake = null;
+      if (this.wake === myWake) this.wake = null;
+      if (token !== this.token) return null;
       body.text.reveal(Infinity);
     }
     // command[2]: once the text has typed (or was tapped through), before the wait for the player (commands.js)
@@ -797,11 +823,16 @@ export class Player extends EventTarget {
       if (fullVoice || (this.auto && voiced && settings.autoWaitVoice && !this.speed)) {
         if (this.auto) {
           let tapped = false;
-          await new Promise(resolve => {
-            this.wake = why => { if (why === 'tap' || why === 'stop') { tapped = true; resolve(); } };
-            voiceDone.then(() => resolve());
-          });
-          if (this.wake) this.wake = null;
+          while (token === this.token && !tapped) {
+            const curVoice = this._replayingVoice || voiceDone;
+            this._replayingVoice = null;
+            await new Promise(resolve => {
+              const myWake = why => { if (why === 'tap' || why === 'stop') { tapped = true; resolve(); } };
+              this.wake = myWake;
+              curVoice.then(() => { if (this.wake === myWake) this.wake = null; resolve(); });
+            });
+            if (!this._replayingVoice) break;
+          }
           if (token !== this.token) return null;
           if (tapped) waitMs = 0;
           else waitMs = this.auto ? postVoiceMs : null;
@@ -821,6 +852,7 @@ export class Player extends EventTarget {
       }
       if (token !== this.token) return null;
       if (waitMs !== 0) await this.waitAdvance(waitMs);
+      if (token !== this.token) return null;
     }
     this.lineUp = this.skipLine = false;
     st.playVoice(null);
@@ -838,6 +870,7 @@ export class Player extends EventTarget {
         animate(panel.find('anim_root'), `${kind}_out`),
         big ? animate(big.find('anim_root'), `adv_tell_large_out_${this.largeSide}`) : null,
       ]);
+      if (token !== this.token) return null;
       panel.show(false);
       big?.show(false);
       this.refreshChoiceText = null;
@@ -878,6 +911,7 @@ export class Player extends EventTarget {
       this.swapping = st.swapCharacter(card);
     }
     await animate(panel.find('anim_root'), `${kind}_out`);             // the gap between lines in the recordings
+    if (token !== this.token) return null;
     panel.show(false);
     return this.nextOf(line, pick);
   }
@@ -1083,7 +1117,7 @@ export class Player extends EventTarget {
       (async () => {
         await animate(root, 'adv_appearance_branch_entry', p);
         await animate(root, 'adv_appearance_branch_loop_entry', p);
-        while (!p.stop) await animate(root, 'adv_appearance_branch_loop', p);
+        while (!p.stop && token === this.token) await animate(root, 'adv_appearance_branch_loop', p);
       })();
     };
     const stopBanner = () => {
@@ -1097,7 +1131,8 @@ export class Player extends EventTarget {
     const sliderEntry = animate(slider, 'adv_slider_base_entry');
     animate(handle.find('anim_root'), 'adv_choose_handle_entry');
     await Promise.all([anim(0, 'entry'), anim(1, 'entry'), sliderEntry]);
-    if (token === this.token) startSliderLoop();
+    if (token !== this.token) { pulse.stop = true; sliderLoop.stop = true; return 0; }
+    startSliderLoop();
     const st = this.stage;
     // press: the scene becomes a card, the slider switches to its pressed states
     const press = () => {
@@ -1144,6 +1179,7 @@ export class Player extends EventTarget {
     if (!stopGlow) {
       // auto, or a key: the press, then the handle dragged to the chosen end
       await press();
+      if (token !== this.token) { pulse.stop = true; st.destroyPressCard(); return pick; }
       stopGlow = this.handleGlow(handle);
       const dir = pick ? 1 : -1;
       const dragMs = (CHOICE_TIMES.press - CHOICE_TIMES.select) * 1000 / this.timeScale - 100;
@@ -1152,6 +1188,7 @@ export class Player extends EventTarget {
         moveHandle(dir * x);
         if (x >= HANDLE_SELECT) select(pick);
       });
+      if (token !== this.token) { pulse.stop = true; stopGlow?.(); st.destroyPressCard(); return pick; }
     }
     // release: the card drops (05 1:02.0 still shows it with the reply up), the slider and
     // the other option leave, then the reply's decide effect
@@ -1161,11 +1198,13 @@ export class Player extends EventTarget {
     animate(handle.find('anim_root'), 'adv_choose_handle_out_pressed');
     anim(1 - pick, 'out_pressed');
     await sleep((CHOICE_TIMES.select - CHOICE_TIMES.decide) * 1000 / this.timeScale);
+    if (token !== this.token) { pulse.stop = true; return pick; }
     await Promise.all([
       anim(pick, 'decide'),
       replies[pick] ? animL(pick, `adv_tell_large_decide_${lr[pick]}`)
                     : sleep(CHOICE_TIMES.decide * 1000 / this.timeScale),
     ]);
+    if (token !== this.token) { pulse.stop = true; return pick; }
     this.choose.show(false);
     moveHandle(0);
     this.largeShown = replies[pick] ? large[pick] : null;
@@ -1218,7 +1257,7 @@ export class Player extends EventTarget {
       let hold = null, busy = false, stopGlow = null;
       const off = () => {
         stage.off('pointerdown', down); stage.off('pointermove', move);
-        stage.off('pointerup', up); stage.off('pointerupoutside', up);
+        stage.off('pointerup', up); stage.off('pointerupoutside', up); stage.off('pointercancel', cancel);
         this.pendingChoice = null;
       };
       const done = (pick, glow) => { off(); resolve({ pick, stopGlow: glow }); };
@@ -1233,21 +1272,27 @@ export class Player extends EventTarget {
         if (hold || busy || e.data.button === 2 || this.backlog?.isOpen || this.blockInput?.()) return;
         const p = at(e);
         if (p.y > 1920 - 260) return;                 // the menu row (onTap)
-        hold = { x0: p.x, y0: p.y, released: false, cancel: false };
+        hold = { id: e.data.pointerId, x0: p.x, y0: p.y, released: false, cancel: false };
         busy = true;
         stopGlow = this.handleGlow(handle);
         press().then(() => { busy = false; if (hold?.released) letGo(); });
       };
       const move = e => {
-        if (!hold) return;
+        if (!hold || (hold.id != null && e.data.pointerId != null && e.data.pointerId !== hold.id)) return;
         const p = at(e);
         hold.cancel = hold.y0 - p.y > CANCEL_UP;
         const x = hold.cancel ? 0 : Math.max(-HANDLE_END, Math.min(HANDLE_END, p.x - hold.x0));
         moveHandle(x);
         select(hold.cancel ? -1 : x >= HANDLE_SELECT ? 1 : x <= -HANDLE_SELECT ? 0 : -1);
       };
-      const up = () => {
-        if (!hold) return;
+      const up = e => {
+        if (!hold || (hold.id != null && e?.data?.pointerId != null && e.data.pointerId !== hold.id)) return;
+        hold.released = true;
+        if (!busy) letGo();
+      };
+      const cancel = e => {
+        if (!hold || (hold.id != null && e?.data?.pointerId != null && e.data.pointerId !== hold.id)) return;
+        hold.cancel = true;
         hold.released = true;
         if (!busy) letGo();
       };
@@ -1284,6 +1329,7 @@ export class Player extends EventTarget {
       stage.on('pointermove', move);
       stage.on('pointerup', up);
       stage.on('pointerupoutside', up);
+      stage.on('pointercancel', cancel);
     });
   }
 
@@ -1580,11 +1626,13 @@ export class Player extends EventTarget {
   }
 
   async showMovie(line, token) {
+    const videoName = (line.video || '').trim();
+    if (!videoName) return this.nextOf(line, 0);
     const st = this.stage;
     for (const p of Object.values(this.panels)) p.show(false);
-    const meta = this.movies.get(line.video);
-    const generated = this.movieSubtitles?.[line.video];
-    const scoped = this.videos.get(line.video)?.command_list;
+    const meta = this.movies.get(videoName);
+    const generated = this.movieSubtitles?.[videoName];
+    const scoped = this.videos.get(videoName)?.command_list;
     const jaSource = (scoped?.length ? scoped : meta?.command_list ?? [])
       .filter(cue => cue.serif?.trim())
       .sort((a, b) => a.timeline_ms - b.timeline_ms);
@@ -1605,7 +1653,10 @@ export class Player extends EventTarget {
           .filter(Boolean)
           .join('\n');
       }
-      const index = subs.findLastIndex(cue => cue.timeline_ms <= ms);
+      let index = -1;
+      for (let i = subs.length - 1; i >= 0; i--) {
+        if (subs[i].timeline_ms <= ms) { index = i; break; }
+      }
       const cue = subs[index];
       const end = cue && Math.min(subs[index + 1]?.timeline_ms ?? Infinity,
         cue.end_ms ?? cue.timeline_ms + 4000);
@@ -1616,53 +1667,69 @@ export class Player extends EventTarget {
 
     const subText = this.subtitle ||= this.makeSubtitle();
     subText.set('');
+    this.cmds.coverAll(false);
     this.menu.show(false);                       // the game hides LOG/AUTO/SPEED during clips
-    await this.cmds.run(line, 1, token);         // Movie_Init: card in, command[1], then the clip
-    if (token !== this.token) return null;
+    try {
+      await this.cmds.run(line, 1, token);         // Movie_Init: card in, command[1], then the clip
+      if (token !== this.token) return null;
 
-    const tryHd = !document.body.classList.contains('dev')
-      && settings.hdMovies !== false
-      && Boolean(this.hdMovies?.[line.video])
-      && canPlayH264();
-    const playedHd = tryHd
-      ? await this.playHdMovie(line, token, resolveSubs, computeSubtitle)
-      : false;
-    if (token !== this.token) return null;
+      const isDev = document.body.classList.contains('dev');
+      let playedOverlay = false;
+      if (!isDev) {
+        const tryHd = settings.hdMovies !== false
+          && Boolean(this.hdMovies?.[videoName])
+          && canPlayH264();
+        if (tryHd) {
+          playedOverlay = await this.playMovieOverlay(line, token, {
+            src: `/movie-hd/${videoName}.mp4`,
+            isHd: true,
+          }, resolveSubs, computeSubtitle);
+        }
+        if (!playedOverlay && token === this.token) {
+          playedOverlay = await this.playMovieOverlay(line, token, {
+            src: `/movie/${videoName}.webm`,
+            isHd: false,
+          }, resolveSubs, computeSubtitle);
+        }
+      }
+      if (token !== this.token) return null;
 
-    if (!playedHd) {
-      await new Promise(resolve => {
-        let over = false;
-        const done = () => {
-          if (over) return;
-          over = true;
-          if (st.movie === video) st.stopMovie();
-          resolve();
-        };
-        const video = st.playMovie(line.video, meta?.geometry, done);
-        video.addEventListener('error', done, { once: true });
-        if (this.holdSkip) done();
-        this.dispatchEvent(new CustomEvent('textStart', { detail: { line, t: performance.now() } }));
-        let previous = null, lang = null;
-        everyTick(() => {
-          if (over) return false;
-          if (token !== this.token || st.movie !== video) { done(); return false; }
-          const curLang = getLang();
-          const { subs, isBilingual } = resolveSubs(curLang, false);
-          const nextText = computeSubtitle(subs, video.currentTime * 1000, curLang, isBilingual);
-          if (previous === nextText && lang === curLang) return;
-          previous = nextText;
-          lang = curLang;
-          subText.set(nextText);
+      if (!playedOverlay && isDev) {
+        await new Promise(resolve => {
+          let over = false;
+          const done = () => {
+            if (over) return;
+            over = true;
+            if (st.movie === video) st.stopMovie();
+            resolve();
+          };
+          const video = st.playMovie(videoName, meta?.geometry, done);
+          video.addEventListener('error', done, { once: true });
+          if (this.holdSkip) done();
+          this.dispatchEvent(new CustomEvent('textStart', { detail: { line, t: performance.now() } }));
+          let previous = null, lang = null;
+          everyTick(() => {
+            if (over) return false;
+            if (token !== this.token || st.movie !== video) { done(); return false; }
+            const curLang = getLang();
+            const { subs, isBilingual } = resolveSubs(curLang, false);
+            const nextText = computeSubtitle(subs, video.currentTime * 1000, curLang, isBilingual);
+            if (previous === nextText && lang === curLang) return;
+            previous = nextText;
+            lang = curLang;
+            subText.set(nextText);
+          });
         });
-      });
+      }
+      if (token !== this.token) return null;
+      return this.nextOf(line, 0);
+    } finally {
+      subText.set('');
+      this.menu.show(true);
     }
-    if (token !== this.token) return null;
-    subText.set('');
-    this.menu.show(true);
-    return this.nextOf(line, 0);
   }
 
-  playHdMovie(line, token, resolveSubs, computeSubtitle) {
+  playMovieOverlay(line, token, { src, isHd }, resolveSubs, computeSubtitle) {
     const overlay = document.getElementById('hd-movie');
     const video = document.getElementById('hd-movie-video');
     const subEl = document.getElementById('hd-movie-sub');
@@ -1679,6 +1746,8 @@ export class Player extends EventTarget {
       let subTimer = null;
       let previous = null;
       let prevLang = null;
+      let lastMediaTime = 0;
+      let lastProgressAt = performance.now();
 
       const appWasRunning = Boolean(this.app?.ticker?.started);
       const sharedWasRunning = Boolean(PIXI.Ticker.shared.started);
@@ -1687,23 +1756,33 @@ export class Player extends EventTarget {
       document.body.classList.add('hd-movie-active');
 
       const updateHudLabels = () => {
-        const crop = !!settings.hdMovieCrop;
+        const crop = isHd && !!settings.hdMovieCrop;
         overlay.classList.toggle('crop', crop);
+        modeBtn.hidden = !isHd;
         modeBtn.textContent = crop ? t('movie_hd_fit') : t('movie_hd_fill');
         skipBtn.textContent = isAndroid ? t('movie_hd_skip_hint_mobile') : t('movie_hd_skip_hint');
       };
-      const showHud = () => {
+      const showHud = (sticky = false) => {
         updateHudLabels();
         hud.hidden = false;
         clearTimeout(hudTimer);
-        hudTimer = setTimeout(() => { hud.hidden = true; }, 3200);
+        if (!sticky) hudTimer = setTimeout(() => { hud.hidden = true; }, 3200);
       };
       const syncSubtitle = () => {
         if (settled) return;
         if (token !== this.token || this.holdSkip) { finish(true); return; }
+        const curTime = video.currentTime || 0;
+        if (curTime > lastMediaTime + 0.01) {
+          lastMediaTime = curTime;
+          lastProgressAt = performance.now();
+        } else if (document.hidden) {
+          lastProgressAt = performance.now();
+        } else if (hud.hidden && performance.now() - lastProgressAt >= 3500) {
+          showHud(true);
+        }
         const curLang = getLang();
-        const { subs, isBilingual } = resolveSubs(curLang, true);
-        const nextText = computeSubtitle(subs, video.currentTime * 1000, curLang, isBilingual);
+        const { subs, isBilingual } = resolveSubs(curLang, isHd);
+        const nextText = computeSubtitle(subs, curTime * 1000, curLang, isBilingual);
         if (previous !== nextText || prevLang !== curLang) {
           previous = nextText;
           prevLang = curLang;
@@ -1726,7 +1805,7 @@ export class Player extends EventTarget {
         video.removeEventListener('timeupdate', syncSubtitle);
         video.removeEventListener('ended', onEnded);
         video.removeEventListener('error', onError);
-        window.ReCollectioNAndroid?.setKeepScreenOn?.(false);
+        this.syncWakeLock();
         releaseMedia(video);
         video.removeAttribute('src');
         video.load();
@@ -1744,18 +1823,44 @@ export class Player extends EventTarget {
         resolve(outcome);
       };
 
-      const onStarted = () => { started = true; };
+      const onStarted = () => {
+        started = true;
+        lastProgressAt = performance.now();
+      };
       const onEnded = () => finish(true);
-      const onError = () => finish(started);
+      const onError = () => {
+        console.error('MOVIE_ERR', line.video, isHd ? 'hd' : 'webm', video.error?.code, video.error?.message || '');
+        finish(started || !isHd);
+      };
+      const STOP_KEYS = new Set([
+        'l', 'L', 'h', 'H', 'a', 'A', 's', 'S', 'v', 'V', 'f', 'F', 'b', 'B', 'm', 'M',
+        'Backspace', 'ArrowLeft', 'ArrowRight', 'ArrowUp', 'ArrowDown', '1', '2', 'F2',
+      ]);
       const onKey = e => {
         if (e.key === 'Escape' || e.key === ' ' || e.key === 'Enter') {
           e.preventDefault();
           e.stopPropagation();
           finish(true);
+          return;
+        }
+        if (STOP_KEYS.has(e.key)) {
+          e.preventDefault();
+          e.stopPropagation();
         }
       };
       const onOverlayClick = e => {
         e.stopPropagation();
+        if (video.muted && (voiceVol > 0 || bgmVol > 0)) {
+          video.muted = false;
+          playMedia(video, { retryOnGesture: true }).catch(() => {});
+          showHud();
+          return;
+        }
+        if (started && video.paused) {
+          playMedia(video, { retryOnGesture: true }).catch(() => {});
+          showHud();
+          return;
+        }
         if (hud.hidden) showHud();
         else finish(true);
       };
@@ -1782,8 +1887,7 @@ export class Player extends EventTarget {
       const bgmVol = settings.bgm ?? 0.8;
       video.muted = voiceVol <= 0 && bgmVol <= 0;
       video.volume = Math.max(0, Math.min(1, Math.max(voiceVol, bgmVol)));
-      video.currentTime = 0;
-      video.src = `/movie-hd/${line.video}.mp4`;
+      video.src = src;
 
       window.addEventListener('keydown', onKey, true);
       overlay.addEventListener('click', onOverlayClick);
@@ -1800,13 +1904,15 @@ export class Player extends EventTarget {
 
       subTimer = setInterval(syncSubtitle, 80);
 
-      playMedia(video).catch(err => {
+      playMedia(video, { retryOnGesture: true }).catch(err => {
         if (settled) return;
+        console.error('MOVIE_PLAY_ERR', line.video, isHd ? 'hd' : 'webm', err?.name || err);
         if (err?.name === 'NotAllowedError') {
           video.muted = true;
-          playMedia(video).catch(() => finish(false));
+          showHud(true);
+          playMedia(video, { retryOnGesture: true }).catch(() => finish(!isHd));
         } else {
-          finish(false);
+          finish(!isHd);
         }
       });
     });

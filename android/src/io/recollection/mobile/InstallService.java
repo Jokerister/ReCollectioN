@@ -39,6 +39,7 @@ public final class InstallService extends Service {
     private static volatile JSONObject latestCatalog;
     private static AtomicBoolean cancelFlag = new AtomicBoolean(false);
     private static long lastNotifyNs;
+    private static int activeStartId;
 
     static boolean isBusy() { return busy; }
     static String status() { return status; }
@@ -48,6 +49,13 @@ public final class InstallService extends Service {
     static JSONObject latestCatalog() { return latestCatalog; }
 
     static void setListener(Listener next) { listener = next; }
+    static void clearListener(Listener expected) { if (listener == expected) listener = null; }
+
+    static void refreshNotification(Context context) {
+        if (!busy) return;
+        try { context.startService(new Intent(context, InstallService.class).setAction("io.recollection.mobile.REFRESH")); }
+        catch (RuntimeException ignored) {}
+    }
 
     static void clearIdleStatus() {
         synchronized (LOCK) {
@@ -127,7 +135,10 @@ public final class InstallService extends Service {
         }
         notifyListener();
         try {
-            context.startForegroundService(new Intent(context, InstallService.class).setAction(ACTION_IMPORT).setData(tree));
+            context.startForegroundService(new Intent(context, InstallService.class)
+                    .setAction(ACTION_IMPORT)
+                    .setData(tree)
+                    .addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION));
         } catch (RuntimeException error) {
             synchronized (LOCK) {
                 busy = false;
@@ -144,6 +155,9 @@ public final class InstallService extends Service {
 
     static void requestCancel() {
         cancelFlag.set(true);
+        Thread abort = new Thread(GameFiles::abortActiveConnection, "recollection-abort-http");
+        abort.setDaemon(true);
+        abort.start();
         synchronized (LOCK) {
             if (busy) {
                 progressText = "Cancelling…";
@@ -157,27 +171,36 @@ public final class InstallService extends Service {
         String action = intent == null ? null : intent.getAction();
         if (ACTION_CANCEL.equals(action)) {
             requestCancel();
+            if (!busy) stopSelf(startId);
             return START_NOT_STICKY;
         }
         NotificationManager manager = getSystemService(NotificationManager.class);
         if (manager != null) {
             manager.createNotificationChannel(new NotificationChannel(CHANNEL_ID, "Game installation", NotificationManager.IMPORTANCE_LOW));
         }
+        if ("io.recollection.mobile.REFRESH".equals(action)) {
+            String msg;
+            int pct;
+            synchronized (LOCK) { msg = progressText; pct = progressPercent; }
+            if (busy && manager != null) manager.notify(NOTIFICATION_ID, buildNotification(msg, pct));
+            return START_NOT_STICKY;
+        }
         startForeground(NOTIFICATION_ID, buildNotification("Preparing…", -1));
+        synchronized (LOCK) { activeStartId = startId; }
         if (ACTION_INSTALL.equals(action)) {
-            new Thread(this::runInstall, "recollection-install-svc").start();
+            new Thread(() -> runInstall(startId), "recollection-install-svc").start();
         } else if (ACTION_INSTALL_HD.equals(action)) {
-            new Thread(this::runInstallHd, "recollection-hd-svc").start();
+            new Thread(() -> runInstallHd(startId), "recollection-hd-svc").start();
         } else if (ACTION_IMPORT.equals(action)) {
             Uri tree = intent.getData();
-            new Thread(() -> runImport(tree), "recollection-import-svc").start();
+            new Thread(() -> runImport(tree, startId), "recollection-import-svc").start();
         } else {
-            finish("installError", "Invalid install request.");
+            finish(startId, "installError", "Invalid install request.");
         }
         return START_NOT_STICKY;
     }
 
-    private void runInstall() {
+    private void runInstall(int startId) {
         String finalStatus = "installError";
         String detail = null;
         try {
@@ -212,10 +235,10 @@ public final class InstallService extends Service {
         } catch (Exception error) {
             detail = error.getMessage() == null ? error.toString() : error.getMessage();
         }
-        finish(finalStatus, detail);
+        finish(startId, finalStatus, detail);
     }
 
-    private void runInstallHd() {
+    private void runInstallHd(int startId) {
         String finalStatus = "installError";
         String detail = null;
         try {
@@ -232,10 +255,10 @@ public final class InstallService extends Service {
         } catch (Exception error) {
             detail = error.getMessage() == null ? error.toString() : error.getMessage();
         }
-        finish(finalStatus, detail);
+        finish(startId, finalStatus, detail);
     }
 
-    private void runImport(Uri tree) {
+    private void runImport(Uri tree, int startId) {
         String finalStatus = "installError";
         String detail = null;
         File base = new File(getFilesDir(), "base");
@@ -263,7 +286,7 @@ public final class InstallService extends Service {
         } finally {
             GameFiles.remove(stage);
         }
-        finish(finalStatus, detail);
+        finish(startId, finalStatus, detail);
     }
 
     private void updateProgress(String message, int percent, boolean forceNotify) {
@@ -280,8 +303,11 @@ public final class InstallService extends Service {
         }
     }
 
-    private void finish(String finalStatus, String detail) {
+    private void finish(int startId, String finalStatus, String detail) {
         synchronized (LOCK) {
+            if (startId != activeStartId) return;
+            stopForeground(true);
+            stopSelf(startId);
             busy = false;
             status = finalStatus;
             problem = detail;
@@ -289,8 +315,6 @@ public final class InstallService extends Service {
             progressPercent = -1;
         }
         notifyListener();
-        stopForeground(true);
-        stopSelf();
     }
 
     private Notification buildNotification(String text, int percent) {

@@ -9,7 +9,16 @@ import java.io.IOException;
 public final class GameBrowserService extends Service {
     private static BrowserServer server;
     private static String serverConfig;
+    private static volatile boolean active;
     private static final String STOP = "io.recollection.mobile.STOP_BROWSER";
+
+    static boolean isRunning() { return active; }
+
+    static void refreshNotification(android.content.Context context) {
+        if (!active) return;
+        try { context.startService(new Intent(context, GameBrowserService.class)); }
+        catch (RuntimeException ignored) {}
+    }
 
     static synchronized String open(BrowserServer.Source source, String language, String addOn, BrowserServer.Trace trace) throws IOException {
         String config = addOn + "|" + language;
@@ -27,10 +36,6 @@ public final class GameBrowserService extends Service {
     }
 
     @Override public int onStartCommand(Intent intent, int flags, int id) {
-        if (intent != null && STOP.equals(intent.getAction())) {
-            stopSelf();
-            return START_NOT_STICKY;
-        }
         NotificationManager manager = getSystemService(NotificationManager.class);
         if (manager != null) {
             manager.createNotificationChannel(new NotificationChannel("offline-browser", "Offline browser mode", NotificationManager.IMPORTANCE_LOW));
@@ -45,9 +50,16 @@ public final class GameBrowserService extends Service {
                 .addAction(new Notification.Action.Builder(null, "Stop", stop).build())
                 .build();
         startForeground(52955, notification);
+        if (intent != null && STOP.equals(intent.getAction())) {
+            active = false;
+            stopForeground(true);
+            stopSelf(id);
+            return START_NOT_STICKY;
+        }
+        active = true;
         return START_NOT_STICKY;
     }
 
     @Override public IBinder onBind(Intent intent) { return null; }
-    @Override public void onDestroy() { closeServer(); super.onDestroy(); }
+    @Override public void onDestroy() { active = false; closeServer(); super.onDestroy(); }
 }

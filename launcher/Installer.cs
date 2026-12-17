@@ -53,7 +53,8 @@ internal sealed class Installer
     internal InstallState ReadState()
     {
         if (!File.Exists(StateFile)) return new();
-        return JsonSerializer.Deserialize<InstallState>(File.ReadAllBytes(StateFile), JsonOptions) ?? new();
+        try { return JsonSerializer.Deserialize<InstallState>(File.ReadAllBytes(StateFile), JsonOptions) ?? new(); }
+        catch (Exception e) when (e is JsonException or IOException) { return new(); }
     }
 
     internal async Task<AvailableFeed> CheckAsync(CancellationToken token)
@@ -84,7 +85,7 @@ internal sealed class Installer
                             return migratedFeed;
                         }
                         catch (Exception e) when (!token.IsCancellationRequested &&
-                            e is IOException or HttpRequestException or JsonException or InvalidOperationException or UriFormatException or OperationCanceledException)
+                            e is IOException or UnauthorizedAccessException or HttpRequestException or JsonException or InvalidOperationException or UriFormatException or OperationCanceledException)
                         {
                             return result;
                         }
@@ -93,7 +94,7 @@ internal sealed class Installer
                 return result;
             }
             catch (Exception e) when (!token.IsCancellationRequested &&
-                e is IOException or HttpRequestException or JsonException or InvalidOperationException or UriFormatException or OperationCanceledException)
+                e is IOException or UnauthorizedAccessException or HttpRequestException or JsonException or InvalidOperationException or UriFormatException or OperationCanceledException)
             {
                 var fallback = await ReadFeedAsync(local, token);
                 return fallback with { Notice = "The update server is unavailable. Using the bundled catalog." };
@@ -168,8 +169,8 @@ internal sealed class Installer
             ValidateNetworkUri(uri);
             return uri;
         }
-        if (!feed.IsFile || !Path.GetFullPath(uri.LocalPath).StartsWith(
-            Path.GetDirectoryName(feed.LocalPath) + Path.DirectorySeparatorChar, StringComparison.OrdinalIgnoreCase))
+        var feedDir = Path.TrimEndingDirectorySeparator(Path.GetDirectoryName(Path.GetFullPath(feed.LocalPath))!) + Path.DirectorySeparatorChar;
+        if (!feed.IsFile || !Path.GetFullPath(uri.LocalPath).StartsWith(feedDir, StringComparison.OrdinalIgnoreCase))
             throw new InvalidOperationException("The local package is outside the catalog folder.");
         return uri;
     }
@@ -249,7 +250,8 @@ internal sealed class Installer
         if (!File.Exists(Path.Combine(HdMoviesDirectory, "index.json"))) return false;
         if (expectedVersion is null) return true;
         var marker = Path.Combine(HdMoviesDirectory, ".version");
-        return File.Exists(marker) && File.ReadAllText(marker).Trim() == expectedVersion;
+        try { return File.Exists(marker) && File.ReadAllText(marker).Trim() == expectedVersion; }
+        catch (Exception e) when (e is IOException or UnauthorizedAccessException) { return false; }
     }
 
     internal string? GetBaseBackgroundPath(InstallState state)
@@ -295,6 +297,7 @@ internal sealed class Installer
                     if (LocateBase(stage) is null) throw new InvalidOperationException("The extracted archive does not contain the required game files.");
                 }, token);
                 assets = LocateBase(destination);
+                TryDeleteDirectory(volumes);
             }
             state = state with { BaseVersion = feed.Base.Version, BaseAssets = assets };
         }
@@ -303,9 +306,9 @@ internal sealed class Installer
             var destination = AddOnDirectory(feed.AddOn.Version);
             if (!ValidAddOn(destination))
             {
+                var dlDir = Path.Combine(storage, "Downloads", "AddOn", feed.AddOn.Version);
                 var artifact = feed.AddOn.Archive;
-                var archive = await DownloadAsync(available.Location, artifact,
-                    Path.Combine(storage, "Downloads", "AddOn", feed.AddOn.Version), progress, token);
+                var archive = await DownloadAsync(available.Location, artifact, dlDir, progress, token);
                 progress.Report(new("extractAddOn"));
                 await InstallDirectoryAsync(destination, stage => Task.Run(() =>
                 {
@@ -325,6 +328,7 @@ internal sealed class Installer
                     }
                     if (!ValidAddOn(stage)) throw new InvalidOperationException("The add-on archive is incomplete.");
                 }, token), token);
+                TryDeleteDirectory(dlDir);
             }
             state = state with { AddOnVersion = feed.AddOn.Version };
         }
@@ -415,8 +419,8 @@ internal sealed class Installer
     internal async Task<string> UpdateLauncherAsync(AvailableFeed available, IProgress<Transfer> progress, CancellationToken token)
     {
         var launcher = available.Data.Launcher ?? throw new InvalidOperationException("The launcher update package is missing.");
-        var archive = await DownloadAsync(available.Location, launcher.Archive,
-            Path.Combine(storage, "Downloads", "Launcher", launcher.Version), progress, token);
+        var dlFolder = Path.Combine(storage, "Downloads", "Launcher", launcher.Version);
+        var archive = await DownloadAsync(available.Location, launcher.Archive, dlFolder, progress, token);
         progress.Report(new("extractLauncher"));
 
         var stagingRoot = Path.GetFullPath(Path.Combine(storage, "Staging"));
@@ -450,14 +454,8 @@ internal sealed class Installer
             if (string.IsNullOrWhiteSpace(currentExe))
                 currentExe = Path.Combine(root, "ReCollectioN.exe");
             var backupExe = currentExe + ".old";
-            if (File.Exists(backupExe))
-            {
-                try { File.Delete(backupExe); }
-                catch (IOException) { }
-                catch (UnauthorizedAccessException) { }
-            }
 
-            File.Move(currentExe, backupExe);
+            File.Move(currentExe, backupExe, overwrite: true);
             try
             {
                 File.Move(stagedExe, currentExe);
@@ -465,9 +463,10 @@ internal sealed class Installer
             catch
             {
                 if (!File.Exists(currentExe) && File.Exists(backupExe))
-                    File.Move(backupExe, currentExe);
+                    File.Move(backupExe, currentExe, overwrite: true);
                 throw;
             }
+            TryDeleteDirectory(dlFolder);
             return currentExe;
         }
         finally
@@ -475,9 +474,7 @@ internal sealed class Installer
             if (Path.GetFullPath(stage).StartsWith(stagingRoot + Path.DirectorySeparatorChar, StringComparison.OrdinalIgnoreCase)
                 && Directory.Exists(stage))
             {
-                try { Directory.Delete(stage, recursive: true); }
-                catch (IOException) { }
-                catch (UnauthorizedAccessException) { }
+                TryDeleteDirectory(stage);
             }
         }
     }
@@ -526,17 +523,24 @@ internal sealed class Installer
                     Directory.Move(previous, destination);
                 throw;
             }
+            if (previous is not null) TryDeleteDirectory(previous);
         }
         finally
         {
             if (Path.GetFullPath(stage).StartsWith(stagingRoot + Path.DirectorySeparatorChar, StringComparison.OrdinalIgnoreCase)
                 && Directory.Exists(stage))
             {
-                try { Directory.Delete(stage, recursive: true); }
-                catch (IOException) { }
-                catch (UnauthorizedAccessException) { }
+                TryDeleteDirectory(stage);
             }
         }
+    }
+
+    private static void TryDeleteDirectory(string path)
+    {
+        if (!Directory.Exists(path)) return;
+        try { Directory.Delete(path, recursive: true); }
+        catch (IOException) { }
+        catch (UnauthorizedAccessException) { }
     }
 
     private static async Task Extract7ZipAsync(string exe, string archive, string destination, CancellationToken token)
@@ -586,20 +590,30 @@ internal sealed class Installer
             {
                 using var request = new HttpRequestMessage(HttpMethod.Get, uri);
                 if (offset > 0) request.Headers.Range = new RangeHeaderValue(offset, null);
-                using var response = await Http.SendAsync(request, HttpCompletionOption.ResponseHeadersRead, token);
-                response.EnsureSuccessStatusCode();
-                if (response.StatusCode == HttpStatusCode.PartialContent)
+                using var reqTimeout = CancellationTokenSource.CreateLinkedTokenSource(token);
+                reqTimeout.CancelAfter(TimeSpan.FromSeconds(35));
+                HttpResponseMessage response;
+                try { response = await Http.SendAsync(request, HttpCompletionOption.ResponseHeadersRead, reqTimeout.Token); }
+                catch (OperationCanceledException ex) when (!token.IsCancellationRequested)
                 {
-                    var range = response.Content.Headers.ContentRange;
-                    if (range?.From != offset || range.Length != part.Size)
-                        throw new IOException("The server returned an invalid byte range.");
+                    throw new IOException("Download stalled while waiting for server response. Retry to resume.", ex);
                 }
-                else
+                using (response)
                 {
-                    offset = 0;
+                    response.EnsureSuccessStatusCode();
+                    if (response.StatusCode == HttpStatusCode.PartialContent)
+                    {
+                        var range = response.Content.Headers.ContentRange;
+                        if (range?.From != offset || range.Length != part.Size)
+                            throw new IOException("The server returned an invalid byte range.");
+                    }
+                    else
+                    {
+                        offset = 0;
+                    }
+                    await using var input = await response.Content.ReadAsStreamAsync(token);
+                    await WriteDownloadAsync(input, partial, offset, part, progress, token);
                 }
-                await using var input = await response.Content.ReadAsStreamAsync(token);
-                await WriteDownloadAsync(input, partial, offset, part, progress, token);
             }
         }
         progress.Report(new("verify", part.Name));
@@ -620,9 +634,17 @@ internal sealed class Installer
             FileAccess.Write, FileShare.Read, 128 * 1024, useAsync: true);
         var buffer = new byte[128 * 1024];
         var lastReport = Stopwatch.StartNew();
-        int count;
-        while ((count = await input.ReadAsync(buffer.AsMemory(), token)) != 0)
+        while (true)
         {
+            using var readTimeout = CancellationTokenSource.CreateLinkedTokenSource(token);
+            readTimeout.CancelAfter(TimeSpan.FromSeconds(35));
+            int count;
+            try { count = await input.ReadAsync(buffer.AsMemory(), readTimeout.Token); }
+            catch (OperationCanceledException ex) when (!token.IsCancellationRequested)
+            {
+                throw new IOException("Download stalled. Retry to resume.", ex);
+            }
+            if (count == 0) break;
             if (offset + count > part.Size) throw new InvalidDataException("The downloaded file is larger than specified in the release catalog.");
             await output.WriteAsync(buffer.AsMemory(0, count), token);
             offset += count;

@@ -4,8 +4,29 @@ let foreground = true;
 let pageActive = true;
 let paused = mobile && document.hidden;
 
+function clearGestureRetry(state) {
+  if (!state.retryCleanup) return;
+  try { state.retryCleanup(); } catch {}
+  state.retryCleanup = null;
+}
+
+function attachGestureRetry(media, state) {
+  if (state.retryCleanup) return;
+  const retry = () => {
+    clearGestureRetry(state);
+    if (!paused && playing.get(media) === state) start(media, state);
+  };
+  window.addEventListener('pointerdown', retry, true);
+  window.addEventListener('keydown', retry, true);
+  state.retryCleanup = () => {
+    window.removeEventListener('pointerdown', retry, true);
+    window.removeEventListener('keydown', retry, true);
+  };
+}
+
 function start(media, state) {
   const attempt = ++state.attempt;
+  clearGestureRetry(state);
   media.play().then(() => {
     if (attempt !== state.attempt) return;
     state.pending?.resolve();
@@ -14,13 +35,22 @@ function start(media, state) {
     if (attempt !== state.attempt) return;
     const pending = state.pending;
     state.pending = null;
+    if (pending) {
+      stopTrackingMedia(media);
+      pending.reject(error);
+      return;
+    }
+    if (state.retryOnGesture && error?.name === 'NotAllowedError') {
+      attachGestureRetry(media, state);
+      return;
+    }
     stopTrackingMedia(media);
-    pending?.reject(error);
+    state.onResumeError?.(error);
   });
 }
 
 // Some sounds and the Pixi video live outside the document. Track them where they start.
-export function playMedia(media) {
+export function playMedia(media, options = {}) {
   if (!mobile) return media.play();
   let state = playing.get(media);
   if (!state) {
@@ -28,9 +58,19 @@ export function playMedia(media) {
       // The BGM handler can rewind the same element and start its next loop.
       if (media.ended) stopTrackingMedia(media);
     };
-    state = { onEnded, attempt: 0, pending: null };
+    state = {
+      onEnded,
+      attempt: 0,
+      pending: null,
+      retryOnGesture: !!options.retryOnGesture,
+      onResumeError: options.onResumeError || null,
+      retryCleanup: null,
+    };
     playing.set(media, state);
     media.addEventListener('ended', onEnded);
+  } else {
+    if (options.retryOnGesture !== undefined) state.retryOnGesture = !!options.retryOnGesture;
+    if (options.onResumeError !== undefined) state.onResumeError = options.onResumeError;
   }
   if (state.pending) return state.pending.promise;
   let resolve, reject;
@@ -44,6 +84,7 @@ export function stopTrackingMedia(media) {
   const state = playing.get(media);
   if (!state) return;
   playing.delete(media);
+  clearGestureRetry(state);
   media.removeEventListener('ended', state.onEnded);
   state.attempt++;
   state.pending?.resolve();

@@ -31,8 +31,7 @@ final class BrowserServer implements AutoCloseable {
     }
 
     private final ServerSocket listener;
-    private final ExecutorService workers = new ThreadPoolExecutor(6, 16, 15, TimeUnit.SECONDS,
-            new ArrayBlockingQueue<>(128));
+    private final ExecutorService workers;
     private final Set<Socket> clients = Collections.synchronizedSet(new HashSet<>());
     private final Source source;
     private final String host;
@@ -44,6 +43,9 @@ final class BrowserServer implements AutoCloseable {
     BrowserServer(Source source, String language, Trace trace) throws IOException {
         this.source = source;
         this.trace = trace;
+        ThreadPoolExecutor pool = new ThreadPoolExecutor(16, 64, 15, TimeUnit.SECONDS, new SynchronousQueue<>());
+        pool.allowCoreThreadTimeOut(true);
+        this.workers = pool;
         this.language = language.matches("en|ru|ja") ? language : "en";
         byte[] bytes = new byte[32];
         new SecureRandom().nextBytes(bytes);
@@ -79,7 +81,7 @@ final class BrowserServer implements AutoCloseable {
 
     private void serve(Socket client) {
         try (Socket socket = client) {
-            socket.setSoTimeout(8000);
+            socket.setSoTimeout(3000);
             InputStream input = new BufferedInputStream(socket.getInputStream());
             OutputStream output = new BufferedOutputStream(socket.getOutputStream());
             for (int requests = 0; requests < 64; requests++) {
@@ -173,7 +175,7 @@ final class BrowserServer implements AutoCloseable {
         try (InputStream body = response.body) {
             StringBuilder h = new StringBuilder("HTTP/1.1 ").append(response.status).append(' ').append(response.reason).append("\r\n")
                     .append("Content-Type: ").append(response.mime).append("\r\n")
-                    .append("Connection: ").append(keepAlive ? "keep-alive\r\nKeep-Alive: timeout=8, max=64" : "close").append("\r\n")
+                    .append("Connection: ").append(keepAlive ? "keep-alive\r\nKeep-Alive: timeout=3, max=64" : "close").append("\r\n")
                     .append("Referrer-Policy: no-referrer\r\n")
                     .append("X-Content-Type-Options: nosniff\r\nCross-Origin-Resource-Policy: same-origin\r\n");
             for (Map.Entry<String, String> field : response.headers.entrySet()) h.append(field.getKey()).append(": ").append(field.getValue()).append("\r\n");

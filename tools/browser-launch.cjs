@@ -161,11 +161,15 @@ function openHttpsRange(urlStr, offset, expectedSize, hops = 0, allowArchive = f
                 resolve(openHttpsRange(new URL(res.headers.location, u).toString(), offset, expectedSize, hops + 1, allowArchive));
                 return;
             }
-            if (code === 200) return resolve({ res, resumed: false });
+            if (code === 200) {
+                res.pause();
+                return resolve({ req, res, resumed: false });
+            }
             if (code === 206 && offset > 0) {
                 const cr = /^bytes (\d+)-(\d+)\/(\d+)$/.exec(res.headers['content-range'] || '');
                 if (cr && cr[1] === String(offset) && cr[2] === String(expectedSize - 1) && cr[3] === String(expectedSize)) {
-                    return resolve({ res, resumed: true });
+                    res.pause();
+                    return resolve({ req, res, resumed: true });
                 }
             }
             res.resume();
@@ -189,16 +193,26 @@ async function downloadVolume(part, destFile, allowArchive = false) {
         fs.unlinkSync(destFile);
         offset = 0;
     }
-    const { res, resumed } = await openHttpsRange(part.url, offset, part.size, 0, allowArchive);
+    const { req, res, resumed } = await openHttpsRange(part.url, offset, part.size, 0, allowArchive);
     let done = resumed ? offset : 0;
     let lastLog = 0;
     await new Promise((resolve, reject) => {
         const out = fs.createWriteStream(destFile, { flags: resumed ? 'a' : 'w' });
+        let settled = false;
+        const fail = err => {
+            if (settled) return;
+            settled = true;
+            req.destroy();
+            res.destroy();
+            out.destroy();
+            reject(err);
+        };
+        req.setTimeout(35000, () => req.destroy(new Error('Download timed out.')));
+        req.on('error', fail);
         res.on('data', chunk => {
             done += chunk.length;
             if (done > part.size) {
-                out.destroy();
-                res.destroy(new Error(`Download exceeded expected size for ${part.name}.`));
+                fail(new Error(`Download exceeded expected size for ${part.name}.`));
                 return;
             }
             const now = Date.now();
@@ -208,10 +222,17 @@ async function downloadVolume(part, destFile, allowArchive = false) {
                 process.stdout.write(`\rDownloading ${part.name}: ${pct}% (${(done / 1048576).toFixed(1)} / ${(part.size / 1048576).toFixed(1)} MB)`);
             }
         });
-        res.on('error', err => { out.destroy(); reject(err); });
-        out.on('error', err => { res.destroy(); reject(err); });
-        out.on('finish', resolve);
+        res.on('aborted', () => fail(new Error(`Download aborted for ${part.name}.`)));
+        res.on('close', () => {
+            if (!settled && !res.complete) fail(new Error(`Download connection closed early for ${part.name}.`));
+        });
+        res.on('error', fail);
+        out.on('error', fail);
+        out.on('finish', () => {
+            if (!settled) { settled = true; resolve(); }
+        });
         res.pipe(out);
+        res.resume();
     });
     process.stdout.write('\n');
     if (done !== part.size) throw new Error(`Incomplete download for ${part.name}. Re-run to resume.`);
@@ -222,6 +243,37 @@ async function downloadVolume(part, destFile, allowArchive = false) {
         throw new Error(`Checksum mismatch for ${part.name}.`);
     }
     console.log('OK');
+}
+
+function replaceDirSafe(srcDir, destDir) {
+    const backupDir = `${destDir}.previous-${Date.now()}`;
+    fs.rmSync(backupDir, { recursive: true, force: true });
+    let backedUp = false;
+    if (fs.existsSync(destDir)) {
+        try {
+            fs.renameSync(destDir, backupDir);
+            backedUp = true;
+        } catch {
+            fs.rmSync(destDir, { recursive: true, force: true });
+        }
+    }
+    try {
+        try {
+            fs.renameSync(srcDir, destDir);
+        } catch (err) {
+            if (err && (err.code === 'EPERM' || err.code === 'EBUSY' || err.code === 'EXDEV')) {
+                fs.cpSync(srcDir, destDir, { recursive: true });
+            } else {
+                throw err;
+            }
+        }
+    } catch (err) {
+        if (backedUp && !fs.existsSync(destDir) && fs.existsSync(backupDir)) {
+            try { fs.renameSync(backupDir, destDir); } catch { /* leave backup for recovery */ }
+        }
+        throw err;
+    }
+    if (backedUp) fs.rmSync(backupDir, { recursive: true, force: true });
 }
 
 async function installBase() {
@@ -253,16 +305,7 @@ async function installBase() {
     });
     const publicDir = findBase(stageDir);
     if (!publicDir) throw new Error('Extracted archive did not contain viewer/public base files.');
-    fs.rmSync(finalDir, { recursive: true, force: true });
-    try {
-        fs.renameSync(publicDir, finalDir);
-    } catch (err) {
-        if (err && (err.code === 'EPERM' || err.code === 'EBUSY' || err.code === 'EXDEV')) {
-            fs.cpSync(publicDir, finalDir, { recursive: true });
-        } else {
-            throw err;
-        }
-    }
+    replaceDirSafe(publicDir, finalDir);
     fs.rmSync(stageDir, { recursive: true, force: true });
     fs.rmSync(dlDir, { recursive: true, force: true });
     saveBasePath(finalDir);
@@ -280,14 +323,17 @@ async function ensureOpeningVideo(baseDir) {
         path.join(baseDir, 'movie', 'opening.webm'),
     ]) {
         try {
-            if (fs.existsSync(candidate) && fs.statSync(candidate).size > 0) return;
+            if (fs.existsSync(candidate) && fs.statSync(candidate).size === opening.size) return;
         } catch { /* ignore unreadable candidate */ }
     }
     const target = path.join(__dirname, 'media', 'movie', 'opening.webm');
+    const partTarget = `${target}.part`;
     try {
         fs.mkdirSync(path.dirname(target), { recursive: true });
         console.log('Downloading optional opening video...');
-        await downloadVolume(opening, target, true);
+        await downloadVolume(opening, partTarget, true);
+        if (fs.existsSync(target)) fs.unlinkSync(target);
+        fs.renameSync(partTarget, target);
     } catch (err) {
         console.log(`Note: could not fetch optional opening video (${err?.message || err}); skipping.`);
     }
@@ -340,16 +386,7 @@ async function installHdMovies() {
     }
     fs.writeFileSync(path.join(stagedHd, '.version'), `${hd.version}\n`, 'utf8');
     fs.mkdirSync(mediaDir, { recursive: true });
-    fs.rmSync(finalDir, { recursive: true, force: true });
-    try {
-        fs.renameSync(stagedHd, finalDir);
-    } catch (err) {
-        if (err && (err.code === 'EPERM' || err.code === 'EBUSY' || err.code === 'EXDEV')) {
-            fs.cpSync(stagedHd, finalDir, { recursive: true });
-        } else {
-            throw err;
-        }
-    }
+    replaceDirSafe(stagedHd, finalDir);
     fs.rmSync(stageDir, { recursive: true, force: true });
     fs.rmSync(dlDir, { recursive: true, force: true });
     console.log('HD anime video pack installed.');
@@ -382,8 +419,9 @@ async function promptForBase() {
 }
 
 function rangeFor(header, size) {
-    const match = /^bytes=(\d*)-(\d*)$/.exec(header);
+    const match = /^bytes=(\d*)-(\d*)$/i.exec(String(header || '').trim());
     if (!match || !size || (!match[1] && !match[2])) return null;
+    if (!match[1] && Number(match[2]) === 0) return null;
     const start = match[1] ? Number(match[1]) : Math.max(0, size - Number(match[2]));
     const end = match[1] && match[2] ? Math.min(size - 1, Number(match[2])) : size - 1;
     return Number.isSafeInteger(start) && Number.isSafeInteger(end) && start <= end ? { start, end } : null;
@@ -421,9 +459,11 @@ async function serve(request, response, roots, expectedHost) {
             'Accept-Ranges': 'bytes',
             'Content-Length': stat.size,
         };
-        const range = request.headers.range && rangeFor(request.headers.range, stat.size);
-        if (request.headers.range && !range) {
-            return response.writeHead(416, { 'Content-Range': `bytes */${stat.size}` }).end();
+        const rawRange = request.headers.range && !String(request.headers.range).includes(',')
+            ? String(request.headers.range) : null;
+        const range = rawRange ? rangeFor(rawRange, stat.size) : null;
+        if (rawRange && !range) {
+            return response.writeHead(416, { 'Content-Range': `bytes */${stat.size}`, 'Content-Length': 0 }).end();
         }
         if (range) {
             headers['Content-Range'] = `bytes ${range.start}-${range.end}/${stat.size}`;
@@ -545,7 +585,7 @@ async function main() {
 
     try { await listenOn(opts.port); }
     catch (err) {
-        if (err.code === 'EADDRINUSE' && opts.port !== 0) await listenOn(0);
+        if ((err.code === 'EADDRINUSE' || err.code === 'EACCES') && opts.port !== 0) await listenOn(0);
         else throw err;
     }
 

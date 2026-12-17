@@ -93,6 +93,8 @@ sealed class SetupWindow : Form
     private bool closeAfterCancel;
     private string? cachedBgmPath;
     private byte[]? cachedBgmBytes;
+    private DateTime cachedBgmWriteUtc;
+    private long cachedBgmLength;
     private Rectangle windowedBounds;
     private FormWindowState windowedState;
 
@@ -240,12 +242,16 @@ sealed class SetupWindow : Form
                 var reqUri = args.Request.Uri;
                 var qIdx = reqUri.IndexOf('?');
                 var baseReqUri = qIdx >= 0 ? reqUri[..qIdx] : reqUri;
-                if (baseReqUri == SetupOrigin && args.Request.Method == "GET")
+                var method = args.Request.Method;
+                var isHead = method == "HEAD";
+                if (method != "GET" && !isHead) return;
+                if (baseReqUri == SetupOrigin)
                 {
                     args.Response = environment.CreateWebResourceResponse(
-                        new MemoryStream(page, writable: false), 200, "OK", "Content-Type: text/html; charset=utf-8");
+                        isHead ? Stream.Null : new MemoryStream(page, writable: false),
+                        200, "OK", $"Content-Type: text/html; charset=utf-8\r\nContent-Length: {page.Length}");
                 }
-                else if (baseReqUri == SetupBgOrigin && args.Request.Method == "GET")
+                else if (baseReqUri == SetupBgOrigin)
                 {
                     var bgPath = installer.GetBaseBackgroundPath(state);
                     if (bgPath is not null)
@@ -254,70 +260,91 @@ sealed class SetupWindow : Form
                         {
                             var bgBytes = File.ReadAllBytes(bgPath);
                             args.Response = environment.CreateWebResourceResponse(
-                                new MemoryStream(bgBytes, writable: false), 200, "OK", "Content-Type: image/png\r\nCache-Control: no-cache");
+                                isHead ? Stream.Null : new MemoryStream(bgBytes, writable: false),
+                                200, "OK", $"Content-Type: image/png\r\nCache-Control: no-cache\r\nContent-Length: {bgBytes.Length}");
                             return;
                         }
                         catch (IOException) { }
                         catch (UnauthorizedAccessException) { }
                     }
-                    args.Response = environment.CreateWebResourceResponse(Stream.Null, 404, "Not Found", "");
+                    args.Response = environment.CreateWebResourceResponse(Stream.Null, 404, "Not Found", "Content-Length: 0");
                 }
-                else if (baseReqUri == SetupBgmOrigin && args.Request.Method == "GET")
+                else if (baseReqUri == SetupBgmOrigin)
                 {
                     var bgmPath = installer.GetBaseBgmPath(state);
                     byte[]? bgmBytes = null;
                     if (bgmPath is not null)
                     {
-                        if (cachedBgmPath == bgmPath && cachedBgmBytes is not null)
+                        try
                         {
-                            bgmBytes = cachedBgmBytes;
-                        }
-                        else
-                        {
-                            try
+                            var info = new FileInfo(bgmPath);
+                            if (info.Exists && cachedBgmPath == bgmPath && cachedBgmBytes is not null &&
+                                cachedBgmWriteUtc == info.LastWriteTimeUtc && cachedBgmLength == info.Length)
+                            {
+                                bgmBytes = cachedBgmBytes;
+                            }
+                            else if (info.Exists)
                             {
                                 bgmBytes = File.ReadAllBytes(bgmPath);
                                 cachedBgmPath = bgmPath;
                                 cachedBgmBytes = bgmBytes;
+                                cachedBgmWriteUtc = info.LastWriteTimeUtc;
+                                cachedBgmLength = info.Length;
                             }
-                            catch (IOException) { }
-                            catch (UnauthorizedAccessException) { }
                         }
+                        catch (IOException) { }
+                        catch (UnauthorizedAccessException) { }
                     }
                     if (bgmBytes is null)
                     {
-                        args.Response = environment.CreateWebResourceResponse(Stream.Null, 404, "Not Found", "");
+                        args.Response = environment.CreateWebResourceResponse(Stream.Null, 404, "Not Found", "Content-Length: 0");
                         return;
                     }
                     if (args.Request.Headers.Contains("Range"))
                     {
                         var range = args.Request.Headers.GetHeader("Range").Trim();
-                        if (range.StartsWith("bytes=", StringComparison.OrdinalIgnoreCase))
+                        if (!range.Contains(','))
                         {
-                            var spec = range[6..];
-                            var dash = spec.IndexOf('-');
-                            if (dash >= 0 &&
-                                int.TryParse(spec[..dash], out var start) &&
-                                start >= 0 && start < bgmBytes.Length)
+                            var valid = false;
+                            int start = 0, end = bgmBytes.Length - 1;
+                            if (range.StartsWith("bytes=", StringComparison.OrdinalIgnoreCase) && bgmBytes.Length > 0)
                             {
-                                var endPart = spec[(dash + 1)..];
-                                var end = string.IsNullOrEmpty(endPart)
-                                    ? bgmBytes.Length - 1
-                                    : int.TryParse(endPart, out var parsedEnd) ? Math.Min(parsedEnd, bgmBytes.Length - 1) : bgmBytes.Length - 1;
-                                if (end >= start)
+                                var spec = range[6..].Trim();
+                                var dash = spec.IndexOf('-');
+                                if (dash >= 0)
                                 {
-                                    var len = end - start + 1;
-                                    args.Response = environment.CreateWebResourceResponse(
-                                        new MemoryStream(bgmBytes, start, len, writable: false),
-                                        206, "Partial Content",
-                                        $"Content-Type: audio/ogg\r\nCache-Control: no-cache\r\nAccept-Ranges: bytes\r\nContent-Range: bytes {start}-{end}/{bgmBytes.Length}\r\nContent-Length: {len}");
-                                    return;
+                                    var startPart = spec[..dash].Trim();
+                                    var endPart = spec[(dash + 1)..].Trim();
+                                    if (startPart.Length > 0 && int.TryParse(startPart, out start) && start >= 0 && start < bgmBytes.Length)
+                                    {
+                                        if (endPart.Length == 0) { end = bgmBytes.Length - 1; valid = true; }
+                                        else if (int.TryParse(endPart, out var parsedEnd) && parsedEnd >= start) { end = Math.Min(parsedEnd, bgmBytes.Length - 1); valid = true; }
+                                    }
+                                    else if (startPart.Length == 0 && endPart.Length > 0 && int.TryParse(endPart, out var suffix) && suffix > 0)
+                                    {
+                                        start = Math.Max(0, bgmBytes.Length - suffix);
+                                        end = bgmBytes.Length - 1;
+                                        valid = true;
+                                    }
                                 }
                             }
+                            if (!valid)
+                            {
+                                args.Response = environment.CreateWebResourceResponse(
+                                    Stream.Null, 416, "Range Not Satisfiable",
+                                    $"Content-Range: bytes */{bgmBytes.Length}\r\nContent-Length: 0");
+                                return;
+                            }
+                            var len = end - start + 1;
+                            args.Response = environment.CreateWebResourceResponse(
+                                isHead ? Stream.Null : new MemoryStream(bgmBytes, start, len, writable: false),
+                                206, "Partial Content",
+                                $"Content-Type: audio/ogg\r\nCache-Control: no-cache\r\nAccept-Ranges: bytes\r\nContent-Range: bytes {start}-{end}/{bgmBytes.Length}\r\nContent-Length: {len}");
+                            return;
                         }
                     }
                     args.Response = environment.CreateWebResourceResponse(
-                        new MemoryStream(bgmBytes, writable: false),
+                        isHead ? Stream.Null : new MemoryStream(bgmBytes, writable: false),
                         200, "OK",
                         $"Content-Type: audio/ogg\r\nCache-Control: no-cache\r\nAccept-Ranges: bytes\r\nContent-Length: {bgmBytes.Length}");
                 }
@@ -437,12 +464,24 @@ sealed class SetupWindow : Form
             {
                 var exePath = await installer.UpdateLauncherAsync(available, progress, operation.Token);
                 SetStatus("restarting");
-                releaseMutex();
-                Process.Start(new ProcessStartInfo(exePath, "--restarted")
+                var startInfo = new ProcessStartInfo(exePath, "--restarted")
                 {
                     UseShellExecute = true,
                     WorkingDirectory = root,
-                });
+                };
+                for (var attempt = 0; ; attempt++)
+                {
+                    try
+                    {
+                        Process.Start(startInfo);
+                        break;
+                    }
+                    catch (Exception ex) when (attempt < 4 && (ex is System.ComponentModel.Win32Exception || ex is IOException))
+                    {
+                        await Task.Delay(150, operation.Token);
+                    }
+                }
+                releaseMutex();
                 closeAfterCancel = false;
                 activeInstall = null;
                 Close();
@@ -513,14 +552,22 @@ sealed class SetupWindow : Form
                   } catch {}
                 }
                 """);
-            playing = true;
+            cachedBgmBytes = null;
+            cachedBgmPath = null;
             SetFullscreen(true);
+            playing = true;
             web.CoreWebView2.Navigate(GameHost.Home.AbsoluteUri);
             web.Focus();
         }
-        catch (OperationCanceledException) when (lifetime.IsCancellationRequested) { }
+        catch (OperationCanceledException) when (lifetime.IsCancellationRequested)
+        {
+            playing = false;
+            SetFullscreen(false);
+        }
         catch (Exception cause)
         {
+            playing = false;
+            SetFullscreen(false);
             if (game is not null) await StopGameAsync();
             SetStatus("playError", cause.Message);
         }

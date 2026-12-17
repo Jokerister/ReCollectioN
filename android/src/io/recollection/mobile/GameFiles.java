@@ -23,6 +23,16 @@ final class GameFiles {
     private static final long MAX_EXTRACTED = 512L * 1024 * 1024;
     private static final Pattern CONTENT_RANGE = Pattern.compile("bytes ([0-9]+)-([0-9]+)/([0-9]+)");
     private static final String[] BASE_FILES = {"data/index.json", "ui/sprites.json", "lib/live2dcubismcore.min.js", "live2d/index.json"};
+    private static volatile HttpURLConnection activeConnection;
+
+    static void setActiveConnection(HttpURLConnection conn) { activeConnection = conn; }
+    static void clearActiveConnection(HttpURLConnection conn) { if (activeConnection == conn) activeConnection = null; }
+    static void abortActiveConnection() {
+        HttpURLConnection conn = activeConnection;
+        if (conn != null) {
+            try { conn.disconnect(); } catch (Throwable ignored) {}
+        }
+    }
 
     static final class CancelledException extends IOException {
         CancelledException() { super("Cancelled"); }
@@ -92,6 +102,7 @@ final class GameFiles {
             }
             if (offset < size) {
                 HttpURLConnection connection = openRange(archiveUrl, offset, size, false);
+                setActiveConnection(connection);
                 try {
                     boolean resumed = connection.getResponseCode() == 206;
                     long done = resumed ? offset : 0;
@@ -113,6 +124,7 @@ final class GameFiles {
                     }
                     if (done != size) throw new IOException("Incomplete update download.");
                 } finally {
+                    clearActiveConnection(connection);
                     connection.disconnect();
                 }
             }
@@ -168,13 +180,16 @@ final class GameFiles {
                     if (candidate.isFile() && candidate.length() == size && hash.contentEquals(sha256(candidate, cancelled))) {
                         mkdir(target.getParentFile());
                         File temp = new File(target.getPath() + ".tmp");
-                        try (InputStream in = new BufferedInputStream(new FileInputStream(candidate));
-                             OutputStream out = new BufferedOutputStream(new FileOutputStream(temp))) {
-                            copy(in, out, size, null, cancelled);
+                        try {
+                            try (InputStream in = new BufferedInputStream(new FileInputStream(candidate));
+                                 OutputStream out = new BufferedOutputStream(new FileOutputStream(temp))) {
+                                copy(in, out, size, null, cancelled);
+                            }
+                            if (target.exists()) target.delete();
+                            if (temp.renameTo(target)) return;
+                        } finally {
+                            temp.delete();
                         }
-                        if (target.exists()) target.delete();
-                        if (!temp.renameTo(target)) temp.delete();
-                        else return;
                     }
                 }
             }
@@ -191,6 +206,7 @@ final class GameFiles {
             }
             if (offset < size) {
                 HttpURLConnection connection = openRange(archiveUrl, offset, size, true);
+                setActiveConnection(connection);
                 try {
                     boolean resumed = connection.getResponseCode() == 206;
                     long done = resumed ? offset : 0;
@@ -212,6 +228,7 @@ final class GameFiles {
                     }
                     if (done != size) throw new IOException("Incomplete opening download.");
                 } finally {
+                    clearActiveConnection(connection);
                     connection.disconnect();
                 }
             }
@@ -289,6 +306,7 @@ final class GameFiles {
             }
             if (offset < size) {
                 HttpURLConnection connection = openRange(archiveUrl, offset, size, false);
+                setActiveConnection(connection);
                 try {
                     boolean resumed = connection.getResponseCode() == 206;
                     long done = resumed ? offset : 0;
@@ -310,6 +328,7 @@ final class GameFiles {
                     }
                     if (done != size) throw new IOException("Incomplete HD video download.");
                 } finally {
+                    clearActiveConnection(connection);
                     connection.disconnect();
                 }
             }
@@ -415,10 +434,20 @@ final class GameFiles {
         return hex.toString();
     }
 
-    private static int compareVersions(String first, String second) {
-        String[] a = first.split("\\."), b = second.split("\\.");
-        for (int i = 0; i < 3; i++) {
-            int comparison = Integer.compare(Integer.parseInt(a[i]), Integer.parseInt(b[i]));
+    static int compareVersions(String first, String second) {
+        if (first == null || first.trim().isEmpty()) return (second == null || second.trim().isEmpty()) ? 0 : -1;
+        if (second == null || second.trim().isEmpty()) return 1;
+        String[] a = first.trim().split("\\."), b = second.trim().split("\\.");
+        int len = Math.max(a.length, b.length);
+        for (int i = 0; i < len; i++) {
+            int ai, bi;
+            try {
+                ai = i < a.length ? Integer.parseInt(a[i]) : 0;
+                bi = i < b.length ? Integer.parseInt(b[i]) : 0;
+            } catch (NumberFormatException error) {
+                return -1;
+            }
+            int comparison = Integer.compare(ai, bi);
             if (comparison != 0) return comparison;
         }
         return 0;

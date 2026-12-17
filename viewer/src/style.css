@@ -124,6 +124,7 @@ body.play:not(.ambient-off) #ambient-bg { display: block; }
 }
 body.play #stage { position: relative; z-index: 1; width: min(100vw, 75vh); max-height: 100vh; aspect-ratio: 3 / 4; box-shadow: 0 0 64px rgba(0, 0, 0, 0.85); }
 body.play.wide-stage #stage { width: min(100vw, 100vh); max-height: 100vh; aspect-ratio: 1 / 1; }
+body.play.narrow-stage #stage { width: min(100vw, 56.25vh); max-height: 100vh; aspect-ratio: 9 / 16; }
 body.play #stage canvas { cursor: default; touch-action: none; user-select: none; -webkit-user-select: none; }
 body.android #stage { -webkit-tap-highlight-color: transparent; -webkit-touch-callout: none; }
 body.android #ambient-bg .ab-layer { filter: blur(14px) saturate(1.12) brightness(0.42); }
@@ -140,6 +141,10 @@ body.play.android #stage {
 body.play.android.wide-stage #stage {
   width: min(calc(100vw - env(safe-area-inset-left, 0px) - env(safe-area-inset-right, 0px)), calc(100vh - env(safe-area-inset-top, 0px) - env(safe-area-inset-bottom, 0px)));
   width: min(calc(100vw - env(safe-area-inset-left, 0px) - env(safe-area-inset-right, 0px)), calc(100dvh - env(safe-area-inset-top, 0px) - env(safe-area-inset-bottom, 0px)));
+}
+body.play.android.narrow-stage #stage {
+  width: min(calc(100vw - env(safe-area-inset-left, 0px) - env(safe-area-inset-right, 0px)), calc((100vh - env(safe-area-inset-top, 0px) - env(safe-area-inset-bottom, 0px)) * 0.5625));
+  width: min(calc(100vw - env(safe-area-inset-left, 0px) - env(safe-area-inset-right, 0px)), calc((100dvh - env(safe-area-inset-top, 0px) - env(safe-area-inset-bottom, 0px)) * 0.5625));
 }
 
 #opening {
@@ -251,6 +256,7 @@ html[lang="ja"] .opening-controls span[lang="ja"] { display: inline; }
   border-color: #f3b9dd;
   background: rgba(38, 26, 62, 0.94);
 }
+.hd-movie-hud button[hidden] { display: none; }
 body.hd-movie-active #ambient-bg { display: none !important; }
 body.hd-movie-active #stage { visibility: hidden !important; }
 
@@ -367,13 +373,13 @@ html[lang="ja"] #startup[data-skipped] .startup-loading[lang="ja"] { display: bl
 #picview .pv-badge { display: inline-block; vertical-align: middle; margin-right: 10px; padding: 2px 10px; border-radius: 999px;
   font-size: 13px; font-weight: 700; letter-spacing: .08em; color: #ffe9a8; background: #3b2352e0; border: 1px solid #f6dc8acc; }
 @media (max-width: 560px) {
-  body.android #picview .pv-title { padding: max(14px, env(safe-area-inset-top, 0px)) 16px 28px; font-size: 16px; }
-  body.android #picview .pv-count { bottom: calc(74px + env(safe-area-inset-bottom, 0px)); left: 16px; font-size: 13px; }
-  body.android #picview .pv-prev, body.android #picview .pv-next { width: 44px; height: 44px; margin-top: -22px; font-size: 17px; }
-  body.android #picview .pv-prev { left: 10px; }
-  body.android #picview .pv-next { right: 10px; }
-  body.android #picview .pv-bar { bottom: max(12px, env(safe-area-inset-bottom, 0px)); gap: 8px; padding: 0 10px; flex-wrap: wrap; }
-  body.android #picview .pv-bar button { min-width: 0; flex: 1 1 92px; max-width: 150px; height: 38px; font-size: 14px; letter-spacing: .04em; }
-  body.android #picview .pv-voices { top: auto; left: 12px; right: 12px; bottom: calc(64px + env(safe-area-inset-bottom, 0px)); width: auto; max-height: 38vh; }
-  body.android #picview.voices .pv-next { right: 10px; }
+  #picview .pv-title { padding: max(14px, env(safe-area-inset-top, 0px)) 16px 28px; font-size: 16px; }
+  #picview .pv-count { bottom: calc(74px + env(safe-area-inset-bottom, 0px)); left: 16px; font-size: 13px; }
+  #picview .pv-prev, #picview .pv-next { width: 44px; height: 44px; margin-top: -22px; font-size: 17px; }
+  #picview .pv-prev { left: 10px; }
+  #picview .pv-next { right: 10px; }
+  #picview .pv-bar { bottom: max(12px, env(safe-area-inset-bottom, 0px)); gap: 8px; padding: 0 10px; flex-wrap: wrap; }
+  #picview .pv-bar button { min-width: 0; flex: 1 1 92px; max-width: 150px; height: 38px; font-size: 14px; letter-spacing: .04em; }
+  #picview .pv-voices { top: auto; left: 12px; right: 12px; bottom: calc(64px + env(safe-area-inset-bottom, 0px)); width: auto; max-height: 38vh; }
+  #picview.voices .pv-next { right: 10px; }
 }

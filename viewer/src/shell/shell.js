@@ -153,6 +153,7 @@ export class Shell {
     this.layer.sortableChildren = true;
     this.screen = null;                         // the current full screen ('home' | 'story' | 'sections' | 'chara') or null in game
     this.dialogs = [];
+    this._showSeq = 0;
     this.saves = store.get(SAVE_KEY, {});
     this.progress = store.get(PROGRESS_KEY, { cleared: {}, seen: {} });
   }
@@ -167,11 +168,11 @@ export class Shell {
     this.prog = new Progression(progression, this.story, this.chapters, this.progress, () => store.set(PROGRESS_KEY, this.progress));
     this.sectionBgs ||= {};
     // the story select's pictures and the scene grid (extract_story_ui.py)
-    json('/data/scene_chart.json').then(c => {
+    this.chartReady = json('/data/scene_chart.json').then(c => {
       this.chart = c ? { sections: c.sections || {}, thumbs: new Set(c.thumbs || []), chapters: new Set(c.chapters || []),
                          scripted: c.scripted || {} } : null;
     });
-    json('/i18n/manifest.json').then(m => { this.i18nManifest = m || {}; });
+    this.manifestReady = json('/i18n/manifest.json').then(m => { this.i18nManifest = m || {}; });
     // each home look's card face (extract_thumbs.py: model_faces.json -> gallery/thumb); fetched with the list's first use
     this.modelFaces = json('/data/model_faces.json').then(x => x || {});
     this.bgmList ||= [settings.homeBgm];
@@ -208,6 +209,10 @@ export class Shell {
       const lang = getLang();
       const refresh = async () => {
         if (lang !== getLang() || !this.screen || this.screen === 'game') return;
+        if (this.dialogs.length) {
+          await this.rebuildScreen();
+          return;
+        }
         const s = this.screen, ch = this.current?.chapter, sec = this.current?.section;
         if (s === 'sections' && ch) await this.show('sections', ch);
         else if (s === 'chart' && sec) await this.show('chart', sec);
@@ -325,7 +330,7 @@ export class Shell {
         live.add(a);
         const prevRelease = a.__release;
         a.__release = () => { live.delete(a); prevRelease?.(); };
-        a.addEventListener('ended', () => live.delete(a), { once: true });
+        if (a.__kind !== 'bgm') a.addEventListener('ended', () => live.delete(a), { once: true });
         a.addEventListener('error', () => live.delete(a), { once: true });
         return a;
       };
@@ -338,6 +343,7 @@ export class Shell {
 
   unlockAudio() {
     if (this.stage.audioCtx?.state === 'suspended') this.stage.audioCtx.resume().catch(() => {});
+    this.stage.retryPendingBgm?.();
     if (this.unlocked) return;
     this.unlocked = true;
     const greet = this.pendingGreet;
@@ -352,41 +358,53 @@ export class Shell {
     else if (this.stage.bgm?.paused) playMedia(this.stage.bgm).catch(() => {});
   }
 
+  disposeScreen(s) {
+    if (!s) return;
+    s.leave?.();
+    this.detachModel(s);
+    if (s.view && !s.view.destroyed) s.view.destroy({ children: true });
+  }
+
   // ---- screens ----
   async show(name, ...args) {
+    const seq = (this._showSeq = (this._showSeq || 0) + 1);
     const old = this.current;
     this.closeDialogs();
     const build = { home: () => this.buildHome(), story: () => this.buildStory(...args), sections: () => this.buildSections(...args),
                     chart: () => this.buildChart(...args),
                     chara: () => this.buildChara(), gallery: () => this.buildGallery() }[name];
     const next = await build();
+    if (seq !== this._showSeq) { this.disposeScreen(next); return; }
     if (old) {
       old.leave?.();
-      await tween(140, k => { old.view.alpha = 1 - k; });
+      await tween(140, k => { if (!old.view.destroyed) old.view.alpha = 1 - k; });
+      if (seq !== this._showSeq) {
+        if (this.current !== old) this.disposeScreen(old);
+        this.disposeScreen(next);
+        return;
+      }
       this.detachModel(old);
-      old.view.destroy({ children: true });
+      if (!old.view.destroyed) old.view.destroy({ children: true });
     }
     this.current = next;
     this.screen = name;
     this.layer.addChild(next.view);
     this.wheelTarget = next.list || null;
     next.view.alpha = 0;
-    await Promise.all([tween(200, k => { next.view.alpha = k; }), next.enter?.()]);
-    this.homeMusic();
+    await Promise.all([tween(200, k => { if (!next.view.destroyed) next.view.alpha = k; }), next.enter?.()]);
+    if (seq !== this._showSeq) return;
+    if (name !== 'gallery' || !this.stage.bgm) this.homeMusic();
     if (name === 'home' && this.pinned) this.warmStory();     // (the first time, warm() does it)
   }
 
   // leave the shell for the story
   hide() {
+    this._showSeq = (this._showSeq || 0) + 1;
     this.closeDialogs();
     const old = this.current;
     this.current = null;
     this.screen = 'game';
-    if (old) {
-      old.leave?.();
-      this.detachModel(old);
-      old.view.destroy({ children: true });
-    }
+    this.disposeScreen(old);
   }
 
   async rebuildScreen() {
@@ -407,12 +425,8 @@ export class Shell {
       if (!build) return;
       const old = this.current;
       const next = await build();
-      if (this.screen !== s) { next?.view?.destroy({ children: true }); return; }
-      if (old) {
-        old.leave?.();
-        this.detachModel(old);
-        old.view.destroy({ children: true });
-      }
+      if (this.screen !== s) { this.disposeScreen(next); return; }
+      this.disposeScreen(old);
       this.current = next;
       this.layer.addChildAt(next.view, 0);
       this.wheelTarget = next.list || null;
@@ -982,6 +996,7 @@ export class Shell {
     };
 
     screen.leave = () => {
+      if (persistTimer) persistPose(false);
       clearTimeout(persistTimer);
       persistTimer = null;
       this.pendingGreet = null;
@@ -1138,6 +1153,7 @@ export class Shell {
         rmbDrag = null;
         touches.clear();
         pinchPrev = null;
+        touchMoved = false;
       }
       click(on ? 'decide' : 'cancel');
       this.unsay(balloon);
@@ -1389,6 +1405,7 @@ export class Shell {
   playable(ch) { return this.story.some(s => s.chapter.id === ch.id); }
 
   async buildStory(focusId = null) {
+    await Promise.all([this.chartReady, this.manifestReady]);
     const { wide, narrow, x0, w } = getVis();
     const chapters = this.chapters.filter(c => c.id !== 99);
     let focus = Math.max(0, chapters.findIndex(c => c.id === (focusId ?? this.progress.last?.chapter ?? 1)));
@@ -1435,14 +1452,17 @@ export class Shell {
     // the chapter cells: a column on the right, 360 apart, the focused one centred
     const list = new PIXI.Container();
     f.addChild(list);
+    const openChapter = i => {
+      const ch = chapters[i];
+      if (!ch) return;
+      if (i !== focus) { setFocus(i); return; }
+      if (!this.playable(ch)) { this.toast(t('adv_select_root_locked')); return; }
+      if (!this.prog.chapterOpen(ch)) { this.openCondition(null, { chapter: ch }); return; }
+      if (this.progress.last?.chapter !== ch.id) this.remember(null, ch.id);
+      this.show('sections', ch);
+    };
     const cells = chapters.map((ch, i) => {
-      const c = this.chapterCell(ch, () => {
-        if (i !== focus) { setFocus(i); return; }
-        if (!this.playable(ch)) { this.toast(t('adv_select_root_locked')); return; }
-        if (!this.prog.chapterOpen(ch)) { this.openCondition(null, { chapter: ch }); return; }
-        if (this.progress.last?.chapter !== ch.id) this.remember(null, ch.id);
-        this.show('sections', ch);
-      });
+      const c = this.chapterCell(ch, () => openChapter(i));
       list.addChild(c);
       return c;
     });
@@ -1498,10 +1518,17 @@ export class Shell {
     hit.hitArea = new PIXI.Rectangle(wide ? 680 : 560, 260, 920, 1500);
     hit.interactive = true;
     f.addChildAt(hit, f.getChildIndex(list));
-    hit.on('pointerdown', e => { drag = { y0: e.data.global.y, f0: y }; });
-    hit.on('pointermove', e => { if (drag) { y = target = Math.max(-0.3, Math.min(chapters.length - 0.7, drag.f0 - (e.data.global.y - drag.y0) / K / STEP)); layout(); } });
-    const end = () => { if (drag) { drag = null; setFocus(Math.round(y)); } };
-    hit.on('pointerup', end); hit.on('pointerupoutside', end);
+    list.interactive = true;
+    const startDrag = e => { if (e.data.button !== 2) drag = { y0: e.data.global.y, f0: y }; };
+    const moveDrag = e => { if (drag) { y = target = Math.max(-0.3, Math.min(chapters.length - 0.7, drag.f0 - (e.data.global.y - drag.y0) / K / STEP)); layout(); } };
+    const endDrag = () => { if (drag) { drag = null; setFocus(Math.round(y)); } };
+    for (const targetHit of [hit, list]) {
+      targetHit.on('pointerdown', startDrag);
+      targetHit.on('pointermove', moveDrag);
+      targetHit.on('pointerup', endDrag);
+      targetHit.on('pointerupoutside', endDrag);
+      targetHit.on('pointercancel', endDrag);
+    }
     screen.list = { wheel: dy => setFocus(focus + Math.sign(dy)) };
     setFocus(focus, true);
     this.backButtons(f, () => this.show('home'));
@@ -1513,7 +1540,7 @@ export class Shell {
     screen.keys = e => {
       if (e.key === 'ArrowUp') setFocus(focus - 1);
       else if (e.key === 'ArrowDown') setFocus(focus + 1);
-      else if (e.key === 'Enter' || e.key === ' ') cells[focus].emit('pointerup', { stopPropagation() {}, data: { global: {} } });
+      else if (e.key === 'Enter' || e.key === ' ') openChapter(focus);
       else return false;
       return true;
     };
@@ -1636,7 +1663,7 @@ export class Shell {
     const canvas = this.app.view;
     const toFrame = e => {
       const r = canvas.getBoundingClientRect();
-      const cx = (e.clientX - r.left) / r.width * this.app.renderer.width - this.app.stage.x;
+      const cx = (e.clientX - r.left) / r.width * this.app.renderer.screen.width - this.app.stage.x;
       const cy = (e.clientY - r.top) / r.height * H - this.app.stage.y;
       return { x: (cx - f.x) / f.scale.x, y: (cy - f.y) / f.scale.y };
     };
@@ -1720,6 +1747,7 @@ export class Shell {
   // covers its thumbnail (#3a383f) with ? when its condition is the episode before (types 1, 2), else the lock and 開放条件;
   // a tap on it opens the condition (ShowSectionCondition). An END cell has the end line, 章：END and its route below.
   async buildSections(ch) {
+    await this.chartReady;
     const { wide, narrow, x0, w } = getVis();
     const SX = 290, SY = 325, Y0 = 100, CW = 525, CH = 262, END_Y = 264;
     const view = new PIXI.Container();
@@ -2059,6 +2087,7 @@ export class Shell {
   // the choice that leads into the scene (the server's own label text is not cached); a scene is open once seen, once one
   // before it is seen, at the root, when the section is cleared, or with the story locks off; else it is ??? as in the client.
   async buildChart(s) {
+    await this.chartReady;
     const { wide, narrow, x0, w } = getVis();
     const SX = 320, SY = 240, END_Y = 210;
     const view = new PIXI.Container();
@@ -2467,11 +2496,29 @@ export class Shell {
     v.addChild(ic);
     labelAt(v, this.charaTitle(c), 520 + 95, 112 - 66 + 4, { size: 42, min: 18, ellipsis: true, color: '#51505a', w: 690, align: 'left', spacing: 1 });
     labelAt(v, tr(c.quote) || t('shell_tap_preview'), 520 - 59 + 40, 112 + 0, { size: 28, color: '#8a8794', w: 460, align: 'left', font: 'DB' });
-    // the row (outside the button) previews the look
-    base.interactive = true;
-    base.on('pointertap', () => onPreview(c.id));
-    ic.interactive = true;
-    ic.on('pointertap', () => onPreview(c.id));
+    // the row (outside the button) previews the look, ignoring drags that scroll the list
+    const attachPreviewTap = target => {
+      let down = null;
+      target.interactive = true;
+      target.on('pointerdown', e => {
+        if (e.data.button === 2) return;
+        down = { x: e.data.global.x, y: e.data.global.y };
+      });
+      target.on('pointermove', e => {
+        if (down && Math.hypot(e.data.global.x - down.x, e.data.global.y - down.y) > 12) down = null;
+      });
+      target.on('pointerupoutside', () => { down = null; });
+      target.on('pointercancel', () => { down = null; });
+      target.on('pointerup', e => {
+        if (!down) return;
+        down = null;
+        e.stopPropagation();
+        onPreview(c.id);
+      });
+      target.on('pointertap', e => e.stopPropagation());
+    };
+    attachPreviewTap(base);
+    attachPreviewTap(ic);
     const on = current() === c.id;
     if (on) {
       v.addChild(imgAt('menu_home_chara_selecting', 520 + 314, 112 + 36, 354, 83));
@@ -2504,7 +2551,7 @@ export class Shell {
           mask.position.set(-CW / 2, -CH / 2);
           th.addChild(mask);
           th.mask = mask;
-          const sp = PIXI.Sprite.from(`/bg/${b.bg}.png`);
+          const sp = PIXI.Sprite.from(this.thumbUrl(b.bg));
           const fit = () => { if (!sp.destroyed) { sp.anchor.set(0.5); sp.scale.set(Math.max(CW / sp.texture.width, CH / sp.texture.height)); } };
           if (sp.texture.valid) fit(); else sp.texture.once('update', fit);
           th.addChild(sp);
@@ -2670,16 +2717,22 @@ export class Shell {
         x: GX, y: TOP, w: GW, h: BOTTOM - TOP, rowH: ROWH, count: Math.ceil(items.length / COLS),
         build: r => {
           const row = new PIXI.Container();
+          const rowThumbs = [];
           for (let c = 0; c < COLS; c++) {
             const k = r * COLS + c, it = items[k];
             if (!it) continue;
-            const cell = this.galleryCell(it, CELL, () => this.openPicture(items, k));
+            const cell = this.galleryCell(it, CELL, () => this.openPicture(items, k), sp => rowThumbs.push(sp));
             cell.position.set(c * CELL + CELL / 2, CELL / 2 + 10);
             row.addChild(cell);
           }
-          // the thumbnails' textures go with their row
+          // only the per-row thumbnail textures go with their row (keep shared UI sprites intact)
           const destroy = row.destroy.bind(row);
-          row.destroy = () => destroy({ children: true, texture: true, baseTexture: true });
+          row.destroy = opts => {
+            for (const sp of rowThumbs) {
+              if (!sp.destroyed && sp.texture && !sp.texture.destroyed) sp.texture.destroy(true);
+            }
+            destroy({ ...(opts || {}), children: true, texture: false, baseTexture: false });
+          };
           return row;
         },
       });
@@ -2695,7 +2748,7 @@ export class Shell {
     return screen;
   }
 
-  galleryCell(it, size, onTap) {
+  galleryCell(it, size, onTap, onThumb = null) {
     const v = new PIXI.Container();
     const face = new PIXI.Container();
     v.addChild(face);
@@ -2704,6 +2757,7 @@ export class Shell {
     const sp = PIXI.Sprite.from(`/gallery/thumb/${it.kind === 'memory' ? 'm' + it.id : it.id + it.variants[0]}.jpg`);
     sp.anchor.set(0.5);
     sp.width = sp.height = s;
+    onThumb?.(sp);
     face.addChild(sp);
     face.addChild(imgAt('img_section_frame', 0, 0, s + 8, s + 8));
     if (it.unreleased) {
@@ -2838,7 +2892,7 @@ export class Shell {
     $('.pv-close').onclick = stop(() => this.closeDialog(d));
     $('.pv-prev').hidden = $('.pv-next').hidden = items.length < 2;
     let swipe = null;
-    let suppressClick = false;
+    let suppressClickUntil = 0;
     el.addEventListener('touchstart', e => {
       if (e.touches.length !== 1 || e.target.closest('button, .pv-voices')) { swipe = null; return; }
       const touch = e.touches[0];
@@ -2853,13 +2907,13 @@ export class Shell {
       const dx = touch.clientX - s.x;
       const dy = touch.clientY - s.y;
       if (Math.abs(dx) > 54 && Math.abs(dx) > Math.abs(dy) * 1.4) {
-        suppressClick = true;
+        suppressClickUntil = performance.now() + 350;
         step(dx < 0 ? 1 : -1);
       }
     }, { passive: true });
     el.addEventListener('touchcancel', () => { swipe = null; }, { passive: true });
     el.onclick = () => {
-      if (suppressClick) { suppressClick = false; return; }
+      if (performance.now() < suppressClickUntil) { suppressClickUntil = 0; return; }
       el.classList.toggle('bare');            // only the picture
     };
     el.oncontextmenu = e => { e.preventDefault(); e.stopPropagation(); this.closeDialog(d); };
@@ -2880,8 +2934,10 @@ export class Shell {
       Object.assign(ui.style, { inset: 'auto', left: `${r.left}px`, top: `${r.top}px`, width: `${r.width}px`, height: `${r.height}px` });
     };
     fit();
+    const ro = typeof ResizeObserver === 'function' ? new ResizeObserver(fit) : null;
+    ro?.observe(this.app.view);
     window.addEventListener('resize', fit);
-    d.onClose = () => { stopVoice(); window.removeEventListener('resize', fit); el.classList.add('out'); setTimeout(() => el.remove(), 180); };
+    d.onClose = () => { stopVoice(); ro?.disconnect(); window.removeEventListener('resize', fit); el.classList.add('out'); setTimeout(() => el.remove(), 180); };
     this.layer.addChild(d.view);
     this.dialogs.push(d);
     requestAnimationFrame(() => el.classList.add('shown'));
@@ -2936,11 +2992,12 @@ export class Shell {
   closeDialogs() { for (const d of [...this.dialogs]) { this.dialogs.splice(this.dialogs.indexOf(d), 1); d.onClose?.(); d.view.destroy({ children: true }); } }
 
   // a message with buttons: [[label, fn, 'purple'|'white']]
-  confirm(title, text, buttons, { autoMs = 0 } = {}) {
+  confirm(title, text, buttons, { autoMs = 0, onCancel = null } = {}) {
     const lines = Math.max(1, Math.ceil(String(text).length / 18) + (String(text).match(/\n/g) || []).length);
     const textH = Math.min(420, 60 + lines * 54);
     const h = 190 + textH + buttons.length * 120 + 60;
     const d = this.dialog(title, { height: h });
+    d.onCancel = onCancel;
     labelAt(d.body, text, 0, textH / 2 + 10, { size: 40, color: '#51505a', w: 760, h: textH, font: 'DB', wrap: true });
     buttons.forEach(([txt, fn, kind], i) => {
       const b = commonButton(txt, () => { this.closeDialog(d); fn?.(); }, { kind: kind || (i === 0 ? 'purple' : 'white'), w: 560 });
@@ -2989,6 +3046,7 @@ export class Shell {
     });
     const select = i => {
       d.closePopup?.();
+      d.list = i === 1 ? dispList : null;
       pages.forEach((p, j) => { p.visible = i === j; tabs[j].set(i === j); });
     };
     pages.forEach(p => { p.y = 90; d.body.addChild(p); });
@@ -3006,8 +3064,13 @@ export class Shell {
       const active = curLang === code;
       const b = commonButton(LANG_LABELS[code], async () => {
         if (getLang() === code) return;
+        const hadMenu = this.dialogs.find(x => x.isInGameMenu);
         await setLang(code);
         this.closeDialog(d);
+        if (hadMenu) {
+          await this.closeDialog(hadMenu);
+          this.openMenu();
+        }
         this.openSettings(0);
       }, { kind: active ? 'purple' : 'white', w: 236, h: 72, size: 32 });
       b.position.set((i - 1) * 256, y + 36);
@@ -3047,69 +3110,76 @@ export class Shell {
     days.position.set(250, y + 40);
     body.addChild(months, days);
 
-    // Tab 1: Display & VN QoL
-    const disp = pages[1];
+    // Tab 1: Display & VN QoL (scrollable so touch/mouse hitboxes never overlap or clip)
+    const dispInner = new PIXI.Container();
+    dispInner.x = 420;
     y = 10;
     const hasHdPack = Boolean(this.player?.hdMovies && Object.keys(this.player.hdMovies).length > 0);
-    const rowStep = isAndroid ? (hasHdPack ? 52 : 58) : (hasHdPack ? 66 : 75);
-    const secStep = isAndroid ? (hasHdPack ? 50 : 56) : (hasHdPack ? 64 : 70);
-    const secGap = isAndroid ? (hasHdPack ? 8 : 10) : (hasHdPack ? 12 : 15);
+    const rowStep = 76;
+    const secStep = 66;
+    const secGap = 14;
     const dispSection = title => {
-      labelAt(disp, title, 0, y + 26, { size: 36, color: '#51505a', w: 720 });
-      disp.addChild(imgAt('img_line_01', 0, y + 54, 790, 4));
+      labelAt(dispInner, title, 0, y + 26, { size: 36, color: '#51505a', w: 720 });
+      dispInner.addChild(imgAt('img_line_01', 0, y + 54, 790, 4));
       y += secStep;
     };
     dispSection(t('shell_sec_display'));
-    disp.addChild(this.check(t('shell_opt_ambient_bg'), settings.ambientBg !== false, v => { settings.ambientBg = v; saveSettings(); this.applyDisplay?.(); }, y + 32));
+    dispInner.addChild(this.check(t('shell_opt_ambient_bg'), settings.ambientBg !== false, v => { settings.ambientBg = v; saveSettings(); this.applyDisplay?.(); }, y + 36, 72));
     y += rowStep;
-    disp.addChild(this.check(t('shell_opt_wide_stage'), !!settings.wideStage, v => { settings.wideStage = v; saveSettings(); this.applyDisplay?.(); }, y + 32));
+    dispInner.addChild(this.check(t('shell_opt_wide_stage'), !!settings.wideStage, v => { settings.wideStage = v; saveSettings(); this.applyDisplay?.(); }, y + 36, 72));
     y += rowStep;
     if (isAndroid) {
-      disp.addChild(this.check(t('shell_opt_portrait_fit'), settings.portraitFit !== false, v => { settings.portraitFit = v; saveSettings(); this.applyDisplay?.(); }, y + 32));
+      dispInner.addChild(this.check(t('shell_opt_portrait_fit'), settings.portraitFit !== false, v => { settings.portraitFit = v; saveSettings(); this.applyDisplay?.(); }, y + 36, 72));
       y += rowStep;
     }
-    disp.addChild(this.check(t('shell_opt_large_bubble'), settings.largeBubble !== false, v => { settings.largeBubble = v; saveSettings(); this.player.applyBubbleLayout?.(); }, y + 32));
+    dispInner.addChild(this.check(t('shell_opt_large_bubble'), settings.largeBubble !== false, v => { settings.largeBubble = v; saveSettings(); this.player.applyBubbleLayout?.(); }, y + 36, 72));
     y += rowStep;
-    disp.addChild(this.check(t('shell_opt_dual_backlog'), settings.dualBacklog !== false, v => { settings.dualBacklog = v; saveSettings(); }, y + 32));
+    dispInner.addChild(this.check(t('shell_opt_dual_backlog'), settings.dualBacklog !== false, v => { settings.dualBacklog = v; saveSettings(); }, y + 36, 72));
     y += rowStep;
-    disp.addChild(this.check(t('shell_opt_classic_home'), settings.classicHomeLayout, v => {
+    dispInner.addChild(this.check(t('shell_opt_classic_home'), settings.classicHomeLayout, v => {
       settings.classicHomeLayout = v;
       saveSettings();
       if (this.screen === 'home') this.rebuildScreen();
-    }, y + 32));
+    }, y + 36, 72));
     y += rowStep;
     if (hasHdPack) {
-      disp.addChild(this.check(t('shell_opt_hd_movies'), settings.hdMovies !== false, v => { settings.hdMovies = v; saveSettings(); }, y + 32));
+      dispInner.addChild(this.check(t('shell_opt_hd_movies'), settings.hdMovies !== false, v => { settings.hdMovies = v; saveSettings(); }, y + 36, 72));
       y += rowStep;
-      disp.addChild(this.check(t('shell_opt_hd_crop'), !!settings.hdMovieCrop, v => { settings.hdMovieCrop = v; saveSettings(); }, y + 32));
+      dispInner.addChild(this.check(t('shell_opt_hd_crop'), !!settings.hdMovieCrop, v => { settings.hdMovieCrop = v; saveSettings(); }, y + 36, 72));
       y += rowStep;
     }
     const fullLabel = window.ReCollectioNAndroid?.setImmersive ? t('shell_opt_immersive') : t('shell_opt_fullscreen');
-    const full = this.check(fullLabel, isFullscreen(), toggleFullscreen, y + 32);
-    disp.addChild(full);
+    const full = this.check(fullLabel, isFullscreen(), toggleFullscreen, y + 36, 72);
+    dispInner.addChild(full);
     y += rowStep + secGap;
 
     if (isAndroid) {
       dispSection(t('shell_render_quality'));
-      disp.addChild(this.slide3([t('shell_quality_low'), t('shell_quality_std'), t('shell_quality_high')],
-        settings.renderQuality ?? 0, v => { settings.renderQuality = v; saveSettings(); this.applyDisplay?.(); }, y - 6));
-      y += hasHdPack ? 132 : 142;
+      dispInner.addChild(this.slide3([t('shell_quality_low'), t('shell_quality_std'), t('shell_quality_high')],
+        settings.renderQuality ?? 0, v => { settings.renderQuality = v; saveSettings(); this.applyDisplay?.(); }, y));
+      y += 172;
     }
 
     dispSection(t('shell_sec_play'));
-    disp.addChild(this.check(t('shell_opt_auto'), settings.auto, v => { settings.auto = v; saveSettings(); }, y + 32));
+    dispInner.addChild(this.check(t('shell_opt_auto'), settings.auto, v => { settings.auto = v; saveSettings(); }, y + 36, 72));
     y += rowStep;
-    disp.addChild(this.check(t('shell_opt_auto_voice'), settings.autoWaitVoice !== false, v => { settings.autoWaitVoice = v; saveSettings(); }, y + 32));
+    dispInner.addChild(this.check(t('shell_opt_auto_voice'), settings.autoWaitVoice !== false, v => { settings.autoWaitVoice = v; saveSettings(); }, y + 36, 72));
     y += rowStep;
-    disp.addChild(this.check(t('shell_opt_speed'), settings.speed, v => { settings.speed = v; saveSettings(); }, y + 32));
+    dispInner.addChild(this.check(t('shell_opt_speed'), settings.speed, v => { settings.speed = v; saveSettings(); }, y + 36, 72));
     y += rowStep + secGap;
 
     dispSection(t('shell_auto_delay_title'));
-    disp.addChild(this.slide3([t('shell_auto_fast'), t('shell_auto_normal'), t('shell_auto_slow')],
-      settings.autoDelay ?? 1, v => { settings.autoDelay = v; saveSettings(); }, y - 6));
-    y += isAndroid ? (hasHdPack ? 138 : 148) : (hasHdPack ? 150 : 165);
-    labelAt(disp, isAndroid ? t('shell_mobile_hint') : t('shell_shortcuts_hint'), 0, y + 28,
+    dispInner.addChild(this.slide3([t('shell_auto_fast'), t('shell_auto_normal'), t('shell_auto_slow')],
+      settings.autoDelay ?? 1, v => { settings.autoDelay = v; saveSettings(); }, y));
+    y += 172;
+    labelAt(dispInner, isAndroid ? t('shell_mobile_hint') : t('shell_shortcuts_hint'), 0, y + 48,
       { size: 25, color: '#7a7688', w: 760, h: 96, align: 'center', font: 'DB', wrap: true });
+    y += 120;
+    const dispList = new ScrollList({
+      x: -420, y: 0, w: 840, h: 1290, rowH: Math.max(1290, Math.ceil(y)), count: 1,
+      build: () => dispInner,
+    });
+    pages[1].addChild(dispList.view);
 
     // Tab 2: Story & Save Backup
     const story = pages[2];
@@ -3141,6 +3211,7 @@ export class Shell {
         delete this.saves.auto;
         delete this.saves.quick;
         this.persist();
+        if (this.screen === 'home') this.rebuildScreen();
         status.set(count());
         this.toast(t('shell_reset_done'));
       }], [t('shell_cancel'), null]]), { w: 560 });
@@ -3159,7 +3230,8 @@ export class Shell {
       d.body.addChild(quit);
     }
     select(Math.max(0, Math.min(2, tab)));
-    d.onClose = onFullscreenChange(() => full.set(isFullscreen()));
+    const offFs = onFullscreenChange(() => full.set(isFullscreen()));
+    d.onClose = () => { offFs?.(); dispList.destroy(); };
   }
 
   // A dropdown in a dialog: the value in a field with ▼; a press opens the list over the dialog (above the field), where the
@@ -3240,10 +3312,11 @@ export class Shell {
       const i = xs.reduce((b, x, j) => (Math.abs(p.x - x) < Math.abs(p.x - xs[b]) ? j : b), 0);
       if (i !== value) { set(i, true); click(); onChange(i); }
     };
-    v.on('pointerdown', e => { drag = true; at(e); });
+    v.on('pointerdown', e => { e.stopPropagation(); drag = true; at(e); });
     v.on('pointermove', e => { if (drag) at(e); });
     v.on('pointerup', () => { drag = false; });
     v.on('pointerupoutside', () => { drag = false; });
+    v.on('pointercancel', () => { drag = false; });
     return v;
   }
 
@@ -3272,11 +3345,12 @@ export class Shell {
     v.on('pointermove', e => { if (drag) at(e); });
     v.on('pointerup', () => { if (drag) click(); drag = false; });
     v.on('pointerupoutside', () => { drag = false; });
+    v.on('pointercancel', () => { drag = false; });
     return v;
   }
 
   // menu_option_check_cell: the check box and its title
-  check(text, value, onChange, y) {
+  check(text, value, onChange, y, hitH = isAndroid ? 56 : 80) {
     const v = new PIXI.Container();
     v.y = y;
     const off = imgAt('ic_check_off', -273 - 60, 0, 59, 59), on = imgAt('ic_check_on', -273 - 60, 0, 59, 59);
@@ -3285,7 +3359,6 @@ export class Shell {
     const set = b => { value = b; on.visible = b; off.visible = !b; };
     set(value);
     v.set = set;
-    const hitH = isAndroid ? 56 : 80;
     button(v, () => { set(!value); onChange(value); }, { hit: new PIXI.Rectangle(-380, -hitH / 2, 760, hitH) });
     return v;
   }
@@ -3307,6 +3380,7 @@ export class Shell {
     ];
     const leaves = new Set([3, 4, 5]);                       // these close the menu first
     const d = this.dialog(t('adv_menu_title'), { height: 190 + entries.length * 125 + 110 + 170 });
+    d.isInGameMenu = true;
     const qs = commonButton(t('shell_quicksave'), () => { this.closeDialog(d); this.quickSave(); }, { w: 296, h: 82, size: 34 });
     qs.position.set(-159, 55);
     const ql = commonButton(t('shell_quickload'), () => this.quickLoad(), {
@@ -3392,12 +3466,15 @@ export class Shell {
   autosave(withThumb = false) {
     const p = this.point();
     if (!p) return;
-    if (withThumb) {
+    if (withThumb || document.body.classList.contains('android')) {
       p.thumb = this.capture();
       p.thumbPlain = !!p.thumb;
-    } else {
+    } else if (this.saves.auto?.section === p.section) {
       p.thumb = this.saves.auto?.thumb || null;
       p.thumbPlain = !!this.saves.auto?.thumbPlain;
+    } else {
+      p.thumb = null;
+      p.thumbPlain = false;
     }
     this.saves.auto = p;
     this.persist();
@@ -3425,7 +3502,7 @@ export class Shell {
   // and the scene it is in is marked seen (the flowchart's Complete marks and NEXT)
   lineShown(section, line) {
     const got = this.prog.onLine(section, line);
-    if (got?.length) this.stage.playSe('key_open01');
+    if (got) this.stage.playSe('key_open01');
     const num = line?._src?.scene;
     if (num == null || !section) return;
     const seen = (this.progress.scenes ||= {})[section.id] ||= [];
@@ -3480,20 +3557,26 @@ export class Shell {
   }
 
   importSave(onDone) {
+    const isPlain = v => !!v && typeof v === 'object' && !Array.isArray(v);
     const inp = document.createElement('input');
     inp.type = 'file';
     inp.accept = '.json,application/json';
+    inp.style.display = 'none';
+    document.body.appendChild(inp);
+    const cleanup = () => { if (inp.isConnected) inp.remove(); };
+    inp.addEventListener('cancel', cleanup, { once: true });
     inp.onchange = async () => {
       const file = inp.files?.[0];
+      cleanup();
       if (!file) return;
       try {
         const data = JSON.parse(await file.text());
-        if (!data || typeof data !== 'object' || (!data.saves && !data.progress)) throw new Error('bad');
-        if (data.saves && typeof data.saves === 'object') {
+        if (!isPlain(data) || (!isPlain(data.saves) && !isPlain(data.progress))) throw new Error('bad');
+        if (isPlain(data.saves)) {
           this.saves = data.saves;
           this.persist();
         }
-        if (data.progress && typeof data.progress === 'object') {
+        if (isPlain(data.progress)) {
           this.progress = data.progress;
           store.set(PROGRESS_KEY, this.progress);
           this.prog.p = this.progress;
@@ -3501,13 +3584,18 @@ export class Shell {
           this.prog.p.routes ||= {};
           this.prog.p.keys ||= {};
         }
-        if (data.settings && typeof data.settings === 'object') {
+        if (isPlain(data.settings)) {
           Object.assign(settings, data.settings);
+          if (!CHARACTERS.some(c => c.id === settings.homeChara)) settings.homeChara = DEFAULT_CHARACTER;
+          if (!this.homeBgs.some(b => b.id === settings.homeBg)) settings.homeBg = this.homeBgs[0].id;
+          if (!this.bgmList.includes(settings.homeBgm)) settings.homeBgm = this.bgmList[0] || 'bgm_sim_home';
           saveSettings();
           this.applyAudioSettings();
           this.applyDisplay?.();
-          if (data.settings.lang) await setLang(data.settings.lang);
+          if (this.screen && this.screen !== 'game') { this.stage.stopBgm(0.2); this.homeMusic(); }
+          if (data.settings.lang && LANGS.includes(data.settings.lang)) await setLang(data.settings.lang);
         }
+        if (this.screen && this.screen !== 'game') await this.rebuildScreen();
         this.toast(t('shell_import_done'));
         onDone?.();
       } catch {
@@ -3607,7 +3695,7 @@ export class Shell {
   back({ toggle = false } = {}) {
     const d = this.dialogs.at(-1);
     if (d?.closePopup) { d.closePopup(); return; }
-    if (d) { this.closeDialog(d); return; }
+    if (d) { const cancel = d.onCancel; this.closeDialog(d); cancel?.(); return; }
     if (this.screen === 'home') {
       if (toggle) this.current?.zoomToggle?.();
       else this.current?.zoomBack?.();
@@ -3633,7 +3721,7 @@ export class Shell {
     }
     if (this.current?.keys?.(e)) return true;
     if (e.key === 'Escape' || e.key === 'Backspace') { this.back(); return true; }
-    if (e.key === 'f') { this.toggleFullscreen(); return true; }
+    if (e.key === 'f' || e.key === 'F') { toggleFullscreen(); return true; }
     return true;
   }
 }

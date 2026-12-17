@@ -6,6 +6,7 @@ param(
     [string]$KeyAlias = 'androiddebugkey',
     [string]$KeystorePass = 'android',
     [string]$KeyPass = 'android',
+    [string]$ViewerVersion = '',
     [switch]$Release
 )
 $ErrorActionPreference = 'Stop'
@@ -35,6 +36,13 @@ Invoke-BuildTool 'npm.cmd' @('--prefix',"$repo\viewer",'run','build')
 $viewerPayload = Join-Path $stage 'viewer-payload'
 New-Item -ItemType Directory -Path "$viewerPayload\assets" | Out-Null
 Copy-Item -LiteralPath "$repo\viewer\dist" -Destination "$viewerPayload\assets\viewer" -Recurse
+if (-not $ViewerVersion) {
+    [xml]$csproj = Get-Content -Raw "$repo\launcher\ReZeroSetup.csproj"
+    $ViewerVersion = ($csproj.Project.PropertyGroup | Where-Object { $_.Version } | Select-Object -First 1 -ExpandProperty Version).Trim()
+}
+if ($ViewerVersion) {
+    [IO.File]::WriteAllText("$viewerPayload\assets\viewer\.version", $ViewerVersion, [Text.UTF8Encoding]::new($false))
+}
 Add-Type -AssemblyName System.IO.Compression.FileSystem
 $jars = @(foreach ($item in (Get-Content -Raw "$PSScriptRoot\dependencies.json" | ConvertFrom-Json)) {
     $name = [IO.Path]::GetFileName(([Uri]$item.url).AbsolutePath)

@@ -34,8 +34,9 @@ const findComp = (node, name, type) => {
 };
 
 export class Backlog {
-  constructor(app) {
+  constructor(app, stage = null) {
     this.app = app;
+    this.stage = stage;
     this.isOpen = false;
     this.entries = [];
     this.scrollY = 0;
@@ -280,6 +281,7 @@ export class Backlog {
     const end = () => { this.lastMoved = drag?.moved ?? 0; drag = null; };
     this.layer.on('pointerup', end);
     this.layer.on('pointerupoutside', end);
+    this.layer.on('pointercancel', end);
     // a tap is handled here and goes no further: the close button sits over the in-game LOG button, which would reopen it
     this.layer.on('pointertap', e => {
       e.stopPropagation();
@@ -302,12 +304,17 @@ export class Backlog {
       const vx = r.voice.x, vy = r.view.y + r.voice.y;
       if (Math.abs(p.x - vx) < 95 && Math.abs(p.y - vy) < 95) {     // the collider is 190 square
         const e = this.entries[r.index];
+        this.stage?.stopVoice?.();
         releaseMedia(this.voiceAudio);
-        const a = this.voiceAudio = new Audio(e.voice);
+        const vol = settings.voice ?? 1;
+        if (vol <= 0 || !e?.voice) return;
+        const a = this.voiceAudio = this.stage ? this.stage.takeAudio(e.voice) : new Audio(e.voice);
+        a.__kind = 'voice';
+        a.volume = Math.max(0, Math.min(1, vol));
         const cleanup = () => { if (this.voiceAudio === a) this.voiceAudio = null; releaseMedia(a); };
         a.onended = cleanup;
         a.onerror = cleanup;
-        playMedia(a).catch(cleanup);
+        playMedia(a, { onResumeError: cleanup }).catch(cleanup);
         return;
       }
     }
