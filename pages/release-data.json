@@ -1,80 +1,80 @@
 {
-  "generated_at": "2026-12-18T00:12:17Z",
-  "tag_name": "v0.5.2",
-  "name": "ReCollectioN v0.5.2 / Android v0.2.22 — In-Game UI Redesign & Gallery Overhaul",
-  "published_at": "2026-12-18T00:09:27Z",
-  "html_url": "https://github.com/Jokerister/ReCollectioN/releases/tag/v0.5.2",
-  "body": "## What's New in v0.5.2 / Android v0.2.22\n\n- **Redesigned in-game HUD & dialogue tools**: dark crystal stat cards with inline gain/loss delta animation, compact crystal reading bar, `JP` toggle for bilingual lines (with hold `J` peek & `V` voice replay), and numbered choice buttons.\n- **Refreshed main menu & pause/save screens**: compact left-side menu with crystal icons grouped directly below the Continue autosave card, large save preview cards, and quick-save/quick-load slot preview (`F5`/`F9`) in the pause menu.\n- **Overhauled Gallery**: top tabs (**Cards**, **Crystals**, **Favorites**, **Music**), rarity filters (`All`, `★`, `★★`, `★★★`), 3-column card grid with bottom star badges, cover-art music deck, and 2-column card voice panel with a separate Battle tab.\n- **Additional UI polish**: variable-height dark backlog cards, diamond sliders in Settings, golden continue highlight & lock conditions on Episodes, gradient-shaded titles on Chart nodes, and live character/background preview before applying.\n- **Bug fixes**: fixed stuck mouse drag scrolling when clicking characters in the Gallery (`ScrollList`), and eliminated the brief main-menu flash between the opening video and the startup splash screen.",
+  "generated_at": "2026-12-18T22:46:39Z",
+  "tag_name": "v0.6.0",
+  "name": "ReCollectioN v0.6.0 / Android v0.2.23 — French and Brazilian Portuguese",
+  "published_at": "2026-12-18T22:46:39Z",
+  "html_url": "https://github.com/Jokerister/ReCollectioN/releases/tag/v0.6.0",
+  "body": "## French and Brazilian Portuguese are here\r\n\r\nAll 724 playable sections now have French and Brazilian Portuguese translations, including story branches, side stories and events. Both languages also cover menus, gallery descriptions, voice captions and movie subtitles. The original Japanese audio is unchanged.\r\n\r\n**Switch languages while reading.** Open Settings and pick Japanese, English, Russian, Latin American Spanish, French or Brazilian Portuguese from the new two-row selector. On desktop, press F2 to cycle languages or hold J to check the Japanese line.\r\n\r\n### Interface and gallery\r\n\r\n- The redesigned reading controls and gallery from v0.5.2 are now available in both new languages. Browse cards and memory crystals, filter by rarity, save favorites or listen to the soundtrack.\r\n- Fixed disappearing thumbnails during rapid navigation. Incomplete card entries are skipped so the rest of the gallery can still open.\r\n- Improved French typography and chapter labels. Checked choice labels in both standard and wide layouts.\r\n\r\n### Download and update\r\n\r\n[Choose your platform](https://jokerister.github.io/ReCollectioN/) or use the files below. Windows users can check for updates in the launcher. On Android, update to **v0.2.23** over your existing installation to keep local files and saves. Desktop and browser users can export a save from Settings before updating.\r\n\r\nThis is an unofficial offline viewer based on Kumiko7’s rezelos-port. Game assets are not included. You need your own local game files. The new fan translations are machine-assisted. If you spot a mistake, please [report it](https://github.com/Jokerister/ReCollectioN/issues) with the language, chapter and line or a screenshot.\r\n",
   "assets": [
     {
       "name": "feed.json",
-      "size": 2215,
-      "browser_download_url": "https://github.com/Jokerister/ReCollectioN/releases/download/v0.5.2/feed.json"
+      "size": 2155,
+      "browser_download_url": "https://github.com/Jokerister/ReCollectioN/releases/download/v0.6.0/feed.json"
     },
     {
-      "name": "ReCollectioN-0.5.2-macOS-Linux-Browser.zip",
-      "size": 10409415,
-      "browser_download_url": "https://github.com/Jokerister/ReCollectioN/releases/download/v0.5.2/ReCollectioN-0.5.2-macOS-Linux-Browser.zip",
-      "sha256": "3f49fbca9067e3fb56dd9cc72da0cdb8340df43011abc494fb48053d0c8d6e3c"
+      "name": "ReCollectioN-0.6.0-macOS-Linux-Browser.zip",
+      "size": 16677583,
+      "browser_download_url": "https://github.com/Jokerister/ReCollectioN/releases/download/v0.6.0/ReCollectioN-0.6.0-macOS-Linux-Browser.zip",
+      "sha256": "75052f5ff1e9a77689a6936806d504a676fb4104d775b06a8556f24275370988"
     },
     {
-      "name": "ReCollectioN-0.5.2-macOS-Linux-Browser.zip.sha256",
+      "name": "ReCollectioN-0.6.0-macOS-Linux-Browser.zip.sha256",
       "size": 110,
-      "browser_download_url": "https://github.com/Jokerister/ReCollectioN/releases/download/v0.5.2/ReCollectioN-0.5.2-macOS-Linux-Browser.zip.sha256"
+      "browser_download_url": "https://github.com/Jokerister/ReCollectioN/releases/download/v0.6.0/ReCollectioN-0.6.0-macOS-Linux-Browser.zip.sha256"
     },
     {
-      "name": "ReCollectioN-0.5.2-win-x64.zip",
-      "size": 89986417,
-      "browser_download_url": "https://github.com/Jokerister/ReCollectioN/releases/download/v0.5.2/ReCollectioN-0.5.2-win-x64.zip",
-      "sha256": "e496aaae015dc2a70a3142229826689c38836c1b132b6593bac13eebf37e6d95"
+      "name": "ReCollectioN-0.6.0-win-x64.zip",
+      "size": 96258664,
+      "browser_download_url": "https://github.com/Jokerister/ReCollectioN/releases/download/v0.6.0/ReCollectioN-0.6.0-win-x64.zip",
+      "sha256": "29a9b3d5688eeed6e6e532a047f7b06523863e6f1f0d7c4d3be1341a7d3890c3"
     },
     {
-      "name": "ReCollectioN-0.5.2-win-x64.zip.sha256",
+      "name": "ReCollectioN-0.6.0-win-x64.zip.sha256",
       "size": 98,
-      "browser_download_url": "https://github.com/Jokerister/ReCollectioN/releases/download/v0.5.2/ReCollectioN-0.5.2-win-x64.zip.sha256"
+      "browser_download_url": "https://github.com/Jokerister/ReCollectioN/releases/download/v0.6.0/ReCollectioN-0.6.0-win-x64.zip.sha256"
     },
     {
-      "name": "ReCollectioN-AddOn-0.5.2.zip",
-      "size": 10252455,
-      "browser_download_url": "https://github.com/Jokerister/ReCollectioN/releases/download/v0.5.2/ReCollectioN-AddOn-0.5.2.zip"
+      "name": "ReCollectioN-AddOn-0.6.0.zip",
+      "size": 16520583,
+      "browser_download_url": "https://github.com/Jokerister/ReCollectioN/releases/download/v0.6.0/ReCollectioN-AddOn-0.6.0.zip"
     },
     {
-      "name": "ReCollectioN-Android-0.2.22.apk",
-      "size": 1550528,
-      "browser_download_url": "https://github.com/Jokerister/ReCollectioN/releases/download/v0.5.2/ReCollectioN-Android-0.2.22.apk",
-      "sha256": "e30961f0017ff50aac4e03e04b0bc0a1281c67aa598c40aff7d60d2883ce77b5"
+      "name": "ReCollectioN-Android-0.2.23.apk",
+      "size": 1554626,
+      "browser_download_url": "https://github.com/Jokerister/ReCollectioN/releases/download/v0.6.0/ReCollectioN-Android-0.2.23.apk",
+      "sha256": "03906bb519b61256fb8cfde002a19c50b90b96f46401cb0fa39ddcb64fb647e9"
     },
     {
-      "name": "ReCollectioN-Android-0.2.22.apk.sha256",
+      "name": "ReCollectioN-Android-0.2.23.apk.sha256",
       "size": 99,
-      "browser_download_url": "https://github.com/Jokerister/ReCollectioN/releases/download/v0.5.2/ReCollectioN-Android-0.2.22.apk.sha256"
+      "browser_download_url": "https://github.com/Jokerister/ReCollectioN/releases/download/v0.6.0/ReCollectioN-Android-0.2.23.apk.sha256"
     },
     {
-      "name": "ReCollectioN-Launcher-0.5.2.zip",
-      "size": 77397503,
-      "browser_download_url": "https://github.com/Jokerister/ReCollectioN/releases/download/v0.5.2/ReCollectioN-Launcher-0.5.2.zip"
+      "name": "ReCollectioN-Launcher-0.6.0.zip",
+      "size": 77401585,
+      "browser_download_url": "https://github.com/Jokerister/ReCollectioN/releases/download/v0.6.0/ReCollectioN-Launcher-0.6.0.zip"
     },
     {
       "name": "ReCollectioN-linux-x64.AppImage",
-      "size": 3287544,
-      "browser_download_url": "https://github.com/Jokerister/ReCollectioN/releases/download/v0.5.2/ReCollectioN-linux-x64.AppImage",
-      "sha256": "efda7d1c629ea94eb20a47ebbe274a4bb391a9c1175814a4ef4bfdaea4d9fcc1"
+      "size": 3291640,
+      "browser_download_url": "https://github.com/Jokerister/ReCollectioN/releases/download/v0.6.0/ReCollectioN-linux-x64.AppImage",
+      "sha256": "1799abe9e1bd01961a0dfe6c31da3944d9787dea77964b535a81593751f0d034"
     },
     {
       "name": "ReCollectioN-linux-x64.AppImage.sha256",
       "size": 98,
-      "browser_download_url": "https://github.com/Jokerister/ReCollectioN/releases/download/v0.5.2/ReCollectioN-linux-x64.AppImage.sha256"
+      "browser_download_url": "https://github.com/Jokerister/ReCollectioN/releases/download/v0.6.0/ReCollectioN-linux-x64.AppImage.sha256"
     },
     {
       "name": "ReCollectioN-macos-universal.dmg",
-      "size": 5668415,
-      "browser_download_url": "https://github.com/Jokerister/ReCollectioN/releases/download/v0.5.2/ReCollectioN-macos-universal.dmg",
-      "sha256": "946a2e54e3dff856ff62c058121629d3a4346852d93a6f0635fe838ab0830a07"
+      "size": 5670461,
+      "browser_download_url": "https://github.com/Jokerister/ReCollectioN/releases/download/v0.6.0/ReCollectioN-macos-universal.dmg",
+      "sha256": "568d47f5b8dca0dc23754ac761c0ff2f9b683d2024efa005300f2805c4ab7524"
     },
     {
       "name": "ReCollectioN-macos-universal.dmg.sha256",
       "size": 99,
-      "browser_download_url": "https://github.com/Jokerister/ReCollectioN/releases/download/v0.5.2/ReCollectioN-macos-universal.dmg.sha256"
+      "browser_download_url": "https://github.com/Jokerister/ReCollectioN/releases/download/v0.6.0/ReCollectioN-macos-universal.dmg.sha256"
     }
   ]
 }
