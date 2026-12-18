@@ -129,7 +129,7 @@ export class Backlog {
       r.jpSub.w = textW;
       r.index = -1;
     }
-    if (this.isOpen) this.layout();
+    if (this.isOpen) {this.measureRows();this.scrollBy(0)}
   }
 
   makeRow() {
@@ -145,7 +145,7 @@ export class Backlog {
       m_enableAutoSizing: 1, m_enableWordWrapping: 1, m_ellipsis: 1,
       m_lineSpacing: -18, m_textAlignment: 257,
     }, 773, 56);
-    jpSub.setColor(0x9a90b0);
+    jpSub.setColor(0xcebde6);
     const voice = new PIXI.Container();
     const tex = n => PIXI.Texture.from(`/ui/${n}.png`);
     const vb = new PIXI.Sprite(tex('btn_slider_02'));
@@ -155,15 +155,15 @@ export class Backlog {
     const vi = new PIXI.Sprite(tex('ic_voice_01'));
     vi.anchor.set(0.5); vi.width = vi.height = 50; vi.y = -10;
     voice.addChild(vb, vf, vi);
-    view.addChild(story.view, name.view, talk.view, jpSub.view, voice);
+    const bg=new PIXI.Graphics();view.addChild(bg,story.view, name.view, talk.view, jpSub.view, voice);
     this.list.addChild(view);
-    return { view, story, name, talk, jpSub, voice, index: -1 };
+    return { view,bg, story, name, talk, jpSub, voice, index: -1 };
   }
 
   // entries: { system, choice, name, text, voice (url or null) }
   open(entries) {
     if (!this.layer) return;
-    this.entries = entries;
+    this.entries = entries; this.measureRows();
     this.isOpen = true;
     this.scrollY = this.maxScroll();                 // the latest line at the bottom
     this.rows.forEach(r => { r.index = -1; });
@@ -201,7 +201,19 @@ export class Backlog {
     });
   }
 
-  maxScroll() { return Math.max(0, PAD + this.entries.length * ROW - LIST_H); }
+  measureRows(){
+    const probe=this.rows[0]
+    let y=PAD
+    this.offsets=this.entries.map(e=>{
+      const top=y
+      this.fill(probe,e)
+      y+=probe.height+14
+      return top
+    })
+    probe.index=-1
+    this.contentH=y
+  }
+  maxScroll() {return Math.max(0,this.contentH-LIST_H)}
 
   scrollBy(dy) {
     this.scrollY = Math.max(0, Math.min(this.maxScroll(), this.scrollY + dy));
@@ -210,14 +222,15 @@ export class Backlog {
 
   // ReuseScroll: the pooled rows show the entries in view
   layout() {
-    const first = Math.max(0, Math.floor((this.scrollY - PAD) / ROW));
+    let first=0
+    while(this.offsets[first+1]<=this.scrollY)first++
     this.rows.forEach((r, j) => {
       const i = first + j;
       const e = this.entries[i];
       r.view.visible = !!e;
       if (!e) return;
       if (r.index !== i) { this.fill(r, e); r.index = i; }
-      r.view.y = PAD + i * ROW - this.scrollY;
+      r.view.y = this.offsets[i] - this.scrollY;
     });
     const max = this.maxScroll(), trackH = LIST_H - 30;
     const h = max ? Math.max(40, trackH * LIST_H / (LIST_H + max)) : trackH;
@@ -232,21 +245,29 @@ export class Backlog {
     r.name.view.visible = r.talk.view.visible = !e.system;
     r.jpSub.view.visible = showJp;
     r.voice.visible = !e.system && !!e.voice;
+    const card=h=>{
+      r.height=h
+      const x=L.cx0+24,w=L.voiceX-x+92
+      r.bg.clear().lineStyle(2,0xa18abe,.72).beginFill(e.choice?0x503660:0x2a203d,.94)
+        .drawPolygon([x,25,x+22,0,x+w-22,0,x+w,25,x+w,h-25,x+w-22,h,x+22,h,x,h-25]).endFill()
+      r.bg.lineStyle(0).beginFill(0xb795e8,.10).drawPolygon([x,25,x+22,0,x+w*.34,0,x,h-25]).endFill()
+    }
     if (e.system) {
+      card(CELL_H)
       r.story.h = showJp ? 136 : CELL_H;
       r.story.view.position.set(L.storyX, showJp ? 14 : 0);
       r.story.set(e.text);
       r.story.setColor(COLORS.story);
       if (showJp) {
         r.jpSub.set(e.jp);
-        r.jpSub.setColor(0x9a90b0);
+        r.jpSub.setColor(0xcebde6);
         r.jpSub.view.position.set(L.storyX, 152);
       }
       return;
     }
     r.name.set(e.name);
     r.name.setColor(e.choice ? COLORS.nameBranch : COLORS.name);
-    r.talk.h = showJp ? 112 : 600;
+    r.talk.h=720;r.jpSub.h=480;
     r.talk.set(e.text);
     r.talk.setColor(e.choice ? COLORS.talkBranch : COLORS.talk);
     // root_talk sized to its content (63 + the talk text) and centred in the cell
@@ -255,11 +276,11 @@ export class Backlog {
     let jpH = 0;
     if (showJp) {
       r.jpSub.set(e.jp);
-      r.jpSub.setColor(0x9a90b0);
+      r.jpSub.setColor(0xcebde6);
       const jl = r.jpSub.lay;
       jpH = 8 + (jl.lines.length - 1) * jl.lh + jl.size;
     }
-    const top = Math.max(8, CELL_H / 2 - (63 + talkH + jpH) / 2);
+    card(Math.max(178,118+talkH+jpH));const top=(r.height-63-talkH-jpH)/2;
     r.name.view.position.set(L.nameX, top - 4.5);
     r.talk.view.position.set(L.talkX, top + 63);
     if (showJp) r.jpSub.view.position.set(L.talkX, top + 63 + talkH + 8);

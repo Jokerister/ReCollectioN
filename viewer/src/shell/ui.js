@@ -247,27 +247,35 @@ export class ScrollList {
     if (bar && count * rowH + pad * 2 > h) this.makeBar();
     this.view.interactive = true;
     this.view.hitArea = new PIXI.Rectangle(0, 0, w + GRIP, h);
-    let drag = null;
+    this._drag = null;
     this.view.on('pointerdown', e => {
       if (e.data.button === 2) return;
       e.stopPropagation();
-      drag = { y: e.data.global.y, t: performance.now() };
+      this._drag = { y: e.data.global.y, t: performance.now() };
       this.v = 0;
     });
     this.view.on('pointermove', e => {
-      if (!drag) return;
-      const dy = (e.data.global.y - drag.y) / K;
+      if (!this._drag) return;
+      if (e.data.pointerType === 'mouse' && !(e.data.buttons & 1)) {
+        this._drag = null;
+        return;
+      }
+      const dy = (e.data.global.y - this._drag.y) / K;
       const now = performance.now();
-      this.v = dy / Math.max(1, now - drag.t) * 16;
-      drag.y = e.data.global.y; drag.t = now;
+      this.v = dy / Math.max(1, now - this._drag.t) * 16;
+      this._drag.y = e.data.global.y; this._drag.t = now;
       this.scrollTo(this.y - dy);
     });
-    const end = () => { drag = null; };
+    const end = () => { this._drag = null; };
+    this._endDrag = end;
+    window.addEventListener('pointerup', end, true);
+    window.addEventListener('pointercancel', end, true);
+    window.addEventListener('blur', end);
     this.view.on('pointerup', end);
     this.view.on('pointerupoutside', end);
     this.view.on('pointercancel', end);
     this.tick = () => {
-      if (drag || Math.abs(this.v) < 0.2) return;
+      if (this._drag || Math.abs(this.v) < 0.2) return;
       this.scrollTo(this.y - this.v);
       this.v *= 0.92;
     };
@@ -341,8 +349,14 @@ export class ScrollList {
     }
   }
 
-  refresh() { for (const r of this.rows.values()) r.destroy({ children: true }); this.rows.clear(); this.layout(); }
-  destroy() { PIXI.Ticker.shared.remove(this.tick); this.view.destroy({ children: true }); }
+  refresh() { this._drag = null; this.v = 0; for (const r of this.rows.values()) r.destroy({ children: true }); this.rows.clear(); this.layout(); }
+  destroy() {
+    window.removeEventListener('pointerup', this._endDrag, true);
+    window.removeEventListener('pointercancel', this._endDrag, true);
+    window.removeEventListener('blur', this._endDrag);
+    PIXI.Ticker.shared.remove(this.tick);
+    this.view.destroy({ children: true });
+  }
 }
 
 export const isAndroid = typeof location !== 'undefined' && new URLSearchParams(location.search).get('platform') === 'android';

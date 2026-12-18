@@ -133,6 +133,15 @@ export class Player extends EventTarget {
     this.btnSpeed.view.x -= 170;
     this.refreshButtons();
     this.setupPoints();
+    if(document.body.classList.contains('play')){
+      this.dualLine=!!settings.dualLine;
+      this.readKeys=[this.btnLog,this.btnAuto,this.btnSpeed,this.btnMenu].map((n,i)=>{
+        for(const child of n.view.children)child.renderable=false;
+        const face=new PIXI.Container();n.view.addChild(face);
+        return {face,n,i};
+      });
+      this.updateKeys();
+    }
     this.choose = this.gui.find('root_choose');
     this.applyWideLayout();
     this.refreshLocale();
@@ -281,7 +290,12 @@ export class Player extends EventTarget {
     for (const n of this.pointNodes || []) {
       if (!n) continue;
       if (n._origX == null) n._origX = n.view.x;
+      if(n.badge){ n.badge.scale.set(narrow?1:wide?1.48:1.2,narrow?1.16:wide?1.32:1.16); n.view.x=n._origX*(narrow?1:wide?1.5:1.22);continue; }
       n.view.x = wide ? n._origX * 1.22 : n._origX;
+    }
+    if(this.readKeys){
+      this.readKeys.forEach(({n,i})=>{n.view.x=540+[-1.5,-.5,.5,1.5][i]*(wide?310:245);n.view.y=22});
+      this.updateLineTools()
     }
     const band = this.choose?.find('slider_base')?.find('img_base');
     if (band?.image && band._origBandX != null) {
@@ -306,8 +320,51 @@ export class Player extends EventTarget {
     return true;
   }
 
+  updateKeys(){
+    for(const {face,i} of this.readKeys||[]){
+      face.removeChildren().forEach(c=>c.destroy({children:true}))
+      const on=i===1&&this.auto||i===2&&this.speed
+      const text=[t('shell_log'),localLabel('Авто','Auto','オート','Auto'),'×5',t('adv_menu_btn_txt')][i]
+      crystal(face,224,112,'',34,on)
+      const g=new PIXI.Graphics().lineStyle(4,on?0xffe69c:0xf4eaff)
+      if(i===0)g.drawPolygon([-19,-15,19,-15,19,9,-2,9,-12,17,-12,9,-19,9]).moveTo(-11,-6).lineTo(10,-6).moveTo(-11,1).lineTo(6,1)
+      if(i===1)g.arc(0,0,16,-2.85,1.75).moveTo(-18,-14).lineTo(-16,-2).lineTo(-4,-6).moveTo(-4,-6).lineTo(6,0).lineTo(-4,6)
+      if(i===2)for(const x of [-18,2])g.drawPolygon([x,-14,x+17,0,x,14])
+      if(i===3)for(const y of [-12,0,12])g.moveTo(-18,y).lineTo(18,y)
+      g.y=-21;face.addChild(g)
+      const txt=label(text,{font:'DB',size:34,w:194,h:46,color:on?'#fff1bc':'#faf7ff'})
+      txt.view.position.set(-97,-2);face.addChild(txt.view)
+    }
+  }
+  updateLineTools(){
+    if(!this.readKeys)return
+    if(this.lineTools)this.lineTools.destroy({children:true})
+    this.lineTools=null
+    const panel=this.activePanel, tell=panel?.find('txt_tell')
+    if(!this.currentLine||!tell?.text||!panel.find('txt_name')?.text)return
+    const tools=this.lineTools=new PIXI.Container()
+    tell.view.addChild(tools)
+    tools.position.set(tell.text.w-300,-81)
+    const ja=getLang()==='ja'
+    if(!ja){
+      const jp=crystal(new PIXI.Container(),124,52,this.dualLine?'JP  ON':'JP  OFF',25,this.dualLine)
+      jp.position.set(62,26); tools.addChild(jp)
+    }
+    const voice=crystal(new PIXI.Container(),148,52,localLabel('Повтор','Replay','再生','Repetir'),26)
+    voice.position.set(210,26);tools.addChild(voice)
+    if(!ja && this.dualLine && !this.peeking && this.currentLine.msg_text){
+      const w=tell.text.w
+      const sub=label(this.currentLine.msg_text,{font:'M',w:w-32,h:100,size:26,min:14,wrap:true,color:'#faf3ff'})
+      const bg=facet(w,108)
+      bg.position.set(300-w/2,81+tell.text.h+75)
+      sub.view.position.set(316-w,bg.y-50)
+      tools.addChild(bg,sub.view)
+    }
+  }
+
   setPeekJa(on) {
     if (getLang() === 'ja' || !this.currentLine || !this.activePanel?.view.visible) return;
+    this.peeking=on;this.updateLineTools();
     const name = this.activePanel.find('txt_name');
     const body = this.activePanel.find('txt_tell');
     if (on) {
@@ -321,6 +378,7 @@ export class Player extends EventTarget {
   }
 
   refreshLocale() {
+    this.updateKeys(); this.updateLineTools();
     const pointKeys = ['adv_knowledge_txt', 'adv_bravery_txt', 'adv_easy_going_txt', 'adv_charm_txt'];
     this.pointNodes?.forEach((n, i) => n.find('txt_title')?.text?.set(t(pointKeys[i])));
     this.btnMenu?.find('txt_title')?.text?.set(t('adv_menu_btn_txt'));
@@ -344,37 +402,83 @@ export class Player extends EventTarget {
     this.pointNodes.forEach((n, i) => {
       const icon = n.find('ic_point');
       if (icon?.image) icon.image.texture = PIXI.Texture.from(`/ui/ic_memory_point_${icons[i]}.png`);
-      if (playLayout) this.stylePoint(n, icon);
+      if (playLayout) this.stylePoint(n, icon, i);
     });
     this.setPoints([0, 0, 0, 0]);
   }
 
-  stylePoint(node, icon) {
+  stylePoint(node, icon, i) {
     const root = node.find('anim_root').view;
     node.find('img_base').show(false);
-    const panel = new PIXI.Graphics().lineStyle(2, 0xb399e3, 0.9).beginFill(0x1d142d, 0.96)
-      .drawRoundedRect(-121, -56, 242, 112, 17).endFill();
-    root.addChildAt(panel, 0);
-    if (icon?.image) {
-      icon.view.position.set(-103, -10);
-      icon.image.width = icon.image.height = 59;
+    const badge = node.badge = new PIXI.Container();
+    root.addChild(badge);
+    const canvas = document.createElement('canvas');
+    canvas.width=384; canvas.height=84*2;
+    const ctx=canvas.getContext('2d');
+    ctx.scale(2,2); ctx.translate(8,8);
+    function gradient(a,b,x) {
+      const grad=ctx.createLinearGradient(0,0,x,68);
+      grad.addColorStop(0,a); grad.addColorStop(1,b); return grad;
     }
-    const fields = [
-      { name: 'txt_title', x: -106, y: -50, size: 38, min: 22, w: 212, h: 45, color: '#f4edff' },
-      { name: 'txt_value', x: -41, y: -8, size: 57, min: 23, w: 146, h: 58, color: '#ffffff', align: 'right' },
-    ];
-    for (const { name, x, y, ...style } of fields) {
-      const field = node.find(name);
-      field.text.view.destroy({ children: true });
-      const caption = label('', { ...style, font: 'DB' });
-      field.text = caption.tmp;
+    function draw(d,fill,stroke,w=1){
+      const path=new Path2D(d);
+      if(fill){ctx.fillStyle=fill;ctx.fill(path)}
+      if(stroke){ctx.strokeStyle=stroke;ctx.lineWidth=w;ctx.stroke(path)}
+    }
+    ctx.shadowColor='#190f32bc';ctx.shadowBlur=6;ctx.shadowOffsetY=4;
+    draw('M2 34L26 3 158 3 174 18 164 57 144 65 25 65Z',gradient('#57426e','#23192f',37),'#c8b3eb',2);
+    ctx.shadowColor='transparent';
+    draw('M28 3H103L43 25 78 64H28ZM164 56L143 64 174 18 139 32Z','#ae91db40');
+    draw('M46 62L128 54 164 57 144 64ZM158 4L173 18 145 13Z','#ffffff48');
+    draw('M52 28H157',null,'#a38abd',.8);
+    draw('M0 34L28 0 57 34 28 68Z',gradient(['#6aaeff','#ff837e','#4ad8bc','#e98eda'][i],['#35499b','#a13256','#146975','#843d98'][i],36),'white',1.5);
+    draw('M1 34L28 1 21 17ZM28 1L56 34 42 26ZM56 34L28 67 35 52Z','#ffffff52');
+    draw('M5 34L28 6 52 34 28 62Z',null,'#ffffff99');
+    const panel=PIXI.Sprite.from(canvas);
+    panel.anchor.set(.5);panel.scale.set(.71);
+    badge.addChild(panel);
+    const sprite=node.pointIcon= new PIXI.Sprite(icon.image.texture);
+    icon.show(false);
+    sprite.anchor.set(.5);sprite.x=-84;sprite.width=sprite.height=44;
+    badge.addChild(sprite);
+    for(const [name,size,y,h,color] of [['txt_title',30,-45,36,'#f4ebff'],['txt_value',49,-9,52,'#ffffff']]){
+      const field=node.find(name);
+      field.text.view.destroy({children:true});
+      const caption=label('',{font:'DB',w:146,h,size,min:16,color});
+      field.text=caption.tmp;
       field.view.addChild(caption.view);
-      field.view.position.set(x, y);
-      root.addChild(field.view);
+      field.view.position.set(-40,y);
+      badge.addChild(field.view);
+      if(name==='txt_value')node.pointTotal=caption;
     }
-    // Keep the +/− reward pop-up below the taller card.
-    node.find('root_point_get').view.y = 60;
+    node.delta=label('',{font:'DB',w:56,h:48,size:32,min:16,color:'#ffffff'});
+    node.delta.view.position.set(-112,-24);
+    badge.addChild(node.delta.view);
+    node.delta.view.visible=false;
   }
+
+  async showPointDelta(node, delta, cancel){
+    if(!delta)return;
+    const stamp=node.effectId=(node.effectId||0)+1;
+    node.pointIcon.visible=false;
+    node.delta.set((delta>0?'+':'')+delta);
+    node.delta.view.visible=true;
+    node.pointTotal.color(delta>0?'#ffedac':'#ffadc0');
+    const start=performance.now();
+    await new Promise(done=>everyTick(()=>{
+      if(node.badge.destroyed||stamp!==node.effectId){done();return false}
+      const elapsed=performance.now()-start;
+      if(!cancel?.stop && elapsed<1450){
+        node.delta.view.alpha=Math.min(1,(1450-elapsed)/180);
+        return;
+      }
+      node.delta.view.visible=false;
+      node.pointIcon.visible=true;
+      node.pointTotal.color('#ffffff');
+      done();return false;
+    }));
+  }
+
 
   setPoints(values) {
     this.points = [...values];
@@ -382,6 +486,7 @@ export class Player extends EventTarget {
   }
 
   refreshButtons() {
+    this.updateKeys();
     this.btnAuto?.find('img_base_on')?.show(this.auto);
     this.btnAuto?.find('img_base_off')?.show(!this.auto);
     this.btnSpeed?.find('img_base_on')?.show(this.speed);
@@ -410,9 +515,24 @@ export class Player extends EventTarget {
     if (e.data.button === 2 || e.data.button === 1) return;
     if (this.uiHidden) { this.toggleHideUi(false); return; }
     const isMobile = document.body.classList.contains('android');
+    if(this.readKeys && this.menu.view.visible && p.y>1734 && !this.pendingChoice){
+      for(const {n,i} of this.readKeys)if(n.view.visible && Math.abs(p.x-n.view.x)<116){
+        return [()=>this.openLog?.(),()=>this.setAuto(!this.auto),()=>this.setSpeed(!this.speed),()=>this.openMenu?.()][i]();
+      }
+      return;
+    }
+    const tools=this.lineTools;
+    if(tools?.visible && this.activePanel?.view.visible && !this.pendingChoice){
+      const q=e.data.getLocalPosition(tools);
+      if(q.x>=0 && q.x<288 && q.y>=-10 && q.y<65){
+        if(q.x>=135)return this.replayVoice();
+        if(getLang()!=='ja'){settings.dualLine=this.dualLine=!this.dualLine;saveSettings();this.updateLineTools()}
+        return;
+      }
+    }
     const bottomBand = isMobile ? 1920 - 300 : 1920 - 260;
     const hitHalf = isMobile ? 105 : 85;
-    if (p.y > bottomBand) {
+    if (!this.readKeys && p.y > bottomBand) {
       if (isMobile) {
         const candidates = [
           [this.btnLog, () => this.openLog?.()],
@@ -490,7 +610,7 @@ export class Player extends EventTarget {
   stop() {
     this.token++;
     this.currentLine = null;
-    this.activePanel = null;
+    this.activePanel = null;this.updateLineTools();
     this.lastVoice = null;
     this._replayingVoice = null;
     if (this.uiHidden) this.toggleHideUi(false);
@@ -740,7 +860,7 @@ export class Player extends EventTarget {
     for (const p of Object.values(this.panels)) if (p && p !== panel) p.show(false);
     panel.show(true);
     this.currentLine = line;
-    this.activePanel = panel;
+    this.activePanel = panel;this.peeking=false;this.updateLineTools();
     const disp = trLine(line, this.overlay);
     const kind = panel === this.panels.system ? 'adv_tell_system' : 'adv_tell_chara';
     animate(panel.find('anim_root'), `${kind}_entry`);           // fade in, sliding down 20px
@@ -1043,8 +1163,16 @@ export class Player extends EventTarget {
       }
       if (label?.text) {
         const hPad = 14;
-        label.view.x = (lk ? 40 : 0) + hPad;
-        label.text.w = row.rect.w - (lk ? 40 : 0) - hPad * 2;
+        if(this.readKeys){
+          if(!side.numTag){
+            side.numTag=new PIXI.Container();
+            crystal(side.numTag,50,52,String(i+1),30,true);
+            row.view.addChild(side.numTag);
+          }
+          side.numTag.position.set(lk?68:27,label.view.y+label.text.h/2);
+        }
+        label.view.x = (lk ? 40 : 0) + hPad+(this.readKeys?52:0);
+        label.text.w = row.rect.w - (lk ? 40 : 0) - hPad * 2-(this.readKeys?52:0);
       }
     });
     // each option's Subaru face follows its gain_points (ADVChoice.SetFaceIcon); the faces read from the
@@ -1449,6 +1577,7 @@ export class Player extends EventTarget {
     const pops = Promise.all(gain.map(async (g, i) => {
       if (!g) return;
       const node = this.pointNodes[i], dir = g > 0 ? 'up' : 'down';
+      if(node?.badge) return this.showPointDelta(node,newPts[i]-oldPts[i],cancel);
       const holder = node?.find('root_point_get');
       if (!holder) return;
       const cell = await instantiate('adv_get_point_cell', holder.rect.w, holder.rect.h, null, true);
@@ -1973,3 +2102,19 @@ export class Player extends EventTarget {
 
   status(s) { this.dispatchEvent(new CustomEvent('status', { detail: s })); }
 }
+function facet(w,h,on=false){
+  const g=new PIXI.Graphics(),x=w/2,y=h/2,a=Math.min(22,h*.28,w*.26)
+  g.lineStyle(2,on?0xffdf97:0xcbb4ef,.95).beginFill(on?0x68467f:0x2b1c40,.95)
+    .drawPolygon([-x,-y+a,-x+a,-y,x-a,-y,x,-y+a,x,y-a,x-a,y,-x+a,y,-x,y-a]).endFill()
+  g.lineStyle(0).beginFill(0xb99ce9,.19).drawPolygon([-x,-y+a,-x+a,-y,x-a,-y,-x+a,y]).endFill()
+  g.beginFill(0xf0dfff,.16).drawPolygon([x,y-a,x-a,y,-x+a,y,x,y*.38]).endFill()
+  g.beginFill(0xffffff,.2).drawPolygon([x-a,-y,x,-y+a,x-a*2,-y+a*.5]).endFill()
+  return g
+}
+function crystal(face,w,h,text,size=34,on=false){
+  face.addChild(facet(w,h,on))
+  const l=label(text,{size,w:w-20,h:h-6,min:15,font:'DB',color:on?'#fff1bc':'#fffaff'})
+  l.view.position.set(10-w/2,3-h/2);face.addChild(l.view)
+  return face
+}
+function localLabel(ru,en,ja,es){return ({ru,en,ja,es})[getLang()]||en}

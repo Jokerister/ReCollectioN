@@ -1063,40 +1063,79 @@ export class Shell {
       f.addChild(banner);
     } else {
       const auto = this.saves.auto;
-      const resume = this.mainButton({
-        base: 'btn_home_main_01', title: t('adv_resume_decide_btn'),
-        small: true, homeTitle: true, disabled: !auto,
-      }, () => this.loadSave(auto));
-      const left = x0 + 150;
-      const resumeY = 309, step = 294, buttonScale = 0.76;
-      const diamondHalfHeight = 130;
-      const previewY = resumeY + diamondHalfHeight + 10;
-      const controls = [story, load, charaBtn];
+      const col = narrow ? 365 : 410;
+      const left = x0 + col / 2 + 28;
+      const menuBtn = (txt, iconKind, fn, width = col) => {
+        const v = new PIXI.Container();
+        const face = new PIXI.Container();
+        const bw = width - 34;
+        const bar = facet(bw, 88, false);
+        bar.position.set(17, 0);
+        face.addChild(bar);
+        const dia = diamond(-width / 2 + 44, 0, 46);
+        face.addChild(dia);
+        const ic = new PIXI.Graphics().lineStyle(3.5, 0xf7f0ff, 0.96);
+        if (iconKind === 'book') {
+          ic.drawRoundedRect(-17, -13, 16, 26, 2).drawRoundedRect(1, -13, 16, 26, 2);
+        } else if (iconKind === 'load') {
+          ic.drawPolygon([-18, -12, -5, -12, 0, -7, 18, -7, 18, 13, -18, 13]);
+        } else if (iconKind === 'chara') {
+          ic.drawCircle(0, -8, 8).arc(0, 16, 15, Math.PI * 1.15, Math.PI * 1.85);
+        } else if (iconKind === 'exit') {
+          ic.moveTo(4, -14).lineTo(-14, -14).lineTo(-14, 14).lineTo(4, 14)
+            .moveTo(-4, 0).lineTo(15, 0).moveTo(8, -7).lineTo(15, 0).lineTo(8, 7);
+        }
+        ic.position.set(-width / 2 + 44, 0);
+        face.addChild(ic);
+        labelAt(face, txt, 36, -1, { size: 34, color: '#ffffff', w: bw - 108, align: 'left', font: 'DB', min: 18, ellipsis: true });
+        v.addChild(face);
+        button(v, fn, { press: face, hit: new PIXI.Rectangle(-width / 2, -48, width, 96) });
+        main.addChild(v);
+        return v;
+      };
+      // Top-left: Continue header + autosave card fused directly underneath
+      const resumeY = 174;
+      const resumeV = new PIXI.Container();
+      const resumeFace = crystal(new PIXI.Container(), col, 86, '', 34, true);
+      const tri = new PIXI.Graphics().beginFill(0xffffff).drawPolygon([-col / 2 + 28, -14, -col / 2 + 52, 0, -col / 2 + 28, 14]).endFill();
+      resumeFace.addChild(tri);
+      labelAt(resumeFace, t('adv_resume_decide_btn'), 14, -1, { size: 34, color: '#ffffff', w: col - 120, align: 'left', font: 'DB', min: 20 });
+      labelAt(resumeFace, '›', col / 2 - 28, -2, { size: 36, color: '#f4e8ff', w: 32, font: 'DB' });
+      resumeV.position.set(left, resumeY);
+      resumeV.alpha = auto ? 1 : 0.48;
+      resumeV.addChild(resumeFace);
+      button(resumeV, () => { if (auto) this.loadSave(auto); }, { press: resumeFace, hit: new PIXI.Rectangle(-col / 2, -43, col, 86) });
+      main.addChild(resumeV);
+
+      const primaryBtns = [
+        menuBtn(t('shell_home_chapters'), 'book', () => this.show('story')),
+        menuBtn(t('shell_load'), 'load', () => this.openSaves('load')),
+        menuBtn(localLabel('Персонаж', 'Character', 'キャラ', 'Personaje'), 'chara', () => this.show('chara')),
+      ];
+      let exitBtn = null;
       if (desktopWindow) {
-        controls.push(this.mainButton({
-          base: 'btn_home_main_02', title: t('shell_exit_game'), small: true, homeTitle: true,
-        }, () => desktopWindow.close()));
+        exitBtn = menuBtn(t('shell_exit_game'), 'exit', () => desktopWindow.close());
+        exitBtn.position.set(left, FH - 122);
       }
-      resume.scale.set(buttonScale);
-      resume.position.set(left, resumeY);
-      main.addChild(resume);
-      for (const control of controls) {
-        control.scale.set(buttonScale);
-        main.addChild(control);
-      }
-      const placeUnderResume = previewHeight => {
-        const storyY = previewHeight ? previewY + previewHeight + diamondHalfHeight + 16 : resumeY + step;
-        const available = FH - diamondHalfHeight - 40 - storyY;
-        const spacing = Math.min(step, available / (controls.length - 1));
-        controls.forEach((control, i) => control.position.set(left, storyY + i * spacing));
+      const cardY = resumeY + 46;
+      const cardScale = col / 500;
+      const placeUnderCard = previewHeight => {
+        const baseY = previewHeight ? cardY + previewHeight * cardScale + 74 : resumeY + 114;
+        const maxBottom = exitBtn ? FH - 270 : FH - 100;
+        const step = Math.min(126, Math.max(98, (maxBottom - baseY) / Math.max(1, primaryBtns.length - 1)));
+        primaryBtns.forEach((b, i) => b.position.set(left, baseY + i * step));
       };
       if (auto) {
-        const preview = this.homeSavePreview(auto, placeUnderResume);
-        preview.position.set(x0 + 11 + preview.hitArea.width / 2, previewY);
-        main.addChild(preview);
+        const card = this.homeSavePreview(auto, placeUnderCard);
+        card.scale.set(cardScale);
+        card.position.set(left, cardY);
+        main.addChild(card);
+        placeUnderCard(320);
       } else {
-        placeUnderResume(0);
+        placeUnderCard(0);
       }
+      const right = x0 + w - 130;
+      [opt, gal, zoomBtn, langBtn].forEach((v, i) => { v.scale.set(0.83); v.position.set(right, 180 + 159 * i); });
     }
 
     // Floating Hide-UI controls (always above character & tap colliders)
@@ -1353,7 +1392,7 @@ export class Shell {
       hit.height = placeText(body, details, y, maxHeight - y - padding) + padding;
       placeUnderResume(hit.height);
       backing.clear().lineStyle(1.5, 0xc2acd8, 0.6).beginFill(0x1a1328, 0.88)
-        .drawRoundedRect(hit.x, 0, hit.width, hit.height, 15).endFill();
+        .drawPolygon([hit.x,18,hit.x+18,0,-hit.x-18,0,-hit.x,18,-hit.x,hit.height-18,-hit.x-18,hit.height,hit.x+18,hit.height,hit.x,hit.height-18]).endFill();
       return body.tmp.full;
     });
     button(v, () => this.loadSave(save), { hit });
@@ -1431,7 +1470,7 @@ export class Shell {
     screen.charaModel2 = models[1]?.m || null;
     // chapter caption (img_chapter_title_base, 279 high, 124 below the centre, across the screen)
     const cap = new PIXI.Container();
-    cap.position.set(0, FH / 2 + 124);
+    cap.position.set(0, FH / 2 + 252);
     cap.addChild(imgAt('img_adv_quest_caption_base', FW / 2, 0, Math.max(1720, w + 80), 279));
     const capOff = wide ? -150 : 0;
     const capW = wide ? 840 : 689, capExW = wide ? 840 : 721;
@@ -1868,7 +1907,7 @@ export class Shell {
     v.addChild(face);
     if (last) {
       const glow = new PIXI.Graphics();
-      for (let k = 0; k < 4; k++) glow.lineStyle(14 - k * 3, 0xc9a2ff, 0.18 + k * 0.16).drawRoundedRect(-268 + k * 2, -137 + k * 2, 536 - k * 4, 274 - k * 4, 22);
+      for (let k = 0; k < 4; k++) glow.lineStyle(14 - k * 3, 0xffdb8e, 0.22 + k * 0.16).drawRoundedRect(-268 + k * 2, -137 + k * 2, 536 - k * 4, 274 - k * 4, 22);
       face.addChild(glow);
     }
     face.addChild(imgAt(s.if ? 'img_section_base_02' : 'img_section_base_01', 0, 0, 525, 262));
@@ -1913,7 +1952,7 @@ export class Shell {
       else if (lock?.unknown) labelAt(th, t('adv_section_chart_txt_unknown_section'), 0, 0, { size: 32, color: '#bebebe', w: 270 });
       else {
         th.addChild(imgAt('ic_lock_01', 0, -20, 54, 63));
-        labelAt(th, t('adv_section_chart_txt_open_condition'), 0, 20, { size: 24, color: '#bebebe', w: 270 });
+        labelAt(th, lock?.texts?.[0] || t('adv_section_chart_txt_open_condition'), 0, 31, { size: 24, color: '#fff1ce', w: 292, h:58, wrap:true, min:16, ellipsis:true });
       }
     }
     face.addChild(imgAt('img_section_frame', -74, 30, 324, 136));
@@ -1991,7 +2030,7 @@ export class Shell {
     if (last) {
       // the section last opened: a soft violet glow round the card (the selecting colour of the client's cells)
       const glow = new PIXI.Graphics();
-      for (let k = 0; k < 4; k++) glow.lineStyle(14 - k * 3, 0xc9a2ff, 0.18 + k * 0.16).drawRoundedRect(-268 + k * 2, -137 + k * 2, 536 - k * 4, 274 - k * 4, 22);
+      for (let k = 0; k < 4; k++) glow.lineStyle(14 - k * 3, 0xffdb8e, 0.22 + k * 0.16).drawRoundedRect(-268 + k * 2, -137 + k * 2, 536 - k * 4, 274 - k * 4, 22);
       face.addChild(glow);
     }
     face.addChild(imgAt('img_section_base_01', 0, 0, 525, 262));
@@ -2315,10 +2354,10 @@ export class Shell {
         if (sp.texture.valid) fit(); else sp.texture.once('update', fit);
         th.addChildAt(sp, 1);
       });
-      // a dark band under the title
-      const band = fill(500, 56, 0x000000, 0.35);
-      band.position.set(-250, 24);
-      th.addChild(band);
+      const shade=new PIXI.Graphics()
+      for(let j=0;j<48;j++) shade.beginFill(0x150b24,.86*(j/47)**.84).drawRect(-250,-16+j*2,500,2).endFill()
+      th.addChild(shade)
+      labelAt(th,tr(clean(n.sc.name))||'—',0,48,{size:30,color:'#fff8eb',w:356,h:52,min:17,font:'DB',ellipsis:true})
     } else {
       // adv_unknown_cover_01: black, ???
       const c = fill(500, 200, 0x000000);
@@ -2327,7 +2366,6 @@ export class Shell {
       labelAt(th, '???', 0, 0, { size: 32, color: '#ffffff', w: 270 });
     }
     face.addChild(imgAt(n.ifRoute ? 'img_chart_frame_02' : 'img_chart_frame_01', 0, 0, 497, 160));
-    if (open) labelAt(face, tr(clean(n.sc.name)) || '—', 30, 52, { size: 30, color: '#ffffff', w: 400, align: 'left', font: 'DB' });
     if (seen) completeMark(face, -150, -46);
     if (open && n.sc.anime) face.addChild(imgAt('ic_anim_tag', 190, -50, 50, 24));
     button(v, onTap, { hit: new PIXI.Polygon(hex), press: face });
@@ -2360,8 +2398,8 @@ export class Shell {
     prevHolder.mask = prevMask;
     const prevBg = new PIXI.Container();
     prevHolder.addChild(prevBg);
-    const showBg = () => {
-      const s = PIXI.Sprite.from(`/bg/${this.homeBgName()}.png`);
+    const showBg = (id=settings.homeBg) => {
+      const s = PIXI.Sprite.from(`/bg/${this.homeBgName(id)}.png`);
       // the home background as the home screen frames it (cover), seen through the preview's window
       const fit = () => {
         if (s.destroyed) return;
@@ -2378,7 +2416,7 @@ export class Shell {
     showBg();
     f.addChild(prevHolder);
     // 背景選択 (gallery_bg_select_title): the home background, as the client's home-character screen offers it
-    const bgBtn = commonButton(t('gallery_bg_select_title'), () => this.openBgSelect(showBg), { kind: 'purple', w: 300, h: 80, size: 38 });
+    const bgBtn = commonButton(t('gallery_bg_select_title'), () => this.openBgSelect(previewBg), { kind: 'purple', w: 300, h: 80, size: 38 });
     bgBtn.position.set(x0 + w - 200, PREVIEW_TOP + PREVIEW_H - 55);
     f.addChild(bgBtn);
 
@@ -2386,6 +2424,16 @@ export class Shell {
     const ROW = 234;
     let current = settings.homeChara;
     let previewId = current;
+    const stateTag=new PIXI.Container()
+    stateTag.position.set(x0+252,PREVIEW_TOP+PREVIEW_H-57)
+    f.addChild(stateTag)
+    let draftBg=null
+    const apply=commonButton(localLabel('Применить','Apply','適用','Aplicar'),()=>{
+      if(draftBg==null)return
+      settings.homeBg=draftBg;saveSettings();draftBg=null;apply.visible=false
+    },{kind:'purple',w:220,h:80,size:31})
+    apply.position.set(bgBtn.x, bgBtn.y-94);apply.visible=false;f.addChild(apply)
+    const previewBg=id=>{draftBg=id;showBg(id);apply.visible=id!==settings.homeBg}
     let previewModels = [];
     const screen = { view };
 
@@ -2393,6 +2441,8 @@ export class Shell {
     // a pair card's line in turn, each part by its speaker)
     const setPreview = async (id, react = false, voice = false) => {
       previewId = id;
+      stateTag.removeChildren().forEach(c=>c.destroy({children:true}))
+      crystal(stateTag,436,72,current===id?t('menu_home_character_setting'):localLabel('Предпросмотр','Preview','プレビュー','Vista previa'),32,current===id)
       if (voice) this.stopHomeVoice();
       const chara = getCharacter(id);
       const models = await this.homeModels(chara);
@@ -2564,10 +2614,8 @@ export class Shell {
             labelAt(face, t('menu_home_character_setting'), 0, CH / 2 - 40, { size: 34, color: '#ffffff', w: 200 });
           }
           button(cell, () => {
-            settings.homeBg = b.id;
-            saveSettings();
-            list.refresh();
-            onSet?.();
+            this.closeDialog(d)
+            onSet?.(b.id)
           }, { hit: new PIXI.Rectangle(-CW / 2, -CH / 2, CW, CH), press: face });
           row.addChild(cell);
         }
@@ -2602,44 +2650,78 @@ export class Shell {
     const screen = { view };
     // groups: each character, then 未公開カード (all unreleased cards together), then 記憶結晶
     const unreleased = data.characters.flatMap(g => g.cards.filter(c => c.unreleased).map(c => ({ ...c, kind: 'card' })));
-    const groups = [
+    const charGroups = [
       ...data.characters.map(g => ({ name: trSpeaker(g.name), items: g.cards.map(c => ({ ...c, kind: 'card' })),
         icon: g.cards[0] ? `/gallery/thumb/${g.cards[0].id}${g.cards[0].variants[0]}.jpg?icon` : null })),
       ...(unreleased.length ? [{ name: t('shell_gallery_unreleased'), items: unreleased,
         icon: `/gallery/thumb/${unreleased[0].id}${unreleased[0].variants[0]}.jpg?icon` }] : []),
-      ...(data.memory.length ? [{ name: t('gallery_tab_support'), items: data.memory.map(m => ({ ...m, kind: 'memory', variants: [''] })),
-        icon: `/gallery/thumb/m${data.memory[0].id}.jpg?icon` }] : []),
-      ...(this.bgmList?.length ? [{ name: t('shell_gallery_bgm'), items: this.bgmList, isBgm: true }] : []),
     ];
-    if (!groups.length) {
+    const memoryItems = data.memory.map(m => ({ ...m, kind: 'memory', variants: [''] }));
+    const allCardItems = data.characters.flatMap(g => g.cards.map(c => ({ ...c, kind: 'card' })));
+    const allPictures = [...allCardItems, ...memoryItems];
+    const bgmTracks = this.bgmList || [];
+    if (!charGroups.length && !memoryItems.length && !bgmTracks.length) {
       labelAt(f, t('shell_no_gallery_data'), FW / 2, FH / 2, { size: 36, color: '#51505a', w: 1100, font: 'DB' });
       this.backButtons(f, () => this.show('home'), false);
       return screen;
     }
-    let sel = Math.min(this.galleryGroup ?? 0, groups.length - 1);
-    const TOP = 190, BOTTOM = FH - 220;
+
+    let tab = this.galleryTab || 'cards';
+    if (tab === 'cards' && !charGroups.length) tab = memoryItems.length ? 'memory' : 'bgm';
+    let sel = Math.min(this.galleryGroup ?? 0, Math.max(0, charGroups.length - 1));
+    let rare = 0;
+    this.favs ??= new Set(settings.favPictures || []);
+
+    const TAB_Y = 212;
+    const TOP = 278, BOTTOM = FH - 210;
     const LX = x0 + 40, LW = wide ? 370 : narrow ? 300 : 330, LROW = 96;
-    const GX = LX + LW + (wide ? 60 : narrow ? 36 : 70), GW = x0 + w - (wide ? 50 : narrow ? 40 : 60) - GX - 44;
-    const COLS = wide ? 5 : narrow ? 3 : 4, CELL = Math.floor(GW / COLS), ROWH = CELL + 70;
+    const GX_CARDS = LX + LW + (wide ? 48 : narrow ? 28 : 42);
+    const GW_CARDS = x0 + w - (wide ? 46 : narrow ? 36 : 46) - GX_CARDS - 26;
+    const GX_FULL = x0 + 44, GW_FULL = w - 88 - 26;
+
+    const tabs = [
+      { id: 'cards', label: localLabel('Карты', 'Cards', 'カード', 'Cartas') },
+      { id: 'memory', label: localLabel('Кристаллы', 'Crystals', '記憶結晶', 'Cristales') },
+      { id: 'favs', label: localLabel('Избранное', 'Favorites', 'お気に入り', 'Favoritas') },
+      { id: 'bgm', label: '♫ ' + localLabel('Музыка', 'Music', 'BGM', 'Música') },
+    ];
+    const tabBar = new PIXI.Container();
+    f.addChild(tabBar);
+    const drawTabs = () => {
+      tabBar.removeChildren().forEach(c => c.destroy({ children: true }));
+      const pad = 40, gap = 16;
+      const tw = (w - pad * 2 - gap * (tabs.length - 1)) / tabs.length;
+      tabs.forEach((tb, idx) => {
+        const active = tab === tb.id;
+        const slot = new PIXI.Container();
+        const face = new PIXI.Container();
+        face.addChild(imgAt(active ? 'btn_common_m_01' : 'btn_common_m_02', 0, 0, tw, 82));
+        labelAt(face, tb.label, 0, -2, { size: 32, color: active ? '#ffffff' : '#51505a', w: tw - 44, font: 'DB', min: 18, ellipsis: true });
+        slot.position.set(x0 + pad + tw / 2 + idx * (tw + gap), TAB_Y);
+        slot.addChild(face);
+        button(slot, () => {
+          if (tab !== tb.id) {
+            tab = this.galleryTab = tb.id;
+            rare = 0;
+            drawTabs();
+            showGrid();
+          }
+        }, { hit: new PIXI.Rectangle(-tw / 2, -41, tw, 82), press: face });
+        tabBar.addChild(slot);
+      });
+    };
+
     let grid = null;
     const names = new ScrollList({
-      x: LX, y: TOP, w: LW, h: BOTTOM - TOP, rowH: LROW, count: groups.length,
+      x: LX, y: TOP, w: LW, h: BOTTOM - TOP, rowH: LROW, count: charGroups.length,
       build: i => {
-        const g = groups[i];
+        const g = charGroups[i];
         const row = new PIXI.Container();
         const face = new PIXI.Container();
         face.addChild(imgAt(i === sel ? 'btn_common_m_01' : 'btn_common_m_02', LW / 2, LROW / 2, LW - 10, LROW - 14));
-        // the group's face: its first card's (the 記憶結晶: the first crystal's; its own texture: the grid frees its rows' textures)
         if (g.icon) {
           const ic = faceDiamond(g.icon, 34);
           ic.position.set(48, LROW / 2);
-          face.addChild(ic);
-        } else if (g.isBgm) {
-          const ic = new PIXI.Container();
-          ic.position.set(48, LROW / 2);
-          ic.addChild(new PIXI.Graphics().beginFill(i === sel ? 0x6e54b5 : 0xe4dff0).drawPolygon([0, -28, 28, 0, 0, 28, -28, 0]).endFill());
-          ic.addChild(musicNoteIcon(i === sel ? 0xffffff : 0x5b46a6));
-          ic.scale.set(0.85);
           face.addChild(ic);
         }
         labelAt(face, g.name, LW / 2 + 18, LROW / 2 - 4, { size: 30, color: i === sel ? '#ffffff' : '#51505a', w: LW - 160, font: 'DB' });
@@ -2653,11 +2735,10 @@ export class Shell {
     f.addChild(names.view);
     const holder = new PIXI.Container();
     f.addChild(holder);
-    // the wheel scrolls the list under the pointer: the groups on the left, the cards elsewhere
     const wheelList = {
       wheel: (dy, e) => {
         let onNames = false;
-        if (e && names.view.hitArea) {
+        if (names.view.visible && e && names.view.hitArea) {
           const p = new PIXI.Point();
           this.app.renderer.plugins.interaction.mapPositionToPoint(p, e.clientX, e.clientY);
           const l = names.view.toLocal(p);
@@ -2667,30 +2748,46 @@ export class Shell {
       },
     };
     let bgmHdr = null;
+    const filters = new PIXI.Container();
+    holder.addChild(filters);
+    this.refreshFavGrid = () => { if (!filters.destroyed) showGrid(); };
     const formatBgm = id => id.replace(/^bgm_/, '').replace(/_/g, ' ');
     const showGrid = () => {
       grid?.destroy();
       bgmHdr?.destroy({ children: true });
       bgmHdr = null;
-      const grp = groups[sel];
-      if (grp.isBgm) {
-        const tracks = grp.items;
+      filters.removeChildren().forEach(c => c.destroy({ children: true }));
+      const isCards = tab === 'cards';
+      names.view.visible = isCards;
+      const GX = isCards ? GX_CARDS : GX_FULL;
+      const GW = isCards ? GW_CARDS : GW_FULL;
+      filters.position.set(GX, TOP);
+      filters.visible = tab !== 'bgm';
+
+      if (tab === 'bgm') {
+        const tracks = bgmTracks;
         bgmHdr = new PIXI.Container();
         bgmHdr.position.set(GX, TOP);
-        bgmHdr.addChild(imgAt('menu_home_chara_base', GW / 2, 46, GW, 86));
-        const curLbl = labelAt(bgmHdr, t('shell_bgm_playing', formatBgm(this.stage.bgmName || settings.homeBgm)), GW / 2 - 115, 44, {
-          size: 28, color: '#51505a', w: GW - 270, align: 'left', font: 'DB', min: 18, ellipsis: true,
+        const deck = facet(GW - 8, 215);
+        deck.position.set(GW / 2, 112);
+        bgmHdr.addChild(deck);
+        const art = PIXI.Sprite.from(this.thumbUrl(this.homeBgName()));
+        art.position.set(22, 23);
+        art.width = art.height = 176;
+        bgmHdr.addChild(art);
+        const curLbl = labelAt(bgmHdr, t('shell_bgm_playing', formatBgm(this.stage.bgmName || settings.homeBgm)), (GW + 190) / 2, 63, {
+          size: 34, color: '#fcf6ff', w: GW - 256, h: 82, font: 'DB', min: 17, wrap: true,
         });
         const rst = commonButton(t('shell_bgm_stop'), () => {
           this.stage.playBgm(settings.homeBgm);
           curLbl.set(t('shell_bgm_playing', formatBgm(settings.homeBgm)));
           grid?.refresh();
         }, { w: 230, h: 64, size: 22 });
-        rst.position.set(GW - 130, 50);
+        rst.position.set((GW + 190) / 2, 151);
         bgmHdr.addChild(rst);
         holder.addChild(bgmHdr);
         grid = new ScrollList({
-          x: GX, y: TOP + 96, w: GW, h: BOTTOM - TOP - 96, rowH: 88, count: tracks.length,
+          x: GX, y: TOP + 238, w: GW, h: BOTTOM - TOP - 238, rowH: 88, count: tracks.length,
           build: idx => {
             const trk = tracks[idx];
             const active = this.stage.bgmName === trk;
@@ -2714,9 +2811,45 @@ export class Shell {
         this.wheelTarget = wheelList;
         return;
       }
-      const items = grp.items;
+
+      const sourceItems = tab === 'cards'
+        ? (charGroups[sel]?.items || [])
+        : tab === 'memory'
+          ? memoryItems
+          : allPictures.filter(it => this.favs.has(it.kind + it.id));
+
+      const pills = [
+        { r: 0, label: localLabel('Все', 'All', 'すべて', 'Todas') },
+        { r: 1, label: '★' },
+        { r: 2, label: '★★' },
+        { r: 3, label: '★★★' },
+      ];
+      const pGap = 14;
+      const pw = (GW - pGap * (pills.length - 1)) / pills.length;
+      pills.forEach((p, idx) => {
+        const active = rare === p.r;
+        const slot = new PIXI.Container();
+        const face = new PIXI.Container();
+        face.addChild(imgAt(active ? 'btn_common_m_01' : 'btn_common_m_02', 0, 0, pw, 72));
+        labelAt(face, p.label, 0, -2, { size: p.r ? 26 : 28, color: active ? '#ffffff' : '#51505a', w: pw - 30, font: 'DB', min: 16 });
+        slot.position.set(pw / 2 + idx * (pw + pGap), 38);
+        slot.addChild(face);
+        button(slot, () => { if (rare !== p.r) { rare = p.r; showGrid(); } },
+          { hit: new PIXI.Rectangle(-pw / 2, -36, pw, 72), press: face });
+        filters.addChild(slot);
+      });
+
+      const items = sourceItems.filter(it => !rare || it.rarity === rare);
+      if (!items.length) {
+        const emptyMsg = tab === 'favs' && !sourceItems.length
+          ? localLabel('Пока нет избранных карт (нажмите ♡ при просмотре)', 'No favorites yet (tap ♡ when viewing a card)', 'お気に入りはまだありません', 'Aún no hay favoritas (pulsa ♡ al ver una carta)')
+          : localLabel('Нет совпадений', 'No matches', '該当なし', 'Sin resultados');
+        labelAt(filters, emptyMsg, GW / 2, 220, { size: 32, color: '#605373', w: GW - 40, wrap: true });
+      }
+      const COLS = isCards ? 3 : (wide ? 5 : narrow ? 3 : 4);
+      const CELL = Math.floor(GW / COLS), ROWH = CELL + 18;
       grid = new ScrollList({
-        x: GX, y: TOP, w: GW, h: BOTTOM - TOP, rowH: ROWH, count: Math.ceil(items.length / COLS),
+        x: GX, y: TOP + 90, w: GW, h: BOTTOM - TOP - 90, rowH: ROWH, count: Math.ceil(items.length / COLS),
         build: r => {
           const row = new PIXI.Container();
           const rowThumbs = [];
@@ -2724,10 +2857,9 @@ export class Shell {
             const k = r * COLS + c, it = items[k];
             if (!it) continue;
             const cell = this.galleryCell(it, CELL, () => this.openPicture(items, k), sp => rowThumbs.push(sp));
-            cell.position.set(c * CELL + CELL / 2, CELL / 2 + 10);
+            cell.position.set(c * CELL + CELL / 2, CELL / 2 + 6);
             row.addChild(cell);
           }
-          // only the per-row thumbnail textures go with their row (keep shared UI sprites intact)
           const destroy = row.destroy.bind(row);
           row.destroy = opts => {
             for (const sp of rowThumbs) {
@@ -2742,6 +2874,7 @@ export class Shell {
       screen.list = wheelList;
       this.wheelTarget = wheelList;
     };
+    drawTabs();
     showGrid();
     names.reveal(sel);
     this.backButtons(f, () => this.show('home'), false);
@@ -2774,7 +2907,11 @@ export class Shell {
       labelAt(face, badgeText, -s / 2 + 8 + bw / 2, -s / 2 + 8 + bh / 2 - 1, { size: 18, color: '#ffe9a8', w: bw - 10, font: 'B' });
       labelAt(face, badgeText, 0, s / 2 + 26, { size: 22, color: '#f6dc8a', w: s, font: 'DB' });
     } else if (it.rarity) {
-      labelAt(face, '★'.repeat(it.rarity), 0, s / 2 + 26, { size: 26, color: '#c9a2ff', w: s, font: 'B' });
+      const bw = Math.min(s * 0.64, 146), bh = 36;
+      const starPill = facet(bw, bh, false);
+      starPill.position.set(0, s / 2 - 4);
+      face.addChild(starPill);
+      labelAt(face, '★'.repeat(it.rarity), 0, s / 2 - 5, { size: 22, color: '#ffffff', w: bw - 16, font: 'B' });
     }
     button(v, onTap, { hit: new PIXI.Rectangle(-s / 2, -s / 2, s, s), press: face });
     return v;
@@ -2796,6 +2933,15 @@ export class Shell {
     document.body.appendChild(el);
     const $ = q => el.querySelector(q);
     const imgEl = $('img');
+    const fav=document.createElement('button')
+    fav.className='pv-fav';fav.title=localLabel('Избранное','Favorites','お気に入り','Favoritas')
+    $('.pv-bar').prepend(fav)
+    this.favs??=new Set(settings.favPictures||[])
+    const mark=()=>{const it=items[k];fav.textContent=this.favs.has(it.kind+it.id)?'♥':'♡'}
+    fav.onclick=e=>{e.stopPropagation();const it=items[k],key=it.kind+it.id
+      if(this.favs.has(key))this.favs.delete(key);else this.favs.add(key)
+      settings.favPictures=[...this.favs];saveSettings();mark()
+    }
     let k = index, variant = 0;
     // The card's voices (extract_card_voices.py: data/card_voices.json): the client's card-screen list (BattleCardVoice:
     // LVアップ, 進化, ボード開放, ホーム, 待機, スペシャル技, 限界突破, ...) and the battle voices under the client's labels.
@@ -2842,10 +2988,14 @@ export class Shell {
         b.onclick = e => { e.stopPropagation(); onTap(b); };
         box.appendChild(b);
       };
-      const head = text => { const h = document.createElement('div'); h.className = 'pv-vh'; h.textContent = text; box.appendChild(h); };
-      head(t('menu_option_sound_voice'));
-      for (const x of cv.list) add(tr(x.n), b => playVoice(b, x.v));
-      head(t('shell_battle'));
+      const tabs=document.createElement('div');tabs.className='voiceTabs';box.append(tabs)
+      const battle=!!this.voiceBattle&&cv.battle.length>0
+      ;[t('menu_option_sound_voice'),t('shell_battle')].forEach((txt,i)=>{
+        const tab=document.createElement('button');tab.textContent=txt
+        tab.classList.toggle('selected',!!i===battle);tab.disabled=i===1&&!cv.battle.length
+        tab.onclick=e=>{e.stopPropagation();stopVoice();this.voiceBattle=!!i;voicePanel(it);box.scrollTop=0};tabs.append(tab)
+      })
+      if(!battle){for(const x of cv.list)add(tr(x.n),b=>playVoice(b,x.v));return}
       for (const x of cv.battle) {
         let take = 0;
         add(t(`card_grow_battle_voice_label_${x.c}`), b => { playVoice(b, [x.v[take % x.v.length]]); take++; },
@@ -2862,7 +3012,7 @@ export class Shell {
     $('.pv-voices').onclick = e => e.stopPropagation();
     const load = () => {
       const it = items[k];
-      voicePanel(it);
+      mark();voicePanel(it);
       const v = it.variants[Math.min(variant, it.variants.length - 1)];
       const titleEl = $('.pv-title');
       titleEl.textContent = '';
@@ -2939,7 +3089,7 @@ export class Shell {
     const ro = typeof ResizeObserver === 'function' ? new ResizeObserver(fit) : null;
     ro?.observe(this.app.view);
     window.addEventListener('resize', fit);
-    d.onClose = () => { stopVoice(); ro?.disconnect(); window.removeEventListener('resize', fit); el.classList.add('out'); setTimeout(() => el.remove(), 180); };
+    d.onClose = () => { this.refreshFavGrid?.(); stopVoice(); ro?.disconnect(); window.removeEventListener('resize', fit); el.classList.add('out'); setTimeout(() => el.remove(), 180); };
     this.layer.addChild(d.view);
     this.dialogs.push(d);
     requestAnimationFrame(() => el.classList.add('shown'));
@@ -3055,7 +3205,7 @@ export class Shell {
     const body = pages[0];
     let y = 10;
     const section = (title, into = body) => {
-      labelAt(into, title, 0, y + 26, { size: 38, color: '#51505a', w: 720 });
+      into.addChild(diamond(-367,y+26,14),diamond(367,y+26,14));labelAt(into, title, 0, y + 26, { size: 38, color: '#51505a', w: 720 });
       into.addChild(imgAt('img_line_01', 0, y + 56, 790, 4));
       y += 70;
     };
@@ -3296,7 +3446,7 @@ export class Shell {
     v.addChild(imgAt('img_slider_01', 0, 108, 620, 5));
     const dots = xs.map((x, i) => { const s = i === 1 ? 30 : 40; const g = imgAt('ic_check_off', x * 0.95, 108, s, s); v.addChild(g); return g; });
     const handle = new PIXI.Container();
-    handle.addChild(imgAt('btn_slider_02', 0, 0, 78, 78), imgAt('btn_slider_01', 0, -10, 78, 78));
+    handle.addChild(diamond(0,0,34));
     v.addChild(handle);
     const set = (i, anim) => {
       value = i;
@@ -3330,7 +3480,7 @@ export class Shell {
     const X0 = -200, X1 = 300;
     v.addChild(imgAt('img_slider_01', (X0 + X1) / 2, 0, X1 - X0, 5));
     const handle = new PIXI.Container();
-    handle.addChild(imgAt('btn_slider_02', 0, 0, 70, 70), imgAt('btn_slider_01', 0, -9, 70, 70));
+    handle.addChild(diamond(0,0,34));
     v.addChild(handle);
     const val = labelAt(v, '', 375, 0, { size: 34, color: '#51505a', w: 90, font: 'B' });
     const set = x => {
@@ -3367,6 +3517,27 @@ export class Shell {
 
   // ======================================================================================================================
   // IN-GAME MENU (menu_dialog_ui with the ADV menu's entries)
+  slotPanel(parent,key,y,height){
+    const save=this.saves[key], face=new PIXI.Container()
+    face.position.set(0,y);parent.addChild(face)
+    face.addChild(facet(788,height))
+    let photo
+    if(save?.thumb){
+      photo=PIXI.Sprite.from(save.thumb);photo.anchor.set(.5)
+      photo.position.set(-386+height*.39,0);photo.width=(height-20)*.75;photo.height=height-20
+      face.addChild(photo)
+    }
+    const off=photo?height*.4:0,w=730-2*off
+    const opts={w,align:'left',font:'DB',min:17,color:'#e2cffc',size:28}
+    labelAt(face,this.slotName(key)+(save?.time?'   ·   '+stamp(save.time):''),off,-height*.32,opts)
+    const sec=this.story.find(x=>x.id===save?.section)
+    labelAt(face,sec?this.sectionLabel(sec):'—',off,-height*.04,{...opts,size:34,color:'#fffaff',ellipsis:true})
+    if(save){
+      const text=labelAt(face,'',off,height*.25,{...opts,size:28,h:height*.34,wrap:true,ellipsis:true})
+      this.bindSavePreview(text,sec,save,txt=>txt||'—',photo)
+    }
+    return face
+  }
   openMenu() {
     if (this.dialogs.length || this.screen !== 'game') return;
     this.snapshot = this.capture();
@@ -3381,26 +3552,17 @@ export class Shell {
       [t('adv_menu_resume'), () => this.goHome()],
     ];
     const leaves = new Set([3, 4, 5]);                       // these close the menu first
-    const d = this.dialog(t('adv_menu_title'), { height: 190 + entries.length * 125 + 110 + 170 });
-    d.isInGameMenu = true;
-    const qs = commonButton(t('shell_quicksave'), () => { this.closeDialog(d); this.quickSave(); }, { w: 296, h: 82, size: 34 });
-    qs.position.set(-159, 55);
-    const ql = commonButton(t('shell_quickload'), () => this.quickLoad(), {
-      w: 296, h: 82, size: 34, disabled: () => !this.saves.quick && !this.saves.auto,
-    });
-    ql.setDisabled(!this.saves.quick && !this.saves.auto);
-    ql.position.set(159, 55);
-    d.body.addChild(qs, ql);
-    entries.forEach(([txt, fn], i) => {
-      const b = commonButton(txt, () => {
-        if (leaves.has(i)) { this.closeDialog(d); fn(); } else fn();
-      }, { kind: i >= 4 ? 'purple' : 'white', w: 614 });
-      b.position.set(0, 170 + i * 125);
-      d.body.addChild(b);
-    });
-    const close = commonButton(t('gallery_bg_select_close'), () => this.closeDialog(d), { w: 400 });
-    close.position.set(0, 170 + entries.length * 125 + 40);
-    d.body.addChild(close);
+    const d=this.dialog(t('adv_menu_title'),{height:1370})
+    d.isInGameMenu=true
+    this.slotPanel(d.body,this.saves.quick?'quick':this.saves.auto?'auto':'quick',139,238)
+    const add=(txt,fn,x,y,w=376,purple=false,disabled=false)=>{
+      const b=commonButton(txt,fn,{w,h:94,size:33,kind:purple?'purple':'white',disabled:()=>disabled})
+      b.position.set(x,y);b.setDisabled(disabled);d.body.addChild(b)
+    }
+    add(t('shell_quicksave')+(isAndroid?'':'  F5'),()=>{this.closeDialog(d);this.quickSave()},-198,333,376,true)
+    add(t('shell_quickload')+(isAndroid?'':'  F9'),()=>this.quickLoad(),198,333,376,true,!this.saves.quick&&!this.saves.auto)
+    entries.forEach(([txt,fn],i)=>add(txt,()=>{if(leaves.has(i))this.closeDialog(d);fn()},i<4?(i%2?198:-198):0,i<4?474+116*Math.floor(i/2):734+(i-4)*117,i<4?376:772,i>=4))
+    add(t('gallery_bg_select_close'),()=>this.closeDialog(d),0,1010,462)
     d.onClose = () => { if (wasAuto && this.screen === 'game') this.player.setAuto(true); };
   }
 
@@ -3610,11 +3772,13 @@ export class Shell {
   openSaves(mode) {
     const d = this.dialog(mode === 'save' ? t('shell_save') : t('shell_load'), { height: 1700 });
     const keys = [...(mode === 'load' ? ['auto', ...(this.saves.quick ? ['quick'] : [])] : []), ...Array.from({ length: SLOTS }, (_, i) => `s${i + 1}`)];
+    let preview=this.slotPanel(d.body,keys.find(k=>this.saves[k])||keys[0],159,294)
+    const choose=k=>{preview.destroy({children:true});preview=this.slotPanel(d.body,k,159,294)}
     const ROW = 190;
     const list = new ScrollList({
-      x: -415, y: 10, w: 820, h: 1270, rowH: ROW, count: keys.length,
+      x: -415, y: 335, w: 820, h: 945, rowH: ROW, count: keys.length,
       build: i => this.saveRow(keys[i], mode, () => {
-        const k = keys[i], s = this.saves[k];
+        const k = keys[i], s = this.saves[k];choose(k);
         if (mode === 'load') {
           if (!s) return;
           this.confirm(t('shell_load'), t('shell_load_confirm_msg', this.slotName(k)), [[t('shell_load_confirm_btn'), () => { this.closeDialogs(); this.loadSave(s); }], [t('shell_cancel'), null]]);
@@ -3624,7 +3788,7 @@ export class Shell {
             if (!p) return;
             p.thumb = this.snapshot || this.capture();
             p.thumbPlain = !!p.thumb;
-            this.saves[k] = p;
+            this.saves[k] = p;choose(k);
             this.persist();
             list.refresh();
             this.toast(t('shell_save_done'));
@@ -3632,7 +3796,7 @@ export class Shell {
           if (s) this.confirm(t('shell_save'), t('shell_overwrite_confirm_msg', this.slotName(k)), [[t('shell_overwrite_confirm_btn'), doSave], [t('shell_cancel'), null]]);
           else doSave();
         }
-      }),
+      },()=>choose(keys[i])),
     });
     d.body.addChild(list.view);
     d.list = list;
@@ -3644,7 +3808,7 @@ export class Shell {
 
   slotName(k) { return k === 'auto' ? t('shell_autosave') : k === 'quick' ? t('shell_quicksave') : `No.${pad2(+k.slice(1))}`; }
 
-  saveRow(k, mode, onTap) {
+  saveRow(k, mode, onTap, onFocus) {
     const s = this.saves[k];
     const v = new PIXI.Container();
     const face = new PIXI.Container();
@@ -3675,7 +3839,7 @@ export class Shell {
       labelAt(face, 'NO DATA', 470, 100, { size: 36, color: '#b0acbb', w: 620, align: 'left' });
       if (mode === 'load') face.alpha = 0.6;
     }
-    button(v, onTap, { hit: new PIXI.Rectangle(5, 2, 810, 176), press: face });
+    v.on('pointerover',onFocus);button(v, onTap, { hit: new PIXI.Rectangle(5, 2, 810, 176), press: face });
     return v;
   }
 
@@ -3778,4 +3942,27 @@ function completeMark(parent, x, y) {
   labelAt(c, 'Complete', 0, 0, { size: 30, color: '#f6dc8a', w: 200, font: 'B' });
   parent.addChild(c);
   return c;
+}
+
+function facet(w,h,on=false){
+  const g=new PIXI.Graphics(),x=w/2,y=h/2,a=Math.min(22,h*.28,w*.26)
+  g.lineStyle(2,on?0xffdf97:0xcbb4ef,.95).beginFill(on?0x68467f:0x2b1c40,.95)
+    .drawPolygon([-x,-y+a,-x+a,-y,x-a,-y,x,-y+a,x,y-a,x-a,y,-x+a,y,-x,y-a]).endFill()
+  g.lineStyle(0).beginFill(0xb99ce9,.19).drawPolygon([-x,-y+a,-x+a,-y,x-a,-y,-x+a,y]).endFill()
+  g.beginFill(0xf0dfff,.16).drawPolygon([x,y-a,x-a,y,-x+a,y,x,y*.38]).endFill()
+  g.beginFill(0xffffff,.2).drawPolygon([x-a,-y,x,-y+a,x-a*2,-y+a*.5]).endFill()
+  return g
+}
+function crystal(face,w,h,text,size=34,on=false){
+  face.addChild(facet(w,h,on))
+  const l=label(text,{size,w:w-20,h:h-6,min:15,font:'DB',color:on?'#fff1bc':'#fffaff'})
+  l.view.position.set(10-w/2,3-h/2);face.addChild(l.view)
+  return face
+}
+function localLabel(ru,en,ja,es){return ({ru,en,ja,es})[getLang()]||en}
+
+function diamond(x,y,r){
+ const g=new PIXI.Graphics().lineStyle(3,0xe4ceff).beginFill(0x684899).drawPolygon([-r,0,0,-r,r,0,0,r]).endFill()
+ g.lineStyle(0).beginFill(0xc6a6ec).drawPolygon([-r,0,0,-r,0,0]).endFill()
+ g.lineStyle(2,0xfff4ff).drawPolygon([-r*.6,0,0,-r*.6,r*.6,0,0,r*.6]);g.position.set(x,y);return g
 }

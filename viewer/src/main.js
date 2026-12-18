@@ -101,6 +101,10 @@ const openingReady = (opening && !opening.hidden) ? new Promise(resolve => {
     window.removeEventListener('keydown', onKey, true);
     window.ReCollectioNAndroid?.setKeepScreenOn?.(false);
     releaseMedia(video);
+    if (startup && !('skipped' in startup.dataset)) {
+      delete startup.dataset.waiting;
+      startup.dataset.started = performance.now();
+    }
     const done = () => { opening.remove(); resolve(); };
     if (matchMedia('(prefers-reduced-motion: reduce)').matches) done();
     else opening.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 220, fill: 'forwards' }).finished.then(done, done);

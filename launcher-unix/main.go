@@ -29,7 +29,7 @@ import (
 	"time"
 )
 
-var launcherVersion = "0.5.1"
+var launcherVersion = "0.5.2"
 
 const (
 	defaultPort        = 52953

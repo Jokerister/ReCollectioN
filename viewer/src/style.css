@@ -473,3 +473,10 @@ html[lang="ja"] #startup[data-skipped] .startup-loading[lang="ja"] { display: bl
   background: rgba(255, 255, 255, 0.08);
   color: #ece8f7;
 }
+
+#picview.voices .pv-voices{top:auto;left:50%;right:auto;transform:translateX(-50%);bottom:calc(74px + env(safe-area-inset-bottom));width:min(94%,680px);max-height:34%;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));background:#241832eb;gap:7px;border:1px solid #ba9cdd;border-radius:14px;padding:0 12px 12px;box-sizing:border-box}
+#picview.voices .pv-next{right:10px}
+#picview .pv-voices button{min-height:42px;height:auto;white-space:normal;padding:7px 12px;justify-content:center;text-align:center}
+#picview .voiceTabs{position:sticky;top:0;display:flex;gap:8px;padding:9px 0;background:#241832;grid-column:1/-1;z-index:2}
+#picview .voiceTabs button{flex:1}#picview .voiceTabs .selected{background:linear-gradient(#9b7bcd,#654499)}
+#picview .pv-bar .pv-fav{color:#ffbbd4;min-width:36px}
