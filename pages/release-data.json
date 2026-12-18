@@ -1,58 +1,80 @@
 {
-  "generated_at": "2026-12-17T17:09:06Z",
-  "tag_name": "v0.4.19",
-  "name": "ReCollectioN v0.4.19 / Android v0.2.19 \u2014 In-App Android Updates & Launcher Notices",
-  "published_at": "2026-12-17T17:09:06Z",
-  "html_url": "https://github.com/Jokerister/ReCollectioN/releases/tag/v0.4.19",
-  "body": "> [!IMPORTANT]\n> **Android users:** Download `ReCollectioN-Android-0.2.19.apk` and install it **directly over your existing app** (do **NOT** uninstall \u2014 your saves and local game files stay intact) to receive all recent engine & audio fixes and unlock automatic in-app APK updates going forward.\n\n### What's New in ReCollectioN v0.4.19 / Android v0.2.19\n\n- **In-App Android APK Updates:** Android launcher now automatically detects newer APK releases via the release catalog, downloads & verifies SHA-256 hashes in the foreground service, guides one-time Android install permission setup, and launches Android's package installer directly when you tap **Update**.\n- **Server-Driven Launcher Notices (Windows & Android):** Added support for optional localized announcement banners in the launcher UI.\n- **In-Game Upgrade Prompt for v0.2.18 Android Users:** Users updating the Add-On on `v0.2.18` now see a clear localized upgrade notice reminding them to install `v0.2.19` over their existing app.\n",
+  "generated_at": "2026-12-18T00:12:17Z",
+  "tag_name": "v0.5.2",
+  "name": "ReCollectioN v0.5.2 / Android v0.2.22 — In-Game UI Redesign & Gallery Overhaul",
+  "published_at": "2026-12-18T00:09:27Z",
+  "html_url": "https://github.com/Jokerister/ReCollectioN/releases/tag/v0.5.2",
+  "body": "## What's New in v0.5.2 / Android v0.2.22\n\n- **Redesigned in-game HUD & dialogue tools**: dark crystal stat cards with inline gain/loss delta animation, compact crystal reading bar, `JP` toggle for bilingual lines (with hold `J` peek & `V` voice replay), and numbered choice buttons.\n- **Refreshed main menu & pause/save screens**: compact left-side menu with crystal icons grouped directly below the Continue autosave card, large save preview cards, and quick-save/quick-load slot preview (`F5`/`F9`) in the pause menu.\n- **Overhauled Gallery**: top tabs (**Cards**, **Crystals**, **Favorites**, **Music**), rarity filters (`All`, `★`, `★★`, `★★★`), 3-column card grid with bottom star badges, cover-art music deck, and 2-column card voice panel with a separate Battle tab.\n- **Additional UI polish**: variable-height dark backlog cards, diamond sliders in Settings, golden continue highlight & lock conditions on Episodes, gradient-shaded titles on Chart nodes, and live character/background preview before applying.\n- **Bug fixes**: fixed stuck mouse drag scrolling when clicking characters in the Gallery (`ScrollList`), and eliminated the brief main-menu flash between the opening video and the startup splash screen.",
   "assets": [
     {
       "name": "feed.json",
-      "size": 2223,
-      "browser_download_url": "https://github.com/Jokerister/ReCollectioN/releases/download/v0.4.19/feed.json"
+      "size": 2215,
+      "browser_download_url": "https://github.com/Jokerister/ReCollectioN/releases/download/v0.5.2/feed.json"
     },
     {
-      "name": "ReCollectioN-0.4.19-macOS-Linux-Browser.zip",
-      "size": 7258895,
-      "browser_download_url": "https://github.com/Jokerister/ReCollectioN/releases/download/v0.4.19/ReCollectioN-0.4.19-macOS-Linux-Browser.zip",
-      "sha256": "dc491d384d9baca2b7fb69848f0e5620e156f4ce039fffd5b65fd150facd79cd"
+      "name": "ReCollectioN-0.5.2-macOS-Linux-Browser.zip",
+      "size": 10409415,
+      "browser_download_url": "https://github.com/Jokerister/ReCollectioN/releases/download/v0.5.2/ReCollectioN-0.5.2-macOS-Linux-Browser.zip",
+      "sha256": "3f49fbca9067e3fb56dd9cc72da0cdb8340df43011abc494fb48053d0c8d6e3c"
     },
     {
-      "name": "ReCollectioN-0.4.19-macOS-Linux-Browser.zip.sha256",
-      "size": 111,
-      "browser_download_url": "https://github.com/Jokerister/ReCollectioN/releases/download/v0.4.19/ReCollectioN-0.4.19-macOS-Linux-Browser.zip.sha256"
+      "name": "ReCollectioN-0.5.2-macOS-Linux-Browser.zip.sha256",
+      "size": 110,
+      "browser_download_url": "https://github.com/Jokerister/ReCollectioN/releases/download/v0.5.2/ReCollectioN-0.5.2-macOS-Linux-Browser.zip.sha256"
     },
     {
-      "name": "ReCollectioN-0.4.19-win-x64.zip",
-      "size": 86836729,
-      "browser_download_url": "https://github.com/Jokerister/ReCollectioN/releases/download/v0.4.19/ReCollectioN-0.4.19-win-x64.zip",
-      "sha256": "e953325b0603e208499b31402a5a0c9366ca874fe4902f10c546b690151f8c70"
+      "name": "ReCollectioN-0.5.2-win-x64.zip",
+      "size": 89986417,
+      "browser_download_url": "https://github.com/Jokerister/ReCollectioN/releases/download/v0.5.2/ReCollectioN-0.5.2-win-x64.zip",
+      "sha256": "e496aaae015dc2a70a3142229826689c38836c1b132b6593bac13eebf37e6d95"
     },
     {
-      "name": "ReCollectioN-0.4.19-win-x64.zip.sha256",
+      "name": "ReCollectioN-0.5.2-win-x64.zip.sha256",
+      "size": 98,
+      "browser_download_url": "https://github.com/Jokerister/ReCollectioN/releases/download/v0.5.2/ReCollectioN-0.5.2-win-x64.zip.sha256"
+    },
+    {
+      "name": "ReCollectioN-AddOn-0.5.2.zip",
+      "size": 10252455,
+      "browser_download_url": "https://github.com/Jokerister/ReCollectioN/releases/download/v0.5.2/ReCollectioN-AddOn-0.5.2.zip"
+    },
+    {
+      "name": "ReCollectioN-Android-0.2.22.apk",
+      "size": 1550528,
+      "browser_download_url": "https://github.com/Jokerister/ReCollectioN/releases/download/v0.5.2/ReCollectioN-Android-0.2.22.apk",
+      "sha256": "e30961f0017ff50aac4e03e04b0bc0a1281c67aa598c40aff7d60d2883ce77b5"
+    },
+    {
+      "name": "ReCollectioN-Android-0.2.22.apk.sha256",
       "size": 99,
-      "browser_download_url": "https://github.com/Jokerister/ReCollectioN/releases/download/v0.4.19/ReCollectioN-0.4.19-win-x64.zip.sha256"
+      "browser_download_url": "https://github.com/Jokerister/ReCollectioN/releases/download/v0.5.2/ReCollectioN-Android-0.2.22.apk.sha256"
     },
     {
-      "name": "ReCollectioN-AddOn-0.4.19.zip",
-      "size": 7102195,
-      "browser_download_url": "https://github.com/Jokerister/ReCollectioN/releases/download/v0.4.19/ReCollectioN-AddOn-0.4.19.zip"
+      "name": "ReCollectioN-Launcher-0.5.2.zip",
+      "size": 77397503,
+      "browser_download_url": "https://github.com/Jokerister/ReCollectioN/releases/download/v0.5.2/ReCollectioN-Launcher-0.5.2.zip"
     },
     {
-      "name": "ReCollectioN-Android-0.2.19.apk",
-      "size": 1542338,
-      "browser_download_url": "https://github.com/Jokerister/ReCollectioN/releases/download/v0.4.19/ReCollectioN-Android-0.2.19.apk",
-      "sha256": "ebe6491d7ec23ef7b016e5449c4377ddcf7587d99ceb13021ebaa36da3ed0964"
+      "name": "ReCollectioN-linux-x64.AppImage",
+      "size": 3287544,
+      "browser_download_url": "https://github.com/Jokerister/ReCollectioN/releases/download/v0.5.2/ReCollectioN-linux-x64.AppImage",
+      "sha256": "efda7d1c629ea94eb20a47ebbe274a4bb391a9c1175814a4ef4bfdaea4d9fcc1"
     },
     {
-      "name": "ReCollectioN-Android-0.2.19.apk.sha256",
+      "name": "ReCollectioN-linux-x64.AppImage.sha256",
+      "size": 98,
+      "browser_download_url": "https://github.com/Jokerister/ReCollectioN/releases/download/v0.5.2/ReCollectioN-linux-x64.AppImage.sha256"
+    },
+    {
+      "name": "ReCollectioN-macos-universal.dmg",
+      "size": 5668415,
+      "browser_download_url": "https://github.com/Jokerister/ReCollectioN/releases/download/v0.5.2/ReCollectioN-macos-universal.dmg",
+      "sha256": "946a2e54e3dff856ff62c058121629d3a4346852d93a6f0635fe838ab0830a07"
+    },
+    {
+      "name": "ReCollectioN-macos-universal.dmg.sha256",
       "size": 99,
-      "browser_download_url": "https://github.com/Jokerister/ReCollectioN/releases/download/v0.4.19/ReCollectioN-Android-0.2.19.apk.sha256"
-    },
-    {
-      "name": "ReCollectioN-Launcher-0.4.19.zip",
-      "size": 77398335,
-      "browser_download_url": "https://github.com/Jokerister/ReCollectioN/releases/download/v0.4.19/ReCollectioN-Launcher-0.4.19.zip"
+      "browser_download_url": "https://github.com/Jokerister/ReCollectioN/releases/download/v0.5.2/ReCollectioN-macos-universal.dmg.sha256"
     }
   ]
 }

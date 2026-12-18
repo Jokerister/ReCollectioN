@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="dark">
-  <title>ReCollectioN — Re:Zero Lost in Memories (JP · EN · RU)</title>
-  <meta name="description" content="Fan-made Windows, Android, macOS, and Linux/Steam Deck story viewer for Re:Zero Lost in Memories with Japanese, English, and Russian localization.">
+  <title>ReCollectioN — Re:Zero Lost in Memories (JP · EN · RU · ES)</title>
+  <meta name="description" content="Fan-made Windows, Android, macOS, and Linux/Steam Deck story viewer for Re:Zero Lost in Memories with Japanese, English, Russian, and Spanish (LatAm) localization. No copyrighted game assets are hosted here or in the GitHub repository.">
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 108 108'%3E%3Cpath fill='%23191126' d='M12,0H96Q108,0 108,12V96Q108,108 96,108H12Q0,108 0,96V12Q0,0 12,0Z'/%3E%3Cpath fill='none' stroke='%23886390' stroke-width='2.5' d='M54,7L101,54L54,101L7,54Z'/%3E%3Cpath fill='%23F5BADB' d='M32,29H56C69,29 77,36 77,48C77,57 72,63 65,66L78,82H65L51,65H43V82H32ZM43,39V55H56C63,55 66,53 66,47C66,42 63,39 56,39Z'/%3E%3Cpath fill='%23F6CF7E' d='M54,13L59,20L54,27L49,20Z'/%3E%3C/svg%3E">
   <style>
     :root {
@@ -368,13 +368,25 @@
     }
 
     .legal {
-      border-color: rgba(245, 186, 219, 0.28);
-      font-size: 13px;
+      border-color: rgba(245, 186, 219, 0.38);
+      background: linear-gradient(180deg, rgba(42, 22, 48, 0.88), rgba(25, 17, 38, 0.9));
+      font-size: 13.5px;
       color: var(--muted);
+    }
+    .legal-top {
+      padding: 15px 20px;
+      border-left: 3px solid var(--pink);
     }
     .legal strong { color: var(--text); }
     .legal a { color: var(--pink); text-decoration: none; }
     .legal a:hover { text-decoration: underline; }
+    .credits-card {
+      padding: 15px 20px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .credits-card a { color: var(--pink); text-decoration: none; }
+    .credits-card a:hover { text-decoration: underline; }
 
     footer {
       margin-top: 18px;
@@ -430,6 +442,11 @@
     </div>
   </section>
 
+  <section class="card legal legal-top" aria-label="Copyright and local data notice">
+    <h2 class="section-title" id="legalTitle" style="margin-bottom:6px;"></h2>
+    <p id="legalBody" style="margin:0;"></p>
+  </section>
+
   <section class="card spotlight" aria-label="Recommended download">
     <div class="detected-row">
       <p class="detected-label" id="detectedLabel"></p>
@@ -458,11 +475,11 @@
     <article class="feat"><h3 id="f2t"></h3><p id="f2b"></p></article>
     <article class="feat"><h3 id="f3t"></h3><p id="f3b"></p></article>
     <article class="feat"><h3 id="f4t"></h3><p id="f4b"></p></article>
+    <article class="feat"><h3 id="f5t"></h3><p id="f5b"></p></article>
+    <article class="feat"><h3 id="f6t"></h3><p id="f6b"></p></article>
   </section>
 
-  <section class="card legal">
-    <h2 class="section-title" id="legalTitle"></h2>
-    <p id="legalBody" style="margin:0 0 8px;"></p>
+  <section class="card credits-card">
     <p id="creditsBody" style="margin:0;"></p>
   </section>
 
@@ -482,7 +499,7 @@ const ONE_DAY_MS = 24 * 60 * 60 * 1000;
 const COPY = {
   en: {
     brandSub: 'Re:Zero Lost in Memories · Offline Story Viewer',
-    heroSub: 'A fan-made Windows, Android, macOS, and Linux / Steam Deck story viewer featuring full Japanese, English, and Russian localization, 1080p HD cutscenes, and redesigned launchers.',
+    heroSub: 'A fan-made Windows, Android, macOS, and Linux / Steam Deck story viewer featuring full Japanese, English, Russian, and Spanish (LatAm) localization, a redesigned crystal UI, 1080p HD cutscenes, and native launchers.',
     recommendedFor: 'Recommended for ',
     detected: 'Detected ',
     chooseBelow: 'Choose your platform below',
@@ -495,14 +512,18 @@ const COPY = {
     thisDevice: 'This device',
     download: 'Download',
     releasePage: 'Releases ↗',
-    f1t: 'Japanese · English · Russian',
-    f1b: 'All 724 story, event, and side sections translated into EN & RU with instant JP/EN/RU switching, hold-J Japanese peek, and dual-language backlog.',
-    f2t: '1080p HD Video & Bilingual Subtitles',
-    f2b: 'Optional high-definition anime cutscene support with synced English & Russian subtitles and smooth story overlay playback.',
-    f3t: 'Android 9:16 Portrait & Touch Controls',
-    f3b: 'Full-screen 9:16 vertical mode on phones (switching to 3:4 in landscape), swipe gestures, background audio resume, and Home character dragging.',
-    f4t: 'In-App Updates & Save Portability',
-    f4b: 'Update translations and launcher/APK releases directly inside the launcher, and move progress across PC, Android, and Browser via JSON save export.',
+    f1t: '4 Languages: JP · EN · RU · ES (LatAm)',
+    f1b: 'All 724 story, event, and side sections localized into English, Russian, and Latin American Spanish with instant switching, on-screen JP bilingual toggle, hold-J peek, V voice replay, and dual-language backlog.',
+    f2t: 'Redesigned Crystal UI & Reading Controls',
+    f2b: 'Dark-crystal stat panel with inline gain/loss animations, compact reading bar, streamlined main menu with autosave preview, pause/save preview cards (F5/F9), diamond sliders, and live Home character & background preview.',
+    f3t: 'Overhauled Gallery, Voices & Music Deck',
+    f3b: 'Tabbed Gallery (Cards, Crystals, Favorites, Music) with rarity filters (★–★★★), 3-column card grid, 2-column card voice panel with Battle tab, and cover-art BGM player.',
+    f4t: '1080p HD Cutscenes & Synced Subtitles',
+    f4b: 'Optional 1080p HD anime cutscene pack with synced subtitles, smooth story overlay playback, and the anime opening video on launch.',
+    f5t: 'Native Launchers & Android 9:16 Mode',
+    f5b: 'Native apps for Windows, macOS (.dmg), Linux / Steam Deck (.AppImage), portable Browser edition, and Android 9:16 portrait mode with swipe gestures and background audio handling.',
+    f6t: 'In-App Updates & Save Portability',
+    f6b: 'Update translations and launcher/APK releases directly inside the launcher, and move progress across PC, Android, and Browser via JSON save export.',
     legalTitle: 'Copyright & Local Data Notice',
     legalBody: '<strong>No copyrighted game assets are hosted here or in the GitHub repository.</strong> ReCollectioN contains only original viewer code, launchers, tooling, and fan-made localizations, and operates strictly using local game data (<code>viewer/public</code>) provided on the user’s own device.',
     creditsBody: 'Built on the upstream preservation viewer by <a href="https://github.com/Kumiko7/rezelos-port" target="_blank" rel="noopener">Kumiko7</a>, with English anime subtitle references by <a href="https://github.com/fpqc/rezero-lim-en" target="_blank" rel="noopener">fpqc (CC0-1.0)</a>.',
@@ -549,7 +570,7 @@ const COPY = {
   },
   ru: {
     brandSub: 'Re:Zero Lost in Memories · Офлайн-вьювер',
-    heroSub: 'Фанатский офлайн-вьювер для Windows, Android, macOS и Linux / Steam Deck с полным переводом на русский и английский (плюс оригинальный японский), поддержкой HD-видео 1080p и удобными лаунчерами.',
+    heroSub: 'Фанатский офлайн-вьювер для Windows, Android, macOS и Linux / Steam Deck с полным переводом на русский, английский и испанский (LatAm) + японский оригинал, обновлённым интерфейсом, 1080p HD-видео и нативными лаунчерами.',
     recommendedFor: 'Рекомендуется для ',
     detected: 'Обнаружено: ',
     chooseBelow: 'Выберите платформу ниже',
@@ -562,14 +583,18 @@ const COPY = {
     thisDevice: 'Ваше устройство',
     download: 'Скачать',
     releasePage: 'Релизы ↗',
-    f1t: 'Японский · Английский · Русский',
-    f1b: 'Переведены все 724 секции (основной сюжет, ивенты и побочные истории) с мгновенным переключением JP/EN/RU, подглядыванием японского по клавише J и двуязычным бэклогом.',
-    f2t: '1080p HD-видео и субтитры EN/RU',
-    f2b: 'Опциональные 1080p HD-ролики из аниме с синхронизированными русскими и английскими субтитрами прямо внутри сюжетных сцен.',
-    f3t: 'Android 9:16 и жестовое управление',
-    f3b: 'Адаптивный портретный формат 9:16 на смартфонах (и 3:4 в альбоме), свайпы, пауза/возобновление звука при сворачивании и перемещение персонажей на главном экране.',
-    f4t: 'Обновления внутри приложения и перенос сейвов',
-    f4b: 'Обновляйте перевод и саму программу прямо из лаунчера, а сохранения легко переносятся между ПК, браузером и Android через JSON.',
+    f1t: '4 языка: JP · EN · RU · ES (LatAm)',
+    f1b: 'Переведены все 724 секции (сюжет, ивенты и побочные истории) на русский, английский и испанский (LatAm) с мгновенным переключением, кнопкой JP для двуязычных реплик, удержанием J, повтором голоса по V и двуязычным журналом.',
+    f2t: 'Обновлённый кристальный интерфейс',
+    f2b: 'Тёмная панель характеристик с анимацией прибавки, компактная панель чтения, единый блок главного меню, карточки предпросмотра сохранений и паузы (F5/F9), ромбовидные ползунки и предпросмотр персонажа с фоном.',
+    f3t: 'Новая галерея, голоса и саундтрек',
+    f3b: 'Вкладки «Карты», «Кристаллы», «Избранное» и «Музыка», фильтры редкости (★–★★★), сетка 3 в ряд, двухколоночная панель голосов с боевыми репликами и музыкальный плеер с обложкой.',
+    f4t: '1080p HD-видео и субтитры',
+    f4b: 'Опциональные 1080p HD-ролики из аниме с синхронизированными субтитрами внутри сюжетных сцен и опенинг при запуске игры.',
+    f5t: 'Нативные лаунчеры и Android 9:16',
+    f5b: 'Нативные сборки для Windows, macOS (.dmg), Linux / Steam Deck (.AppImage), браузерная версия и Android 9:16 с жестами и корректной паузой звука.',
+    f6t: 'Обновления внутри приложения и сейвы',
+    f6b: 'Обновляйте переводы и сам лаунчер/APK прямо внутри приложения, а прогресс легко переносится между ПК, Android и браузером через JSON.',
     legalTitle: 'Авторские права и локальные данные',
     legalBody: '<strong>Никаких защищённых авторским правом материалов игры здесь и в репозитории нет.</strong> ReCollectioN содержит только оригинальный код вьювера, лаунчеры, инструменты и фанатские текстовые переводы, и работает исключительно с локальной папкой игры (<code>viewer/public</code>), предоставляемой самим пользователем.',
     creditsBody: 'На базе вьювера сохранения игры от <a href="https://github.com/Kumiko7/rezelos-port" target="_blank" rel="noopener">Kumiko7</a>; английские субтитры аниме-клипов — <a href="https://github.com/fpqc/rezero-lim-en" target="_blank" rel="noopener">fpqc (CC0-1.0)</a>.',
@@ -616,7 +641,7 @@ const COPY = {
   },
   ja: {
     brandSub: 'リゼロス · オフラインストーリービューアー',
-    heroSub: 'Windows / Android / macOS / Linux・Steam Deck 対応の非公式オフラインビューアー。日本語・英語・ロシア語の3言語切替や1080p HD動画再生に対応しています。',
+    heroSub: 'Windows / Android / macOS / Linux・Steam Deck 対応の非公式オフラインビューアー。日本語・英語・ロシア語・スペイン語（中南米）の4言語切替、刷新されたUI、1080p HD動画再生に対応しています。',
     recommendedFor: 'お使いの環境向け: ',
     detected: '検出された環境: ',
     chooseBelow: '下のリストからプラットフォームを選択してください',
@@ -629,14 +654,18 @@ const COPY = {
     thisDevice: '現在の端末',
     download: 'ダウンロード',
     releasePage: 'リリース ↗',
-    f1t: '日本語・英語・ロシア語に対応',
-    f1b: '全724セクションをEN/RU翻訳し、JP/EN/RUをいつでも切り替え可能。Jキー長押しでの原文表示や2言語バックログにも対応。',
-    f2t: '1080p HD動画と2言語字幕',
-    f2b: '高画質アニメ動画と同期した英語・ロシア語字幕の再生に対応しています。',
-    f3t: 'Android 9:16縦画面・タッチ操作',
-    f3b: 'スマホ縦画面に最適化した9:16表示（横画面で3:4に自動切替）、スワイプ操作、バックグラウンド復帰に対応。',
-    f4t: 'アプリ内アップデート・セーブ移行',
-    f4b: 'ランチャー内から翻訳・本体の更新が可能。JSON形式でPC/Android間のセーブデータ移行も行えます。',
+    f1t: '4言語対応: JP · EN · RU · ES',
+    f1b: '全724セクションを英語・ロシア語・スペイン語（中南米）に翻訳。画面上のJP切替、Jキー長押し原文表示、Vキー音声再生、2言語バックログに対応。',
+    f2t: '刷新されたクリスタルUI・読書機能',
+    f2b: 'ダーククリスタル仕様のステータス表示＆増減アニメ、コンパクトな読書バー、サムネイル付きセーブ/ポーズ画面（F5/F9）、背景・キャラのライブプレビュー。',
+    f3t: '新ギャラリー・ボイス・BGMプレイヤー',
+    f3b: 'カード・記憶結晶・お気に入り・音楽タブ、レアリティ絞り込み（★〜★★★）、戦闘ボイス別タブ付きの2列ボイスパネル、ジャケット付きBGMプレイヤーを搭載。',
+    f4t: '1080p HD動画と同期字幕',
+    f4b: '高画質アニメ動画と同期字幕の再生、起動時オープニング動画に対応しています。',
+    f5t: '各OSネイティブ版・Android 9:16',
+    f5b: 'Windows / macOS (.dmg) / Linux・Steam Deck (.AppImage) / ブラウザー版と、スマホ縦画面9:16＋スワイプ操作対応のAndroid版を提供。',
+    f6t: 'アプリ内アップデート・セーブ移行',
+    f6b: 'ランチャー内から翻訳・本体の更新が可能。JSON形式でPC/Android間のセーブデータ移行も行えます。',
     legalTitle: '著作権およびローカルデータについて',
     legalBody: '<strong>このサイトおよびリポジトリには著作権で保護されたゲームデータは一切含まれていません。</strong> ReCollectioN はオリジナルのビューアー、ランチャー、ツール、翻訳データのみで構成され、ユーザー自身が用意したローカルのゲームファイル（<code>viewer/public</code>）を使用して動作します。',
     creditsBody: 'ベースビューアー: <a href="https://github.com/Kumiko7/rezelos-port" target="_blank" rel="noopener">Kumiko7 (rezelos-port)</a> · 字幕参照: <a href="https://github.com/fpqc/rezero-lim-en" target="_blank" rel="noopener">fpqc (CC0-1.0)</a>',
@@ -683,7 +712,7 @@ const COPY = {
   },
   es: {
     brandSub: 'Re:Zero Lost in Memories · Visor de historia sin conexión',
-    heroSub: 'Visor de historia hecho por fans para Windows, Android, macOS y Linux / Steam Deck con traducción completa al español, inglés y ruso (además del japonés original), escenas animadas en 1080p HD y lanzadores renovados.',
+    heroSub: 'Visor de historia hecho por fans para Windows, Android, macOS y Linux / Steam Deck con traducción completa al español (LatAm), inglés y ruso + japonés original, interfaz cristalina renovada, videos 1080p HD y lanzadores nativos.',
     recommendedFor: 'Recomendado para ',
     detected: 'Detectado: ',
     chooseBelow: 'Elige tu plataforma abajo',
@@ -696,14 +725,18 @@ const COPY = {
     thisDevice: 'Este dispositivo',
     download: 'Descargar',
     releasePage: 'Lanzamientos ↗',
-    f1t: 'Japonés · Inglés · Ruso · Español',
-    f1b: 'Las 724 secciones de historia, eventos y extras traducidas con cambio instantáneo de idioma, vista rápida del japonés con la tecla J e historial bilingüe.',
-    f2t: 'Video 1080p HD y subtítulos sincronizados',
-    f2b: 'Soporte opcional de videos del anime en alta definición con subtítulos sincronizados dentro de las escenas de historia.',
-    f3t: 'Android 9:16 y controles táctiles',
-    f3b: 'Modo vertical 9:16 en teléfonos (cambia a 3:4 en horizontal), gestos táctiles, reanudación de audio y ajuste de personajes en el menú.',
-    f4t: 'Actualizaciones en la app y partidas portables',
-    f4b: 'Actualiza traducciones y lanzadores/APK dentro de la propia aplicación, y mueve tus partidas entre PC, Android y navegador en formato JSON.',
+    f1t: '4 idiomas: JP · EN · RU · ES (LatAm)',
+    f1b: 'Las 724 secciones de historia, eventos y extras traducidas al español (LatAm), inglés y ruso con cambio instantáneo, botón JP bilingüe, vista rápida con J, repetición de voz con V e historial bilingüe.',
+    f2t: 'Interfaz cristalina y controles de lectura',
+    f2b: 'Panel oscuro de atributos con animaciones de puntos, barra de lectura compacta, menú principal optimizado, tarjetas de vista previa en pausa/guardado (F5/F9) y vista previa de personaje y fondo.',
+    f3t: 'Galería renovada, voces y reproductor BGM',
+    f3b: 'Pestañas de Cartas, Cristales, Favoritas y Música, filtros de rareza (★–★★★), panel de voces en 2 columnas con pestaña de Batalla y reproductor musical con portada.',
+    f4t: 'Video 1080p HD y subtítulos sincronizados',
+    f4b: 'Soporte opcional de videos del anime en 1080p HD con subtítulos sincronizados dentro de la historia y video de apertura al iniciar.',
+    f5t: 'Lanzadores nativos y Android 9:16',
+    f5b: 'Apps nativas para Windows, macOS (.dmg), Linux / Steam Deck (.AppImage), edición navegador y modo vertical 9:16 en Android con gestos táctiles.',
+    f6t: 'Actualizaciones en la app y partidas portables',
+    f6b: 'Actualiza traducciones y lanzadores/APK dentro de la propia aplicación, y mueve tus partidas entre PC, Android y navegador en formato JSON.',
     legalTitle: 'Derechos de autor y archivos locales',
     legalBody: '<strong>Ni este sitio ni el repositorio de GitHub alojan archivos del juego con derechos de autor.</strong> ReCollectioN contiene únicamente el código del visor, lanzadores, herramientas y traducciones hechas por fans, y funciona exclusivamente con los archivos locales del juego (<code>viewer/public</code>) proporcionados por el usuario.',
     creditsBody: 'Basado en el visor de preservación de <a href="https://github.com/Kumiko7/rezelos-port" target="_blank" rel="noopener">Kumiko7</a>, con referencias de subtítulos de <a href="https://github.com/fpqc/rezero-lim-en" target="_blank" rel="noopener">fpqc (CC0-1.0)</a>.',
@@ -818,6 +851,8 @@ function render() {
   document.getElementById('f2t').textContent = t.f2t; document.getElementById('f2b').textContent = t.f2b;
   document.getElementById('f3t').textContent = t.f3t; document.getElementById('f3b').textContent = t.f3b;
   document.getElementById('f4t').textContent = t.f4t; document.getElementById('f4b').textContent = t.f4b;
+  document.getElementById('f5t').textContent = t.f5t; document.getElementById('f5b').textContent = t.f5b;
+  document.getElementById('f6t').textContent = t.f6t; document.getElementById('f6b').textContent = t.f6b;
   document.getElementById('legalTitle').textContent = t.legalTitle;
   document.getElementById('legalBody').innerHTML = t.legalBody;
   document.getElementById('creditsBody').innerHTML = t.creditsBody;
@@ -961,8 +996,6 @@ async function loadRelease() {
     if (res.ok) {
       currentRelease = await res.json();
       render();
-      const ageMs = currentRelease?.generated_at ? Date.now() - Date.parse(currentRelease.generated_at) : ONE_DAY_MS + 1;
-      if (Number.isFinite(ageMs) && ageMs < ONE_DAY_MS) return;
     }
   } catch {}
 
@@ -971,8 +1004,11 @@ async function loadRelease() {
       headers: { Accept: 'application/vnd.github+json' },
     });
     if (res.ok) {
-      currentRelease = await res.json();
-      render();
+      const live = await res.json();
+      if (live && live.tag_name && live.tag_name !== currentRelease?.tag_name) {
+        currentRelease = live;
+        render();
+      }
     }
   } catch {}
 }
