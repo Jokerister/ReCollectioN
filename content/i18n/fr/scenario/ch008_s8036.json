@@ -1,0 +1,679 @@
+{
+  "88839": {
+    "t": "――――",
+    "c": "Subaru"
+  },
+  "82571": {
+    "t": "――――",
+    "c": "???"
+  },
+  "28794": {
+    "t": "――――",
+    "c": "???"
+  },
+  "17653": {
+    "t": "――――",
+    "c": "Emilia"
+  },
+  "24025": {
+    "t": "――――",
+    "c": "Wilhelm"
+  },
+  "62674": {
+    "t": "――――",
+    "c": "Vespal"
+  },
+  "85644": {
+    "t": "――――",
+    "c": "Vespal"
+  },
+  "31701": {
+    "t": "――――",
+    "c": "Subaru"
+  },
+  "67131": {
+    "t": "――――",
+    "c": "???"
+  },
+  "21451": {
+    "t": "――――",
+    "c": "Subaru"
+  },
+  "66495": {
+    "t": "――――",
+    "c": "Subaru"
+  },
+  "1": {
+    "t": "--Le matin se lève sur les hauts plateaux de Robos. Subaru et les autres parviendront-ils à voir le tableau complet de ce champ de bataille... ?"
+  },
+  "2": {
+    "t": "--Matin dans une grotte près du sommet des hauts plateaux de Robos"
+  },
+  "3": {
+    "t": "La forteresse au sommet a été entièrement sécurisée par l'Alliance Demi-Humaine cette nuit.",
+    "c": "Wilhelm"
+  },
+  "4": {
+    "t": "Il semble que l'Armée royale se soit désormais retirée au pied de la montagne, du côté opposé à celui que nous avons emprunté, et qu'elle organise une unité pour attaquer la forteresse une nouvelle fois.",
+    "c": "Wilhelm"
+  },
+  "5": {
+    "t": "En entendant le rapport de Wilhelm à son retour de reconnaissance, Subaru et les autres poussèrent un soupir."
+  },
+  "6": {
+    "t": "Une autre immense bataille comme celle d'hier est sur le point de recommencer... ?",
+    "c": "Subaru"
+  },
+  "7": {
+    "t": "Honnêtement, je pensais qu'un vrai champ de bataille ne serait pas aussi intense.",
+    "c": "Subaru"
+  },
+  "8": {
+    "t": "En effet. Même ainsi, les hauts plateaux de Robos ont toujours été un champ de bataille d'une durée d'affrontements effroyablement longue comparé aux autres...",
+    "c": "Wilhelm"
+  },
+  "9": {
+    "t": "Il serait juste de dire que ce que ces deux-là vivent, c'est les huit années de la Guerre Demi-Humaine condensées en vie de tous les jours.",
+    "c": "Wilhelm"
+  },
+  "10": {
+    "t": "Quand Melio-san a dit que nous comprendrions en regardant leur combat... a-t-il voulu dire quelque chose qui va se produire à partir de maintenant ?",
+    "c": "Rem"
+  },
+  "11": {
+    "t": "Probablement. J'ai le sentiment que quelque chose d'autre est sur le point d'arriver.",
+    "c": "Subaru"
+  },
+  "12": {
+    "t": "À l'unanimité, Subaru et les autres conclurent qu'ils devaient observer la situation en silence jusqu'à ce qu'elle se joue."
+  },
+  "13": {
+    "t": "D'ailleurs, il y avait une chose qui me tracassait.",
+    "c": "Wilhelm"
+  },
+  "14": {
+    "t": "C'est quoi ?",
+    "c": "Subaru"
+  },
+  "15": {
+    "t": "Le canon à pierre magique, qui aurait dû être braqué vers le sud, était pointé à l'ouest.",
+    "c": "Wilhelm"
+  },
+  "16": {
+    "t": "S'il devait bloquer une future avancée de l'armée royale, il devrait être orienté vers le nord...",
+    "c": "Wilhelm"
+  },
+  "17": {
+    "t": "À l'ouest, dis-tu... Il y avait cette falaise... ?",
+    "c": "Subaru"
+  },
+  "18": {
+    "t": "Vous êtes bien renseigné.",
+    "c": "Wilhelm"
+  },
+  "19": {
+    "t": "Ah non, Melio m'a tout expliqué sur la disposition des hauts plateaux de Robos quand nous étions ensemble—",
+    "c": "Subaru"
+  },
+  "20": {
+    "t": "Ce qui arrive maintenant... pourrait venir de la falaise ?",
+    "c": "Subaru"
+  },
+  "21": {
+    "t": "--Je vais faire un tour de patrouille. Restez ici, tout le monde, s'il vous plaît.",
+    "c": "Wilhelm"
+  },
+  "22": {
+    "t": "Tu as remarqué quelque chose ?",
+    "c": "Subaru"
+  },
+  "23": {
+    "t": "Non, rien que je saurais mettre en mots. Juste un vague pressentiment.",
+    "c": "Wilhelm"
+  },
+  "24": {
+    "t": "Un pressentiment, dis-tu... ?",
+    "c": "Subaru"
+  },
+  "25": {
+    "t": "J'espère que ce n'est que mon imagination.",
+    "c": "Wilhelm"
+  },
+  "26": {
+    "t": "En regardant Wilhelm sortir, le silence s'installa dans la grotte."
+  },
+  "27": {
+    "t": "Rester assise à ne rien faire est épuisant, à sa propre manière.",
+    "c": "Emilia"
+  },
+  "28": {
+    "t": "Rem aurait aimé préparer au moins un repas à Subaru-kun.",
+    "c": "Rem"
+  },
+  "29": {
+    "t": "Ayant grandi à la montagne, je suis tout à fait habile pour récolter des noix comestibles et des plantes sauvages.",
+    "c": "Rem"
+  },
+  "30": {
+    "t": "Ça, c'est une bonne nouvelle. Une fois revenus sains et saufs, on devrait aller camper à la montagne.",
+    "c": "Subaru"
+  },
+  "31": {
+    "t": "Camper ?",
+    "c": "Emilia"
+  },
+  "32": {
+    "t": "Tu sais, dresser des tentes à la montagne ou au bord d'une rivière, passer la nuit, et profiter de la nature ?",
+    "c": "Subaru"
+  },
+  "33": {
+    "t": "Il y a tout un programme : le barbecue, l'observation des étoiles, la pêche à la ligne, l'ornithologie, la collecte d'insectes, et tout le reste !",
+    "c": "Subaru"
+  },
+  "34": {
+    "t": "Je ne comprends pas vraiment, mais ça a l'air assez amusant.",
+    "c": "Emilia",
+    "b": [
+      [
+        "Pêche au fleuve",
+        "Si c'est de la pêche en ruisseau, on peut profiter de ce qui est disponible dans ce monde, non ?"
+      ],
+      [
+        "Barbecue",
+        "Griller de la viande au barbecue et aller au hasard..."
+      ]
+    ]
+  },
+  "35": {
+    "t": "Si on compte nous amuser au bord de la rivière, il serait bon d'apporter des maillots de bain.",
+    "c": "Rem"
+  },
+  "36": {
+    "t": "Exactement ! Rem, quelle idée brillante !",
+    "c": "Subaru"
+  },
+  "37": {
+    "t": "—Ehehe.",
+    "c": "Rem"
+  },
+  "38": {
+    "t": "Et il y a une chose qu'on ne peut surtout pas manquer : la collecte d'insectes.",
+    "c": "Subaru"
+  },
+  "39": {
+    "t": "À l'époque, j'ai attrapé un lucane cerf-volant gros comme ça—",
+    "c": "Subaru"
+  },
+  "40": {
+    "t": "Bzzzzzzzzzzzzzzzzz !"
+  },
+  "41": {
+    "t": "Non, la collecte d'insectes dans un autre monde, c'est probablement quelque chose que je vais éviter...",
+    "c": "Subaru"
+  },
+  "42": {
+    "t": "Subaru-kun...",
+    "c": "Rem"
+  },
+  "43": {
+    "t": "O-Oui... ?",
+    "c": "Subaru"
+  },
+  "44": {
+    "t": "Quand Subaru se retourna, tremblant, ce qui l'attendait était—."
+  },
+  "45": {
+    "t": "Ha, parler du diable et le voilà, hein ? Pourtant, je n'ai même pas encore parlé.",
+    "c": "Subaru"
+  },
+  "46": {
+    "t": "—Hah !",
+    "c": "Emilia"
+  },
+  "47": {
+    "t": "Emilia libéra rapidement un sort de magie de glace, écrasant un Vespal au sol. Cependant—."
+  },
+  "48": {
+    "t": "D'autres Vespals continuaient de pénétrer dans la grotte."
+  },
+  "49": {
+    "t": "—Huma !",
+    "c": "Rem"
+  },
+  "50": {
+    "t": "—Wh─?!",
+    "c": "Vespal"
+  },
+  "51": {
+    "t": "Même si Rem abattait encore un Vespal, le nombre de Vespal dans la grotte continuait de croître."
+  },
+  "52": {
+    "t": "Qu'est-ce que ça signifie... ? Ils nous visent ?",
+    "c": "Subaru"
+  },
+  "53": {
+    "t": "Subaru-kun, sortons de là ! Si nous restons ici, nous n'aurons aucune issue.",
+    "c": "Rem"
+  },
+  "54": {
+    "t": "Ils n'avaient pas le choix de suivre le conseil de Rem. La grotte ne comptait qu'une seule entrée et une seule sortie."
+  },
+  "55": {
+    "t": "Pour l'instant, ils pouvaient encore disperser les Vespals et sortir, mais si un essaim se lançait à leur poursuite comme la veille, aucune défense n'y résisterait."
+  },
+  "56": {
+    "t": "Compris. Je déteste l'admettre, mais je cède le chemin à Emilia-tan et Rem.",
+    "c": "Subaru"
+  },
+  "57": {
+    "t": "Comptez sur moi !",
+    "c": "Rem"
+  },
+  "58": {
+    "t": "Comptez sur moi !",
+    "c": "Emilia"
+  },
+  "59": {
+    "t": "Tous les deux enchaînèrent les sorts, abattant les Vespals qui entraient par l'entrée."
+  },
+  "60": {
+    "t": "Profitant du moment où les Vespals obstacles avaient disparu, Subaru et les autres se précipitèrent hors de la grotte."
+  },
+  "61": {
+    "t": "—Wh—?!",
+    "c": "Subaru"
+  },
+  "62": {
+    "t": "Dehors, un nombre encore plus grand de Vespars les attendait."
+  },
+  "63": {
+    "t": "Pourquoi il y en a autant... ?",
+    "c": "Emilia"
+  },
+  "64": {
+    "t": "Une forêt avec autant de zones aveugles est trop dangereuse. Pour l'instant, nous n'avons pas le choix, il faut rejoindre le champ de bataille !",
+    "c": "Subaru"
+  },
+  "65": {
+    "t": "Dès que les trois se mirent à courir, l'essaim de Vespars les poursuivit."
+  },
+  "66": {
+    "t": "Sans qu'il s'en rende compte, cette silhouette se tenait juste derrière Subaru."
+  },
+  "67": {
+    "t": "Au moment où l'essaim de Vespals allait engloutir la figure qui bloquait leur passage, un éclair illumina les environs."
+  },
+  "68": {
+    "t": "Il n'avait aucune idée de ce qui venait de se passer."
+  },
+  "69": {
+    "t": "Chacun des Vespars de l'essaim avait été tranché en deux d'un coup net, tombant autour des pieds de la silhouette mystérieuse."
+  },
+  "70": {
+    "t": "—A-t-on réussi ?"
+  },
+  "71": {
+    "t": "Il tenta de prononcer ces mots, mais constata qu'aucune voix n'en sortit."
+  },
+  "72": {
+    "t": "Soudain, son champ de vision glissa sur le côté."
+  },
+  "73": {
+    "t": "Qu'est-ce qui vient de se passer, au juste ?"
+  },
+  "74": {
+    "t": "Son corps refusait de bouger. Une telle vitesse que son cerveau n'avait même pas encore enregistré la douleur."
+  },
+  "75": {
+    "t": "La tête décapitée de Subaru heurta le sol, totalement inconsciente jusqu'au bout d'avoir été tranchée."
+  },
+  "76": {
+    "t": "Serait-ce un miracle apporté par le monde du « Manuscrit Illusoire » ?"
+  },
+  "77": {
+    "t": "Ne bougeant que ses yeux, Subaru leva les yeux vers le ciel."
+  },
+  "78": {
+    "t": "Là se tenait le corps sans tête de Natsuki Subaru—"
+  },
+  "79": {
+    "t": "C'est totalement délibéré, non ?",
+    "c": "Subaru"
+  },
+  "80": {
+    "t": "Rem sera l'appât. Subaru-kun et Lady Emilia, saisissez cette occasion de fuir !",
+    "c": "Rem"
+  },
+  "81": {
+    "t": "Non, Rem—",
+    "c": "Emilia"
+  },
+  "82": {
+    "t": "Je ne serai qu'un appât ! Habituée à la montagne, Rem est la plus indiquée pour ça !",
+    "c": "Rem"
+  },
+  "83": {
+    "t": "Ne fais rien d'imprudent ! Se faire planter un couteau, ça fait mal, tu sais !",
+    "c": "Subaru"
+  },
+  "84": {
+    "t": "Tant que Subaru-kun m'attend, Rem est invincible !",
+    "c": "Rem"
+  },
+  "85": {
+    "t": "Haaaaah !",
+    "c": "Rem"
+  },
+  "86": {
+    "t": "Rem se lance droit dans l'essaim de Vespars. La sphère de fer qu'elle fait tournoyer les fauche tous !"
+  },
+  "87": {
+    "t": "—Par ici.",
+    "c": "Rem"
+  },
+  "88": {
+    "t": "S'étant assuré que Subaru et les autres fuyaient vers le fort, Rem sprinta vers le pied de la montagne."
+  },
+  "89": {
+    "t": "—Eh ?",
+    "c": "Rem"
+  },
+  "90": {
+    "t": "La majorité des Vespals, cependant, ignorèrent Rem qui s'était offerte en leurre et foncèrent en ligne droite sur Subaru et les autres."
+  },
+  "91": {
+    "t": "—Tch, je ne vous laisserai pas faire !",
+    "c": "Rem"
+  },
+  "92": {
+    "t": "Rem fit immédiatement demi-tour et abattit sa boule de fer sur l'essaim."
+  },
+  "93": {
+    "t": "Bien que trois Vespals aient été réduits en pièces, les attaques lourdes et délibérées de Rem étaient terriblement inadaptées face à un essaim massif d'insectes."
+  },
+  "94": {
+    "t": "Ils ignorent Rem et foncent droit sur nous ?!",
+    "c": "Subaru"
+  },
+  "95": {
+    "t": "P-Pourquoi... ?",
+    "c": "Emilia"
+  },
+  "96": {
+    "t": "Pourquoi, tu demandes ? Parce que ces types en ont après moi ou Emilia-tan, pas Rem—",
+    "c": "Subaru"
+  },
+  "97": {
+    "t": "Une pensée traversa l'esprit de Subaru. La véritable identité de ces Vespals pourrait-elle être—"
+  },
+  "98": {
+    "t": "Emilia-tan, séparons-nous.",
+    "c": "Subaru"
+  },
+  "99": {
+    "t": "Eh ?",
+    "c": "Emilia"
+  },
+  "100": {
+    "t": "Emilia-tan, cours vers le pied de la montagne ! Moi, je vais courir tout droit !",
+    "c": "Subaru"
+  },
+  "101": {
+    "t": "—O-Okay !",
+    "c": "Emilia"
+  },
+  "102": {
+    "t": "Entraînée par l'élan de Subaru, Emilia obtempéra docilement et bifurqua vers le pied de la montagne."
+  },
+  "103": {
+    "t": "Subaru continua de courir en jetant des coups d'œil par-dessus son épaule."
+  },
+  "104": {
+    "t": "Juste comme il le pensait."
+  },
+  "105": {
+    "t": "L'essaim de Vespals ignora Emilia également, volant droit sur Subaru."
+  },
+  "106": {
+    "t": "Je le savais—!",
+    "c": "Subaru"
+  },
+  "107": {
+    "t": "Hier comme tout à l'heure, des Vespals n'étaient apparus devant Subaru qu'immédiatement après qu'il ait tenté de parler du « Retour par la mort »."
+  },
+  "108": {
+    "t": "Relier ces événements à cette situation où ils le prennent pour cible de façon persistante ne laisse qu'une seule réponse."
+  },
+  "109": {
+    "t": "—Je me doutais qu'il puisse y avoir des insectes géants dans un autre monde, mais ces trucs sont des Mabêtes ?!",
+    "c": "Subaru"
+  },
+  "110": {
+    "t": "Et plus important encore, qu'est-ce que je suis censé faire maintenant ?!",
+    "c": "Subaru"
+  },
+  "111": {
+    "t": "Il avait séparé Emilia et Rem pour les utiliser comme leurres, mais il n'avait aucune perspective d'avenir."
+  },
+  "112": {
+    "t": "Bzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz..."
+  },
+  "113": {
+    "t": "Alors, un bourdonnement gigantesque, douloureusement familier, résonna à ses oreilles."
+  },
+  "114": {
+    "t": "Comme si le malheur ne suffisait pas, voilà un ours... ?",
+    "c": "Subaru"
+  },
+  "115": {
+    "t": "Madara, chevauchant une Reine Vespal, regardait Subaru de haut depuis le ciel."
+  },
+  "116": {
+    "t": "Tu étais censé être mort, non... ? Tu peux te réincarner parce que tu es un Replayer... ?",
+    "c": "Subaru"
+  },
+  "117": {
+    "t": "Descendant rapidement, Madara lança sa lance braquée droit sur Subaru."
+  },
+  "118": {
+    "t": "Juste au moment où la pointe de la lance allait atteindre Subaru, une ombre bondit et intercepta l'attaque de Madara."
+  },
+  "119": {
+    "t": "—Lord Subaru, fuyez !",
+    "c": "Wilhelm"
+  },
+  "120": {
+    "t": "Wilhelm-san !",
+    "c": "Subaru"
+  },
+  "121": {
+    "t": "——Rrrgh !",
+    "c": "Wilhelm"
+  },
+  "122": {
+    "t": "Quand Wilhelm repoussa Madara, l'homme-bête ours blanc se retira temporairement dans les airs et déchaîna une salve d'estocades."
+  },
+  "123": {
+    "t": "Bien que Wilhelm les parât toutes avec précision, les Vespals environnants se mirent à l'attaquer pendant qu'il ne pouvait pas bouger librement."
+  },
+  "124": {
+    "t": "——Monsieur Wilhelm !",
+    "c": "Emilia"
+  },
+  "125": {
+    "t": "Arrivée en renfort, Emilia abattit les Vespals par la magie, couvrant Wilhelm."
+  },
+  "126": {
+    "t": "——Tch !",
+    "c": "Wilhelm"
+  },
+  "127": {
+    "t": "Bien que Wilhelm et Madara soient à égalité, le nombre pur de Vespals commença à submerger le « Démon de l'Épée »."
+  },
+  "128": {
+    "t": "Même la couverture d'Emilia ne suffit pas à suivre. Alors, ce que je peux faire, c'est——",
+    "c": "Subaru"
+  },
+  "129": {
+    "t": "Subaru se remit à courir vers le fort."
+  },
+  "130": {
+    "t": "Allez, Vespals ! Votre cible, c'est moi, non ?!",
+    "c": "Subaru"
+  },
+  "131": {
+    "t": "Réduire le nombre d'ennemis fonçant sur Wilhelm. Ce plan fonctionna, et l'essaim de Vespals poursuivit Subaru."
+  },
+  "132": {
+    "t": "Whoa ?! Pas la peine de venir jusqu'ici pour moi !",
+    "c": "Subaru"
+  },
+  "133": {
+    "t": "—Je ne vous laisserai pas faire !",
+    "c": "Wilhelm"
+  },
+  "134": {
+    "t": "Wilhelm bondit vers Madara dans les airs et balança sa lame."
+  },
+  "135": {
+    "t": "S'il en est ainsi, tout ce que je peux faire, c'est courir comme un fou et attirer les Vespals loin d'ici."
+  },
+  "136": {
+    "t": "Avec Wilhelm et Emilia, et si Rem nous rejoint aussi, on devrait pouvoir battre Madara en un rien de temps."
+  },
+  "137": {
+    "t": "Si je peux juste gagner du temps jusqu'alors——",
+    "c": "Subaru"
+  },
+  "138": {
+    "t": "Pourchassé par l'essaim de Vespals, qui ressemblait à un nuage noir, Subaru courut désespérément."
+  },
+  "139": {
+    "t": "Même dans un monde où l'on n'a ni faim ni besoin d'excréter, son cœur avait l'impression d'éclater et ses poumons haletaient après l'oxygène."
+  },
+  "140": {
+    "t": "S'il s'arrêtait, il serait tué en subissant cette douleur atroce——"
+  },
+  "141": {
+    "t": "S'encourageant par la peur, il se demanda s'il ne serait pas un peu plus facile de s'enfuir vers les contreforts en utilisant la pente, juste à cet instant——."
+  },
+  "142": {
+    "t": "Il remarqua le son de l'artillerie à pierres magiques résonnant depuis la direction du fort."
+  },
+  "143": {
+    "t": "Tarko et les autres seraient-ils en route par ici... ?",
+    "c": "Subaru"
+  },
+  "144": {
+    "t": "Cependant, il n'y avait pas signe de cela. Le bombardement visait un endroit complètement différent."
+  },
+  "145": {
+    "t": "Et——."
+  },
+  "146": {
+    "t": "Subaru vit une unique ombre se dresser sur sa trajectoire de fuite."
+  },
+  "147": {
+    "t": "La silhouette était enveloppée dans une cape, la capuche rabattue bas, masquant tous ses traits physiques."
+  },
+  "148": {
+    "t": "——Un vent souffla."
+  },
+  "149": {
+    "t": "J'en suis arrivé à pouvoir vivre ce genre de jeunesse, hein...",
+    "c": "Subaru"
+  },
+  "150": {
+    "t": "Q-Qu'est-ce qui ne va pas, Subaru... ? Tu as même des larmes au coin des yeux...",
+    "c": "Emilia"
+  },
+  "151": {
+    "t": "Tu avais tant faim de viande que ça ?",
+    "c": "Emilia"
+  },
+  "152": {
+    "t": "Emilia-tan ! Je vais te griller plein de viande, Emilia-tan !",
+    "c": "Subaru"
+  },
+  "153": {
+    "t": "C'est vrai ? Merci. Alors, je te laisse la griller délicieusement pour moi.",
+    "c": "Emilia"
+  },
+  "154": {
+    "t": "Bzzzzzzzzzzzzzz"
+  },
+  "155": {
+    "t": "Bzzzzzzzzzzzzzzzzzz"
+  },
+  "156": {
+    "t": "Bzzzzzzzzzzzzzzzzzz"
+  },
+  "157": {
+    "t": "——Gh !?",
+    "c": "Subaru"
+  },
+  "60063": {
+    "t": "——GGH !!",
+    "c": "Madara"
+  },
+  "84801": {
+    "t": "——GGH !!",
+    "c": "herd of vespal"
+  },
+  "42968": {
+    "t": "——GGH !!",
+    "c": "Madara"
+  },
+  "30224": {
+    "t": "——GH !",
+    "c": "Wilhelm"
+  },
+  "38809": {
+    "t": "——Gh !?",
+    "c": "Subaru"
+  },
+  "23561": {
+    "t": "——gh !?",
+    "c": "herd of vespal"
+  },
+  "69115": {
+    "t": "—Gh !",
+    "c": "Subaru"
+  },
+  "84962": {
+    "t": "—Gh !",
+    "c": "herd of vespal"
+  },
+  "81058": {
+    "t": "—Gh !",
+    "c": "herd of vespal"
+  },
+  "65700": {
+    "t": "—Gh !",
+    "c": "herd of vespal"
+  },
+  "63352": {
+    "t": "—Gh !!",
+    "c": "herd of vespal"
+  },
+  "51730": {
+    "t": "—Gh !",
+    "c": "Madara"
+  },
+  "21761": {
+    "t": "—Gh !",
+    "c": "Madara"
+  },
+  "47515": {
+    "t": "—Guh !",
+    "c": "Subaru"
+  },
+  "28079": {
+    "t": "—Guh !?",
+    "c": "Subaru"
+  },
+  "45256": {
+    "t": "—Guh !",
+    "c": "Subaru"
+  }
+}

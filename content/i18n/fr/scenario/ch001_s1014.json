@@ -1,0 +1,404 @@
+{
+  "17": {
+    "t": "Tout le monde …………",
+    "c": "Tout le monde"
+  },
+  "41": {
+    "t": "―― !?",
+    "c": "Subaru"
+  },
+  "76": {
+    "t": "………………",
+    "c": "Fille aux cheveux argentés"
+  },
+  "77": {
+    "t": "…………",
+    "c": "Subaru"
+  },
+  "1": {
+    "t": "—En laissant la boutique d'appa derrière lui, Subaru arpente les rues de la ville à la recherche d'informations. Cependant, étant ignorant et sans argent, les gens le traitent froidement..."
+  },
+  "2": {
+    "t": "—Allée arrière du Royaume, journée"
+  },
+  "3": {
+    "t": "Subaru... Ce n'est pas ce à quoi m'attendais! Non mais, si c'est un autre monde, ça veut dire invocation, non!? Je veux dire, si c'est une histoire d'invocation, alors...",
+    "c": "Subaru"
+  },
+  "4": {
+    "t": "Subaru... Où est la belle fille qui m'a invoqué! Ne me dites pas qu'elle m'a invoqué et qu'elle m'a juste abandonné!? Non mais, c'est juste une négligence de devoir!?",
+    "c": "Subaru"
+  },
+  "5": {
+    "t": "Subaru... Ah, elle est enfin arrivée!? La belle fille qui m'a invoqué—",
+    "c": "Subaru"
+  },
+  "6": {
+    "t": "Vaurien costaud... Hé, sur quoi bafouilles-tu?",
+    "c": "Voyou de petite taille"
+  },
+  "7": {
+    "t": "Maigre costaud... Si tu ne veux pas te faire mal, débarrasse-toi de tout ce que tu as sur toi.",
+    "c": "Brigand maigrelet"
+  },
+  "8": {
+    "t": "Subaru... Ah mince, un événement forcé vient de se déclencher.",
+    "c": "Subaru"
+  },
+  "9": {
+    "t": "Petite fille blonde... Dégage, dégage, dépêche-toi!!",
+    "c": "Petite fille blonde"
+  },
+  "10": {
+    "t": "Tous... Hm?",
+    "c": "Tout le monde"
+  },
+  "12": {
+    "t": "Subaru... Quelqu'un arrive? Je ne sais pas qui c'est, mais—",
+    "c": "Subaru",
+    "b": [
+      [
+        "Crier après eux",
+        "Subaru... H-hey, attendez une seconde! S'il vous plaît!!"
+      ],
+      [
+        "Vous mettre en tête",
+        "Subaru... Cela peut-il être, enfin, la belle fille qui m'a invoqué!?"
+      ]
+    ]
+  },
+  "13": {
+    "t": "Petite fille blonde... Huh? Invocation? Je ne sais pas dont vous parlez, mais je suis occupée!",
+    "c": "Petite fille blonde"
+  },
+  "14": {
+    "t": "Petite fille blonde... Désolé! Tenez bon!",
+    "c": "Petite fille blonde"
+  },
+  "16": {
+    "t": "Subaru... —Attendez, quoi!? Sérieusement!?",
+    "c": "Subaru"
+  },
+  "18": {
+    "t": "Subaru... ...Maintenant que la tension est rompue, pensez-vous avoir changé d'avis?",
+    "c": "Subaru"
+  },
+  "19": {
+    "t": "Costaud costaud... Si tout, elle m'a juste interrompu et gâché mon humeur.",
+    "c": "Voyou baraqué"
+  },
+  "20": {
+    "t": "Subaru... Oui, j'ai compris.",
+    "c": "Subaru"
+  },
+  "21": {
+    "t": "Subaru... (...Mais restez calme, Natsuki Subaru. C'est un topos classique que les gens invoqués dans un autre monde manifestent des pouvoirs surnaturels...)",
+    "c": "Subaru"
+  },
+  "22": {
+    "t": "Subaru... Je vais vous tous aplatir et vous transformer en marches pour mon glorieux futur, vous points d'expérience!!",
+    "c": "Subaru"
+  },
+  "23": {
+    "t": "Costaud costaud... Je ne sais pas ce que vous dites, mais je sais que vous nous moquez. Je vais vous tuer!",
+    "c": "Voyou baraqué",
+    "b": [
+      [
+        "Faire le dur",
+        "Costaud costaud... C'est ma phrase... Vous allez le regretter!"
+      ],
+      [
+        "Vous laisser porter",
+        "Costaud costaud... Je sens que la gravité ici est un dixième de celle de mon monde d'origine, ou quelque chose comme ça!"
+      ]
+    ]
+  },
+  "24": {
+    "t": "Costaud costaud... Guh!",
+    "c": "Voyou baraqué"
+  },
+  "25": {
+    "t": "Subaru... J'ai frappé quelqu'un pour la première fois! Ça fait plus mal que je ne le pensais. —Un autre!",
+    "c": "Subaru"
+  },
+  "26": {
+    "t": "Vaurien costaud... Gueh!!",
+    "c": "Voyou de petite taille"
+  },
+  "27": {
+    "t": "Subaru... J'ai vraiment un réglage 'fort' dans ce monde! Mon adrénaline monte, c'est dans la poche—",
+    "c": "Subaru"
+  },
+  "28": {
+    "t": "Maigre costaud... Vous allez payer pour ça!",
+    "c": "Brigand maigrelet"
+  },
+  "30": {
+    "t": "Subaru... Excusez-moi, c'était entièrement de ma faute, s'il vous plaît excusez-moi, je vous en supplie, épargnez ma vie—!",
+    "c": "Subaru"
+  },
+  "31": {
+    "t": "Maigre costaud... Vous pensez que baisser la tête suffit à être pardonné!?",
+    "c": "Brigand maigrelet"
+  },
+  "32": {
+    "t": "Subaru... Gwah! Gyaaaa!",
+    "c": "Subaru"
+  },
+  "33": {
+    "t": "Costaud costaud... Humph, vous avez fait maintenant.",
+    "c": "Voyou baraqué"
+  },
+  "34": {
+    "t": "Vaurien costaud... Vous jouez à des jeux? Je vais vous tuer.",
+    "c": "Voyou de petite taille"
+  },
+  "35": {
+    "t": "Maigre costaud... Vous ne mourrez pas facilement!",
+    "c": "Brigand maigrelet"
+  },
+  "36": {
+    "t": "Subaru... Gah! Guh! Gaaaaaaah!",
+    "c": "Subaru"
+  },
+  "37": {
+    "t": "Subaru... (C'est mal, mauvais, mauvais...! Ça fait vraiment mal, c'est mauvais...)",
+    "c": "Subaru"
+  },
+  "38": {
+    "t": "Subaru... (Est-ce que je vais vraiment finir ici? Dans un endroit comme ça, sans avoir rien fait encore...)",
+    "c": "Subaru"
+  },
+  "39": {
+    "t": "Subaru... (Rien du tout—)",
+    "c": "Subaru"
+  },
+  "40": {
+    "t": "???... C'est assez, vous les voyous.",
+    "c": "???"
+  },
+  "43": {
+    "t": "Costaud costaud... Objet volé...?",
+    "c": "Voyou baraqué"
+  },
+  "44": {
+    "t": "Fille aux cheveux argentés... S'il vous plaît, c'est quelque chose d'important pour moi. Je pourrais abandonner les autres choses, mais celui-là est absolument pas acceptable!",
+    "c": "Fille aux cheveux argentés"
+  },
+  "45": {
+    "t": "Fille aux cheveux argentés... Soyez un bon garçon et remettez-le tranquillement.",
+    "c": "Fille aux cheveux argentés"
+  },
+  "46": {
+    "t": "Costaud costaud... Vous n'êtes pas venus ici pour sauver ce type?",
+    "c": "Voyou baraqué"
+  },
+  "47": {
+    "t": "Fille aux cheveux argentés... ...Une personne au look étrange. Si je vous demande si j'ai un rapport avec lui, je devrais dire que nous sommes des inconnus complets.",
+    "c": "Fille aux cheveux argentés"
+  },
+  "48": {
+    "t": "S-si c'est le cas, alors il n'a rien à voir avec nous ! Si vous cherchez un objet volé, c'est la gosse blonde d'avant qui l'a pris !",
+    "c": "Voyou baraqué"
+  },
+  "49": {
+    "t": "Ouais. Par là ! Elle s'est enfuie dans cette direction !",
+    "c": "Voyou de petite taille"
+  },
+  "50": {
+    "t": "...Ils n'ont pas l'air de mentir. Dans ce cas, je dois la poursuivre au plus vite.",
+    "c": "Fille aux cheveux argentés"
+  },
+  "51": {
+    "t": "Narrateur... —En réalisant que les costauds n'avaient rien à voir avec le vol, la fille aux cheveux argentés semblait au départ partir, mais pour une raison quelconque, elle revint..."
+  },
+  "52": {
+    "t": "—Allée arrière du Royaume, journée"
+  },
+  "53": {
+    "t": "Fille aux cheveux argentés... ...Mais, à part ça, je ne peux pas laisser passer cette situation.",
+    "c": "Fille aux cheveux argentés"
+  },
+  "54": {
+    "t": "Vaurien costaud... Gwaaaaaah!",
+    "c": "Voyou de petite taille"
+  },
+  "55": {
+    "t": "Subaru... Magie...!?",
+    "c": "Subaru"
+  },
+  "56": {
+    "t": "Maigre costaud... Vous... vous l'avez vraiment fait.",
+    "c": "Brigand maigrelet",
+    "b": [
+      [
+        "Observer la situation",
+        "Maigre costaud... Elle en a sorti un! Mais il en reste..."
+      ],
+      [
+        "Observer la magie",
+        "Maigre costaud... Ça n'a pas l'air aussi fantastique que je le pensais..."
+      ]
+    ]
+  },
+  "57": {
+    "t": "Fille aux cheveux argentés... Ne soyez pas aussi décontracté! Si vous restez là, vous serez en danger ensuite.",
+    "c": "Fille aux cheveux argentés"
+  },
+  "58": {
+    "t": "Maigre costaud... Vous rigolez...! Vous ne penserez pas vous en sortir avec ça, entendez-moi bien!",
+    "c": "Brigand maigrelet"
+  },
+  "59": {
+    "t": "Maigre costaud... À ce point, je m'en fiche si vous êtes un mage ou un noble! Je vais vous tuer! Vous pensez vraiment gagner en 2 contre 1?!",
+    "c": "Brigand maigrelet"
+  },
+  "60": {
+    "t": "???... —Bien, comment vous semble 2 contre 2? Ce serait un combat équitable?",
+    "c": "???"
+  },
+  "62": {
+    "t": "Maigre costaud... Cet homme, non way...! —Toi, tu es un utilisateur d'arts spirituels!",
+    "c": "Brigand maigrelet",
+    "b": [
+      [
+        "Regarder le chaton",
+        "Maigre costaud... Huh? Où est passé ce chat? Attendez, ce chat vient-il de parler?"
+      ],
+      [
+        "Regarder les costauds",
+        "Maigre costaud... Huh? Pourquoi ont-ils si peur? Ce chat est-il vraiment super dangereux?"
+      ]
+    ]
+  },
+  "63": {
+    "t": "Fille aux cheveux argentés... Cet enfant est un esprit très, très fort. Vous ne devriez pas le sous-estimer.",
+    "c": "Fille aux cheveux argentés"
+  },
+  "64": {
+    "t": "Fille aux cheveux argentés... ...Vous les gars, si vous reculez maintenant, je ne vous poursuivrai pas. Décidez rapidement. Je suis pressée.",
+    "c": "Fille aux cheveux argentés"
+  },
+  "65": {
+    "t": "Maigre costaud... Salope. La prochaine fois que nous nous rencontrerons, vous allez payer!",
+    "c": "Brigand maigrelet"
+  },
+  "66": {
+    "t": "Chat parlant... Si vous faites quoi que ce soit à cet enfant, je vous maudirai jusqu'à la fin de votre lignée. Bien que, dans ce cas, vous êtes la fin de la lignée.",
+    "c": "Chaton parlant"
+  },
+  "67": {
+    "t": "Trois costauds... Eek...! J-juste vous attendez!!",
+    "c": "Trois voyous"
+  },
+  "68": {
+    "t": "Subaru... Vous m'avez sauvé. Tha...",
+    "c": "Subaru"
+  },
+  "69": {
+    "t": "Fille aux cheveux argentés... Ne bougez pas. Êtes-vous lié à ces gens?",
+    "c": "Fille aux cheveux argentés"
+  },
+  "70": {
+    "t": "Subaru... Ugh...",
+    "c": "Subaru"
+  },
+  "71": {
+    "t": "Fille aux cheveux argentés... Voyez, vous avez détourné le regard parce que vous avez quelque chose à cacher. Mes yeux ne me trompent pas.",
+    "c": "Fille aux cheveux argentés",
+    "b": [
+      [
+        "Bafouiller",
+        "Fille aux cheveux argentés... Huh!? Non, ce n'est pas ça, c'est...! "
+      ],
+      [
+        "Trouver une excuse",
+        "Hein?! Non, c'est juste... une réaction normale pour un garçon face à une belle fille..."
+      ]
+    ]
+  },
+  "72": {
+    "t": "Ouais, t'as l'œil si tu sais reconnaître à quel point ma fille est mignonne.",
+    "c": "Chaton parlant"
+  },
+  "73": {
+    "t": "Puck, tais-toi.",
+    "c": "Fille aux cheveux argentés"
+  },
+  "74": {
+    "t": "Tu connais la fille qui m'a volé mon insigne, non?",
+    "c": "Fille aux cheveux argentés"
+  },
+  "75": {
+    "t": "Non, désolé, mais je ne sais rien du tout, pas le moindre détail.",
+    "c": "Subaru"
+  },
+  "78": {
+    "t": "...Hein? Non mais, tu mens? Serait-ce que tu t'es vraiment trompé de chemin...?",
+    "c": "Fille aux cheveux argentés"
+  },
+  "79": {
+    "t": "Merci de m'avoir sauvé. Je devrais te remercier comme il faut, mais... tu es pressée, non?",
+    "c": "Subaru"
+  },
+  "80": {
+    "t": "Tu ferais mieux d'aller vite après la coupable...",
+    "c": "Subaru"
+  },
+  "81": {
+    "t": "Ah, ne te force pas à te tenir debout...",
+    "c": "Chaton parlant"
+  },
+  "82": {
+    "t": "...Qu'est-ce qu'on fait?",
+    "c": "Chaton parlant"
+  },
+  "83": {
+    "t": "Ça ne me regarde pas. Il ne va pas mourir ou quoi. Je vais le laisser tranquille.",
+    "c": "Fille aux cheveux argentés"
+  },
+  "84": {
+    "t": "Vraiment?",
+    "c": "Chaton parlant"
+  },
+  "85": {
+    "t": "Vraiment!",
+    "c": "Fille aux cheveux argentés"
+  },
+  "86": {
+    "t": "Tu dis ça, mais tu vas quand même l'aider, non?",
+    "c": "Chaton parlant"
+  },
+  "87": {
+    "t": "Jamais! Je ne l'aiderai surtout, surtout pas!!",
+    "c": "Fille aux cheveux argentés"
+  },
+  "88": {
+    "t": "(...Elle est hyper mignonne même quand elle est en colère. Comme on l'attendait d'un monde de fantasy...)",
+    "c": "Subaru"
+  },
+  "89": {
+    "t": "Ouais, c'était juste une réaction de gamin, il n'y avait aucune intention malveillante.",
+    "c": "Chaton parlant"
+  },
+  "90": {
+    "t": "Quand tu me regardes avec de tels espoirs, enfin... je suis un peu gêné.",
+    "c": "Chaton parlant"
+  },
+  "91": {
+    "t": "Tu vas encore y aller? Prends le gamin qui s'est effondré et décampe!",
+    "c": "Fille aux cheveux argentés"
+  },
+  "92": {
+    "t": "Gah!!",
+    "c": "Voyou de petite taille"
+  },
+  "93": {
+    "t": "Heureusement que j'ai mûri avec cette simulation de combat. Suivant!",
+    "c": "Subaru"
+  },
+  "94": {
+    "t": "Je ne t'attendrai pas, même si tu me le demandes! Je suis occupée aussi, tu ne vois pas?!",
+    "c": "Petite fille blonde"
+  }
+}

@@ -1,0 +1,938 @@
+{
+  "26668": {
+    "t": "――――",
+    "c": "Poer"
+  },
+  "43682": {
+    "t": "――――",
+    "c": "lot"
+  },
+  "77829": {
+    "t": "Meleo",
+    "c": "Meleo"
+  },
+  "26989": {
+    "t": "Meleo",
+    "c": "Meleo"
+  },
+  "84837": {
+    "t": "Tarco",
+    "c": "Tarco"
+  },
+  "52737": {
+    "t": "――――",
+    "c": "Poer"
+  },
+  "13670": {
+    "t": "――――",
+    "c": "lot"
+  },
+  "62625": {
+    "t": "soldat beastman : ――――",
+    "c": "beastman soldier"
+  },
+  "30211": {
+    "t": "Meleo",
+    "c": "Meleo"
+  },
+  "48309": {
+    "t": "Bureau compagnie Madara : ――――",
+    "c": "Bureau de la compagnie Madara"
+  },
+  "32416": {
+    "t": "Meleo",
+    "c": "Meleo"
+  },
+  "24667": {
+    "t": "Tarco",
+    "c": "Tarco"
+  },
+  "30866": {
+    "t": "Meleo",
+    "c": "Meleo"
+  },
+  "27770": {
+    "t": "Meleo",
+    "c": "Meleo"
+  },
+  "48474": {
+    "t": "――――",
+    "c": "Poer"
+  },
+  "42099": {
+    "t": "――――",
+    "c": "Poer"
+  },
+  "87383": {
+    "t": "――――",
+    "c": "Poer"
+  },
+  "37372": {
+    "t": "soldat beastman : ――――",
+    "c": "beastman soldier"
+  },
+  "82635": {
+    "t": "Meleo",
+    "c": "Meleo"
+  },
+  "60839": {
+    "t": "Meleo",
+    "c": "Meleo"
+  },
+  "77068": {
+    "t": "Meleo",
+    "c": "Meleo"
+  },
+  "69632": {
+    "t": "Meleo",
+    "c": "Meleo"
+  },
+  "44991": {
+    "t": "Meleo",
+    "c": "Meleo"
+  },
+  "44": {
+    "t": "Non way...",
+    "c": "Poer"
+  },
+  "45": {
+    "t": "Non, non, non, non ! Il n'y a aucun moyen que le capitaine meure !",
+    "c": "Poer"
+  },
+  "46": {
+    "t": "Je n'ai pas vu le corps du capitaine ! Jusqu'à ce que je le voie de mes propres yeux... Non. Même si je le voyais, je ne l'accepterais pas !",
+    "c": "Poer"
+  },
+  "47": {
+    "t": "—Coupez-le.",
+    "c": "lot"
+  },
+  "48": {
+    "t": "Vous n'avez pas le choix de l'accepter. En guerre, n'importe qui peut mourir.",
+    "c": "lot"
+  },
+  "49": {
+    "t": "Le capitaine a été attrapé par la Faucheuse. Qui sait quand ça nous arrivera à nous ?",
+    "c": "lot"
+  },
+  "50": {
+    "t": "—Vous le disez à nouveau !",
+    "c": "Poer"
+  },
+  "51": {
+    "t": "Tout juste alors que Poa et Lotto allaient commencer une bagarre, une chanson se fit entendre."
+  },
+  "52": {
+    "t": "C'était la voix chantante de Tarco. Une chanson de voyage en quête du foyer."
+  },
+  "53": {
+    "t": "La voix plaintive s'infiltra dans leurs corps fatigués, et des larmes se formèrent naturellement dans les yeux des membres de la compagnie Madara présents."
+  },
+  "54": {
+    "t": "Poa et Lotto arrêtèrent leur combat et n'eurent d'autre choix que d'écouter la chanson."
+  },
+  "55": {
+    "t": "Finalement, Tarco finit de chanter—"
+  },
+  "56": {
+    "t": "C'est la dernière fois que je chante une chanson morne. Désormais, je ne chanterai que des chansons militaires courageuses.",
+    "c": "Tarco"
+  },
+  "57": {
+    "t": "Je prendrai la place du capitaine Madara. Dès aujourd'hui, je suis le capitaine de la compagnie Madara.",
+    "c": "Tarco"
+  },
+  "58": {
+    "t": "Boss Tarco... Non, capitaine ! Capitaine Tarco... !",
+    "c": "Poer"
+  },
+  "59": {
+    "t": "C'est vrai... Ça n'aurait pu être que Tarco.",
+    "c": "lot"
+  },
+  "60": {
+    "t": "Une lueur s'alluma dans les yeux des membres de la compagnie Madara, qui perdaient espoir."
+  },
+  "61": {
+    "t": "C'est vrai ! Nous avons le héros des Hauts de Lobos, le 'Démon Chien' Tarco, de notre côté !",
+    "c": "Poer"
+  },
+  "62": {
+    "t": "Dès le début, nous n'avons rien à craindre !",
+    "c": "Poer"
+  },
+  "63": {
+    "t": "Membres compagnie Madara : Le 'Démon Chien' Tarco !",
+    "c": "Members of Madara Company"
+  },
+  "64": {
+    "t": "Membres compagnie Madara : Capitaine Tarco!!",
+    "c": "Members of Madara Company"
+  },
+  "65": {
+    "t": "Dans sept jours, l'unité de ravitaillement du Royaume passera par la route commerciale orientale.",
+    "c": "Tarco"
+  },
+  "66": {
+    "t": "Notre prochaine mission est de reprendre le sommet du fort d'ici là.",
+    "c": "Tarco"
+  },
+  "67": {
+    "t": "Dès que Tarco dit cela, les soldats en liesure se turent."
+  },
+  "68": {
+    "t": "Prendre le fort en sept jours... ?",
+    "c": "Poer"
+  },
+  "69": {
+    "t": "Même à pleine force, nous voudrions dix jours...",
+    "c": "Meleo"
+  },
+  "70": {
+    "t": "Ouais, mais selon les brasses supérieures, des renforts arrivent en fait.",
+    "c": "Tarco"
+  },
+  "71": {
+    "t": "On dit que Wilhelm Trias fait partie d'eux.",
+    "c": "Tarco"
+  },
+  "72": {
+    "t": "Wilhelm Trias... Vous ne voulez pas dire le 'Démon de l'Épée' ?!",
+    "c": "Poer"
+  },
+  "74": {
+    "t": "C'est fou... ! Le 'Démon Chien' et le 'Démon de l'Épée' ! Avec deux démons qui combattent ensemble, l'Alliance Demi-Humaine va certainement prendre la fuite !",
+    "c": "Poer"
+  },
+  "75": {
+    "t": "C'est ça ! Menons une bataille du deuil pour le capitaine Madara !",
+    "c": "Tarco"
+  },
+  "76": {
+    "t": "Debout ! Si vous avez le temps de bouder, redressez-vous pour ne pas que le « Démon de l'Épée » se moque de vous !",
+    "c": "Tarco"
+  },
+  "77": {
+    "t": "Nous allons gagner — non, nous *allons* gagner ! Je vous mènerai en place du capitaine Madara !",
+    "c": "Tarco"
+  },
+  "79": {
+    "t": "Tarco ! Le « Démon Chien » Tarco ! Le héros Tarco ! Que le chant du héros résonne !",
+    "c": "Members of Madara Company"
+  },
+  "80": {
+    "t": "Le moral relevé, les soldats se redressèrent et poussèrent de nouveau un cri de guerre."
+  },
+  "81": {
+    "t": "Même Meleo, qui se croyait au fond du gouffre, ne put s'empêcher d'entrevoir une lueur d'espoir."
+  },
+  "82": {
+    "t": "Personne, là présent, ne pouvait imaginer la fin qui les attendait au-delà."
+  },
+  "83": {
+    "t": "Et puis —"
+  },
+  "84": {
+    "t": "Le jour du départ arriva."
+  },
+  "85": {
+    "t": "Quelques soldats du Royaume arrivèrent bien en renfort,"
+  },
+  "86": {
+    "t": "mais Wilhelm Trias ne montra pas son visage dans les hauts plateaux de Lobos, après tout."
+  },
+  "87": {
+    "t": "—Champ de bataille des hauts plateaux de Lobos, en journée"
+  },
+  "88": {
+    "t": "— Merde ! C'est quoi cette densité de bombardement ?! Il n'y a aucune répit !",
+    "c": "Poer"
+  },
+  "89": {
+    "t": "La compagnie Madara fut jetée en première ligne, comme d'habitude, servant de Vanguard pour l'armée régulière du Royaume."
+  },
+  "90": {
+    "t": "Naturellement, l'Alliance démi-humaine était bien consciente de l'importance de cette bataille, et les combats furent plus féroces que jamais."
+  },
+  "91": {
+    "t": "Merde, l'obus tombe directement dans la tranchée !",
+    "c": "Meleo"
+  },
+  "92": {
+    "t": "Il n'y avait personne là qui ignorait le calvaire d'un impact direct dans une tranchée."
+  },
+  "93": {
+    "t": "L'explosion et les flammes, qui auraient dû se disperser, remplirent la tranchée et transformèrent ce qui aurait dû être une zone sûre en enfer."
+  },
+  "155": {
+    "t": "――Poer !",
+    "c": "Meleo"
+  },
+  "156": {
+    "t": "Poer sort de la tranchée et traverse le champ de bataille à une vitesse sans précédent."
+  },
+  "157": {
+    "t": "Comme s'il l'attendait, une salve de boules de feu vient l'accueillir."
+  },
+  "158": {
+    "t": "――Trop lent !",
+    "c": "Poer"
+  },
+  "159": {
+    "t": "Malmené par l'onde de choc et la chaleur brûlante, Poer continue sa course et laisse les attaques derrière lui."
+  },
+  "160": {
+    "t": "――Je ne perdrai pas ! En vitesse, je ne cède à personne !",
+    "c": "Poer"
+  },
+  "161": {
+    "t": "La tranchée ennemie apparaît. Encore soixante pas, et il pourra lancer la pierre de mana."
+  },
+  "162": {
+    "t": "Ni le vent ni le feu ne peuvent m'attraper ! Je vais tout percer――!",
+    "c": "Poer"
+  },
+  "163": {
+    "t": "Brûle ta course dans mes souvenirs――!",
+    "c": "Poer"
+  },
+  "164": {
+    "t": "Trente pas restants."
+  },
+  "165": {
+    "t": "Un soldat de l'Alliance démi-humaine pointe hors de la tranchée visée. Une flèche est déjà encochée sur son arc."
+  },
+  "166": {
+    "t": "La flèche lâchée transperce l'épaule gauche de Poer. À l'instant de l'impact, la moitié supérieure gauche de son corps est emportée."
+  },
+  "168": {
+    "t": "Gaaaaaah…… !",
+    "c": "Poer"
+  },
+  "169": {
+    "t": "――Ce n'est pas fini !",
+    "c": "Poer"
+  },
+  "170": {
+    "t": "À quoi bon arracher un bras ?! Les deux jambes que Maman et Papa m'ont données fonctionnent encore !",
+    "c": "Poer"
+  },
+  "171": {
+    "t": "Quinze pas restants."
+  },
+  "172": {
+    "t": "Deux flèches de plus transpercent le flanc droit et l'orteil gauche de Poer."
+  },
+  "173": {
+    "t": "――Ugh !?",
+    "c": "Poer"
+  },
+  "174": {
+    "t": "Les flèches explosent, dispersant chairs et sang, et Poer s'effondre à plat terre."
+  },
+  "175": {
+    "t": "Merde……",
+    "c": "Poer"
+  },
+  "176": {
+    "t": "Même en tombant, rassemblant sa dernière once de force, Poer lance la pierre de mana."
+  },
+  "178": {
+    "t": "La pierre de mana s'arrête au bord de la tranchée et explose."
+  },
+  "179": {
+    "t": "Les flammes et le vent emportent le corps mal en point de Poer, suivies d'innombrables boules de feu qui pleuvent sur lui."
+  },
+  "180": {
+    "t": "Aaaaaa, ah, aaaaaaaaah !!",
+    "c": "Tarco"
+  },
+  "181": {
+    "t": "Aaaaaah, aaaaaaoaoaoaoaaoaooooooooaoaoaoaaoaoaoaoooooooh oaoaoaoaoooooooh !",
+    "c": "Tarco"
+  },
+  "182": {
+    "t": "――Tarco",
+    "c": "Meleo"
+  },
+  "183": {
+    "t": "OOOOOHOOOOOOOOO !",
+    "c": "Tarco"
+  },
+  "184": {
+    "t": "Le corps de Tarco se couvre soudain de lumière et se transforme en une forme bestiale."
+  },
+  "185": {
+    "t": "AAAAAAAARRGH !",
+    "c": "Tarco"
+  },
+  "186": {
+    "t": "C'est la première fois que Meleo voit Tarco « Bêtiser »."
+  },
+  "187": {
+    "t": "En hurlant avec des larmes de sang, Tarco saute hors de la tranchée."
+  },
+  "189": {
+    "t": "Cette vitesse n'est plus quelque chose que les yeux de Meleo peuvent suivre."
+  },
+  "190": {
+    "t": "Se penchant hors de la tranchée pour fixer la direction où Tarco a couru, il voit un nuage de fumée taché de sang s'élever."
+  },
+  "191": {
+    "t": "――Tarco",
+    "c": "Meleo"
+  },
+  "192": {
+    "t": "Alors que Meleo essaie de grimper hors de la tranchée pour le poursuivre, un membre de la compagnie Madara proche le retient."
+  },
+  "193": {
+    "t": "Tu ne peux pas, arrête ! Si c'est toi, Meleo, tu finiras comme Poer――",
+    "c": "Madara company member"
+  },
+  "194": {
+    "t": "De quoi tu parles, il n'y a aucun moyen que je laisse Tarco seul――",
+    "c": "Meleo"
+  },
+  "195": {
+    "t": "Un obus d'artillerie tombe devant Meleo alors qu'il essaie de ramper hors de la tranchée."
+  },
+  "196": {
+    "t": "L'onde de choc projette Meleo en arrière et le fait rouler au fond de la tranchée."
+  },
+  "198": {
+    "t": "OOOOOH…… RAAAAAAAAAARGH !!",
+    "c": "Tarco"
+  },
+  "199": {
+    "t": "Le rugissement de Tarco parvient à Meleo et aux autres."
+  },
+  "200": {
+    "t": "Une image défile sous ses paupières : Tarco fendant les hauts plateaux de Robosu à une vitesse terrifiante."
+  },
+  "201": {
+    "t": "Une distance et une vitesse que Meleo ne pourrait jamais atteindre, même à bout de bras, s'interposent désormais entre eux deux."
+  },
+  "202": {
+    "t": "――Qu'est-ce que je suis censé faire ?",
+    "c": "Meleo"
+  },
+  "203": {
+    "t": "Comme le soldat qui l'a retenu l'a dit, si Meleo se lance à sa poursuite, il n'aura que le sort de Poer."
+  },
+  "204": {
+    "t": "Non, avec sa vitesse, Meleo ne pourrait même pas lutter autant que Poer l'a fait."
+  },
+  "205": {
+    "t": "Tarco――",
+    "c": "Meleo"
+  },
+  "1": {
+    "t": "--La Sixième Bataille de défense des hauts plateaux de Lobos. Le crime commis par Meleo Agama et ses conséquences..."
+  },
+  "2": {
+    "t": "--Nuit, forêt à la lisière ouest des hauts plateaux de Lobos"
+  },
+  "3": {
+    "t": "Au rythme de la marche de l'Alliance démi-humaine, le fort tombera demain.",
+    "c": "Meleo"
+  },
+  "4": {
+    "t": "Les hauts gradés de l'armée royale fuient chacun de son côté, laissant la compagnie Madara tenir l'arrière-garde.",
+    "c": "Meleo"
+  },
+  "5": {
+    "t": "Et parmi eux, celui qui restera dans le fort et se battrait jusqu'au bout est...",
+    "c": "Meleo"
+  },
+  "6": {
+    "t": "--Le capitaine Madara.",
+    "c": "Meleo"
+  },
+  "7": {
+    "t": "Voler dans les airs confère une grande vitesse, et commander d'innombrables vespas facilite la suppression des ennemis."
+  },
+  "8": {
+    "t": "Pour éviter d'être pris pour cible par les canons à pierre de mana et les flèches, il devrait voler à travers la forêt, comme d'habitude."
+  },
+  "9": {
+    "t": "Cela a été répété bien des fois. La route d'évasion de Madara se réduit donc naturellement."
+  },
+  "10": {
+    "t": "Au milieu du chaos de la fuite de la coalition démi-humaine, personne n'aurait remarqué de fins fils d'acier tendus au-dessus."
+  },
+  "11": {
+    "t": "Et Madara, volant à pleine vitesse à travers la forêt crépusculaire et sombre—"
+  },
+  "12": {
+    "t": "Capitaine Madara... !",
+    "c": "Meleo"
+  },
+  "13": {
+    "t": "C'est le résultat de votre manque de rigueur. Moi, je...",
+    "c": "Meleo"
+  },
+  "14": {
+    "t": "Je ne peux pas me laisser tuer. Je ne peux pas non plus fuir."
+  },
+  "15": {
+    "t": "Si c'est le cas, je n'ai pas le choix : je dois le tuer avant que tout ne vienne au jour."
+  },
+  "16": {
+    "t": "—Hauts plateaux de Lobos : Forteresse du sommet - Jour"
+  },
+  "17": {
+    "t": "Si l'un de ces types de la coalition demi-humaine essayait d'aller aux toilettes maintenant, ils auraient une mauvaise surprise.",
+    "c": "Poer"
+  },
+  "18": {
+    "t": "Ouais...",
+    "c": "Meleo"
+  },
+  "19": {
+    "t": "Mince, les pièges que pose Grand Frère Meleo sont vraiment vicieux. Quel fourbe, hein.",
+    "c": "Poer"
+  },
+  "20": {
+    "t": "Ouais.",
+    "c": "Meleo"
+  },
+  "21": {
+    "t": "—Qu'est-ce qui ne va pas ? T'ai-je mis en colère ou quoi ?",
+    "c": "Poer"
+  },
+  "22": {
+    "t": "Non, ce n'est rien de tout ça.",
+    "c": "Meleo"
+  },
+  "23": {
+    "t": "Ils étaient tous des pièges qui seraient désarmés avant qu'ils ne puissent jamais déclencher."
+  },
+  "24": {
+    "t": "—Sauf un, tout de même.",
+    "c": "Meleo"
+  },
+  "25": {
+    "t": "Quelques heures plus tard, l'armée du Royaume fut contrainte d'abandonner le fort à cause des canons à pierres magiques mobiles et du corps magique possédés par l'Alliance demi-humaine."
+  },
+  "26": {
+    "t": "Encore une fois, beaucoup de sang fut versé aux Hauts de Lobos."
+  },
+  "27": {
+    "t": "Personne ne trouverait suspect qu'un commandant de compagnie qui a agi en arrière-garde pour aider ses camarades à s'échapper soit mort tragiquement."
+  },
+  "28": {
+    "t": "C'est un champ de bataille. Tout le monde survit en passant à travers les flammes et en se faisant couvrir de boue soulevée par les pas, comme des bêtes dans un spectacle de foire."
+  },
+  "29": {
+    "t": "Et ainsi, le champ de bataille restait tel quel."
+  },
+  "30": {
+    "t": "Haa, haa, haa... !",
+    "c": "Meleo"
+  },
+  "31": {
+    "t": "Le fort de sommet fut pris par l'Alliance demi-humaine, et l'armée du Royaume, ayant abandonné le fort, se rua dans la forêt, visant les contreforts où la poursuite ne pouvait pas les atteindre."
+  },
+  "32": {
+    "t": "Le capitaine Madara est en retard.",
+    "c": "Tarco"
+  },
+  "33": {
+    "t": "Pourrait-ce être, le capitaine Madara... !",
+    "c": "lot"
+  },
+  "34": {
+    "t": "Idiot ! Le capitaine Madara ne laisserait jamais ça arriver...",
+    "c": "Poer"
+  },
+  "35": {
+    "t": "Mais... !",
+    "c": "lot"
+  },
+  "36": {
+    "t": "Je vais aller le chercher ! Avec ma vitesse—",
+    "c": "Poer"
+  },
+  "37": {
+    "t": "Non, ça ne se fait pas.",
+    "c": "Tarco"
+  },
+  "38": {
+    "t": "Pourquoi pas, Maître Tarco !",
+    "c": "Poer"
+  },
+  "39": {
+    "t": "Tu étais celui qui disait que le capitaine Madara ne laisserait jamais ça arriver. J'ai aussi confiance en lui.",
+    "c": "Tarco"
+  },
+  "40": {
+    "t": "Si c'est le capitaine, il s'en sortira même tout seul. Mais toi, tu es trop téméraire pour être envoyé là-bas.",
+    "c": "Tarco"
+  },
+  "41": {
+    "t": "Maître...",
+    "c": "Poer"
+  },
+  "42": {
+    "t": "C'est vrai... Ce capitaine, il ne mourrait même pas si tu le tuais... !",
+    "c": "Poer"
+  },
+  "43": {
+    "t": "Le lendemain, le commandement supérieur de l'armée du Royaume stationné aux Hauts de Lobos a rapporté Madara comme 'disparu au combat'."
+  },
+  "206": {
+    "t": "Deux jours plus tard, grâce aux combats acharnés de Tarco, le 'Démon Chien', l'Armée Royale réussit à reprendre le fort de sommet."
+  },
+  "207": {
+    "t": "—Forêt au bord ouest des Hauts de Lobos, nuit."
+  },
+  "208": {
+    "t": "Dans la forêt juste à côté du fort, Meleo vit Madara coincé dans un piège qu'il s'était lui-même installé."
+  },
+  "209": {
+    "t": "Le corps commençait déjà à pourrir, mais le fil d'acier était toujours incrusté dans le cou, laissant des marques claires d'une lutte désespérée."
+  },
+  "210": {
+    "t": "Au moment où le fil d'acier s'enroulait autour de son cou, Madara a-t-il réalisé qui l'avait posé ?"
+  },
+  "211": {
+    "t": "Il a tué parce qu'il ne voulait pas perdre les gens qu'il chérissait, parce qu'il ne voulait pas mourir."
+  },
+  "212": {
+    "t": "—Excusez-moi.",
+    "c": "Meleo"
+  },
+  "213": {
+    "t": "Y avait-il une autre voie ? Il se demanda. Ou peut-être, n'y avait-il vraiment aucune autre voie."
+  },
+  "214": {
+    "t": "—Excusez-moi, excusez-moi.",
+    "c": "Meleo"
+  },
+  "215": {
+    "t": "Parce qu'il avait tué Madara, Lotto mourut, Poer mourut, et Tarco changea en ça."
+  },
+  "216": {
+    "t": "C'était de sa faute. Meleo Agama avait commis un péché impardonnable par désir de sauver sa propre peau..."
+  },
+  "217": {
+    "t": "Excusez-moi, excusez-moi, excusez-moi, excusez-moi, excusez-moi, excusez-moi, excusez-moi, excusez-moi, excusez-moi.",
+    "c": "Meleo"
+  },
+  "218": {
+    "t": "Pourquoi avait-il voulu survivre ?"
+  },
+  "219": {
+    "t": "En regardant le visage de Madara, les visages de la famille qu'il voulait sauver s'estompèrent aussi."
+  },
+  "220": {
+    "t": "Il sortit le couteau de sa taille et porta la pointe contre sa propre gorge."
+  },
+  "221": {
+    "t": "Son bras tremblait. Du sang épais et rouge coula sur son cou, tachant son col."
+  },
+  "222": {
+    "t": "S'il mettait juste un peu plus de force dans le couteau, tout serait fini—"
+  },
+  "223": {
+    "t": "Il ne pouvait pas accomplir cet acte simple, rien en comparaison de l'effort qu'il avait fallu pour tuer Madara."
+  },
+  "224": {
+    "t": "Il ne voulait pas mourir. Il voulait vivre. Mais il ne pouvait pas s'excuser de ça."
+  },
+  "225": {
+    "t": "Meleo Agama ne put plus bouger d'un seul pas de cet endroit."
+  },
+  "226": {
+    "t": "Deux jours plus tard, le fort de sommet serait repris par l'Alliance demi-humaine."
+  },
+  "227": {
+    "t": "L'Armée Royale, ayant forcé l'opération sur un calendrier impossible, était épuisée et manquait d'effectifs pour garnir le fort."
+  },
+  "228": {
+    "t": "De plus, à ce moment-là, les hautes sphères de l'Armée Royale avaient déjà décidé de ne pas utiliser la route commerciale est, considérant la situation instable aux Hauts de Lobos."
+  },
+  "229": {
+    "t": "Cependant, cette information n'atteignit jamais le Madara Platoon sur les lignes de front, et le combat, où les deux côtés restaient en alerte grâce aux unités de ravitaillement qui pourraient apparaître à tout moment,"
+  },
+  "230": {
+    "t": "se développa en une tragédie irréparable où le fort changea de main douze fois en trente jours."
+  },
+  "231": {
+    "t": "Dans ce Sixième Combat des Hauts de Lobos, les effectifs du Madara Platoon furent réduits à moins de la moitié,"
+  },
+  "232": {
+    "t": "mais ils restèrent aux Hauts de Lobos et furent forcés de se battre jusqu'à la fin de la guerre."
+  },
+  "233": {
+    "t": "Tarco se battit jusqu'au bout, à la hauteur à la fois de son surnom 'Démon Chien' et du nom du deuxième capitaine du Madara Platoon."
+  },
+  "234": {
+    "t": "—Forêt au bord ouest des Hauts de Lobos, nuit."
+  },
+  "235": {
+    "t": "Excusez-moi, excusez-moi, excusez-moi.",
+    "c": "Meleo"
+  },
+  "14331": {
+    "t": "—Ah.",
+    "c": "Tarco"
+  },
+  "69681": {
+    "t": "—!",
+    "c": "Poer"
+  },
+  "13939": {
+    "t": "—!!",
+    "c": "lot"
+  },
+  "84102": {
+    "t": "—!?",
+    "c": "Tarco"
+  },
+  "63604": {
+    "t": "—!",
+    "c": "Tarco"
+  },
+  "44536": {
+    "t": "—!",
+    "c": "lot"
+  },
+  "20153": {
+    "t": "—!",
+    "c": "Poer"
+  },
+  "81981": {
+    "t": "—",
+    "c": "Poer"
+  },
+  "16017": {
+    "t": "—!!",
+    "c": "Meleo"
+  },
+  "81783": {
+    "t": "—!!",
+    "c": "Meleo"
+  },
+  "94": {
+    "t": "Tarco sauta dans les airs et trancha les boulets de canon qui arrivaient."
+  },
+  "95": {
+    "t": "Les obus éclatèrent dans le ciel au-dessus des Hauts de Lobos, provoquant des acclamations des membres de la compagnie cachés dans les tranchées."
+  },
+  "96": {
+    "t": "C'est notre capitaine Tarco !",
+    "c": "Poer"
+  },
+  "97": {
+    "t": "Attendez, quelque chose d'autre arrive !",
+    "c": "Meleo"
+  },
+  "98": {
+    "t": "C'est... une flèche ?",
+    "c": "Meleo"
+  },
+  "99": {
+    "t": "Des flèches innombrables volèrent directement vers Tarco, qui venait de couper les boulets de canon en deux."
+  },
+  "100": {
+    "t": "Dès qu'une d'elles transperça l'épaule droite de Tarco, elle explosa."
+  },
+  "101": {
+    "t": "—Guhhh!?",
+    "c": "Tarco"
+  },
+  "102": {
+    "t": "Tarco !",
+    "c": "Meleo"
+  },
+  "103": {
+    "t": "Pourquoi des flèches ? On est encore bien loin du sommet――",
+    "c": "Poer"
+  },
+  "104": {
+    "t": "Regardez ! Ces bâtards sont descendus jusqu'à notre tranchée !",
+    "c": "Meleo"
+  },
+  "105": {
+    "t": "Meleo serra ses poings. L'ennemi était descendu sur les lignes de front juste pour les ralentir, pleinement préparé à être tiré dans le dos par ses propres alliés."
+  },
+  "106": {
+    "t": "De surcroît, des flèches qui explosaient au contact. Ce fut la première fois que Meleo et ses hommes voyaient une chose pareille."
+  },
+  "107": {
+    "t": "Ils avaient probablement fixé des pierres magiques explosives près des pointes des flèches, mais le risque de détonation accidentelle en faisait bien plus que ce n'en paraissait simple."
+  },
+  "108": {
+    "t": "Meleo savait que l'Alliance demi-humaine avait l'avantage sur l'armée royale en ce qui concerne les tactiques utilisant la magie et les pierres magiques, mais de sortir cette carte ici..."
+  },
+  "109": {
+    "t": "—Merde, oublie ça ! Dépêche-toi de soigner Tarco ! L'ennemi nous vise !",
+    "c": "Meleo"
+  },
+  "110": {
+    "t": "À la commande de Meleo, des membres de la Compagnie Madara sortirent de la tranchée."
+  },
+  "111": {
+    "t": "Néanmoins, une grêle de flèches encore plus importante s'abattit sur le Tarco tombé !"
+  },
+  "112": {
+    "t": "――Tarco !",
+    "c": "Meleo"
+  },
+  "113": {
+    "t": "Juste alors, Lotto étendit les bras et se jeta en avant pour protéger Tarco."
+  },
+  "114": {
+    "t": "――Lotto !?",
+    "c": "Poer"
+  },
+  "115": {
+    "t": "En encaissant près d'une douzaine de flèches avec son propre corps, Lotto fut ravagé par les flammes et les ondes de choc qui suivirent."
+  },
+  "116": {
+    "t": "Lotto — Guhruaaah !?",
+    "c": "lot"
+  },
+  "117": {
+    "t": "Lotto, Lotto !! Putain !",
+    "c": "Poer"
+  },
+  "119": {
+    "t": "Poer, qui se trouvait en dehors de la tranchée, courut vers son camarade brûlé."
+  },
+  "120": {
+    "t": "Tu es plus lent que moi, alors quel est ton délire !",
+    "c": "Poer"
+  },
+  "121": {
+    "t": "A, u, gu...",
+    "c": "lot"
+  },
+  "122": {
+    "t": "Je suis... résistant, tu sais...",
+    "c": "lot"
+  },
+  "123": {
+    "t": "Putain ! S'il te plaît, aide-moi ! Fais rentrer ce type dans la tranchée aussi —",
+    "c": "Poer"
+  },
+  "124": {
+    "t": "Une nouvelle fois, une salve de coques de pierres magiques toucha juste, une chaîne d'explosions résonnant sur le champ de bataille."
+  },
+  "125": {
+    "t": "Le corps de Lotto, que Poer essayait de traîner dans la tranchée, devint soudain léger."
+  },
+  "126": {
+    "t": "Baignant dans les flammes qui éclataient et la terre projetée, Poer glissa dans la tranchée."
+  },
+  "127": {
+    "t": "Dans sa main, il ne restait que le bras de Lotto."
+  },
+  "128": {
+    "t": "En fixant les flammes cramoisies léchant l'endroit où devrait être avant-bras, Poer hurle de douleur."
+  },
+  "129": {
+    "t": "Pourquoi...",
+    "c": "Poer"
+  },
+  "130": {
+    "t": "Pourquoi ça a dû finir comme ça...",
+    "c": "Poer"
+  },
+  "131": {
+    "t": "Où est le 'Démon de l'Épée' ! Que fait Wilhelm van Astrea !!",
+    "c": "Poer"
+  },
+  "132": {
+    "t": "Il arrive...",
+    "c": "Tarco"
+  },
+  "133": {
+    "t": "Tarco—",
+    "c": "Meleo"
+  },
+  "134": {
+    "t": "Le 'Démon de l'Épée' arrive... ! Il va venir, je le sais... !",
+    "c": "Tarco"
+  },
+  "135": {
+    "t": "Jusqu'à ce moment-là, si on tient juste... !",
+    "c": "Tarco"
+  },
+  "136": {
+    "t": "Il... !",
+    "c": "Tarco"
+  },
+  "137": {
+    "t": "Arrête, Tarco. Ne te surmène pas avec ces blessures !",
+    "c": "Meleo"
+  },
+  "138": {
+    "t": "Je ne peux pas, l'ennemi est devant nous... !",
+    "c": "Tarco"
+  },
+  "139": {
+    "t": "En jugeant le nombre de flèches, il y en a plus d'une douzaine. Si on ne bouge pas maintenant, ils seront là en un rien de temps !",
+    "c": "Tarco"
+  },
+  "140": {
+    "t": "Mais—",
+    "c": "Meleo"
+  },
+  "141": {
+    "t": "Meleo, tu as une pierre de feu, non ?",
+    "c": "Poer"
+  },
+  "142": {
+    "t": "—Qu'est-ce que tu comptes faire ?",
+    "c": "Meleo"
+  },
+  "143": {
+    "t": "Ce n'est pas évident ? Je vais la fourrer dans cette tranchée !!",
+    "c": "Poer"
+  },
+  "144": {
+    "t": "Arrête, tu vas aller à ta mort !",
+    "c": "Meleo"
+  },
+  "145": {
+    "t": "Je ne vais pas mourir pour rien !",
+    "c": "Poer"
+  },
+  "146": {
+    "t": "Ils n'étaient pas satisfaits d'avoir tué seulement le capitaine Madara, ils ont aussi tué Lotto !!",
+    "c": "Poer"
+  },
+  "147": {
+    "t": "Je ne pourrai pas me reposer avant qu'ils ne paient pour ça !",
+    "c": "Poer"
+  },
+  "148": {
+    "t": "Poer se jeta sur Meleo et arracha la pierre de feu suspendue à sa ceinture."
+  },
+  "149": {
+    "t": "Non ! Ça prend du temps avant que ça n'explose après que tu l'aies lancée. Ce n'est pas comme tu penses —",
+    "c": "Meleo"
+  },
+  "150": {
+    "t": "—Du coup, je dois la lancer juste au moment où elle est sur le point d'exploser, c'est ça !?",
+    "c": "Poer"
+  },
+  "151": {
+    "t": "Je suis le coureur le plus rapide de l'équipe Madara. Je pourrai m'enfuir avant.",
+    "c": "Poer"
+  },
+  "152": {
+    "t": "Et une fois qu'elles seront repoussées, je jouerai auurreau et les ferai gaspiller leurs munitions.",
+    "c": "Poer"
+  },
+  "153": {
+    "t": "—Arrête.",
+    "c": "Tarco"
+  },
+  "154": {
+    "t": "Meleo, jusqu'à ce moment-là, aide Tarco le capitaine à se relever !",
+    "c": "Poer"
+  }
+}

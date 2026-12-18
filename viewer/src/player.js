@@ -324,7 +324,7 @@ export class Player extends EventTarget {
     for(const {face,i} of this.readKeys||[]){
       face.removeChildren().forEach(c=>c.destroy({children:true}))
       const on=i===1&&this.auto||i===2&&this.speed
-      const text=[t('shell_log'),localLabel('Авто','Auto','オート','Auto'),'×5',t('adv_menu_btn_txt')][i]
+      const text=[t('shell_log'),localLabel('Авто','Auto','オート','Auto','Auto','Automático'),'×5',t('adv_menu_btn_txt')][i]
       crystal(face,224,112,'',34,on)
       const g=new PIXI.Graphics().lineStyle(4,on?0xffe69c:0xf4eaff)
       if(i===0)g.drawPolygon([-19,-15,19,-15,19,9,-2,9,-12,17,-12,9,-19,9]).moveTo(-11,-6).lineTo(10,-6).moveTo(-11,1).lineTo(6,1)
@@ -350,7 +350,7 @@ export class Player extends EventTarget {
       const jp=crystal(new PIXI.Container(),124,52,this.dualLine?'JP  ON':'JP  OFF',25,this.dualLine)
       jp.position.set(62,26); tools.addChild(jp)
     }
-    const voice=crystal(new PIXI.Container(),148,52,localLabel('Повтор','Replay','再生','Repetir'),26)
+    const voice=crystal(new PIXI.Container(),148,52,localLabel('Повтор','Replay','再生','Repetir','Rejouer','Repetir'),26)
     voice.position.set(210,26);tools.addChild(voice)
     if(!ja && this.dualLine && !this.peeking && this.currentLine.msg_text){
       const w=tell.text.w
@@ -2117,4 +2117,4 @@ function crystal(face,w,h,text,size=34,on=false){
   l.view.position.set(10-w/2,3-h/2);face.addChild(l.view)
   return face
 }
-function localLabel(ru,en,ja,es){return ({ru,en,ja,es})[getLang()]||en}
+function localLabel(ru,en,ja,es,fr,pt){return ({ru,en,ja,es,fr,pt})[getLang()]||en}

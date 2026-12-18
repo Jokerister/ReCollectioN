@@ -1,0 +1,764 @@
+{
+  "30178": {
+    "t": "――――",
+    "c": "Subaru"
+  },
+  "48778": {
+    "t": "――！",
+    "c": "Petra"
+  },
+  "1": {
+    "t": "—Lorsque Subaru termine ses travaux de ferme et retourne à sa maison vide, un visiteur arrive comme s'il avait chronométré son arrivée parfaitement."
+  },
+  "2": {
+    "t": "—Maison de Subaru, Soirée"
+  },
+  "3": {
+    "t": "Hein ? Qui c'est ? Il fait déjà nuit, donc je doute que ce soit les gamins, mais...",
+    "c": "Subaru"
+  },
+  "4": {
+    "t": "—Subaru.",
+    "c": "???"
+  },
+  "5": {
+    "t": "Cette voix... Petra ?",
+    "c": "Subaru"
+  },
+  "6": {
+    "t": "Qu'est-ce qui ne va pas ? Ce n'est pas safe de traîner à cette heure-ci.",
+    "c": "Subaru"
+  },
+  "7": {
+    "t": "Voilà, un petit quelque chose pour toi. Ma mère en a fait trop, alors elle voulait que tu le prennes pour le dîner.",
+    "c": "Petra"
+  },
+  "8": {
+    "t": "Les yeux de Subaru s'illuminèrent devant l'assortiment de plats secondaires que Petra lui offrait."
+  },
+  "9": {
+    "t": "Oh, ça a l'air délicieux ! Tu es un sauveur ! Merci, Petra.",
+    "c": "Subaru"
+  },
+  "10": {
+    "t": "Tu vas dîner, Subaru ?",
+    "c": "Petra"
+  },
+  "11": {
+    "t": "Ouais, c'est à peu près ça. Tu veux manger avec moi ? C'est le spécial—",
+    "c": "Subaru"
+  },
+  "12": {
+    "t": "J'ai déjà mangé, donc je suis bonne.",
+    "c": "Petra"
+  },
+  "13": {
+    "t": "Ah, je vois... Ben, oui, ça a du sens.",
+    "c": "Subaru"
+  },
+  "14": {
+    "t": "Si je reste trop longtemps, mes parents vont s'inquiéter, donc je vais aller droit au but.",
+    "c": "Petra"
+  },
+  "15": {
+    "t": "Le but ?",
+    "c": "Subaru"
+  },
+  "16": {
+    "t": "En fait, j'ai une faveur à te demander parce que je sais que tu es capable, Subaru.",
+    "c": "Petra"
+  },
+  "17": {
+    "t": "Tu savais que Cella-soeur se marie bientôt ?",
+    "c": "Petra"
+  },
+  "18": {
+    "t": "Ouais. Avec Roberto-san, non ? J'en ai entendu parler aujourd'hui.",
+    "c": "Subaru"
+  },
+  "19": {
+    "t": "Alors, quand j'ai demandé à Cella-soeur ce qu'elle allait faire pour une robe de mariée...",
+    "c": "Petra"
+  },
+  "20": {
+    "t": "Elle a dit qu'elle utiliserait juste celle qu'ils ont au village... !",
+    "c": "Petra"
+  },
+  "21": {
+    "t": "Mais la robe qu'ils utilisent au village depuis des âges est déjà bien usée...",
+    "c": "Petra"
+  },
+  "22": {
+    "t": "Un mariage c'est un jour vraiment important, vous savez !",
+    "c": "Petra"
+  },
+  "23": {
+    "t": "C'est pourquoi je veux que Cella-soeur porte une belle robe de mariée !",
+    "c": "Petra"
+  },
+  "24": {
+    "t": "Mais acheter une nouvelle robe de mariée coûte cher, non ? Ces deux-là disaient la même chose aujourd'hui.",
+    "c": "Subaru"
+  },
+  "25": {
+    "t": "C'est pourquoi je veux retoucher la robe traditionnelle du village pour qu'elle ait l'air belle à nouveau.",
+    "c": "Petra"
+  },
+  "26": {
+    "t": "Mais c'est difficile pour moi de le faire seule, donc je me demandais si tu pouvais m'aider, Subaru...",
+    "c": "Petra"
+  },
+  "27": {
+    "t": "Puis-je te demander ton aide ?",
+    "c": "Petra",
+    "b": [
+      [
+        "Sans hésitation",
+        "C'est tout ? Si je peux être d'une aide, je suis dedans."
+      ],
+      [
+        "Prudemment",
+        "Retoucher une robe de mariée, huh... C'est un gros projet."
+      ]
+    ]
+  },
+  "28": {
+    "t": "Vraiment !? Oh, tant mieux...",
+    "c": "Petra"
+  },
+  "29": {
+    "t": "D'accord, alors. Mes travaux de ferme finissent à midi demain, donc on le fera après.",
+    "c": "Subaru"
+  },
+  "30": {
+    "t": "Ouais ! Je compte sur toi, Subaru !",
+    "c": "Petra"
+  },
+  "31": {
+    "t": "—Subaru, ayant accepté le désir de Petra d'offrir une robe de mariée à Cella, commence à en discuter avec elle pendant qu'il travaille dans les champs."
+  },
+  "32": {
+    "t": "—Maison de Subaru, Midi"
+  },
+  "33": {
+    "t": "Phew... les travaux de ferme sont durs, mon dieu... Mes jambes et mon dos me tuent après à peine une demi-journée...",
+    "c": "Subaru"
+  },
+  "34": {
+    "t": "Bon travail, Subaru. Um... tu vas bien ?",
+    "c": "Petra"
+  },
+  "35": {
+    "t": "Ouais, je ne cours pas de marathons, donc je vais bien. Plus important, c'est la robe de mariée ?",
+    "c": "Subaru"
+  },
+  "36": {
+    "t": "Devant Subaru gisaient la robe de mariée transmise de génération génération à Arlam Village, que Petra avait apportée avec elle."
+  },
+  "37": {
+    "t": "Il n'y avait pas de fils effilochés et le matériau semblait solide, mais il avait peu de décorations et semblait un peu usé."
+  },
+  "38": {
+    "t": "Ouais. Gardez secrète qu'elle est ici, d'accord ?",
+    "c": "Petra"
+  },
+  "39": {
+    "t": "Tu l'as glissée, n'est-ce pas...",
+    "c": "Subaru",
+    "b": [
+      [
+        "Tease",
+        "Je ne savais pas que tu avais un côté espiègle, Petra."
+      ],
+      [
+        "Worry",
+        "C'est sûr ? Ce n'est pas la robe de mariée commune du village ?"
+      ]
+    ]
+  },
+  "40": {
+    "t": "J-juste un peu, je la ramène tout de suite.",
+    "c": "Petra"
+  },
+  "41": {
+    "t": "(Cela semble être un gros projet avec beaucoup de valeur sentimentale attachée...)",
+    "c": "Subaru"
+  },
+  "42": {
+    "t": "(Ce n'est pas juste de m'amuser avec la robe sans permission, mais je veux aussi respecter les sentiments de Petra...)",
+    "c": "Subaru"
+  },
+  "43": {
+    "t": "(Il me faudra juste agir comme un pont pour que ça marche !)",
+    "c": "Subaru"
+  },
+  "44": {
+    "t": "Tu as dit que tu voulais la retoucher, mais as-tu une idée précise de ce que tu veux qu'elle ressemble, Petra ?",
+    "c": "Subaru"
+  },
+  "45": {
+    "t": "Um, si possible, quelque chose comme ça...",
+    "c": "Petra"
+  },
+  "46": {
+    "t": "Petra avait montré à Subaru le croquis de design qu'elle avait dessiné pour la robe de mariée finie."
+  },
+  "47": {
+    "t": "Oh, tu l'as dessiné ? C'est mignon, tu as du talent.",
+    "c": "Subaru"
+  },
+  "48": {
+    "t": "Hehehe... Mais tu penses que c'est possible ?",
+    "c": "Petra"
+  },
+  "49": {
+    "t": "Je ne peux pas promettre qu'elle ressemblera exactement à ton dessin, mais je pense que je peux m'en rapprocher.",
+    "c": "Subaru"
+  },
+  "50": {
+    "t": "Vraiment !?",
+    "c": "Petra"
+  },
+  "51": {
+    "t": "Ouais. Mais comme on devra refaire certaines parties et ajouter des choses, on aura besoin de nouveau tissu.",
+    "c": "Subaru"
+  },
+  "52": {
+    "t": "Si on n'a que cette robe de mariée pour travailler...",
+    "c": "Subaru"
+  },
+  "53": {
+    "t": "Je suppose que c'est difficile, non ?",
+    "c": "Petra"
+  },
+  "54": {
+    "t": "J'espérais utiliser beaucoup de tissu Lucilk brillant pour faire des plis...",
+    "c": "Petra"
+  },
+  "55": {
+    "t": "Mais il n'y a pas de boutiques au village qui aient de tissu Lucilk...",
+    "c": "Petra"
+  },
+  "56": {
+    "t": "Et les autres villes ?",
+    "c": "Subaru"
+  },
+  "57": {
+    "t": "Non. Je pense qu'il faudrait aller jusqu'à la capitale pour l'obtenir.",
+    "c": "Petra"
+  },
+  "58": {
+    "t": "La capitale, huh... À quelle distance est-elle d'ici ?",
+    "c": "Subaru"
+  },
+  "59": {
+    "t": "Alors que Subaru et Petra se creusaient la tête pour trouver une solution, ils entendirent des voix au-dehors."
+  },
+  "60": {
+    "t": "Hé ! Allez, on y va, dépêche-toi !",
+    "c": "villager"
+  },
+  "61": {
+    "t": "Pas besoin de vous presser autant !",
+    "c": "villager"
+  },
+  "62": {
+    "t": "Hm ? C'est quoi ce bruit ? Ça fait du tapage dehors.",
+    "c": "Subaru"
+  },
+  "63": {
+    "t": "Ah ! Tiens, c'est vrai, Maman a dit que le marchand passait aujourd'hui.",
+    "c": "Petra"
+  },
+  "64": {
+    "t": "Quel timing ! C'est un vrai coup de pouce du destin !",
+    "c": "Subaru"
+  },
+  "65": {
+    "t": "Mais tu crois qu'ils auraient quelque chose de haut de gamme, comme le tissu Lucilk ?",
+    "c": "Petra"
+  },
+  "66": {
+    "t": "Ils l'ont peut-être en stock, par chance. Ça vaut le coup d'essayer, allons jeter un œil.",
+    "c": "Subaru"
+  },
+  "67": {
+    "t": "Tu as raison.",
+    "c": "Petra"
+  },
+  "135": {
+    "t": "—Place du village d'Arlam, au crépuscule."
+  },
+  "136": {
+    "t": "Une fois Subaru revenu avec Milde, les négociations entre elle et Otto avancèrent sans accroc."
+  },
+  "137": {
+    "t": "Excusez-moi de vous faire tant déplacer pour si peu.",
+    "c": "Milde"
+  },
+  "138": {
+    "t": "Tout se détraque en ce moment, je cherchais de toute façon à remplacer quelques affaires.",
+    "c": "Milde"
+  },
+  "139": {
+    "t": "Pas du tout, c'est un plaisir ! Je vous en suis très reconnaissant !",
+    "c": "Otto"
+  },
+  "140": {
+    "t": "Je reviendrai un jour pour discuter des moindres détails et convenir des arrangements.",
+    "c": "Otto"
+  },
+  "141": {
+    "t": "Je compte sur vous.",
+    "c": "Milde"
+  },
+  "142": {
+    "t": "Au moment où Otto se tourne pour partir, Milde tend la main."
+  },
+  "143": {
+    "t": "Hi ! A-attendez, qu'est-ce que vous faites !",
+    "c": "Otto"
+  },
+  "144": {
+    "t": "Ho ho, vous avez un joli derrière.",
+    "c": "Milde"
+  },
+  "145": {
+    "t": "Vous n'avez aucune honte, hein !",
+    "c": "Subaru"
+  },
+  "146": {
+    "t": "E-et bien, je vais donc m'en aller—",
+    "c": "Otto"
+  },
+  "147": {
+    "t": "Eh bien, à vous deux. Je suis contente que vous ayez trouvé un marchand aussi sérieux. Merci.",
+    "c": "Milde"
+  },
+  "148": {
+    "t": "Cela dit—",
+    "c": "Milde"
+  },
+  "149": {
+    "t": "Qu'est-ce que tout ceci a à voir avec la modification de la robe de mariée ?",
+    "c": "Milde"
+  },
+  "150": {
+    "t": "E-eh bien... c'est que...",
+    "c": "Petra"
+  },
+  "151": {
+    "t": "Sera a dit qu'elle était très bien telle quelle, non ? L'ignorer et faire comme bon vous semble... au fond, c'est le mariage de qui, exactement ?",
+    "c": "Milde"
+  },
+  "152": {
+    "t": "...Je suis désolée.",
+    "c": "Petra"
+  },
+  "153": {
+    "t": "Euh, cependant, je comptais bien lui en parler correctement avant de commencer...",
+    "c": "Petra"
+  },
+  "154": {
+    "t": "J'espère bien que oui.",
+    "c": "Milde"
+  },
+  "155": {
+    "t": "Vieille dame, ne soyez pas trop dure avec Petra. Elle faisait de son mieux parce qu'elle voulait offrir à Sera une belle robe.",
+    "c": "Subaru"
+  },
+  "156": {
+    "t": "D'ailleurs, même si Sera a dit ça, Roberto s'inquiétait aussi de la robe de mariée.",
+    "c": "Subaru"
+  },
+  "157": {
+    "t": "Ce n'est pas qu'elle ignore leurs sentiments par égoïsme.",
+    "c": "Subaru"
+  },
+  "158": {
+    "t": "Je veillerai sur le coup, alors vous ne pourriez pas laisser Petra continuer ?",
+    "c": "Subaru"
+  },
+  "159": {
+    "t": "Tu veilleras sur le coup, dis-tu ?",
+    "c": "Milde"
+  },
+  "160": {
+    "t": "Je te le demande aussi, s'il te plaît !",
+    "c": "Petra"
+  },
+  "161": {
+    "t": "Un mariage, c'est un jour qui reste dans les souvenirs toute une vie, alors je veux en faire un jour merveilleux pour eux !",
+    "c": "Petra"
+  },
+  "162": {
+    "t": "...Tu as déjà décidé comment tu comptais la modifier ?",
+    "c": "Milde"
+  },
+  "163": {
+    "t": "Eh bien... quelque chose comme ceci...",
+    "c": "Petra"
+  },
+  "164": {
+    "t": "Petra montra à Milde le croquis de la robe terminée, celui qu'elle avait montré à Subaru plus tôt."
+  },
+  "165": {
+    "t": "...Oh. C'est élégant. Pas mal du tout.",
+    "c": "Milde"
+  },
+  "166": {
+    "t": "Tu vois ! Petra a un talent incroyable !",
+    "c": "Subaru"
+  },
+  "167": {
+    "t": "Un jour, elle deviendra peut-être une couturière dont le nom résonnera dans toute la capitale !",
+    "c": "Subaru"
+  },
+  "168": {
+    "t": "Bientôt, tout le monde, des nobles aux habitants de la ville, portera des vêtements faits par Petra !",
+    "c": "Subaru"
+  },
+  "169": {
+    "t": "Des gens de tout le royaume viendront peut-être jusqu'au village pour la voir, et il deviendra une attraction touristique !",
+    "c": "Subaru"
+  },
+  "170": {
+    "t": "S-Subaru... tu me fais rougir.",
+    "c": "Petra"
+  },
+  "171": {
+    "t": "Hmm... d'accord. J'en parlerai à Sera.",
+    "c": "Milde"
+  },
+  "172": {
+    "t": "Alors, ne fais surtout pas un travail bâclé.",
+    "c": "Milde"
+  },
+  "173": {
+    "t": "Oh... ! Merci beaucoup !",
+    "c": "Petra"
+  },
+  "174": {
+    "t": "Tu commences à ressembler à une personne correcte, toi. Continue comme ça et continue d'aider Petra.",
+    "c": "Milde"
+  },
+  "175": {
+    "t": "Ah... oui ! Vous pouvez compter sur moi, c'est entre mes mains !",
+    "c": "Subaru"
+  },
+  "176": {
+    "t": "Je ne sais pas ce que ça veut dire, et si vous êtes malade, achetez des médicaments avant d'acheter du tissu !",
+    "c": "peddler"
+  },
+  "177": {
+    "t": "C'est justement pour ça que c'est un secret. D'accord ? Tu ne peux le dire à personne.",
+    "c": "Petra"
+  },
+  "178": {
+    "t": "O-oh, d'accord...",
+    "c": "Subaru"
+  },
+  "179": {
+    "t": "Subaru, tu as l'air d'avoir la langue bien pendue, alors je m'inquiète un peu...",
+    "c": "Petra"
+  },
+  "180": {
+    "t": "Oui, c'est pour ça que j'ai vraiment besoin de ton aide...",
+    "c": "Petra"
+  },
+  "181": {
+    "t": "(L'envie de Petra de fêter Sera... j'aimerais l'aider si je le peux. Et puis—)",
+    "c": "Subaru"
+  },
+  "182": {
+    "t": "Subaru, s'il te plaît !",
+    "c": "Petra"
+  },
+  "183": {
+    "t": "—Très bien. Si c'est de moi que tu as besoin, je t'aide.",
+    "c": "Subaru"
+  },
+  "184": {
+    "t": "Vraiment ?! Merci !",
+    "c": "Petra"
+  },
+  "59531": {
+    "t": "Excusez-moi...",
+    "c": "peddler"
+  },
+  "68": {
+    "t": "Alors qu'il se demandait comment se procurer du tissu, Subaru apprit qu'un marchand était venu au village et se rendit avec Petra sur la place où les marchands s'étaient rassemblés."
+  },
+  "69": {
+    "t": "――Place du village d'Arlam, en journée"
+  },
+  "70": {
+    "t": "Whoa, de la nourriture, des objets divers... Il y a toutes sortes de marchands ici.",
+    "c": "Subaru"
+  },
+  "71": {
+    "t": "Venez jeter un œil ! Comme c'est ma première fois au village d'Arlam, je vous fais un prix !",
+    "c": "peddler"
+  },
+  "72": {
+    "t": "Ah !?",
+    "c": "Petra"
+  },
+  "73": {
+    "t": "Subaru, ils vendent du tissu juste ici !",
+    "c": "Petra"
+  },
+  "74": {
+    "t": "Pour de vrai. Voyons un peu...",
+    "c": "Subaru"
+  },
+  "75": {
+    "t": "Bonjour, ma cliente. J'en ai pour tous les goûts.",
+    "c": "peddler"
+  },
+  "76": {
+    "t": "Subaru, regarde celui-ci... !",
+    "c": "Petra"
+  },
+  "77": {
+    "t": "Oh, tu as trouvé un bon ?",
+    "c": "Subaru"
+  },
+  "78": {
+    "t": "Oui ! La couleur et la texture se rapprochent beaucoup de cette tenue, et c'est exactement ce que j'imaginais,",
+    "c": "Petra"
+  },
+  "79": {
+    "t": "Franchement, ça a l'air de marcher. Quel bon début.",
+    "c": "Subaru"
+  },
+  "80": {
+    "t": "Oui. Mais...",
+    "c": "Petra"
+  },
+  "81": {
+    "t": "――Whoa. Ce tissu coûte ce prix-là ?!",
+    "c": "Subaru"
+  },
+  "82": {
+    "t": "Je m'attendais à ce que ce soit le cas, mais c'est cher... Mes économies sont loin de suffire.",
+    "c": "Petra"
+  },
+  "83": {
+    "t": "Mais, si c'est celui-ci...",
+    "c": "Petra"
+  },
+  "84": {
+    "t": "(L'indemnité de licenciement que Ram m'a donnée va s'évaporer, mais est-ce que ça va tout juste ?)",
+    "c": "Subaru"
+  },
+  "85": {
+    "t": "(Néanmoins, vider d'un coup mon précieuse indemnité, c'est une question de vie ou de mort. Dans ce cas――)",
+    "c": "Subaru"
+  },
+  "86": {
+    "t": "Petra, laisse-moi m'en occuper.",
+    "c": "Subaru"
+  },
+  "87": {
+    "t": "Eh mais... Tu es sûre, Subaru ? Parce que――",
+    "c": "Petra"
+  },
+  "88": {
+    "t": "Je te montrerai la gravité d'un adulte.",
+    "c": "Subaru"
+  },
+  "89": {
+    "t": "――Hey, peux-tu rendre ce tissu un peu moins cher ?",
+    "c": "Subaru"
+  },
+  "90": {
+    "t": "Comme à ton habitude, client. Ton regard est f... non, tu as assurément un œil pour la qualité. Comment faire pour autour de cette somme ?",
+    "c": "peddler"
+  },
+  "91": {
+    "t": "À la maison, on m'appelait Subaru le Marchand ambulant. Avec juste un regard de ma part... Tu peux le rendre comme, à moitié prix ?",
+    "c": "Subaru"
+  },
+  "92": {
+    "t": "Quel marchandage de négociation !",
+    "c": "peddler"
+  },
+  "93": {
+    "t": "De plus, si je vendais du tissu Lusilk de cette qualité à ce genre de prix, la guilde des tisserands m'interdirait de faire des affaires !",
+    "c": "peddler"
+  },
+  "94": {
+    "t": "Alors, comment faire pour 30 % de réduction !",
+    "c": "Subaru"
+  },
+  "95": {
+    "t": "C'est impossible. En plus, même à ce prix, c'est le meilleur que je puisse faire. Je ne peux pas bouger d'un pouce au-delà de ce point !",
+    "c": "peddler",
+    "b": [
+      [
+        "Supplier",
+        "Feras-tu quelque chose... s'il te plaît ? Je t'en supplie !"
+      ],
+      [
+        "Utiliser la carte larme",
+        "Ma petite sœur malade a de la fièvre et dit qu'elle veut toucher ce tissu juste une fois... !"
+      ]
+    ]
+  },
+  "96": {
+    "t": "Même si tu te prosternes devant moi, l'impossible est impossible.",
+    "c": "peddler"
+  },
+  "97": {
+    "t": "J'ai un peu d'argent aussi ! Si on combine ça, somehow... !",
+    "c": "Petra"
+  },
+  "98": {
+    "t": "Non, comme je l'ai dit, l'impossible est impossible.",
+    "c": "peddler"
+  },
+  "99": {
+    "t": "Alors, j'aiderai à tes occupations―― !",
+    "c": "Petra"
+  },
+  "100": {
+    "t": "C'est décidé, Petra ! Je vais travailler super fort !",
+    "c": "Subaru"
+  },
+  "101": {
+    "t": "Je vais attirer les clients à tour de rôle avec mon sourire ! On va engranger gros !",
+    "c": "Subaru"
+  },
+  "102": {
+    "t": "Avec cet air effrayant dans tes yeux, n'aurait-il pas l'effet inverse exact !?",
+    "c": "peddler"
+  },
+  "103": {
+    "t": "――Enfin, si les choses continuent comme ça, je ne pourrai plus faire d'affaires, alors tu ne te dérangerais pas de prendre congé... ?",
+    "c": "peddler"
+  },
+  "104": {
+    "t": "Putain, il a un visage amical, mais il est surprenamment têtu.",
+    "c": "Subaru"
+  },
+  "105": {
+    "t": "Subaru, c'est alright maintenant...",
+    "c": "Petra"
+  },
+  "106": {
+    "t": "Petra... Mais quand même.",
+    "c": "Subaru"
+  },
+  "107": {
+    "t": "...C'est fin.",
+    "c": "Petra"
+  },
+  "108": {
+    "t": "Allons avec un autre. Je pensais qu'on visait bien trop haut de toute façon.",
+    "c": "Petra"
+  },
+  "109": {
+    "t": "Comme je le pensais, c'est impossible pour nous.",
+    "c": "Petra"
+  },
+  "110": {
+    "t": "Impossible pour nous, hein... ?",
+    "c": "Subaru"
+  },
+  "111": {
+    "t": "Non, je n'ai pas encore épuisé mes cartes !",
+    "c": "Subaru"
+  },
+  "112": {
+    "t": "Subaru a enfoncé un sac rempli de pièces d'or de sa poche vers le marchand."
+  },
+  "113": {
+    "t": "Vends-moi ce tissu. Cette or devrait suffire, non ?",
+    "c": "Subaru"
+  },
+  "114": {
+    "t": "Eh ! Ah... Oui ! C'est plus que suffisant ! Merci beaucoup !",
+    "c": "peddler"
+  },
+  "115": {
+    "t": "Subaru !?",
+    "c": "Petra"
+  },
+  "116": {
+    "t": "Nous avons récupéré le tissu avec succès, donc ce problème est résolu !",
+    "c": "Subaru"
+  },
+  "117": {
+    "t": "Mais c'est super cher... L'argent de Subaru va tout finir.",
+    "c": "Petra"
+  },
+  "118": {
+    "t": "Ne t'inquiète pas, laisse-moi te payer, Petra. Considère ça comme un investissement pour une future créatrice de la Collection Paris !",
+    "c": "Subaru"
+  },
+  "119": {
+    "t": "De plus, même moi je veux voir Cella magnifique dans sa robe de mariée. C'est pourquoi ce tissu est absolument indispensable !",
+    "c": "Subaru"
+  },
+  "120": {
+    "t": "Un motif comme celui-ci n'est-il pas nul ?",
+    "c": "Subaru"
+  },
+  "121": {
+    "t": "Ce n'est pas nul, mais...",
+    "c": "Petra"
+  },
+  "122": {
+    "t": "Au moins, laissons-moi utiliser mes économies aussi.",
+    "c": "Petra"
+  },
+  "123": {
+    "t": "Dans des situations comme celle-ci, laisser l'homme avoir l'air cool, c'est ce qui fait qu'une femme devient adulte.",
+    "c": "Subaru"
+  },
+  "124": {
+    "t": "Tu pourrais en avoir besoin plus tard, alors garde-le.",
+    "c": "Subaru"
+  },
+  "125": {
+    "t": "Subaru, merci...",
+    "c": "Petra"
+  },
+  "126": {
+    "t": "Ne te fatigue pas. Comment je dépense mon argent dépend de moi ! Voilà tout !",
+    "c": "Subaru"
+  },
+  "127": {
+    "t": "Um, je m'excuse d'avoir écouté, mais quelqu'un que tu connais va-t-il célébrer une cérémonie de mariage ?",
+    "c": "peddler"
+  },
+  "128": {
+    "t": "Oui. Il y a une cérémonie qui arrive bientôt.",
+    "c": "Subaru"
+  },
+  "129": {
+    "t": "Je vois. C'est pour ça que tu étais si...",
+    "c": "peddler"
+  },
+  "130": {
+    "t": "Je m'appelle Otto Suwen. As-tu d'autres choses dont tu as besoin ?",
+    "c": "peddler"
+  },
+  "131": {
+    "t": "Tu as été une grande aide, alors je te ferai une remise massive sur tout ce que tu veux.",
+    "c": "Otto"
+  },
+  "132": {
+    "t": "Dès qu'il découvre que j'ai de l'argent, il change complètement de ton... Nous sommes totalement ruineux, tu sais.",
+    "c": "Subaru"
+  },
+  "133": {
+    "t": "Non, attends pourtant... Nous n'avons pas préparé la cérémonie encore, et s'il est disposé à nous accommoder sur divers points, l'introduire à Mamie ne serait peut-être pas une mauvaise idée.",
+    "c": "Subaru"
+  },
+  "134": {
+    "t": "D'accord, je vais aller appeler le vrai chef de ce village. Attendez-moi une sec.",
+    "c": "Subaru"
+  }
+}

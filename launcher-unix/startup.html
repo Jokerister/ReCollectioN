@@ -649,6 +649,8 @@
       <button type="button" data-lang="en">EN</button>
       <button type="button" data-lang="ru">RU</button>
       <button type="button" data-lang="es">ES</button>
+      <button type="button" data-lang="fr">FR</button>
+      <button type="button" data-lang="pt">PT</button>
       <button type="button" data-lang="ja">日本語</button>
     </div>
   </div>
@@ -742,9 +744,9 @@ const labels = {
     hdMovies: 'HD Videos',
     musicOn: 'Mute music', musicOff: 'Unmute music',
     more: 'More', resume: 'Resume after interruption', browser: 'Open in browser', storage: 'Storage', diagnostics: 'Diagnostics',
-    promoNew: 'NEW', noticeBadge: 'NOTICE', promoAndroid: 'Android version available (v0.2.21)', promoPc: 'Windows PC version is also available',
+    promoNew: 'NEW', noticeBadge: 'NOTICE', promoAndroid: 'Android version available (v0.2.23)', promoPc: 'Windows PC version is also available',
     promoAction: 'Download ↗', promoDismiss: 'Dismiss',
-    audioFixNote: 'v0.2.21 — Full Spanish (LatAm) localization + UI layout fixes + in-app Android APK updates.',
+    audioFixNote: 'v0.2.23 — French and Brazilian Portuguese added.',
   },
   ru: {
     language: 'Язык', launcher: 'Лаунчер', base: 'База игры', addOn: 'Дополнение', missing: 'Не установлено', local: 'Локальная папка',
@@ -759,9 +761,9 @@ const labels = {
     hdMovies: 'HD-видео',
     musicOn: 'Выключить музыку', musicOff: 'Включить музыку',
     more: 'Дополнительно', resume: 'Продолжить после сбоя', browser: 'Открыть в браузере', storage: 'Хранилище', diagnostics: 'Диагностика',
-    promoNew: 'NEW', noticeBadge: 'ВАЖНО', promoAndroid: 'Доступна версия для Android (v0.2.21)', promoPc: 'Также доступна версия для ПК (Windows)',
+    promoNew: 'NEW', noticeBadge: 'ВАЖНО', promoAndroid: 'Доступна версия для Android (v0.2.23)', promoPc: 'Также доступна версия для ПК (Windows)',
     promoAction: 'Скачать ↗', promoDismiss: 'Скрыть',
-    audioFixNote: 'v0.2.21 — Полная локализация на испанский (LatAm), исправления интерфейса + автообновление APK.',
+    audioFixNote: 'v0.2.23 — Добавлены французский и бразильский португальский.',
   },
   ja: {
     language: '言語', launcher: 'ランチャー', base: 'ゲーム本体', addOn: '追加パック', missing: '未インストール', local: 'ローカルフォルダー',
@@ -776,9 +778,9 @@ const labels = {
     hdMovies: 'HD動画',
     musicOn: 'BGMをオフ', musicOff: 'BGMをオン',
     more: 'その他', resume: '中断した場面から再開', browser: 'ブラウザーで開く', storage: 'ストレージ', diagnostics: '診断',
-    promoNew: 'NEW', noticeBadge: 'お知らせ', promoAndroid: 'Android版が利用可能（v0.2.21）', promoPc: 'Windows PC版も利用できます',
+    promoNew: 'NEW', noticeBadge: 'お知らせ', promoAndroid: 'Android版が利用可能（v0.2.23）', promoPc: 'Windows PC版も利用できます',
     promoAction: 'ダウンロード ↗', promoDismiss: '閉じる',
-    audioFixNote: 'v0.2.21 — 全724セクションのスペイン語対応＋UI表示調整＋アプリ内APK更新に対応。',
+    audioFixNote: 'v0.2.23 — フランス語とポルトガル語（ブラジル）に対応。',
   },
   es: {
     language: 'Idioma', launcher: 'Lanzador', base: 'Base del juego', addOn: 'Complemento', missing: 'No instalado', local: 'Carpeta local',
@@ -793,9 +795,43 @@ const labels = {
     hdMovies: 'Videos HD',
     musicOn: 'Silenciar música', musicOff: 'Activar música',
     more: 'Más', resume: 'Reanudar tras interrupción', browser: 'Abrir en navegador', storage: 'Almacenamiento', diagnostics: 'Diagnóstico',
-    promoNew: 'NUEVO', noticeBadge: 'AVISO', promoAndroid: 'Versión Android disponible (v0.2.21)', promoPc: 'Versión para Windows PC también disponible',
+    promoNew: 'NUEVO', noticeBadge: 'AVISO', promoAndroid: 'Versión Android disponible (v0.2.23)', promoPc: 'Versión para Windows PC también disponible',
     promoAction: 'Descargar ↗', promoDismiss: 'Cerrar',
-    audioFixNote: 'v0.2.21 — Localización completa al español (LatAm) + ajustes de márgenes y actualizaciones APK en la app.',
+    audioFixNote: 'v0.2.23 — Se añadieron francés y portugués de Brasil.',
+  },
+  fr: {
+    language: 'Langue', launcher: 'Lanceur', base: 'Jeu de base', addOn: 'Module', missing: 'Non installé', local: 'Dossier local',
+    play: 'Jouer', install: 'Installer', update: 'Mettre à jour', choose: 'Choisir le dossier du jeu', check: 'Rechercher des mises à jour', cancel: 'Annuler',
+    checking: 'Vérification des versions…', preparing: 'Préparation de l\'installation…', opening: 'Lancement du jeu…', restarting: 'Redémarrage du lanceur…',
+    ready: 'Prêt à jouer.', apkReady: 'Mise à jour prête. Confirmez l\'installation sur Android.', start: 'Installez le jeu ou choisissez une copie existante.', available: 'Mise à jour disponible',
+    size: 'Taille du téléchargement', offline: 'Serveur de mise à jour indisponible. Utilisation du catalogue inclus.',
+    cancelled: 'Arrêté. Appuyez sur Installer ou Mettre à jour pour reprendre.',
+    checkError: 'Impossible de vérifier les mises à jour.', folderError: 'Aucun fichier compatible trouvé dans ce dossier.',
+    installError: 'Erreur d\'installation. Vous pouvez réessayer.', playError: 'Impossible de lancer le jeu.',
+    extractBase: 'Extraction des ressources du jeu…', extractAddOn: 'Extraction du module…', extractLauncher: 'Mise à jour du lanceur…', extractHd: 'Décompression des vidéos HD…', verify: 'Vérification', download: 'Téléchargement',
+    hdMovies: 'Vidéos HD',
+    musicOn: 'Couper la musique', musicOff: 'Activer la musique',
+    more: 'Plus', resume: 'Reprendre après interruption', browser: 'Ouvrir dans le navigateur', storage: 'Stockage', diagnostics: 'Diagnostics',
+    promoNew: 'NOUVEAU', noticeBadge: 'AVIS', promoAndroid: 'Version Android disponible (v0.2.23)', promoPc: 'Version Windows PC également disponible',
+    promoAction: 'Télécharger ↗', promoDismiss: 'Fermer',
+    audioFixNote: 'v0.2.23 — Ajout du français et du portugais du Brésil.',
+  },
+  pt: {
+    language: 'Idioma', launcher: 'Launcher', base: 'Base do jogo', addOn: 'Complemento', missing: 'Não instalado', local: 'Pasta local',
+    play: 'Jogar', install: 'Instalar', update: 'Atualizar', choose: 'Escolher pasta do jogo', check: 'Buscar atualizações', cancel: 'Cancelar',
+    checking: 'Verificando versões…', preparing: 'Preparando instalação…', opening: 'Abrindo o jogo…', restarting: 'Reiniciando o launcher…',
+    ready: 'Pronto para jogar.', apkReady: 'Atualização pronta. Confirme a instalação no Android.', start: 'Instale o jogo ou escolha uma cópia existente.', available: 'Atualização disponível',
+    size: 'Tamanho do download', offline: 'Servidor de atualizações indisponível. Usando catálogo incluído.',
+    cancelled: 'Parado. Pressione Instalar ou Atualizar para retomar.',
+    checkError: 'Não foi possível verificar atualizações.', folderError: 'Nenhum arquivo compatível encontrado nessa pasta.',
+    installError: 'Erro na instalação. Você pode tentar novamente.', playError: 'Não foi possível iniciar o jogo.',
+    extractBase: 'Extraindo recursos do jogo…', extractAddOn: 'Extraindo o complemento…', extractLauncher: 'Atualizando o launcher…', extractHd: 'Descompactando vídeos HD…', verify: 'Verificando', download: 'Baixando',
+    hdMovies: 'Vídeos HD',
+    musicOn: 'Silenciar música', musicOff: 'Ativar música',
+    more: 'Mais', resume: 'Retomar após interrupção', browser: 'Abrir no navegador', storage: 'Armazenamento', diagnostics: 'Diagnóstico',
+    promoNew: 'NOVO', noticeBadge: 'AVISO', promoAndroid: 'Versão Android disponível (v0.2.23)', promoPc: 'Versão para Windows PC também disponível',
+    promoAction: 'Baixar ↗', promoDismiss: 'Fechar',
+    audioFixNote: 'v0.2.23 — Agora em francês e português do Brasil.',
   },
 };
 

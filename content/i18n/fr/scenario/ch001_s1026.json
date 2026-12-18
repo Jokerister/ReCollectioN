@@ -1,0 +1,709 @@
+{
+  "61": {
+    "t": "…………",
+    "c": "Wilhelm"
+  },
+  "132": {
+    "t": "――――",
+    "c": "Subaru"
+  },
+  "141": {
+    "t": "…………",
+    "c": "Satella"
+  },
+  "143": {
+    "t": "…………",
+    "c": "Satella"
+  },
+  "1": {
+    "t": "Subaru commence à s'impatienter car sa conversation avec la propriétaire de la maison de butin ne progresse pas. Puis, quelqu'un arrive..."
+  },
+  "2": {
+    "t": "--Devant la maison de butin, le soir"
+  },
+  "3": {
+    "t": "Vu qu'elle n'est pas là, je n'ai plus qu'une chose à chercher. Vieux, j'ai une question...",
+    "c": "Subaru"
+  },
+  "4": {
+    "t": "...Tu fais du vacarme à l'entrée, tu fais quoi, vieux Rom ?",
+    "c": "Felt"
+  },
+  "5": {
+    "t": "Ah, Felt. Je t'attendais.",
+    "c": "Le vieux Rom"
+  },
+  "6": {
+    "t": "Je t'ai bien dit de chasser les gens, non ? Et pourtant, tu es là en train de discuter avec quelqu'un...",
+    "c": "Felt"
+  },
+  "7": {
+    "t": "...Gah ! Pourquoi ce vieux danger ambulant est là!?",
+    "c": "Felt",
+    "b": [
+      [
+        "Accélérer la conversation",
+        "Tu es tombée à pic ! J'ai quelque chose d'important à discuter avec toi."
+      ],
+      [
+        "Le dénoncer",
+        "Appeler Wilhelm un « vieux danger ambulant »... Bon, passons ça, on a quelque chose d'important à se dire."
+      ]
+    ]
+  },
+  "8": {
+    "t": "Tu veux me parler ? ...T'as l'air d'un type suspect, hein ?",
+    "c": "Felt"
+  },
+  "9": {
+    "t": "Amener un vieux aussi dangereux avec toi, c'est probablement rien de bon.",
+    "c": "Felt"
+  },
+  "10": {
+    "t": "Écoute juste. Tu as volé quelque chose à une belle aux cheveux d'argent, non ?",
+    "c": "Subaru"
+  },
+  "11": {
+    "t": "Vol, dis-tu...",
+    "c": "Wilhelm"
+  },
+  "12": {
+    "t": "Q-quoi, tu... Chut ! ...C-comment tu as su ça ? Tu essaies de me menacer ?",
+    "c": "Felt",
+    "b": [
+      [
+        "Sans violence",
+        "Ce n'est pas ça. Je veux juste régler cette histoire sans violence."
+      ],
+      [
+        "La menace est possible",
+        "Selon la tournure des choses, peut-être."
+      ]
+    ]
+  },
+  "13": {
+    "t": "Sans violence, hein... Je ne crois vraiment pas que cette discussion sera calme...",
+    "c": "Felt"
+  },
+  "14": {
+    "t": "Qu'est-ce donc ? Vous aviez une affaire avec Felt ?",
+    "c": "Le vieux Rom"
+  },
+  "15": {
+    "t": "Au final, il semble que ça en soit venu à ça.",
+    "c": "Subaru"
+  },
+  "16": {
+    "t": "Techniquement parlant, mon but est ce qui est dans votre poche. Vous faire remettre c'est la solution optimale.",
+    "c": "Subaru"
+  },
+  "17": {
+    "t": "Bien, j'écouterai ce que vous avez à dire. Mais si vous êtes intéressé par ça, vous devrez payer un prix juste, non ?",
+    "c": "Felt",
+    "b": [
+      [
+        "Mon propre portefeuille",
+        "...Merde, j'ai oublié que je suis fauché."
+      ],
+      [
+        "Le portefeuille de l'accompagnateur",
+        "Oh non, je suis fauché. Wilhelm-san... vous n'auriez pas d'argent, par hasard ?"
+      ]
+    ]
+  },
+  "18": {
+    "t": "Quoi ! Tu n'as même pas la valeur d'une conversation !",
+    "c": "Felt"
+  },
+  "19": {
+    "t": "Bon, c'est terminé. Dégagez.",
+    "c": "Felt"
+  },
+  "20": {
+    "t": "A-attendez une seconde ! C'est vrai que je n'ai pas d'argent, mais—",
+    "c": "Subaru"
+  },
+  "21": {
+    "t": "--Subaru entre dans la maison de butin et poursuit la négociation. Quel objet a-t-il proposé en échange de l'argent... ?"
+  },
+  "22": {
+    "t": "--À l'intérieur de la maison de butin, le soir"
+  },
+  "23": {
+    "t": "Alors ? Qu'est-ce que tu comptes faire pour l'argent ? Comme je l'ai dit, un client sans le sou, ça ne m'intéresse pas.",
+    "c": "Felt",
+    "b": [
+      [
+        "Pas d'argent",
+        "C'est vrai que je n'ai pas d'argent. Mais j'ai quelque chose qu'on peut échanger contre."
+      ],
+      [
+        "Posséder un objet",
+        "Faisons un marché ! Je promets que tu n'y perdras rien !"
+      ]
+    ]
+  },
+  "24": {
+    "t": "Hein ? Ça veut dire quoi, exactement ?",
+    "c": "Felt"
+  },
+  "25": {
+    "t": "Un marché ? Je n'accepte que l'argent.",
+    "c": "Felt"
+  },
+  "26": {
+    "t": "Laissez-moi faire.",
+    "c": "Subaru"
+  },
+  "27": {
+    "t": "As-tu un plan ?",
+    "c": "Wilhelm"
+  },
+  "28": {
+    "t": "Oui ! Behold, quelque chose qui est sans doute unique au monde ! Un outil magique qui fige le temps de toute chose : un smartphone !",
+    "c": "Subaru"
+  },
+  "29": {
+    "t": "Q-quoi que c'est... ?",
+    "c": "Felt"
+  },
+  "30": {
+    "t": "Ho...",
+    "c": "Wilhelm"
+  },
+  "31": {
+    "t": "Je n'ai jamais rien vu de tel...",
+    "c": "Le vieux Rom",
+    "b": [
+      [
+        "Les surprendre",
+        "Prenez ça ! Rafale de 9 poses par seconde !"
+      ],
+      [
+        "Expliquer",
+        "Laissez-moi faire, je vais capturer votre temps et vous le montrer."
+      ]
+    ]
+  },
+  "32": {
+    "t": "Q-que faites-vous ! C'est très suspect, tout ça !",
+    "c": "Felt"
+  },
+  "33": {
+    "t": "Qu'est-ce que vous ourdis donc !",
+    "c": "Le vieux Rom"
+  },
+  "34": {
+    "t": "Allez, allez, calmez-vous, respirez profondément. D'accord ? Regardez à l'intérieur.",
+    "c": "Subaru"
+  },
+  "35": {
+    "t": "C'est... mon visage et celui de Felt. Comment est-ce possible ?",
+    "c": "Le vieux Rom"
+  },
+  "36": {
+    "t": "...Je suis surpris.",
+    "c": "Wilhelm"
+  },
+  "37": {
+    "t": "Je vous l'ai bien dit, non ? J'ai utilisé cet outil pour capturer votre temps et le piéger à l'intérieur.",
+    "c": "Subaru"
+  },
+  "38": {
+    "t": "Je n'ai jamais vu ça, mais... est-ce ce qu'on appelle un « Météore » ?",
+    "c": "Le vieux Rom",
+    "b": [
+      [
+        "Confirmer",
+        "...Un « Météore » ? C'est ça, son nom ?"
+      ],
+      [
+        "Se laisser porter",
+        "Vous en avez entendu parler ! Oui, c'est exactement ça ! Alors, ça vaut gros, non ?"
+      ]
+    ]
+  },
+  "39": {
+    "t": "Je n'en connais pas les tenants et aboutissants, mais c'est un objet rare qu'on ne voit pas tous les jours.",
+    "c": "Le vieux Rom"
+  },
+  "40": {
+    "t": "Vieux Rom, un « Météore » ?",
+    "c": "Felt"
+  },
+  "41": {
+    "t": "Oui, c'est un outil qui permet même à ceux qui ne sont pas mages de produire des effets semblables à de la magie.",
+    "c": "Le vieux Rom"
+  },
+  "42": {
+    "t": "Serait-ce quelque chose que vous seriez prêt à céder, Subaru-dono, pour obtenir ce que vous cherchez ?",
+    "c": "Wilhelm"
+  },
+  "43": {
+    "t": "Bien sûr ! Après tout, c'est un objet que cette demoiselle chérit.",
+    "c": "Subaru"
+  },
+  "44": {
+    "t": "--Subaru propose le téléphone portable comme objet d'échange et poursuit ses explications. Comme le vieux Rom en connaît très bien la valeur, la négociation avance à grands pas..."
+  },
+  "45": {
+    "t": "--Intérieur de la maison de butin, le soir"
+  },
+  "46": {
+    "t": "...Oh ? Déjà l'heure ? C'est probablement mon client, je vais voir.",
+    "c": "Felt"
+  },
+  "47": {
+    "t": "Hein, tu attendais quelqu'un ?",
+    "c": "Subaru"
+  },
+  "48": {
+    "t": "Non, je n'en connais pas les détails non plus, mais c'est probablement le client de Felt.",
+    "c": "Le vieux Rom"
+  },
+  "49": {
+    "t": "Euh... Le client de Felt... Ça veut dire celui qui l'a engagée pour le vol...",
+    "c": "Subaru"
+  },
+  "50": {
+    "t": "C'était bien mon client.",
+    "c": "Felt"
+  },
+  "157": {
+    "t": "J'ai un peu d'argent sur moi, mais pas de quoi acheter quoi que ce soit de cher.",
+    "c": "Wilhelm"
+  },
+  "158": {
+    "t": "Je ne suis qu'un simple accompagnateur dans les bas-fonds. Je n'ai pas l'intention de m'occuper d'affaires louches.",
+    "c": "Wilhelm"
+  },
+  "159": {
+    "t": "Un « vieux homme dangereux »... voilà une description qui fait un peu plaisir.",
+    "c": "Wilhelm"
+  },
+  "51": {
+    "t": "Je sens qu'il y a trop d'étrangers ici.",
+    "c": "Femme en noir",
+    "b": [
+      [
+        "Commenter sa beauté",
+        "Whoa, quelle beauté ! Comme une grue dans une volaille de poules, non ?"
+      ],
+      [
+        "Démarrer la conversation",
+        "Je suis un invité inattendu, mais je voudrais participer."
+      ]
+    ]
+  },
+  "52": {
+    "t": "Oh, tu me complimentes ? Mais nous devrions avoir une importante négociation commerciale maintenant.",
+    "c": "Femme en noir"
+  },
+  "53": {
+    "t": "Ce gamin négocie déjà avec Felt. En d'autres termes, c'est votre concurrent.",
+    "c": "Le vieux Rom",
+    "b": [
+      [
+        "Demander équité",
+        "Vieux Rom, compte sur toi pour rester impartial !"
+      ],
+      [
+        "Demander un avantage",
+        "Vieux Rom, tu es de mon côté, hein ?"
+      ]
+    ]
+  },
+  "54": {
+    "t": "Bien sûr. Dans ce métier, la confiance est primordiale.",
+    "c": "Le vieux Rom"
+  },
+  "55": {
+    "t": "Eh bien, voici l'objet que nous avions promis. C'est bien ce que tu voulais, hein ?",
+    "c": "Felt",
+    "b": [
+      [
+        "Montrer son admiration",
+        "Whoa... C'est donc ça l'insigne que je cherche."
+      ],
+      [
+        "S'enquérir de ses liens",
+        "Juste pour être sûr, quel rapport avez-vous avec cette personne ?"
+      ]
+    ]
+  },
+  "56": {
+    "t": "Hein ? Tu ne l'as jamais vue, toi ? Je comprends pas pourquoi tu la veux autant si tu la connais pas.",
+    "c": "Felt"
+  },
+  "57": {
+    "t": "――!? Cet insigne est... Lord Subaru, qu'est-ce que c'est ?",
+    "c": "Wilhelm"
+  },
+  "58": {
+    "t": "Eh ? Ah, oui. La personne que je cherche l'a perdu et elle est en train de se faire du souci...",
+    "c": "Subaru"
+  },
+  "59": {
+    "t": "...La personne que vous cherchiez était une fille aux cheveux d'argent ?",
+    "c": "Wilhelm"
+  },
+  "60": {
+    "t": "Eh ? Oui, c'est ça. Pour être plus précis, disons une belle aux cheveux d'argent...",
+    "c": "Subaru"
+  },
+  "62": {
+    "t": "Je vous prie de m'excuser, mais je ne peux pas laisser passer cette transaction. Cet insigne doit être rendu là où il se trouve sa place.",
+    "c": "Wilhelm"
+  },
+  "64": {
+    "t": "Là où il se trouve sa place ? Wilhelm-san, ça veut dire que...",
+    "c": "Subaru"
+  },
+  "65": {
+    "t": "――Je vois. Vous êtes donc tous les deux impliqués dans cette affaire.",
+    "c": "Femme en noir"
+  },
+  "66": {
+    "t": "――!! Lord Subaru, attention !",
+    "c": "Wilhelm"
+  },
+  "67": {
+    "t": "Euh, attendez ! Hé, hé, hé, calmons-nous !",
+    "c": "Subaru"
+  },
+  "68": {
+    "t": "Je m'en doutais bien, vous êtes plutôt habile. Ça va être amusant.",
+    "c": "Femme en noir"
+  },
+  "69": {
+    "t": "――Bien qu'il ait été attaqué à l'improviste, Subaru a été sauvé grâce à la réactivité de Wilhelm. Il tente de faire face à la menace qui se dresse devant lui de toutes ses forces, mais..."
+  },
+  "70": {
+    "t": "――À l'intérieur de la Lout House, Soirée"
+  },
+  "71": {
+    "t": "C-C'est quoi ce coup !? Vous faites quoi !?",
+    "c": "Subaru"
+  },
+  "72": {
+    "t": "Je suis désolée tous les deux, mais la situation a changé. Alors, ça vous dérangerait de mourir ?",
+    "c": "Femme en noir"
+  },
+  "73": {
+    "t": "Ça me dérangerait ?! On ne peut pas demander un truc pareil comme si c'était rien ! Vous rigolez, pas vrai !?",
+    "c": "Subaru"
+  },
+  "74": {
+    "t": "C'est pas une blague pour moi non plus !! Ce qui se passe ici, qu'est-ce qu'il se passe !?",
+    "c": "Felt"
+  },
+  "75": {
+    "t": "Cette situation...",
+    "c": "Le vieux Rom"
+  },
+  "76": {
+    "t": "Felt, on fuit !",
+    "c": "Le vieux Rom"
+  },
+  "77": {
+    "t": "Mais, vieux Rom... !",
+    "c": "Felt"
+  },
+  "78": {
+    "t": "La vie, c'est ce qu'il y a de plus important. D'ailleurs, cet homme s'occupera bien de cette femme. On ne ferait que nous mettre dans l'embarras !",
+    "c": "Le vieux Rom"
+  },
+  "79": {
+    "t": "Maudit soit-il ! Bien en mémoire, toi, la femme en noir ! Je ne te pardonnerai jamais !",
+    "c": "Felt"
+  },
+  "80": {
+    "t": "Haha, ils ont réussi à s'enfuir sans se soucier de nous.",
+    "c": "Subaru"
+  },
+  "81": {
+    "t": "Cela dit, elle n'a pas l'intention de nous laisser filer !",
+    "c": "Subaru"
+  },
+  "82": {
+    "t": "Lord Subaru, pourriez-vous reculer, s'il vous plaît ?",
+    "c": "Wilhelm"
+  },
+  "83": {
+    "t": "...Eh ? On est à deux contre un, quand même. Qu'est-ce que vous voulez dire, Wilhelm-san ?",
+    "c": "Subaru"
+  },
+  "84": {
+    "t": "Je la juge très habile. Même si vous vous mettez en première ligne, je ne suis pas certain de pouvoir vous protéger.",
+    "c": "Wilhelm"
+  },
+  "85": {
+    "t": "Est-elle vraiment aussi dangereuse que ça... ?",
+    "c": "Subaru"
+  },
+  "86": {
+    "t": "Disons simplement que c'est une adversaire contre qui ce vieil homme ne peut pas se permettre de baisser la garde, fût-ce une seconde.",
+    "c": "Wilhelm"
+  },
+  "87": {
+    "t": "J'ai hâte. Amusez-moi.",
+    "c": "Femme en noir"
+  },
+  "88": {
+    "t": "Cette femme... ! Wilhelm-san, c'est une chose, mais c'est quelle habilité, ça !?",
+    "c": "Subaru"
+  },
+  "89": {
+    "t": "Cheveux noirs, tenue noire, et cette lame. Je vois, si c'est bien la « Chasseuse de boyaux » dont on parle, cette technique d'escrime s'explique.",
+    "c": "Wilhelm"
+  },
+  "90": {
+    "t": "Oh, vous me connaissez ? Être connue de quelqu'un comme vous n'est pas désagréable.",
+    "c": "Elsa"
+  },
+  "91": {
+    "t": "C'est quoi ce surnom super inquiétant... !",
+    "c": "Subaru"
+  },
+  "92": {
+    "t": "Mais j'ai envie de m'amuser davantage. Vous allez encore me distraire, n'est-ce pas ?",
+    "c": "Elsa"
+  },
+  "93": {
+    "t": "Je ne suis pas sûr de pouvoir répondre à vos attentes.",
+    "c": "Wilhelm"
+  },
+  "94": {
+    "t": "――!!",
+    "c": "Elsa"
+  },
+  "95": {
+    "t": "...Hmm. ――Haaaaah !",
+    "c": "Wilhelm"
+  },
+  "96": {
+    "t": "Ravissant, simplement ravissant ! ――Mais que dites-vous de ça ?",
+    "c": "Elsa"
+  },
+  "97": {
+    "t": "――Hyah !",
+    "c": "Wilhelm"
+  },
+  "98": {
+    "t": "Guh...",
+    "c": "Elsa"
+  },
+  "99": {
+    "t": "Sans votre arme, je ne vois pas de voie vers la victoire. Pourquoi ne pas vous rendre avec élégance ?",
+    "c": "Wilhelm"
+  },
+  "100": {
+    "t": "...C'est impossible. Ce n'est pas mon passe-temps.",
+    "c": "Elsa"
+  },
+  "101": {
+    "t": "Dans ce cas, il n'y a rien à faire. ――Préparez-vous.",
+    "c": "Wilhelm"
+  },
+  "102": {
+    "t": "Kuh !",
+    "c": "Elsa"
+  },
+  "103": {
+    "t": "……Heh.",
+    "c": "Elsa"
+  },
+  "104": {
+    "t": "Ce sourire…… Ugh ! Vous cachiez une lame de plus, n'est-ce pas !",
+    "c": "Wilhelm"
+  },
+  "105": {
+    "t": "Vous avez vraiment pensé que je vous laisserais échapper ? Après qu'on se fut enfin approchés à ce point.",
+    "c": "Elsa"
+  },
+  "106": {
+    "t": "Combler la distance en un seul souffle…… Penser que je n'ai pas pu l'éviter…… Ma faute.",
+    "c": "Wilhelm"
+  },
+  "107": {
+    "t": "À présent, c'est à égalité…… Non, j'ai peut-être encore un léger avantage ? Quoi qu'il en soit, terminons ça.",
+    "c": "Elsa"
+  },
+  "108": {
+    "t": "Wilhelm-san ! Espèce de salaud, vous…… !",
+    "c": "Subaru"
+  },
+  "109": {
+    "t": "Subaru-dono…… Vous ne devez surtout pas…… venir ici…… !",
+    "c": "Wilhelm"
+  },
+  "110": {
+    "t": "On est dans un bon moment, ne dérangez pas.",
+    "c": "Elsa"
+  },
+  "111": {
+    "t": "G-gahhhhh !",
+    "c": "Subaru"
+  },
+  "112": {
+    "t": "――!!",
+    "c": "Wilhelm"
+  },
+  "113": {
+    "t": "Ugh, gahhhhh ! Chaud, c'est chaud, chaud…… chaud ? Mon ventre, le sang, comme ça…… ah.",
+    "c": "Subaru"
+  },
+  "114": {
+    "t": "Subaru-dono !",
+    "c": "Wilhelm"
+  },
+  "115": {
+    "t": "Au… tsu…",
+    "c": "Subaru"
+  },
+  "116": {
+    "t": "C'est votre propre faute, vous savez ? Interrompre un si beau moment.",
+    "c": "Elsa"
+  },
+  "117": {
+    "t": "Maudite sois-tu, Chasseuse de boyaux……",
+    "c": "Wilhelm"
+  },
+  "118": {
+    "t": "(Ça fait mal, ça fait mal, ça fait mal, ça fait mal, ça fait mal, ça fait mal, ça fait mal, ça fait mal, ça fait mal, ça fait mal, ça fait mal, ça fait mal, ça fait mal, ça fait mal, ça fait mal, ça fait mal !)",
+    "c": "Subaru"
+  },
+  "119": {
+    "t": "Une telle belle couleur de sang…… Maintenant, reprenons notre combat. Laissez-moi voir aussi votre couleur……",
+    "c": "Elsa"
+  },
+  "120": {
+    "t": "(Mon ventre, le sang, ça coule de partout, est-ce que je meurs ? Est-ce que je vais mourir ? Comme ça, est-ce que je vais mourir ? Quand ? Quand est-ce que je vais mourir ? Est-ce que je meurs en ce moment ? Mourir, mourir, mourir.)",
+    "c": "Subaru"
+  },
+  "121": {
+    "t": "Les sons des lames de Elsa et de Wilhelm qui s'entrechoquent résonnent dans la Lout House."
+  },
+  "122": {
+    "t": "Je peux sentir que ces sons s'éloignent peu à peu. S'éloignent……"
+  },
+  "123": {
+    "t": "(Quand est-ce que je vais mourir, je ne sais pas, ça fait peur, la mort arrive, ça fait peur, quand est-ce que je vais mourir, est-ce que je meurs maintenant, est-ce que je meurs déjà, pas encore, si je dois mourir, alors meurs.)",
+    "c": "Subaru"
+  },
+  "124": {
+    "t": "Ugh…… Subaru-dono, restez avec moi ! Vous devez bien livrer l'insigne à votre bien-aimée, non !?",
+    "c": "Wilhelm"
+  },
+  "125": {
+    "t": "(Bien-aimée…… insigne…… ? Non, ça fait peur, je ne veux pas mourir…… Je, je suis comme ça, comme ça, comme ça, comme ça――)",
+    "c": "Subaru"
+  },
+  "126": {
+    "t": "Lentement…… lentement, lentement…… La chaleur quitte votre corps……",
+    "c": "Elsa"
+  },
+  "127": {
+    "t": "――Subaru-dono !!",
+    "c": "Wilhelm"
+  },
+  "128": {
+    "t": "Elle s'évanouit, simplement, et c'est tout.",
+    "c": "Elsa"
+  },
+  "129": {
+    "t": "(――Ah, je suis mort.)",
+    "c": "Subaru"
+  },
+  "130": {
+    "t": "――Devant la boutique d'appas, en journée."
+  },
+  "131": {
+    "t": "Qu'est-ce qu'il y a, gamin ? Tu as l'air d'avoir perdu la tête d'un coup.",
+    "c": "Marchand d'appas"
+  },
+  "133": {
+    "t": "Hé, gamin ? Tu vas bien ?",
+    "c": "Marchand d'appas"
+  },
+  "134": {
+    "t": "Je ne… je ne comprends plus rien……",
+    "c": "Subaru"
+  },
+  "135": {
+    "t": "Salut…… !",
+    "c": "Subaru"
+  },
+  "136": {
+    "t": "Tu vas bien, gamin ? Je n'ai pas besoin de ton argent. Tiens, prends ça. De l'eau et un appa.",
+    "c": "Marchand d'appas"
+  },
+  "137": {
+    "t": "Ah, ah, merci……",
+    "c": "Subaru"
+  },
+  "139": {
+    "t": "Hoi――",
+    "c": "Subaru"
+  },
+  "140": {
+    "t": "Attends, attends…… attends-moi…… s'il te plaît, attends……",
+    "c": "Subaru"
+  },
+  "142": {
+    "t": "Attends-moi. ――Satella !",
+    "c": "Subaru"
+  },
+  "144": {
+    "t": "Ne m'ignore pas. C'est de ma faute si j'ai disparu et si je ne t'ai pas écoutée.",
+    "c": "Subaru"
+  },
+  "145": {
+    "t": "Mais j'étais désespéré aussi. J'ai même été à la Lout House après ça. Mais je ne t'ai pas trouvé......",
+    "c": "Subaru"
+  },
+  "146": {
+    "t": "Je suis désolé d'avoir pensé qu'à moi. ……Mais je suis content que tu aies la peau saine, Satella.",
+    "c": "Subaru"
+  },
+  "147": {
+    "t": "Toi…… qu'est-ce que tu veux dire par là ?",
+    "c": "Satella"
+  },
+  "148": {
+    "t": "……Eh ?",
+    "c": "Subaru"
+  },
+  "149": {
+    "t": "Je ne sais pas qui tu es, mais qu'est-ce que tu veux dire en appelant quelqu'un du nom de la « Sorcière de l'Envie » !?",
+    "c": "Fille aux cheveux argentés"
+  },
+  "150": {
+    "t": "――. ――――. ――――Qu'est-ce qu'il se passe, au fait ?",
+    "c": "Subaru"
+  },
+  "151": {
+    "t": "Le vieux Rom l'a dit aussi. Le négociateur, le client. Celui qui m'a parlé de voler cet objet.",
+    "c": "Felt"
+  },
+  "152": {
+    "t": "Ne sois pas si naïve. Bon, fie-toi simplement à mon jugement et négocie en toute confiance.",
+    "c": "Le vieux Rom"
+  },
+  "153": {
+    "t": "Désolé, mais pour ceux qui ne sont pas impliqués…… d'accord ?",
+    "c": "Femme en noir"
+  },
+  "154": {
+    "t": "Hmm, effectivement, c'est un article rare. Il n'y a aucun doute, il se vendra à un prix élevé.",
+    "c": "Le vieux Rom"
+  },
+  "155": {
+    "t": "Oh, oh…… ugh !",
+    "c": "Le vieux Rom"
+  },
+  "156": {
+    "t": "Whoa ! Quel bruit ! Quelle luminosité !",
+    "c": "Felt"
+  }
+}

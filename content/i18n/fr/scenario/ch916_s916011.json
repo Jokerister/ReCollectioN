@@ -1,0 +1,710 @@
+{
+  "82379": {
+    "t": "Priscilla ――――",
+    "c": "Priscilla"
+  },
+  "49494": {
+    "t": "Subaru ――――！",
+    "c": "Subaru"
+  },
+  "52828": {
+    "t": "Emilia ――――",
+    "c": "Emilia"
+  },
+  "21898": {
+    "t": "Priscilla ――――",
+    "c": "Priscilla"
+  },
+  "111015": {
+    "t": "Priscilla ――――",
+    "c": "Priscilla"
+  },
+  "125234": {
+    "t": "Priscilla ――――",
+    "c": "Priscilla"
+  },
+  "21": {
+    "t": "...C'est absurde.",
+    "c": "Subaru"
+  },
+  "22": {
+    "t": "C'est ainsi, bouffon ? Après avoir parlé avec tant d'assurance...",
+    "c": "Priscilla"
+  },
+  "23": {
+    "t": "Arrête tes conneries ! Deux quintes flush d'affilée—",
+    "c": "Subaru"
+  },
+  "24": {
+    "t": "...Est-ce qu'elle ferait un truc louche, comme Petelgeuse ?",
+    "c": "Subaru"
+  },
+  "25": {
+    "t": "Il n'y avait aucun signe qu'elle échangeait des cartes avec Priscilla en cours de partie.",
+    "c": "Subaru"
+  },
+  "26": {
+    "t": "Alors quelque chose doit être caché dans les cartes—",
+    "c": "Subaru"
+  },
+  "27": {
+    "t": "Il semble que tu fasses pas mal de conjectures, mais je ne fais pas ce genre de tours.",
+    "c": "Priscilla"
+  },
+  "28": {
+    "t": "Je me suis contentée de piocher des cartes et de faire une main, rien de plus.",
+    "c": "Priscilla"
+  },
+  "29": {
+    "t": "...Tu le dis si simplement.",
+    "c": "Subaru"
+  },
+  "30": {
+    "t": "Mais même s'il faisait quelque chose, je ne le verrais pas. Que faire—comment suis-je censé—",
+    "c": "Subaru"
+  },
+  "31": {
+    "t": "On en reste là ? Si tu veux fuir, je ne te retiendrai pas.",
+    "c": "Priscilla"
+  },
+  "32": {
+    "t": "Ce serait bien d'admirer tes jetons diminués et de partir avec la demi-démone.",
+    "c": "Priscilla"
+  },
+  "33": {
+    "t": "—Non, je ne me laisserai pas ébranler par une provocation pareille.",
+    "c": "Subaru"
+  },
+  "34": {
+    "t": "Pour les jetons, si je dois piocher, alors c'est ici.",
+    "c": "Subaru"
+  },
+  "35": {
+    "t": "Mais, moi—",
+    "c": "Subaru"
+  },
+  "36": {
+    "t": "Qu'est-ce qu'il y a, bouffon ? Réponds vite.",
+    "c": "Priscilla"
+  },
+  "37": {
+    "t": "—Je le fais. On continue.",
+    "c": "Subaru"
+  },
+  "38": {
+    "t": "Hô, c'est comme ça ? Tu vas perdre tous les jetons qu'il te reste, tu sais ?",
+    "c": "Priscilla"
+  },
+  "39": {
+    "t": "J'ai pas peur de me retrouver sans jetons.",
+    "c": "Subaru"
+  },
+  "40": {
+    "t": "J'ai juste peur qu'entendre parler d'Emilia comme ça me laisse incapable de faire quoi que ce soit.",
+    "c": "Subaru"
+  },
+  "41": {
+    "t": "Je me battrai. Quoi qu'il en coûte, je te ferai retirer ce que tu as dit――!",
+    "c": "Subaru"
+  },
+  "43": {
+    "t": "—Très bien. Alors, pour l'ultime manche—distribuez les cartes.",
+    "c": "Priscilla"
+  },
+  "44": {
+    "t": "Oui !",
+    "c": "dealer"
+  },
+  "45": {
+    "t": "……C'est quoi ces cartes ? Y a des mains énormes, mais si je les joue mal, j'ai rien.",
+    "c": "Subaru"
+  },
+  "46": {
+    "t": "Subaru L'expression de Priscilla――|",
+    "c": "Subaru"
+  },
+  "47": {
+    "t": "Tu es curieuse au sujet de ma main ?",
+    "c": "Priscilla"
+  },
+  "48": {
+    "t": "Pas du tout. Je me disais juste que ta chance avait peut-être fini par tourner de ton côté.",
+    "c": "Subaru"
+  },
+  "49": {
+    "t": "Comme c'est malheureux. J'ai reçu une main qui ne nécessite aucun échange.",
+    "c": "Priscilla"
+  },
+  "50": {
+    "t": "C'est ça. Regrette juste pas plus tard.",
+    "c": "Subaru"
+  },
+  "51": {
+    "t": "……La Priscilla d'il y a un instant a échangé ses cartes pour une quinte flush.",
+    "c": "Subaru"
+  },
+  "52": {
+    "t": "Impossible de dire si elle n'a pas échangé par bluff ou si elle a jugé ça plus sûr――",
+    "c": "Subaru"
+  },
+  "53": {
+    "t": "Si je rassemble juste les bonnes pièces, je peux gagner. Pour ça—",
+    "c": "Subaru",
+    "b": [
+      [
+        "Faites confiance à Tsuki",
+        "Tsuki n'est pas encore mort, si ? Je vais croire au pouvoir d'un tricheur !"
+      ],
+      [
+        "Tricher",
+        "...C'est pas la méthode honorable, mais je vais rassembler les cartes par pur désespoir."
+      ]
+    ]
+  },
+  "54": {
+    "t": "……S'il vous plaît. Venez à moi, les cartes qui me mèneront à la victoire――!",
+    "c": "Subaru"
+  },
+  "55": {
+    "t": "Avec ceux-là, je pourrais peut-être y arriver, peut-être…… ?",
+    "c": "Subaru"
+  },
+  "56": {
+    "t": "Ce n'est pas le top, mais si Priscilla joue de façon défensive, j'ai une chance de la battre.",
+    "c": "Subaru"
+  },
+  "57": {
+    "t": "Tu es prêt, bouffon ?",
+    "c": "Priscilla"
+  },
+  "58": {
+    "t": "Allez, regardez ça. Ma main pour renverser le destin !",
+    "c": "Subaru"
+  },
+  "59": {
+    "t": "Ma main, c'est... un flush !",
+    "c": "Subaru"
+  },
+  "60": {
+    "t": "Maintenant, Priscilla— quelle est ta main ?",
+    "c": "Subaru"
+  },
+  "61": {
+    "t": "――Comme je m'y attendais, ce monde a été fait pour mon confort.",
+    "c": "Priscilla"
+  },
+  "82": {
+    "t": "Waaah !",
+    "c": "Subaru"
+  },
+  "83": {
+    "t": "... Une chambre privée ?",
+    "c": "Subaru"
+  },
+  "84": {
+    "t": "Détends-toi, pas besoin de t'inquiéter. La princesse ne m'a donné aucun ordre pareil, et je ne vais pas te mener dans une chambre privée.",
+    "c": "Al"
+  },
+  "85": {
+    "t": "U... Uwaaaah !",
+    "c": "Subaru"
+  },
+  "86": {
+    "t": "C'est arrivé. Bien... les étoiles n'étaient simplement pas de mon côté.",
+    "c": "Al"
+  },
+  "87": {
+    "t": "...Subaru.",
+    "c": "Emilia"
+  },
+  "88": {
+    "t": "...Désolé, désolé, Emilia-tan.",
+    "c": "Subaru"
+  },
+  "89": {
+    "t": "Il a dit quelque chose d'aussi horrible, et je n'ai pas pu l'amadouer...",
+    "c": "Subaru"
+  },
+  "90": {
+    "t": "Ne t'en fais pas. Subaru a combattu pour moi, après tout.",
+    "c": "Emilia"
+  },
+  "91": {
+    "t": "Merci d'être en colère à ma place, Subaru.",
+    "c": "Emilia"
+  },
+  "92": {
+    "t": "Emilia-tan... Et, de plus, ce n'est pas...",
+    "c": "Subaru"
+  },
+  "93": {
+    "t": "Les jetons— tous sont partis !",
+    "c": "Subaru"
+  },
+  "94": {
+    "t": "... Oui, c'est vrai.",
+    "c": "Emilia"
+  },
+  "95": {
+    "t": "Il gagnait si fort, ça ne semblait pas réel ! Mais c'est la réalité, et ce n'est pas un mensonge !",
+    "c": "Subaru"
+  },
+  "96": {
+    "t": "Je ne peux rien acheter !",
+    "c": "Subaru"
+  },
+  "97": {
+    "t": "Comme tu es bruyant, Balthus.",
+    "c": "Ram"
+  },
+  "98": {
+    "t": "Écoute-moi, Ram, je suis totalement cuit !",
+    "c": "Subaru"
+  },
+  "99": {
+    "t": "Quand j'ai gagné, j'avais envie d'acheter l'anneau prix à Emilia-tan.",
+    "c": "Subaru"
+  },
+  "100": {
+    "t": "Le voyage d'un héros est plus sûr avec un équipement plus fort. Mais... impossible !",
+    "c": "Subaru"
+  },
+  "101": {
+    "t": "Subaru, ne baisse pas ta garde. Tu n'as vraiment pas besoin de t'en soucier autant.",
+    "c": "Emilia"
+  },
+  "1": {
+    "t": "―― Subaru finit par avoir un showdown de poker avec la propriétaire du casino, Priscilla. Qui de la déesse de la chance sourira... ?"
+  },
+  "2": {
+    "t": "―― Ville de Bariel Casino - Jour"
+  },
+  "3": {
+    "t": "Subaru, tu vas bien... ?",
+    "c": "Emilia"
+  },
+  "4": {
+    "t": "Même si l'adversaire est le maître du hall de jeu, je crois que Subaru-kun va gagner !",
+    "c": "Rem"
+  },
+  "5": {
+    "t": "Mais, euh... comment gagne-t-on ou perd au poker ?",
+    "c": "Emilia"
+  },
+  "6": {
+    "t": "Si je me souviens bien, on gagne en faisant une main forte, non ?",
+    "c": "Rem"
+  },
+  "7": {
+    "t": "Oui. Le poker est un affrontement de mains fortes. On pioche des cartes, et celui qui termine la main la plus forte gagne.",
+    "c": "Al"
+  },
+  "8": {
+    "t": "Comment juge-t-on la force d'une main ?",
+    "c": "Emilia"
+  },
+  "9": {
+    "t": "J'ai entendu dire qu'on tire sur les cartes de l'autre, et celui dont la carte se déchire a la main faible.",
+    "c": "Rem"
+  },
+  "10": {
+    "t": "Ah ! Donc il faut discerner quelles cartes sont solides... c'est plus profond que je ne le pensais.",
+    "c": "Emilia"
+  },
+  "11": {
+    "t": "Ce n'est pas 'Ah !' du tout ! Quel poker de quel monde !",
+    "c": "Al"
+  },
+  "12": {
+    "t": "Écoute. Une main, ce sont des cartes de la même couleur, ou des nombres en séquence, des choses comme ça.",
+    "c": "Al"
+  },
+  "13": {
+    "t": "Ah d'accord... donc ce n'est pas une compétition de tirage.",
+    "c": "Emilia"
+  },
+  "14": {
+    "t": "On juge par les motifs... quelle déception.",
+    "c": "Rem"
+  },
+  "15": {
+    "t": "Tu es si déçu ! Désolé ! Désolé d'avoir écrasé ton rêve de poker !",
+    "c": "Al"
+  },
+  "16": {
+    "t": "Bref, on fait des mains. Si tu n'es pas confiant dans ta main, tu te couches. Les joueurs expérimentés font ces deux choses en profondeur.",
+    "c": "Al"
+  },
+  "17": {
+    "t": "Donc la chance et la présence d'esprit sont importantes. En d'autres termes, Subaru-kun a une chance de gagner aussi.",
+    "c": "Rem"
+  },
+  "18": {
+    "t": "Bien, la chance ne peut pas être aidée, mais le poker a ses jeux d'esprit.",
+    "c": "Al"
+  },
+  "19": {
+    "t": "Je vais regarder jusqu'où le frère peut aller contre la princesse.",
+    "c": "Al"
+  },
+  "20": {
+    "t": "Allez, Priscilla. J'effacerai cette assurance de ton visage tout de suite !",
+    "c": "Subaru"
+  },
+  "102": {
+    "t": "C'est exact. Les jeux de hasard, c'est tout sur la chance. Quelque chose comme ça ne baissera jamais la valeur de Subaru-kun !",
+    "c": "Rem"
+  },
+  "103": {
+    "t": "Non, c'est bon. Je suis juste—",
+    "c": "Subaru"
+  },
+  "104": {
+    "t": "Pour commencer, Ram avait déjà acheté toutes ces bagues.",
+    "c": "Ram"
+  },
+  "105": {
+    "t": "Hein ?",
+    "c": "Subaru"
+  },
+  "106": {
+    "t": "Avec ça, ton voyage devrait être un peu plus facile. De quoi es-tu en train de rêver, Balthus ?",
+    "c": "Ram"
+  },
+  "107": {
+    "t": "Ram, tu... Tu as gagné ?",
+    "c": "Subaru"
+  },
+  "108": {
+    "t": "Regarde par toi-même. Il n'y a même pas la place de poser le pied au milieu la montagne de jetons.",
+    "c": "Ram"
+  },
+  "109": {
+    "t": "Y- Vous n'êtes jamais allé au casino auparavant. Je ne peux pas croire que tu as touché un tel jackpot...",
+    "c": "Subaru"
+  },
+  "110": {
+    "t": "J'ai dit que Ram n'avait pas de chance, Balthus. Mais quelle honte — j'en ai pourtant plein.",
+    "c": "Ram"
+  },
+  "111": {
+    "t": "Après tout, c'est Ram — la 'Déesse de la Lune' qui brille brillamment dans ce casino.",
+    "c": "Ram"
+  },
+  "112": {
+    "t": "W-Wow ! Dès que j'ai mis la bague, mon corps s'est senti plus léger !",
+    "c": "Emilia"
+  },
+  "113": {
+    "t": "Cette bague regorge de puissance ! Avec, je peux protéger tout le monde !",
+    "c": "Rem"
+  },
+  "114": {
+    "t": "...J'ai au moins atteint mon objectif initial.",
+    "c": "Subaru"
+  },
+  "116": {
+    "t": "Hé, tu sembles t'être remis, frère.",
+    "c": "Al"
+  },
+  "117": {
+    "t": "...C'est grâce à Ram, mon compagnon, qui a gagné pour moi.",
+    "c": "Subaru"
+  },
+  "118": {
+    "t": "Ne te prends pas la tête. On a tous les deux gagné, alors prends tout.",
+    "c": "Al"
+  },
+  "119": {
+    "t": "...Non, j'ai perdu. Je ne peux rien faire de utile à un moment pareil. Je suis inutile dans ce groupe.",
+    "c": "Subaru"
+  },
+  "120": {
+    "t": "Tu es beaucoup trop auto-découraillé !",
+    "c": "Al"
+  },
+  "121": {
+    "t": "Parce qu'un bon à rien comme moi n'a pas de compétences de combat, ne peut faire que des choses inutiles, et ne peut être utile à rien...",
+    "c": "Subaru"
+  },
+  "122": {
+    "t": "Ah, je comprends. C'est ça, frère — tu as besoin d'un animateur d'humeur, non ?",
+    "c": "Al"
+  },
+  "123": {
+    "t": "Alors, bro, pourquoi ne pas animer la partie et faire avancer le voyage en douceur ?",
+    "c": "Al"
+  },
+  "124": {
+    "t": "Je pourrais aussi le faire ! Ouais, ouais, tu es doué pour ça ! Al, quel est ton métier ?",
+    "c": "Subaru"
+  },
+  "125": {
+    "t": "Ah, ne t'en mêle. Sérieusement, d'accord, je comprends. Je ne sais pas si ça te réconfortera, pourtant —",
+    "c": "Al"
+  },
+  "126": {
+    "t": "Regarde. Mon métier caché.",
+    "c": "Al"
+  },
+  "127": {
+    "t": "Hé, qu'est-ce qui se trouve dans cette pièce du tien —",
+    "c": "Subaru"
+  },
+  "128": {
+    "t": "Princesse-san, j'ai envie de jouer avec la fille mignonne, donc donne-moi un peu — bwahaha !",
+    "c": "Al"
+  },
+  "129": {
+    "t": "Vile vermine. N'entre pas dans mes chambres sans permission.",
+    "c": "Priscilla"
+  },
+  "130": {
+    "t": "H-hé, attends, mon frère...",
+    "c": "Al"
+  },
+  "131": {
+    "t": "N-non ! Tu ne faisais que te faire passer pour un séducteur tout le temps !",
+    "c": "Subaru"
+  },
+  "40773": {
+    "t": "— !",
+    "c": "Subaru"
+  },
+  "29473": {
+    "t": "— !",
+    "c": "Subaru"
+  },
+  "82797": {
+    "t": "— !",
+    "c": "Subaru"
+  },
+  "100054": {
+    "t": "Les cartes à jouer que Ram m'a achetées quand on est venu dans cette ville...",
+    "c": "Subaru"
+  },
+  "100055": {
+    "t": "Je vais changer ma main et faire la meilleure main possible — !",
+    "c": "Subaru"
+  },
+  "100056": {
+    "t": "Avec un straight flush, je devrais définitivement gagner une fois.",
+    "c": "Subaru"
+  },
+  "100057": {
+    "t": "Qu'est-ce qui te prend, bouffon ? Tu y penses depuis un bon moment déjà.",
+    "c": "Priscilla"
+  },
+  "100058": {
+    "t": "Ah, je me disais juste comment dépenser les jetons si je gagne gros.",
+    "c": "Subaru"
+  },
+  "100059": {
+    "t": "Une entreprise futile. C'est ce qu'Al appellerait « compter les poulets avant qu'ils n'éclosent », n'est-ce pas ?",
+    "c": "Priscilla"
+  },
+  "100060": {
+    "t": "Je suis peut-être en train de traquer un gros tanuki, tu sais. Le droit d'espérer un peu, je l'ai bien, non ?",
+    "c": "Subaru"
+  },
+  "100061": {
+    "t": "Hm. Espérer est ton affaire, mais tu ne comptes pas échanger tes cartes ?",
+    "c": "Priscilla"
+  },
+  "100062": {
+    "t": "Bien sûr que si ! Trois cartes à échanger.",
+    "c": "Subaru"
+  },
+  "136276": {
+    "t": "――Hup !",
+    "c": "Subaru"
+  },
+  "100063": {
+    "t": "...Bon, final parfait. Même moi, j'ai été surpris de la fluidité du geste.",
+    "c": "Subaru"
+  },
+  "100064": {
+    "t": "Tu peux fixer tes cartes aussi dur que tu veux, tu n'as pas vu ce que je viens de faire――",
+    "c": "Subaru"
+  },
+  "174418": {
+    "t": "――Hup !",
+    "c": "Subaru"
+  },
+  "100065": {
+    "t": "...C-C'est quoi, ça ?",
+    "c": "Subaru"
+  },
+  "100066": {
+    "t": "Je me suis contentée d'observer le bouffon afficher un sourire grossier.",
+    "c": "Priscilla"
+  },
+  "100067": {
+    "t": "Y a-t-il quelque chose vers quoi tu te dépêches ?",
+    "c": "Priscilla"
+  },
+  "100068": {
+    "t": "N-non, pas du tout ! D'ailleurs, tu ne pourras pas te pavaner comme ça bien longtemps.",
+    "c": "Subaru"
+  },
+  "100069": {
+    "t": "J'ai la meilleure main ! Si tu abandonnes maintenant, je te ferai grâce, Priscilla.",
+    "c": "Subaru"
+  },
+  "100070": {
+    "t": "Je n'abandonnerai pas. Je déballerai mes insanités une fois victorieuse.",
+    "c": "Priscilla"
+  },
+  "100071": {
+    "t": "...Hup ! Ne viens pas te plaindre après !",
+    "c": "Subaru"
+  },
+  "100072": {
+    "t": "――C'est tranché ! Une quinte flush !",
+    "c": "Subaru"
+  },
+  "100073": {
+    "t": "Hé, qu'est-ce qui n'est pas bon ? Montre-moi tes cartes, enfin.",
+    "c": "Subaru"
+  },
+  "100074": {
+    "t": "Hmph.",
+    "c": "Priscilla"
+  },
+  "100075": {
+    "t": "――Comme je m'y attendais, ce monde a été fait pour mon confort.",
+    "c": "Priscilla"
+  },
+  "100076": {
+    "t": "Commen――?",
+    "c": "Subaru"
+  },
+  "100077": {
+    "t": "――Une quinte flush royale. J'ai gagné.",
+    "c": "Priscilla"
+  },
+  "100078": {
+    "t": "Commen―t ? Un truc pareil, ça peut... c'est...",
+    "c": "Subaru"
+  },
+  "100079": {
+    "t": "...T-Toi... impossible, t'es un poulpe――",
+    "c": "Subaru"
+  },
+  "62": {
+    "t": "Hein―?",
+    "c": "Subaru"
+  },
+  "63": {
+    "t": "――Quinte flush royale. Ma victoire.",
+    "c": "Priscilla"
+  },
+  "64": {
+    "t": "Com-ment ?! C-C'est impossible...",
+    "c": "Subaru"
+  },
+  "65": {
+    "t": "Qu'y a-t-il de si surprenant ?",
+    "c": "Priscilla"
+  },
+  "66": {
+    "t": "Mais tu... avais dit que tu n'échangerais pas de cartes...",
+    "c": "Subaru"
+  },
+  "67": {
+    "t": "As-tu cru que je me contenterais d'une main minimale ? Tu me sous-estimes énormément.",
+    "c": "Priscilla"
+  },
+  "68": {
+    "t": "Alors que j'avais la meilleure main dès le début, pourquoi aurais-je eu besoin d'échanger ?",
+    "c": "Priscilla"
+  },
+  "69": {
+    "t": "D-Dès le début... ? Une quinte... flush royale... ? C'est de la triche―",
+    "c": "Subaru"
+  },
+  "70": {
+    "t": "Je me suis contentée d'attendre. Que des cartes dignes de moi arrivent.",
+    "c": "Priscilla"
+  },
+  "71": {
+    "t": "Même en attendant... ça reste... ! Il y avait bien une chance que les cartes ne tombent pas comme il faut, tu sais !?",
+    "c": "Subaru"
+  },
+  "72": {
+    "t": "Cette chance-là n'a jamais existé. Parce que c'est moi qui se tient ici.",
+    "c": "Priscilla"
+  },
+  "73": {
+    "t": "...! Ce n'est pas une raison―",
+    "c": "Subaru"
+  },
+  "74": {
+    "t": "Si tu prononces « triche », je te prends la tête, médiocrité.",
+    "c": "Priscilla"
+  },
+  "75": {
+    "t": "Al. Récupère les jetons. Le divertissement est terminé. Je retourne dans ma chambre.",
+    "c": "Priscilla"
+  },
+  "76": {
+    "t": "Puisque cette chose est presque achevée.",
+    "c": "Priscilla"
+  },
+  "77": {
+    "t": "Oui, princesse, c'est noté.",
+    "c": "Al"
+  },
+  "78": {
+    "t": "Eh bien, mon frère. Désolé, mais je récupère les jetons.",
+    "c": "Al"
+  },
+  "79": {
+    "t": "Ah... aaaaah ! Les miens ! Mes jetons !!",
+    "c": "Subaru"
+  },
+  "80": {
+    "t": "Si tu avais mieux choisi le moment de partir, le résultat du pari aurait peut-être été un peu différent...",
+    "c": "Al"
+  },
+  "81": {
+    "t": "Bref, tant pis, mon frère.",
+    "c": "Al"
+  },
+  "100080": {
+    "t": "Que marmonnes-tu ? Je me suis contentée d'attendre. J'attendais des cartes dignes de moi.",
+    "c": "Priscilla"
+  },
+  "100081": {
+    "t": "D'ailleurs, n'est-ce pas le bouffon qui trichait ?",
+    "c": "Priscilla"
+  },
+  "100082": {
+    "t": "...Quoi !?",
+    "c": "Subaru"
+  },
+  "100083": {
+    "t": "Je reconnais ton audace d'avoir triché devant moi. Mais――",
+    "c": "Priscilla"
+  },
+  "100084": {
+    "t": "Pourquoi as-tu choisi un rôle aussi tiède qu'une quinte flush ?",
+    "c": "Priscilla"
+  },
+  "100085": {
+    "t": "C'est... c'est que...",
+    "c": "Subaru"
+  },
+  "100086": {
+    "t": "Si tu comptes tricher, tu n'as pas le choix : il faut jouer la main la plus haute.",
+    "c": "Priscilla"
+  },
+  "100087": {
+    "t": "...Si j'avais joué une quinte flush royale, ça aurait été évident que je trichais, non ?",
+    "c": "Subaru"
+  },
+  "100088": {
+    "t": "--Quel homme pathétique.",
+    "c": "Priscilla"
+  }
+}

@@ -1,0 +1,314 @@
+{
+  "43965": {
+    "t": "――――",
+    "c": "Ram"
+  },
+  "82249": {
+    "t": "――――",
+    "c": "Ram"
+  },
+  "1": {
+    "t": "――Ao saber que a cidade foi tomada por ladrões, Emilia e os outros tentam se infiltrar. E esses ladrões..."
+  },
+  "2": {
+    "t": "――O deserto. Manhã."
+  },
+  "3": {
+    "t": "No meio do deserto há uma grande cidade, cercada por muralhas."
+  },
+  "4": {
+    "t": "――Cidade de Lugunica. A cidade mais importante, cujo papel é conter a invasão do Exército Demônio."
+  },
+  "5": {
+    "t": "O portão que serve de entrada está agora bloqueado por um grupo de marginais."
+  },
+  "6": {
+    "t": "Do jeito que o Otto falou, os guardas não querem nem lidar com a gente...",
+    "c": "Subaru"
+  },
+  "7": {
+    "t": "Ouvi dizer que eles são poucos durante a troca de turno, mas mesmo assim parece bem difícil se infiltrar.",
+    "c": "Rem"
+  },
+  "8": {
+    "t": "Como não sabemos quantos estão lá dentro, prefiro evitar um ataque frontal. O que fazemos...",
+    "c": "Subaru",
+    "b": [
+      [
+        "Perguntar à Ram",
+        "Ram, tem alguma ideia brilhante?"
+      ],
+      [
+        "Perguntar à Rem",
+        "Rem, tem alguma ideia?"
+      ]
+    ]
+  },
+  "9": {
+    "t": "Se Balthus fizer algazarra em frente ao portão, conseguimos atraí-los para fora.",
+    "c": "Ram"
+  },
+  "10": {
+    "t": "Entendi. Se eu fizer um pequeno número, consigo deixar eles hipnotizados. Só que meu único talento é socar sacos de areia!",
+    "c": "Subaru"
+  },
+  "11": {
+    "t": "Que ideia brilhante, essa.",
+    "c": "Ram"
+  },
+  "13": {
+    "t": "Que ideia terrível! Pff! Se eu gritar, vou encher a boca de areia!",
+    "c": "Subaru"
+  },
+  "14": {
+    "t": "É uma cidade no meio do deserto, afinal. Se começar uma tempestade de areia, devemos conseguir entrar sem dificuldade...",
+    "c": "Emilia"
+  },
+  "15": {
+    "t": "É isso mesmo, Emilia-tan!",
+    "c": "Subaru"
+  },
+  "16": {
+    "t": "Huh? Você pensou em alguma coisa?",
+    "c": "Emilia"
+  },
+  "17": {
+    "t": "Sim. Ei, Ram, você consegue fazer magia agora?",
+    "c": "Subaru"
+  },
+  "18": {
+    "t": "Magia? ...Ah, você quer dizer algo assim.",
+    "c": "Ram"
+  },
+  "19": {
+    "t": "Com quem você está falando? Isso é totalmente impossível.",
+    "c": "Ram"
+  },
+  "20": {
+    "t": "Será que você quer dizer...",
+    "c": "Rem"
+  },
+  "21": {
+    "t": "Acho que a Rem entendeu certo.",
+    "c": "Subaru"
+  },
+  "22": {
+    "t": "――Usar o terreno faz parte das regras de qualquer RPG.",
+    "c": "Subaru"
+  },
+  "23": {
+    "t": "Ei, não está um vento terrível?",
+    "c": "thief"
+  },
+  "24": {
+    "t": "Sempre é assim. E não fique mandando ver. O chefe vai ficar irritado.",
+    "c": "another thief"
+  },
+  "25": {
+    "t": "Sim, sim. ...Não, é sério, o vento está forte! Pfft, pffft!",
+    "c": "thief"
+  },
+  "26": {
+    "t": "Gyaaaaaah, meus olhos!",
+    "c": "another thief"
+  },
+  "27": {
+    "t": "Que vento violento... É como se estivesse envolvendo a cidade inteira...",
+    "c": "Emilia"
+  },
+  "28": {
+    "t": "De fato, é bem isso, Emilia-sama. Um vento desse tamanho não é nada para Ram.",
+    "c": "Ram"
+  },
+  "29": {
+    "t": "Você é uma dançarina, e ainda consegue usar um feitiço tão poderoso. Ram, você realmente é——",
+    "c": "Emilia"
+  },
+  "30": {
+    "t": "Desculpe interromper a Ram com essa cara de satisfeita, mas se não nos apressarmos, o vento vai parar!",
+    "c": "Subaru"
+  },
+  "31": {
+    "t": "――Bash!",
+    "c": "Ram"
+  },
+  "32": {
+    "t": "Gyaaaaaaah! Areia nos meus olhos!!",
+    "c": "Subaru"
+  },
+  "33": {
+    "t": "Vamos, Emilia-sama.",
+    "c": "Ram"
+  },
+  "34": {
+    "t": "Eeeeh",
+    "c": "Emilia"
+  },
+  "35": {
+    "t": "――Cidade de Lugunica, manhã"
+  },
+  "36": {
+    "t": "Infiltração bem-sucedida, eu diria. De algum jeito, tudo deu certo.",
+    "c": "Subaru"
+  },
+  "37": {
+    "t": "Estou feliz de termos conseguido entrar, mas de alguma forma, esta cidade...",
+    "c": "Emilia"
+  },
+  "38": {
+    "t": "Sabe, tem muita gente vestida de um jeito bem ruim.",
+    "c": "Subaru"
+  },
+  "39": {
+    "t": "Será por causa dos saques dos ladrões?",
+    "c": "Rem"
+  },
+  "40": {
+    "t": "Se é isso que está causando essas coisas, que situação miserável...",
+    "c": "Subaru"
+  },
+  "41": {
+    "t": "...! Todos, olhem aqui por um instante.",
+    "c": "Emilia"
+  },
+  "42": {
+    "t": "Hahahaha! Ei, moleques, o que houve!? Vocês estão todos com fome!?",
+    "c": "thief"
+  },
+  "43": {
+    "t": "Não temos nada para comer. Você poderia nos dar só um pouco para minha irmã?",
+    "c": "older brother"
+  },
+  "44": {
+    "t": "Eu não preciso. Pelo menos, por favor, dê para meu irmão...",
+    "c": "younger sister"
+  },
+  "45": {
+    "t": "Hahahaha! Não é aquele amor fraternal que faz você chorar?",
+    "c": "thief"
+  },
+  "46": {
+    "t": "Mas esse é um favor grande demais! Quer que eu dê só para um de vocês!?",
+    "c": "thief"
+  },
+  "47": {
+    "t": "--É óbvio que tenho que dar para os dois!",
+    "c": "thief"
+  },
+  "48": {
+    "t": "Senhor!?",
+    "c": "older brother"
+  },
+  "49": {
+    "t": "Mas então não vai sobrar nada para o senhor.",
+    "c": "younger sister"
+  },
+  "50": {
+    "t": "Se preocupar comigo!? Essa criança é uma obra-prima! Um pirralho sem força nenhuma devia calar a boca e ouvir o que os adultos dizem!",
+    "c": "thief"
+  },
+  "51": {
+    "t": "Senhor...!",
+    "c": "brother and sister"
+  },
+  "52": {
+    "t": "Caramba, esse ladrão parece um cara bem legal!",
+    "c": "Subaru"
+  },
+  "53": {
+    "t": "Parece que tem gente vestida como ladrão distribuindo comida ali também.",
+    "c": "Emilia"
+  },
+  "54": {
+    "t": "Pelo que vejo, eles não estão causando problemas na cidade. Isso não bate direito com o que nos contaram.",
+    "c": "Rem"
+  },
+  "55": {
+    "t": "Será que na verdade eles são gente razoável quando você conversa com eles?",
+    "c": "Subaru"
+  },
+  "56": {
+    "t": "Exato. Então vamos conversar com eles. --Tenho algo que gostaria de perguntar.",
+    "c": "Ram"
+  },
+  "57": {
+    "t": "Eu sei que já falei isso, mas ele não é um pouco direto demais!?",
+    "c": "Subaru"
+  },
+  "58": {
+    "t": "Huh? O que foi, uma-nee-san? Nunca vi essa expressão.",
+    "c": "thief"
+  },
+  "59": {
+    "t": "Viemos aqui porque ouvimos que esta cidade foi tomada por ladrões. Como é a situação agora?",
+    "c": "Ram"
+  },
+  "60": {
+    "t": "Você está perguntando isso para o cara vestido de ladrão... Tem coragem, devo dizer...",
+    "c": "thief"
+  },
+  "61": {
+    "t": "Bem, é verdade. Nós tomamos esta cidade.",
+    "c": "thief"
+  },
+  "62": {
+    "t": "Por que vocês fizeram isso? Não parecem pessoas más.",
+    "c": "Emilia"
+  },
+  "63": {
+    "t": "...Bom, há uma porção de motivos. Se quiser a história completa, posso levar vocês até o nosso chefe.",
+    "c": "thief"
+  },
+  "64": {
+    "t": "Eu adoraria, mas será que dá para deixar isso passar tão fácil?",
+    "c": "Subaru"
+  },
+  "65": {
+    "t": "Não é como se vocês fossem bandidos também. Enquanto 'aquela pessoa' estiver aqui, ninguém consegue fazer nada de ruim nesta cidade.",
+    "c": "thief"
+  },
+  "66": {
+    "t": "...Aquela pessoa?",
+    "c": "Emilia"
+  },
+  "67": {
+    "t": "Vamos, você vai entender quando o conhecer. Venham comigo.",
+    "c": "thief"
+  },
+  "68": {
+    "t": "Ele foi embora... Por enquanto, vamos segui-lo.",
+    "c": "Emilia"
+  },
+  "69": {
+    "t": "É mesmo. Não parece que ele tem qualquer hostilidade contra nós...",
+    "c": "Rem"
+  },
+  "70": {
+    "t": "É diferente do que eu imaginava, então sinto-me um pouco decepcionado, mas honestamente, fico feliz que parece que não teremos que lutar.",
+    "c": "Subaru"
+  },
+  "71": {
+    "t": "Se as coisas seguirem assim, deveremos conseguir encontrar os cristais supostamente nesta cidade sem nenhuma dificuldade.",
+    "c": "Emilia"
+  },
+  "72": {
+    "t": "...Será que as coisas seriam tão simples assim.",
+    "c": "Ram"
+  },
+  "73": {
+    "t": "Irmã...?",
+    "c": "Rem"
+  },
+  "74": {
+    "t": "É nada. Vamos embora.",
+    "c": "Ram"
+  },
+  "100009": {
+    "t": "Se conseguirmos nos manter fora de vista, talvez possamos entrar de fininho.",
+    "c": "Rem"
+  },
+  "100010": {
+    "t": "Isso é verdade. Mas não tem cobertura para nos esconder. Não podemos apenas cavar na areia—",
+    "c": "Subaru"
+  }
+}

@@ -1,0 +1,946 @@
+{
+  "17": {
+    "t": "！？",
+    "c": "Subaru"
+  },
+  "76856": {
+    "t": "――――",
+    "c": "Subaru"
+  },
+  "15883": {
+    "t": "――――",
+    "c": "Rem"
+  },
+  "16133": {
+    "t": "――――",
+    "c": "Rem"
+  },
+  "84825": {
+    "t": "――――。",
+    "c": "Rem"
+  },
+  "53696": {
+    "t": "！！",
+    "c": "Subaru"
+  },
+  "16372": {
+    "t": "――――",
+    "c": "Rem"
+  },
+  "60343": {
+    "t": "――――",
+    "c": "Rem"
+  },
+  "1": {
+    "t": "Subaru et Rem sont arrivés au village. Comme prévu, le village d'Arlam était dans l'effroi à cause des enfants disparus."
+  },
+  "2": {
+    "t": "La route entre le village et le manoir - Nuit"
+  },
+  "3": {
+    "t": "Alors, j'aimerais entendre les détails...",
+    "c": "Rem"
+  },
+  "4": {
+    "t": "Il y a un utilisateur de malédiction dans le village visant à saboter la Sélection royale. Beatrice m'a enlevé la malédiction, mais j'ai été maudit aussi.",
+    "c": "Subaru"
+  },
+  "5": {
+    "t": "Si les choses tournent mal, tout le village pourrait être anéanti.",
+    "c": "Subaru"
+  },
+  "6": {
+    "t": "Tu es sérieux ?",
+    "c": "Rem"
+  },
+  "7": {
+    "t": "Entrée du village d'Arlam - Nuit"
+  },
+  "8": {
+    "t": "Dyne ! Cain ! Meina ! Luca !",
+    "c": "youth"
+  },
+  "9": {
+    "t": "Modo ! Petra ! Réponds-moi !",
+    "c": "youth"
+  },
+  "10": {
+    "t": "Qu'est-ce qui s'est passé ici !?",
+    "c": "Rem"
+  },
+  "11": {
+    "t": "Eh bien, quelques enfants du village ont disparu. Les adultes sont tous en quête d'eux.",
+    "c": "youth"
+  },
+  "12": {
+    "t": "J'étais trop en retard... ! Non, il est trop tôt pour abandonner !",
+    "c": "Subaru"
+  },
+  "13": {
+    "t": "Se rappelant le bord du village où les enfants jouaient toujours, Subaru a commencé à courir."
+  },
+  "14": {
+    "t": "Subaru-kun !?",
+    "c": "Rem"
+  },
+  "15": {
+    "t": "Bord du village d'Arlam - Nuit"
+  },
+  "16": {
+    "t": "C'est... La barrière... elle a été brisée...",
+    "c": "Rem"
+  },
+  "18": {
+    "t": "Que se passe-t-il si la barrière est brisée ?",
+    "c": "Subaru"
+  },
+  "19": {
+    "t": "Les Mabeasts franchiront la ligne frontière.",
+    "c": "Rem"
+  },
+  "20": {
+    "t": "Les Mabeasts ?",
+    "c": "Subaru"
+  },
+  "21": {
+    "t": "Les Mabeasts sont des créatures créées par la Sorcière, et des ennemis de l'humanité qui possèdent de la magie. La forêt est leur terrain de reproduction.",
+    "c": "Rem"
+  },
+  "22": {
+    "t": "Alors ça empire encore... Hein ?",
+    "c": "Subaru"
+  },
+  "23": {
+    "t": "Ce sont des empreintes... !",
+    "c": "Subaru"
+  },
+  "24": {
+    "t": "Ça veut dire...",
+    "c": "Rem"
+  },
+  "25": {
+    "t": "Les enfants sont dans la forêt ! Je ne peux pas les laisser comme ça— !",
+    "c": "Subaru"
+  },
+  "26": {
+    "t": "Rem arrête Subaru alors qu'il essaie de se diriger vers la forêt."
+  },
+  "27": {
+    "t": "Subaru-kun, qu'est-ce que tu fais !?",
+    "c": "Rem"
+  },
+  "28": {
+    "t": "Je vais sauver les gosses. C'est évident, non ?",
+    "c": "Subaru"
+  },
+  "29": {
+    "t": "S'il te plaît attends. Tu ne peux pas prendre cette décision tout seul...",
+    "c": "Rem"
+  },
+  "30": {
+    "t": "Avec Roswaal-sama absent... peux-tu garantir que ce n'est pas une diversion visant à cibler le manoir ?",
+    "c": "Rem"
+  },
+  "31": {
+    "t": "Alors, qu'est-ce qu'on fait ? Doit-on abandonner les enfants en difficulté et retourner au manoir pour renforcer nos défenses ?",
+    "c": "Subaru"
+  },
+  "32": {
+    "t": "Si tu es d'accord pour que tous les villageois soient morts demain, je suppose que c'est une option.",
+    "c": "Subaru"
+  },
+  "33": {
+    "t": "C'est...",
+    "c": "Rem"
+  },
+  "34": {
+    "t": "Rem, allons-y. Nous devons trouver un moyen de gérer cela nous-mêmes.",
+    "c": "Subaru"
+  },
+  "35": {
+    "t": "Pourquoi aller si loin... Que signifie ce village pour toi, Subaru-kun... ?",
+    "c": "Rem"
+  },
+  "36": {
+    "t": "Petra veut devenir couturière à la capitale quand elle grandira.",
+    "c": "Subaru"
+  },
+  "37": {
+    "t": "...Eh ?",
+    "c": "Rem"
+  },
+  "38": {
+    "t": "Luca dit qu'il va prendre la suite de son vieux père, le meilleur bûcheron du village.",
+    "c": "Subaru"
+  },
+  "39": {
+    "t": "Mild veut faire une couronne de fleurs qu'il a cueillies dans le champ pour les offrir à sa maman.",
+    "c": "Subaru"
+  },
+  "40": {
+    "t": "Meina était tellement heureuse qu'elle va avoir un petit frère ou une petite sœur bientôt.",
+    "c": "Subaru"
+  },
+  "41": {
+    "t": "Et les frères, Dyne et Cain, se disputent pour savoir lequel d'entre eux aura le droit d'épouser Petra.",
+    "c": "Subaru"
+  },
+  "42": {
+    "t": "Ce n'est pas comme si cela ne me concernait rien. Je connais leurs visages, leurs noms, et ce qu'ils veulent faire demain.",
+    "c": "Subaru"
+  },
+  "43": {
+    "t": "En plus, j'ai promis de faire de la gymnastique avec eux à nouveau demain.",
+    "c": "Subaru"
+  },
+  "44": {
+    "t": "Je suis du genre à tenir mes promesses, et à m'assurer que les autres tiennent les leurs aussi.",
+    "c": "Subaru"
+  },
+  "45": {
+    "t": "Je ferai certainement de la gymnastique avec ces enfants à nouveau.",
+    "c": "Subaru"
+  },
+  "46": {
+    "t": "C'est pourquoi je m'en vais dedans.",
+    "c": "Subaru"
+  },
+  "47": {
+    "t": "...Ça ne peut pas être aidé, alors.",
+    "c": "Rem"
+  },
+  "48": {
+    "t": "Rem... !",
+    "c": "Subaru"
+  },
+  "49": {
+    "t": "Surveiller toi fait aussi partie de mon travail, Subaru-kun. C'est tout.",
+    "c": "Rem"
+  },
+  "50": {
+    "t": "En pénétrant dans la forêt, Rem saisit la boule de fer chainée dans sa main."
+  },
+  "51": {
+    "t": "Hey, Rem-san, c'est...",
+    "c": "Subaru",
+    "b": [
+      [
+        "D'où ?",
+        "D'où as-tu sorti ça ?"
+      ],
+      [
+        "Trop brutal",
+        "Aurais-tu pu avoir une arme un peu plus mignonne... ?"
+      ]
+    ]
+  },
+  "52": {
+    "t": "Tu penses vraiment que je dirais les secrets d'une fille aussi facilement ?",
+    "c": "Rem"
+  },
+  "53": {
+    "t": "À l'intérieur de la forêt - Nuit"
+  },
+  "54": {
+    "t": "C'est pour la défense personnelle. S'il te plaît, ne t'inquiète pas.",
+    "c": "Rem"
+  },
+  "55": {
+    "t": "À l'intérieur de la forêt - Nuit"
+  },
+  "56": {
+    "t": "Sniff... C'est proche. Je sens une créature vivante.",
+    "c": "Rem"
+  },
+  "57": {
+    "t": "Les enfants ?",
+    "c": "Subaru"
+  },
+  "58": {
+    "t": "Je ne suis pas sûr, mais ça ne sent pas comme une bête. C'est par ici.",
+    "c": "Rem"
+  },
+  "59": {
+    "t": "D'accord !",
+    "c": "Subaru"
+  },
+  "60": {
+    "t": "Une colline dans la forêt - Nuit"
+  },
+  "61": {
+    "t": "Les ai-je trouvés, ce sont les kids !",
+    "c": "Subaru"
+  },
+  "62": {
+    "t": "Ugh, ugh...",
+    "c": "Petra"
+  },
+  "63": {
+    "t": "Ils sont en vie. Ils sont en vie !",
+    "c": "Subaru"
+  },
+  "64": {
+    "t": "Non, ils respirent encore, mais ils sont gravement affaiblis. À ce rythme...",
+    "c": "Rem"
+  },
+  "65": {
+    "t": "Affaiblis... C'est la malédiction !",
+    "c": "Subaru"
+  },
+  "66": {
+    "t": "Nous les avons enfin trouvés... Rem, ne peux-tu pas dissiper la malédiction ?",
+    "c": "Subaru"
+  },
+  "67": {
+    "t": "Mes compétences ne suffisent pas pour ça. Si seulement Nee-sama était là pour les examiner...",
+    "c": "Rem"
+  },
+  "68": {
+    "t": "Quoi qu'il en soit, je lancerai un sort de soin, même si c'est juste une mesure temporaire. Portons-les une fois qu'ils se seront calmés.",
+    "c": "Rem"
+  },
+  "69": {
+    "t": "Compris. Je... putain, je suis inutile. Je garderai le coup d'œil sur les alentours—",
+    "c": "Subaru"
+  },
+  "70": {
+    "t": "Suba...ru... ?",
+    "c": "Petra"
+  },
+  "71": {
+    "t": "Tu es réveillée, Petra. Bien joué, tu es une forte fille. Mais ne te forcer pas.",
+    "c": "Subaru"
+  },
+  "72": {
+    "t": "Je te ramènerai tout de suite et je dirai au revoir à la raison de ton malheur. Repose-toi tranquillement pour l'instant...",
+    "c": "Subaru"
+  },
+  "73": {
+    "t": "Une personne... plus profond... toujours plus profond...",
+    "c": "Petra"
+  },
+  "74": {
+    "t": "Hé, qu'est-ce que tu as dit ? Petra ?",
+    "c": "Subaru"
+  },
+  "75": {
+    "t": "En regardant autour de lui, Subaru réalisa que la fille aux tresses qui tenait toujours un chiot manquait à l'appel."
+  },
+  "76": {
+    "t": "Ah, putain... Elle a raison. La fille aux tresses n'est pas là.",
+    "c": "Subaru"
+  },
+  "77": {
+    "t": "N-non. C'est trop dangereux. Et si elle a été emportée par une Mabête, alors elle est déjà...",
+    "c": "Rem"
+  },
+  "78": {
+    "t": "Je sais ce que tu veux dire. Je sais.",
+    "c": "Subaru"
+  },
+  "79": {
+    "t": "Mais Rem, Petra a dit qu'une autre personne avait été enlevée aussi.",
+    "c": "Subaru"
+  },
+  "80": {
+    "t": "Avant même de demander de l'aide, elle se souciait de son amie. Elle mettait son amie avant elle-même.",
+    "c": "Subaru"
+  },
+  "81": {
+    "t": "Je veux honorer l'esprit de Petra. Si nous devons les sauver, nous devrions essayer de sauver tout le monde.",
+    "c": "Subaru"
+  },
+  "82": {
+    "t": "Tu es trop gourmand. Tu risques de laisser tomber même ce que tu aurais dû être capable de sauver et de ramener.",
+    "c": "Rem"
+  },
+  "83": {
+    "t": "C'est pour ça que j'ai Rem, pour m'assurer que cela n'arrive pas.",
+    "c": "Subaru"
+  },
+  "84": {
+    "t": "Et qu'est-ce que cela a à voir avec moi...",
+    "c": "Rem"
+  },
+  "85": {
+    "t": "Les enfants ont besoin de toi en ce moment. Quand les villageois arriveront, laisse les enfants à eux et viens après moi.",
+    "c": "Subaru"
+  },
+  "86": {
+    "t": "Nous n'avons même pas mesuré la menace de l'ennemi. Ou quand les villageois nous rejoindront.",
+    "c": "Rem"
+  },
+  "87": {
+    "t": "Dans le pire des cas, il y a une possibilité que je ne puisse pas te retrouver, Subaru-kun.",
+    "c": "Rem"
+  },
+  "88": {
+    "t": "C'est tranquille. Tu ne perdras pas de vue moi.",
+    "c": "Subaru"
+  },
+  "89": {
+    "t": "Sur quel terrain...",
+    "c": "Rem"
+  },
+  "90": {
+    "t": "Même si personne d'autre ne remarque, tu es le seul à pouvoir sentir mon odeur.",
+    "c": "Subaru"
+  },
+  "91": {
+    "t": "Cette odeur nauséabonde que je porte, l'odeur résiduelle de la Witch—n'est-ce pas ?",
+    "c": "Subaru"
+  },
+  "184": {
+    "t": "Nous sommes à portée de crachat de l'objectif, et pourtant c'est si frustrant... !",
+    "c": "Subaru"
+  },
+  "185": {
+    "t": "Rem dispersera les Mabeasts en dessous pour créer une ouverture. S'il te plaît, Subaru-kun, cours vers le barrage du village.",
+    "c": "Rem"
+  },
+  "186": {
+    "t": "Mais—",
+    "c": "Subaru"
+  },
+  "187": {
+    "t": "Rem sauta de la branche et fit balayer sa matinée d'armes, dispersant les Mabeasts qui s'étaient rassemblés sous l'arbre."
+  },
+  "188": {
+    "t": "Elle chargea ensuite droit vers le Mabeast chiot qui les menait."
+  },
+  "189": {
+    "t": "Rem !",
+    "c": "Subaru",
+    "b": [
+      [
+        "Suivre Rem",
+        "Si je vais, je ne serai qu'un fardeau. C'est la meilleure stratégie de suivre Rem..."
+      ],
+      [
+        "Ne pas la laisser",
+        "Je ne peux pas la laisser agir comme leururre toute seule... !"
+      ]
+    ]
+  },
+  "190": {
+    "t": "—Non, ce n'est pas droit ! Tu l'as dit toi-même, on est en infériorité numérique !",
+    "c": "Subaru"
+  },
+  "191": {
+    "t": "Je ne peux pas te laisser agir comme leurre toute seule !",
+    "c": "Subaru"
+  },
+  "192": {
+    "t": "Subaru descendit de l'arbre et courut après Rem tout en portant toujours la fille."
+  },
+  "193": {
+    "t": "—Haaah !",
+    "c": "Rem"
+  },
+  "194": {
+    "t": "Après avoir coupé profondément dans les lignes ennemies, Rem fit balayer sa matinée d'armes sur le Mabeast chiot qui les menait, projetant son petit corps loin."
+  },
+  "195": {
+    "t": "Trop superficiel—a-t-il réfléchi avec de la magie !?",
+    "c": "Rem"
+  },
+  "196": {
+    "t": "Rem se prépara à lancer une attaque de suivi. Cependant, des centaines de Mabeasts canins l'entourèrent par derrière."
+  },
+  "197": {
+    "t": "Grrr !",
+    "c": "dog monsters"
+  },
+  "198": {
+    "t": "Subaru-kun, pourquoi—",
+    "c": "Rem"
+  },
+  "199": {
+    "t": "Pourquoi quoi !? Tu ne l'as même pas remarqué tout à l'heure ! Tu te lances trop à l'avance !",
+    "c": "Subaru"
+  },
+  "200": {
+    "t": "Rem est la seule ici à pouvoir combattre. Il n'y a pas d'autre solution.",
+    "c": "Rem"
+  },
+  "201": {
+    "t": "Même Subaru-kun devrait le comprendre ! Alors pourquoi en arriver là—",
+    "c": "Rem"
+  },
+  "202": {
+    "t": "Grrrr... !",
+    "c": "puppy monster"
+  },
+  "203": {
+    "t": "Bon sang, ce n'est pas le moment de discuter ! La magie arrive encore !",
+    "c": "Subaru"
+  },
+  "204": {
+    "t": "Je ne vous laisserai pas faire !",
+    "c": "Rem"
+  },
+  "205": {
+    "t": "Rem s'est élancée et a frappé la Mabête chiot avec son fléau. Mais la terre s'est soudain soulevée pour former un mur, empêchant le coup fatal."
+  },
+  "206": {
+    "t": "Rem le comprit. La Mabête chiot qui déployait le cercle magique était un leurre. Le fléau se trouvait au bout de sa chaîne. Avant qu'elle ne puisse la ramener—"
+  },
+  "207": {
+    "t": "Gaaaaah !",
+    "c": "dog monsters"
+  },
+  "208": {
+    "t": "Les Mabêtes chiens qui s'étaient cachés se sont précipités sur elle !"
+  },
+  "209": {
+    "t": "Les Mabêtes utilisent la magie... ! Mais, je peux au moins compenser ça—",
+    "c": "Rem"
+  },
+  "210": {
+    "t": "Le plan de Rem, qui consistait à intercepter les Mabêtes avec la magie, a échoué. Les Mabêtes chiens ne visaient pas elle—"
+  },
+  "211": {
+    "t": "Oh non— !",
+    "c": "Rem"
+  },
+  "212": {
+    "t": "Bon sang !",
+    "c": "Subaru"
+  },
+  "213": {
+    "t": "Décidé à protéger au moins la fille qu'il tenait dans ses bras, Subaru s'est jeté sur elle pour la couvrir de son corps."
+  },
+  "214": {
+    "t": "Subaru-kun !",
+    "c": "Rem"
+  },
+  "215": {
+    "t": "Ni le fléau ni la magie n'arriveraient à temps. Rem n'avait aucun moyen de protéger tous les deux, sinon en interposant son propre corps."
+  },
+  "216": {
+    "t": "(L'odeur de la Sorcière... ! Mais...)",
+    "c": "Rem"
+  },
+  "217": {
+    "t": "(Cette personne... je dois le protéger... !)",
+    "c": "Rem"
+  },
+  "218": {
+    "t": "—Gah !?",
+    "c": "Subaru"
+  },
+  "219": {
+    "t": "(Qu'est-ce qui... ? On m'a soudainement poussé loin de là...)",
+    "c": "Subaru"
+  },
+  "220": {
+    "t": "—!? Rem !",
+    "c": "Subaru"
+  },
+  "221": {
+    "t": "Gaaaaah !",
+    "c": "dog monsters"
+  },
+  "222": {
+    "t": "D'innombrables Mabêtes chiens se sont jetés sur Rem, qui avait repoussé Subaru, et l'ont attaquée à coups de crocs."
+  },
+  "223": {
+    "t": "Encaissant la pleine charge des Mabêtes chiens, Rem a agité les bras à l'aveugle, libérant de la magie pour les chasser."
+  },
+  "224": {
+    "t": "Rem !",
+    "c": "Subaru"
+  },
+  "225": {
+    "t": "Les Mabêtes chiens ont fui. C'était une décision prise par la Mabête chiot, qui voulait soigner ses blessures après avoir encaissé l'attaque de Rem."
+  },
+  "226": {
+    "t": "Cependant, Subaru n'avait pas le temps de s'en inquiéter. Il a ramassé Rem, sur le point de s'effondrer, et a regardé son visage."
+  },
+  "227": {
+    "t": "Je suis... contente... Subaru-kun... tu es... sauf...",
+    "c": "Rem"
+  },
+  "228": {
+    "t": "Tu n'es pas sauf ! Bon sang, pourquoi as-tu fait une chose aussi stupide—",
+    "c": "Subaru"
+  },
+  "229": {
+    "t": "Ce n'est pas... stupide...",
+    "c": "Rem"
+  },
+  "230": {
+    "t": "Rem... a enfin...",
+    "c": "Rem"
+  },
+  "231": {
+    "t": "Hé ! Rem ! Rem !",
+    "c": "Subaru"
+  },
+  "232": {
+    "t": "Rem !",
+    "c": "Subaru"
+  },
+  "233": {
+    "t": "Si je laisse Rem se sacrifier ici, je ne pourrai jamais regarder Ram en face à nouveau !",
+    "c": "Subaru"
+  },
+  "234": {
+    "t": "Je suis un homme qui tient ses promesses !",
+    "c": "Subaru"
+  },
+  "17296": {
+    "t": "—!!",
+    "c": "dog monster"
+  },
+  "74419": {
+    "t": "—!",
+    "c": "puppy monster"
+  },
+  "42496": {
+    "t": "—!",
+    "c": "Rem"
+  },
+  "92": {
+    "t": "...!! Combien de choses... Subaru-kun sait-il... ?",
+    "c": "Rem"
+  },
+  "93": {
+    "t": "Eh bien, qui sait, ma tête n'est qu'un fatras de points d'interrogation.",
+    "c": "Subaru"
+  },
+  "94": {
+    "t": "Je suis entouré de mystères, et peu importe le nombre de boucles, je n'arrive pas à atteindre la réponse que je veux.",
+    "c": "Subaru"
+  },
+  "95": {
+    "t": "Tout comme tu as des choses à me demander, j'en ai beaucoup que je voudrais te demander, moi aussi.",
+    "c": "Subaru"
+  },
+  "96": {
+    "t": "Alors, une fois qu'on aura tout réglé, on parlera. Jusqu'à en avoir la voix enrouée. C'est une promesse.",
+    "c": "Subaru"
+  },
+  "97": {
+    "t": "Subaru fait le petit doigt avec Rem."
+  },
+  "98": {
+    "t": "J'ai confiance en Rem. C'est pour ça que je suis là.",
+    "c": "Subaru"
+  },
+  "99": {
+    "t": "C'est pour ça que je veux agir de façon que Rem puisse avoir confiance en moi. Faisons cette promesse, maintenant.",
+    "c": "Subaru"
+  },
+  "100": {
+    "t": "...D'accord.",
+    "c": "Rem"
+  },
+  "101": {
+    "t": "Notre promesse est faite. --Je vais vraiment te faire avouer toutes sortes de choses, sais-tu.",
+    "c": "Rem"
+  },
+  "102": {
+    "t": "Compte dessus.",
+    "c": "Subaru"
+  },
+  "103": {
+    "t": "Une fois que j'aurai reconduit les enfants, je te rejoindrai immédiatement. S'il te plaît, aucun comportement imprudent, d'accord ?",
+    "c": "Rem"
+  },
+  "104": {
+    "t": "Laisse-moi m'en charger.",
+    "c": "Subaru"
+  },
+  "105": {
+    "t": "Après tout, aujourd'hui, je me sens vraiment oni-chanique.",
+    "c": "Subaru"
+  },
+  "106": {
+    "t": "Oni-chanique... ?",
+    "c": "Rem"
+  },
+  "107": {
+    "t": "C'est la version démoniaque de « divin » ! Mon nouveau coup de cœur personnel !",
+    "c": "Subaru"
+  },
+  "108": {
+    "t": "S'il te plaît, fais attention.",
+    "c": "Rem"
+  },
+  "109": {
+    "t": "--À la recherche de la fille disparue, Subaru s'enfonce seul au cœur de la forêt. Un essaim de Mabêtes lui barre la route."
+  },
+  "110": {
+    "t": "--À l'intérieur de la forêt - Nuit"
+  },
+  "111": {
+    "t": "Si celui qui a maudit les enfants n'est que le chiot d'il y a un instant, je ne vais pas perdre... n'est-ce pas... ?",
+    "c": "Subaru"
+  },
+  "112": {
+    "t": "--Tch ! Cette odeur bestiale... ?",
+    "c": "Subaru"
+  },
+  "113": {
+    "t": "Hein !?",
+    "c": "Subaru"
+  },
+  "114": {
+    "t": "Accompagné d'une odeur de bête intense, Subaru a aperçu une fille effondrée dans une clairière, de l'autre côté des buissons."
+  },
+  "115": {
+    "t": "--Est-ce... un piège... ?",
+    "c": "Subaru"
+  },
+  "116": {
+    "t": "Mais et si c'était une chance unique en une vie... ?",
+    "c": "Subaru"
+  },
+  "117": {
+    "t": "--Si c'était Emilia, elle n'hésiterait pas.",
+    "c": "Subaru"
+  },
+  "118": {
+    "t": "Prends ta décision. C'est pour ça que tu es venu ici, non ?",
+    "c": "Subaru"
+  },
+  "119": {
+    "t": "...Ngh... ugh...",
+    "c": "Meili"
+  },
+  "120": {
+    "t": "Dieu merci, elle est encore...",
+    "c": "Subaru"
+  },
+  "121": {
+    "t": "Grrr...",
+    "c": "dog monster"
+  },
+  "122": {
+    "t": "...Ce n'est pas ce qu'on était en train de convenir, mec. Pourquoi tu es si sacrément gros... ?",
+    "c": "Subaru"
+  },
+  "123": {
+    "t": "Attends, tu m'attendais en embuscade pour que je morde à l'hameçon... ?",
+    "c": "Subaru"
+  },
+  "124": {
+    "t": "Il n'y a... nulle part où fuir.",
+    "c": "Subaru"
+  },
+  "125": {
+    "t": "Grrrrr...",
+    "c": "dog monster"
+  },
+  "126": {
+    "t": "...Merde, alors attaque !",
+    "c": "Subaru"
+  },
+  "127": {
+    "t": "Subaru a retiré sa veste et l'a enroulée serrée autour de son bras gauche."
+  },
+  "129": {
+    "t": "Tu m'as mordu, espèce d'abruti— !",
+    "c": "Subaru"
+  },
+  "130": {
+    "t": "Il écrase la Mabête—qui tient toujours à sa mâchoire le bras gauche enveloppé de la veste—contre une branche saillante d'un arbre tombé, derrière lui !"
+  },
+  "131": {
+    "t": "Hah, hah, halette, hah... Est-ce que j'ai... gagné ?",
+    "c": "Subaru"
+  },
+  "132": {
+    "t": "Au plus profond de la forêt sombre qui entoure Subaru, d'innombrables yeux de Mabêtes brillaient de façon menaçante."
+  },
+  "133": {
+    "t": "Non, vous rigolez, c'est pas possible...",
+    "c": "Subaru"
+  },
+  "134": {
+    "t": "La Mabête qu'il venait de vaincre était loin d'être la seule, et par-dessus le marché, il était encerclé. Subaru regarda la fille et affermit sa résolution."
+  },
+  "135": {
+    "t": "Attaquez si vous l'osez !",
+    "c": "Subaru"
+  },
+  "137": {
+    "t": "Gaaaah !",
+    "c": "dog monster"
+  },
+  "138": {
+    "t": "Le essaim de mabêtes s'est jeté tout d'une fois. Un flash d'une balle épineuse s'étendant derrière Subaru les a balayés."
+  },
+  "139": {
+    "t": "Huh—?",
+    "c": "Subaru"
+  },
+  "140": {
+    "t": "Les enfants ont été ramenés au village en sécurité. — Merci d'avoir acheté du temps.",
+    "c": "Rem"
+  },
+  "141": {
+    "t": "A-ah... Rem, attention !",
+    "c": "Subaru"
+  },
+  "142": {
+    "t": "Rem neutralise les deux mabêtes qui approchent par derrière avec sa masse et un coup de poing de sa main gauche."
+  },
+  "143": {
+    "t": "D-damn, tu es forte !",
+    "c": "Subaru"
+  },
+  "144": {
+    "t": "Je ne suis pas sûr que ce soit la meilleure façon de complimenter une fille, Subaru.",
+    "c": "Rem"
+  },
+  "145": {
+    "t": "Mon vocabulaire est limité, c'est tout ce que j'ai ! Sérieusement, tu es fou !",
+    "c": "Subaru"
+  },
+  "146": {
+    "t": "Grrr... !",
+    "c": "dog monster"
+  },
+  "147": {
+    "t": "Mais il en reste encore plus.",
+    "c": "Subaru"
+  },
+  "148": {
+    "t": "D'ailleurs, Rem, pourrais-tu vraiment les éliminer toutes seule ?",
+    "c": "Subaru"
+  },
+  "149": {
+    "t": "C'est une bataille perdante. Si nous sommes submergés par le nombre, nous serons usés.",
+    "c": "Rem"
+  },
+  "150": {
+    "t": "J'avais prévu. Dans ce cas...",
+    "c": "Subaru"
+  },
+  "151": {
+    "t": "Il y en a un !",
+    "c": "Subaru"
+  },
+  "152": {
+    "t": "L'arme d'hast de Rem frappe un point faible de l'encerclement des Mabêtes. Elles tressaillent un instant devant les débris projetés, leur ouvrant un passage."
+  },
+  "153": {
+    "t": "Maintenant――!",
+    "c": "Rem"
+  },
+  "154": {
+    "t": "Yeeah !",
+    "c": "Subaru"
+  },
+  "155": {
+    "t": "Gaaaah !",
+    "c": "dog monster"
+  },
+  "156": {
+    "t": "Écartez-vous !",
+    "c": "Rem"
+  },
+  "157": {
+    "t": "Gyaooo !",
+    "c": "dog monster"
+  },
+  "158": {
+    "t": "Les Mabêtes chien attaquent les unes après les autres. Rem les abat pour couvrir la retraite, tandis que Subaru prend la fuite en emportant la fille."
+  },
+  "159": {
+    "t": "Hah, hah, hah... ! Rem, je ne connais pas le chemin !",
+    "c": "Subaru"
+  },
+  "160": {
+    "t": "Tout droit. Une fois le franchissement du barrière accompli, nous aurons gagné. Visez le feu de camp du village !",
+    "c": "Rem"
+  },
+  "161": {
+    "t": "Compris ! Toi aussi, prends soin de toi, Rem !",
+    "c": "Subaru"
+  },
+  "162": {
+    "t": "Je ne peux pas croire que ces chiens maudits soient assez malins pour imaginer un plan sinistre pour maudire les gens du manoir !",
+    "c": "Subaru"
+  },
+  "163": {
+    "t": "Il doit y avoir un maître d'œuvre qui les dirige quelque part !",
+    "c": "Subaru"
+  },
+  "164": {
+    "t": "Je n'ai pas besoin de votre préoccupation, vraiment.",
+    "c": "Rem"
+  },
+  "165": {
+    "t": "Subaru-kun, s'il te plaît, concentre-toi juste à faire arriver cette fille sain et sauf au village.",
+    "c": "Rem"
+  },
+  "166": {
+    "t": "C'est facile à dire, mais n'es-tu pas toi-même assez meurtrie, Rem ?!",
+    "c": "Subaru"
+  },
+  "167": {
+    "t": "La tenue de servante de Rem est déchirée par les griffes des Mabêtes chien, et de profondes entailles, qui ont l'air douloureuses, apparaissent sur sa peau blanche."
+  },
+  "168": {
+    "t": "Ce ne servirait à rien de ne pas revenir vivant non plus. Sinon, je n'aurais pas tenu ma promesse à Ram.",
+    "c": "Subaru"
+  },
+  "169": {
+    "t": "Une promesse... ? Quelle promesse avez-vous faite, ma sœur et vous, Subaru-kun ?",
+    "c": "Rem"
+  },
+  "170": {
+    "t": "C'est un secret entre Ram et moi ! Si tu veux le savoir, il va falloir qu'on rentre tous les deux sains et saufs !",
+    "c": "Subaru"
+  },
+  "171": {
+    "t": "Subaru, qui se pousse à grands cris, aperçoit une ombre familière dans le coin de son œil."
+  },
+  "172": {
+    "t": "Grrr...",
+    "c": "puppy monster"
+  },
+  "173": {
+    "t": "C'est— !? Rem ! Celui-là ! Le tout petit tout mignon qui semble inoffensif est le plus dangereux, je parie !",
+    "c": "Subaru"
+  },
+  "174": {
+    "t": "—Gaaah !",
+    "c": "puppy monster"
+  },
+  "175": {
+    "t": "Une cercle magique se déploie autour du chiot Mabête, et le sol s'élève comme s'il ondulait."
+  },
+  "176": {
+    "t": "Un glissement de terrain qui semble déformer le terrain même de la forêt attaque Subaru et Rem !"
+  },
+  "177": {
+    "t": "Oh putain !",
+    "c": "Subaru"
+  },
+  "178": {
+    "t": "Subaru-kun, tiens bon !",
+    "c": "Rem"
+  },
+  "179": {
+    "t": "Rem, ayant senti le mouvement de l'ennemi, enroule la chaîne de sa masse autour d'une branche épaisse, saisit le bras de Subaru et s'enfuit vers le haut."
+  },
+  "180": {
+    "t": "Ils attendent que le glissement de terrain magique se calme dans les arbres, mais les Mabêtes canins envahissent immédiatement la base de l'arbre."
+  },
+  "181": {
+    "t": "On s'est juste piégé·e·s ?",
+    "c": "Subaru"
+  },
+  "182": {
+    "t": "Subaru-kun, regarde derrière toi.",
+    "c": "Rem"
+  },
+  "183": {
+    "t": "Eh... Ah ! C'est le feu de camp du village ?",
+    "c": "Subaru"
+  }
+}

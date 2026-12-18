@@ -1,0 +1,416 @@
+{
+  "35345": {
+    "t": "――――.",
+    "c": "Subaru"
+  },
+  "1": {
+    "t": "— Enfin, Subaru et les autres sont venus à bout de Petelgeuse. Ils se rendent au manoir de Roswaal pour faire leur rapport..."
+  },
+  "2": {
+    "t": "— Entrée du manoir de Roswaal, en journée"
+  },
+  "3": {
+    "t": "Je trouvais la forêt inhabituellement bruyante... C'était donc la faute de Barusu. Et...",
+    "c": "Ram"
+  },
+  "4": {
+    "t": "C'est ce qu'on appelle se faire mordre par son propre chien.",
+    "c": "Ram"
+  },
+  "5": {
+    "t": "Mais qu'est-ce que tu racontes ?!",
+    "c": "Subaru"
+  },
+  "6": {
+    "t": "Ram écoute les explications de Subaru et des autres, mais son expression reste sombre."
+  },
+  "7": {
+    "t": "Amener Lady Anastasia et ses troupes au manoir... Je ne peux m'empêcher de penser que tu es tombé bien bas, au point de paver la route à l'ennemi.",
+    "c": "Ram"
+  },
+  "8": {
+    "t": "Je te le dis ! Ça fait un moment que j'essaie de t'expliquer ! Tu m'écoutes au moins ?!",
+    "c": "Subaru"
+  },
+  "9": {
+    "t": "M'enfin, la prudence a du bon, hein. J'devrais en prendre de la graine, tiens.",
+    "c": "Anastasia"
+  },
+  "10": {
+    "t": "Tu es donc en train de dire que Barusu a toujours été le toutou de Lady Anastasia ? Et que tu t'es approché de Lady Emilia en espion ?",
+    "c": "Ram",
+    "b": [
+      [
+        "C'est pas ça",
+        "J'ai dit que ce n'était pas ça ! Pourquoi tu en tires toujours des conclusions hâtives ?!"
+      ],
+      [
+        "Je suis le chien d'Emilia",
+        "Ne te méprends pas ! Je suis le chien d'Emilia-tan ! Sur ce point, je ne bougerai pas d'un pouce !"
+      ]
+    ]
+  },
+  "11": {
+    "t": "Tu serais pas mieux avec un peu plus d'ambition que ça ?",
+    "c": "Anastasia"
+  },
+  "12": {
+    "t": "M'enfin, Natsuki-kun, t'étais donc un clébard, hein. Si jamais tu t'fais jeter, j'veux bien t'recueillir.",
+    "c": "Anastasia"
+  },
+  "13": {
+    "t": "Vous avez déjà un grand chien chez vous, non ?!",
+    "c": "Subaru"
+  },
+  "14": {
+    "t": "... Pour l'instant, tout ce que j'ai appris, c'est que tu t'es encore attiré des ennuis.",
+    "c": "Ram"
+  },
+  "15": {
+    "t": "— Ram ? Qu'est-ce qui se passe avec cette présence troublante dans la forêt en ce moment... ?",
+    "c": "???"
+  },
+  "16": {
+    "t": "Cette voix...",
+    "c": "Subaru"
+  },
+  "17": {
+    "t": "Hein, Subaru... ?",
+    "c": "Emilia"
+  },
+  "18": {
+    "t": "Emilia...",
+    "c": "Subaru"
+  },
+  "19": {
+    "t": "Emilia sort du fond pour arriver dans le hall d'entrée. Lorsque leurs regards se croisent, un silence pesant s'installe."
+  },
+  "20": {
+    "t": "Subaru avait pourtant des tas de choses à dire. Mais maintenant qu'il était face à Emilia, il ne parvenait pas à prononcer un seul mot."
+  },
+  "21": {
+    "t": "Bon, bon, Natsuki-kun, pousse-toi. Excuse-nous pour l'intrusion, Emilia-san.",
+    "c": "Anastasia"
+  },
+  "22": {
+    "t": "Toi aussi, Anastasia... ? Serait-ce possible que ce vacarme assourdissant dans la forêt...",
+    "c": "Emilia"
+  },
+  "23": {
+    "t": "Eh bien, c'était notre œuvre. Mais t'as plus à t'en faire. Tout va bien, c'est réglé.",
+    "c": "Anastasia"
+  },
+  "24": {
+    "t": "— Bien sûr, Natsuki-kun s'est donné à fond et a risqué sa vie. Il a bossé dur, alors va pas le gronder, d'accord ?",
+    "c": "Anastasia"
+  },
+  "25": {
+    "t": "Je vois... c'est donc pour ça...",
+    "c": "Emilia"
+  },
+  "26": {
+    "t": "Je...",
+    "c": "Subaru"
+  },
+  "27": {
+    "t": "Bon, sur ce, Emilia-san, on est crevés par le combat, tu verrais d'inconvénient à ce qu'on se repose ici ?",
+    "c": "Anastasia"
+  },
+  "28": {
+    "t": "Ah, oui. Je vous en prie, prenez le temps de vous reposer.",
+    "c": "Emilia"
+  },
+  "29": {
+    "t": "Ram, tu peux t'en charger ?",
+    "c": "Emilia"
+  },
+  "30": {
+    "t": "Bien sûr. Par ici, je vais vous montrer vos chambres.",
+    "c": "Ram"
+  },
+  "31": {
+    "t": "On discute plus tard, Emilia-san.",
+    "c": "Anastasia"
+  },
+  "32": {
+    "t": "Oui.",
+    "c": "Emilia"
+  },
+  "33": {
+    "t": "Toi aussi, Natsuki-kun, d'accord ?",
+    "c": "Anastasia"
+  },
+  "34": {
+    "t": "— Ouais.",
+    "c": "Subaru"
+  },
+  "35": {
+    "t": "Anastasia-san ! Merci beaucoup !",
+    "c": "Subaru"
+  },
+  "36": {
+    "t": "Accroche-toi et fais de ton mieux, gamin.",
+    "c": "Anastasia"
+  },
+  "37": {
+    "t": "Guidés par Ram, Anastasia et son groupe s'éloignent les uns après les autres."
+  },
+  "38": {
+    "t": "Seuls Subaru et Emilia restent en arrière."
+  },
+  "39": {
+    "t": "Subaru...",
+    "c": "Emilia"
+  },
+  "40": {
+    "t": "Pourquoi ?",
+    "c": "Emilia"
+  },
+  "41": {
+    "t": "Retrouvant enfin Emilia et ayant l'occasion de lui parler, il avait des montagnes de sentiments et de mots à transmettre. Autant qu'il y a d'étoiles."
+  },
+  "42": {
+    "t": "D'innombrables mots se bousculent dans son esprit, remontent du fond de sa gorge avant de s'évanouir."
+  },
+  "43": {
+    "t": "Que devait-il dire ? Que devait-il exprimer ? Quels mots choisir et avec quelle attitude se présenter à elle ?"
+  },
+  "44": {
+    "t": "Je...",
+    "c": "Subaru",
+    "b": [
+      [
+        "Je sais que j'ai eu tort",
+        "Je sais que j'ai eu tort."
+      ],
+      [
+        "Je n'ai pas eu tort",
+        "Je n'ai pas eu tort. Je pense avoir fait ce qu'il fallait."
+      ]
+    ]
+  },
+  "45": {
+    "t": "Mais je le regrette. Je veux te présenter mes excuses, Emilia.",
+    "c": "Subaru"
+  },
+  "46": {
+    "t": "À ce moment-là, je ne pensais qu'à ma pomme.",
+    "c": "Subaru"
+  },
+  "47": {
+    "t": "Je prétendais le faire pour toi, mais je ne faisais que m'enivrer de l'image du « gars qui se donne tant de mal pour elle ».",
+    "c": "Subaru"
+  },
+  "48": {
+    "t": "Et j'ai présumé avec égoïsme que tu l'accepterais si je le faisais.",
+    "c": "Subaru"
+  },
+  "49": {
+    "t": "Subaru...",
+    "c": "Emilia"
+  },
+  "50": {
+    "t": "Je suis désolé. Je me suis servi de toi et j'ai nagé en plein auto-apitoiement. Ce que j'ai dit à l'époque était parfaitement exact. Mais...",
+    "c": "Subaru"
+  },
+  "51": {
+    "t": "Malgré tout, il y a une chose à laquelle il ne renoncera pas. Enfouie parmi tant d'erreurs et de mensonges, l'unique vérité inébranlable de Subaru..."
+  },
+  "52": {
+    "t": "Je veux te sauver. Je veux t'aider. C'est sincère, c'est vrai... ce n'est pas un mensonge.",
+    "c": "Subaru"
+  },
+  "53": {
+    "t": "...Ouais.",
+    "c": "Emilia"
+  },
+  "54": {
+    "t": "Tu vas me le raconter ? Ce qui s'est passé jusqu'ici ?",
+    "c": "Emilia"
+  },
+  "55": {
+    "t": "...Mais ça va être une longue histoire.",
+    "c": "Subaru"
+  },
+  "56": {
+    "t": "Il savait parfaitement que c'était téméraire et insensé. Car c'était le seul moyen pour Subaru de dire la vérité à Emilia."
+  },
+  "57": {
+    "t": "C'est pourquoi, cette fois, Emilia n'a pas reproché quoi que ce soit à Subaru—"
+  },
+  "58": {
+    "t": "Elle a simplement écouté son histoire en silence, sans jamais chercher à l'interrompre, jusqu'au bout."
+  },
+  "59": {
+    "t": "L'affaire fut donc réglée, et Anastasia et les autres se retirèrent vers la capitale royale. Subaru les accompagna jusqu'à la route, mais..."
+  },
+  "60": {
+    "t": "—La route, en plein jour"
+  },
+  "61": {
+    "t": "Tu peux t'arrêter de me raccompagner par ici.",
+    "c": "Anastasia"
+  },
+  "63": {
+    "t": "Ouais... Pour celle-là, tu mérites des excuses. Merci.",
+    "c": "Subaru"
+  },
+  "64": {
+    "t": "M'aider à abattre le Culte de la Sorcière et tout... ça ne ressemblait pas vraiment à un bon investissement.",
+    "c": "Subaru"
+  },
+  "65": {
+    "t": "Haha, tu rigoles, non ? Tu prends qui pour qui ? Je suis Anastasia, de la Compagnie commerciale Hoshin, tu sais.",
+    "c": "Anastasia"
+  },
+  "66": {
+    "t": "Je ne fais jamais rien qui me fasse perdre. Je t'ai bien dit que j'en tirerais un vrai profit, pas vrai ?",
+    "c": "Anastasia"
+  },
+  "67": {
+    "t": "Sérieusement ?! Tu as fait un profit ?! C'est incroyable !",
+    "c": "Subaru"
+  },
+  "68": {
+    "t": "Il le savait déjà : son aide n'était pas née d'une pure bienveillance. Elle agissait, en fin de compte, par intérêt."
+  },
+  "69": {
+    "t": "Bien sûr, malgré tout, la gratitude de Subaru envers Anastasia n'a pas le moins du monde changé—"
+  },
+  "70": {
+    "t": "J'ai rendu la route paisible et pris les devs en main. J'ai même mis la main sur les droits miniers du domaine—",
+    "c": "Anastasia"
+  },
+  "71": {
+    "t": "Le tout, exactement comme prévu. Le profit total s'élève à peu près à...",
+    "c": "Anastasia"
+  },
+  "72": {
+    "t": "Ouais.",
+    "c": "Subaru"
+  },
+  "73": {
+    "t": "Deux pièces de cuivre. Ouais.",
+    "c": "Anastasia"
+  },
+  "74": {
+    "t": "...Hein ?",
+    "c": "Subaru"
+  },
+  "75": {
+    "t": "J'en ai une pour toi aussi, Natsuki-kun. Tiens.",
+    "c": "Anastasia"
+  },
+  "77": {
+    "t": "E-heste-toi ! On ne peut pas appeler ça un profit. Ne me dis pas que non, Anastasia-san—",
+    "c": "Subaru"
+  },
+  "78": {
+    "t": "C'était donc de la pure bienveillance... ou, du moins, elle les avait aidés sans penser au profit ? Subaru s'apprêtait à le lui demander, mais—"
+  },
+  "80": {
+    "t": "—Notre temps est écoulé.",
+    "c": "Julius"
+  },
+  "81": {
+    "t": "Sans doute. En route, alors.",
+    "c": "Anastasia"
+  },
+  "82": {
+    "t": "Finalement, il n'obtint pas de réponse. Alors qu'elle montait dans la carrière tirée par le dragon, Anastasia fit un signe de la main et dit—"
+  },
+  "83": {
+    "t": "Eh bien, Natsuki-kun, à bientôt.",
+    "c": "Anastasia"
+  },
+  "84": {
+    "t": "Si un jour on t'abandonne, je t'accueillerai et je te garderai dans un foyer multi-animaux.",
+    "c": "Anastasia"
+  },
+  "85": {
+    "t": "—Cela inclus aussi mon cas, apparemment ?",
+    "c": "Julius"
+  },
+  "86": {
+    "t": "...Haha, « foyer multi-animaux », hein.",
+    "c": "Subaru"
+  },
+  "87": {
+    "t": "Anastasia-san, dis-tu...",
+    "c": "Subaru"
+  },
+  "88": {
+    "t": "Maintenant que tout était terminé, ce qui restait le plus gravé dans l'esprit de Subaru, c'était à quel point elle était terrifiante."
+  },
+  "89": {
+    "t": "L'intelligence qui, dans une telle situation, avait cru les paroles de Subaru—des paroles qu'on ne pouvait qualifier que de fumeuses—et avait anéanti Petelgeuse complètement."
+  },
+  "90": {
+    "t": "Pouvoir sortir avec une telle facilité des limites du bon sens face à un ennemi qui les dépasse elle-même signifiait qu'elle était, elle aussi, une personne hors du commun."
+  },
+  "91": {
+    "t": "Pour Subaru, qui avait commencé à connaître le « Retour par la mort », il ne pouvait s'empêcher de penser que cela devait être terriblement lonely."
+  },
+  "92": {
+    "t": "C'est quelqu'un avec qui j'aimerais parler davantage. De toutes sortes de sottises, même.",
+    "c": "Subaru"
+  },
+  "93": {
+    "t": "Subaru ! Qu'est-ce que tu fais ?",
+    "c": "Emilia"
+  },
+  "94": {
+    "t": "Whoa—!?",
+    "c": "Subaru"
+  },
+  "95": {
+    "t": "Pourquoi tu as sursauté comme ça ? Ram t'appelle pour t'aider à nettoyer.",
+    "c": "Emilia"
+  },
+  "96": {
+    "t": "J-j'ai vu, j'ai vu ! Avant que Rem rentre, il faut qu'on prépare les choses pour l'accueillir !",
+    "c": "Subaru"
+  },
+  "97": {
+    "t": "Faisons ça bien, Emilia-tan !",
+    "c": "Subaru"
+  },
+  "98": {
+    "t": "Un jour viendrait où il aurait une confrontation décisive avec Anastasia Hoshin."
+  },
+  "99": {
+    "t": "Ce jour-là, Subaru et Emilia parviendraient-ils à atteindre son niveau ?"
+  },
+  "100": {
+    "t": "Et même s'ils n'y parvenaient pas, ils n'auraient pas le choix : ils devraient le faire."
+  },
+  "101": {
+    "t": "Seulement en se tenant à ses côtés, avec Emilia, pourrait-il sûrement rembourser la dette qu'il avait contractée cette fois-là."
+  },
+  "102": {
+    "t": "Quand ce jour viendra—",
+    "c": "Subaru"
+  },
+  "103": {
+    "t": "Il lui rendrait la pièce de cuivre qu'il serrait si fort maintenant."
+  },
+  "104": {
+    "t": "« C'est les intérêts de ma dette d'il y a longtemps »—il noierait le tout sous une plaisanterie pareille."
+  },
+  "105": {
+    "t": "Mais mes sentiments n'étaient pas faux. Même si j'en avais des remords à en crever.",
+    "c": "Subaru"
+  },
+  "106": {
+    "t": "Anastasia-san s'est rendue elle-même sur le champ de bataille et a pris le commandement direct. Sans se soucier du danger.",
+    "c": "Subaru"
+  },
+  "107": {
+    "t": "Alors tu ne pouvais pas lui en parler ? Du risque qu'un supérieur se fasse poignarder dans le dos.",
+    "c": "Ram"
+  },
+  "108": {
+    "t": "C'est ta façon détournée de dire « assassine-la » ? Que veux-tu exactement que je fasse ?",
+    "c": "Subaru"
+  }
+}

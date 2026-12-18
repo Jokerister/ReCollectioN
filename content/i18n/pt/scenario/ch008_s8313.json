@@ -1,0 +1,983 @@
+{
+  "15350": {
+    "t": "――――",
+    "c": "Tarco"
+  },
+  "41857": {
+    "t": "――――",
+    "c": "Wilhelm"
+  },
+  "87102": {
+    "t": "Young Wilhelm — ――――",
+    "c": "Wilhelm Jovem"
+  },
+  "69864": {
+    "t": "Emilia — ――――",
+    "c": "Emilia"
+  },
+  "66586": {
+    "t": "――――",
+    "c": "Tarco"
+  },
+  "48251": {
+    "t": "――――",
+    "c": "Wilhelm"
+  },
+  "11390": {
+    "t": "――――",
+    "c": "beastman soldier"
+  },
+  "65542": {
+    "t": "――――",
+    "c": "hood man"
+  },
+  "23492": {
+    "t": "――――",
+    "c": "Tarco"
+  },
+  "57269": {
+    "t": "Young Wilhelm — ――――",
+    "c": "Wilhelm Jovem"
+  },
+  "23827": {
+    "t": "――――",
+    "c": "Tarco"
+  },
+  "88797": {
+    "t": "Young Wilhelm — ――――",
+    "c": "Wilhelm Jovem"
+  },
+  "80097": {
+    "t": "Young Wilhelm — ――――",
+    "c": "Wilhelm Jovem"
+  },
+  "1": {
+    "t": "――Meleo, que havia resistido ao golpe de Madara, se levantou. Começa a batalha final nas Terras Altas de Lobos ilusórias..."
+  },
+  "2": {
+    "t": "――Terras Altas de Lobos, Fortaleza do Pico, manhã"
+  },
+  "3": {
+    "t": "Temos menos de dez minutos até o falso 'Demônio da Espada' atacar. Mandem as balas do canhão de pedra mágica!",
+    "c": "Meleo"
+  },
+  "4": {
+    "t": "Sim, senhor!",
+    "c": "beastman soldier"
+  },
+  "5": {
+    "t": "Meleo, o que eu faço com isso?",
+    "c": "Subaru"
+  },
+  "6": {
+    "t": "É uma ferramenta necessária para desmontar o canhão de pedra mágica, então leve com você.",
+    "c": "Meleo"
+  },
+  "7": {
+    "t": "Entendi! Ah, espera, Meleo!",
+    "c": "Subaru"
+  },
+  "8": {
+    "t": "O que foi?",
+    "c": "Meleo",
+    "b": [
+      [
+        "Fazer uma promessa",
+        "Se a gente terminar essa luta e voltar pro mundo de fora em segurança, me ensina a jogar xadrez."
+      ],
+      [
+        "Demonstrar alegria",
+        "Não entendo muito bem, mas fico feliz que você esteja de cabeça erguida agora."
+      ]
+    ]
+  },
+  "9": {
+    "t": "...... Sabe, fazer promessas dessas antes de uma grande batalha dá azar, não é?",
+    "c": "Meleo"
+  },
+  "10": {
+    "t": "Eu sei. Mas é exatamente por isso.",
+    "c": "Subaru"
+  },
+  "11": {
+    "t": "Vamos voltar todos em segurança, e aí a gente pode rir dessas superstições ridículas!",
+    "c": "Subaru"
+  },
+  "12": {
+    "t": "Sim, isso é muito você, Subaru-kun!",
+    "c": "Rem"
+  },
+  "13": {
+    "t": "――Puxa. Não se empolgue e esqueça do seu papel.",
+    "c": "Meleo"
+  },
+  "14": {
+    "t": "――E aí, sua espada? As do depósito foram suficientes?",
+    "c": "Tarco"
+  },
+  "15": {
+    "t": "Sim. Essa batalha deve dar conta, de algum jeito.",
+    "c": "Wilhelm"
+  },
+  "16": {
+    "t": "É uma sensação estranha.",
+    "c": "Tarco"
+  },
+  "17": {
+    "t": "Pensar que estou prestes a lutar ao seu lado para derrotar o falso 'Demônio da Espada'—aquele que criei por ressentimento porque você não veio naquele dia, e contra o qual venho perdendo desde então.",
+    "c": "Tarco"
+  },
+  "18": {
+    "t": "O falso eu é forte?",
+    "c": "Wilhelm"
+  },
+  "19": {
+    "t": "Não acho que vai se decepcionar.",
+    "c": "Tarco"
+  },
+  "20": {
+    "t": "――Isso é um problema.",
+    "c": "Wilhelm"
+  },
+  "21": {
+    "t": "――Hm?",
+    "c": "Tarco"
+  },
+  "22": {
+    "t": "Mesmo sendo antes de uma batalha, estou sentindo uma empolgação que já não deveria sentir.",
+    "c": "Wilhelm"
+  },
+  "23": {
+    "t": "――Sinto o mesmo.",
+    "c": "Tarco"
+  },
+  "24": {
+    "t": "Esperei muito tempo por você vir. Por este momento, este momento de ficar lado a lado com o 'Demônio da Espada' e cruzar as lâminas mais uma vez.",
+    "c": "Tarco"
+  },
+  "25": {
+    "t": "Peço desculpas por ter feito você esperar.",
+    "c": "Wilhelm"
+  },
+  "26": {
+    "t": "A culpa foi minha por me perder num lugar como este. Que reviravolta do destino trouxe vocês até aqui――",
+    "c": "Tarco"
+  },
+  "27": {
+    "t": "Por enquanto, vamos ficar felizes por estarmos reencontrados.",
+    "c": "Tarco"
+  },
+  "28": {
+    "t": "Os dois cruzaram as lâminas que seguravam na mão esquerda e na direita, produzindo um som metálico."
+  },
+  "29": {
+    "t": "Como se fosse o sinal, o som dos projéteis do canhão de pedra mágica impactando ecoou atrás deles."
+  },
+  "30": {
+    "t": "――A batalha começa."
+  },
+  "31": {
+    "t": "Só continuem atirando com os canhões de pedra mágica! Não precisam mirar! De qualquer forma, não dá para ver nada!",
+    "c": "Meleo"
+  },
+  "32": {
+    "t": "――Entendido!",
+    "c": "beast soldiers"
+  },
+  "33": {
+    "t": "――Começou, não é?",
+    "c": "Emilia"
+  },
+  "34": {
+    "t": "Parece que sim... embora eu não faça ideia do que eles estavam usando como sinal para começar o ataque.",
+    "c": "Subaru"
+  },
+  "35": {
+    "t": "Aquele bastardo lança um ataque-surpresa doze horas depois de destruir o posto de comando do Exército do Reino.",
+    "c": "Meleo"
+  },
+  "36": {
+    "t": "Para nós, já nem é bem um ataque-surpresa, mas, bem, por favor, nos perdoem por isso.",
+    "c": "Meleo"
+  },
+  "37": {
+    "t": "Normalmente, se levasse algo assim no meio de uma tentativa de ataque-surpresa, você recuaria, não é...",
+    "c": "Rem"
+  },
+  "38": {
+    "t": "Não sei se isso é verdade.",
+    "c": "Meleo"
+  },
+  "39": {
+    "t": "Um ataque desse nível talvez nem seja motivo suficiente para ele parar o avanço, mesmo na realidade.",
+    "c": "Meleo"
+  },
+  "40": {
+    "t": "De dentro da fumaça que cobre a falésia oeste, uma única sombra salta para fora."
+  },
+  "41": {
+    "t": "Ele saiu――Unidade de arqueiros! Fogo!",
+    "c": "Meleo"
+  },
+  "79": {
+    "t": "—Praça da Fortaleza do Pico, manhã."
+  },
+  "80": {
+    "t": "Ooooooh!",
+    "c": "Tarco"
+  },
+  "81": {
+    "t": "O réplica inimigo avançou e desferiu um golpe relâmpago contra os esforços combinados de Wilhelm e Tarco."
+  },
+  "82": {
+    "t": "Wilhelm, que estava prestes a golpear, mal conseguiu se firmar e evitar um golpe fatal, mas suas roupas estavam rasgadas e o sangue escorria de seu peito."
+  },
+  "83": {
+    "t": "Ele já percebeu nossa coordenação...!?",
+    "c": "Tarco"
+  },
+  "84": {
+    "t": "Dizer \"como esperado\"... isso seria considerado vaidade?",
+    "c": "Wilhelm"
+  },
+  "85": {
+    "t": "Aliviado por ver que o ferimento no seu peito não é profundo.",
+    "c": "Tarco"
+  },
+  "86": {
+    "t": "Ainda havia algumas coisas que eu queria testar, afinal.",
+    "c": "Wilhelm"
+  },
+  "87": {
+    "t": "Wilhelm embainhou a lâmina e avançou. Mirando em suas costas—."
+  },
+  "88": {
+    "t": "El Fura!",
+    "c": "Tarco"
+  },
+  "89": {
+    "t": "—Hmph!",
+    "c": "Wilhelm"
+  },
+  "90": {
+    "t": "Impulsionado pela magia de vento em suas costas, a lâmina de Wilhelm disparou em superaceleração e atingiu o réplica inimigo."
+  },
+  "91": {
+    "t": "—!?",
+    "c": "Wilhelm Jovem"
+  },
+  "92": {
+    "t": "Ele até bloqueou isso...!?",
+    "c": "Wilhelm"
+  },
+  "93": {
+    "t": "Mas suas costas estão totalmente abertas!",
+    "c": "Tarco"
+  },
+  "94": {
+    "t": "—Droga! Tarco!?",
+    "c": "Wilhelm"
+  },
+  "95": {
+    "t": "O jovem \"Demônio da Espada\" desferiu um chute em Tarco, que havia circulado por trás após se acelerar com magia de vento."
+  },
+  "96": {
+    "t": "Enquanto Tarco vacilava com o golpe no plexo solar, o réplica inimigo fulminou Wilhelm com o olhar."
+  },
+  "97": {
+    "t": "(Ele pareceu abalado pela aceleração da magia de vento, mas recuperou a postura imediatamente...!?)",
+    "c": "Wilhelm"
+  },
+  "98": {
+    "t": "(Atraindo Tarco para neutralizá-lo, ainda que por um instante, e criando uma situação um contra um comigo para eliminá-los um por um—)",
+    "c": "Wilhelm"
+  },
+  "99": {
+    "t": "Um julgamento aterrorizante. No entanto—",
+    "c": "Wilhelm"
+  },
+  "100": {
+    "t": "Diante do contra-ataque veloz do réplica inimigo, Wilhelm recuou e se concentrou totalmente na defesa."
+  },
+  "101": {
+    "t": "Mesmo assim, a força monstruosa do réplica esmagou Wilhelm, que só podia usar um braço, e o forçou a cair de joelhos."
+  },
+  "102": {
+    "t": "—Hmph!",
+    "c": "Wilhelm Jovem"
+  },
+  "103": {
+    "t": "—Ugh!?",
+    "c": "Wilhelm"
+  },
+  "104": {
+    "t": "Fura!",
+    "c": "Tarco"
+  },
+  "105": {
+    "t": "Quando o inimigo se preparou para partir Wilhelm ao meio, magia de vento o atingiu, forçando-o a recuar."
+  },
+  "106": {
+    "t": "—Você está bem?",
+    "c": "Tarco"
+  },
+  "107": {
+    "t": "Obrigado. Estou bem. E você—",
+    "c": "Wilhelm"
+  },
+  "108": {
+    "t": "Se ele estivesse empunhando lâminas gêmeas, você já teria se lascado.",
+    "c": "Tarco"
+  },
+  "109": {
+    "t": "Eu mirava em um final rápido, mas, como esperado, não é tão simples assim.",
+    "c": "Wilhelm"
+  },
+  "110": {
+    "t": "—Mas nós estamos lutando.",
+    "c": "Tarco"
+  },
+  "111": {
+    "t": "No fundo, eu sempre achei que não havia como eu vencer ele.",
+    "c": "Tarco"
+  },
+  "112": {
+    "t": "O \"Demônio da Espada\" Wilhelm é o símbolo de uma força inatingível... e ter ele preparado como o último obstáculo desta guerra",
+    "c": "Tarco"
+  },
+  "113": {
+    "t": "era só para desviar o olhar do fato de que eu preciso voltar à realidade...",
+    "c": "Tarco"
+  },
+  "114": {
+    "t": "Mas hoje, aqui, eu vou estilhaçar o ídolo conhecido como \"Demônio da Espada\"!",
+    "c": "Tarco"
+  },
+  "115": {
+    "t": "Esta não é mais uma batalha para fugir ou para encontrar um lugar onde morrer!",
+    "c": "Tarco"
+  },
+  "116": {
+    "t": "É uma batalha para que meu amigo avance e viva pelo amanhã—!",
+    "c": "Wilhelm"
+  },
+  "117": {
+    "t": "O banquete final do oni começa—."
+  },
+  "208": {
+    "t": "Q-que... esse ferimento é grave! O que você está fazendo?!",
+    "c": "Meleo"
+  },
+  "209": {
+    "t": "Você deveria sair daqui comigo! Se você morrer num lugar desses, nunca vou te perdoar!",
+    "c": "Meleo"
+  },
+  "210": {
+    "t": "M-meleo...",
+    "c": "Tarco"
+  },
+  "211": {
+    "t": "Idiota, não fale!",
+    "c": "Meleo"
+  },
+  "212": {
+    "t": "Wilhelm-san!",
+    "c": "Subaru"
+  },
+  "213": {
+    "t": "Acabou—Tarco-san!?",
+    "c": "Emilia"
+  },
+  "214": {
+    "t": "Aaaah! Por favor! Eu estou implorando! Tarco! Alguma pessoa, ajudem o Tarco!",
+    "c": "Meleo"
+  },
+  "215": {
+    "t": "Emilia e Rem, que tinham chegado com Subaru ao sentir o fim da batalha, lançaram magia de cura em Tarco às pressas."
+  },
+  "216": {
+    "t": "A perda de sangue é grave... nesse ritmo...",
+    "c": "Rem"
+  },
+  "217": {
+    "t": "Eu preciso fazer algo... preciso!",
+    "c": "Emilia"
+  },
+  "218": {
+    "t": "Enquanto curavam os ferimentos de Tarco, o mundo foi engolido pelo branco, e o fantasmagórico Lobos Highlands começou a desaparecer."
+  },
+  "219": {
+    "t": "Não era mais um lugar com cima ou baixo, e até o chão sob seus pés se tornava incerto."
+  },
+  "220": {
+    "t": "Eu... fiz tudo. Não tenho mais... arrependimentos...",
+    "c": "Tarco"
+  },
+  "221": {
+    "t": "Ainda não ouvi a sua canção.",
+    "c": "Wilhelm"
+  },
+  "222": {
+    "t": "Por favor, deixe-me ouvi-la. A sua canção.",
+    "c": "Wilhelm"
+  },
+  "223": {
+    "t": "Deve haver um jeito de você viver que não seja apenas como uma espada.",
+    "c": "Wilhelm"
+  },
+  "224": {
+    "t": "E acredito que seria algo maravilhoso.",
+    "c": "Wilhelm"
+  },
+  "225": {
+    "t": "Eu...",
+    "c": "Tarco"
+  },
+  "226": {
+    "t": "Eu sou...",
+    "c": "Tarco"
+  },
+  "227": {
+    "t": "Tarco fechou os olhos lentamente, e sua consciência afundou em uma escuridão profunda."
+  },
+  "232": {
+    "t": "Ele sorriu...",
+    "c": "Subaru"
+  },
+  "233": {
+    "t": "Ele não tinha outra escolha, tinha?",
+    "c": "Meleo"
+  },
+  "234": {
+    "t": "Queria ter percebido isso antes, mas ele me deu um golpe tão forte que nem posso mais me preocupar com isso...",
+    "c": "Meleo"
+  },
+  "235": {
+    "t": "Então, não precisa mais se preocupar. Tudo o que resta é deixar Tarco cumprir seu último desejo.",
+    "c": "Meleo"
+  },
+  "23466": {
+    "t": "—!?",
+    "c": "Wilhelm"
+  },
+  "18270": {
+    "t": "Ah...",
+    "c": "Subaru"
+  },
+  "83249": {
+    "t": "—!?",
+    "c": "hood man"
+  },
+  "44382": {
+    "t": "—!",
+    "c": "Wilhelm"
+  },
+  "18239": {
+    "t": "—!!",
+    "c": "Wilhelm Jovem"
+  },
+  "48381": {
+    "t": "—!!",
+    "c": "Wilhelm Jovem"
+  },
+  "42228": {
+    "t": "—!",
+    "c": "Wilhelm Jovem"
+  },
+  "17445": {
+    "t": "—!?",
+    "c": "Wilhelm Jovem"
+  },
+  "70285": {
+    "t": "—!!",
+    "c": "Wilhelm Jovem"
+  },
+  "163": {
+    "t": "—Hah!",
+    "c": "Wilhelm"
+  },
+  "164": {
+    "t": "Oooooooh!",
+    "c": "Tarco"
+  },
+  "165": {
+    "t": "O \"Demônio da Espada\" e o \"Demônio Cão\" já se aproximavam diante de seus olhos para desferir um ataque complementar."
+  },
+  "166": {
+    "t": "Ele tentou resistir bloqueando os dois golpes com sua lâmina, mas—"
+  },
+  "167": {
+    "t": "Haaaaah!",
+    "c": "Tarco"
+  },
+  "168": {
+    "t": "Por fim, o golpe de Tarco rompeu a defesa do jovem \"Demônio da Espada\"."
+  },
+  "169": {
+    "t": "—Gah!",
+    "c": "Wilhelm Jovem"
+  },
+  "170": {
+    "t": "O golpe único de Wilhelm atingiu o abdômen do inimigo Reproduzido—"
+  },
+  "171": {
+    "t": "Mas, com o sangue espirrando por sua bochecha, Wilhelm grunhiu. Ele tinha priorizado demais a velocidade, tornando seu passo raso."
+  },
+  "172": {
+    "t": "—Imaturidade!",
+    "c": "Wilhelm"
+  },
+  "173": {
+    "t": "Gaaaaah!",
+    "c": "Wilhelm Jovem"
+  },
+  "174": {
+    "t": "A lâmina letal do inimigo Reproduzido avançou contra Wilhelm, que havia deixado uma abertura sem querer."
+  },
+  "175": {
+    "t": "Eu não vou deixar!",
+    "c": "Tarco"
+  },
+  "176": {
+    "t": "—Tarco!?",
+    "c": "Wilhelm"
+  },
+  "177": {
+    "t": "Tarco se lançou entre os dois, expondo seu corpo ao golpe que vinha em direção a ele."
+  },
+  "178": {
+    "t": "O corte cortou na diagonal, tingindo o pelo cinza do Tarco bestial de vermelho, mas o \"Demônio Cão\" não caiu."
+  },
+  "179": {
+    "t": "Wilhelm notou o peito de Tarco se expandindo e o vento girando ao seu redor."
+  },
+  "180": {
+    "t": "Aaaaaah—Gaaaaaaaahhh!!",
+    "c": "Tarco"
+  },
+  "181": {
+    "t": "Uma onda de choque sônica foi exalada da boca de Tarco na forma de um tornado."
+  },
+  "182": {
+    "t": "A tempestade furiosa arrastou o jovem \"Demônio da Espada\" junto com a névoa ao redor."
+  },
+  "183": {
+    "t": "Gah, guh...!",
+    "c": "Wilhelm Jovem"
+  },
+  "184": {
+    "t": "—!? Lord Meleo, agora!",
+    "c": "Wilhelm"
+  },
+  "185": {
+    "t": "Eu sei!",
+    "c": "Meleo"
+  },
+  "186": {
+    "t": "Quando Meleo puxou a alavanca, o chão onde o inimigo Reproduzido estava ajoelhado brilhou em vermelho, e uma explosão massiva o engoliu enquanto subia aos céus."
+  },
+  "187": {
+    "t": "—Agh...",
+    "c": "Tarco"
+  },
+  "188": {
+    "t": "Sangrando, Tarco também caiu de joelhos. Sua bestificação recuou, e seu corpo começou a voltar ao normal."
+  },
+  "189": {
+    "t": "No fim, eu não consegui vencer com a espada...",
+    "c": "Tarco"
+  },
+  "190": {
+    "t": "Não é isso. Você mesmo é a espada. Uma única lâmina conhecida como o 'Demônio Cão'—",
+    "c": "Wilhelm"
+  },
+  "191": {
+    "t": "Seus braços fortes, suas garras, suas presas. Até o sangue que corre por eles—",
+    "c": "Wilhelm"
+  },
+  "192": {
+    "t": "Entendi... Então está tudo bem eu ser quem eu sou. Esta forma é quem eu sou.",
+    "c": "Tarco"
+  },
+  "193": {
+    "t": "—Guh,",
+    "c": "Wilhelm Jovem"
+  },
+  "194": {
+    "t": "De dentro das chamas, emerged um Wilhelm Trias maltrapilho, avançando a passo de lesma."
+  },
+  "195": {
+    "t": "—Deixe-me dar o golpe final.",
+    "c": "Tarco"
+  },
+  "196": {
+    "t": "Tarco se levantou com uma espada na mão. Ele se aproximou do inimigo Replicado, que se movia em passos fantasmagóricos, e lhe falou."
+  },
+  "197": {
+    "t": "Você era um homem incrível.",
+    "c": "Tarco"
+  },
+  "198": {
+    "t": "Sozinho, imprudente e teimoso... como uma luz ofuscante, você era, para mim, uma única e solitária espada.",
+    "c": "Tarco"
+  },
+  "199": {
+    "t": "Acho que doeu mais perceber que você tinha mudado do que o fato de você nunca ter vindo naquele dia.",
+    "c": "Tarco"
+  },
+  "200": {
+    "t": "Chega de forçar minhas ilusões egoístas em você. Vou seguir em frente rumo ao amanhã.",
+    "c": "Tarco"
+  },
+  "201": {
+    "t": "—Obrigado por tudo até aqui.",
+    "c": "Tarco"
+  },
+  "202": {
+    "t": "A espada de Tarco cortou Wilhelm Trias."
+  },
+  "203": {
+    "t": "Enquanto o jovem 'Demônio da Espada' se desfazia em partículas de luz, o mundo foi lentamente envolto por um brilho branco, borrando seus contornos."
+  },
+  "204": {
+    "t": "Será o fim...?",
+    "c": "Tarco"
+  },
+  "205": {
+    "t": "Depois de murmurar essas palavras, Tarco também desabou lentamente no chão."
+  },
+  "206": {
+    "t": "—Tarco!",
+    "c": "Melio e Wilhelm"
+  },
+  "207": {
+    "t": "Wilhelm e Meleo correram até o Tarco sangrando."
+  },
+  "42": {
+    "t": "Incontáveis flechas disparadas pelos arqueiros voam na direção do homem encapuzado."
+  },
+  "43": {
+    "t": "Com um único golpe de sua lâmina, o adversário varre a chuva de flechas que se aproxima e pousa dentro dos muros da fortaleza do cume."
+  },
+  "44": {
+    "t": "Hah!",
+    "c": "Emilia"
+  },
+  "45": {
+    "t": "El Huma!",
+    "c": "Rem"
+  },
+  "46": {
+    "t": "Emilia e Rem disparam sua magia de gelo na direção do ponto de impacto."
+  },
+  "47": {
+    "t": "Mas o homem desvia até disso com reflexos surpreendentes, e então—"
+  },
+  "48": {
+    "t": "Ooooooh!",
+    "c": "Tarco"
+  },
+  "49": {
+    "t": "—Shi!",
+    "c": "Wilhelm"
+  },
+  "50": {
+    "t": "Um ataque combinado do 'Demônio da Espada' e do 'Demônio Cão' desfecha!"
+  },
+  "51": {
+    "t": "Como Wilhelm e Tarco estão feridos, a melhor estratégia é resolver isso em uma batalha curta e decisiva. Porém—"
+  },
+  "52": {
+    "t": "O inimigo mantém sua posição, desviando do golpe de Tarco por um fio e bloqueando a lâmina de Wilhelm com a dele."
+  },
+  "53": {
+    "t": "O golpe de Tarco corta a amarra da capa, revelando o rosto do jovem 'Demônio da Espada'."
+  },
+  "55": {
+    "t": "Quando enfrenta um oponente poderoso, aquele cara sorri.",
+    "c": "Meleo"
+  },
+  "56": {
+    "t": "Como esperado, a primeira onda de ataques falhou! Vamos para a segunda etapa!",
+    "c": "Meleo"
+  },
+  "57": {
+    "t": "—Hah!",
+    "c": "Tarco"
+  },
+  "58": {
+    "t": "Em pouco tempo, Wilhelm e Tarco haviam alcançado uma coordenação perfeita."
+  },
+  "59": {
+    "t": "Sob a sequência ofuscante de ataques dos dois, até o jovem 'Demônio da Espada' é incapaz de acompanhar e é forçado a se defender."
+  },
+  "60": {
+    "t": "Se conseguir empurrar ele para o campo minado—",
+    "c": "Subaru"
+  },
+  "61": {
+    "t": "A 'segunda etapa' que Meleo mencionou envolvia empurrar o inimigo até a seção oeste da praça da fortaleza do cume"
+  },
+  "62": {
+    "t": "e detonar os cristais de mana de fogo enterrados ali para causar um dano massivo."
+  },
+  "63": {
+    "t": "Subaru, essa parte eu deixo com você.",
+    "c": "Meleo"
+  },
+  "64": {
+    "t": "—Sim!",
+    "c": "Subaru"
+  },
+  "65": {
+    "t": "O papel de Subaru e dos outros era desmontar o canhão de cristal de mana mirado no penhasco oeste e remontá-lo apontando para o norte,"
+  },
+  "66": {
+    "t": "para conter o Exército Real que avançava em conjunto com o ataque surpresa do jovem Wilhelm."
+  },
+  "67": {
+    "t": "Sinceramente, acho que estamos exagerando aqui. Deixando eu de lado, se é a Emilia-tan e a Rem—",
+    "c": "Subaru"
+  },
+  "68": {
+    "t": "—Só vai.",
+    "c": "Meleo"
+  },
+  "69": {
+    "t": "Meleo Indicou com os olhos Wilhelm e Tarco, que se revezavam nos ataques."
+  },
+  "70": {
+    "t": "Vamos confiar no 'Demônio da Espada' e no 'Demônio Cão'—os dois demônios.",
+    "c": "Meleo"
+  },
+  "71": {
+    "t": "Rurararara!",
+    "c": "Tarco"
+  },
+  "72": {
+    "t": "—Haaaah!",
+    "c": "Wilhelm"
+  },
+  "73": {
+    "t": "—!?",
+    "c": "Wilhelm Jovem"
+  },
+  "74": {
+    "t": "—É verdade, deve ser bem difícil entrar no meio desses dois agora.",
+    "c": "Emilia"
+  },
+  "75": {
+    "t": "Certo, então vamos deixar os holofotes com eles e focar em ganhar tempo! Vamos nessa, gente!",
+    "c": "Subaru"
+  },
+  "76": {
+    "t": "—Sim, senhor!",
+    "c": "beast soldiers"
+  },
+  "77": {
+    "t": "Como esperado de Subaru-kun! Conquistando o coração da Aliança Demi-Humana num instante!",
+    "c": "Rem"
+  },
+  "78": {
+    "t": "Não, foi só porque a Meleo me apresentou antes!!",
+    "c": "Subaru"
+  },
+  "118": {
+    "t": "--- Fortaleza do Cume Norte, Manhã"
+  },
+  "119": {
+    "t": "Aaaaaaaah!",
+    "c": "royal army soldier"
+  },
+  "120": {
+    "t": "Não precisa mirar! Só continuem atirando, exatamente como a Meleo ensinou!",
+    "c": "Subaru"
+  },
+  "121": {
+    "t": "A batalha finalmente começou, não é, Subaru-kun...?",
+    "c": "Rem"
+  },
+  "122": {
+    "t": "Será que o Sr. Wilhelm e os outros estão tendo dificuldade...?",
+    "c": "Emilia"
+  },
+  "123": {
+    "t": "Ele não é o tipo de oponente que se derrota fácil... Mas tudo que podemos fazer aqui é ganhar tempo para eles.",
+    "c": "Subaru"
+  },
+  "124": {
+    "t": "Quero garantir que façamos nossa parte perfeitamente, para que eles não precisem se preocupar com a retaguarda.",
+    "c": "Subaru"
+  },
+  "125": {
+    "t": "Se for preciso, Rem vai e enfrenta o inimigo diretamente!",
+    "c": "Rem"
+  },
+  "126": {
+    "t": "Não, isso é perigoso demais! Não poderíamos mais usar o canhão de pedra mana!",
+    "c": "Subaru"
+  },
+  "127": {
+    "t": "Mas, sinto que deve haver uma forma mais fundamental de conter o avanço do inimigo...",
+    "c": "Subaru"
+  },
+  "128": {
+    "t": "Caramba, a Emilia-tan realmente pode ser a Deusa da Vitória!",
+    "c": "Subaru"
+  },
+  "129": {
+    "t": "Eh...?",
+    "c": "Emilia"
+  },
+  "130": {
+    "t": "O Tarco e os outros definitivamente estão tendo dificuldade.",
+    "c": "Meleo"
+  },
+  "131": {
+    "t": "Como o Subaru disse, será que eu deveria ter pedido reforços à Emilia ou à Rem...?",
+    "c": "Meleo"
+  },
+  "132": {
+    "t": "Porém, Meleo sentia que aquele espaço era um lugar sagrado para Tarco."
+  },
+  "133": {
+    "t": "Sabendo que era um desejo arrogante diante da luta dos mestres, ele ainda queria que fosse Tarco a dar o golpe final no jovem 'Demônio da Espada'."
+  },
+  "134": {
+    "t": "Com certeza é algo necessário para que ele siga em frente—",
+    "c": "Meleo"
+  },
+  "135": {
+    "t": "Espera, não é exatamente isso que diria o homem que, por egoísmo, implorou para que Tarco o matasse? Hm?",
+    "c": "Meleo"
+  },
+  "136": {
+    "t": "Meleo de repente notou uma névoa branca cobrindo sua visão."
+  },
+  "137": {
+    "t": "---Névoa?",
+    "c": "Meleo"
+  },
+  "138": {
+    "t": "O tempo nunca esteve assim—",
+    "c": "Meleo"
+  },
+  "139": {
+    "t": "Será que é o Subaru? Usando a magia daquelas garotas para parar a luta...?",
+    "c": "Meleo"
+  },
+  "140": {
+    "t": "A ideia não é ruim, mas aquela réplica do 'Demônio da Espada'—",
+    "c": "Meleo"
+  },
+  "141": {
+    "t": "Provavelmente não vai parar, não é...?",
+    "c": "Meleo"
+  },
+  "142": {
+    "t": "Isso é—",
+    "c": "Wilhelm"
+  },
+  "143": {
+    "t": "---Névoa?",
+    "c": "Tarco"
+  },
+  "144": {
+    "t": "Provavelmente é magia da Srta. Emilia. Talvez seja o plano de Subaru-dono?",
+    "c": "Wilhelm"
+  },
+  "145": {
+    "t": "Assim como a luta cessou automaticamente quando a noite caiu, se a visão estiver coberta por névoa, a réplica pode julgar que a batalha foi interrompida e—",
+    "c": "Wilhelm"
+  },
+  "146": {
+    "t": "Independentemente dos outros soldados, parece que ele também não é exceção.",
+    "c": "Tarco"
+  },
+  "147": {
+    "t": "Tarco riu internamente. Teria que ser assim."
+  },
+  "148": {
+    "t": "Ele acreditava que, se não derrotasse aquele homem com a própria força, nunca conseguiria seguir em frente."
+  },
+  "149": {
+    "t": "Wilhelm, use isso.",
+    "c": "Tarco"
+  },
+  "150": {
+    "t": "Como você desejar—",
+    "c": "Wilhelm"
+  },
+  "151": {
+    "t": "Wilhelm avançou e chocou as lâminas com o réplica do inimigo."
+  },
+  "152": {
+    "t": "Proteger sua mão direita, concentrou-se inteiramente na defesa, atraindo o oponente para ganhar tempo."
+  },
+  "153": {
+    "t": "Nesse abertura, Tarco—"
+  },
+  "154": {
+    "t": "Aaaaah... Aaaaaah, AAAAAAAAH!",
+    "c": "Tarco"
+  },
+  "155": {
+    "t": "Sacudindo o ar encoberto de neblina, Tarco começou a 'Bestificar'."
+  },
+  "156": {
+    "t": "Ele cresceu imenso, seu rosto tornando-se de um cão, e as garras de sua mão direita cresceram mesmo enquanto segurava a espada, perfurando o verso de sua mão e sangrando."
+  },
+  "157": {
+    "t": "Porque não consegui acompanhar sua velocidade, nunca fiz isso nessa forma até agora, mas—",
+    "c": "Tarco"
+  },
+  "158": {
+    "t": "Sempre quis tentar!!",
+    "c": "Tarco"
+  },
+  "159": {
+    "t": "Enquanto Tarco lançava um ataque amplo, Wilhelm se agachou."
+  },
+  "160": {
+    "t": "O jovem 'Demônio da Espada' mal conseguiu bloquear o súbito e poderoso golpe com sua espada, mas foi lançado para longe."
+  },
+  "161": {
+    "t": "---Hmph!!",
+    "c": "Wilhelm Jovem"
+  },
+  "162": {
+    "t": "Raspando o chão com a sola e cravando a espada na terra, ele finalmente suprimiu o resto do recuo."
+  },
+  "60073": {
+    "t": "—!",
+    "c": "Wilhelm Jovem"
+  },
+  "33715": {
+    "t": "—!",
+    "c": "Wilhelm"
+  },
+  "17507": {
+    "t": "—!?",
+    "c": "Wilhelm Jovem"
+  },
+  "22414": {
+    "t": "—!",
+    "c": "Wilhelm Jovem"
+  },
+  "73399": {
+    "t": "—!?",
+    "c": "Wilhelm Jovem"
+  },
+  "77506": {
+    "t": "—!",
+    "c": "Wilhelm"
+  },
+  "11807": {
+    "t": "—!?",
+    "c": "Wilhelm"
+  },
+  "20584": {
+    "t": "—Hmph.",
+    "c": "Wilhelm Jovem"
+  }
+}

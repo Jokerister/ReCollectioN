@@ -1,0 +1,245 @@
+{
+  "78525": {
+    "t": "――――",
+    "c": "Ulgarm"
+  },
+  "44638": {
+    "t": "――――",
+    "c": "Subaru"
+  },
+  "1": {
+    "t": "――No final de sua jornada, o grupo de Emilia chegou ao Castelo do Rei Demônio. Segurando os cristais Pahu-Pahu, eles se preparam para invadir o castelo, mas..."
+  },
+  "2": {
+    "t": "――Campo de Areia, Noite"
+  },
+  "3": {
+    "t": "Então é o Castelo do Rei Demônio. Aquela cúpula ao redor dele deve ser o barreira.",
+    "c": "Subaru"
+  },
+  "4": {
+    "t": "Do jeito que parece, não parecem haver Mabeasts por perto.",
+    "c": "Subaru"
+  },
+  "5": {
+    "t": "Será que eram todos aqueles que o Reinhard derrotou?",
+    "c": "Emilia"
+  },
+  "6": {
+    "t": "Não, deveria haver um suprimento infinito de Mabeasts no castelo. É pouco provável que a guarda esteja tão fina, mas...",
+    "c": "Ram",
+    "b": [
+      [
+        "Armadilha?",
+        "Não seria estranho se uma armadilha estivesse montada."
+      ],
+      [
+        "Descuido?",
+        "Talvez estejam nos subestimando, pensando que não podemos entrar porque da barreira."
+      ]
+    ]
+  },
+  "7": {
+    "t": "Isso é verdade. Podem haver Mabeasts esperando em algum lugar.",
+    "c": "Rem"
+  },
+  "8": {
+    "t": "De qualquer forma, é melhor ser seguro do que arrependido.",
+    "c": "Subaru"
+  },
+  "9": {
+    "t": "Sim, tenha isso em mente. E também—",
+    "c": "Ram"
+  },
+  "10": {
+    "t": "Barusu, você não esqueceu, não é? O que exatamente tem dentro do Castelo do Rei Demônio?",
+    "c": "Ram"
+  },
+  "11": {
+    "t": "A Baleia Branca, certo?",
+    "c": "Subaru"
+  },
+  "12": {
+    "t": "Exatamente. Os heróis que um dia desafiaram o Rei Demônio caíram porque não conseguiram superar a Baleia Branca.",
+    "c": "Ram"
+  },
+  "13": {
+    "t": "A Crusch-san também mencionou algo sobre Mabestas de Névoa.",
+    "c": "Emilia"
+  },
+  "14": {
+    "t": "É. Se a névoa começar a sair, fiquem em alerta. Não se afastem do grupo de jeito nenhum.",
+    "c": "Subaru"
+  },
+  "15": {
+    "t": "Além disso, mesmo que a gente atravesse a barreira, como vamos entrar? O portão principal está fechado.",
+    "c": "Subaru"
+  },
+  "16": {
+    "t": "Há uma pequena entrada de serviço bem ao lado. Para os Quatro Reis Celestiais, a entrada e a saída são livres.",
+    "c": "Ram"
+  },
+  "17": {
+    "t": "Você se preocupa mais com conveniência do que eu imaginava!?",
+    "c": "Subaru"
+  },
+  "18": {
+    "t": "Ou seja, desde que atravessemos a barreira, podemos entrar no Castelo do Rei Demônio.",
+    "c": "Emilia"
+  },
+  "19": {
+    "t": "Sim.",
+    "c": "Ram"
+  },
+  "20": {
+    "t": "Certo, vamos nos infiltrar, igual fizemos na Cidade de Lugunica.",
+    "c": "Subaru"
+  },
+  "21": {
+    "t": "Você tem razão. Se eles perceberem que estamos vindo, quem sabe o que podem fazer.",
+    "c": "Emilia"
+  },
+  "22": {
+    "t": "――Ah, não. Já os notamos, então, por favor, apresentem-se com dignidade.",
+    "c": "Rei Demônio"
+  },
+  "23": {
+    "t": "O quê!?",
+    "c": "Subaru"
+  },
+  "24": {
+    "t": "Essa voz é—",
+    "c": "Emilia"
+  },
+  "25": {
+    "t": "Vocês foram bem para chegar até aqui. Senhora Emilia, a heroína.",
+    "c": "Rei Demônio"
+  },
+  "26": {
+    "t": "Rei Demônio!",
+    "c": "Subaru"
+  },
+  "27": {
+    "t": "Parar os Quatro Reis Celestiais enquanto devastavam as terras e chegar até este Castelo do Rei Demônio...",
+    "c": "Rei Demônio"
+  },
+  "28": {
+    "t": "É realmente digno de elogios. Parece que vocês se tornaram bem poderosos.",
+    "c": "Rei Demônio"
+  },
+  "29": {
+    "t": "—Sim, todos nós nos esforçamos muito para chegar até aqui, só para derrotar você!",
+    "c": "Emilia"
+  },
+  "30": {
+    "t": "Entendo. Mas que tragédia. Todo esse esforço sendo esmagado bem aqui.",
+    "c": "Rei Demônio"
+  },
+  "31": {
+    "t": "Aproveite sua confiança enquanto ela durar!",
+    "c": "Subaru"
+  },
+  "32": {
+    "t": "Se você acha que não vamos conseguir entrar no castelo, está muito enganado!",
+    "c": "Subaru"
+  },
+  "33": {
+    "t": "Recebi os relatórios, Natsuki Subaru. Nunca imaginei que você pore os pés nesta terra mais uma vez.",
+    "c": "Rei Demônio"
+  },
+  "34": {
+    "t": "Parece que você derrotou os Quatro Reis Celestiais e obteve os Cristais Pahupa.",
+    "c": "Rei Demônio"
+  },
+  "35": {
+    "t": "Então você sabia. Mas você está calmo demais para isso.",
+    "c": "Subaru"
+  },
+  "36": {
+    "t": "Claro. Afinal, o exército do Rei Demônio tem uma guardiã muito especial.",
+    "c": "Rei Demônio"
+  },
+  "37": {
+    "t": "Opa, já está na hora. Parece que a glutona não consegue mais se segurar.",
+    "c": "Rei Demônio"
+  },
+  "38": {
+    "t": "—O que é isso?",
+    "c": "Subaru"
+  },
+  "39": {
+    "t": "Um círculo mágico!?",
+    "c": "Emilia"
+  },
+  "40": {
+    "t": "É magia de teletransporte! Temos que sair daqui—",
+    "c": "Ram"
+  },
+  "41": {
+    "t": "Bem, então, Heroína Emilia e companhia. Será que vocês conseguem superar isso?",
+    "c": "Rei Demônio"
+  },
+  "42": {
+    "t": "O-on-d-de... onde nós estamos?",
+    "c": "Subaru"
+  },
+  "43": {
+    "t": "Parece que estamos perto do Castelo do Rei Demônio.",
+    "c": "Emilia"
+  },
+  "44": {
+    "t": "Por que dar o trabalho de nos mandar para um lugar desses—",
+    "c": "Subaru"
+  },
+  "45": {
+    "t": "Mofaa!",
+    "c": "cat monster"
+  },
+  "46": {
+    "t": "Uma horda de Mabestas apareceu!!"
+  },
+  "47": {
+    "t": "Ulgarms, Mabestas-gato, Mabestas-árvore... tem um monte delas!",
+    "c": "Rem"
+  },
+  "48": {
+    "t": "É uma casa de monstros! Estão tentando nos esmagar só pelo número!",
+    "c": "Subaru"
+  },
+  "49": {
+    "t": "Ou seja, fomos teletransportados direto para uma armadilha.",
+    "c": "Ram"
+  },
+  "50": {
+    "t": "Mas são só Mabestas como as que já enfrentamos antes. Vamos mandá-las embora e romper a barreira ali atrás!",
+    "c": "Subaru"
+  },
+  "51": {
+    "t": "Sim, não podemos ficar presos num lugar desses!",
+    "c": "Emilia"
+  },
+  "52": {
+    "t": "Sim!",
+    "c": "Ramlem"
+  },
+  "58298": {
+    "t": "---!",
+    "c": "Subaru"
+  },
+  "62120": {
+    "t": "---!",
+    "c": "wood monster"
+  },
+  "100007": {
+    "t": "O Rei Demônio não seria tão descuidado. Cuidado com o que você diz, Barusu.",
+    "c": "Ram"
+  },
+  "100008": {
+    "t": "Seu coração já está no campo do Rei Demônio!?",
+    "c": "Subaru"
+  },
+  "100009": {
+    "t": "Estou dizendo para você ter cuidado.",
+    "c": "Ram"
+  }
+}

@@ -1,0 +1,626 @@
+{
+  "1": {
+    "t": "--Seguindo com o plano de fuga, Subaru e os outros finalmente completam o túnel que leva ao cano de esgoto."
+  },
+  "2": {
+    "t": "--Prisão de Gilmore - Pátio de Exercícios - Dia"
+  },
+  "3": {
+    "t": "Agora é dobrar o corpo para o lado.",
+    "c": "Subaru"
+  },
+  "4": {
+    "t": "Um, dois--",
+    "c": "Otto"
+  },
+  "5": {
+    "t": "Três, quatro--",
+    "c": "Ricardo"
+  },
+  "6": {
+    "t": "Cinco, seis--",
+    "c": "Hetaro"
+  },
+  "7": {
+    "t": "Sete, oito--",
+    "c": "Tivey"
+  },
+  "8": {
+    "t": "--Prisão de Gilmore - Corredor - Dia"
+  },
+  "9": {
+    "t": "Então, vocês descobriram o que significa aquela dança suspeita daqueles caras?",
+    "c": "Godorov"
+  },
+  "10": {
+    "t": "Parece que eles estão tramando algo, mas os detalhes ainda não estão claros...",
+    "c": "fat guard"
+  },
+  "11": {
+    "t": "Entendo. Então suponho que vamos deixá-los à vontade por um tempo.",
+    "c": "Godorov"
+  },
+  "12": {
+    "t": "Tem certeza disso?",
+    "c": "fat guard"
+  },
+  "13": {
+    "t": "Mesmo que gente como eles junte as cabeças, não vai dar em nada.",
+    "c": "Godorov"
+  },
+  "14": {
+    "t": "No entanto, me informe sobre a situação deles passo a passo.",
+    "c": "Godorov"
+  },
+  "15": {
+    "t": "Senhor!",
+    "c": "fat guard"
+  },
+  "16": {
+    "t": "Não sei o que eles estão pensando, mas é melhor do que causarem um alvoroço desnecessário.",
+    "c": "Godorov"
+  },
+  "17": {
+    "t": "De qualquer forma, não há como eles saírem desta prisão vivos.",
+    "c": "Godorov"
+  },
+  "18": {
+    "t": "--Prisão de Gilmore - Refeitório - Noite"
+  },
+  "19": {
+    "t": "Como está o túnel? Indo bem?",
+    "c": "Subaru"
+  },
+  "20": {
+    "t": "Parece que vamos conseguir atravessar até amanhã, de alguma forma.",
+    "c": "Otto"
+  },
+  "21": {
+    "t": "Certo--como planejado, vamos executar a operação amanhã à noite.",
+    "c": "Subaru"
+  },
+  "22": {
+    "t": "De acordo com o velho, outros quinze prisioneiros vão fugir junto com a gente.",
+    "c": "Subaru"
+  },
+  "23": {
+    "t": "Vinte pessoas contando com a gente... Parece um bom número.",
+    "c": "Ricardo"
+  },
+  "24": {
+    "t": "Tem mais de duzentos prisioneiros nesta instalação, então é menos de um décimo, mas ainda será um grande alvoroço se a gente escapar!",
+    "c": "Tivey"
+  },
+  "25": {
+    "t": "Fingir que uma fuga é, na verdade, a morte de todos não vai colar. O Conde Iglesias certamente vai verificar duas vezes.",
+    "c": "Otto"
+  },
+  "26": {
+    "t": "Especialmente para mim e para o Otto, já que nos culparam pelo assassinato do Conde Keohl.",
+    "c": "Subaru"
+  },
+  "27": {
+    "t": "Pareceria totalmente infalível se o velho estivesse se juntando a nós também, mas...",
+    "c": "Subaru"
+  },
+  "28": {
+    "t": "Enfim, a operação acontece amanhã. Vamos nos preparar psicologicamente!",
+    "c": "Subaru"
+  },
+  "29": {
+    "t": "--Os preparativos estão completos. O plano de fuga de Subaru e dos outros finalmente está em andamento."
+  },
+  "30": {
+    "t": "--Cela do Subaru - Noite"
+  },
+  "31": {
+    "t": "A chave reserva vai funcionar?",
+    "c": "Chefe da Célula"
+  },
+  "32": {
+    "t": "Pode apostar. Testei antes e não teve erro.",
+    "c": "Subaru"
+  },
+  "33": {
+    "t": "Hehe, se os guardas soubessem que cada detento que está fugindo tem uma chave da cela feita de sabão, eles ficariam de queixo caído.",
+    "c": "Subaru"
+  },
+  "34": {
+    "t": "--Certo, está aberta.",
+    "c": "Subaru"
+  },
+  "35": {
+    "t": "--. Ei, última chance de perguntar. Tem certeza de que não quer vir, velho--",
+    "c": "Subaru"
+  },
+  "36": {
+    "t": "--Minha decisão não mudou. O motivo de eu estar aqui também é para expiar meus próprios pecados.",
+    "c": "Chefe da Célula"
+  },
+  "37": {
+    "t": "...Eu não entendo muito bem, mas entendi... Se a gente conseguir escapar em segurança, os outros prisioneiros também serão salvos.",
+    "c": "Subaru"
+  },
+  "38": {
+    "t": "Bem, então, estamos indo.",
+    "c": "Subaru"
+  },
+  "39": {
+    "t": "Se cuidem. Façam direito.",
+    "c": "Chefe da Célula"
+  },
+  "40": {
+    "t": "--Prisão de Gilmore - Pátio de Exercícios - Noite"
+  },
+  "41": {
+    "t": "...Certo, todos reunidos.",
+    "c": "Subaru"
+  },
+  "42": {
+    "t": "Sim! A contagem está exata.",
+    "c": "bald prisoner"
+  },
+  "43": {
+    "t": "É impressionante que tenhamos chegado até aqui sem ninguém nos ver.",
+    "c": "Otto"
+  },
+  "44": {
+    "t": "Sim, tudo graças ao velho que acompanhou os horários e rotas de patrulha dos guardas para a gente.",
+    "c": "Subaru"
+  },
+  "45": {
+    "t": "Muito bem, vamos nos mexer logo!",
+    "c": "Ricardo"
+  },
+  "46": {
+    "t": "Concordo. Então, Ricardo lidera o caminho... embora eu precise perguntar, você vai caber?",
+    "c": "Subaru"
+  },
+  "47": {
+    "t": "Você vai conseguir passar pelo buraco, para começo de conversa?",
+    "c": "Otto"
+  },
+  "48": {
+    "t": "Bem, vai dar certo de algum jeito, não vai? Não adianta se preocupar com isso agora!",
+    "c": "Ricardo"
+  },
+  "49": {
+    "t": "Verdade. Vamos apenas confiar que conseguimos passar.",
+    "c": "Subaru"
+  },
+  "50": {
+    "t": "Na pior das hipóteses, contanto que sua cabeça passe, você consegue.",
+    "c": "Otto"
+  },
+  "51": {
+    "t": "Não fale de mim como se eu fosse um gato!",
+    "c": "Ricardo"
+  },
+  "52": {
+    "t": "Já fizemos um buraco no cano de esgoto. O cheiro é horrível, então preparem-se.",
+    "c": "Hetaro"
+  },
+  "53": {
+    "t": "Teria sido uma boa ideia improvisar umas máscaras com tecido de lençol ou algo assim.",
+    "c": "Subaru"
+  },
+  "54": {
+    "t": "Máscaras...?",
+    "c": "Tivey"
+  },
+  "55": {
+    "t": "Cubram o nariz e a boca, e isso deve bloquear pelo menos um pouco do fedor.",
+    "c": "Subaru"
+  },
+  "56": {
+    "t": "Entendo... Mas não podemos nos dar ao luxo de ser exigentes agora. Vamos seguir em frente.",
+    "c": "Otto"
+  },
+  "57": {
+    "t": "--Prisão de Gilmore - Cano de Esgoto - Noite"
+  },
+  "58": {
+    "t": "Isso... eu talvez não consiga aguentar...",
+    "c": "Otto"
+  },
+  "59": {
+    "t": "Isso nem é mais sobre ser um fedor ruim...",
+    "c": "Subaru"
+  },
+  "60": {
+    "t": "Nós, que temos o olfato melhor que o de vocês, estamos sofrendo muito mais...",
+    "c": "Ricardo"
+  },
+  "61": {
+    "t": "Só por enquanto, vou esquecer que tipo de coisa costuma passar por este cano...",
+    "c": "Tivey"
+  },
+  "62": {
+    "t": "Ugh... não aguento mais... Irmã mais velha...",
+    "c": "Hetaro"
+  },
+  "63": {
+    "t": "Acho que cheguei ao meu limite também...",
+    "c": "bald prisoner"
+  },
+  "64": {
+    "t": "Droga... Isso cheira a fossa. Eu sentia esse cheiro no campo...",
+    "c": "skinny prisoner"
+  },
+  "65": {
+    "t": "Ngh... bleeeuuuurch!",
+    "c": "bald prisoner"
+  },
+  "66": {
+    "t": "Acho que subestimei o que é preciso para rastejar por um esgoto...",
+    "c": "Ricardo",
+    "b": [
+      [
+        "Segure o vômito!",
+        "Vamos lá, pessoal, este é o momento decisivo! Vamos passar por isso de qualquer jeito!"
+      ],
+      [
+        "A vida após a fuga",
+        "Aguentem firme! Assim que passarmos por esses muros, estaremos livres! Podemos fazer qualquer coisa!"
+      ]
+    ]
+  },
+  "67": {
+    "t": "Exatamente como o garoto disse! Tenham coragem!",
+    "c": "Ricardo"
+  },
+  "68": {
+    "t": "M-Mas cara...!",
+    "c": "bald prisoner"
+  },
+  "69": {
+    "t": "O grupo rasteja para frente, forçando seus corpos pelo cano estreito cheio de sujeira e fedor, lutando contra ondas de náusea."
+  },
+  "70": {
+    "t": "Cobertos de sujeira e atordoados pelo cheiro horrível, a pergunta que martela a mente de todos é: \"Por quê?\""
+  },
+  "71": {
+    "t": "Por que temos que passar por isso? Por que temos que suportar tanta miséria?"
+  },
+  "72": {
+    "t": "Seus pensamentos se tornam um desfile de queixas, e todos, lutando contra sentimentos de desespero semelhantes em graus variados, rastejam direto para o lado de fora."
+  },
+  "73": {
+    "t": "Pouco tempo depois--"
+  },
+  "74": {
+    "t": "Ah, cheira a chuva.",
+    "c": "Hetaro"
+  },
+  "75": {
+    "t": "Está chovendo lá fora? Não, mais importante--",
+    "c": "Subaru"
+  },
+  "76": {
+    "t": "—Eu vejo! É luz!",
+    "c": "Ricardo"
+  },
+  "77": {
+    "t": "Por um instante, a luz intensa queimou seus olhos. Mas, assim que a visão se ajustou, Subaru e os outros contemplaram a cena à frente."
+  },
+  "78": {
+    "t": "Era—"
+  },
+  "79": {
+    "t": "Conseguimos... Estamos do lado de fora!!",
+    "c": "Subaru"
+  },
+  "80": {
+    "t": "Woooooooaaaaaah!",
+    "c": "bald prisoner"
+  },
+  "81": {
+    "t": "A gente conseguiu... A gente finalmente conseguiu! Somos livres!",
+    "c": "skinny prisoner"
+  },
+  "82": {
+    "t": "Irmã mais velha, irmã mais velha...! Eu consegui...!",
+    "c": "Hetaro"
+  },
+  "83": {
+    "t": "Todos nós conseguimos sair em segurança, ao que parece.",
+    "c": "Tivey"
+  },
+  "84": {
+    "t": "N-nós conseguimos... Conseguimos de verdade...! Nós vencemos...!",
+    "c": "Subaru"
+  },
+  "85": {
+    "t": "Nunca mais quero passar por isso, pode crer.",
+    "c": "Ricardo"
+  },
+  "86": {
+    "t": "Ah...!",
+    "c": "Otto"
+  },
+  "87": {
+    "t": "Olhe, Natsuki-san! A chuva está parando...!",
+    "c": "Otto"
+  },
+  "88": {
+    "t": "É verdade... As nuvens estão se abrindo... Olha! O céu azul e o lago azul estão nos abençoando—hã?",
+    "c": "Subaru"
+  },
+  "89": {
+    "t": "Eh...?",
+    "c": "Otto"
+  },
+  "90": {
+    "t": "Hã...?",
+    "c": "Ricardo"
+  },
+  "91": {
+    "t": "Q-q-q...",
+    "c": "Subaru"
+  },
+  "92": {
+    "t": "Mas que diabos é aquilo?!",
+    "c": "Subaru"
+  },
+  "93": {
+    "t": "Encharcados pela chuva, com a sujeira e o fedor enxaguados, Subaru e os outros, que compartilhavam um momento de vitória, perceberam a verdade tarde demais."
+  },
+  "94": {
+    "t": "A prisão da qual haviam lutado tanto para escapar. A realidade desesperadora de que, além de seus muros altos, estendia-se um lago imenso e colossal."
+  },
+  "95": {
+    "t": "N-não pode ser... A prisão era cercada por um lago...!",
+    "c": "Otto"
+  },
+  "96": {
+    "t": "—Tch! Não me digam que nos transportaram até a prisão numa carriage sem janelas só pra esconder isso!",
+    "c": "Ricardo"
+  },
+  "97": {
+    "t": "Ricardo socou o chão de frustração, e Otto desabou ali mesmo, sem forças."
+  },
+  "98": {
+    "t": "Hetaro e Tivey também se abraaram, desabando no chão com expressões de decepção absoluta."
+  },
+  "99": {
+    "t": "Naturalmente, Subaru, cujo plano de fuga acabara de desmoronar, sentiu o mesmo. Raiva e decepção se misturavam dentro dele."
+  },
+  "100": {
+    "t": "Mas se Subaru desistisse ali, o plano terminaria em fracasso total—!"
+  },
+  "101": {
+    "t": "Ainda não! Não acabou! Se estamos cercados por um lago, ou o atravessamos, ou então...",
+    "c": "Subaru"
+  },
+  "102": {
+    "t": "—! É! Tem uma ponte! Se atravessarmos essa ponte, devemos conseguir sair! É cedo demais para desistir...",
+    "c": "Subaru"
+  },
+  "103": {
+    "t": "—Não, é até aqui que vocês vão.",
+    "c": "???"
+  },
+  "104": {
+    "t": "O quê...!?",
+    "c": "Subaru"
+  },
+  "105": {
+    "t": "Sua pequena fuga da prisão termina aqui. Sinceramente, você me deu um bom trabalho.",
+    "c": "Godorov"
+  },
+  "106": {
+    "t": "Godorov apareceu junto com essas palavras. E os guardas que o seguiam..."
+  },
+  "107": {
+    "t": "Subaru e os outros estavam completamente cercados."
+  },
+  "108": {
+    "t": "G-Godorov...!",
+    "c": "Subaru"
+  },
+  "109": {
+    "t": "Warden Godorov, para você. Bem, supõe-se que seja desperdício explicar as regras do mundo a criminosos de baixa calão como vocês.",
+    "c": "Godorov"
+  },
+  "110": {
+    "t": "Criminosos, diz...? Você sabe que somos inocentes! Como você consegue dizer isso com essa cara de paisagem...",
+    "c": "Subaru"
+  },
+  "111": {
+    "t": "Tudo que você diz é só o latido de um perdedor. Neste mundo, há pessoas com quem você jamais deve se opor. São os que estão no poder.",
+    "c": "Godorov"
+  },
+  "112": {
+    "t": "Agora, prendam-nos!",
+    "c": "Godorov"
+  },
+  "113": {
+    "t": "—Ooooooh!!",
+    "c": "guards"
+  },
+  "114": {
+    "t": "Obedecendo às ordens de Godorov, os guardas atacaram de uma só vez. Subaru e os outros tentaram fugir, mas—"
+  },
+  "115": {
+    "t": "Fiquem parados!",
+    "c": "fat guard"
+  },
+  "116": {
+    "t": "Uwaaaaaaah!!",
+    "c": "Otto"
+  },
+  "117": {
+    "t": "Otto!!",
+    "c": "Subaru"
+  },
+  "118": {
+    "t": "S-só me deixe, Natsuki-san, e corra—",
+    "c": "Otto"
+  },
+  "119": {
+    "t": "Otto! Se acalma, Otto!",
+    "c": "Subaru"
+  },
+  "120": {
+    "t": "O que tá fazendo, garoto! Vai deixar o sacrifício do Otto ir de graça?!",
+    "c": "Ricardo"
+  },
+  "121": {
+    "t": "Me desculpem, pessoal!",
+    "c": "Subaru"
+  },
+  "122": {
+    "t": "Otto desabou sob o choque do colar, e Ricardo e os outros contiveram os guardas, tentando abrir uma rota de fuga para Subaru."
+  },
+  "123": {
+    "t": "Porém, um a um, foram derrubados pelos choques elétricos de seus colares—"
+  },
+  "124": {
+    "t": "Gaaah! ...Seus malditos...",
+    "c": "Ricardo"
+  },
+  "125": {
+    "t": "Ricardo! Gaaah!?",
+    "c": "Subaru"
+  },
+  "126": {
+    "t": "Que saco, vocês têm sido um bom encrenca. Mas isso acaba aqui.",
+    "c": "Godorov"
+  },
+  "127": {
+    "t": "Urgh... Godorov... Gwaaah!",
+    "c": "Subaru"
+  },
+  "128": {
+    "t": "Não me faça repetir. Warden Godorov. Você, líder incompetente.",
+    "c": "Godorov"
+  },
+  "129": {
+    "t": "Eu me perguntava o que vocês estavam tramando, mas seu controle de informações foi muito desleixado.",
+    "c": "Godorov"
+  },
+  "130": {
+    "t": "Depois de um pouco de tortura, os outros prisioneiros contaram na hora que estavam cooperando com você.",
+    "c": "Godorov"
+  },
+  "131": {
+    "t": "Não sei os detalhes, mas disseram que estavam apenas entrando na sua pequena dança.",
+    "c": "Godorov"
+  },
+  "132": {
+    "t": "Então foi assim que o plano vazou... Droga, jogar sujo, é?",
+    "c": "Subaru"
+  },
+  "133": {
+    "t": "Não consigo ser tão sujo quanto vocês, que rastejaram pelos esgotos. Dou o crédito pelo esforço, mas este é o fim.",
+    "c": "Godorov"
+  },
+  "134": {
+    "t": "Voltem para suas celas em silêncio. Se fizerem isso...",
+    "c": "Godorov"
+  },
+  "135": {
+    "t": "Vai é matar todos nós junto com os outros prisioneiros, né?",
+    "c": "Subaru"
+  },
+  "136": {
+    "t": "Não se faz de importante se autodeclarando warden quando não passa de fantoche do Duque Iglesias. Que tal se chamar de Rei do Morro?",
+    "c": "Subaru"
+  },
+  "137": {
+    "t": "Você... quanto você sabe?! Não me diga que sabe até sobre o plano do golpe de estado...",
+    "c": "Godorov"
+  },
+  "138": {
+    "t": "Quem sabe—!",
+    "c": "Subaru"
+  },
+  "139": {
+    "t": "O quê—!?",
+    "c": "Godorov"
+  },
+  "140": {
+    "t": "Aproveitando-se da confusão de Godorov, Subaru se lançou imediatamente no lago."
+  },
+  "141": {
+    "t": "Com um respingo, o corpo inteiro mergulhou na água gelada, lutando desesperadamente nas profundezas escuras――."
+  },
+  "142": {
+    "t": "Seu tolo! Você acha que vou deixar você fugir?!",
+    "c": "Godorov"
+  },
+  "143": {
+    "t": "Guh, gubah!",
+    "c": "Subaru"
+  },
+  "144": {
+    "t": "A voz de Godorov caía de cima e, no instante seguinte, um choque elétrico percorreu todo o seu corpo, vindo do pescoço. A coleira. Mesmo a essa distância, a corrente é eficaz――."
+  },
+  "145": {
+    "t": "(Droga, eles nem se importam que eu esteja debaixo d'água...? Mas a água está dispersando o efeito da corrente...)",
+    "c": "Subaru"
+  },
+  "146": {
+    "t": "Ele mal consegue mover os membros. Se consegue se mover, consegue nadar. Pode se debater. Pode revidar. Se desistir aqui, tudo aquilo para que serviu――,"
+  },
+  "147": {
+    "t": "Ele precisa contar a alguém sobre isso――,"
+  },
+  "148": {
+    "t": "(Eu consigo... Continue, só mais um pouco, bata os braços para frente... Se eu escapar, todo mundo vai...)",
+    "c": "Subaru"
+  },
+  "149": {
+    "t": "(...Está congelando... É como se eu estivesse dentro do gelo... E... estou sem fôlego...)",
+    "c": "Subaru"
+  },
+  "150": {
+    "t": "(Não... desista... Eu nadei até aqui... Posso subir para respirar só uma vez...!)",
+    "c": "Subaru"
+  },
+  "151": {
+    "t": "Eh...?",
+    "c": "Subaru"
+  },
+  "152": {
+    "t": "OOOOOOOOOOH!",
+    "c": "???"
+  },
+  "153": {
+    "t": "Hã?",
+    "c": "Subaru"
+  },
+  "154": {
+    "t": "Espera, Françoise, não me digam que—",
+    "c": "Subaru"
+  },
+  "155": {
+    "t": "Está escuro. E com um fedor incrível. Subaru percebe. Ele está dentro da boca de um dragão das águas."
+  },
+  "156": {
+    "t": "N-não pode ser...! Pelo bem do Otto, pelo bem de todos, eu tenho que sair daqui vi—",
+    "c": "Subaru"
+  },
+  "157": {
+    "t": "Não, espera...!",
+    "c": "Subaru"
+  },
+  "158": {
+    "t": "Infinitas presas afiadas rasgaram o corpo de Subaru, partindo-o, esmagando-o e moendo-o em pedaços. O dono daquelas presas saboreava lentamente o sangue e os fluidos que jorravam."
+  },
+  "159": {
+    "t": "Os pedaços de carne, agora inertes, escorregaram para as profundezas de uma garganta completamente negra."
+  },
+  "160": {
+    "t": "Tem muitas coisas que você quer comer e lugares que quer visitar, né? Vamos pensar em algo divertido!",
+    "c": "Otto"
+  },
+  "161": {
+    "t": "Ugh... Mãe...!",
+    "c": "skinny prisoner"
+  },
+  "162": {
+    "t": "ROOOOOOOOOOAR!",
+    "c": "???"
+  }
+}

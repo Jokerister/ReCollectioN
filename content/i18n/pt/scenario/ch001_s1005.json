@@ -1,0 +1,695 @@
+{
+  "51": {
+    "t": "――――。",
+    "c": "Velho Rom"
+  },
+  "159": {
+    "t": "――――。",
+    "c": "Subaru"
+  },
+  "102": {
+    "t": "Terminamos aqui? Então, estou indo.",
+    "c": "Felt"
+  },
+  "103": {
+    "t": "—Aff.",
+    "c": "Felt"
+  },
+  "104": {
+    "t": "O que foi? Está com fome?",
+    "c": "Subaru"
+  },
+  "105": {
+    "t": "Eu perdi o almoço. Tudo graças à sua história longa.",
+    "c": "Felt"
+  },
+  "106": {
+    "t": "Nesse caso, deixa que eu pago. Eu recebi meu primeiro pagamento do velho Rom. É só um trocado, mas quero me exibir um pouco.",
+    "c": "Subaru"
+  },
+  "107": {
+    "t": "Não preciso da sua caridade.",
+    "c": "Felt"
+  },
+  "108": {
+    "t": "Qual é, não seja assim. Deixa eu te pagar dessa vez. Vamos, vamos!",
+    "c": "Subaru"
+  },
+  "109": {
+    "t": "…Meu Deus.",
+    "c": "Felt"
+  },
+  "110": {
+    "t": "—Distrito Comercial, durante o dia"
+  },
+  "111": {
+    "t": "É bem movimentado por aqui. Todos os tipos de barracas alinhadas.",
+    "c": "Subaru"
+  },
+  "112": {
+    "t": "Não fique olhando tanto por aí, ou vão te passar a perna.",
+    "c": "Felt"
+  },
+  "113": {
+    "t": "…Oh, aquilo parece bom!",
+    "c": "Subaru"
+  },
+  "114": {
+    "t": "Aqui, vamos dividir.",
+    "c": "Subaru"
+  },
+  "115": {
+    "t": "Por que vamos dividir? Você não deveria mostrar como seus bolsos estão cheios?",
+    "c": "Felt"
+  },
+  "116": {
+    "t": "Eu fiquei com fome te vendo… mas não dava para comprar dois!",
+    "c": "Subaru"
+  },
+  "117": {
+    "t": "Por que você se orgulha disso… Uau, está quente!",
+    "c": "Felt"
+  },
+  "118": {
+    "t": "Está fresco e pelando.",
+    "c": "Subaru"
+  },
+  "119": {
+    "t": "Nhac, engole… *ofegante*",
+    "c": "Felt"
+  },
+  "120": {
+    "t": "…Oh! Isso é mais gostoso do que eu esperava.",
+    "c": "Subaru"
+  },
+  "121": {
+    "t": "Espera, quente! M-minha língua! O caldo da carne está queimando ela!",
+    "c": "Subaru"
+  },
+  "122": {
+    "t": "Ha! Você é muito ganancioso. Você não é mais criança, coma direito.",
+    "c": "Felt"
+  },
+  "123": {
+    "t": "Haa, minha boca está ardendo… Mas é bom. É, nada mal!",
+    "c": "Subaru"
+  },
+  "124": {
+    "t": "Tem um gosto ainda melhor quando é com o dinheiro dos outros.",
+    "c": "Felt"
+  },
+  "125": {
+    "t": "Você realmente tem uma personalidade e tanto…",
+    "c": "Subaru"
+  },
+  "126": {
+    "t": "—Certo! Minha barriga está cheia, então acho que vou voltar agora.",
+    "c": "Subaru"
+  },
+  "127": {
+    "t": "Espera, senhor. Como agradecimento pelo agrado, vou te ensinar uma coisa.",
+    "c": "Felt"
+  },
+  "128": {
+    "t": "Se você quer sobreviver nesta capital, deveria esconder melhor sua carteira.",
+    "c": "Felt"
+  },
+  "129": {
+    "t": "É tão descuidado que eu nem consigo olhar.",
+    "c": "Felt",
+    "b": [
+      [
+        "Desdenhar",
+        "Você quer dizer que alguém pode roubá-la? Ei, ei, minhas habilidades de vigilância—,"
+      ],
+      [
+        "Obedecer",
+        "Sinto que você é a última pessoa que deveria dizer isso, mas tudo bem. Vou ser mais cuidadoso—,"
+      ]
+    ]
+  },
+  "130": {
+    "t": "—Espera, o quê? Minha carteira sumiu!",
+    "c": "Subaru"
+  },
+  "131": {
+    "t": "Eu te avisei, você está dando bobeira, senhor.",
+    "c": "Felt"
+  },
+  "132": {
+    "t": "Ei, espera!? Essa é a minha carteira…! Quando foi que você…!?",
+    "c": "Subaru"
+  },
+  "133": {
+    "t": "Aliás, não foi só a carteira, isso aqui também.",
+    "c": "Felt"
+  },
+  "134": {
+    "t": "Até a insígnia!?",
+    "c": "Subaru"
+  },
+  "135": {
+    "t": "Nossa, que patético… Nesse ritmo, roubar a carteira de uma criança enquanto ela faz um favor seria muito mais difícil—,",
+    "c": "Felt"
+  },
+  "136": {
+    "t": "—? Ei, Felt, isso…",
+    "c": "Subaru"
+  },
+  "137": {
+    "t": "Hm? O que foi?",
+    "c": "Felt"
+  },
+  "138": {
+    "t": "Não, a insígnia está…",
+    "c": "Subaru"
+  },
+  "139": {
+    "t": "—O que é isso? Ela está brilhando?",
+    "c": "Felt"
+  },
+  "140": {
+    "t": "A insígnia está brilhando… Pensando bem, o velho Rom disse para não deixar a Felt segurar a insígnia—,",
+    "c": "Subaru"
+  },
+  "141": {
+    "t": "—Ei, você!",
+    "c": "Cavaleiro de Cabelos Roxos"
+  },
+  "142": {
+    "t": "Opa!? O que foi!?",
+    "c": "Felt"
+  },
+  "143": {
+    "t": "Você é...",
+    "c": "Subaru"
+  },
+  "144": {
+    "t": "Desculpe o susto. Mas é uma emergência. —Poderia me mostrar o que tem na mão?",
+    "c": "Cavaleiro de Cabelos Roxos"
+  },
+  "145": {
+    "t": "Na minha mão? Você quer dizer isto...",
+    "c": "Subaru"
+  },
+  "146": {
+    "t": "Ah não! Moço, vamos correr!",
+    "c": "Felt"
+  },
+  "147": {
+    "t": "Ei, espera—",
+    "c": "Subaru"
+  },
+  "148": {
+    "t": "Ugh! Você aí, espere—!",
+    "c": "Cavaleiro de Cabelos Roxos"
+  },
+  "149": {
+    "t": "Será que despistamos ele? Se corremos até aqui, deve estar tudo bem...",
+    "c": "Felt"
+  },
+  "150": {
+    "t": "Haa, haa, haa...!",
+    "c": "Subaru"
+  },
+  "151": {
+    "t": "Já está ofegante? Você não tem resistência nenhuma.",
+    "c": "Felt"
+  },
+  "1": {
+    "t": "Subaru, ajudando o velho Rom com seu trabalho, se instala. Ele trabalha com entusiasmo para provar sua utilidade."
+  },
+  "2": {
+    "t": "—Casa de Pilhagem, anoitecer"
+  },
+  "3": {
+    "t": "Ho, você realmente se esforçou bastante, não é?",
+    "c": "Velho Rom"
+  },
+  "4": {
+    "t": "O que acha? Está totalmente diferente, né? Orgulho-me de ter transformado este quarto imundo em um lugar quase digno para um humano civilizado!",
+    "c": "Subaru"
+  },
+  "5": {
+    "t": "Você... o que exatamente você acha que eu sou...?",
+    "c": "Velho Rom"
+  },
+  "6": {
+    "t": "E aí, velho Rom! Voltei de outro trabalho... espera, o quê?",
+    "c": "Felt"
+  },
+  "7": {
+    "t": "O que houve com este lugar? Está tudo limpo... Esta não é a loja do velho Rom?",
+    "c": "Felt"
+  },
+  "8": {
+    "t": "Não, não, você veio ao lugar certo. Acho que sua reação é natural, considerando o quanto mudou!",
+    "c": "Subaru"
+  },
+  "9": {
+    "t": "Ei, ei, isso é incrível, mano. Já não é mais um lixão, né?",
+    "c": "Felt"
+  },
+  "10": {
+    "t": "Cuidado com a língua! Não é um lixão, eu te digo, não é um lixão!",
+    "c": "Velho Rom"
+  },
+  "11": {
+    "t": "Ah, foi mal, foi mal, exagerei. Já que o velho Rom está aqui, acho que tinha mais do que apenas lixo.",
+    "c": "Felt"
+  },
+  "12": {
+    "t": "Não foi isso que eu quis dizer! Francamente, vocês dois...",
+    "c": "Velho Rom"
+  },
+  "13": {
+    "t": "Mas olhando assim, este barraco velho não é tão ruim, afinal.",
+    "c": "Velho Rom"
+  },
+  "14": {
+    "t": "Com certeza... ué? Aquele é o bracelete que eu peguei? Nossa, parece completamente diferente agora que está polido!",
+    "c": "Felt"
+  },
+  "15": {
+    "t": "É, eu dei uma trabalhada nele ontem. É melhor que as coisas pareçam apresentáveis, né?",
+    "c": "Subaru"
+  },
+  "16": {
+    "t": "Parece que você tem jeito para trabalhos detalhados. Graças a você, talvez eu consiga aumentar um pouco o preço.",
+    "c": "Velho Rom"
+  },
+  "17": {
+    "t": "Enquanto trabalhava em algumas coisas, consegui pegar os truques do ofício perfeitamente.",
+    "c": "Subaru"
+  },
+  "18": {
+    "t": "Entendi. Você é bem útil, mano.",
+    "c": "Felt"
+  },
+  "19": {
+    "t": "Bem, então, Felt. Mostre-me o que você trouxe hoje.",
+    "c": "Velho Rom"
+  },
+  "20": {
+    "t": "É, foi um bom saque.",
+    "c": "Felt"
+  },
+  "21": {
+    "t": "Nossa, um atrás do outro... Estou pasmo e impressionado que você consiga roubar tudo isso sozinha...",
+    "c": "Subaru"
+  },
+  "22": {
+    "t": "Decida-se... Bem, eu estava com sorte hoje, então está na média.",
+    "c": "Felt"
+  },
+  "23": {
+    "t": "—Ah, e este aqui? Aposto que este pode render um bom preço.",
+    "c": "Felt"
+  },
+  "24": {
+    "t": "Um colar, hein... Entendo. O design intrincado não é nada mal.",
+    "c": "Velho Rom"
+  },
+  "25": {
+    "t": "Né? Esta joia parece valer alguma coisa também.",
+    "c": "Felt"
+  },
+  "26": {
+    "t": "O que acha, garoto? Queremos que você pola este também?",
+    "c": "Velho Rom"
+  },
+  "27": {
+    "t": "Pode deixar, vou deixá-lo brilhando como novo.",
+    "c": "Subaru"
+  },
+  "28": {
+    "t": "Nesse caso, velho Rom, dê uma olhada no resto para mim.",
+    "c": "Felt"
+  },
+  "29": {
+    "t": "O que é isso, já vai sair?",
+    "c": "Velho Rom"
+  },
+  "30": {
+    "t": "É, estou com sorte hoje. Vou ganhar mais dinheiro.",
+    "c": "Felt"
+  },
+  "31": {
+    "t": "Até mais, mano. Deixo o velho Rom sob seus cuidados.",
+    "c": "Felt"
+  },
+  "32": {
+    "t": "Não estou tão caduco a ponto de precisar de babá! Francamente, tratar um velho assim...",
+    "c": "Velho Rom"
+  },
+  "33": {
+    "t": "...Ei, velho Rom. Queria te perguntar uma coisa...",
+    "c": "Subaru"
+  },
+  "34": {
+    "t": "É normal por aqui uma criança como a Felt roubar?",
+    "c": "Subaru"
+  },
+  "35": {
+    "t": "...Mesmo sendo a Capital Real, a realidade é que até as favelas são deixadas à própria sorte. Não é tão incomum.",
+    "c": "Velho Rom"
+  },
+  "36": {
+    "t": "Geralmente, crianças em situações parecidas formariam uma gangue... mas isso não combina com a Felt.",
+    "c": "Velho Rom"
+  },
+  "37": {
+    "t": "É exatamente por isso que tenho que protegê-la...",
+    "c": "Velho Rom"
+  },
+  "38": {
+    "t": "Se você se sente assim, velho Rom, não pode cuidar dela aqui junto com você? Você ganha dinheiro com a loja, né?",
+    "c": "Subaru"
+  },
+  "39": {
+    "t": "Mesmo que você não dissesse, eu costumava fazer isso. Mas há dois ou três anos, a Felt fugiu de repente.",
+    "c": "Velho Rom"
+  },
+  "40": {
+    "t": "Eu, por exemplo, não me importaria se vivêssemos juntos até hoje, mas...",
+    "c": "Velho Rom",
+    "b": [
+      [
+        "Dúvida",
+        "Velho Rom, você fez alguma insensatez?"
+      ],
+      [
+        "Simpatizar",
+        "Bem, uma garota da idade dela pode achar sufocante viver com um velho como você..."
+      ]
+    ]
+  },
+  "41": {
+    "t": "Eu não fiz nada disso! Tratei-a com o máximo de cuidado, sabendo que ela é uma garota daquela idade!",
+    "c": "Velho Rom"
+  },
+  "42": {
+    "t": "Bem, ela é uma garota com um forte senso de independência. Provavelmente só queria andar com as próprias pernas logo.",
+    "c": "Velho Rom"
+  },
+  "43": {
+    "t": "Ela nunca foi do tipo que se acomoda aqui de qualquer forma. Provavelmente odeia as favelas também.",
+    "c": "Velho Rom"
+  },
+  "44": {
+    "t": "Fugir das favelas, hein. O preço de uma 'Metia' é vinte moedas de ouro sagradas—isso não é o suficiente para sobreviver?",
+    "c": "Subaru"
+  },
+  "45": {
+    "t": "Não, com isso você poderia viver por um bom tempo, contanto que não viva de forma extravagante.",
+    "c": "Velho Rom"
+  },
+  "46": {
+    "t": "É mesmo? Então, por que ela...",
+    "c": "Subaru"
+  },
+  "47": {
+    "t": "...No entanto, aquela garota Felt ainda não trocou a 'Metia'.",
+    "c": "Velho Rom"
+  },
+  "48": {
+    "t": "Eh? Por quê?",
+    "c": "Subaru"
+  },
+  "49": {
+    "t": "Quem sabe. Acho que ela tem seus próprios motivos.",
+    "c": "Velho Rom"
+  },
+  "50": {
+    "t": "Os motivos da Felt... Não dá. Não entendo nada. O que ela está pensando?",
+    "c": "Subaru"
+  },
+  "152": {
+    "t": "Eu estava pegando leve com você, sabia?",
+    "c": "Felt"
+  },
+  "153": {
+    "t": "C-cala a boca... M-mais importante, o que foi aquilo de repente...?",
+    "c": "Subaru"
+  },
+  "154": {
+    "t": "Você não viu? Aquele cara era um cavaleiro.",
+    "c": "Felt"
+  },
+  "155": {
+    "t": "Se ele tivesse visto a insígnia que roubei, eu poderia ter sido pega.",
+    "c": "Felt"
+  },
+  "156": {
+    "t": "É, acho que poderia ter sido ruim...",
+    "c": "Subaru"
+  },
+  "157": {
+    "t": "...Ainda assim, por que um cavaleiro nos chamou de repente...?",
+    "c": "Subaru"
+  },
+  "158": {
+    "t": "Quem sabe? Mas nossa sorte azedou. Vamos encerrar o dia mais cedo.",
+    "c": "Felt"
+  },
+  "160": {
+    "t": "Ei, moço, você não está voltando para a casa de pilhagem?",
+    "c": "Felt"
+  },
+  "161": {
+    "t": "Ah, sim, claro que estou. Estou voltando, mas...",
+    "c": "Subaru"
+  },
+  "162": {
+    "t": "(Não sei... não consigo explicar, mas estou com um pressentimento ruim sobre isso.)",
+    "c": "Subaru"
+  },
+  "163": {
+    "t": "Você está levando isso na leveza... e, para constar, a culpa é sua, moço.",
+    "c": "Felt"
+  },
+  "164": {
+    "t": "Sim, eu estou com ela. Mantive-a em segurança.",
+    "c": "Felt"
+  },
+  "165": {
+    "t": "Ugh... quando você coloca dessa forma, não tenho nada a dizer em minha defesa...",
+    "c": "Velho Rom"
+  },
+  "52": {
+    "t": "—? Velho Rom? Aconteceu alguma coisa?",
+    "c": "Subaru"
+  },
+  "53": {
+    "t": "...Uma coisa, posso te perguntar algo? Sobre aquela insígnia que você estava procurando...",
+    "c": "Velho Rom"
+  },
+  "54": {
+    "t": "Ah, eu ainda estou com ele o tempo todo. Tem algo de errado com isso?",
+    "c": "Subaru"
+  },
+  "55": {
+    "t": "Aquela insígnia, eu gostaria que você se certificasse de que a Felt não coloque as mãos nela.",
+    "c": "Velho Rom"
+  },
+  "56": {
+    "t": "Felt? Digo, tudo bem, mas por que...",
+    "c": "Subaru"
+  },
+  "57": {
+    "t": "Só porque sim. Estou contando com você.",
+    "c": "Velho Rom"
+  },
+  "58": {
+    "t": "O-ok, eu vou tomar cuidado...",
+    "c": "Subaru"
+  },
+  "59": {
+    "t": "(...O que foi aquilo? A atitude do Velho Rom? E a da Felt também.)",
+    "c": "Subaru"
+  },
+  "60": {
+    "t": "(Aquela garota, ela ainda está com o meu celular... o que será que ela está pensando...)",
+    "c": "Subaru"
+  },
+  "61": {
+    "t": "—Alguns dias após morar na casa de pilhagem. Preocupado com a Felt, Subaru decidiu chamá-la para conversar."
+  },
+  "62": {
+    "t": "—Arredores da favela, durante o dia."
+  },
+  "63": {
+    "t": "Então? Você me arrastou até aqui. É bom que não seja para algo entediante.",
+    "c": "Felt"
+  },
+  "64": {
+    "t": "É, desculpa, Felt. Só tem uma coisa que eu queria te perguntar.",
+    "c": "Subaru"
+  },
+  "65": {
+    "t": "Vou direto ao ponto. Você está economizando dinheiro feito uma louca para sair da favela, né?",
+    "c": "Subaru"
+  },
+  "66": {
+    "t": "—! Isso foi repentino. Quem te contou isso?",
+    "c": "Felt"
+  },
+  "67": {
+    "t": "É mentira? O Velho Rom estava dizendo algo assim.",
+    "c": "Subaru"
+  },
+  "68": {
+    "t": "Poxa, Velho Rom... Ele tem a língua muito solta.",
+    "c": "Felt"
+  },
+  "69": {
+    "t": "Então é verdade. O plano 'Escapar da Favela' realmente existe.",
+    "c": "Subaru"
+  },
+  "70": {
+    "t": "Cala a boca. Não é da sua conta, irmãozão. Ria se quiser.",
+    "c": "Felt"
+  },
+  "71": {
+    "t": "Hã? Por que eu riria?",
+    "c": "Subaru"
+  },
+  "72": {
+    "t": "É, bem, porque...",
+    "c": "Felt"
+  },
+  "73": {
+    "t": "Estou torcendo por você do fundo do meu coração. Você definitivamente deveria fazer isso.",
+    "c": "Subaru"
+  },
+  "74": {
+    "t": "...Eu achei que todo mundo riria se eu contasse a eles.",
+    "c": "Felt"
+  },
+  "75": {
+    "t": "Bem, não é uma sensação ruim. Obrigada, irmãozão.",
+    "c": "Felt"
+  },
+  "76": {
+    "t": "Agora, o assunto principal: sobre o 'Metia' que eu te dei em troca da insígnia.",
+    "c": "Subaru"
+  },
+  "77": {
+    "t": "O que tem ele?",
+    "c": "Felt",
+    "b": [
+      [
+        "Confirmar",
+        "Ouvi dizer que você ainda não o vendeu. É verdade?"
+      ],
+      [
+        "Afirmar",
+        "Você ainda está com ele, não está?"
+      ]
+    ]
+  },
+  "78": {
+    "t": "Você ouviu isso do Velho Rom também? Bem, é verdade.",
+    "c": "Felt"
+  },
+  "79": {
+    "t": "Não, isso é estranho. Por que você ainda não o transformou em dinheiro?",
+    "c": "Subaru"
+  },
+  "80": {
+    "t": "Ouvi dizer que com vinte moedas de ouro sagradas, não seria difícil sair deste lugar.",
+    "c": "Subaru"
+  },
+  "81": {
+    "t": "...Ah, não é um grande motivo.",
+    "c": "Felt"
+  },
+  "82": {
+    "t": "É só que, parece que as coisas não foram muito bem para você, irmãozão.",
+    "c": "Felt"
+  },
+  "83": {
+    "t": "As coisas não foram bem para mim...?",
+    "c": "Subaru"
+  },
+  "84": {
+    "t": "Digo, a insígnia. Em vez de recuperá-la, você foi espancado por magia, não foi?",
+    "c": "Felt"
+  },
+  "85": {
+    "t": "Não tem nada a ver comigo, mas seria um problema se houvesse confusão depois.",
+    "c": "Felt",
+    "b": [
+      [
+        "Ficar comovido",
+        "Não acredito... então você estava cuidando de mim!?"
+      ],
+      [
+        "Ficar convencido",
+        "Ah, entendi. Isso faz sentido."
+      ]
+    ]
+  },
+  "86": {
+    "t": "Gah! Por que virou isso!",
+    "c": "Felt"
+  },
+  "87": {
+    "t": "Poxa, você está me deixando confusa... Então, era só isso que você queria falar?",
+    "c": "Felt"
+  },
+  "88": {
+    "t": "É, basicamente. Mas sou muito grato a você e ao Velho Rom.",
+    "c": "Subaru"
+  },
+  "89": {
+    "t": "Se vocês dois não tivessem me acolhido, eu poderia ter desmaiado em qualquer lugar agora. Então, não se preocupe com isso.",
+    "c": "Subaru"
+  },
+  "90": {
+    "t": "Vá em frente e venda sem hesitar, e use para o seu plano de fuga.",
+    "c": "Subaru"
+  },
+  "91": {
+    "t": "Se isso me ajudar a retribuir vocês dois, eu me sentirei muito melhor.",
+    "c": "Subaru"
+  },
+  "92": {
+    "t": "Mesmo sem você dizer isso... Espere um minuto.",
+    "c": "Felt"
+  },
+  "93": {
+    "t": "Por que você está me agradecendo? O Velho Rom é quem te deu um lugar para ficar. E o plano de sair da favela...",
+    "c": "Felt"
+  },
+  "94": {
+    "t": "Hã? Porque você planeja levar o Velho Rom com você quando sair, né?",
+    "c": "Subaru"
+  },
+  "95": {
+    "t": "—!?",
+    "c": "Felt"
+  },
+  "96": {
+    "t": "Es-isso...",
+    "c": "Felt"
+  },
+  "97": {
+    "t": "Não se preocupe. Não ouvi do Velho Rom, é apenas minha intuição.",
+    "c": "Subaru"
+  },
+  "98": {
+    "t": "N-não conte isso para mais ninguém!",
+    "c": "Felt"
+  },
+  "99": {
+    "t": "Haha, eu sei, eu sei.",
+    "c": "Subaru"
+  },
+  "100": {
+    "t": "—Subaru confirmou o objetivo da Felt. Ele começou a pensar em como poderia ser de alguma ajuda..."
+  },
+  "101": {
+    "t": "—Arredores da favela, durante o dia."
+  }
+}

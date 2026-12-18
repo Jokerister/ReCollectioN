@@ -192,6 +192,8 @@ body.play.android.narrow-stage #stage {
 .opening-controls button[hidden] { display: none; }
 .opening-controls span { display: none; }
 html[lang="en"] .opening-controls span[lang="en"],
+html[lang="fr"] .opening-controls span[lang="fr"],
+html[lang="pt"] .opening-controls span[lang="pt"],
 html[lang="ru"] .opening-controls span[lang="ru"],
 html[lang="ja"] .opening-controls span[lang="ja"] { display: inline; }
 
@@ -324,9 +326,13 @@ body.dev #startup { display: none; }
 #startup-skip:focus-visible span { text-decoration: underline; text-underline-offset: 0.28em; }
 #startup-skip span { display: none; }
 html[lang="en"] #startup:not([data-skipped]) .startup-prompt[lang="en"],
+html[lang="fr"] #startup:not([data-skipped]) .startup-prompt[lang="fr"],
+html[lang="pt"] #startup:not([data-skipped]) .startup-prompt[lang="pt"],
 html[lang="ru"] #startup:not([data-skipped]) .startup-prompt[lang="ru"],
 html[lang="ja"] #startup:not([data-skipped]) .startup-prompt[lang="ja"],
 html[lang="en"] #startup[data-skipped] .startup-loading[lang="en"],
+html[lang="fr"] #startup[data-skipped] .startup-loading[lang="fr"],
+html[lang="pt"] #startup[data-skipped] .startup-loading[lang="pt"],
 html[lang="ru"] #startup[data-skipped] .startup-loading[lang="ru"],
 html[lang="ja"] #startup[data-skipped] .startup-loading[lang="ja"] { display: block; }
 #startup[data-skipped] button { cursor: wait; }

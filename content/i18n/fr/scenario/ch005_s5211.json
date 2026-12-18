@@ -1,0 +1,788 @@
+{
+  "37": {
+    "t": "――!?",
+    "c": "Tout le monde"
+  },
+  "128": {
+    "t": "――!?",
+    "c": "Subaru"
+  },
+  "29041": {
+    "t": "――――",
+    "c": "Julius"
+  },
+  "58948": {
+    "t": "――――",
+    "c": "Ferris"
+  },
+  "50216": {
+    "t": "――――",
+    "c": "Julius"
+  },
+  "71855": {
+    "t": "――――",
+    "c": "Priscilla"
+  },
+  "73002": {
+    "t": "――――",
+    "c": "Tout le monde"
+  },
+  "68420": {
+    "t": "――――",
+    "c": "Tout le monde"
+  },
+  "147": {
+    "t": "C'est la même chose qu'avec la Baleine blanche. À l'époque, la Baleine était attirée par mon « odeur », non ?",
+    "c": "Subaru"
+  },
+  "148": {
+    "t": "La même chose que la Baleine blanche... ?",
+    "c": "Ferris"
+  },
+  "149": {
+    "t": "Pour une raison ou une autre, ça semble fonctionner non seulement sur les Mabêtes, mais aussi sur le Culte de la Sorcière.",
+    "c": "Subaru"
+  },
+  "150": {
+    "t": "Je vais utiliser cette odeur pour les attirer. C'est un plan grossier, mais c'est l'idée en gros.",
+    "c": "Subaru"
+  },
+  "151": {
+    "t": "Si vous arrivez à les abattre pendant que je les fais courir, je pense que ça marchera.",
+    "c": "Subaru"
+  },
+  "152": {
+    "t": "...Alors ? Qu'en pensez-vous ?",
+    "c": "Subaru"
+  },
+  "153": {
+    "t": "Hmm~, c'était vrai pour la Baleine blanche, mais crois-tu vraiment que la même ruse fonctionnera sur le Culte de la Sorcière ?",
+    "c": "Ferris"
+  },
+  "154": {
+    "t": "Je sais que ça paraît fou, alors évidemment tu réagis comme tu ne peux pas le croire. Mais quand même,",
+    "c": "Subaru"
+  },
+  "155": {
+    "t": "—Comme c'est divertissant.",
+    "c": "Priscilla"
+  },
+  "156": {
+    "t": "Fais-moi simplement confiance—attends, hein ?",
+    "c": "Subaru"
+  },
+  "157": {
+    "t": "Tu as entendu ça, Al ? Ce fou de s'est vanté d'avoir une constitution qui attire les nuisibles.",
+    "c": "Priscilla"
+  },
+  "158": {
+    "t": "Un « ici, cafard, viens là » ambulant... ça, c'est trop même pour moi, mec.",
+    "c": "Al"
+  },
+  "159": {
+    "t": "Je suis content que tu me croies, mais ta formulation !",
+    "c": "Subaru"
+  },
+  "160": {
+    "t": "Et quelle espèce de constitution est-ce que c'est ?! Un « appelle-les-cafards ambulant » ?!",
+    "c": "Subaru"
+  },
+  "161": {
+    "t": "Ce n'est pas toi qui l'as dit en premier ? Que ton « odeur » attirerait les membres du Culte de la Sorcière.",
+    "c": "Priscilla"
+  },
+  "162": {
+    "t": "—Toi. Comment peux-tu affirmer ça avec une telle assurance ? Comment as-tu pu le remarquer ?",
+    "c": "Priscilla"
+  },
+  "163": {
+    "t": "...Quelqu'un qui a perdu son village dans une attaque du Culte de la Sorcière me l'a dit un jour. Que je dégageais la même « odeur » qu'un membre du Culte de la Sorcière.",
+    "c": "Subaru"
+  },
+  "164": {
+    "t": "Même si personne d'autre ne l'avait remarqué, seule Rem connaissait l'« odeur » de Subaru. La puanteur qui le collait—le parfum persistant de la Sorcière."
+  },
+  "165": {
+    "t": "La même odeur qu'un membre du Culte de la Sorcière—",
+    "c": "Ferris"
+  },
+  "166": {
+    "t": "Autrement dit, cela doit être précisément la raison pour laquelle la Baleine blanche—créée par la Sorcière—a été attirée vers Lord Subaru.",
+    "c": "Wilhelm"
+  },
+  "167": {
+    "t": "Je vois. Si votre odeur est identique à celle des membres du Culte de la Sorcière dès le départ, alors les membres du Culte de la Sorcière eux-mêmes ne pouvaient guère ne pas la percevoir.",
+    "c": "Priscilla"
+  },
+  "168": {
+    "t": "Dans ce cas, il était logique d'établir un plan basé sur votre succès face à la Baleine blanche.",
+    "c": "Priscilla"
+  },
+  "169": {
+    "t": "...Ouais, alors j'ai bâti le plan là-dessus. Franchement, j'ignore pourquoi j'ai la même constitution que les membres du Culte de la Sorcière.",
+    "c": "Subaru"
+  },
+  "170": {
+    "t": "Et même si la raison est quelque chose de détestable, pour l'instant, utiliser cette constitution est la meilleure option. Alors je le ferai.",
+    "c": "Subaru"
+  },
+  "171": {
+    "t": "J'ai pris ma décision, alors je veux que vous cooperiez tous.",
+    "c": "Subaru"
+  },
+  "172": {
+    "t": "Je vous en prie. Prêtez-moi votre force.",
+    "c": "Subaru"
+  },
+  "173": {
+    "t": "—Seigneur Subaru, un homme ne doit pas baisser la tête si facilement.",
+    "c": "Wilhelm"
+  },
+  "174": {
+    "t": "Grâce à la détermination du seigneur Subaru, nous avons abattu la Baleine blanche. C'est un fait que tous ceux qui ont pris part à cette bataille ont vu de leurs propres yeux.",
+    "c": "Wilhelm"
+  },
+  "175": {
+    "t": "Vous avez gagné notre confiance, seigneur Subaru.",
+    "c": "Wilhelm"
+  },
+  "176": {
+    "t": "Wilhelm-san...",
+    "c": "Subaru"
+  },
+  "177": {
+    "t": "Enfin, de là à gober les salades de Subaru-kyun sans broncher, y a une marge quand même~",
+    "c": "Ferris"
+  },
+  "178": {
+    "t": "Cependant, s'il est avéré que cette configuration a contribué à la soumission de la Baleine blanche, cela vaut le coup d'essayer.",
+    "c": "Julius"
+  },
+  "179": {
+    "t": "Vous aussi...",
+    "c": "Subaru"
+  },
+  "180": {
+    "t": "À ces mots, Wilhelm hocha la tête ; lorsque Ferris et Julius firent de même, les autres en firent autant."
+  },
+  "181": {
+    "t": "Involontairement, il le ressentit profondément. C'est cela, voir sa confiance récompensée pour avoir été digne de celle des autres."
+  },
+  "182": {
+    "t": "Hum. Il semble que l'affaire soit entendue.",
+    "c": "Priscilla"
+  },
+  "183": {
+    "t": "Puisque le plan est arrêté, en route pour le village sans plus tarder. Ne traînez pas, bande de vils incapables.",
+    "c": "Priscilla"
+  },
+  "184": {
+    "t": "Finalement, c'est toi qui décides ?! Tu avais dit que ce serait moi le chef !",
+    "c": "Subaru"
+  },
+  "185": {
+    "t": "Bon sang... Votre princesse a toujours été comme ça ?",
+    "c": "Subaru"
+  },
+  "186": {
+    "t": "Nan, elle a plutôt l'air de meilleure humeur que d'habitude, tu vois ?",
+    "c": "Al"
+  },
+  "187": {
+    "t": "Probablement juste heureuse d'avoir trouvé un moyen parfait de tuer le temps.",
+    "c": "Al"
+  },
+  "188": {
+    "t": "Et moi qui prends ça on ne peut plus au sérieux.",
+    "c": "Subaru"
+  },
+  "189": {
+    "t": "Bon, essaie juste de ne pas crever, hein ?",
+    "c": "Al"
+  },
+  "190": {
+    "t": "Même si je risque de me barrer dès que ça sentira le roussi.",
+    "c": "Al"
+  },
+  "191": {
+    "t": "Tu vas m'être utile oui ou merde ?! Choisis ton camp !",
+    "c": "Subaru"
+  },
+  "1": {
+    "t": "—Subaru et les autres sont quelque peu déconcertés par l'offre soudaine de Priscilla. S'ils doivent l'accepter ou non..."
+  },
+  "2": {
+    "t": "—Plaines de Lifaus, matin"
+  },
+  "3": {
+    "t": "Si vous me le permettez, dame Priscilla.",
+    "c": "Wilhelm"
+  },
+  "4": {
+    "t": "Qu'y a-t-il, le « Démon de l'Épée » ? Parle.",
+    "c": "Priscilla"
+  },
+  "5": {
+    "t": "Le seigneur Subaru, en tant que représentant de dame Emilia, a conclu des alliances d'égal à égal avec dame Crusch et dame Anastasia.",
+    "c": "Wilhelm"
+  },
+  "6": {
+    "t": "Et le fait que nous restions ici même après l'abattage de la Baleine blanche relève également de la décision de chaque camp.",
+    "c": "Wilhelm"
+  },
+  "7": {
+    "t": "En fin de compte, on a quand même fini par aller dans le sens de Subaru-kyun, non ?",
+    "c": "Ferris"
+  },
+  "8": {
+    "t": "Se joindre à cette bataille revient finalement à rejoindre cette alliance.",
+    "c": "Julius"
+  },
+  "9": {
+    "t": "Et sur ce point, dame Priscilla, vous souhaitez vous joindre à cette bataille — est-ce bien cela ?",
+    "c": "Julius"
+  },
+  "10": {
+    "t": "En cet instant même, nous faisons route ensemble pour faire face à la situation. Point n'est besoin de proclamer pompeusement qu'il s'agit d'une alliance.",
+    "c": "Priscilla"
+  },
+  "11": {
+    "t": "Ce que je désire à présent — c'est précisément la volonté de mon camp.",
+    "c": "Priscilla"
+  },
+  "12": {
+    "t": "Bien que j'ignore ce qu'il adviendra après la bataille.",
+    "c": "Priscilla"
+  },
+  "13": {
+    "t": "Si vous avez réellement l'intention de combattre le Culte de la Sorcière, vous devriez balayer les formalités futiles et frapper de toutes vos forces, non ?",
+    "c": "Priscilla"
+  },
+  "14": {
+    "t": "...Je suis un peu pris au dépourvu par votre franc-parler, mais vos paroles ne recèlent aucune duplicité.",
+    "c": "Wilhelm"
+  },
+  "15": {
+    "t": "Franchement, on manque tellement de monde qu'on mendierait l'aide d'un chat. L'offre en elle-même est la bienvenue. L'offre en elle-même, hein.",
+    "c": "Subaru"
+  },
+  "16": {
+    "t": "Oh ? Tu me compares donc à un chat. Tu sembles ignorer ta place, insensé.",
+    "c": "Priscilla"
+  },
+  "17": {
+    "t": "Oh, je m'en fous des pattes de chat, mais s'agit-il d'une princesse aux oreilles de chat, je signe tout de suite !",
+    "c": "Al"
+  },
+  "18": {
+    "t": "Al. Tais-toi.",
+    "c": "Priscilla"
+  },
+  "19": {
+    "t": "Certes, m'adjoindre comme renfort constituerait un pari risqué pour une bande de manants.",
+    "c": "Priscilla"
+  },
+  "20": {
+    "t": "Au point que ceux qui ne sont pas prêts à tout miser sur ce combat ne pourraient en supporter la responsabilité.",
+    "c": "Priscilla"
+  },
+  "21": {
+    "t": "...Quand bien même nous formerions une alliance, il n'est plus temps de la conclure formellement.",
+    "c": "Julius"
+  },
+  "22": {
+    "t": "Inutile de le préciser. La bataille a déjà commencé.",
+    "c": "Priscilla"
+  },
+  "23": {
+    "t": "—Arf. Frangin, c'est vraiment la cata, tu vois ?",
+    "c": "Al"
+  },
+  "24": {
+    "t": "Qu'est-ce qui te fait si peur ?",
+    "c": "Subaru"
+  },
+  "25": {
+    "t": "Hé, hé, t'as pas remarqué que la princesse est de méchante humeur ?",
+    "c": "Al"
+  },
+  "26": {
+    "t": "Arrivés à ce stade, notre seul recours est une mesure d'exception où quelqu'un vient nous sauver la mise...",
+    "c": "Al"
+  },
+  "27": {
+    "t": "Une mesure d'exception ?",
+    "c": "Subaru"
+  },
+  "28": {
+    "t": "Si celle qui a provoqué cette querelle prend les choses en main et assume la responsabilité, tout rentrera dans l'ordre, pas vrai, frangin ?",
+    "c": "Al"
+  },
+  "29": {
+    "t": "Tu es en train de dire que je devrais endosser la responsabilité... ?",
+    "c": "Subaru"
+  },
+  "30": {
+    "t": "Oh, tu captes vite. C'est là que ta résolution est mise à l'épreuve, frangin.",
+    "c": "Al"
+  },
+  "31": {
+    "t": "...Ne viens pas me tester !",
+    "c": "Subaru"
+  },
+  "32": {
+    "t": "C'était une proposition pour le moins soudaine, mais la perspicacité de dame Priscilla s'avèrera sûrement une arme rassurante contre les machinations du Culte de la Sorcière.",
+    "c": "Wilhelm"
+  },
+  "33": {
+    "t": "Ouais, ça m'énerve aussi quand on traite Emilia de demi-démon, mais...",
+    "c": "Subaru"
+  },
+  "34": {
+    "t": "Mais ce n'est pas le moment de nous entre-déchirer.",
+    "c": "Subaru"
+  },
+  "35": {
+    "t": "J'ai pris ma décision. Nous vous acceptons tous les deux comme renforts. Mais...",
+    "c": "Subaru"
+  },
+  "36": {
+    "t": "En tant que renforts pour le camp d'Emilia !",
+    "c": "Subaru"
+  },
+  "38": {
+    "t": "Oh, tu as tranché, frangin.",
+    "c": "Al"
+  },
+  "39": {
+    "t": "—Oh ? Tu me traites donc comme un renfort pour la demi-démon.",
+    "c": "Priscilla"
+  },
+  "40": {
+    "t": "Non content de m'y assimiler, tu voudrais que je me tienne sous les ordres de la demi-démon ? Pauvre imbécile.",
+    "c": "Priscilla"
+  },
+  "41": {
+    "t": "C'est toi qui as dit : « Oubliez les formalités futiles et frappez de toutes vos forces ! », non ?!",
+    "c": "Subaru"
+  },
+  "42": {
+    "t": "Je ne te permettrai pas de râler ! Et puis...",
+    "c": "Subaru"
+  },
+  "43": {
+    "t": "Même si ça ne marche pas, tu viendras quand même, n'est-ce pas !",
+    "c": "Subaru"
+  },
+  "44": {
+    "t": "Naturellement. Si tu avais refusé, ta tête coupée roulerait déjà par terre d'ici ton prochain clignement d'yeux.",
+    "c": "Priscilla"
+  },
+  "45": {
+    "t": "Ce choix à l'instant était une question de vie ou de mort pour moi ?!",
+    "c": "Subaru"
+  },
+  "46": {
+    "t": "La route de la princesse comporte toujours un risque d'impasse fatale. Tu ne savais pas ? C'est la base.",
+    "c": "Al"
+  },
+  "47": {
+    "t": "Pas juste une mauvaise fin, une impasse fatale ?! Ne m'impose pas ta vision des choses !",
+    "c": "Subaru"
+  },
+  "48": {
+    "t": "...Qu'est-ce qu'on fait, grand-père Wil ?",
+    "c": "Ferris"
+  },
+  "49": {
+    "t": "Cette fois, je considère ma position comme celle d'un individu coopérant avec le seigneur Subaru. Tout autre jugement vous appartient, Ferris.",
+    "c": "Wilhelm"
+  },
+  "50": {
+    "t": "La vache, tu dis vraiment ce qui t'arrange ! Bon, d'accord, j'ai compris.",
+    "c": "Ferris"
+  },
+  "51": {
+    "t": "Feri-chan fait plus confiance au jugement et à la perspicacité de dame Priscilla qu'à ceux de Subaru-kyun, donc je n'ai aucune objection.",
+    "c": "Ferris"
+  },
+  "52": {
+    "t": "Du coup, qu'en est-il de Julius ?",
+    "c": "Ferris"
+  },
+  "53": {
+    "t": "—C'est Yuri. Je ne suis plus qu'un simple mercenaire errant à présent, veuillez ne pas l'oublier.",
+    "c": "Julius"
+  },
+  "54": {
+    "t": "Oui, oui, c'est compris, c'est compris. Alors, quel est l'avis de Yuri-san ?",
+    "c": "Ferris"
+  },
+  "55": {
+    "t": "...Comme il le dit, en temps de paix, ce serait une autre affaire, mais à un tournant pareil, s'accrocher à l'alliance et ergoter n'est pas sage.",
+    "c": "Julius"
+  },
+  "56": {
+    "t": "Une position similaire à la mienne... Considérons-le comme un tacticien que j'ai personnellement invité sous ma propre responsabilité.",
+    "c": "Julius"
+  },
+  "57": {
+    "t": "Nyh, je vois. Voilà un tacticien rudement luxueux, non ?",
+    "c": "Ferris"
+  },
+  "58": {
+    "t": "Laisser encore Subaru-kyun faire à sa tête m'ennuie un peu, mais cette fois-ci, nous avons affaire au Culte de la Sorcière. J'imagine qu'on n'a pas le choix, nya.",
+    "c": "Ferris"
+  },
+  "59": {
+    "t": "...Puisque vous avez annoncé votre participation, je vais moi aussi coopérer et faire de mon mieux.",
+    "c": "Julius"
+  },
+  "60": {
+    "t": "C'est le devoir d'un chevalier... non, d'un mercenaire.",
+    "c": "Julius"
+  },
+  "61": {
+    "t": "—Il semble que l'affaire soit entendue.",
+    "c": "Priscilla"
+  },
+  "62": {
+    "t": "Je ferai ce que j'ai à faire. Quiconque s'interposera sera abattu. Gravez-le bien dans vos esprits.",
+    "c": "Priscilla"
+  },
+  "63": {
+    "t": "...J'ai l'impression d'avoir récupéré une sacrée bombe.",
+    "c": "Subaru"
+  },
+  "64": {
+    "t": "Pas de doute, frère. Encore faut-il faire attention où tu fais exploser cette bombe... si c'est sur l'ennemi ou sur toi.",
+    "c": "Al"
+  },
+  "65": {
+    "t": "—Avec Priscilla Barielle, candidate à la Sélection royale, et son chevalier Aldebaran qui les rejoignent comme nouvelles renforts, Subaru se rend à la réunion stratégique..."
+  },
+  "66": {
+    "t": "—Plaine de Lifaus, matin"
+  },
+  "67": {
+    "t": "Les choses en sont arrivées là et vous deux êtes sous ma responsabilité, mais... est-ce que je peux vraiment compter sur vous ?",
+    "c": "Subaru"
+  },
+  "68": {
+    "t": "Moi ? Le type qui n'a jamais fait qu'exploser les espérances de ses parents ? Qu'est-ce que tu attends exactement de moi, frère ?",
+    "c": "Al"
+  },
+  "69": {
+    "t": "T'as pas besoin d'être aussi dur ! Non, je veux dire... est-ce que tu peux vraiment être utile au combat !",
+    "c": "Subaru",
+    "b": [
+      [
+        "Al ?",
+        "Tu vas te battre à nos côtés, Al ?"
+      ],
+      [
+        "Priscilla ?",
+        "Il n'y a aucun moyen que Priscilla se batte avec nous, hein ?"
+      ]
+    ]
+  },
+  "70": {
+    "t": "Nan, mais pour ton info, la princesse est bien plus forte que moi, alors détends-toi.",
+    "c": "Al"
+  },
+  "71": {
+    "t": "Alors pourquoi tu es là, au juste ? T'étais censé être son chevalier numéro un, non ?",
+    "c": "Subaru"
+  },
+  "72": {
+    "t": "Je suis rien de tout ça. Je suis un bouffon, un bouffon. N'est-ce pas, princesse ?",
+    "c": "Al"
+  },
+  "73": {
+    "t": "Ne me parle pas sur ce ton, misérable insolent.",
+    "c": "Priscilla"
+  },
+  "74": {
+    "t": "Hein ? Je viens de passer derrière un bouffon, non ?",
+    "c": "Al"
+  },
+  "75": {
+    "t": "...Je commence à être un peu mal à l'aise avec tout ça.",
+    "c": "Subaru"
+  },
+  "76": {
+    "t": "N'ayez crainte. Je ne volerai pas votre modeste instant de gloire.",
+    "c": "Priscilla"
+  },
+  "77": {
+    "t": "Vous pouvez également prendre le commandement. Avec moi ici, l'issue est déjà scellée.",
+    "c": "Priscilla"
+  },
+  "78": {
+    "t": "...Quel sacré cran d'audace.",
+    "c": "Subaru"
+  },
+  "79": {
+    "t": "—Ce monde est fait pour me convenir.",
+    "c": "Priscilla"
+  },
+  "80": {
+    "t": "Donnez tout ce que vous avez, et amusez-moi.",
+    "c": "Priscilla"
+  },
+  "81": {
+    "t": "Voilà, c'est compris. Eh bien, je compte sur vous, frère ?",
+    "c": "Al"
+  },
+  "82": {
+    "t": "...Je le redis, ce n'est pas un jeu. Ce serait grave si tu ne prenais pas ça au sérieux. Tu comprends vraiment ?",
+    "c": "Subaru"
+  },
+  "83": {
+    "t": "Quel manque de respect. Je suis toujours sérieuse.",
+    "c": "Priscilla"
+  },
+  "84": {
+    "t": "C'est pas vraiment ce qu'on peut dire quand on traîne un bouffon derrière soi.",
+    "c": "Subaru"
+  },
+  "85": {
+    "t": "Pour moi, tout est une forme de divertissement.",
+    "c": "Priscilla"
+  },
+  "86": {
+    "t": "Mais je ne bâcle rien. Ne vous y trompez pas, imbécile.",
+    "c": "Priscilla"
+  },
+  "87": {
+    "t": "Je n'ai pas envie de mourir non plus, alors je me battrai pour de vrai. Je ne pense pas que ce soit un jeu, frère.",
+    "c": "Al"
+  },
+  "88": {
+    "t": "Tu dégages trop d'énergie de dingue, du coup j'ai du mal à te faire confiance...",
+    "c": "Subaru"
+  },
+  "89": {
+    "t": "—Seigneur Subaru, resserrer de vieux liens, c'est très bien, mais pour l'instant le temps est...",
+    "c": "Wilhelm"
+  },
+  "90": {
+    "t": "Ferri-chan est d'accord toooout. Subaru-kyun, tu parles beaucoup trop.",
+    "c": "Ferris"
+  },
+  "91": {
+    "t": "Le Démon de l'Épée et le Bleu ont raison. Je vous pardonnerai votre insolence extrême. Poursuivez la discussion en me remerciant de ma générosité.",
+    "c": "Priscilla"
+  },
+  "92": {
+    "t": "Votre fameuse conférence sur « le Culte de la Sorcière, même un singe y arriverait ».",
+    "c": "Priscilla"
+  },
+  "93": {
+    "t": "C'est donc de ma faute... ? Merde, ça me met mal à l'aise.",
+    "c": "Subaru"
+  },
+  "94": {
+    "t": "Subaru se gratte la nuque, l'air mal à l'aise, puis se tourne de nouveau vers tout le monde."
+  },
+  "95": {
+    "t": "Le Culte de la Sorcière... C'est comme Priscilla l'a dit, et je crois que certains d'entre vous s'en doutaient déjà avant elle, mais...",
+    "c": "Subaru"
+  },
+  "96": {
+    "t": "Depuis le début, ils sont ma cible.",
+    "c": "Subaru"
+  },
+  "97": {
+    "t": "Je suis désolé, Wilhelm-san, mais vaincre la Baleine blanche n'est aussi qu'une simple étape dans la lutte contre le Culte de la Sorcière.",
+    "c": "Subaru"
+  },
+  "98": {
+    "t": "Au fait, c'est juste pour confirmer les choses et clarifier notre position, mais...",
+    "c": "Tivey"
+  },
+  "99": {
+    "t": "L'information voulant que la Baleine blanche et le Culte de la Sorcière soient liés est-elle fiable ? On n'est là que comme renforts pour la subjugation de la Baleine blanche, après tout...",
+    "c": "Tivey"
+  },
+  "100": {
+    "t": "Gyah !",
+    "c": "Tivey"
+  },
+  "101": {
+    "t": "T-tu fais quoi, grande sœur !",
+    "c": "Tivey"
+  },
+  "102": {
+    "t": "Si tu n'arrives pas à faire confiance à ce type, Tivey, tu n'as qu'à faire confiance à ta grande sœur et nous suivre !",
+    "c": "Mimi"
+  },
+  "103": {
+    "t": "J'aimerais quand même beaucoup que vous me fassiez confiance aussi.",
+    "c": "Subaru"
+  },
+  "104": {
+    "t": "Vous voulez donc dire qu'il existe un lien de causalité entre les apparitions de la Baleine blanche et celles du Culte de la Sorcière.",
+    "c": "Priscilla"
+  },
+  "105": {
+    "t": "Ouais. Je n'ai pas envie d'en parler, mais j'ai déjà croisé le Culte de la Sorcière. Je l'ai entendu directement d'eux, à l'époque.",
+    "c": "Subaru"
+  },
+  "106": {
+    "t": "Que quand la Baleine blanche passe à l'action, le Culte de la Sorcière passe aussi à l'action.",
+    "c": "Subaru"
+  },
+  "107": {
+    "t": "Vil-gramps enquêtait là-dessus aussi, non ?",
+    "c": "Ferris"
+  },
+  "108": {
+    "t": "Je ne peux pas parler de preuve formelle, mais j'ai relevé de nombreux points où les schémas d'apparition de la Baleine blanche correspondent aux activités du Culte de la Sorcière.",
+    "c": "Wilhelm"
+  },
+  "109": {
+    "t": "Les statistiques de quatorze ans de relevés d'apparitions depuis la Grande Subjugation... Avant cela, il n'y a que des légendes floues.",
+    "c": "Wilhelm"
+  },
+  "110": {
+    "t": "Si le vieux Démon de l'Épée a enquêté à fond, ça leur donne un peu de crédit, non ?",
+    "c": "Al"
+  },
+  "111": {
+    "t": "S'il existe bien un lien entre la Baleine blanche et le Culte de la Sorcière, alors les déchaînements passés de ces imbéciles s'expliquent.",
+    "c": "Priscilla"
+  },
+  "112": {
+    "t": "Cependant, en s'infiltrant dans le domaine Mather, la « brume » a séparé le Culte de la Sorcière de la Baleine blanche. Leur arrière est donc ouvert.",
+    "c": "Priscilla"
+  },
+  "113": {
+    "t": "Si nous frappons avant que la nouvelle de la subjugation de la Baleine blanche ne leur parvienne, nous pourrons en tirer parti.",
+    "c": "Priscilla"
+  },
+  "114": {
+    "t": "Cependant, si l'intuition de Lady Priscilla est juste, la situation est des plus critiques.",
+    "c": "Wilhelm"
+  },
+  "115": {
+    "t": "Ouais, ces salauds du Culte de la Sorcière comptent brûler non seulement le manoir, mais aussi le village voisin.",
+    "c": "Subaru"
+  },
+  "116": {
+    "t": "D'abord, il faut trouver un moyen de chasser ces salauds du village.",
+    "c": "Subaru"
+  },
+  "117": {
+    "t": "T'as un plan, frère ?",
+    "c": "Al"
+  },
+  "118": {
+    "t": "Ouais... La façon de les battre est extrêmement simple.",
+    "c": "Subaru"
+  },
+  "119": {
+    "t": "Avant que nos mouvements ne soient découverts, on frappe en premier et on remporte la victoire, la tête de leur chef en plus !",
+    "c": "Subaru"
+  },
+  "120": {
+    "t": "—Oh ? Même si l'avantage d'une frappe préemptive revient au Culte de la Sorcière, qui se cache dans la forêt, vous comptez les écraser avec une attaque préventive encore plus grande ?",
+    "c": "Priscilla"
+  },
+  "121": {
+    "t": "Guh... Eh bien, oui, c'est difficile de localiser tous leurs postes et de les toucher à coup sûr, mais...",
+    "c": "Subaru"
+  },
+  "122": {
+    "t": "Pour éviter des pertes, l'idéal, c'est de les frapper avant qu'ils se mettent en mouvement, non ?",
+    "c": "Subaru"
+  },
+  "123": {
+    "t": "Quel complet. Ce n'est pas le moment de parler d'idéaux. Parlez de concret, pas de chimères.",
+    "c": "Priscilla"
+  },
+  "124": {
+    "t": "...Ils sont presque sûrement cachés dans la forêt autour du manoir et du village, en train de préparer le coup, mais...",
+    "c": "Subaru"
+  },
+  "125": {
+    "t": "Si on essaie de frapper d'un seul coup alors qu'ils se déplacent en plusieurs groupes séparés, forcément...",
+    "c": "Subaru"
+  },
+  "126": {
+    "t": "Ce sont des types qui dévastent le monde entier depuis quatre cents ans sans que personne n'ait réussi à leur tirer une mèche.",
+    "c": "Al"
+  },
+  "127": {
+    "t": "En effet. Nous n'avons donc pas d'autre choix que de tisser leurs intentions dans notre plan et d'élaborer une stratégie.",
+    "c": "Priscilla"
+  },
+  "129": {
+    "t": "...Imbécile, qu'en penses-tu ?",
+    "c": "Priscilla"
+  },
+  "130": {
+    "t": "Plutôt, vous voulez dire qu'on devrait les devancer jusqu'au village d'Arlam, près du manoir qu'ils visent, et les intercepter sur place !",
+    "c": "Subaru"
+  },
+  "131": {
+    "t": "Nous établissons notre position de bataille décisive au point de passage menant au manoir et nous affrontons le Culte de la Sorcière de front...",
+    "c": "Julius"
+  },
+  "132": {
+    "t": "Nos forces se composent des survivants de la force de subjugation de la Baleine blanche, plus les Crocs de fer, soit une cinquantaine de personnes au total...",
+    "c": "Julius"
+  },
+  "133": {
+    "t": "Honnêtement, je ne peux pas dire que je pense que ce sera une bataille favorable.",
+    "c": "Julius"
+  },
+  "134": {
+    "t": "Même si on ne réussit pas de frappe préemptive, on est une petite force d'élite... si on arrive à contre-attaquer vite, ce sera bien mieux que de se barricader dans le manoir.",
+    "c": "Subaru"
+  },
+  "135": {
+    "t": "Néanmoins, face au Culte de la Sorcière, qui apparaît et disparaît à volonté et excelle dans les attaques surprise, une bataille défensive sera extrêmement difficile.",
+    "c": "Wilhelm"
+  },
+  "136": {
+    "t": "Oui, sans doute. Ça veut donc dire qu'il faut d'abord évacuer les villageois.",
+    "c": "Subaru"
+  },
+  "137": {
+    "t": "...Nous voilà enfin au stade de l'élaboration d'un plan de contre-offensive, mais—",
+    "c": "Priscilla"
+  },
+  "138": {
+    "t": "Au fond, tout n'est qu'improvisation, n'est-ce pas ? Exactement le genre de chose à laquelle penserait un imbécile.",
+    "c": "Priscilla"
+  },
+  "139": {
+    "t": "Non, attends. Je suis peut-être un imbécile, d'accord, mais j'ai bien un plan.",
+    "c": "Subaru"
+  },
+  "140": {
+    "t": "—Je vais servir d'unité séparée... Je vais servir d'« appât » pour le Culte de la Sorcière et les attirer.",
+    "c": "Subaru"
+  },
+  "141": {
+    "t": "Si j'arrive à attirer leurs attaques sur moi, l'effet de leur attaque surprise devrait être divisé par deux.",
+    "c": "Subaru"
+  },
+  "142": {
+    "t": "Donc tu dis que tu vas volontairement te servir de cible, mec ? Tu prends vraiment des risques.",
+    "c": "Al"
+  },
+  "143": {
+    "t": "Bon, vaut probablement mieux avoir au moins une ruse que de livrer un combat défensif direct.",
+    "c": "Al"
+  },
+  "144": {
+    "t": "Mais comment tu comptes servir d'appât, Subaru-kyun ?",
+    "c": "Ferris"
+  },
+  "146": {
+    "t": "Et qu'est-ce que tu appelles « appât » ?",
+    "c": "Julius"
+  }
+}

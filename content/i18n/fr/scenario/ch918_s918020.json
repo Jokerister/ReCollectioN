@@ -1,0 +1,605 @@
+{
+  "33889": {
+    "t": "――！",
+    "c": "Reinhard"
+  },
+  "10183": {
+    "t": "――――",
+    "c": "Felt"
+  },
+  "56149": {
+    "t": "――――",
+    "c": "Reinhard"
+  },
+  "34819": {
+    "t": "――――",
+    "c": "Reinhard"
+  },
+  "1": {
+    "t": "――En pratique, Felt et Reinhard ont fini par s'entraîner pour qu'on leur apprenne réellement à jouer au « baseball »…"
+  },
+  "2": {
+    "t": "――Plaine à la périphérie du territoire Matheras — Jour"
+  },
+  "3": {
+    "t": "Allez, tout le monde, en position ! L'entraînement commence maintenant !",
+    "c": "Subaru"
+  },
+  "4": {
+    "t": "Puisqu'on m'a donné une batte, cela signifie que je suis en attaque ?",
+    "c": "Reinhard"
+  },
+  "5": {
+    "t": "Ouais, on testera ton jeu en défense plus tard, mais d'abord, tu dois apprendre à marquer des points.",
+    "c": "Subaru"
+  },
+  "6": {
+    "t": "Subaru ! Je n'ai qu'à attraper le ballon qui vient vers moi, c'est ça ?",
+    "c": "Emilia"
+  },
+  "7": {
+    "t": "Exactement. Attraper les ballons qui volent, recevoir la balle des autres joueurs, pisser sur le but pour les éliminer — voilà le travail du premier buteur.",
+    "c": "Subaru"
+  },
+  "8": {
+    "t": "Donc être le « premier buteur », c'est un poste important, hein ? Compris ! Quoi qu'il arrive, j'arrêterai ce ballon à mains nues !",
+    "c": "Emilia"
+  },
+  "9": {
+    "t": "Pas besoin d'en faire autant !?",
+    "c": "Subaru"
+  },
+  "10": {
+    "t": "Je comprends que Subaru serve et que Lady Emilia prenne le terrain, mais—",
+    "c": "Reinhard"
+  },
+  "11": {
+    "t": "Pourquoi Lady Felt est-elle accroupie derrière moi ?",
+    "c": "Reinhard"
+  },
+  "12": {
+    "t": "Hein ? C'est le « receveur » que le grand frère a besoin, évidemment.",
+    "c": "Felt"
+  },
+  "13": {
+    "t": "« Receveur » ?",
+    "c": "Reinhard"
+  },
+  "14": {
+    "t": "Attraper les services, et écarter les types qui glissent sur ce « marbre » — voilà le travail du receveur, tu vois ?",
+    "c": "Felt"
+  },
+  "15": {
+    "t": "Je vois. Donc chacun en défense a son propre rôle.",
+    "c": "Reinhard"
+  },
+  "16": {
+    "t": "Allez, vas-y, grand frère. Montre-moi ce que tu vaux.",
+    "c": "Felt"
+  },
+  "17": {
+    "t": "――Reinhard, tu es prêt ?",
+    "c": "Subaru"
+  },
+  "18": {
+    "t": "Ouais, je vais te donner tout ce que j'ai.",
+    "c": "Reinhard"
+  },
+  "19": {
+    "t": "Frappe fort——et la voilà !",
+    "c": "Subaru"
+  },
+  "20": {
+    "t": "――Quoi ?!",
+    "c": "Subaru"
+  },
+  "21": {
+    "t": "Hé, hé, il faut le faire correctement, grand frère. Tu lui laisses taper pile dans la balle.",
+    "c": "Felt"
+  },
+  "22": {
+    "t": "Impossible, mon lancer tornado secret…",
+    "c": "Subaru"
+  },
+  "23": {
+    "t": "La balle est partie incroyablement loin. Mais qu'est-ce que ça veut dire ?",
+    "c": "Emilia"
+  },
+  "24": {
+    "t": "……C'est un coup de circuit. J'expliquerai les détails plus tard, mais Reinhard marque un point, sans discussion.",
+    "c": "Subaru"
+  },
+  "25": {
+    "t": "Il enchaîne un circuit dès le premier lancer… Il va vraiment au-delà de ce que j'imaginais.",
+    "c": "Subaru"
+  },
+  "51": {
+    "t": "Attrape-la, Reinhard ! C'est ma dernière stratégie secrète !",
+    "c": "Subaru"
+  },
+  "52": {
+    "t": "Bien sûr que je la prendrai, Subaru. Je suis curieux de voir ce que tu as.",
+    "c": "Reinhard"
+  },
+  "53": {
+    "t": "Voici toute ma puissance… ! Je pince la balle entre mes doigts—",
+    "c": "Subaru"
+  },
+  "54": {
+    "t": "—C'est pour toi ! Ma courbe mortelle !",
+    "c": "Subaru"
+  },
+  "55": {
+    "t": "Ouah, la « balle » a bien courbé !",
+    "c": "Emilia"
+  },
+  "56": {
+    "t": "…Je vois. C'est un bon lancer.",
+    "c": "Reinhard"
+  },
+  "57": {
+    "t": "Avec ça— !",
+    "c": "Subaru"
+  },
+  "58": {
+    "t": "Ho— !",
+    "c": "Reinhard"
+  },
+  "59": {
+    "t": "Q-Quoi ?! Ma courbe mortelle, que je viens d'apprendre en regardant ?!",
+    "c": "Subaru"
+  },
+  "60": {
+    "t": "Ta dernière stratégie secrète s'est fait écraser par une balle rapide !",
+    "c": "Felt"
+  },
+  "61": {
+    "t": "Beurk… J'ai plus d'idées.",
+    "c": "Subaru"
+  },
+  "62": {
+    "t": "Tu abandonnes beaucoup trop vite !",
+    "c": "Felt"
+  },
+  "63": {
+    "t": "…Attends, grand frère, je suis la receveuse, non ? La balle ne s'approche jamais de mon gant.",
+    "c": "Felt"
+  },
+  "64": {
+    "t": "Désolé, mais avec mes lancers pourris, le gant ne sert peut-être même à rien…",
+    "c": "Subaru"
+  },
+  "65": {
+    "t": "Je suis impressionné, Subaru. La trajectoire de la balle a courbé juste devant moi. J'ai été un instant dépité, moi aussi.",
+    "c": "Reinhard"
+  },
+  "66": {
+    "t": "Ça t'a dépité ? Allons donc…",
+    "c": "Subaru"
+  },
+  "67": {
+    "t": "C'était le lancer que tu as appelé « changement de rythme » tout à l'heure, non ?",
+    "c": "Felt"
+  },
+  "68": {
+    "t": "Oui, c'est une technique qui modifie la trajectoire de la balle et surprend l'adversaire. Ça n'a pas marché contre Reinhard, par contre…",
+    "c": "Subaru"
+  },
+  "69": {
+    "t": "Hmm, peut-être que je pourrais apprendre ce lancer aussi.",
+    "c": "Felt"
+  },
+  "70": {
+    "t": "Hé, hé, Felt, tu sous-estimes complètement ce qu'un changement de rythme peut faire. Je me suis beaucoup entraîné pour l'apprendre, tu sais.",
+    "c": "Subaru"
+  },
+  "71": {
+    "t": "…Et il suffit de la lancer comme ça ?",
+    "c": "Felt"
+  },
+  "72": {
+    "t": "Quoi ?! Tu as copié ma courbe après l'avoir vue une seule fois ?",
+    "c": "Subaru"
+  },
+  "73": {
+    "t": "J'ai essayé de la lancer. C'est ça, la sensation qu'il faut ?",
+    "c": "Felt"
+  },
+  "74": {
+    "t": "…Ouais, tu as un vrai talent, Felt. Je n'ai plus rien à t'apprendre. Tu es désormais maître brevetée.",
+    "c": "Subaru"
+  },
+  "76": {
+    "t": "Non, tu vas encore m'apprendre plein de choses, tu sais ?",
+    "c": "Felt"
+  },
+  "26": {
+    "t": "Donc, marquer un point signifie… que c'était bien ? Je suis soulagé que ma technique ne soit pas mauvaise.",
+    "c": "Reinhard"
+  },
+  "27": {
+    "t": "Hah, ne t'enflamme pas. Ce n'est que le premier lancer. Grand frère, la prochaine, compte sur moi !",
+    "c": "Felt"
+  },
+  "28": {
+    "t": "Ouais, collé au mur dès le départ, mais la prochaine fois, c'est moi qui le collerai au mur.",
+    "c": "Subaru"
+  },
+  "29": {
+    "t": "Il faut qu'il comprenne que les ruses du baseball ne s'apprennent pas comme ça !",
+    "c": "Subaru"
+  },
+  "30": {
+    "t": "Elles touchent toutes… !?",
+    "c": "Subaru"
+  },
+  "31": {
+    "t": "Grand frère ! Tu ne voulais pas donner une leçon à Reinhard ?",
+    "c": "Felt"
+  },
+  "32": {
+    "t": "…Non, je l'ai bien comprise. Cette leçon, c'est que Reinhard est l'enfant chéri du baseball.",
+    "c": "Subaru"
+  },
+  "33": {
+    "t": "C'est grand frère qui s'est fait donner une leçon ?!",
+    "c": "Felt"
+  },
+  "34": {
+    "t": "Subaru, désolée. Mais aucune balle n'est partie par ici…",
+    "c": "Emilia"
+  },
+  "35": {
+    "t": "Ne m'excuse pas, ça me brise le cœur ! Bon sang, je ne peux pas emmener Emilia-tan au Koshien… !?",
+    "c": "Subaru"
+  },
+  "36": {
+    "t": "« Koshien » ?",
+    "c": "Emilia"
+  },
+  "37": {
+    "t": "Laisse tomber, oublie. C'était juste pour dire.",
+    "c": "Subaru"
+  },
+  "38": {
+    "t": "Bref, on nous a tant de balles dessus qu'on est à court. Il faut aller les chercher.",
+    "c": "Subaru"
+  },
+  "39": {
+    "t": "—Je les ai toutes, Subaru.",
+    "c": "Reinhard"
+  },
+  "40": {
+    "t": "Rapide !? Il frappait partout sur le terrain, comment as-tu pu toutes les trouver ?",
+    "c": "Subaru"
+  },
+  "41": {
+    "t": "Les balles sont faites pour être utilisées avec soin, après tout. Impossible de les perdre.",
+    "c": "Reinhard"
+  },
+  "42": {
+    "t": "…J'allais aussi lui apprendre à récupérer les balles, mais avec Reinhard, ça ne sert à rien.",
+    "c": "Subaru"
+  },
+  "43": {
+    "t": "Au fait, dans le « baseball », faut-il aller chercher la balle chaque fois qu'on la frappe ?",
+    "c": "Reinhard"
+  },
+  "44": {
+    "t": "Non, chez nous, il y a des stades spécialisés, les terrains de baseball, avec des filets très hauts pour que les balles ne partent pas trop loin.",
+    "c": "Subaru"
+  },
+  "45": {
+    "t": "—Un « terrain de baseball ». Je vois, donc ça existe.",
+    "c": "Reinhard"
+  },
+  "46": {
+    "t": "Eh bien, pour du vrai baseball, il en faut un, mais pour du baseball de rue, un terrain suffit amplement.",
+    "c": "Subaru"
+  },
+  "47": {
+    "t": "Grand frère, les balles sont revenues, mais tu as une chance d'arrêter Reinhard ?",
+    "c": "Felt"
+  },
+  "48": {
+    "t": "Heh… ne t'impatiente pas, Felt. Moi non plus, je n'ai pas tout montré.",
+    "c": "Subaru"
+  },
+  "49": {
+    "t": "Donc tu as encore une carte maîtresse en réserve ?",
+    "c": "Felt"
+  },
+  "50": {
+    "t": "Ouais, un atout dans ma manche. Je voulais le garder pour la vraie bataille, mais je ne me retenus plus.",
+    "c": "Subaru"
+  },
+  "102": {
+    "t": "Je vois. Donc, à présent, il me suffit de lancer la balle et de défendre mon côté, c'est bien ça ?",
+    "c": "Reinhard"
+  },
+  "103": {
+    "t": "C'est vrai, mais cela veut dire que Reinhard jouera en défense tout seul…",
+    "c": "Subaru"
+  },
+  "104": {
+    "t": "Cela ne pose aucun problème. J'ai observé vos déplacements, toi et les autres, et j'ai appris. Je pense pouvoir tout gérer seul.",
+    "c": "Reinhard"
+  },
+  "105": {
+    "t": "Hah, encore ! Ne t'enflamme pas, Reinhard ! Cette fois, je vais bien te rosser !",
+    "c": "Felt"
+  },
+  "106": {
+    "t": "J'accepterai votre défi avec plaisir, Lady Felt.",
+    "c": "Reinhard"
+  },
+  "107": {
+    "t": "Très bien, la première, c'est Felt. Essaie de frapper comme je t'ai appris.",
+    "c": "Subaru"
+  },
+  "108": {
+    "t": "Ouais, une fois qu'il lance la balle, je lui renvoie la batte dessus et je contre-attaque, non ?",
+    "c": "Felt"
+  },
+  "109": {
+    "t": "Ne m'apprends pas des règles aussi sanguinaires !? Renvoie simplement la balle avec la batte, comme une personne normale !",
+    "c": "Subaru"
+  },
+  "110": {
+    "t": "D-D'accord, on fait ça normalement. Je suis prête, alors dépêche-toi, Reinhard.",
+    "c": "Felt"
+  },
+  "111": {
+    "t": "—Oui. Eh bien, à moi de jouer.",
+    "c": "Reinhard"
+  },
+  "112": {
+    "t": "Reinhard tourne le buste. La puissance se rassemble dans la balle…"
+  },
+  "113": {
+    "t": "La balle lancée disparaît soudain de vue,"
+  },
+  "114": {
+    "t": "—Heu… ?",
+    "c": "Felt"
+  },
+  "115": {
+    "t": "…et vient atterrir dans le gant usé de Reinhard."
+  },
+  "116": {
+    "t": "—Un « strike », peut-être ?",
+    "c": "Reinhard"
+  },
+  "117": {
+    "t": "E-Eh bien, je ne l'ai pas vue, mais si tu l'as attrapée là, c'est un strike. Et, euh…",
+    "c": "Subaru"
+  },
+  "118": {
+    "t": "Reinhard… quand est-ce que tu t'es mis derrière Felt ?",
+    "c": "Emilia"
+  },
+  "119": {
+    "t": "Après le lancer. J'ai couru dépasser la balle et je l'ai attrapée en tant que receveur.",
+    "c": "Reinhard"
+  },
+  "120": {
+    "t": "Comment ça, tu as couru dépasser la balle que tu avais lancée toi-même !?",
+    "c": "Subaru"
+  },
+  "121": {
+    "t": "Grrrrrr… !",
+    "c": "Felt"
+  },
+  "123": {
+    "t": "C'est toujours « un strike » ! Allez, lancez la suivante, les salauds !",
+    "c": "Felt"
+  },
+  "124": {
+    "t": "Oui ! Eh bien, je m'occuperai aussi de la suivante.",
+    "c": "Reinhard"
+  },
+  "125": {
+    "t": "—Cela fait quinze retraits d'affilée.",
+    "c": "Reinhard"
+  },
+  "126": {
+    "t": "Pour gagner le match, il me faut vingt-sept « retraits ». Autrement dit, s'il s'agissait d'un match complet, il ne me reste que douze retraits à obtenir.",
+    "c": "Reinhard"
+  },
+  "127": {
+    "t": "Si je continue ainsi, il semble que je puisse lancer encore mieux. Cela te dérangerait si j'essayais ?",
+    "c": "Reinhard"
+  },
+  "128": {
+    "t": "—Ha ! Tu t'es blessé quelque part ?!",
+    "c": "Reinhard"
+  },
+  "129": {
+    "t": "Non... J'étais juste un peu dépassé, c'est tout.",
+    "c": "Subaru"
+  },
+  "130": {
+    "t": "Tu gagnes, Reinhard. Tu es un génie du baseball.",
+    "c": "Subaru"
+  },
+  "131": {
+    "t": "...Il a lancé comme ça, et tu n'as même pas touché la balle une fois.",
+    "c": "Felt"
+  },
+  "132": {
+    "t": "Ouais... La balle était incroyablement rapide, et ça m'a fait sursauter.",
+    "c": "Emilia"
+  },
+  "133": {
+    "t": "Je suis désolé. Il semble que je me sois bien amusé tout seul, en épuisant tout le monde.",
+    "c": "Reinhard"
+  },
+  "134": {
+    "t": "Après tout, il vaudrait mieux que je renonce au baseball—",
+    "c": "Reinhard"
+  },
+  "135": {
+    "t": "—Qu'est-ce que tu racontes donc ?",
+    "c": "Felt"
+  },
+  "136": {
+    "t": "Felt-sama ?",
+    "c": "Reinhard"
+  },
+  "137": {
+    "t": "C'est juste de l'entraînement. Ne te prends pas pour un juste parce que tu as gagné.",
+    "c": "Felt"
+  },
+  "138": {
+    "t": "Je m'entraîne dur et je te ferai manger de la terre au match !",
+    "c": "Felt"
+  },
+  "139": {
+    "t": "Ouais, tout comme le disait Felt. C'est vrai qu'on a perdu aujourd'hui. Mais le fait qu'on a progressé, ça veut dire qu'on ne sait pas comment le match va se terminer.",
+    "c": "Subaru"
+  },
+  "140": {
+    "t": "En plus — le baseball, c'est un jeu à neuf joueurs.",
+    "c": "Subaru"
+  },
+  "141": {
+    "t": "Réunissons quelques coéquipiers et éliminons Reinhard à neuf joueurs !",
+    "c": "Subaru"
+  },
+  "142": {
+    "t": "C'est exact ! Ne te prends pas pour un juste parce que tu as battu trois personnes !",
+    "c": "Felt"
+  },
+  "143": {
+    "t": "Mais bon, notez qu'ils n'ont qu'un seul joueur, vous savez !",
+    "c": "Subaru"
+  },
+  "144": {
+    "t": "J'ai beaucoup aimé bouger aussi ! Reinhard, je m'entraîne dur, alors faisons un match !",
+    "c": "Emilia"
+  },
+  "145": {
+    "t": "— Felt-sama, Emilia-sama, Subaru.",
+    "c": "Reinhard"
+  },
+  "146": {
+    "t": "Merci. Je serais heureux de pouvoir jouer dans le match aussi.",
+    "c": "Reinhard"
+  },
+  "147": {
+    "t": "Hah, bien sûr.",
+    "c": "Felt"
+  },
+  "148": {
+    "t": "Le match aura lieu dans une semaine. Entraîne ton bras d'ici là.",
+    "c": "Subaru"
+  },
+  "149": {
+    "t": "D'accord, c'est tout pour aujourd'hui ! Je dirai au revoir en dernier, donc tout le monde range.",
+    "c": "Subaru"
+  },
+  "150": {
+    "t": "—Merci à tous !",
+    "c": "Tout le monde"
+  },
+  "77": {
+    "t": "Bref, je m'étais acheté une belle arme. Vous importe si je tente de l'essayer un peu ?",
+    "c": "Felt"
+  },
+  "78": {
+    "t": "Ouais, si tu arrives à le prendre du premier coup, peut-être lancerais-tu mieux que moi.",
+    "c": "Subaru"
+  },
+  "79": {
+    "t": "Alors Felt-sama va lancer le ballon cette fois ?",
+    "c": "Reinhard"
+  },
+  "80": {
+    "t": "Quoi, tu as plainte ?",
+    "c": "Felt"
+  },
+  "81": {
+    "t": "Non, je n'ai aucune plainte. En tant que frappeur, je répondrai au lancer de Felt-sama avec tout mon âme.",
+    "c": "Reinhard"
+  },
+  "82": {
+    "t": "D'ailleurs—",
+    "c": "Reinhard"
+  },
+  "83": {
+    "t": "...Quoi ?",
+    "c": "Felt"
+  },
+  "84": {
+    "t": "Avoir Felt-sama à mes côtés remplit mon cœur de... telle excitation.",
+    "c": "Reinhard"
+  },
+  "85": {
+    "t": "...Huh ? Qu'est-ce que tu deviens bizarre ? Je te défie en duel avec mes lancers !",
+    "c": "Felt"
+  },
+  "86": {
+    "t": "Oui, s'il te plaît.",
+    "c": "Reinhard"
+  },
+  "87": {
+    "t": "...Hey, Emilia. Qu'en penses-tu de Reinhard ici ?",
+    "c": "Subaru"
+  },
+  "88": {
+    "t": "Ouais. Il a l'air de s'amuser autant. Je pense que c'est la première fois que je le vois comme ça.",
+    "c": "Emilia"
+  },
+  "89": {
+    "t": "La stratégie du 'Burning' semble bien se passer, ce qui est super. Si y a un problème, c'est que—",
+    "c": "Subaru"
+  },
+  "90": {
+    "t": "Quoi ?!",
+    "c": "Felt"
+  },
+  "91": {
+    "t": "Les lancers de Subaru étaient corrects, mais ceux de Felt-sama sont tranchants et impressionnants aussi. Si je me détends même un instant, je pourrais complètement manquer ma frappe.",
+    "c": "Reinhard"
+  },
+  "92": {
+    "t": "G-Gu... C'est une pique contre moi, sale type ?! Encore ! Une fois de plus !",
+    "c": "Felt"
+  },
+  "93": {
+    "t": "Certainement !",
+    "c": "Reinhard"
+  },
+  "94": {
+    "t": "Le but, c'est que nos lancers ne marcheront pas contre Reinhard.",
+    "c": "Subaru"
+  },
+  "95": {
+    "t": "Putain ! Il a repoussé chaque lancer de moi !",
+    "c": "Felt"
+  },
+  "96": {
+    "t": "Bon, on a encore du temps avant le vrai match, donc ne te sens pas si mal, Felt.",
+    "c": "Subaru"
+  },
+  "97": {
+    "t": "Ouais, et Felt-chan, tu deviens de plus en plus bonne pour lancer.",
+    "c": "Emilia"
+  },
+  "98": {
+    "t": "Putain, tu vas m'entraîner plus tard. Je ne vais pas accepter de perdre comme ça !",
+    "c": "Felt"
+  },
+  "99": {
+    "t": "Comment va Reinhard ? A-t-il pris le coup de batteur ?",
+    "c": "Subaru"
+  },
+  "100": {
+    "t": "Je ne dirais pas avoir maîtrisé, mais je pense avoir senti quelques astuces.",
+    "c": "Reinhard"
+  },
+  "101": {
+    "t": "C'est effrayant qu'il n'ait pas maîtrisé ça même avec ça... Bref, on change de côté prochainement ?",
+    "c": "Subaru"
+  }
+}

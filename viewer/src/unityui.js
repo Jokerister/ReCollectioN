@@ -45,6 +45,19 @@ export async function loadUI() {
     ...Object.values(FONT_MAP).map(loadFont),
     ...Object.values(CYR_FONT_MAP).map(n => loadFont(n).catch(() => {})),
   ]);
+  // Keep the original face and punctuation. Both atlases use 37-unit glyph metrics.
+  for (const [face, fallback] of Object.entries(CYR_FONT_MAP)) {
+    const font = PIXI.BitmapFont.available[face];
+    const latin = PIXI.BitmapFont.available[fallback];
+    if (!font || !latin || font.size !== latin.size) continue;
+    for (const ch of 'œŒŸōū') {
+      const cp = ch.codePointAt(0);
+      if (latin.chars[cp]) font.chars[cp] ??= latin.chars[cp];
+    }
+    font.chars[0x00a0] ??= font.chars[32];
+    font.chars[0x202f] ??= font.chars[32];
+    font.chars[0x2011] ??= font.chars[45];
+  }
 }
 
 export async function loadPrefab(name) {

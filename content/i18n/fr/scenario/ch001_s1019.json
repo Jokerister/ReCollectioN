@@ -1,0 +1,765 @@
+{
+  "112": {
+    "t": "……",
+    "c": "Subaru"
+  },
+  "105": {
+    "t": "Ferri-chan est une chevalière, après tout. Si je repère un inconnu en ville, je dois le vérifier.",
+    "c": "Fille aux oreilles de chat"
+  },
+  "106": {
+    "t": "C'est dur, ça ! Je suis vraiment aussi suspect que ça ?",
+    "c": "Subaru"
+  },
+  "107": {
+    "t": "...Tu vas vraiment bien, hein ?",
+    "c": "Ferri-chan"
+  },
+  "108": {
+    "t": "M-moi, Subaru Natsuki, je jure devant les cieux que je n'ai rien fait de mal !",
+    "c": "Subaru"
+  },
+  "109": {
+    "t": "Tu es définitivement un type bizarre, mais je suppose que tu n'est pas suspect...",
+    "c": "Ferri-chan"
+  },
+  "110": {
+    "t": "Bon, ça ira alors. Ne fais rien de trop louche. Ciao.",
+    "c": "Ferri-chan"
+  },
+  "111": {
+    "t": "Ouais, désolée de t'avoir fait de la peine !",
+    "c": "Subaru"
+  },
+  "113": {
+    "t": "Ferri-chan, c'était, hein ? La fille aux oreilles de chat. Se demander si elle est chevalière... on ne peut pas juger à l'apparence.",
+    "c": "Subaru"
+  },
+  "114": {
+    "t": "Bon, ça ne me concerne pas. Bref, je ferais mieux de rentrer vite !",
+    "c": "Subaru"
+  },
+  "115": {
+    "t": "—Subaru et la fille aux cheveux d'argent parcourent la ville à la recherche de celui qui a volé l'insigne. Mais ils ne trouvent aucune piste, et ils sont épuisés, corps et âme..."
+  },
+  "116": {
+    "t": "—Rue principale de la Capitale royale, en journée"
+  },
+  "117": {
+    "t": "Je me suis la grande gueule tout à l'heure, mais cette ville est bien trop grande pour y trouver quoi que ce soit, non ?",
+    "c": "Subaru"
+  },
+  "118": {
+    "t": "Eh bien, c'est la Capitale royale du Royaume de Lugunica. C'est naturel qu'elle soit grande et bondée, non ?",
+    "c": "Fille aux cheveux argentés"
+  },
+  "119": {
+    "t": "...Attends, tu ne savais même pas où tu étais ? Euh...",
+    "c": "Fille aux cheveux argentés"
+  },
+  "120": {
+    "t": "Tiens, on ne s'est même pas encore présenté. On se présente ?",
+    "c": "Chaton parlant"
+  },
+  "121": {
+    "t": "C'est vrai que tu as raison. Dans ce cas, laisse-moi aller le premier !",
+    "c": "Subaru"
+  },
+  "122": {
+    "t": "Je m'appelle Subaru Natsuki ! Ignorant, sot et éternellement fauché ! Enchanté !",
+    "c": "Subaru"
+  },
+  "123": {
+    "t": "Rien qu'à l'entendre, on dirait que tu es dans une situation désespérée. Ouais, et moi, c'est Puck. Enchantée, moi aussi.",
+    "c": "Chaton parlant"
+  },
+  "124": {
+    "t": "C'est vraiment rare de voir quelqu'un interagir avec un esprit aussi naturellement. Et en parlant de rareté, pas seulement ton nom, mais tes cheveux noirs et tes yeux noirs aussi...",
+    "c": "Fille aux cheveux argentés"
+  },
+  "125": {
+    "t": "Aussi, je n'ai jamais vu de vêtements comme les tiens, mais ils sont bien faits... D'où viens-tu ?",
+    "c": "Fille aux cheveux argentés",
+    "b": [
+      [
+        "Répondre par un cliché",
+        "En suivant ce schéma, je dirais une petite nation insulaire à l'est."
+      ],
+      [
+        "Répondre honnêtement",
+        "Je suis un voyageur, et je me suis simplement retrouvé ici par hasard."
+      ]
+    ]
+  },
+  "126": {
+    "t": "Je m'en doutais, tu es un voyageur. Pourtant...",
+    "c": "Fille aux cheveux argentés"
+  },
+  "127": {
+    "t": "Tu ne sais pas où tu es, tu n'as pas d'argent, tu ne sais pas lire la langue, et tu n'as personne sur qui compter.",
+    "c": "Fille aux cheveux argentés"
+  },
+  "128": {
+    "t": "Pourrait-il être que tu sois dans une position encore plus dangereuse que moi... ? Euh, Subaru, c'est bien ça ?",
+    "c": "Fille aux cheveux argentés"
+  },
+  "129": {
+    "t": "Ah ? Ah, oui, c'est mon nom.",
+    "c": "Subaru"
+  },
+  "130": {
+    "t": "Laissons ça de côté, en te regardant maintenant, on dirait que tu as pas mal entraîné ton corps, Subaru.",
+    "c": "Puck"
+  },
+  "131": {
+    "t": "Mais tes muscles ne semblent pas venir du travail. Subaru, tu dois venir d'une très bonne famille, non ?",
+    "c": "Fille aux cheveux argentés"
+  },
+  "132": {
+    "t": "Tes doigts aussi, ils sont si beaux. Ce ne sont pas les mains de quelqu'un qui mène une vie ordinaire.",
+    "c": "Fille aux cheveux argentés",
+    "b": [
+      [
+        "La taquiner",
+        "Whoa, hey, attends... Être touchée comme ça fait battre mon cœur..."
+      ],
+      [
+        "Rester humble",
+        "Non, je viens vraiment d'une famille ordinaire de la classe moyenne..."
+      ]
+    ]
+  },
+  "133": {
+    "t": "Une famille ordinaire, de la classe moyenne... Vraiment ? Alors je me suis encore trompée...",
+    "c": "Fille aux cheveux argentés"
+  },
+  "134": {
+    "t": "Ah, ne sois pas si abattue. Ce n'est pas comme si tu avais dit quelque chose de mal.",
+    "c": "Subaru"
+  },
+  "135": {
+    "t": "Oh, au fait, j'ai entendu le nom de ton chat, mais pas le tien encore.",
+    "c": "Subaru"
+  },
+  "136": {
+    "t": "Mon nom ?",
+    "c": "Fille aux cheveux argentés"
+  },
+  "137": {
+    "t": "Ouais.",
+    "c": "Subaru"
+  },
+  "138": {
+    "t": "Je suis—",
+    "c": "Fille aux cheveux argentés"
+  },
+  "139": {
+    "t": "—Satella.",
+    "c": "Fille aux cheveux argentés"
+  },
+  "140": {
+    "t": "Ah ?",
+    "c": "Subaru"
+  },
+  "141": {
+    "t": "Je n'ai pas de nom de famille. Tu peux m'appeler Satella.",
+    "c": "Satella"
+  },
+  "142": {
+    "t": "Je vois, Satella. —Ouais ! C'est un super nom !",
+    "c": "Subaru"
+  },
+  "143": {
+    "t": "Hein... ?",
+    "c": "Satella"
+  },
+  "144": {
+    "t": "Tu as mauvais goût...",
+    "c": "Puck"
+  },
+  "145": {
+    "t": "Y a un problème ?",
+    "c": "Subaru"
+  },
+  "146": {
+    "t": "Non, c'est juste... J'ai été un peu surprise.",
+    "c": "Satella"
+  },
+  "147": {
+    "t": "Hein ? J'ai dit quelque chose de surprenant ?",
+    "c": "Subaru"
+  },
+  "148": {
+    "t": "Ne t'en fais pas, c'est bon. C'est, euh, rien d'important.",
+    "c": "Satella"
+  },
+  "150": {
+    "t": "Je vois... Bon, reprenons nos recherches !",
+    "c": "Subaru"
+  },
+  "151": {
+    "t": "Oui, faisons ça.",
+    "c": "Satella"
+  },
+  "152": {
+    "t": "—? Juste en touchant ma main, quel garçon étrange.",
+    "c": "Fille aux cheveux argentés"
+  },
+  "153": {
+    "t": "En regardant la carte du monde, Lugunica est le pays le plus à l'est, donc il n'y a rien à l'est de ce pays...",
+    "c": "Fille aux cheveux argentés"
+  },
+  "154": {
+    "t": "Pas possible, sérieux !? Alors c'est le bout de l'est !? Zipang !?",
+    "c": "Subaru"
+  },
+  "155": {
+    "t": "Choquée... ? Je pige pas trop, mais désolée d'avoir douté de toi.",
+    "c": "Fille aux oreilles de chat"
+  },
+  "156": {
+    "t": "P-pourquoi tu aurais un truc aussi dangereux ! ...Je rigole, ça a juste l'air d'être un objet un peu inhabituel.",
+    "c": "Fille aux oreilles de chat"
+  },
+  "157": {
+    "t": "Euh... on dirait que tu es juste tombé, non... ?",
+    "c": "Fille aux cheveux argentés"
+  },
+  "158": {
+    "t": "Argh... J'ai l'air tellement pathétique...",
+    "c": "Subaru"
+  },
+  "159": {
+    "t": "Mais, oui, je comprends. Tu veux dire que tu ne sais pas lire, c'est ça ?",
+    "c": "Fille aux cheveux argentés"
+  },
+  "160": {
+    "t": "Tu cherches quelque chose ? Désolé, mais essaie de demander à quelqu'un d'autre !",
+    "c": "Client demi-homme"
+  },
+  "161": {
+    "t": "Tu cherches quelqu'un ? J'aimerais bien entendre les détails, mais je suis occupé là. Si tu vas au poste de garde, les gardes devraient pouvoir t'aider.",
+    "c": "Homme bien habillé"
+  },
+  "162": {
+    "t": "Hé, attends une seconde... Allez, tu pourrais au moins t'arrêter un instant.",
+    "c": "Subaru"
+  },
+  "163": {
+    "t": "Oh... quand tu le dis comme ça... Mais pourquoi ? J'ai dit que ça faisait partie de la compensation...",
+    "c": "Fille aux cheveux argentés"
+  },
+  "164": {
+    "t": "Tu es bien insistante, hein... Mais je ne pense pas que « peut-être » soit très fiable...",
+    "c": "Fille aux cheveux argentés"
+  },
+  "165": {
+    "t": "Ah, j'ai mal formulé ça. Désolé. Je le jure, sans un seul mensonge, par le ciel et la terre, j'ai vu le visage du coupable.",
+    "c": "Subaru"
+  },
+  "166": {
+    "t": "...Oh, c'est...",
+    "c": "Fille aux cheveux argentés"
+  },
+  "167": {
+    "t": "Hmm, donc tu m'as entendu. Mais tes blessures sont guéries, non ? Au fait, je ne t'ai rien dit, tu sais.",
+    "c": "Chaton parlant"
+  },
+  "168": {
+    "t": "Miaou, quelle réaction froide.",
+    "c": "Chaton parlant"
+  },
+  "169": {
+    "t": "Puck, t'as fini ?",
+    "c": "Fille aux cheveux argentés"
+  },
+  "1": {
+    "t": "—Après que la fille aux cheveux d'argent et le chaton ont mis les voyous en fuite, Subaru s'est évanoui de soulagement. Et maintenant, alors qu'il reprend enfin conscience..."
+  },
+  "2": {
+    "t": "—Allée arrière du Royaume, journée"
+  },
+  "3": {
+    "t": "Ah, tu es réveillé ?",
+    "c": "???"
+  },
+  "4": {
+    "t": "…Ma tête… est-elle sur les genoux de quelqu'un ? Hein, les jolies filles sont plus poilues que je pensais… Attends, ça peut pas être ça !",
+    "c": "Subaru"
+  },
+  "5": {
+    "t": "C'est un geste classe de te laisser passer ton temps heureux jusqu'à ce que tu te réveilles.",
+    "c": "Chaton parlant"
+  },
+  "6": {
+    "t": "Le chaton d'avant... non, un gros chat... ?",
+    "c": "Subaru",
+    "b": [
+      [
+        "Déçu que ce soit un chat",
+        "...Pour commencer, arrête ce fausset agaçant. Impossible de confondre un chat avec une héroïne."
+      ],
+      [
+        "Un chat, pourquoi pas",
+        "...Oh, c'est en fait... Waouh, c'est le bonheur pur. C'est quoi ce plaisir ? Je comprends pourquoi on voudrait aimer un chat jusqu'à le rendre chauve."
+      ]
+    ]
+  },
+  "7": {
+    "t": "Héhé, quand t'es aussi content, ça vaut le coup d'avoir grandi à cette taille.",
+    "c": "Chaton parlant"
+  },
+  "8": {
+    "t": "Puck, t'as fini ?",
+    "c": "Fille aux cheveux argentés"
+  },
+  "9": {
+    "t": "Hein, c'est toi... Ah oui, c'est toi qui m'as sauvé...",
+    "c": "Subaru"
+  },
+  "10": {
+    "t": "Désolé pour ça. On dirait que tu es restée avec moi jusqu'à ce que je me réveille...",
+    "c": "Subaru"
+  },
+  "11": {
+    "t": "Ne te méprends pas. J'avais juste quelque chose à te demander. Te soigner n'était que pour ça.",
+    "c": "Fille aux cheveux argentés"
+  },
+  "12": {
+    "t": "Du coup, tu devras me le rendre comme il faut.",
+    "c": "Fille aux cheveux argentés",
+    "b": [
+      [
+        "Réfléchir",
+        "C'est pas... juste une demande normale en faisant semblant de me rendre un énorme service ?"
+      ],
+      [
+        "Déprimer",
+        "Je vois... ouais, c'est logique. Avant de m'évanouir, j't'ai entendue dire : « Je te sauverai pas, c'est sûr »..."
+      ]
+    ]
+  },
+  "13": {
+    "t": "C'est pas vrai. C'est un ordre unilatéral.",
+    "c": "Fille aux cheveux argentés"
+  },
+  "14": {
+    "t": "Tu dis ça, mais c'est quoi la réalité ? Partenaire, M. Puck ?",
+    "c": "Subaru"
+  },
+  "15": {
+    "t": "Fufu. T'as l'œil vif.",
+    "c": "Chaton parlant"
+  },
+  "17": {
+    "t": "Puck ! Bref, on est pressés ! Réponds à la question.",
+    "c": "Fille aux cheveux argentés"
+  },
+  "18": {
+    "t": "Tu sais quelque chose sur l'insigne volé ? Il a une gemme au centre et fait à peu près la taille d'une paume...",
+    "c": "Fille aux cheveux argentés"
+  },
+  "19": {
+    "t": "Hein, déjà-vu ? Désolé, mais je ne pense pas avoir la moindre piste.",
+    "c": "Subaru"
+  },
+  "20": {
+    "t": "Je vois. Alors on n'y peut rien.",
+    "c": "Fille aux cheveux argentés"
+  },
+  "21": {
+    "t": "Elle était censée être occupée à chercher son insigne volé, et pourtant elle l'a sauvé. Subaru n'a pas pu répondre à la question de la fille..."
+  },
+  "22": {
+    "t": "—Allée arrière du Royaume, journée"
+  },
+  "23": {
+    "t": "Je suis vraiment désolé de t'avoir causé des ennuis avec mon traitement, et je n'ai aucun indice à te proposer.",
+    "c": "Subaru"
+  },
+  "24": {
+    "t": "Tu n'as pas à t'excuser.",
+    "c": "Fille aux cheveux argentés"
+  },
+  "25": {
+    "t": "Tu m'as bien donné l'information selon laquelle tu ne sais rien, non ? J'ai déjà reçu mon paiement pour le traitement.",
+    "c": "Fille aux cheveux argentés"
+  },
+  "26": {
+    "t": "Bon, je suis pressée, je vais donc m'en aller. Ce n'est pas par inquiétude, mais par précaution : il est dangereux d'entrer seul dans des ruelles aussi désertes.",
+    "c": "Fille aux cheveux argentés"
+  },
+  "27": {
+    "t": "La prochaine fois que tu te retrouverais dans une situation semblable, je n'aurais aucune raison de te sauver. Alors, n'y compte pas.",
+    "c": "Fille aux cheveux argentés"
+  },
+  "28": {
+    "t": "...Euh...",
+    "c": "Subaru"
+  },
+  "29": {
+    "t": "Désolé pour ça. Elle n'est pas très franche, notre gamine. Ne lui en veux pas.",
+    "c": "Chaton parlant"
+  },
+  "30": {
+    "t": "Pas très franche... c'est presque un euphémisme.",
+    "c": "Subaru"
+  },
+  "31": {
+    "t": "On lui a volé quelque chose de précieux et elle était pressée, et pourtant elle m'a quand même sauvé...",
+    "c": "Subaru"
+  },
+  "32": {
+    "t": "Et pour couronner le tout, pour m'empêcher de me sentir redevable envers une inconnue, elle a essayé de me couvrir avec une maladresse totale...",
+    "c": "Subaru"
+  },
+  "33": {
+    "t": "Vivre comme ça, c'est une énorme perte pour elle !",
+    "c": "Subaru"
+  },
+  "34": {
+    "t": "—Quartier commercial de la capitale royale, en journée"
+  },
+  "35": {
+    "t": "Hé ! Attends-moi !",
+    "c": "Subaru"
+  },
+  "36": {
+    "t": "Quoi ? Je te préviens, je ne peux te consacrer plus de temps que ça.",
+    "c": "Fille aux cheveux argentés"
+  },
+  "37": {
+    "t": "Tu montres un peu votre bon côté, non ?!",
+    "c": "Subaru"
+  },
+  "38": {
+    "t": "Mais tu as dit que tu ne savais rien...",
+    "c": "Fille aux cheveux argentés",
+    "b": [
+      [
+        "Insister avec modération",
+        "Euh... bon, c'est vrai. Mais deux têtes valent mieux qu'une, non ? D'ailleurs, je crois avoir vu le visage du coupable !"
+      ],
+      [
+        "Insister fermement",
+        "D'accord, je ne connais ni le nom du voleur ni son origine, mais au moins j'ai sa tête en mémoire ! Je le reconnaîtrai si je le revois !"
+      ]
+    ]
+  },
+  "39": {
+    "t": "Tu te souviens de son visage... C'est vrai ? Puis-je te faire confiance ?",
+    "c": "Fille aux cheveux argentés"
+  },
+  "40": {
+    "t": "C'est la pure vérité, aussi évident que le fait que je sois fauché.",
+    "c": "Subaru"
+  },
+  "41": {
+    "t": "—Quel être bizarre. Je te le dis, je ne peux vraiment pas te donner de récompense.",
+    "c": "Fille aux cheveux argentés"
+  },
+  "42": {
+    "t": "T'en fais pas, je n'ai pas besoin de récompense. Si c'est pour quelque chose, c'est pour te remercier. C'est pour ça que je veux aider.",
+    "c": "Subaru"
+  },
+  "43": {
+    "t": "Je n'ai rien fait qui mérite qu'on me remercie. Je t'ai dit, j'ai déjà reçu mon paiement pour la blessure.",
+    "c": "Fille aux cheveux argentés",
+    "b": [
+      [
+        "Insister avec émotion",
+        "Je veux t'aider aussi pour mon propre compte !"
+      ],
+      [
+        "Insister avec logique",
+        "Non, non, je te dois plus que ça ! Le paiement pour la blessure, c'est une chose, mais me sauver de ces voyous, c'en est une autre !"
+      ]
+    ]
+  },
+  "44": {
+    "t": "Pour... ton propre compte ? Ce que tu dis n'a aucun sens... Pourquoi aller jusque-là ?",
+    "c": "Fille aux cheveux argentés"
+  },
+  "45": {
+    "t": "Eh bien, mon objectif. ...Voyons un peu... Oui ! Une bonne action par jour !",
+    "c": "Subaru"
+  },
+  "46": {
+    "t": "Une bonne action par jour ?",
+    "c": "Fille aux cheveux argentés"
+  },
+  "47": {
+    "t": "Oui, faire une bonne action par jour. Et quand tu meurs, tu monts au ciel. Et là-bas, tu peux profiter d'une vie de rêve, à manger et à dormir.",
+    "c": "Subaru"
+  },
+  "48": {
+    "t": "Donc je t'aide par intérêt égoïste.",
+    "c": "Subaru"
+  },
+  "49": {
+    "t": "Il parle bien de cette gamine, mais je ne sens aucune malveillance, donc je pense qu'on peut accepter, je suppose.",
+    "c": "Chaton parlant"
+  },
+  "50": {
+    "t": "...Je comprends. Mais vraiment, je ne peux pas te donner de récompense.",
+    "c": "Fille aux cheveux argentés"
+  },
+  "51": {
+    "t": "Ouais, moi aussi je veux vraiment te remercier. Ça va. Laisse-moi faire !",
+    "c": "Subaru"
+  },
+  "52": {
+    "t": "Aïe, ça va... Alors, qu'est-ce que tu comptes faire en premier ?",
+    "c": "Fille aux cheveux argentés",
+    "b": [
+      [
+        "Dans la rue",
+        "Interrogeons un maximum de gens dans la rue passante."
+      ],
+      [
+        "À la taverne",
+        "Allons dans un endroit comme une taverne, où l'information circule."
+      ]
+    ]
+  },
+  "53": {
+    "t": "Demander autour... Oui, c'est logique. Très bien, direction la rue principale.",
+    "c": "Fille aux cheveux argentés"
+  },
+  "54": {
+    "t": "—Le seul indice pour retrouver l'insigne volé est l'apparence du coupable que Subaru a vue. S'appuyant sur si peu d'éléments, Subaru et les autres lancent leurs recherches, mais..."
+  },
+  "55": {
+    "t": "—Rue principale de la Capitale royale, en journée"
+  },
+  "56": {
+    "t": "Bon, retrouver le coupable, c'est bien beau, mais cette gamine tout à l'heure avait l'air d'avoir plus d'évasion que d'attaque.",
+    "c": "Subaru"
+  },
+  "57": {
+    "t": "À en juger par là, elle est probablement plus jeune que moi, donc quelqu'un de son âge ou plus jeune devrait savoir quelque chose.",
+    "c": "Subaru"
+  },
+  "58": {
+    "t": "Je devrais sans doute demander à un gamin.",
+    "c": "Subaru",
+    "b": [
+      [
+        "Un type flashy",
+        "Excusez-moi, vous avez un instant ?"
+      ],
+      [
+        "Un type bien habillé",
+        "Excusez-moi, je cherche quelqu'un..."
+      ]
+    ]
+  },
+  "59": {
+    "t": "Hmm ? Tu me parles à moi ? Quoi donc, gamin ?",
+    "c": "Homme aux vêtements voyants"
+  },
+  "60": {
+    "t": "En fait, je cherche quelqu'un. Cheveux blonds courts, jusqu'au menton environ. Une dent de travers comme charme. Tu la connais ?",
+    "c": "Subaru"
+  },
+  "62": {
+    "t": "Nan, ça ne me dit rien. Mais avec une gamine aussi petite, ça va être dur de la trouver dans une foule pareille, non ?",
+    "c": "Homme aux vêtements voyants"
+  },
+  "63": {
+    "t": "—Ugh, ça ne marche pas, faisons une pause ! Il y a trop de monde dans la rue principale, c'est impossible. Les gens ne retiennent pas les visages aussi bien qu'on pourrait le croire.",
+    "c": "Subaru"
+  },
+  "64": {
+    "t": "Je vois, c'est difficile... Alors, essayons de changer d'endroit ?",
+    "c": "Fille aux cheveux argentés"
+  },
+  "65": {
+    "t": "Ouais. Essayons cette route assez large, là-bas, ou peut-être au coin de la rue, à l'intersection.",
+    "c": "Subaru"
+  },
+  "66": {
+    "t": "Oui, faisons ça.",
+    "c": "Fille aux cheveux argentés"
+  },
+  "68": {
+    "t": "Hmm, on pourrait entendre des informations suspectes dans une taverne, mais...",
+    "c": "Chaton parlant"
+  },
+  "69": {
+    "t": "Si tu comptes emmener ma gamine dans un endroit pareil, il faudra que tu te serves de bouclier humain contre les voyous, je suppose.",
+    "c": "Chaton parlant"
+  },
+  "70": {
+    "t": "—Le seul indice pour retrouver l'insigne volé est la mémoire de Subaru. Les deux commencent leurs recherches, mais Subaru comprend la langue sans pouvoir lire le texte..."
+  },
+  "71": {
+    "t": "—Coin de rue de la capitale royale, en journée"
+  },
+  "72": {
+    "t": "(Q-que dois-je faire ?)",
+    "c": "Subaru"
+  },
+  "73": {
+    "t": "Quel est le problème ? Tu ne cherchais pas une taverne ?",
+    "c": "Chaton parlant"
+  },
+  "74": {
+    "t": "Hein ? Ah, o-oui, c'est vrai.",
+    "c": "Subaru"
+  },
+  "75": {
+    "t": "(Je ne sais pas lire, donc je ne peux même pas lire les enseignes.)",
+    "c": "Subaru"
+  },
+  "76": {
+    "t": "Hein ? Est-ce que tu ne saurais pas lire ?",
+    "c": "Chaton parlant"
+  },
+  "77": {
+    "t": "N-non, ce n'est pas du tout ça !",
+    "c": "Subaru"
+  },
+  "78": {
+    "t": "Euh... Trouvé, trouvé ! Ce symbole sur l'enseigne, c'est definitely une taverne !",
+    "c": "Subaru"
+  },
+  "79": {
+    "t": "Excusez-moi !",
+    "c": "Subaru"
+  },
+  "80": {
+    "t": "C'est un établissement réservé aux demi-humains. Tu ne sais pas lire l'enseigne à l'entrée ?",
+    "c": "Client demi-homme",
+    "b": [
+      [
+        "S'excuser et partir",
+        "D-désolé, je n'avais aucune mauvaise intention."
+      ],
+      [
+        "S'insister pour entrer",
+        "Ah, désolé, c'est ma faute, excusez-moi. Mais du coup, puis-je vous demander un service ? Je cherche quelque chose..."
+      ]
+    ]
+  },
+  "81": {
+    "t": "Si tu ne comprends pas, dégage d'ici—!!",
+    "c": "Client demi-homme"
+  },
+  "83": {
+    "t": "Ah, attention ! C'est un canal—",
+    "c": "Fille aux cheveux argentés"
+  },
+  "84": {
+    "t": "Glou, glou, glou...",
+    "c": "Subaru"
+  },
+  "85": {
+    "t": "À tel point être surpris qu'on perde l'équilibre et tombe dans un canal... Tu as un talent pour la clownerie, je suppose.",
+    "c": "Chaton parlant",
+    "b": [
+      [
+        "S'inquiéter des bagages",
+        "Whoa, mes sacs sont trempés jusqu'aux oreilles !"
+      ],
+      [
+        "Faire comme si de rien n'était",
+        "J'avais juste envie de faire un petit bain..."
+      ]
+    ]
+  },
+  "86": {
+    "t": "Il n'y avait rien dans tes bagages qui ne pouvait pas mouiller ?",
+    "c": "Fille aux cheveux argentés"
+  },
+  "87": {
+    "t": "Non, ça devrait tenir. Mais j'aimerais sécher un peu mes vêtements et mes sacs.",
+    "c": "Subaru"
+  },
+  "88": {
+    "t": "Oui, ce serait mieux. Dans ce cas, je vais demander autour de chez nous pendant que tu t'occupes de ça.",
+    "c": "Fille aux cheveux argentés"
+  },
+  "89": {
+    "t": "—Subaru est tombé dans le canal et son sac de supermarché a pris l'eau, mais l'intérieur semble avoir été épargné. Subaru a poussé un soupir de soulagement, mais..."
+  },
+  "90": {
+    "t": "—Coin de rue de la capitale royale, en journée"
+  },
+  "91": {
+    "t": "L'eau... n'est pas entrée. Ouf, ça a failli être mauvais.",
+    "c": "Subaru"
+  },
+  "92": {
+    "t": "Hmm~ ? N'aurais-je pas entendu un drôle de bruit, un bruit auquel je ne suis pas habituée ?",
+    "c": "Fille aux oreilles de chat"
+  },
+  "93": {
+    "t": "Oh ! Ces oreilles tout douillettes ! Une queue à la longueur parfaite ! Une beast-girl aux oreilles de chat vient d'apparaître !",
+    "c": "Subaru"
+  },
+  "94": {
+    "t": "Franchement... c'est quoi cette réaction exagérée ? Les oreilles de chat, ce n'est pas vraiment rare dans la Capitale royale, tu sais.",
+    "c": "Fille aux oreilles de chat"
+  },
+  "95": {
+    "t": "C'-c'est vrai, désolé. C'est normal ici. Pardon, pardon, ignore-moi.",
+    "c": "Subaru"
+  },
+  "96": {
+    "t": "Fixe~",
+    "c": "Fille aux oreilles de chat"
+  },
+  "97": {
+    "t": "Ah, qu'est-ce qu'il y a ?",
+    "c": "Subaru"
+  },
+  "98": {
+    "t": "Cette chose que tu as, je ne l'ai jamais vue, mais elle n'est pas dangereuse, hein ?",
+    "c": "Fille aux oreilles de chat",
+    "b": [
+      [
+        "Répondre honnêtement",
+        "Si si. Il y a juste de la nourriture dedans."
+      ],
+      [
+        "La faire flipper",
+        "En fait, si tu la choques, elle fait BOUM ! ...Et toi, tu aurais fait quoi si ça avait explosé ?"
+      ]
+    ]
+  },
+  "99": {
+    "t": "Hmm, c'est étrange quand même. Je n'ai jamais vu un sac dans ce matériau, dans la Capitale royale.",
+    "c": "Fille aux oreilles de chat"
+  },
+  "100": {
+    "t": "Eh bien, oui. C'est quelque chose que j'ai rapporté de mon village... c'est spécial, on peut dire. Je ne pense pas qu'on en voie par ici.",
+    "c": "Subaru"
+  },
+  "101": {
+    "t": "Spécial, hein~. C'est si rare que ça ?",
+    "c": "Fille aux oreilles de chat"
+  },
+  "102": {
+    "t": "Compte dessus ! Il est léger, solide, et en plus il résiste à l'eau même sous une pluie battante. Crois-le ou non, c'est un objet pratique et excellent.",
+    "c": "Subaru"
+  },
+  "103": {
+    "t": "Je vois. Entre les vêtements que tu portes et tes affaires, tout était si inhabituel que ça m'inquiétait un peu, mais ça n'a l'air de rien. Je suis rassurée.",
+    "c": "Fille aux oreilles de chat",
+    "b": [
+      [
+        "Se plaindre un peu",
+        "Je sais bien que j'ai un regard dur, mais qu'on me prenne pour quelqu'un de dangereux, ça fait mal."
+      ],
+      [
+        "Radoter",
+        "Laissez-moi faire ! Je suis un citoyen parfaitement ordinaire !"
+      ]
+    ]
+  },
+  "104": {
+    "t": "Le fait d'insister sur le fait que tu es un citoyen ordinaire te rend encore plus suspect... mais bon.",
+    "c": "Fille aux oreilles de chat"
+  }
+}

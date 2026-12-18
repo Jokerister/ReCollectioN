@@ -221,7 +221,9 @@ def build(
                 if not notice_path.is_file():
                     raise FileNotFoundError(notice_path)
                 remote_feed["notice"] = json.loads(notice_path.read_text(encoding="utf-8-sig"))
-            (OUT / "feed-remote.json").write_text(json.dumps(remote_feed, indent=2) + "\n", encoding="utf-8")
+            remote_path = work / "feed-remote.json"
+            remote_path.write_text(json.dumps(remote_feed, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+            os.replace(remote_path, OUT / remote_path.name)
 
         if addon_only:
             print(add_on_out)
@@ -247,7 +249,7 @@ def build(
             archive.write(add_on, f"Packages/{add_on.name}", compress_type=0)
             archive.write(ROOT / "README.md", "README.md")
             archive.write(ROOT / "THIRD-PARTY.md", "THIRD-PARTY.md")
-            archive.writestr("feed.json", json.dumps(feed, indent=2) + "\n")
+            archive.writestr("feed.json", json.dumps(feed, indent=2, ensure_ascii=False) + "\n")
             if update_url:
                 archive.writestr("update-url.txt", update_url.strip() + "\n")
             archive.write(extractor / "7za.exe", "Tools/7-Zip/7za.exe")

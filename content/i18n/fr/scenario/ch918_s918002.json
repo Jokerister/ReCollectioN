@@ -1,0 +1,660 @@
+{
+  "32768": {
+    "t": "――",
+    "c": "Le vieux Rom"
+  },
+  "30586": {
+    "t": "――！",
+    "c": "Felt"
+  },
+  "79342": {
+    "t": "――！",
+    "c": "Reinhard"
+  },
+  "1": {
+    "t": "Les Géants Tokiring n'ont encore marqué aucun point, mais auront-ils l'occasion de montrer la véritable valeur du baseball en équipe... ?"
+  },
+  "2": {
+    "t": "--Terrain de baseball, jour"
+  },
+  "3": {
+    "t": "Ils ont peut-être pris de l'avance, mais notre offensive ne fait que commencer !",
+    "c": "Subaru"
+  },
+  "4": {
+    "t": "Si on continue à tourner autour du pot, ils vont nous rattraper, Reinhard.",
+    "c": "Subaru"
+  },
+  "5": {
+    "t": "Nous avons quatre points de retard. Ce n'est peut-être pas un avance très confortable, sais-tu.",
+    "c": "Reinhard"
+  },
+  "6": {
+    "t": "Je resterai sur mes gardes aussi et me battrai avec toutes mes forces.",
+    "c": "Reinhard"
+  },
+  "7": {
+    "t": "Peu importe l'écart qu'ils creusent, on ne sait jamais comment un baseball va se terminer avant le neuvième manche et trois retraits.",
+    "c": "Subaru"
+  },
+  "8": {
+    "t": "En d'autres termes, je ne peux pas baisser la garde tant que ce n'est pas fini.",
+    "c": "Reinhard"
+  },
+  "9": {
+    "t": "Pas vrai ? C'est ça, Beatrice ! Montre-leur ce dont tu es capable !",
+    "c": "Subaru"
+  },
+  "10": {
+    "t": "Après tout ce que tu viens de dire, tu comptes encore laisser le soin à quelqu'un d'autre ?!",
+    "c": "Beatrice"
+  },
+  "11": {
+    "t": "Il n'y a aucun moyen que je puisse toucher ça...",
+    "c": "Beatrice"
+  },
+  "12": {
+    "t": "Zut ! Même la magie de frappe de Beako ne suffit pas ?",
+    "c": "Subaru"
+  },
+  "13": {
+    "t": "Le lancer de cet homme n'est que vitesse et puissance. Il n'y a presque aucune ouverture pour employer la magie.",
+    "c": "Beatrice"
+  },
+  "14": {
+    "t": "Dans la Bibliothèque interdite, peut-être, mais ici, Betty se retrouve face à une tâche bien ardue.",
+    "c": "Beatrice"
+  },
+  "15": {
+    "t": "Si la magie à moitié cuite ne suffit pas, Roswaal, je peux compter sur toi ?",
+    "c": "Subaru"
+  },
+  "16": {
+    "t": "Roswaal-sama, faites de votre mieux.",
+    "c": "Ram"
+  },
+  "17": {
+    "t": "Quel fardeau lourd...",
+    "c": "Roswaal"
+  },
+  "18": {
+    "t": "Je ferai de mon mieux, mais qui sait comment cela va se terminer...",
+    "c": "Roswaal"
+  },
+  "19": {
+    "t": "Ça n'a pas marché...",
+    "c": "Roswaal"
+  },
+  "20": {
+    "t": "Pas du tout ! Attends, tu as utilisé de la magie ?",
+    "c": "Subaru"
+  },
+  "21": {
+    "t": "J'ai fait de mon mieux, mais comme Beatrice l'a dit, la magie ne fonctionne pas très bien ici non plus...",
+    "c": "Roswaal"
+  },
+  "22": {
+    "t": "Je comptais sur Roswaal pour tenir la dragée haute, mais je suppose qu'il n'y a pas de solution facile...",
+    "c": "Subaru"
+  },
+  "23": {
+    "t": "Surveillez votre langue, Balthus. Roswaal-sama n'a pas été éliminé.",
+    "c": "Ram"
+  },
+  "24": {
+    "t": "Mais c'était un strike parfaitement sorti !?",
+    "c": "Subaru"
+  },
+  "25": {
+    "t": "Il s'agissait sûrement d'un simple entraînement pour le prochain vrai match.",
+    "c": "Ram"
+  },
+  "51": {
+    "t": "——Toi, regarde simplement la balle. Je supporterai l'impact moi-même.",
+    "c": "Le vieux Rom"
+  },
+  "52": {
+    "t": "Vieux Rom !",
+    "c": "Felt"
+  },
+  "53": {
+    "t": "Utilise la force du Vieux Rom pour compenser le manque de puissance. Bonne idée, Felt !",
+    "c": "Subaru"
+  },
+  "54": {
+    "t": "Et si on y ajoutait de la magie ? Roswaal, Puck, Beatrice — vous pourriez nous soutenir avec de la magie ou autre chose ?",
+    "c": "Subaru"
+  },
+  "55": {
+    "t": "Bien sûr que je peux faire cela. Bien que je ne puisse seulement rendre le corps du frappeur un peu plus léger, vous savez.",
+    "c": "Roswaal"
+  },
+  "56": {
+    "t": "Je peux probablement geler la balle. Ah, je veux bien sûr parler de la balle qu'elle a frappée.",
+    "c": "Puck"
+  },
+  "57": {
+    "t": "Betty peut changer le poids de la balle, si cela peut aider, je suppose.",
+    "c": "Beatrice"
+  },
+  "58": {
+    "t": "Rendre le corps plus léger, geler la balle, changer son poids... Si on arrive à coordonner tout cela, on pourrait faire pas mal de choses.",
+    "c": "Subaru"
+  },
+  "59": {
+    "t": "Cela va aider. Probablement. À moins de faire au moins ça, on ne pourra pas renvoyer cette balle.",
+    "c": "Felt"
+  },
+  "60": {
+    "t": "——Très bien, j'y vais ! En combinant la force de tout le monde, je vais la mettre en morceaux !",
+    "c": "Felt"
+  },
+  "61": {
+    "t": "Bon courage, Felt-chan ! Vieux Rom !",
+    "c": "Emilia"
+  },
+  "62": {
+    "t": "Si ce n'est pas toi pour la frapper, qui d'autre ?~♪",
+    "c": "Puck"
+  },
+  "63": {
+    "t": "Rem aussi va encourager ! Allez ! Allez !",
+    "c": "Rem"
+  },
+  "64": {
+    "t": "Comme on s'y attendait de la petite sœur de Ram. Le simple fait de l'écouter me donne des forces.",
+    "c": "Ram"
+  },
+  "65": {
+    "t": "Non, ma sœur, tu m'encourages aussi ?! Poppon est si peu utilisée qu'elle en pleure !",
+    "c": "Subaru"
+  },
+  "66": {
+    "t": "Surveillez votre langue, Barusu. Rem encourage, et Ram encourage Rem. Il n'y a rien là-dessus.",
+    "c": "Ram"
+  },
+  "67": {
+    "t": "J'aimerais quand même que vous élargissiez un peu vos cibles d'encouragement !",
+    "c": "Subaru"
+  },
+  "68": {
+    "t": "——C'est donc ainsi. Je prends le carré de frappe avec le Vieux Rom.",
+    "c": "Felt"
+  },
+  "69": {
+    "t": "Même si je suis avec toi, je ne te soutiens que de derrière.",
+    "c": "Le vieux Rom"
+  },
+  "70": {
+    "t": "——Je vois, utiliser la force de chacun. Il y a une autre façon de procéder aussi.",
+    "c": "Reinhard"
+  },
+  "71": {
+    "t": "Tu ne vas pas appeler ça sale, hein ?",
+    "c": "Felt"
+  },
+  "72": {
+    "t": "Mademoiselle Felt donne tout. Je ne l'appellerais jamais sale.",
+    "c": "Reinhard"
+  },
+  "73": {
+    "t": "Hah, ne crois pas que ça va se passer comme la dernière fois.",
+    "c": "Felt"
+  },
+  "74": {
+    "t": "Wooooooo !",
+    "c": "Felt"
+  },
+  "75": {
+    "t": "——Roswaal, j'ai besoin de toi !",
+    "c": "Subaru"
+  },
+  "94": {
+    "t": "...Tu vois, Reinhard ?",
+    "c": "Felt"
+  },
+  "95": {
+    "t": "Oui. --Elle est safe, non ?",
+    "c": "Reinhard"
+  },
+  "96": {
+    "t": "J'ai gagné !",
+    "c": "Felt"
+  },
+  "97": {
+    "t": "Ouais ! Un circuit sur les fond de course !",
+    "c": "Subaru"
+  },
+  "98": {
+    "t": "Tu as égalisé le score !",
+    "c": "Rem"
+  },
+  "99": {
+    "t": "Heh, je ne peux pas perdre sans dire un mot, hein ?",
+    "c": "Felt"
+  },
+  "100": {
+    "t": "Un travail d'équipe remarquable. Ce fut une défaite totale pour moi.",
+    "c": "Reinhard"
+  },
+  "101": {
+    "t": "Eh bien, si tu pouvais courir plus vite que la balle, tu aurais dû la garder et toucher le but--",
+    "c": "Subaru"
+  },
+  "102": {
+    "t": "Bref, on a notre premier point. Maintenant, retournons la situation !",
+    "c": "Subaru"
+  },
+  "103": {
+    "t": "Oui !",
+    "c": "Rem"
+  },
+  "104": {
+    "t": "Subjuguée par la puissance du lancer, la balle a tout de même dépassé la ligne de premier but."
+  },
+  "105": {
+    "t": "--Pas sous mon regard.",
+    "c": "Reinhard"
+  },
+  "106": {
+    "t": "Reinhard, qui s'était avancé dans le champ extérieur, attrapa la balle et se mit à courir vers le premier but."
+  },
+  "107": {
+    "t": "Cours, Rem ! Reinhard arrive à une vitesse incroyable pour te toucher !",
+    "c": "Subaru"
+  },
+  "108": {
+    "t": "Presque au même moment où Rem touchait le premier but, le gant l'atteignit, mais..."
+  },
+  "109": {
+    "t": "--Quel dommage. Il semble que j'ai été juste un peu en retard.",
+    "c": "Reinhard"
+  },
+  "110": {
+    "t": "Safe ! Belle course !",
+    "c": "Subaru"
+  },
+  "111": {
+    "t": "Rem a aussi atteint le but !",
+    "c": "Emilia"
+  },
+  "112": {
+    "t": "Regardais-tu, Subaru-kun ?",
+    "c": "Rem"
+  },
+  "113": {
+    "t": "Ouais, j'ai tout regardé. Mais bon, tu as vraiment bien frappé ! Une stratégie secrète t'est passée par la tête ?",
+    "c": "Subaru"
+  },
+  "114": {
+    "t": "Non. J'ai simplement fait de mon mieux pour bien regarder la balle, comme tu me l'as appris pendant l'entraînement !",
+    "c": "Rem"
+  },
+  "115": {
+    "t": "Et tu as réussi à la frapper ?! C'est incroyable ! Peut-être que tu as les qualities d'une vraie frappeuse, après tout.",
+    "c": "Subaru"
+  },
+  "116": {
+    "t": "Bien sûr. Je savais que Rem arriverait à la frapper.",
+    "c": "Ram"
+  },
+  "117": {
+    "t": "Au deuxième tour, tes yeux auraient dû s'habituer. Continue sur cette lancée, Onee-sama !",
+    "c": "Subaru"
+  },
+  "118": {
+    "t": "Strike, strikeout.",
+    "c": "Reinhard"
+  },
+  "26": {
+    "t": "Mais le vrai match se joue maintenant !",
+    "c": "Subaru"
+  },
+  "27": {
+    "t": "Bon sang, à ce rythme, Reinhard va se gonfler l'air du poumon et ce sera fini pour nous.",
+    "c": "Felt"
+  },
+  "28": {
+    "t": "D'abord, il faut que je trouve un moyen d'atteindre le but... Ensuite, ce devrait être le Vieux Rom, mais il s'est blessé à cause de ça tout à l'heure...",
+    "c": "Felt"
+  },
+  "29": {
+    "t": "Inutile de t'inquiéter.",
+    "c": "Le vieux Rom"
+  },
+  "30": {
+    "t": "R-Rom, papy... Je te l'ai demandé tout à l'heure, mais ton injury est vraiment bonne ?!",
+    "c": "Felt"
+  },
+  "31": {
+    "t": "Je ne vais pas abandonner pour une chose pareille. C'est dur pour ce vieux corps, mais je vais tenter de répondre au lancer du Saint de l'Épée.",
+    "c": "Le vieux Rom"
+  },
+  "32": {
+    "t": "Je ne comprends pas vraiment, mais quelle aura incroyable. Le terrifiant frappeur numéro neuf, en chair et en os.",
+    "c": "Subaru"
+  },
+  "33": {
+    "t": "C'est quoi ce « terrifiant machin » ? Encore du jargon de baseball de ton grand frère ?",
+    "c": "Felt"
+  },
+  "34": {
+    "t": "C'est un ordre de battage qui n'attire pas l'attention, mais avec un plan astucieux, tu surpasse l'adversaire et tu le fais flipper. C'est ça, le terrifiant frappeur numéro neuf.",
+    "c": "Subaru"
+  },
+  "35": {
+    "t": "Faire flipper l'adversaire, hein.",
+    "c": "Felt"
+  },
+  "36": {
+    "t": "Ouais. Peut-être que j'ai placé un gars incroyable en position numéro neuf.",
+    "c": "Subaru"
+  },
+  "37": {
+    "t": "Regarde ça, Felt. Quelque chose va se passer à ce passage à la batte.",
+    "c": "Subaru"
+  },
+  "38": {
+    "t": "Ça ne marche pas, je crains.",
+    "c": "Le vieux Rom"
+  },
+  "39": {
+    "t": "On aurait dit que quelque chose allait se passer trois fois de suite, mais c'est complètement raté !",
+    "c": "Felt"
+  },
+  "40": {
+    "t": "Tch, le public est totalement captivé par le baseball surhumain de Reinhard—ils sont complètement de son côté maintenant.",
+    "c": "Subaru"
+  },
+  "41": {
+    "t": "Barusu, ça n'a pas marché jusqu'ici, mais as-tu un plan ?",
+    "c": "Ram"
+  },
+  "42": {
+    "t": "J'en ai trouvé quelques-uns.",
+    "c": "Subaru"
+  },
+  "43": {
+    "t": "Mais pour cela, j'aurai besoin de la coopération de tout le monde--!",
+    "c": "Subaru"
+  },
+  "44": {
+    "t": "Si je rassemble tout le monde et que ça ne donne rien, je n'aurai plus la face de montrer. Il faut que je trouve un moyen d'atteindre le but...",
+    "c": "Felt"
+  },
+  "45": {
+    "t": "Mais même si je parviens à toucher la balle, je n'ai pas la force de renvoyer son lancer. Pour résoudre ça--",
+    "c": "Felt"
+  },
+  "46": {
+    "t": "--Vieux Rom, j'ai une faveur à te demander.",
+    "c": "Felt"
+  },
+  "47": {
+    "t": "Qu'est-ce qu'il y a ? Pourquoi si formel tout d'un coup ?",
+    "c": "Le vieux Rom"
+  },
+  "48": {
+    "t": "Je sais que c'est déplacé de demander ça au vieux Rom, surtout après sa blessure tout à l'heure.",
+    "c": "Felt"
+  },
+  "49": {
+    "t": "Mais je veux bien lui taper une balle dans les boules. Tu me prêtes ton bras ?",
+    "c": "Felt"
+  },
+  "50": {
+    "t": "Je te l'ai dit, Felt. Ce sport consiste à unir tout le monde. Inutile donc de se retenir.",
+    "c": "Le vieux Rom"
+  },
+  "76": {
+    "t": "――Tiens ça !",
+    "c": "Roswaal"
+  },
+  "77": {
+    "t": "――Mon corps est léger ! Avec ça―― !",
+    "c": "Felt"
+  },
+  "78": {
+    "t": "――Je l'ai touchée ! Elle est énorme !",
+    "c": "Subaru"
+  },
+  "79": {
+    "t": "――À gauche !",
+    "c": "Reinhard"
+  },
+  "80": {
+    "t": "――Non, à ce rythme, elle va être attrapée ! Bea-tan, tu peux m'aider ?!",
+    "c": "Subaru"
+  },
+  "81": {
+    "t": "――Eh bien, il n'y rien à faire, je suppose.",
+    "c": "Beatrice"
+  },
+  "82": {
+    "t": "――Elle a volé encore plus loin―― ?",
+    "c": "Reinhard"
+  },
+  "83": {
+    "t": "――Mais――",
+    "c": "Reinhard"
+  },
+  "84": {
+    "t": "Reinhard saute très haut, et la balle frappée est sur le point de tomber dans son gant."
+  },
+  "85": {
+    "t": "――À toi, Puck !",
+    "c": "Subaru"
+  },
+  "86": {
+    "t": "――Glacial !",
+    "c": "Puck"
+  },
+  "87": {
+    "t": "La balle se glaça instantanément et, incapable de supporter son propre poids, tomba précipitamment au sol."
+  },
+  "88": {
+    "t": "――Cours, cours, cours, Felt ! Le plus loin possible―― !",
+    "c": "Subaru"
+  },
+  "89": {
+    "t": "Digne d'un Grand Esprit. Quel merveilleux sortilège.",
+    "c": "Reinhard"
+  },
+  "90": {
+    "t": "――Tu me complimentes, puis tu me prends en otage. C'est flippant !",
+    "c": "Subaru"
+  },
+  "91": {
+    "t": "――Retour à la maison !",
+    "c": "Reinhard"
+  },
+  "92": {
+    "t": "Reinhard a dépassé la balle qu'il venait de lancer lui-même et l'a attrapée au marbre."
+  },
+  "93": {
+    "t": "Devant Rem, qui observait depuis le cercle du frappeur suivant, les deux hommes se percutèrent. La souleva un nuage de poussière qui se dissipa peu à peu――"
+  },
+  "144": {
+    "t": "J'aimerais être à la hauteur des attentes, mais je me demande si je parviendrai à la toucher... Bon, je vais donner le meilleur de moi-même.",
+    "c": "Puck"
+  },
+  "145": {
+    "t": "Ri-ri-ri !",
+    "c": "Emilia"
+  },
+  "146": {
+    "t": "Mademoiselle Emilia, c'est quoi, ça ?",
+    "c": "Reinhard"
+  },
+  "147": {
+    "t": "Subaru me l'a appris. On fait un petit pas vers le but suivant en disant « ri-ri-ri ».",
+    "c": "Emilia"
+  },
+  "148": {
+    "t": "C'est ça, Emilia-tan ! Bel écart !",
+    "c": "Subaru"
+  },
+  "149": {
+    "t": "Ri-ri-ri ! C'est ça, Subaru-kun ?",
+    "c": "Rem"
+  },
+  "150": {
+    "t": "Ah, mais si tu forces et qu'on te touche, t'es éliminée. Respectez la posologie.",
+    "c": "Subaru"
+  },
+  "151": {
+    "t": "C'est drôle. Je crois que je vais le dire aussi.",
+    "c": "Puck"
+  },
+  "152": {
+    "t": "Ri-ri-ri――waaah !?!",
+    "c": "Puck"
+  },
+  "153": {
+    "t": "Frappe !",
+    "c": "Reinhard"
+  },
+  "154": {
+    "t": "Puck ! Seuls ceux qui ont atteint un but ont le droit de dire « ri-ri-ri ».",
+    "c": "Subaru"
+  },
+  "155": {
+    "t": "Donc je n'ai pas le droit de le dire, non plus...",
+    "c": "Reinhard"
+  },
+  "156": {
+    "t": "C'est dommage... Je suis vexé, moi aussi.",
+    "c": "Puck"
+  },
+  "157": {
+    "t": "Tu es déprimé pour ça ?! Bon, comme tu veux, tu peux dire « ri-ri-ri » quand tu veux !",
+    "c": "Subaru"
+  },
+  "158": {
+    "t": "Ri-ri-ri――hah !",
+    "c": "Reinhard"
+  },
+  "159": {
+    "t": "Ri-ri-ri, whoa !",
+    "c": "Puck"
+  },
+  "160": {
+    "t": "Frappe, frappeur éliminé. Ri-ri-ri.",
+    "c": "Reinhard"
+  },
+  "161": {
+    "t": "C'était tout de même serré. Ri-ri-ri.",
+    "c": "Puck"
+  },
+  "162": {
+    "t": "Ri-ri-ri...",
+    "c": "Emilia"
+  },
+  "163": {
+    "t": "Ri-ri-ri...",
+    "c": "Rem"
+  },
+  "164": {
+    "t": "Ça prend ! Vous l'aimez autant que ça ?!",
+    "c": "Subaru"
+  },
+  "119": {
+    "t": "Grande Sœur !? Tu n'as pas levé la batte une seule fois depuis le début !",
+    "c": "Subaru"
+  },
+  "120": {
+    "t": "Y a-t-il plus important que d'encourager Rem ?",
+    "c": "Ram"
+  },
+  "121": {
+    "t": "Balance la batte !!",
+    "c": "Subaru"
+  },
+  "122": {
+    "t": "Hmph.",
+    "c": "Ram"
+  },
+  "123": {
+    "t": "Bon, les paroles sont inutiles. Je reprends la main.",
+    "c": "Subaru"
+  },
+  "124": {
+    "t": "Un retraité, coureur sur première base — on peut encore marquer.",
+    "c": "Subaru"
+  },
+  "125": {
+    "t": "Comme quand Rem a frappé, mes yeux ont dû s'ajuster d'ici là.",
+    "c": "Subaru"
+  },
+  "126": {
+    "t": "Je ne pense pas arriver à la toucher, quand même... mais je vais au moins réussir un parfait bunt de sacrifice.",
+    "c": "Subaru"
+  },
+  "127": {
+    "t": "--Bon, envoie ! Reinhard !",
+    "c": "Subaru"
+  },
+  "128": {
+    "t": "Ouais, en pleine face-- !",
+    "c": "Reinhard"
+  },
+  "129": {
+    "t": "Un lancer bien trop rapide à suivre. Il tente d'ajuster son corps sur sa trajectoire, mais..."
+  },
+  "130": {
+    "t": "--Non, oublie !",
+    "c": "Subaru"
+  },
+  "131": {
+    "t": "Strike.",
+    "c": "Reinhard"
+  },
+  "132": {
+    "t": "Quel boulet désespéré. Elle n'est même pas capable d'un bunt de sacrifice.",
+    "c": "Ram"
+  },
+  "133": {
+    "t": "Jamais ! C'est impossible ! Si une balle m'était revenue comme ça sur la batte, j'aurais envoyé dans l'au-delà !",
+    "c": "Subaru"
+  },
+  "134": {
+    "t": "Comme je m'y attendais. Mais écrase bien le marbre avant de t'en aller.",
+    "c": "Ram"
+  },
+  "135": {
+    "t": "T'es un démon ! Non, TU es un démon !!",
+    "c": "Subaru"
+  },
+  "136": {
+    "t": "Ugh, on a deux outs maintenant. Je vais devoir laisser ça à Emilia.",
+    "c": "Subaru"
+  },
+  "137": {
+    "t": "Haaah !",
+    "c": "Emilia"
+  },
+  "138": {
+    "t": "Quel coup propre vers le champ opposé ! Allez, Emilia !",
+    "c": "Subaru"
+  },
+  "139": {
+    "t": "Ouais, j'y suis enfin arrivée ! C'est génial quand on touche du bon œil.",
+    "c": "Emilia"
+  },
+  "140": {
+    "t": "Tu maîtrises déjà la batte à une jambe ? Je peux te demander ton secret pour frapper ? Je m'en servirai comme modèle, désormais.",
+    "c": "Subaru"
+  },
+  "141": {
+    "t": "Euh, la balle arrive en sifflant, alors je l'ai suivie et j'ai balancé un « ching » rapide !",
+    "c": "Emilia"
+  },
+  "142": {
+    "t": "Un type ultra-instinctif ?! Ce sera sans doute difficile à copier, mais... bref, tu l'as touchée, alors bravo !",
+    "c": "Subaru"
+  },
+  "143": {
+    "t": "Bon, Pack. Deux outs, mais des coureurs sur première et deuxième――l'occasion parfaite. On finit ici !",
+    "c": "Subaru"
+  }
+}

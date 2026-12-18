@@ -1,0 +1,983 @@
+{
+  "15350": {
+    "t": "Tarco",
+    "c": "Tarco"
+  },
+  "41857": {
+    "t": "――――",
+    "c": "Wilhelm"
+  },
+  "87102": {
+    "t": "Young Wilhelm ――――",
+    "c": "Jeune Wilhelm"
+  },
+  "69864": {
+    "t": "Emilia ――――",
+    "c": "Emilia"
+  },
+  "66586": {
+    "t": "Tarco",
+    "c": "Tarco"
+  },
+  "48251": {
+    "t": "――――",
+    "c": "Wilhelm"
+  },
+  "11390": {
+    "t": "soldat beastman : ――――",
+    "c": "beastman soldier"
+  },
+  "65542": {
+    "t": "――――",
+    "c": "hood man"
+  },
+  "23492": {
+    "t": "Tarco",
+    "c": "Tarco"
+  },
+  "57269": {
+    "t": "Young Wilhelm ――――",
+    "c": "Jeune Wilhelm"
+  },
+  "23827": {
+    "t": "Tarco",
+    "c": "Tarco"
+  },
+  "88797": {
+    "t": "Young Wilhelm ――――",
+    "c": "Jeune Wilhelm"
+  },
+  "80097": {
+    "t": "Young Wilhelm ――――",
+    "c": "Jeune Wilhelm"
+  },
+  "1": {
+    "t": "――Meleo, qui avait encaissé le coup de Madara, se releva. La bataille finale sur les hautes terres de Lobos illusoires commence..."
+  },
+  "2": {
+    "t": "――Hautes terres de Lobos, forteresse du sommet, matin"
+  },
+  "3": {
+    "t": "Il nous reste moins de 10 minutes avant l'attaque du faux « Démon de l'Épée ». Mettez en branle les obus des canons de mana !",
+    "c": "Meleo"
+  },
+  "4": {
+    "t": "Oui, monsieur !",
+    "c": "beastman soldier"
+  },
+  "5": {
+    "t": "Meleo, je fais quoi de ça ?",
+    "c": "Subaru"
+  },
+  "6": {
+    "t": "C'est un outil nécessaire pour démonter le canon de mana, alors garde-le avec toi.",
+    "c": "Meleo"
+  },
+  "7": {
+    "t": "Compris ! Ah, au fait, Meleo !",
+    "c": "Subaru"
+  },
+  "8": {
+    "t": "Quoi donc ?",
+    "c": "Meleo",
+    "b": [
+      [
+        "Faire une promesse",
+        "Si on finit ce combat et qu'on revient sains et saufs dans le monde extérieur, apprends-moi à jouer aux échecs."
+      ],
+      [
+        "Exprimer sa joie",
+        "Je ne comprends pas vraiment, mais je suis content que tu te tiennes la tête haute maintenant."
+      ]
+    ]
+  },
+  "9": {
+    "t": "...... Tu sais, faire ce genre de promesses avant une grande bataille, c'est porteur de malchance, non ?",
+    "c": "Meleo"
+  },
+  "10": {
+    "t": "Je sais. Mais c'est justement pour ça.",
+    "c": "Subaru"
+  },
+  "11": {
+    "t": "On reviendra tous sains et saufs, et après, on se moquera de ces superstitions ridicules !",
+    "c": "Subaru"
+  },
+  "12": {
+    "t": "Oui, c'est exactement ça, Subaru-kun !",
+    "c": "Rem"
+  },
+  "13": {
+    "t": "――Ouf. Ne t'emporte pas et n'oublie pas ton rôle.",
+    "c": "Meleo"
+  },
+  "14": {
+    "t": "――Et ton épée ? Celles de l'entrepôt suffisent ?",
+    "c": "Tarco"
+  },
+  "15": {
+    "t": "Oui. Cette bataille devrait tenir, d'une manière ou d'une autre.",
+    "c": "Wilhelm"
+  },
+  "16": {
+    "t": "C'est étrange.",
+    "c": "Tarco"
+  },
+  "17": {
+    "t": "Penser que je m'apprête à combattre à tes côtés pour vaincre le faux « Démon de l'Épée »—celui que j'ai créé par rancune parce que tu n'es pas venu ce jour-là, et contre qui je perds depuis lors.",
+    "c": "Tarco"
+  },
+  "18": {
+    "t": "Le faux est fort, moi ?",
+    "c": "Wilhelm"
+  },
+  "19": {
+    "t": "Je ne pense pas que vous serez déçu.",
+    "c": "Tarco"
+  },
+  "20": {
+    "t": "――C'est ennuyeux.",
+    "c": "Wilhelm"
+  },
+  "21": {
+    "t": "――Hm ?",
+    "c": "Tarco"
+  },
+  "22": {
+    "t": "Même avant un combat, je ressens une excitation qui ne me va plus à mon âge.",
+    "c": "Wilhelm"
+  },
+  "23": {
+    "t": "――Je ressens la même chose.",
+    "c": "Tarco"
+  },
+  "24": {
+    "t": "J'ai longtemps attendu que vous veniez. Pour ce moment, ce moment où l'on se tient côte à côte face au « Démon de l'Épée » et où l'on brandit à nouveau nos lames.",
+    "c": "Tarco"
+  },
+  "25": {
+    "t": "Je m'excuse de vous avoir fait attendre.",
+    "c": "Wilhelm"
+  },
+  "26": {
+    "t": "C'est ma faute de m'être perdu dans un endroit pareil. Quel détour du destin vous a menés jusqu'ici――",
+    "c": "Tarco"
+  },
+  "27": {
+    "t": "Pour l'instant, contentons-nous d'être heureux d'être réunis.",
+    "c": "Tarco"
+  },
+  "28": {
+    "t": "Tous deux croisèrent les lames qu'ils tenaient dans leur main gauche et leur main droite, produisant un tintement."
+  },
+  "29": {
+    "t": "Comme si c'était le signal, le bruit des obus de canons de mana percutant leur cible résonna derrière eux."
+  },
+  "30": {
+    "t": "――Le combat commence."
+  },
+  "31": {
+    "t": "Continuez à tirer sur les canons de mana ! Inutile de viser ! Vous ne voyez rien de toute façon !",
+    "c": "Meleo"
+  },
+  "32": {
+    "t": "――Compris !",
+    "c": "beast soldiers"
+  },
+  "33": {
+    "t": "――C'est parti, non ?",
+    "c": "Emilia"
+  },
+  "34": {
+    "t": "On dirait bien... même si je n'ai aucune idée de ce qu'ils ont utilisé comme signal pour lancer l'attaque.",
+    "c": "Subaru"
+  },
+  "35": {
+    "t": "Ce salaud lance une attaque surprise 12 heures après avoir détruit le poste de commandement de l'armée du Royaume.",
+    "c": "Meleo"
+  },
+  "36": {
+    "t": "Pour nous, ce n'est plus vraiment une attaque surprise, mais bon, veuillez nous en excuser.",
+    "c": "Meleo"
+  },
+  "37": {
+    "t": "D'habitude, si on vous infligeait une pareille attaque alors que vous tentez une attaque surprise, vous finiriez par battre en retraite, non... ?",
+    "c": "Rem"
+  },
+  "38": {
+    "t": "Je ne suis pas si sûr.",
+    "c": "Meleo"
+  },
+  "39": {
+    "t": "Une attaque de ce niveau ne serait peut-être pas une raison suffisante pour qu'il arrête son assaut, même dans la réalité.",
+    "c": "Meleo"
+  },
+  "40": {
+    "t": "De la fumée qui recouvre la falaise ouest émerge une seule silhouette qui bondit."
+  },
+  "41": {
+    "t": "Il est là――Unité d'archers ! Feu !",
+    "c": "Meleo"
+  },
+  "79": {
+    "t": "—Place de la forteresse du sommet, matin."
+  },
+  "80": {
+    "t": "Ooooooh !",
+    "c": "Tarco"
+  },
+  "81": {
+    "t": "Le réplique ennemi s'avança et lâcha une frange fulgurante contre les efforts combinés de Wilhelm et de Tarco."
+  },
+  "82": {
+    "t": "Wilhelm, qui s'apprêtait à frapper, parvint tout juste à tenir sa position et à éviter un coup fatal, mais ses vêtements étaient déchirés et le sang coulait de sa poitrine."
+  },
+  "83": {
+    "t": "Il a déjà percé à jour notre coordination... !?",
+    "c": "Tarco"
+  },
+  "84": {
+    "t": "Dire « comme attendu »... serait-ce de la vanité que de le penser ?",
+    "c": "Wilhelm"
+  },
+  "85": {
+    "t": "Je suis soulagé de voir que la blessure sur ta poitrine n'est pas profonde.",
+    "c": "Tarco"
+  },
+  "86": {
+    "t": "Il me restait encore quelques choses à tester, après tout.",
+    "c": "Wilhelm"
+  },
+  "87": {
+    "t": "Wilhelm prit son garde et avança. Visant son dos—"
+  },
+  "88": {
+    "t": "El Fura !",
+    "c": "Tarco"
+  },
+  "89": {
+    "t": "— Hmph !",
+    "c": "Wilhelm"
+  },
+  "90": {
+    "t": "Propulsé par la magie de vent dans son dos, la lame de Wilhelm se mit à accélérer à une vitesse folle et frappa le double ennemi."
+  },
+  "91": {
+    "t": "—!?",
+    "c": "Jeune Wilhelm"
+  },
+  "92": {
+    "t": "Il a même pareé ça... !?",
+    "c": "Wilhelm"
+  },
+  "93": {
+    "t": "Mais ton dos est grand ouvert !",
+    "c": "Tarco"
+  },
+  "94": {
+    "t": "— Merde ! Tarco !?",
+    "c": "Wilhelm"
+  },
+  "95": {
+    "t": "Le jeune « Démon de l'Épée » porta un coup de pied à Tarco, qui avait fait le tour en s'accélérant grâce à la magie de vent."
+  },
+  "96": {
+    "t": "Alors que Tarco chancelait, touché au plexus solaire, le double ennemi fixa Wilhelm d'un regard furieux."
+  },
+  "97": {
+    "t": "(Il semblait avoir été déstabilisé par l'accélération de la magie de vent, mais il a repris sa position immédiatement... !?)",
+    "c": "Wilhelm"
+  },
+  "98": {
+    "t": "(Attirer Tarco pour le neutraliser ne serait-ce que l'espace d'un instant, puis créer une situation en un contre un avec moi pour l'éliminer un par un—)",
+    "c": "Wilhelm"
+  },
+  "99": {
+    "t": "Un jugement effrayant. Cependant—",
+    "c": "Wilhelm"
+  },
+  "100": {
+    "t": "Face à la contre-attaque fulgurante du double ennemi, Wilhelm recula et se concentra entièrement sur la défense."
+  },
+  "101": {
+    "t": "Même ainsi, la force monstrueuse du double accula Wilhelm, qui ne pouvait se servir que d'un seul bras, et le força à tomber à un genou."
+  },
+  "102": {
+    "t": "—Hmph !",
+    "c": "Jeune Wilhelm"
+  },
+  "103": {
+    "t": "— Ugh !?",
+    "c": "Wilhelm"
+  },
+  "104": {
+    "t": "Fura !",
+    "c": "Tarco"
+  },
+  "105": {
+    "t": "Alors que l'ennemi s'apprêtait à trancher Wilhelm en deux, un sort de vent frappa et contraignant l'ennemi à reculer."
+  },
+  "106": {
+    "t": "— Tu vas bien ?",
+    "c": "Tarco"
+  },
+  "107": {
+    "t": "Merci. Je vais bien. Et toi—",
+    "c": "Wilhelm"
+  },
+  "108": {
+    "t": "S'il avait manié deux lames, tu serais mort.",
+    "c": "Tarco"
+  },
+  "109": {
+    "t": "Je cherchais à en finir rapidement, mais comme prévu, ce n'est pas si simple.",
+    "c": "Wilhelm"
+  },
+  "110": {
+    "t": "— Mais, nous combattons.",
+    "c": "Tarco"
+  },
+  "111": {
+    "t": "Au fond, j'avais toujours pensé que je ne pouvais aucunement le vaincre.",
+    "c": "Tarco"
+  },
+  "112": {
+    "t": "Wilhelm, le « Démon de l'Épée », est le symbole d'une force intouchable... et le voir se tenir comme l'ultime obstacle de cette guerre,",
+    "c": "Tarco"
+  },
+  "113": {
+    "t": "n'était rien de plus que fuir le fait que je devais revenir à la réalité...",
+    "c": "Tarco"
+  },
+  "114": {
+    "t": "Mais aujourd'hui, ici même, je briserai l'idole que l'on nomme le « Démon de l'Épée » !",
+    "c": "Tarco"
+  },
+  "115": {
+    "t": "Ce n'est plus un combat pour fuir, ni pour trouver un endroit où mourir !",
+    "c": "Tarco"
+  },
+  "116": {
+    "t": "C'est un combat pour que mon ami avance et vive demain— !",
+    "c": "Wilhelm"
+  },
+  "117": {
+    "t": "Le banquet final de l'oni commence—."
+  },
+  "208": {
+    "t": "Q-quoi... c'est une blessure épouvantable ! Qu'est-ce que tu fais ?!",
+    "c": "Meleo"
+  },
+  "209": {
+    "t": "Tu devais partir d'ici avec moi ! Si tu meurs dans un endroit pareil, je ne te pardonnerai jamais !",
+    "c": "Meleo"
+  },
+  "210": {
+    "t": "M-Meleo...",
+    "c": "Tarco"
+  },
+  "211": {
+    "t": "Espèce d'idiot, ne parle pas !",
+    "c": "Meleo"
+  },
+  "212": {
+    "t": "Wilhelm-san !",
+    "c": "Subaru"
+  },
+  "213": {
+    "t": "C'est fini— Tarco-san !?",
+    "c": "Emilia"
+  },
+  "214": {
+    "t": "Aaaah ! S'il vous plaît ! Je vous en supplie ! Tarco ! Que quelqu'un vienne en aide à Tarco !",
+    "c": "Meleo"
+  },
+  "215": {
+    "t": "Emilia et Rem, qui avaient rejoint Subaru en sentant la fin du combat, se hâtèrent de soigner Tarco par la magie de soin."
+  },
+  "216": {
+    "t": "La perte de sang est grave... à ce rythme...",
+    "c": "Rem"
+  },
+  "217": {
+    "t": "Je dois faire quelque chose... je le dois !",
+    "c": "Emilia"
+  },
+  "218": {
+    "t": "Alors qu'ils soignaient les blessures de Tarco, le monde fut englouti par le blanc, et les Hautes Terres de Lobos fantômes commencèrent à disparaître."
+  },
+  "219": {
+    "t": "Ce n'était plus un lieu où l'on pouvait se tenir debout ou s'agenouiller, et même le sol sous leurs pieds devenait incertain."
+  },
+  "220": {
+    "t": "J'ai... tout fait. Je n'ai plus... de regrets...",
+    "c": "Tarco"
+  },
+  "221": {
+    "t": "Je n'ai pas encore entendu ton chant.",
+    "c": "Wilhelm"
+  },
+  "222": {
+    "t": "S'il te plaît, laisse-moi l'entendre. Ton chant.",
+    "c": "Wilhelm"
+  },
+  "223": {
+    "t": "Il doit bien y avoir un moyen pour toi de vivre autre chose qu'une simple épée.",
+    "c": "Wilhelm"
+  },
+  "224": {
+    "t": "Et je crois que ce serait une chose merveilleuse.",
+    "c": "Wilhelm"
+  },
+  "225": {
+    "t": "Je...",
+    "c": "Tarco"
+  },
+  "226": {
+    "t": "Je suis...",
+    "c": "Tarco"
+  },
+  "227": {
+    "t": "Tarco ferma lentement les yeux, et sa conscience sombra dans les ténèbres."
+  },
+  "232": {
+    "t": "Il a souri...",
+    "c": "Subaru"
+  },
+  "233": {
+    "t": "Il n'avait pas le choix, n'est-ce pas ?",
+    "c": "Meleo"
+  },
+  "234": {
+    "t": "J'aurais dû m'en rendre compte plus tôt, mais il m'a porté un coup si fort que je n'ai même plus la force de m'en inquiéter...",
+    "c": "Meleo"
+  },
+  "235": {
+    "t": "Alors, inutile de s'inquiéter désormais. Il ne reste plus qu'à laisser Tarco accomplir son dernier vœu.",
+    "c": "Meleo"
+  },
+  "23466": {
+    "t": "—!?",
+    "c": "Wilhelm"
+  },
+  "18270": {
+    "t": "Ah...",
+    "c": "Subaru"
+  },
+  "83249": {
+    "t": "— !?",
+    "c": "hood man"
+  },
+  "44382": {
+    "t": "—!",
+    "c": "Wilhelm"
+  },
+  "18239": {
+    "t": "—!!",
+    "c": "Jeune Wilhelm"
+  },
+  "48381": {
+    "t": "—!!",
+    "c": "Jeune Wilhelm"
+  },
+  "42228": {
+    "t": "—!",
+    "c": "Jeune Wilhelm"
+  },
+  "17445": {
+    "t": "—!?",
+    "c": "Jeune Wilhelm"
+  },
+  "70285": {
+    "t": "—!!",
+    "c": "Jeune Wilhelm"
+  },
+  "163": {
+    "t": "— Hah !",
+    "c": "Wilhelm"
+  },
+  "164": {
+    "t": "Oooooooh !",
+    "c": "Tarco"
+  },
+  "165": {
+    "t": "Le « Démon de l'Épée » et le « Démon Chien » étaient déjà en train de se refermer sur lui pour porter une attaque de suite."
+  },
+  "166": {
+    "t": "Il tenta de tenir en pareant les deux tranchants de sa lame, mais—"
+  },
+  "167": {
+    "t": "Haaaaah !",
+    "c": "Tarco"
+  },
+  "168": {
+    "t": "Enfin, la frappe de Tarco perça la défense du jeune « Démon de l'Épée »."
+  },
+  "169": {
+    "t": "— Gah !",
+    "c": "Jeune Wilhelm"
+  },
+  "170": {
+    "t": "Le coup unique de Wilhelm atteignit l'abdomen de l'ennemi reproduit—"
+  },
+  "171": {
+    "t": "Mais, alors que le sang lui éclaboussait la joue, Wilhelm poussa un grognement. Il avait trop priorisé la vitesse, et son pas avait été trop court."
+  },
+  "172": {
+    "t": "— Immaturité !",
+    "c": "Wilhelm"
+  },
+  "173": {
+    "t": "Gaaaaah !",
+    "c": "Jeune Wilhelm"
+  },
+  "174": {
+    "t": "La lame mortelle de l'ennemi reproduit se rua sur Wilhelm, qui avait laissé une ouverture sans le vouloir."
+  },
+  "175": {
+    "t": "Je ne te laisserai pas faire !",
+    "c": "Tarco"
+  },
+  "176": {
+    "t": "— Tarco !?",
+    "c": "Wilhelm"
+  },
+  "177": {
+    "t": "Tarco se jeta entre les deux, exposant son corps à la frappe qui arrivait."
+  },
+  "178": {
+    "t": "La entaille trancha en diagonale, trempant le pelage gris de la bête qu'est Tarco de rouge, mais le « Démon Chien » ne tomba pas."
+  },
+  "179": {
+    "t": "Wilhelm remarqua que la poitrine de Tarco se soulevait et que le vent se mit à tourbillonner autour de lui."
+  },
+  "180": {
+    "t": "Aaaaaah— Gaaaaaaaahhh !!",
+    "c": "Tarco"
+  },
+  "181": {
+    "t": "Une onde de choc sonore fut exhalée de la bouche de Tarco sous la forme d'une tornade."
+  },
+  "182": {
+    "t": "La tempête déchaînée emporta le jeune « Démon de l'Épée » ainsi que le brouillard environnant."
+  },
+  "183": {
+    "t": "Gah, guh... !",
+    "c": "Jeune Wilhelm"
+  },
+  "184": {
+    "t": "— !? Seigneur Meleo, maintenant !",
+    "c": "Wilhelm"
+  },
+  "185": {
+    "t": "Je m'en occupe !",
+    "c": "Meleo"
+  },
+  "186": {
+    "t": "Alors que Meleo actionnait le levier, le sol où l'ennemi reproduit était à genoux se mit à luisir de rouge, et une explosion massive l'engloutit en s'élevant vers le ciel."
+  },
+  "187": {
+    "t": "— Agh...",
+    "c": "Tarco"
+  },
+  "188": {
+    "t": "Saignant, Tarco tomba lui aussi à genoux. Sa bétification recula, et son corps commença à retrouver son apparence normale."
+  },
+  "189": {
+    "t": "En fin, je n'ai pas pu gagner avec une épée—",
+    "c": "Tarco"
+  },
+  "190": {
+    "t": "Ce n'est pas ça. C'est toi l'épée. Un seul tranchant connu sous le nom de «Démon Chien»—",
+    "c": "Wilhelm"
+  },
+  "191": {
+    "t": "Tes membres puissants, tes griffes, tes crocs. Même le sang qui les parcourt—",
+    "c": "Wilhelm"
+  },
+  "192": {
+    "t": "Je vois... Alors c'est okay pour moi d'être moi. Cette forme, c'est qui je suis.",
+    "c": "Tarco"
+  },
+  "193": {
+    "t": "—Guh,",
+    "c": "Jeune Wilhelm"
+  },
+  "194": {
+    "t": "Issu des flammes, un Wilhelm Trias meurtri est apparu, se déplaçant à pas lents."
+  },
+  "195": {
+    "t": "—Laissez-moi porter le coup final.",
+    "c": "Tarco"
+  },
+  "196": {
+    "t": "Tarco s'est relevé l'épée à la main. Il s'est approché de l'ennemi reproduit, qui avançait avec des pas fantomatiques, et lui a parlé."
+  },
+  "197": {
+    "t": "Tu as été un homme incroyable.",
+    "c": "Tarco"
+  },
+  "198": {
+    "t": "Tout seul, téméraire et impulsif... comme une lumière éblouissante, tu l'as vraiment été, pour moi, une épée unique, solitaire.",
+    "c": "Tarco"
+  },
+  "199": {
+    "t": "Je pense que ça a plus fait mal de réaliser que tu avais changé, plutôt que le fait que tu ne sois jamais venu ce jour-là.",
+    "c": "Tarco"
+  },
+  "200": {
+    "t": "J'en ai fini avec mes délires égoïstes imposés à toi. Je me tournerai vers demain.",
+    "c": "Tarco"
+  },
+  "201": {
+    "t": "—Merci pour tout jusqu'ici.",
+    "c": "Tarco"
+  },
+  "202": {
+    "t": "La épée de Tarco a traversé Wilhelm Trias."
+  },
+  "203": {
+    "t": "Alors que le jeune «Démon Épée» disparaissait en particules de lumière, le monde s'est lentement enveloppé dans une lueur blanche aveuglante, floutant ses contours."
+  },
+  "204": {
+    "t": "C'est la fin...?",
+    "c": "Tarco"
+  },
+  "205": {
+    "t": "Ayant murmuré ces mots, Tarco s'est également lentement effondré au sol."
+  },
+  "206": {
+    "t": "—Tarco !",
+    "c": "Melio et Wilhelm"
+  },
+  "207": {
+    "t": "Wilhelm et Méleo sont accourus auprès du saignant Tarco."
+  },
+  "42": {
+    "t": "Des flèches innombrables tirées par les archers volent vers l'homme voilé."
+  },
+  "43": {
+    "t": "D'un seul éclair de sa lame, l'adversaire balaie la salve d'archers entrants et atterrit dans les terrains du château sommital."
+  },
+  "44": {
+    "t": "Ha !",
+    "c": "Emilia"
+  },
+  "45": {
+    "t": "El Huma !",
+    "c": "Rem"
+  },
+  "46": {
+    "t": "Émilie et Rem déversent leur magie glaciale vers le point d'impact."
+  },
+  "47": {
+    "t": "Mais l'homme les évite même avec des réflexes époustouflants, et puis—"
+  },
+  "48": {
+    "t": "Ooooooh !",
+    "c": "Tarco"
+  },
+  "49": {
+    "t": "—Shi !",
+    "c": "Wilhelm"
+  },
+  "50": {
+    "t": "Une attaque combinée du «Démon Épée» et du «Démon Chien» frappe !"
+  },
+  "51": {
+    "t": "Puisque Wilhelm et Tarco sont blessés, la meilleure stratégie est de régler cela en un combat court et décisif. Cependant—"
+  },
+  "52": {
+    "t": "L'adversaire tient bon, esquivant l'attaque de Tarco à cheveux près et bloquant la lame de Wilhelm avec la sienne."
+  },
+  "53": {
+    "t": "L'attaque de Tarco coupe le lien de la cape, révélant le visage du jeune «Démon Épée»."
+  },
+  "55": {
+    "t": "Devant un adversaire puissant, ce type sourit.",
+    "c": "Meleo"
+  },
+  "56": {
+    "t": "Comme prévu, la première vague d'attaques a échoué ! Passons à la deuxième étape !",
+    "c": "Meleo"
+  },
+  "57": {
+    "t": "—Hah !",
+    "c": "Tarco"
+  },
+  "58": {
+    "t": "En un temps record, Wilhelm et Tarco ont atteint une coordination parfaite."
+  },
+  "59": {
+    "t": "Sous la succession éblouissante d'attaques des deux, même le jeune «Démon Épée» ne peut suivre et est forcé sur la défensive."
+  },
+  "60": {
+    "t": "Si on peut juste le pousser dans le champ de mines—",
+    "c": "Subaru"
+  },
+  "61": {
+    "t": "La «deuxième étape» dont a parlé Méleo consistait à pousser l'ennemi dans la section ouest de la place du château sommital,"
+  },
+  "62": {
+    "t": "et à faire exploser les cristaux de mana enterrés là-bas pour infliger des dégâts massifs."
+  },
+  "63": {
+    "t": "Subaru, je m'occupe de cette partie.",
+    "c": "Meleo"
+  },
+  "64": {
+    "t": "— Ouais !",
+    "c": "Subaru"
+  },
+  "65": {
+    "t": "Le rôle de Subaru et des autres était de démonter le canon à mana visé sur la falaise ouest et de le remonter orienté au nord,"
+  },
+  "66": {
+    "t": "pour freiner l'armée royale avançant en coordination avec l'attaque surprise du jeune Wilhelm."
+  },
+  "67": {
+    "t": "Honnêtement, je me sens de trop ici. Mise à part moi, si c'est Émilie-tan et Rem—",
+    "c": "Subaru"
+  },
+  "68": {
+    "t": "—Fais comme ça.",
+    "c": "Meleo"
+  },
+  "69": {
+    "t": "Méleo a fait un signe de tête vers Wilhelm et Tarco qui se relaient pour lancer des attaques."
+  },
+  "70": {
+    "t": "Mettons notre foi dans le «Démon Épée» et le «Démon Chien»—les deux démons.",
+    "c": "Meleo"
+  },
+  "71": {
+    "t": "Rurararara !",
+    "c": "Tarco"
+  },
+  "72": {
+    "t": "—Haaaah !",
+    "c": "Wilhelm"
+  },
+  "73": {
+    "t": "—!?",
+    "c": "Jeune Wilhelm"
+  },
+  "74": {
+    "t": "—Vrai, ça pourrait être un peu dur de sauter entre ces deux là pour l'instant.",
+    "c": "Emilia"
+  },
+  "75": {
+    "t": "Allez, alors on laissera la vedette à eux et on se concentrera sur l'achat de temps ! On y va, les gars !",
+    "c": "Subaru"
+  },
+  "76": {
+    "t": "—Oui, monsieur !",
+    "c": "beast soldiers"
+  },
+  "77": {
+    "t": "Comme on pouvait s'y attendre, Subaru-kun a capturé les cœurs de l'Alliance Demi-Humaine instantanément !",
+    "c": "Rem"
+  },
+  "78": {
+    "t": "Non, c'est juste parce que Méleo m'a présenté plus tôt !!",
+    "c": "Subaru"
+  },
+  "118": {
+    "t": "--- Sommet du Nord, Matin"
+  },
+  "119": {
+    "t": "Aaaaaaaah !",
+    "c": "royal army soldier"
+  },
+  "120": {
+    "t": "Pas besoin de viser ! Continuez à tirer, exactement comme Méleo vous l'a appris !",
+    "c": "Subaru"
+  },
+  "121": {
+    "t": "La bataille a enfin commencé, n'est-ce pas, Subaru-kun... ?",
+    "c": "Rem"
+  },
+  "122": {
+    "t": "Je me demande si Monsieur Wilhelm et les autres peinent...",
+    "c": "Emilia"
+  },
+  "123": {
+    "t": "Ce n'est pas le genre d'adversaire qu'on peut battre facilement... En tout cas, tout ce qu'on peut faire ici, c'est acheter du temps.",
+    "c": "Subaru"
+  },
+  "124": {
+    "t": "Je veux m'assurer de bien faire notre partie afin qu'ils n'aient pas à s'inquiéter de leur arrière.",
+    "c": "Subaru"
+  },
+  "125": {
+    "t": "Si ça arrive à ce point, Rem ira directement arrêter l'ennemi !",
+    "c": "Rem"
+  },
+  "126": {
+    "t": "Non, c'est trop dangereux. On ne pourrait plus utiliser le canon de pierre de mana !",
+    "c": "Subaru"
+  },
+  "127": {
+    "t": "Mais... j'ai l'impression qu'il y avait une façon plus fondamentale d'arrêter l'avance de l'ennemi...",
+    "c": "Subaru"
+  },
+  "128": {
+    "t": "Putain, Émilie-tan risque vraiment d'être la Déesse de la Victoire !",
+    "c": "Subaru"
+  },
+  "129": {
+    "t": "Eh... ?",
+    "c": "Emilia"
+  },
+  "130": {
+    "t": "Tarco et les autres peinent sûrement.",
+    "c": "Meleo"
+  },
+  "131": {
+    "t": "Comme Subaru le disait, aurais-je demandé des renforts à Émilie ou Rem... ?",
+    "c": "Meleo"
+  },
+  "132": {
+    "t": "Cependant, Méleo ressentait que cet espace était un lieu sacré pour Tarco."
+  },
+  "133": {
+    "t": "En sachant que c'était un souhait outrepassé face aux luttes des maîtres, il voulait pourtant que Tarco soit celui qui porte le coup final au jeune «Démon Épée»."
+  },
+  "134": {
+    "t": "C'est sûrement quelque chose de nécessaire pour qu'il avance—",
+    "c": "Meleo"
+  },
+  "135": {
+    "t": "Attendez, c'est pas exactement ce que dirait l'homme qui l'a supplié de manière égoïste de le tuer ? Hum ?",
+    "c": "Meleo"
+  },
+  "136": {
+    "t": "Méleo a soudainement remarqué un brouillard blanc couvrant sa vision."
+  },
+  "137": {
+    "t": "---Brouillard ?",
+    "c": "Meleo"
+  },
+  "138": {
+    "t": "Le temps n'a jamais été comme ça auparavant—",
+    "c": "Meleo"
+  },
+  "139": {
+    "t": "C'est Subaru ? En utilisant la magie de ces filles pour arrêter le combat... ?",
+    "c": "Meleo"
+  },
+  "140": {
+    "t": "L'idée n'est pas mauvaise, mais ce «Démon Épée» reproduit—",
+    "c": "Meleo"
+  },
+  "141": {
+    "t": "Il ne va probablement pas s'arrêter, n'est-ce pas... ?",
+    "c": "Meleo"
+  },
+  "142": {
+    "t": "C'est—",
+    "c": "Wilhelm"
+  },
+  "143": {
+    "t": "---Brouillard ?",
+    "c": "Tarco"
+  },
+  "144": {
+    "t": "Probablement la magie de Lady Émilie. Peut-être le plan de Subaru-dono ?",
+    "c": "Wilhelm"
+  },
+  "145": {
+    "t": "Tout comme le combat s'arrêtait automatiquement quand la nuit tombait, si la vision est couverte de brouillard, le reproduit pourrait juger que le combat a été interrompu et—",
+    "c": "Wilhelm"
+  },
+  "146": {
+    "t": "Quoi qu'il en soit des autres soldats, il ne fait apparemment pas exception.",
+    "c": "Tarco"
+  },
+  "147": {
+    "t": "Tarco en rit intérieurement. Cela devait en être ainsi."
+  },
+  "148": {
+    "t": "Il croyait que s'il ne vainquait pas cet homme par sa propre force, il ne pourrait jamais avancer."
+  },
+  "149": {
+    "t": "Wilhelm, sers-toi de ça.",
+    "c": "Tarco"
+  },
+  "150": {
+    "t": "Comme vous le souhaitez—",
+    "c": "Wilhelm"
+  },
+  "151": {
+    "t": "Wilhelm fit un pas en avant et croisa ses lames avec celles du sosie ennemi."
+  },
+  "152": {
+    "t": "Protégeant sa main droite, il se concentra entièrement sur la défense, attirant son adversaire pour gagner du temps."
+  },
+  "153": {
+    "t": "Dans cette ouverture, Tarco—"
+  },
+  "154": {
+    "t": "Aaaaah... Aaaaaah, AAAAAAAAH !",
+    "c": "Tarco"
+  },
+  "155": {
+    "t": "Fendant l'air chargé de brume, Tarco commença à « bêtisir »."
+  },
+  "156": {
+    "t": "Il grandit démesurément, son visage devint celui d'un chien, et les griffes de sa main droite s'allongèrent alors qu'il serrait son épée, la transperçant à travers le dos de sa main et la faisant saigner."
+  },
+  "157": {
+    "t": "Comme je n'arrivais pas à suivre ta vitesse, je ne l'ai jamais fait dans cette forme, jusqu'ici, mais—",
+    "c": "Tarco"
+  },
+  "158": {
+    "t": "J'avais toujours voulu essayer !!",
+    "c": "Tarco"
+  },
+  "159": {
+    "t": "Alors que Tarco lançait une attaque ample, Wilhelm se baissa."
+  },
+  "160": {
+    "t": "Le jeune « Démon de l'Épée » parvint tout juste à bloquer de son épée ce coup soudain et puissant, mais fut éjecté en arrière."
+  },
+  "161": {
+    "t": "---Hmph !!",
+    "c": "Jeune Wilhelm"
+  },
+  "162": {
+    "t": "Les semelles rasant le sol et son épée plantée dans la terre, il finit par contenir le recul restant."
+  },
+  "60073": {
+    "t": "—!",
+    "c": "Jeune Wilhelm"
+  },
+  "33715": {
+    "t": "—!",
+    "c": "Wilhelm"
+  },
+  "17507": {
+    "t": "—!?",
+    "c": "Jeune Wilhelm"
+  },
+  "22414": {
+    "t": "—!",
+    "c": "Jeune Wilhelm"
+  },
+  "73399": {
+    "t": "—!?",
+    "c": "Jeune Wilhelm"
+  },
+  "77506": {
+    "t": "—!",
+    "c": "Wilhelm"
+  },
+  "11807": {
+    "t": "—!?",
+    "c": "Wilhelm"
+  },
+  "20584": {
+    "t": "—Hmph.",
+    "c": "Jeune Wilhelm"
+  }
+}

@@ -1,0 +1,804 @@
+{
+  "66343": {
+    "t": "――――。",
+    "c": "Crusch"
+  },
+  "44801": {
+    "t": "――――。",
+    "c": "Anastasia"
+  },
+  "56856": {
+    "t": "――――。",
+    "c": "Crusch"
+  },
+  "20520": {
+    "t": "――――。",
+    "c": "Rudal"
+  },
+  "66007": {
+    "t": "――――。",
+    "c": "Zelga"
+  },
+  "54323": {
+    "t": "――――。",
+    "c": "Guarda"
+  },
+  "32519": {
+    "t": "――――。",
+    "c": "Rudal"
+  },
+  "1": {
+    "t": "Subaru e os outros conseguem realizar uma fuga da prisão. O grupo invade o conselho da capital real para acusar o mentor, Rudal Iglesia."
+  },
+  "2": {
+    "t": "--Dentro do Castelo Real de Lugunica: Câmara do Conselho - Dia"
+  },
+  "3": {
+    "t": "Bem, então, isso conclui a pauta de hoje. Alguém mais tem algum assunto a levantar?",
+    "c": "Microtov"
+  },
+  "4": {
+    "t": "Lorde Miklotov, se me permite a ousadia, poderia me conceder a palavra?",
+    "c": "Crusch"
+  },
+  "5": {
+    "t": "Hmm, Lady Crusch. O que seria?",
+    "c": "Microtov"
+  },
+  "6": {
+    "t": "Naturalmente, qualquer assunto que eu deseje levantar diz respeito diretamente à Seleção Real.",
+    "c": "Crusch"
+  },
+  "7": {
+    "t": "Já que reunimos tantos nobres aqui, e algum tempo se passou desde o início da Seleção Real, eu gostaria de discutir exatamente esse assunto--",
+    "c": "Crusch"
+  },
+  "8": {
+    "t": "Entendo, entendo. Assim como a Duquesa Karsten, meus associados e eu estávamos pensando exatamente na mesma linha.",
+    "c": "Rudal"
+  },
+  "9": {
+    "t": "Oh? Lorde Iglesia. Você também tem uma pauta a propor?",
+    "c": "Microtov"
+  },
+  "10": {
+    "t": "Sim, aproveitando esta ocasião, há um assunto que eu gostaria muito de trazer à mesa.",
+    "c": "Rudal"
+  },
+  "11": {
+    "t": "Diz respeito a candidatas além da Duquesa Karsten, especificamente... Corre o boato de que uma das candidatas tem tido problemas dentro do seu círculo íntimo.",
+    "c": "Rudal"
+  },
+  "12": {
+    "t": "Devo questionar se é realmente apropriado deixar alguém com tal bagagem na disputa pelo trono.",
+    "c": "Rudal"
+  },
+  "13": {
+    "t": "O círculo íntimo de uma candidata, você diz?",
+    "c": "Crusch"
+  },
+  "14": {
+    "t": "--? Ah, é sobre nós? Ouvir isso torna as coisas um pouquinho difíceis, sabe.",
+    "c": "Anastasia"
+  },
+  "15": {
+    "t": "Vou dar uma bronca séria naqueles garotos, então não pode deixar passar desta vez?",
+    "c": "Anastasia"
+  },
+  "16": {
+    "t": "Infelizmente, as qualificações de alguém são postas em dúvida. O único momento em que esperar uma criança crescer gera compreensão é quando você está simplesmente esperando que ela amadureça.",
+    "c": "Rudal"
+  },
+  "17": {
+    "t": "Uma criança não pode ser sentada no trono. Você entende isso, não entende?",
+    "c": "Rudal"
+  },
+  "18": {
+    "t": "Hmm, difícil argumentar contra essa lógica.",
+    "c": "Anastasia"
+  },
+  "19": {
+    "t": "Embora a Lady Anastasia não seja o foco central da discussão que desejamos levantar hoje.",
+    "c": "Rudal"
+  },
+  "20": {
+    "t": "Há um problema muito maior... Uma candidata cujo círculo íntimo está implicado em assassinato. Essa é a verdadeira questão.",
+    "c": "Rudal"
+  },
+  "21": {
+    "t": "O incidente envolvendo o Conde Keol, é isso? Hmm, a notícia chegou aos meus ouvidos também.",
+    "c": "Microtov"
+  },
+  "22": {
+    "t": "A suspeita recai sobre um dos membros do círculo íntimo da Lady Emilia, correto?",
+    "c": "Microtov"
+  },
+  "23": {
+    "t": "Precisamente! Ela pode não ser a autora direta, mas a Lady Emilia é, para começar, uma meia-elfa de cabelos prateados! Não poderia ter havido algum tipo de influência em ação?",
+    "c": "Rudal"
+  },
+  "24": {
+    "t": "Trazendo efeitos nocivos para aqueles próximos... Eu adoraria ouvir o que o Marquês Mathers tem a dizer sobre isso.",
+    "c": "Rudal"
+  },
+  "25": {
+    "t": "Ora, ora, você foi e me escolheu para ser o alvooo.",
+    "c": "Roswaal"
+  },
+  "26": {
+    "t": "Primeiramente, a Lady Emilia não está em lugar nenhum. Qual é o significado disso? A presença no conselho não é obrigatória, mas...",
+    "c": "Rudal"
+  },
+  "27": {
+    "t": "Se alguém aspira ao trono da próxima geração, não é natural estar presente?",
+    "c": "Rudal"
+  },
+  "28": {
+    "t": "Lamentavelmente, a Lady Emilia tem alguns assuntos que ela simplesmente não pode perder. Por hoje, espero que fiquem satisfeitos apenas com a minha faaace.",
+    "c": "Roswaal"
+  },
+  "29": {
+    "t": "Absurdo. Isso não vai a lugar nenhum. Certamente você entende, Lorde Miklotov.",
+    "c": "Rudal"
+  },
+  "30": {
+    "t": "Tanto a consciência quanto a determinação estão severamente faltando. Diante das circunstâncias, deveríamos reconsiderar a Seleção Real inteiramente--",
+    "c": "Rudal"
+  },
+  "31": {
+    "t": "--Que tolo entediante você é.",
+    "c": "Priscilla"
+  },
+  "32": {
+    "t": "--Tch! O que você acabou de dizer, Lady Priscilla?",
+    "c": "Rudal"
+  },
+  "33": {
+    "t": "Entediante, eu disse. Honestamente, toda vez que você abre a boca, uma platitude tediosa após a outra simplesmente sai.",
+    "c": "Priscilla"
+  },
+  "34": {
+    "t": "Esta é a primeira vez que coloco os olhos em um palhaço tão desprovido de talento cômico. Você deveria se orgulhar de ter surpreendido esta que vos fala, plebeu.",
+    "c": "Priscilla"
+  },
+  "35": {
+    "t": "Tanta insolência...! Mesmo como candidata à Seleção Real, você espera que tal ultraje fique impune?",
+    "c": "Rudal"
+  },
+  "36": {
+    "t": "Um homem cego ao que o rodeia. Diga-me, você não consegue ouvir?",
+    "c": "Priscilla"
+  },
+  "37": {
+    "t": "Ouvir... o quê?",
+    "c": "Rudal"
+  },
+  "38": {
+    "t": "Ora, está se aproximando lentamente. O som do chão desmoronando bem debaixo dos seus pés.",
+    "c": "Priscilla"
+  },
+  "39": {
+    "t": "O que--?",
+    "c": "Rudal"
+  },
+  "40": {
+    "t": "--Parem tudo, reunião!!",
+    "c": "???"
+  },
+  "41": {
+    "t": "P-Por favor, parem! Estamos bem no meio de uma sessão do conselho--",
+    "c": "???"
+  },
+  "42": {
+    "t": "Eu sei que vocês estão trabalhando, mas aguentem a gente e deixem passar desta vez, parceiro!",
+    "c": "???"
+  },
+  "43": {
+    "t": "Eu sinto muito, muito mesmo! Vou explicar tudo depois!",
+    "c": "???"
+  },
+  "44": {
+    "t": "Parece que chegamos bem na hoooora.",
+    "c": "Roswaal"
+  },
+  "45": {
+    "t": "Por que estou ouvindo a voz daquelas crianças... Será que foram causar problemas de novo?",
+    "c": "Anastasia"
+  },
+  "46": {
+    "t": "Ei, ei! O Rudal Iglesia está aí dentro?!",
+    "c": "Subaru"
+  },
+  "47": {
+    "t": "Q-Quem diabos são vocês?! Vocês têm ideia de onde estão?!",
+    "c": "Rudal"
+  },
+  "48": {
+    "t": "Hah! Não consegue saber quem eu sou só de olhar para esse traje de prisão e para a minha cara? Não, claro que consegue!",
+    "c": "Subaru"
+  },
+  "49": {
+    "t": "Eu sou Natsuki Subaru, o cara que foi incriminado pelo assassinato do Conde Keol uma semana atrás, e--",
+    "c": "Subaru"
+  },
+  "50": {
+    "t": "Otto Suwen!",
+    "c": "Otto"
+  },
+  "51": {
+    "t": "Orgulhosamente encurtando nossa sentença de prisão para fazer nossa grande entrada! Dêem uma salva de palmas para nós, não vão?",
+    "c": "Subaru"
+  },
+  "52": {
+    "t": "Isso é loucura... Guardas! O que vocês estão fazendo?! Prendam-nos imediatamente!",
+    "c": "Rudal"
+  },
+  "53": {
+    "t": "S-Sim, imediatamente--",
+    "c": "Guarda"
+  },
+  "54": {
+    "t": "Não, espere. As coisas estavam começando a ficar interessantes.",
+    "c": "Priscilla"
+  },
+  "55": {
+    "t": "Não tolerarei a vulgaridade absoluta de interromper um evento surpresa.",
+    "c": "Priscilla"
+  },
+  "56": {
+    "t": "O-O que você está dizendo, Lady Priscilla! Prestar atenção no absurdo deles...",
+    "c": "Rudal"
+  },
+  "57": {
+    "t": "Espere, Lorde Iglesia. É precipitado descartar isso simplesmente como absurdo.",
+    "c": "Crusch"
+  },
+  "58": {
+    "t": "Duquesa Karsten...!",
+    "c": "Rudal"
+  },
+  "59": {
+    "t": "Eu também acreditei que havia espaço para questionamentos em relação à decisão anterior sobre o Conde Keol.",
+    "c": "Crusch"
+  },
+  "60": {
+    "t": "Esta é uma boa oportunidade. Desejo ouvir o que Natsuki Subaru e os outros têm a dizer.",
+    "c": "Crusch"
+  },
+  "61": {
+    "t": "Sim, com certeza, eu apoio totalmente. Não sei por que, mas meus garotos estão fazendo um alvoroço junto com eles, e eles não são as partes envolvidas?",
+    "c": "Anastasia"
+  },
+  "62": {
+    "t": "Não é verdade, Emilia-san?",
+    "c": "Anastasia"
+  },
+  "63": {
+    "t": "Hah, hah, conseguimos... Sim, obrigada, Anastasia-san!",
+    "c": "Emilia"
+  },
+  "64": {
+    "t": "Pessoal, sinto muito pelo atraso! Mas há algo muito importante sobre o que preciso falar!",
+    "c": "Emilia"
+  },
+  "65": {
+    "t": "Por favor, ouçam o que o Subaru tem a dizer! O Subaru é um garoto super, super bom!",
+    "c": "Emilia"
+  },
+  "66": {
+    "t": "Ser chamado de garoto bom me deixa totalmente para baixo!",
+    "c": "Subaru"
+  },
+  "67": {
+    "t": "Hmm... Já que as candidatas à Seleção Real estão pressionando o assunto com tanta força, não podemos simplesmente ignorá-lo.",
+    "c": "Microtov"
+  },
+  "68": {
+    "t": "Lorde Miklotov! Então o que você propõe?! Está sugerindo que façamos o julgamento todo de novo aqui mesmo?!",
+    "c": "Rudal"
+  },
+  "69": {
+    "t": "Não, não precisa disso. Porque daqui em diante, nós quase não temos papel a desempenhar. As verdadeiras atrações principais estão chegando.",
+    "c": "Subaru"
+  },
+  "70": {
+    "t": "Certo, velho?",
+    "c": "Subaru"
+  },
+  "71": {
+    "t": "--É, deixem o resto comigo.",
+    "c": "???"
+  },
+  "72": {
+    "t": "Uma figura sai lentamente de trás de Subaru, e a visão dele espalha confusão por toda a sala. No entanto--"
+  },
+  "73": {
+    "t": "Qu... N-Não pode ser...!",
+    "c": "Rudal"
+  },
+  "74": {
+    "t": "O primeiro a perceber sua verdadeira identidade não foi outro senão seu próprio irmão mais novo de sangue."
+  },
+  "75": {
+    "t": "Lançando um olhar para seu irmão trêmulo, o homem bem no centro da câmara do conselho faz uma reverência profunda."
+  },
+  "76": {
+    "t": "Ofereço minhas mais profundas desculpas por esta intrusão repentina. Normalmente, não estou em posição de mostrar minha cara descaradamente em tal lugar, mas peço seu perdão.",
+    "c": "Zelga"
+  },
+  "77": {
+    "t": "Tudo isso é para trazer à luz a existência do traidor que força o derramamento de sangue sobre o reino.",
+    "c": "Zelga"
+  },
+  "78": {
+    "t": "Hmm. E você é?",
+    "c": "Microtov"
+  },
+  "79": {
+    "t": "Eu sou... Não, eu sou Zelga. Zelga Iglesia.",
+    "c": "Zelga"
+  },
+  "80": {
+    "t": "O irmão mais velho de Rudal Iglesia aqui, e um homem que se abandonou à preguiça pecaminosa.",
+    "c": "Zelga"
+  },
+  "81": {
+    "t": "Zelga Iglesia...!",
+    "c": "Guarda"
+  },
+  "82": {
+    "t": "Ohh meu, oh meu, se esse não é um nome familiar.",
+    "c": "Roswaal"
+  },
+  "83": {
+    "t": "Lorde Iglesia, se minha memória não me falha, Zelga não era seu irmão mais velho que faleceu de doença? Qual é o significado disso?",
+    "c": "Crusch"
+  },
+  "84": {
+    "t": "Lorde Iglesia, o que há de errado?",
+    "c": "Microtov"
+  },
+  "85": {
+    "t": "Não, eu estou apenas surpreso. Pensar que alguém invadiria o conselho fingindo ser meu irmão já falecido...",
+    "c": "Rudal"
+  },
+  "86": {
+    "t": "É um ato vergonhoso que vai além de qualquer imaginação. Simplesmente não é algo que possa ser ignorado.",
+    "c": "Rudal"
+  },
+  "87": {
+    "t": "O que foi isso, seu bastardo...! Que tentativa descarada de se safar dessa...",
+    "c": "Subaru"
+  },
+  "88": {
+    "t": "Pare. Mas não pense que pode se safar disso com conversa. E quanto à testemunha que trouxe comigo?",
+    "c": "Zelga"
+  },
+  "89": {
+    "t": "Ugh, ghk...",
+    "c": "Godorov"
+  },
+  "90": {
+    "t": "Este é o carcereiro da Prisão de Gilmora. Ele recebeu ordens para forjar minha morte e me matar enquanto eu estava preso. Quem você acha que deu essa ordem?",
+    "c": "Zelga"
+  },
+  "91": {
+    "t": "Você acha que me importo com as mágoas que você acumulou? Posso fazer você dizer o que eu quiser.",
+    "c": "Rudal"
+  },
+  "92": {
+    "t": "Mas ainda assim—",
+    "c": "Rudal"
+  },
+  "93": {
+    "t": "Parece que é até aqui que as coisas vão. Eu queria manter a civilidade, mas não tenho escolha agora.",
+    "c": "Rudal"
+  },
+  "94": {
+    "t": "O que você está...?",
+    "c": "Zelga"
+  },
+  "95": {
+    "t": "É isso que eu quero dizer! Entrem!",
+    "c": "Rudal"
+  },
+  "96": {
+    "t": "Imediatamente após Rudal gritar, as portas da câmara do conselho se abriram violentamente, e soldados armados entraram um após o outro."
+  },
+  "97": {
+    "t": "Eles assumiram o controle da câmara em um instante, efetivamente selando os movimentos de todos."
+  },
+  "98": {
+    "t": "Pensar que você tinha soldados à espreita desde o início. Duque Iglesia! O que significa isso? Você pretende encenar um golpe de Estado?!",
+    "c": "Crusch"
+  },
+  "99": {
+    "t": "É dever de um súdito corrigir o caminho quando ele se desvia. Mesmo que sangue precise ser derramado, medidas enérgicas são necessárias para a reforma.",
+    "c": "Rudal"
+  },
+  "100": {
+    "t": "Puxa, eu sabia que havia pessoas contra a Seleção Real, mas não achei que fossem tão esquentadas.",
+    "c": "Anastasia"
+  },
+  "101": {
+    "t": "Princesa, você ainda vai insistir que isso é apenas um espetáculo divertido?",
+    "c": "Anastasia"
+  },
+  "102": {
+    "t": "Se é divertido ou não, depende da paixão dos artistas.",
+    "c": "Priscilla"
+  },
+  "103": {
+    "t": "Nesse sentido, não é ruim. Agora, tudo depende de como o final será elaborado.",
+    "c": "Priscilla"
+  },
+  "104": {
+    "t": "Subaru...",
+    "c": "Emilia"
+  },
+  "105": {
+    "t": "Emilia-tan, está tudo bem. Não importa o que aconteça...",
+    "c": "Subaru"
+  },
+  "106": {
+    "t": "Não importa o que aconteça, eu vou proteger você.",
+    "c": "Emilia"
+  },
+  "107": {
+    "t": "Haha, você é tão confiável. Mas está tudo bem. Ainda assim, quem vai quebrar esse impasse não sou eu...",
+    "c": "Subaru"
+  },
+  "108": {
+    "t": "Foi um método violento, mas este é o fim. Primeiro, vamos remover daqui o impostor que alegou ser meu irmão.",
+    "c": "Rudal"
+  },
+  "109": {
+    "t": "Vocês aí, peguem aquele homem!",
+    "c": "Rudal"
+  },
+  "110": {
+    "t": "S-sim. Mas...",
+    "c": "Guarda"
+  },
+  "111": {
+    "t": "Mas o quê?",
+    "c": "Rudal"
+  },
+  "112": {
+    "t": "Não, não é nada! Imediatamente—!",
+    "c": "Guarda"
+  },
+  "113": {
+    "t": "Vocês têm certeza disso?",
+    "c": "Zelga"
+  },
+  "114": {
+    "t": "Seguir as ordens de Rudal e escolher desembainhar suas lâminas contra o Reino. Vocês não vão se arrepender dessa escolha?",
+    "c": "Zelga"
+  },
+  "115": {
+    "t": "Eu me arrependi. Deixei-me levar pela situação, aleguei que tinha aceitado meu destino e tentei me consolar e fugir.",
+    "c": "Zelga"
+  },
+  "116": {
+    "t": "Voltei para corrigir esse erro. Direi mais uma vez.",
+    "c": "Zelga"
+  },
+  "117": {
+    "t": "Eu sou Zelga Iglesia. O Lorde de Iglesia, Zelga Iglesia!",
+    "c": "Zelga"
+  },
+  "118": {
+    "t": "No momento em que Zelga rugiu, uma luz azul surgiu de todo o seu corpo."
+  },
+  "119": {
+    "t": "Era claramente visível mesmo através de suas roupas de prisioneiro. O brasão brilhando nas costas de Zelga—"
+  },
+  "120": {
+    "t": "Aquele é o 'Brasão da Chama Azul'... A prova do Duque de Iglesia, passada através de gerações!",
+    "c": "Crusch"
+  },
+  "121": {
+    "t": "Então, você é realmente...",
+    "c": "Guarda"
+  },
+  "122": {
+    "t": "Ofegantes, os soldados deixaram suas espadas caírem no chão. Então, todos se ajoelharam."
+  },
+  "123": {
+    "t": "Era o retorno de seu verdadeiro mestre."
+  },
+  "124": {
+    "t": "H-haha... então termina assim, afinal.",
+    "c": "Rudal"
+  },
+  "125": {
+    "t": "Rudal...",
+    "c": "Zelga"
+  },
+  "126": {
+    "t": "Mesmo depois que te expulsei, mesmo depois que você supostamente morreu, você ainda está no meu caminho?",
+    "c": "Rudal"
+  },
+  "127": {
+    "t": "Se você era tão forte, então por que, por que...",
+    "c": "Rudal"
+  },
+  "128": {
+    "t": "Depois que você matou o irmão Rickdor, você ainda não parou...?",
+    "c": "Rudal"
+  },
+  "129": {
+    "t": "...Sinto muito. Tudo foi causado pela minha própria fraqueza.",
+    "c": "Zelga"
+  },
+  "130": {
+    "t": "Rudal baixou a cabeça impotente e ficou em silêncio. Assim, o golpe de Estado planejado por Rudal Iglesia entrou em colapso e terminou em fracasso."
+  },
+  "131": {
+    "t": "Rudal Iglesia foi capturado. O assunto referente ao Conde Keor será reinvestigado...",
+    "c": "Otto"
+  },
+  "132": {
+    "t": "Isso significa que... está tudo resolvido?",
+    "c": "Otto"
+  },
+  "133": {
+    "t": "Sim, sem dúvida. Com isso, está tudo resolvido!",
+    "c": "Subaru"
+  },
+  "134": {
+    "t": "OOOOHHH—!!",
+    "c": "prisoners"
+  },
+  "135": {
+    "t": "Hahaha! Eu estava preocupado com como as coisas terminariam por um momento, mas tudo se resolveu exatamente como deveria!",
+    "c": "Ricardo"
+  },
+  "136": {
+    "t": "E-estou tão, tão aliviado! Agora finalmente posso dizer adeus àquela comida de prisão!",
+    "c": "Otto"
+  },
+  "137": {
+    "t": "O-Otto-san, isso é um pouco desesperado demais.",
+    "c": "Tivey"
+  },
+  "138": {
+    "t": "Mas a gente também vai poder ver nossa irmã mais velha! Oba, oba!",
+    "c": "Hetaro"
+  },
+  "139": {
+    "t": "—Natsuki Subaru.",
+    "c": "Zelga"
+  },
+  "140": {
+    "t": "Ah, velho.",
+    "c": "Subaru"
+  },
+  "141": {
+    "t": "Estou em dívida com você. Se não fosse por você, eu teria morrido naquela prisão agora, chafurdando em minha própria satisfação egoísta.",
+    "c": "Zelga"
+  },
+  "142": {
+    "t": "Sem nem ter a chance de corrigir meus muitos erros. Sou verdadeiramente grato.",
+    "c": "Zelga"
+  },
+  "143": {
+    "t": "Não seja estúpido. Nós é que fomos salvos por você. Eu fui muito bem cuidado por você, não fui?",
+    "c": "Subaru"
+  },
+  "144": {
+    "t": "Mas...",
+    "c": "Zelga"
+  },
+  "145": {
+    "t": "Ah, esquece, esquece! Vamos considerar que estamos quites, beleza?",
+    "c": "Subaru"
+  },
+  "146": {
+    "t": "Somos cúmplices que trabalharam juntos para escapar daquela Prisão de Gilmore.",
+    "c": "Subaru"
+  },
+  "147": {
+    "t": "Foi difícil, mas estou feliz por ter feito isso com você.",
+    "c": "Subaru"
+  },
+  "148": {
+    "t": "Obrigado por tudo, parceiro!",
+    "c": "Subaru"
+  },
+  "149": {
+    "t": "—Heh. Hah, hahahahahaha!",
+    "c": "Zelga"
+  },
+  "150": {
+    "t": "Você realmente sabe como fazer um cara rir. Você é um verdadeiro idiota, garoto.",
+    "c": "Zelga"
+  },
+  "151": {
+    "t": "Ah, isso é muito melhor. Se você continuasse falando todo chique assim, ia me dar arrepios.",
+    "c": "Subaru"
+  },
+  "152": {
+    "t": "Ainda assim...",
+    "c": "Subaru"
+  },
+  "153": {
+    "t": "Ele olhou para o grupo de prisioneiros. Eles eram barulhentos, mas o que fazer com eles?"
+  },
+  "154": {
+    "t": "Nós escapamos, mas e eles? Sei que nem todos são vilões sem esperança, mas ainda assim...",
+    "c": "Subaru"
+  },
+  "155": {
+    "t": "Eu vou cuidar deles. É algo que eu já fazia mesmo dentro da prisão. Tenho que assumir a responsabilidade.",
+    "c": "Zelga"
+  },
+  "156": {
+    "t": "Não posso continuar sendo um perdedor para sempre, afinal.",
+    "c": "Zelga"
+  },
+  "157": {
+    "t": "Velho... Heh, você tem razão. Vai ser difícil daqui para frente, no entanto.",
+    "c": "Subaru"
+  },
+  "158": {
+    "t": "Mas é o que eu queria. Vou me virar de alguma forma. Já passei tempo demais levando uma vida fácil naquela prisão.",
+    "c": "Zelga"
+  },
+  "159": {
+    "t": "Bem, não é como se fosse um adeus para sempre. Vamos arranjar um tempo para comer uma torta juntos de novo. Daquela que você faz!",
+    "c": "Subaru"
+  },
+  "160": {
+    "t": "—. Heh, suponho que sim.",
+    "c": "Zelga"
+  },
+  "161": {
+    "t": "Quando chegar a hora, farei para você a melhor torta usando Orage do território de Iglesia.",
+    "c": "Zelga"
+  },
+  "162": {
+    "t": "Assim, quando uma investigação em grande escala começou, os crimes de Rudal Iglesia foram trazidos à luz, e a inocência de Subaru e seu grupo foi provada."
+  },
+  "163": {
+    "t": "Godorov e os guardas que estavam avançando com o plano de massacre sob seu comando também enfrentaram a devida justiça, e a Prisão de Gilmore foi temporariamente fechada."
+  },
+  "164": {
+    "t": "O tratamento dos muitos prisioneiros fugitivos, começando por Ricardo, deu dor de cabeça a muitos especialistas, mas..."
+  },
+  "165": {
+    "t": "Considerando as circunstâncias, foi decidido que muitos dos prisioneiros teriam suas sentenças reduzidas e seriam libertados via anistia."
+  },
+  "166": {
+    "t": "Depois disso, Zelga Iglesia assumiu o patrocínio deles, e eles foram recebidos como cidadãos do território de Iglesia."
+  },
+  "167": {
+    "t": "A partir de então, Zelga Iglesia trabalhou freneticamente para restaurar a reputação da família caída, mas essa é uma história para outra ocasião."
+  },
+  "168": {
+    "t": "E então—"
+  },
+  "169": {
+    "t": "—Perto da Grande Cachoeira - Dia"
+  },
+  "170": {
+    "t": "Estou livre—!!",
+    "c": "Subaru"
+  },
+  "171": {
+    "t": "Subaru, você está... exatamente como prometeu, você parece super, super feliz por finalmente estar de férias.",
+    "c": "Emilia"
+  },
+  "172": {
+    "t": "Emilia-tan, você está usando um chapéu de palha?! O que é isso, super fofo! Um anjo na praia!",
+    "c": "Subaru"
+  },
+  "173": {
+    "t": "Ah, você voltou a dizer coisas que não fazem o menor sentido...",
+    "c": "Emilia"
+  },
+  "174": {
+    "t": "Subaru-kun, eu fiz uma água saborizada com frutas usando bagas colhidas aqui perto!",
+    "c": "Rem"
+  },
+  "175": {
+    "t": "Ah, obrigado, Rem! Uau, que delícia! Doce! Saudável!",
+    "c": "Subaru"
+  },
+  "176": {
+    "t": "Ah, beber um suco tropical enquanto ouço o som das ondas é simplesmente o melhor...",
+    "c": "Subaru"
+  },
+  "177": {
+    "t": "Luz do sol radiante, praias de areia larga, uma brisa marinha perfumada... E bem ao meu lado está a Emilia-tan de chapéu de palha!",
+    "c": "Subaru"
+  },
+  "178": {
+    "t": "Eu estou LIVRE--!!",
+    "c": "Subaru"
+  },
+  "179": {
+    "t": "Sim, sim, eu ouvi isso agorinha mesmo.",
+    "c": "Emilia"
+  },
+  "180": {
+    "t": "O Subaru-kun é tão fofo quando fica todo empolgado...",
+    "c": "Rem"
+  },
+  "181": {
+    "t": "Ainda assim, poder aproveitar uma folga como esta é graças ao Subaru. De verdade, obrigada.",
+    "c": "Emilia"
+  },
+  "182": {
+    "t": "Não, não, eu só consegui estar aqui assim por causa da ajuda da Emilia-tan, da Rem, da Ram e de todos os outros.",
+    "c": "Subaru"
+  },
+  "183": {
+    "t": "Estamos todos quites quanto a isso — bem, eu sempre estou causando problemas para todo mundo,",
+    "c": "Subaru"
+  },
+  "184": {
+    "t": "então talvez \"quites\" não seja o termo certo.",
+    "c": "Subaru"
+  },
+  "185": {
+    "t": "Eu não acho que seja verdade. Até aquele dragão d'água, pai e filho ali, com certeza são gratos a você, Subaru.",
+    "c": "Emilia"
+  },
+  "186": {
+    "t": "Quando se trata daqueles dois, quem merece o crédito é o Otto, não eu...",
+    "c": "Subaru"
+  },
+  "187": {
+    "t": "Kyukyu!",
+    "c": "baby dragon"
+  },
+  "188": {
+    "t": "Falando no diabo, lá vem ele... Calma, calma, calma, calma... Não vá ser pego por mais adultos malvados, tá bom?",
+    "c": "Subaru"
+  },
+  "189": {
+    "t": "Ah, Subaru-kun...",
+    "c": "Rem"
+  },
+  "190": {
+    "t": "Hm? A Rem também quer fazer carinho nele? Esse carinha é mais fofo do que parece.",
+    "c": "Subaru"
+  },
+  "191": {
+    "t": "Não, não é isso... Diferente dos dragões terrestres, os dragões d'água realmente detestam ficar com o cheiro de humanos neles, então...",
+    "c": "Rem"
+  },
+  "192": {
+    "t": "Eh?",
+    "c": "Subaru"
+  },
+  "193": {
+    "t": "OOOOOOOOOOOH!",
+    "c": "water dragon"
+  },
+  "194": {
+    "t": "BLUAAAARGH!",
+    "c": "Subaru"
+  },
+  "195": {
+    "t": "Ah, Subaru—!",
+    "c": "Emilia"
+  },
+  "196": {
+    "t": "Subaru-kuun!!",
+    "c": "Rem"
+  },
+  "197": {
+    "t": "As férias pacíficas de Subaru e dos outros tinham acabado de começar."
+  },
+  "198": {
+    "t": "Heh, todo mundo está se deixando levar demais.",
+    "c": "Subaru"
+  },
+  "23528": {
+    "t": "Eh...",
+    "c": "Guarda"
+  }
+}

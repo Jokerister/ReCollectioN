@@ -4,11 +4,11 @@ on:
   workflow_dispatch:
     inputs:
       version:
-        description: 'Launcher version (e.g. 0.5.2)'
+        description: 'Launcher version (e.g. 0.6.0)'
         required: true
-        default: '0.5.2'
+        default: '0.6.0'
       attach_to_tag:
-        description: 'Optional existing GitHub Release tag (e.g. v0.5.2) to upload artifacts onto'
+        description: 'Optional existing GitHub Release tag (e.g. v0.6.0) to upload artifacts onto'
         required: false
         default: ''
 

@@ -1,0 +1,1151 @@
+{
+  "12": {
+    "t": "――！",
+    "c": "Garota de Cabelos Verdes"
+  },
+  "20": {
+    "t": "！？　…………",
+    "c": "Garota de Cabelos Verdes"
+  },
+  "118": {
+    "t": "…………",
+    "c": "Subaru"
+  },
+  "131": {
+    "t": "――！",
+    "c": "Subaru"
+  },
+  "132": {
+    "t": "…………",
+    "c": "Satella"
+  },
+  "26063": {
+    "t": "――――。",
+    "c": "Subaru"
+  },
+  "70042": {
+    "t": "――？",
+    "c": "Subaru"
+  },
+  "34756": {
+    "t": "――？",
+    "c": "Satella"
+  },
+  "1": {
+    "t": "—Com as apresentações feitas, Subaru e Satella retomam a busca. Enquanto lutam para progredir, Satella nota uma garotinha..."
+  },
+  "2": {
+    "t": "—Distrito Comercial da Capital Real, Dia"
+  },
+  "3": {
+    "t": "Ei, Subaru. Você não acha que aquela garota ali está perdida?",
+    "c": "Satella"
+  },
+  "4": {
+    "t": "Perdida...? Ah, você tem razão. Embora a gente esteja no meio de uma busca agora...",
+    "c": "Subaru"
+  },
+  "5": {
+    "t": "E se ela for para outro lugar enquanto a gente conversa? Temos que ir falar com ela...",
+    "c": "Satella",
+    "b": [
+      [
+        "Confirmar entendimento",
+        "Essa bondade é uma grande virtude, e embora eu não tenha moral para falar já que você me salvou, você tem noção da nossa situação?"
+      ],
+      [
+        "Explicar a situação",
+        "Eu entendo, mas agora, a distância entre nós e o culpado só aumenta. Se perdermos mais tempo aqui, podemos não conseguir recuperar a insígnia."
+      ]
+    ]
+  },
+  "6": {
+    "t": "É... eu sei. Eu sei, mas...",
+    "c": "Satella"
+  },
+  "7": {
+    "t": "Nesse caso—",
+    "c": "Subaru"
+  },
+  "8": {
+    "t": "Mas aquela garota está chorando agora. Você não concorda, Subaru?",
+    "c": "Satella"
+  },
+  "9": {
+    "t": "Se você disser que não pode lidar com isso, tudo bem também.",
+    "c": "Satella",
+    "b": [
+      [
+        "Persuadir",
+        "Não foi isso que eu quis dizer..."
+      ],
+      [
+        "Concordar",
+        "Tudo bem, tudo bem! Eu vou nessa."
+      ]
+    ]
+  },
+  "10": {
+    "t": "Obrigada por isso, Subaru... Espera, o quê? Você vai mesmo...?",
+    "c": "Satella"
+  },
+  "11": {
+    "t": "Eu quis dizer exatamente o que falei. ...Eu não te disse? Estou ajudando porque quero ajudar.",
+    "c": "Subaru"
+  },
+  "13": {
+    "t": "Sinto muito que não seja a pessoa que você estava procurando, tá?",
+    "c": "Satella"
+  },
+  "14": {
+    "t": "Ei, o que houve? Onde estão sua mãe ou seu pai? Eles não estão com você?",
+    "c": "Satella"
+  },
+  "15": {
+    "t": "Uuuh... argh... ueh... eh...",
+    "c": "Garota de Cabelos Verdes"
+  },
+  "16": {
+    "t": "Ei, bem, por favor, não chore? A irmã mais velha não vai te fazer nada.",
+    "c": "Satella",
+    "b": [
+      [
+        "Mostrar uma moeda",
+        "Veja, o que eu tirei aqui é uma moeda!"
+      ],
+      [
+        "Mostrar um lanche",
+        "Primeiro, precisamos fazer ela se acalmar. Em momentos como este... esta é a resposta!"
+      ]
+    ]
+  },
+  "17": {
+    "t": "Eh? Espera, Subaru, o que você está...",
+    "c": "Satella"
+  },
+  "18": {
+    "t": "Muito bem, consegue ver esta moeda na minha mão direita? Certo, agora se eu apertar bem forte na minha mão assim...",
+    "c": "Subaru"
+  },
+  "19": {
+    "t": "...Oh, que misterioso! A moeda desapareceu! Agora, onde será que ela foi parar?",
+    "c": "Subaru"
+  },
+  "21": {
+    "t": "...Sim, a moeda desaparecida estava bem aqui.",
+    "c": "Subaru"
+  },
+  "22": {
+    "t": "Uau...",
+    "c": "Garota de Cabelos Verdes"
+  },
+  "23": {
+    "t": "Ela parou de chorar...",
+    "c": "Satella"
+  },
+  "24": {
+    "t": "Vou te dar de presente. É valiosa, então cuide bem dela.",
+    "c": "Subaru"
+  },
+  "25": {
+    "t": "Obrigada!",
+    "c": "Garota de Cabelos Verdes"
+  },
+  "26": {
+    "t": "Ei, Subaru... Como você fez isso agora há pouco?",
+    "c": "Satella"
+  },
+  "27": {
+    "t": "Oh, está curiosa, é? Bem, assim que recuperarmos a insígnia em segurança, eu revelo o truque para você.",
+    "c": "Subaru"
+  },
+  "28": {
+    "t": "Ah! Mamãe!",
+    "c": "Garota de Cabelos Verdes"
+  },
+  "29": {
+    "t": "...Parece que ela foi encontrada.",
+    "c": "Subaru"
+  },
+  "30": {
+    "t": "É. Fico feliz...",
+    "c": "Satella"
+  },
+  "31": {
+    "t": "Bem então, vamos retomar nossas investigações.",
+    "c": "Subaru"
+  },
+  "32": {
+    "t": "Sim, vamos.",
+    "c": "Satella"
+  },
+  "33": {
+    "t": "Ei, Subaru.",
+    "c": "Satella"
+  },
+  "34": {
+    "t": "Hm?",
+    "c": "Subaru"
+  },
+  "35": {
+    "t": "Obrigada pelo que você fez por aquela garota.",
+    "c": "Satella"
+  },
+  "36": {
+    "t": "N-não, não foi nada demais...",
+    "c": "Subaru"
+  },
+  "37": {
+    "t": "Isso não é verdade. Não é algo que qualquer um faria.",
+    "c": "Satella"
+  },
+  "38": {
+    "t": "V-você acha? Nesse caso, bem, é verdade.",
+    "c": "Subaru"
+  },
+  "39": {
+    "t": "Sim. Então, obrigada.",
+    "c": "Satella"
+  },
+  "40": {
+    "t": "O-oh! Vamos, vamos logo!",
+    "c": "Subaru"
+  },
+  "41": {
+    "t": "Hehe. Sim, vamos.",
+    "c": "Satella"
+  },
+  "42": {
+    "t": "A garota perdida"
+  },
+  "43": {
+    "t": "Ei, bem, por favor, não chore? A irmã mais velha não vai te machucar.",
+    "c": "Satella"
+  },
+  "44": {
+    "t": "O que é isso...? É estranho, nunca vi antes...",
+    "c": "Garota de Cabelos Verdes"
+  },
+  "45": {
+    "t": "É um lanche raro que você não encontra em qualquer lugar! É delicioso, sabia?",
+    "c": "Subaru"
+  },
+  "46": {
+    "t": "...Tem um gosto estranho... Mas é bom!",
+    "c": "Garota de Cabelos Verdes"
+  },
+  "47": {
+    "t": "Ela parou de chorar...!",
+    "c": "Satella"
+  },
+  "48": {
+    "t": "Bom, bom. Doces são uma forma infalível de lidar com crianças.",
+    "c": "Subaru"
+  },
+  "49": {
+    "t": "Ah! Mamãe!",
+    "c": "Garota de Cabelos Verdes"
+  },
+  "50": {
+    "t": "...Parece que ela a encontrou.",
+    "c": "Subaru"
+  },
+  "51": {
+    "t": "É. Fico feliz...",
+    "c": "Satella"
+  },
+  "52": {
+    "t": "Então, vamos retomar nossas investigações. Eu vou por ali, então você cuida desta área.",
+    "c": "Subaru"
+  },
+  "53": {
+    "t": "Entendido. Ei, Subaru...",
+    "c": "Satella"
+  },
+  "54": {
+    "t": "Hm?",
+    "c": "Subaru"
+  },
+  "55": {
+    "t": "Obrigada pelo que você fez por aquela criança. Foi de grande ajuda.",
+    "c": "Satella"
+  },
+  "56": {
+    "t": "E-eu não fiz muita coisa...",
+    "c": "Subaru"
+  },
+  "57": {
+    "t": "Mesmo assim, obrigada. Bem então, tome cuidado, Subaru.",
+    "c": "Satella"
+  },
+  "58": {
+    "t": "—Depois de dar um lanche de sopa de milho para a garota perdida, Subaru se separa de Satella e começa a perguntar por aí na rua principal. Mas então, alguém aparece diante dele..."
+  },
+  "59": {
+    "t": "—Rua Principal da Capital Real, Dia"
+  },
+  "60": {
+    "t": "Sniff, sniff. Que cheiro gostoso! Moço, o que é isso, o que é isso?",
+    "c": "Menina Gatinho"
+  },
+  "61": {
+    "t": "Oh? Bem, você é uma garota com orelhas de gato que parece ter saído de uma fantasia.",
+    "c": "Subaru"
+  },
+  "62": {
+    "t": "Isso é sopa de milho... embora você provavelmente não saiba o que é isso.",
+    "c": "Subaru"
+  },
+  "63": {
+    "t": "Milho... sopa...?",
+    "c": "Menina Gatinho"
+  },
+  "64": {
+    "t": "Quase! É sopa de milho. S-o-p-a d-e m-i-l-h-o.",
+    "c": "Subaru"
+  },
+  "65": {
+    "t": "Kuku-ru! Kuku-ru!",
+    "c": "Menina Gatinho"
+  },
+  "66": {
+    "t": "Não, bom, isso também serve.",
+    "c": "Subaru"
+  },
+  "67": {
+    "t": "Moço, a Mimi quer isso! Tudo bem?",
+    "c": "Menina Gatinho",
+    "b": [
+      [
+        "Claro",
+        "Tá bom, tá bom. Mas só um pouquinho, tá? Isso aqui é uma raridade por esses lados."
+      ],
+      [
+        "Recusar",
+        "Sinto muito, mas não posso. No fim das contas, isso é minha preciosa comida de emergência."
+      ]
+    ]
+  },
+  "68": {
+    "t": "Uau! Moço, você é demais! A Mimi ficou impressionada!",
+    "c": "Mimi"
+  },
+  "69": {
+    "t": "Mesmo com esse elogio, o que eu tenho aqui é só potage de milho.",
+    "c": "Subaru"
+  },
+  "70": {
+    "t": "Yay! Nom nom nom nom!",
+    "c": "Mimi"
+  },
+  "71": {
+    "t": "Que bom! Isso é bom demais! Super gostoso! Um sabor realmente fresco!",
+    "c": "Mimi"
+  },
+  "72": {
+    "t": "Hahaha, fico até feliz que você gostou tanto.",
+    "c": "Subaru"
+  },
+  "73": {
+    "t": "A Mimi quer mais ponkota. Pode mais?",
+    "c": "Mimi"
+  },
+  "74": {
+    "t": "Espera, espera, eu disse só um pouquinho, não disse? Se você comer mais, acaba logo.",
+    "c": "Subaru"
+  },
+  "75": {
+    "t": "Ah, faz favor, de algum jeito... Se for dinheiro, a Jovem Senhora vai...",
+    "c": "Mimi"
+  },
+  "76": {
+    "t": "Jovem Senhora! Ela não está aqui!",
+    "c": "Mimi"
+  },
+  "77": {
+    "t": "Desculpa, mas não é questão de dinheiro. Não, espera, se eu conseguir trocar isso por dinheiro, talvez seja uma opção?",
+    "c": "Subaru"
+  },
+  "79": {
+    "t": "A propósito, você falou em 'Jovem Senhora'. Essa pessoa é sua tutora ou algo assim? Não parece que vocês estão juntas.",
+    "c": "Subaru"
+  },
+  "80": {
+    "t": "Tutora? A Jovem Senhora é a Jovem Senhora, tá?",
+    "c": "Mimi"
+  },
+  "81": {
+    "t": "Não, não era isso que eu quis dizer... Onde está a Jovem Senhora? Vocês se perderam?",
+    "c": "Subaru"
+  },
+  "82": {
+    "t": "Hmm?",
+    "c": "Mimi"
+  },
+  "83": {
+    "t": "Ei, ei, você é uma gatinha perdida? Eu não sou cachorro da polícia, tá?",
+    "c": "Subaru"
+  },
+  "84": {
+    "t": "—Oh? Oh! Te achei! Finalmente te encontrei!",
+    "c": "???"
+  },
+  "85": {
+    "t": "Você me fez procurar pra caramba! Finalmente te achei, Mimi!",
+    "c": "Demi-humano de Grande Cão"
+  },
+  "86": {
+    "t": "Mas que susto! Que voz alta, hein!",
+    "c": "Subaru"
+  },
+  "87": {
+    "t": "Então, dá pra supor que você é conhecida da Mimi, né?",
+    "c": "Subaru"
+  },
+  "88": {
+    "t": "Hum, desculpe perguntar, mas... por acaso você é a 'Jovem Senhora'?",
+    "c": "Subaru"
+  },
+  "90": {
+    "t": "Como se! Onde em mim você vê uma Jovem Senhora? Eu pareço ter uma cara fofa dessas?",
+    "c": "Demi-humano de Grande Cão"
+  },
+  "91": {
+    "t": "Pois é. Desculpa, essa hereguda disse que estava com a Jovem Senhora, então eu tava só tentando...",
+    "c": "Subaru"
+  },
+  "92": {
+    "t": "Com um julgamento desses, garoto, você não devia apostar. Mas a Jovem Senhora é uma das nossas, isso sim!",
+    "c": "Demi-humano de Grande Cão"
+  },
+  "93": {
+    "t": "Certo, certo... Então, só pra confirmar, você é a tutora dessa hereguda, né?",
+    "c": "Subaru"
+  },
+  "94": {
+    "t": "É, é isso aí! Não tem problema nenhum.",
+    "c": "Demi-humano de Grande Cão"
+  },
+  "95": {
+    "t": "A propósito, garoto, você não estava fazendo nada de errado com a Mimi, né?",
+    "c": "Demi-humano de Grande Cão",
+    "b": [
+      [
+        "Ela é fofa, mas...",
+        "Ela é fofa igual um gatinho, mas eu só tava dando comida pra ela."
+      ],
+      [
+        "Ela é uma raridade, mas...",
+        "Ela é uma raridade pra quem ama um pelo fofinho, mas eu não faria nada sem a permissão dela."
+      ]
+    ]
+  },
+  "96": {
+    "t": "Não entendi muito bem sua lógica, mas não parece que você se aproximou dela com más intenções.",
+    "c": "Demi-humano de Grande Cão"
+  },
+  "97": {
+    "t": "Bom, mesmo que você tivesse tentado alguma coisa com a Mimi, se fosse você, ela só teria contra-atacado. Ela é hábil demais!",
+    "c": "Demi-humano de Grande Cão"
+  },
+  "98": {
+    "t": "Hahaha, você tá brincando. Com uma gatinha fofinha dessas?",
+    "c": "Subaru"
+  },
+  "99": {
+    "t": "Gahahaha!",
+    "c": "Demi-humano de Grande Cão"
+  },
+  "100": {
+    "t": "Ahahahaha!",
+    "c": "Subaru"
+  },
+  "101": {
+    "t": "Espera, é sério?",
+    "c": "Subaru"
+  },
+  "102": {
+    "t": "Por que eu ia brincar disso? Bom, se você tivesse tentado qualquer coisa, já teria ido pro além em dois segundos.",
+    "c": "Demi-humano de Grande Cão"
+  },
+  "103": {
+    "t": "Ah, dois segundos, dois segundos! Moço, você se esforçou!",
+    "c": "Mimi"
+  },
+  "104": {
+    "t": "Esse mundo de fantasia é assustador demais!",
+    "c": "Subaru"
+  },
+  "209": {
+    "t": "Então você é a vítima do roubo. Sinto muito, mas eu não sei nada sobre isso.",
+    "c": "Comerciante de Maçãs"
+  },
+  "210": {
+    "t": "Não, obrigada. Talvez a gente encontre uma pista se formos à favela. ...Vamos.",
+    "c": "Satella"
+  },
+  "211": {
+    "t": "...Senhorita, eu não sei o que foi roubado de você, mas é melhor pro seu bem desistir de tentar recuperar.",
+    "c": "Comerciante de Maçãs"
+  },
+  "212": {
+    "t": "É um lugar... perigoso? Obrigada pelo aviso. Mas não posso simplesmente desistir.",
+    "c": "Satella"
+  },
+  "213": {
+    "t": "Não... eu nem sei onde eles moram. Desculpe não ter ajudado em muito.",
+    "c": "Comerciante de Maçãs"
+  },
+  "214": {
+    "t": "Entendi, essa descrição já é o suficiente. Ah, espera um segundo, era homem ou mulher?",
+    "c": "Comerciante de Maçãs"
+  },
+  "215": {
+    "t": "Verdade, isso é importante. É uma menina.",
+    "c": "Subaru"
+  },
+  "216": {
+    "t": "Para com isso. Você me deixou sem graça. \"Não é o que se espera da minha aparência\" já é demais, hein!",
+    "c": "Comerciante de Maçãs"
+  },
+  "217": {
+    "t": "É uma pena que não dessa dessa vez, mas ficaria grato se você não deixasse isso te desanimar de contar comigo. Tenho certeza de que poderei ajudar você da próxima vez.",
+    "c": "Julius"
+  },
+  "218": {
+    "t": "Peço desculpas, mas não posso mostrar os itens confiscados sem um bom motivo.",
+    "c": "Julius"
+  },
+  "219": {
+    "t": "Hm? Quem é esse?",
+    "c": "Subaru"
+  },
+  "220": {
+    "t": "Não é só isso... Você não tem ideia da aparência dele?",
+    "c": "Guarda"
+  },
+  "221": {
+    "t": "Há uma grande chance de encontrarmos uma testemunha. Isso mesmo, vamos voltar ao local.",
+    "c": "Satella"
+  },
+  "222": {
+    "t": "Porque, se eu te envolvesse em algo assim...",
+    "c": "Satella"
+  },
+  "223": {
+    "t": "Achei que a gente tinha encerrado esse assunto!? Ah, bom, que tal o seguinte: você me ajudar a procurar o emblema conta como um adiantamento pra amanhã!",
+    "c": "Subaru"
+  },
+  "224": {
+    "t": "Isso supposed to ser um elogio?",
+    "c": "Satella"
+  },
+  "225": {
+    "t": "Isso soou bem desagradável, de algum jeito.",
+    "c": "Satella"
+  },
+  "226": {
+    "t": "Oh, então era assim. Bom, então, não há nada que possamos fazer!",
+    "c": "Ricardo"
+  },
+  "227": {
+    "t": "Você tem coragem de chamar isso de 'dar comida'!",
+    "c": "Demi-humano de Grande Cão"
+  },
+  "228": {
+    "t": "Ah, eu quero, quero! Eu quero demais. Não dá?",
+    "c": "Mimi"
+  },
+  "229": {
+    "t": "Nossa, você é impossível... Só um pouquinho, tá?",
+    "c": "Subaru"
+  },
+  "230": {
+    "t": "Uma garota igual a um gatinho."
+  },
+  "231": {
+    "t": "Uma garota igual a um gatinho."
+  },
+  "232": {
+    "t": "O que é isso...? É estranho, nunca vi antes...",
+    "c": "Garota de Cabelos Verdes"
+  },
+  "233": {
+    "t": "É um lanche raro que você não encontra em qualquer lugar! É delicioso, sabia?",
+    "c": "Subaru"
+  },
+  "234": {
+    "t": "...É um sabor estranho... Mas é bom!",
+    "c": "Garota de Cabelos Verdes"
+  },
+  "235": {
+    "t": "Ela parou de chorar...!",
+    "c": "Satella"
+  },
+  "236": {
+    "t": "Pronto, pronto, doce é o caminho certo pra lidar com criança.",
+    "c": "Subaru"
+  },
+  "237": {
+    "t": "Ah! Mamãe!",
+    "c": "Garota de Cabelos Verdes"
+  },
+  "238": {
+    "t": "...Parece que ela foi encontrada.",
+    "c": "Subaru"
+  },
+  "239": {
+    "t": "É. Fico feliz...",
+    "c": "Satella"
+  },
+  "240": {
+    "t": "Bem então, vamos retomar nossas investigações. Eu vou por ali, então cuide desta área.",
+    "c": "Subaru"
+  },
+  "241": {
+    "t": "Entendido. Ei, Subaru...",
+    "c": "Satella"
+  },
+  "242": {
+    "t": "Hm?",
+    "c": "Subaru"
+  },
+  "243": {
+    "t": "Obrigada pelo que você fez por aquela garota. Você me ajudou de verdade.",
+    "c": "Satella"
+  },
+  "244": {
+    "t": "N-não foi nada especial...",
+    "c": "Subaru"
+  },
+  "245": {
+    "t": "Ainda assim, obrigada. Bem então, se cuida, Subaru.",
+    "c": "Satella"
+  },
+  "246": {
+    "t": "Sim, eu sei. Obrigada por tudo até aqui, Subaru.",
+    "c": "Satella"
+  },
+  "247": {
+    "t": "Vou tentar me virar sozinha daqui pra frente. ...Depois de cuidar daquela garota.",
+    "c": "Satella"
+  },
+  "248": {
+    "t": "Isso pode ser verdade... Mas...",
+    "c": "Satella"
+  },
+  "249": {
+    "t": "Espera, calma. Correr por aí sem um plano não vai levar a bons resultados.",
+    "c": "Subaru"
+  },
+  "250": {
+    "t": "Não posso. Sinto muito. ...Pra começar, tenho circunstâncias que me impedem de contar com os guardas. Mas não posso te dizer por quê...",
+    "c": "Satella"
+  },
+  "251": {
+    "t": "Entendi... Ah, mas se eu for sozinho, sem mencionar você, e só pedir informações sobre o culpado, isso deve dar certo, né?",
+    "c": "Subaru"
+  },
+  "252": {
+    "t": "Certo, então eu vou até a delegacia ou algo do tipo, você me espera aqui.",
+    "c": "Subaru"
+  },
+  "253": {
+    "t": "Eh!? E-espere um segundo, Subaru!",
+    "c": "Satella"
+  },
+  "159": {
+    "t": "Essa é uma pergunta vaga e repentina... Então, de onde exatamente esse seu item roubado foi levado?",
+    "c": "Guarda",
+    "b": [
+      [
+        "Com o máximo de detalhes",
+        "Bem... é um item muito importante, do tipo que, se eu perder, o evento trava, e ele foi roubado na rua principal..."
+      ],
+      [
+        "Pelo sentimento",
+        "Sabe, aquela coisa! É brilhante e parece super importante!"
+      ]
+    ]
+  },
+  "160": {
+    "t": "Hmm, não sei do que você está falando... Me dê algo mais concreto.",
+    "c": "Guarda"
+  },
+  "161": {
+    "t": "O que houve? Aconteceu alguma coisa?",
+    "c": "Cavaleiro de Cabelos Roxos"
+  },
+  "162": {
+    "t": "Hm? Quem é você?",
+    "c": "Subaru"
+  },
+  "163": {
+    "t": "Ah, Lorde Julius! Não, não há necessidade de incomodar um cavaleiro como você...!",
+    "c": "Guarda"
+  },
+  "164": {
+    "t": "O status não importa muito quando se trata de estender a mão a um cidadão que precisa.",
+    "c": "Julius"
+  },
+  "165": {
+    "t": "Uau, um cara bonitão apareceu...!",
+    "c": "Subaru"
+  },
+  "166": {
+    "t": "Não pude deixar de ouvir, mas parece que você está procurando algo?",
+    "c": "Julius",
+    "b": [
+      [
+        "Quero que me mostre",
+        "Sim, algo importante foi roubado. Como aqui é a delegacia, eu esperava que pudesse me mostrar os itens confiscados."
+      ],
+      [
+        "Quero sua cooperação",
+        "Os guardas deveriam estar do lado dos cidadãos, certo? Na verdade, quero recuperar algo importante. Você não pode me ajudar?"
+      ]
+    ]
+  },
+  "167": {
+    "t": "Entendo. Mas em uma situação onde nem está claro o que é esse item importante...",
+    "c": "Julius"
+  },
+  "168": {
+    "t": "De qualquer forma, se você não consegue nem me dizer o nome ou as características do item, é difícil cooperar, mesmo que eu quisesse.",
+    "c": "Julius"
+  },
+  "169": {
+    "t": "Eu sei que parece fraco, mas estou realmente em apuros. Não pode encontrar um jeito de me ajudar?",
+    "c": "Subaru"
+  },
+  "170": {
+    "t": "Parece que você está sendo sincero, mas procedimentos formais são necessários para uma ação oficial. Receio não poder cooperar.",
+    "c": "Julius",
+    "b": [
+      [
+        "Desistir",
+        "Bem, isso é normal, eu acho... Desculpe por tomar seu tempo."
+      ],
+      [
+        "Recuar",
+        "Sinceramente, eu gostaria de insistir, mas entendo sua posição. Desculpe por tomar seu tempo."
+      ]
+    ]
+  },
+  "171": {
+    "t": "Peço desculpas, mas espero que possa entender. Se houver algo mais que possamos fazer, não hesitaremos em ajudar.",
+    "c": "Julius"
+  },
+  "172": {
+    "t": "Bem, era uma tentativa difícil de qualquer jeito. Vamos voltar logo para a Satella.",
+    "c": "Subaru"
+  },
+  "173": {
+    "t": "Obteve a chave para o Capítulo 1: 'Encontro no Beco'."
+  },
+  "174": {
+    "t": "――Quando Subaru e os outros voltaram ao local do roubo, era perto daquela loja de maçãs."
+  },
+  "175": {
+    "t": "――Em frente à Loja de Maçãs, Durante o dia"
+  },
+  "176": {
+    "t": "Pensar que a cena foi aqui... Eu realmente estou destinado a estar neste lugar.",
+    "c": "Subaru"
+  },
+  "177": {
+    "t": "O que foi agora? Achei que você fosse um cliente, mas é você de novo, seu pirralho sem um tostão.",
+    "c": "Comerciante de Maçãs"
+  },
+  "178": {
+    "t": "É assim que trata as pessoas? Desta vez, veja, eu trouxe um cliente regular em potencial para você!",
+    "c": "Subaru"
+  },
+  "179": {
+    "t": "Hum, Subaru? Você está criando expectativas nele à toa...",
+    "c": "Satella"
+  },
+  "180": {
+    "t": "Eu também não tenho dinheiro, sabe?",
+    "c": "Satella"
+  },
+  "181": {
+    "t": "Eh! Espere, sério?",
+    "c": "Subaru"
+  },
+  "182": {
+    "t": "Então? O que queria dizer, garoto, agora que há duas pessoas sem um tostão aqui?",
+    "c": "Comerciante de Maçãs"
+  },
+  "183": {
+    "t": "Na verdade, eu estava procurando alguém e queria saber se poderia lhe fazer algumas perguntas?",
+    "c": "Subaru"
+  },
+  "184": {
+    "t": "Estou sendo sarcástico, dizendo que não tenho tempo para vagabundos sem dinheiro! Suma! Vamos, caia fora!",
+    "c": "Comerciante de Maçãs"
+  },
+  "185": {
+    "t": "Ah! Irmãozão...!",
+    "c": "Garota de Cabelos Verdes"
+  },
+  "186": {
+    "t": "Obrigada pelo que fez antes...",
+    "c": "Mãe da Menina"
+  },
+  "187": {
+    "t": "Oh? A garotinha perdida e a mãe dela de antes! Por que vocês estão aqui de novo? Não tem nada aqui além de caras de mente fechada e aparência assustadora.",
+    "c": "Subaru"
+  },
+  "188": {
+    "t": "Hehe. Esta é a loja do meu marido, então só demos uma passada.",
+    "c": "Mãe da Menina"
+  },
+  "189": {
+    "t": "Marido?",
+    "c": "Subaru"
+  },
+  "190": {
+    "t": "Hehe~",
+    "c": "Garota de Cabelos Verdes"
+  },
+  "191": {
+    "t": "Oh, lá, lá~",
+    "c": "Comerciante de Maçãs"
+  },
+  "192": {
+    "t": "Ei, vocês conhecem esses dois vagabundos sem dinheiro?",
+    "c": "Comerciante de Maçãs"
+  },
+  "193": {
+    "t": "Querido, não seja rude. Essas pessoas são as que encontraram nossa filha quando ela estava perdida.",
+    "c": "Mãe da Menina"
+  },
+  "194": {
+    "t": "Irmãzona, aqui...",
+    "c": "Garota de Cabelos Verdes"
+  },
+  "195": {
+    "t": "Por favor, aceite. Parece que ela quer agradecer do jeito dela.",
+    "c": "Mãe da Menina"
+  },
+  "196": {
+    "t": "...Obrigada. Estou muito, muito feliz.",
+    "c": "Satella"
+  },
+  "197": {
+    "t": "...Sinto muito. Vocês são os benfeitores da minha filha. Quero agradecer. Perguntem o que quiserem.",
+    "c": "Comerciante de Maçãs",
+    "b": [
+      [
+        "Ser assertivo",
+        "Hmm. Sua atitude é bem diferente de antes, não é?"
+      ],
+      [
+        "Ser modesto",
+        "Velho... você não parece, mas é realmente muito honrado!"
+      ]
+    ]
+  },
+  "198": {
+    "t": "Entre um vagabundo sem dinheiro e um benfeitor, minha atitude muda! Mas sua arrogância não mudou nada!",
+    "c": "Comerciante de Maçãs"
+  },
+  "199": {
+    "t": "Hehe. Viu? Tudo se resolve, e deu certo para nós, não deu?",
+    "c": "Satella"
+  },
+  "200": {
+    "t": "Sim. Bem, tudo está bem quando termina bem. Velho, como eu disse antes, estamos procurando alguém.",
+    "c": "Subaru"
+  },
+  "201": {
+    "t": "Procurando alguém... Mas nesta vasta capital, procurar uma pessoa é uma tarefa difícil, sabe?",
+    "c": "Comerciante de Maçãs"
+  },
+  "202": {
+    "t": "Sim, estou dolorosamente ciente disso.",
+    "c": "Subaru"
+  },
+  "203": {
+    "t": "Então, que tipo de pessoa é? Alguma característica?",
+    "c": "Comerciante de Maçãs",
+    "b": [
+      [
+        "Enquanto organiza",
+        "Cabelo loiro curto, provavelmente mais nova que esta garota, e bem pequena. Além disso, ela é rápida!"
+      ],
+      [
+        "Mostrar um retrato",
+        "Características... bem, tentei desenhar um retrato, ficou assim. Oh, o cabelo é loiro. E é uma garota."
+      ]
+    ]
+  },
+  "204": {
+    "t": "...Esse desenho é horrível. Como vou saber que é cabelo loiro com isso! Mais alguma coisa?",
+    "c": "Comerciante de Maçãs"
+  },
+  "205": {
+    "t": "Eu tentei o meu melhor... Bem, vejamos, ela tem mais ou menos a altura do meu queixo, e ela é rápida!",
+    "c": "Subaru"
+  },
+  "206": {
+    "t": "...Talvez seja aquela garota, Felt. Ela é famosa nas favelas por ser rápida.",
+    "c": "Comerciante de Maçãs",
+    "b": [
+      [
+        "O nome é importante",
+        "Felt. Então esse é o nome dela!"
+      ],
+      [
+        "Também quero saber onde ela mora",
+        "Você a conhece! Por acaso sabe onde ela mora também?"
+      ]
+    ]
+  },
+  "207": {
+    "t": "Sim. Se você está procurando por ela, presumo que algo foi roubado de você, certo?",
+    "c": "Comerciante de Maçãs"
+  },
+  "208": {
+    "t": "Sim, é isso mesmo. Então, se você sabe onde ela mora...",
+    "c": "Satella"
+  },
+  "105": {
+    "t": "Além disso, Mimi! A senhorita lhe disse para não sair por aí sozinha, não foi?",
+    "c": "Demi-humano de Grande Cão"
+  },
+  "106": {
+    "t": "Oh? Mimi não fez nada de errado! Na verdade, o Capitão saiu por aí sozinho! Foi mal!",
+    "c": "Mimi"
+  },
+  "107": {
+    "t": "E esse irmãozão é um cara super legal! Ele deu uma maçã para a Mimi!",
+    "c": "Mimi"
+  },
+  "108": {
+    "t": "O que é isso... Mimi, você está deixando um completo estranho te alimentar? Você realmente não tem jeito.",
+    "c": "Demi-humano de Grande Cão"
+  },
+  "109": {
+    "t": "Desculpe por isso, irmão. Parece que minha Mimi causou problemas a você.",
+    "c": "Demi-humano de Grande Cão"
+  },
+  "110": {
+    "t": "Eu sou Ricardo. E então, irmão? Tem algum plano? Que tal eu pagar uma refeição como agradecimento por ter cuidado da Mimi?",
+    "c": "Ricardo",
+    "b": [
+      [
+        "Estou com pressa",
+        "Não, desculpe, mas vou recusar. Estou com um pouco de pressa agora."
+      ],
+      [
+        "Estou ocupado",
+        "Agradeço a oferta, mas estou no meio da busca por alguém. Desculpe."
+      ]
+    ]
+  },
+  "111": {
+    "t": "Entendo, então não há o que fazer. Mas não parece certo deixar por isso mesmo.",
+    "c": "Ricardo"
+  },
+  "112": {
+    "t": "Bem, então, irmão. Vamos lá, Mimi, diga obrigado.",
+    "c": "Ricardo"
+  },
+  "113": {
+    "t": "Irmãozão, obrigada pela maçã. Estava super deliciosa!",
+    "c": "Mimi"
+  },
+  "114": {
+    "t": "Perdendo tempo ajudando uma criança perdida, Subaru e Satella, exaustos de suas investigações, decidem fazer uma pequena pausa no parque..."
+  },
+  "115": {
+    "t": "――Parque da Capital Real, durante o dia"
+  },
+  "116": {
+    "t": "Então, resolvemos o problema da criança perdida, mas como a senhorita explica o fato de termos feito um desvio enorme?",
+    "c": "Subaru"
+  },
+  "117": {
+    "t": "É simples. Agora podemos continuar nossa busca com tranquilidade, não é?",
+    "c": "Satella"
+  },
+  "119": {
+    "t": "Mesmo que tivéssemos recuperado a insígnia, eu certamente me arrependeria se tivesse simplesmente abandonado aquela criança.",
+    "c": "Satella"
+  },
+  "120": {
+    "t": "Ajudamos aquela criança e ainda podemos recuperar o item... viu? Não é o melhor resultado?",
+    "c": "Satella",
+    "b": [
+      [
+        "Entendo",
+        "Eu desisto, preciso mudar meu jeito de pensar. Você é incrivelmente gananciosa, não é?"
+      ],
+      [
+        "Autodepreciação",
+        "Verdade, pelo menos agora não preciso dizer: 'Abandonei uma garota perdida, mas a insígnia está segura, então tudo acaba bem!'"
+      ]
+    ]
+  },
+  "121": {
+    "t": "Mais importante... por que você ajudou? Você era contra, Subaru.",
+    "c": "Satella"
+  },
+  "122": {
+    "t": "Sem motivo profundo. Como eu disse, uma boa ação por dia.",
+    "c": "Subaru"
+  },
+  "123": {
+    "t": "Então, já que você conseguiu ajudar a garota, sua boa ação de hoje já não está feita?",
+    "c": "Satella",
+    "b": [
+      [
+        "Ler nas entrelinhas",
+        "Isso é lógico demais! Não, não, você está tentando evitar que eu ajude você a procurar a insígnia de novo?"
+      ],
+      [
+        "Dar uma desculpa",
+        "Não, olha, não tem problema fazer coisas boas mais de uma vez por dia. Aquela conta como um adiantamento para amanhã!"
+      ]
+    ]
+  },
+  "124": {
+    "t": "Isso não está se afastando cada vez mais do objetivo original...",
+    "c": "Satella"
+  },
+  "125": {
+    "t": "Tudo conta, então está tudo bem!",
+    "c": "Subaru"
+  },
+  "126": {
+    "t": "Entendo. Subaru... você tem uma personalidade que faz você perder muito, não é?",
+    "c": "Satella"
+  },
+  "127": {
+    "t": "Não quero ouvir isso de ninguém, muito menos de você!",
+    "c": "Subaru"
+  },
+  "128": {
+    "t": "Você não é uma pessoa ruim, é?",
+    "c": "Satella"
+  },
+  "129": {
+    "t": "Por que você está me tratando como uma criança? Não acho que exista tanta diferença de idade entre nós.",
+    "c": "Subaru"
+  },
+  "130": {
+    "t": "Não acho que esse palpite seja confiável. ...Porque sou uma meia-elfa.",
+    "c": "Satella"
+  },
+  "133": {
+    "t": "...Entendo. Não é à toa que achei você fofa. É um fato que elfas são lindas.",
+    "c": "Subaru"
+  },
+  "134": {
+    "t": "Eh...",
+    "c": "Satella"
+  },
+  "135": {
+    "t": "...Hm? O que foi?",
+    "c": "Subaru"
+  },
+  "136": {
+    "t": "Como assim 'o que foi'... Hum, olha, eu sou uma meia-elfa...",
+    "c": "Satella"
+  },
+  "137": {
+    "t": "Eu ouvi.",
+    "c": "Subaru"
+  },
+  "138": {
+    "t": "――Ah.",
+    "c": "Satella"
+  },
+  "140": {
+    "t": "Ai... Não dói, mas por que foi isso?!",
+    "c": "Subaru"
+  },
+  "141": {
+    "t": "Eu só quis dar forma a uma sensação insuportavelmente irritante.",
+    "c": "Puck"
+  },
+  "142": {
+    "t": "A pessoa que levou o golpe não vai se convencer com um motivo desses. Mas você é fofinha, então vou te perdoar.",
+    "c": "Subaru"
+  },
+  "143": {
+    "t": "Eu não bati em você por raiva também. Se é que algo, é o oposto.",
+    "c": "Puck"
+  },
+  "144": {
+    "t": "...Poxa! Seu cabeça-dura, Subaru!",
+    "c": "Satella"
+  },
+  "145": {
+    "t": "Faz tempo que não ouço 'cabeça-dura'. E por que estou sendo insultado?",
+    "c": "Subaru"
+  },
+  "146": {
+    "t": "Hmph, não sei. De qualquer forma, temos que continuar a busca.",
+    "c": "Satella"
+  },
+  "147": {
+    "t": "Ah, espere um segundo. Mover-se sem um plano não levará a bons resultados.",
+    "c": "Subaru"
+  },
+  "148": {
+    "t": "Com o local, você quer dizer onde a insígnia foi roubada? Não tenho tempo para ir cem vezes...",
+    "c": "Satella"
+  },
+  "149": {
+    "t": "Cem vezes só significa que é importante. Também significa que você deve ir quantas vezes forem necessárias... De qualquer forma, precisamos de informações agora, certo?",
+    "c": "Subaru"
+  },
+  "150": {
+    "t": "Eu entendo isso, mas... o que faremos se voltarmos ao local?",
+    "c": "Satella",
+    "b": [
+      [
+        "Investigações",
+        "O motivo de não encontrarmos testemunhas é porque a rota de fuga do ladrão não está clara. Mas se perguntarmos por aí no local..."
+      ],
+      [
+        "Procurar por rastros",
+        "Isso é algo que não saberemos até vermos o local. Espero que o ladrão tenha deixado algum tipo de pista."
+      ]
+    ]
+  },
+  "151": {
+    "t": "Pode não ser uma pista, mas... estamos presos de qualquer jeito. Sim, vamos voltar ao local uma vez.",
+    "c": "Satella"
+  },
+  "152": {
+    "t": "Ah, espere um segundo. Mover-se sem um plano não levará a bons resultados.",
+    "c": "Subaru"
+  },
+  "153": {
+    "t": "Não adianta. Sinto muito... Para começar, existem circunstâncias em que não posso contar com os guardas. Não posso te dizer o porquê, no entanto...",
+    "c": "Satella"
+  },
+  "154": {
+    "t": "Entendo... Ah, mas, se eu for sozinho sem mencionar você, e apenas pedir informações sobre o ladrão, deve ficar tudo bem, certo?",
+    "c": "Subaru"
+  },
+  "155": {
+    "t": "Certo, então vou até o posto da guarda, você espera aqui.",
+    "c": "Subaru"
+  },
+  "156": {
+    "t": "Eh!? Espere, espere um segundo, Subaru!",
+    "c": "Satella"
+  },
+  "157": {
+    "t": "――Ao lidar com um incidente, vá ao posto policial. Mantendo o bom senso moderno em mente, Subaru visitou o posto da guarda para pedir informações..."
+  },
+  "158": {
+    "t": "Hum, com licença. Fui roubado, houve algum relato de algo roubado?",
+    "c": "Subaru"
+  }
+}

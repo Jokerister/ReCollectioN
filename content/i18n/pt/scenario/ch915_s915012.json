@@ -1,0 +1,627 @@
+{
+  "69424": {
+    "t": "Subaru",
+    "c": "Subaru"
+  },
+  "69251": {
+    "t": "Churro",
+    "c": "Churro"
+  },
+  "34209": {
+    "t": "――――",
+    "c": "little girl"
+  },
+  "44127": {
+    "t": "Churro",
+    "c": "Churro"
+  },
+  "75676": {
+    "t": "Churro",
+    "c": "Churro"
+  },
+  "28669": {
+    "t": "Churro",
+    "c": "Churro"
+  },
+  "26": {
+    "t": "Hmm... Uma lenda?",
+    "c": "Subaru"
+  },
+  "27": {
+    "t": "Conta-se que, há muito tempo, existia um confeiteiro lendário na vila de Letrois.",
+    "c": "Churro"
+  },
+  "28": {
+    "t": "Dizem que seus doces eram tão deliciosos que faziam as pessoas chorarem e até interrompiam guerras.",
+    "c": "Churro"
+  },
+  "29": {
+    "t": "Essa é uma história incrível, mas será que é verdade?",
+    "c": "Subaru"
+  },
+  "30": {
+    "t": "Há até uma história de que, se ele apertasse bem o punho, açúcar aparecia na palma da mão.",
+    "c": "Churro"
+  },
+  "31": {
+    "t": "Sério? Quer dizer, até pode existir essa magia, mas ainda assim...",
+    "c": "Subaru"
+  },
+  "32": {
+    "t": "Por mais vezes que eu ouça, ele realmente era um artesão maravilhoso.",
+    "c": "Rem"
+  },
+  "33": {
+    "t": "Sim, faz a gente pensar no poder que os doces possuem.",
+    "c": "Ram"
+  },
+  "34": {
+    "t": "Espera, sou o único que não sabia disso?!",
+    "c": "Subaru"
+  },
+  "35": {
+    "t": "É conhecimento básico para qualquer um que lide com doces. Barusu, o que você andou aprendendo nesses dias?",
+    "c": "Ram"
+  },
+  "36": {
+    "t": "A fazer doces!",
+    "c": "Subaru"
+  },
+  "37": {
+    "t": "...Bom, independentemente de ser verdade ou não, o que aconteceu com esse artesão lendário depois?",
+    "c": "Subaru"
+  },
+  "38": {
+    "t": "Ouvi dizer que o paradeiro dele é totalmente desconhecido. Por isso ele é um confeiteiro \"lendário\".",
+    "c": "Churro"
+  },
+  "39": {
+    "t": "Entendi. Então, sem importar a verdade, escolheram este lugar como sede para se aproveitar dessa lenda.",
+    "c": "Subaru"
+  },
+  "40": {
+    "t": "Bem, agora entendi por que este lugar foi escolhido.",
+    "c": "Subaru"
+  },
+  "41": {
+    "t": "Provavelmente estou bem longe de ser uma lenda, mas também tenho que me esforçar no meu treino.",
+    "c": "Subaru"
+  },
+  "42": {
+    "t": "Sim, vou me esforçar ao máximo junto com você!",
+    "c": "Churro"
+  },
+  "43": {
+    "t": "Vou me tornar uma artesã tão boa que vou ganhar o campeonato, e então meu pai――",
+    "c": "Churro"
+  },
+  "44": {
+    "t": "...Pronto, terminou. Na verdade, consegui fazer sozinho.",
+    "c": "Subaru"
+  },
+  "45": {
+    "t": "Ah, Subaru-san. O que você ainda está fazendo na barraca? A Srta. Ram e a Srta. Rem saíram para descansar.",
+    "c": "Churro"
+  },
+  "46": {
+    "t": "Ah, caiu bem. Dá uma olhada nisso.",
+    "c": "Subaru"
+  },
+  "47": {
+    "t": "――O grande final: o Mont Blanc Especial Natsuki!",
+    "c": "Subaru"
+  },
+  "48": {
+    "t": "Você... ficou para trás para treinar?",
+    "c": "Churro"
+  },
+  "49": {
+    "t": "Sim, tentei fazer um com os ingredientes que sobraram. Quer experimentar?",
+    "c": "Subaru"
+  },
+  "50": {
+    "t": "Sim, então――",
+    "c": "Churro"
+  },
+  "1": {
+    "t": "Atendendo ao pedido de Churro, Subaru começou a lapidar suas habilidades. Com a orientação apaixonada de Churro, ele melhorou passo a passo, mas..."
+  },
+  "2": {
+    "t": "Dia na Barraca da Churro"
+  },
+  "3": {
+    "t": "Já haviam se passado alguns dias desde que ele começou a ajudar. Aprender a fazer doces foi um processo de tentativas e erros, mas, aos poucos, passaram a confiar mais tarefas a ele."
+  },
+  "4": {
+    "t": "Subaru-san! Preciso de mais massa, por favor!",
+    "c": "Churro"
+  },
+  "5": {
+    "t": "Entendido, deixa comigo!",
+    "c": "Subaru"
+  },
+  "6": {
+    "t": "Churro-san, estamos quase sem mel e castanhas.",
+    "c": "Rem"
+  },
+  "7": {
+    "t": "Deve ter sobrado um pouco naquela caixa aí! Pode me trazer?",
+    "c": "Churro"
+  },
+  "8": {
+    "t": "Sim!",
+    "c": "Rem"
+  },
+  "9": {
+    "t": "Moça, cinco pães de mel e castanha!",
+    "c": "customer"
+  },
+  "10": {
+    "t": "Entendido. Barusu, mais um pedido. Se apresse.",
+    "c": "Ram"
+  },
+  "11": {
+    "t": "Certo! Estou sovando a massa em velocidade máxima agora mesmo!",
+    "c": "Subaru"
+  },
+  "12": {
+    "t": "Três estão prontos! Srta. Ram, quem é o próximo?",
+    "c": "Churro"
+  },
+  "13": {
+    "t": "Doze pessoas. Vinte pães de mel e castanha, mais o pedido que acabou de chegar, o que dá vinte e cinco.",
+    "c": "Ram"
+  },
+  "14": {
+    "t": "Ugh... ainda temos um longo caminho.",
+    "c": "Subaru"
+  },
+  "15": {
+    "t": "Subaru-san, se apresse! Nesse ritmo, vamos virar \"comensais fluindo pelo rio\"!",
+    "c": "Churro"
+  },
+  "16": {
+    "t": "Não faço ideia do que isso significa, mas vou dar o meu melhor!",
+    "c": "Subaru"
+  },
+  "17": {
+    "t": "Ufa, essa é a última venda da manhã.",
+    "c": "Churro"
+  },
+  "18": {
+    "t": "Haa... haa... foi incrivelmente corrido.",
+    "c": "Subaru"
+  },
+  "19": {
+    "t": "O número de clientes aumenta todo dia. É isso que chamam de \"grito de felicidade\"?",
+    "c": "Subaru"
+  },
+  "20": {
+    "t": "Suponho que sim. Embora os gritos do Barusu sejam bem desagradáveis aos ouvidos.",
+    "c": "Ram"
+  },
+  "21": {
+    "t": "Desculpa!",
+    "c": "Subaru"
+  },
+  "22": {
+    "t": "Parece que o número de clientes está aumentando porque a festa está chegando. Ouvi dizer que todas as pousadas estão lotadas.",
+    "c": "Rem"
+  },
+  "23": {
+    "t": "Huh... Não imaginava que uma festa pudesse deixar tudo tão movimentado.",
+    "c": "Subaru"
+  },
+  "24": {
+    "t": "Mas por que esta vila foi escolhida como sede?",
+    "c": "Subaru"
+  },
+  "25": {
+    "t": "Eh, Subaru-san. Você não conhece a lenda de Letrois?",
+    "c": "Churro"
+  },
+  "51": {
+    "t": "Qual foi? Por que essa cara séria?",
+    "c": "Subaru"
+  },
+  "52": {
+    "t": "Isso... tem mais ou menos o gosto das maçãs vendidas nas barracas.",
+    "c": "Churro"
+  },
+  "53": {
+    "t": "Não sei se isso é bom ou ruim.",
+    "c": "Subaru"
+  },
+  "54": {
+    "t": "Não, é incrível! Você era tão desajeitado no começo.",
+    "c": "Churro"
+  },
+  "55": {
+    "t": "Só coloquei em prática o que a Churro me ensinou. Mas treinei bastante, é verdade.",
+    "c": "Subaru"
+  },
+  "56": {
+    "t": "Então, vou te dar minha opinião sincera sobre o sabor.",
+    "c": "Churro"
+  },
+  "57": {
+    "t": "Subaru-san, isso está com um gosto bom o bastante para ser vendido.",
+    "c": "Churro"
+  },
+  "58": {
+    "t": "No entanto—",
+    "c": "Churro"
+  },
+  "59": {
+    "t": "Para competir no Festival de Doces, ainda não é o bastante, né?",
+    "c": "Subaru"
+  },
+  "60": {
+    "t": "Sim. Mas acho que vai ser de grande ajuda nas eliminatórias.",
+    "c": "Churro"
+  },
+  "61": {
+    "t": "Fico aliviado em ouvir isso. Só de poder ser útil já estou feliz.",
+    "c": "Subaru"
+  },
+  "62": {
+    "t": "Com licença—!",
+    "c": "little girl"
+  },
+  "63": {
+    "t": "Tem algum dono de doceria por aqui?",
+    "c": "little boy"
+  },
+  "64": {
+    "t": "Hã, quem é?",
+    "c": "Subaru"
+  },
+  "65": {
+    "t": "Sim, sim! Como posso ajudar?",
+    "c": "Churro"
+  },
+  "66": {
+    "t": "Com licença, vocês têm pãezinhos de castanha com mel?",
+    "c": "little girl"
+  },
+  "67": {
+    "t": "Meu pai queria muito experimentar os doces desta loja.",
+    "c": "little boy"
+  },
+  "68": {
+    "t": "Sinto muito. Acabamos com todo o mel e castanhas nas vendas de manhã.",
+    "c": "Churro"
+  },
+  "69": {
+    "t": "O quê, não acredito!",
+    "c": "little boy"
+  },
+  "70": {
+    "t": "...Não, não tem jeito. A gente chegou tarde demais.",
+    "c": "little girl"
+  },
+  "71": {
+    "t": "Um, vocês podem voltar amanhã? Vou garantir de ter mel e castanhas em estoque.",
+    "c": "Churro"
+  },
+  "72": {
+    "t": "A gente pode, mas...",
+    "c": "little boy"
+  },
+  "73": {
+    "t": "Aconteceu alguma coisa?",
+    "c": "Subaru"
+  },
+  "74": {
+    "t": "Meu pai vive cansado do trabalho, aí minha irmã disse que a gente devia dar algo doce para ele...",
+    "c": "little boy"
+  },
+  "76": {
+    "t": "Tudo bem, falar isso só vai te incomodar.",
+    "c": "little girl"
+  },
+  "77": {
+    "t": "—Eu entendi!",
+    "c": "Churro"
+  },
+  "78": {
+    "t": "Não tenho os ingredientes para os pãezinhos de castanha com mel agora, mas vou fazer outros doces deliciosos! Vocês me esperam?",
+    "c": "Churro"
+  },
+  "79": {
+    "t": "Eh, mas... tudo bem mesmo?",
+    "c": "little girl"
+  },
+  "80": {
+    "t": "Claro. Vou colocar todo o meu coração ao prepará-los!",
+    "c": "Churro"
+  },
+  "81": {
+    "t": "Churro, deixa eu te ajudar também.",
+    "c": "Subaru"
+  },
+  "82": {
+    "t": "Eh, mas Subaru-san, você está no seu intervalo—",
+    "c": "Churro"
+  },
+  "83": {
+    "t": "Meu intervalo acabou de terminar. Vamos ao trabalho, rápido!",
+    "c": "Subaru"
+  },
+  "84": {
+    "t": "Subaru-san...",
+    "c": "Churro"
+  },
+  "85": {
+    "t": "Vai ser de uma ajuda enorme. Conto com você!",
+    "c": "Churro"
+  },
+  "86": {
+    "t": "Obrigado por esperarem! Aqui está um bolo chiffon especial feito por mim e pela Churro!",
+    "c": "Subaru"
+  },
+  "87": {
+    "t": "Uau... é tão fofinho! Parece delicioso!",
+    "c": "little girl"
+  },
+  "88": {
+    "t": "O pai com certeza vai ficar feliz!",
+    "c": "little boy"
+  },
+  "89": {
+    "t": "Este é para o seu pai levar para casa, e estes são para vocês dois!",
+    "c": "Subaru"
+  },
+  "90": {
+    "t": "...Eh?",
+    "c": "little girl"
+  },
+  "91": {
+    "t": "Fiz alguns para vocês dois também. Por favor, experimentem.",
+    "c": "Churro"
+  },
+  "93": {
+    "t": "M-mas... a gente só tem dinheiro para uma pessoa...",
+    "c": "little girl"
+  },
+  "94": {
+    "t": "Estes são protótipos, então não precisam pagar. Pelo contrário, peço desculpas por não poder dar o que vocês procuravam originalmente.",
+    "c": "Churro"
+  },
+  "95": {
+    "t": "Não... obrigada, moça!",
+    "c": "little girl"
+  },
+  "96": {
+    "t": "Tá delicioso! Ei, isso é muito bom, mana!",
+    "c": "little boy"
+  },
+  "97": {
+    "t": "É, eu nunca tinha provado nada assim antes!",
+    "c": "little girl"
+  },
+  "98": {
+    "t": "Fico feliz. Saber que vocês estão contentes é a melhor sensação do mundo.",
+    "c": "Churro"
+  },
+  "99": {
+    "t": "Obrigado pela comida, estava delicioso!",
+    "c": "little boy"
+  },
+  "100": {
+    "t": "A gente volta outra hora. Muito obrigada!",
+    "c": "little girl"
+  },
+  "101": {
+    "t": "Sim, vou estar esperando! Voltem para casa em segurança!",
+    "c": "Churro"
+  },
+  "102": {
+    "t": "Fizemos uma boa Ação, Churro.",
+    "c": "Subaru"
+  },
+  "143": {
+    "t": "É, vai em frente e experimenta.",
+    "c": "Subaru"
+  },
+  "144": {
+    "t": "Isto está delicioso! Sinto um leve amargor em meio à doçura marcante.",
+    "c": "Churro"
+  },
+  "145": {
+    "t": "...Minha intuição está me dizendo algo. Essa é uma sobremesa bem impressionante.",
+    "c": "Churro"
+  },
+  "146": {
+    "t": "Então vamos adicionar isso ao nosso cardápio também. Com certeza vai surpreender todo mundo no festival.",
+    "c": "Subaru"
+  },
+  "147": {
+    "t": "Subaru-san, você é incrível. Conhecer tantos doces e até os métodos de preparo...",
+    "c": "Churro"
+  },
+  "148": {
+    "t": "Eu só era quem comia, na verdade. Que bom que foi útil.",
+    "c": "Subaru"
+  },
+  "149": {
+    "t": "Pensar que meu conhecimento sobre doces brilharia aqui... talvez esse seja o meu próprio 'cheats de isekai'...",
+    "c": "Subaru"
+  },
+  "150": {
+    "t": "Vou começar a pesquisar sobre os doces que aprendi hoje mesmo! Tenho o pressentimento de que o 'bolo de chocolate' vai ser um sucesso.",
+    "c": "Churro"
+  },
+  "151": {
+    "t": "Não falta muito tempo para o festival, acha que vai dar tempo?",
+    "c": "Subaru"
+  },
+  "152": {
+    "t": "Vai ser apertado, mas eu vou dar um jeito!",
+    "c": "Churro"
+  },
+  "153": {
+    "t": "Isso aí, essa é a atitude!",
+    "c": "Subaru"
+  },
+  "103": {
+    "t": "Meu coração está tão quentinho. Ver eles felizes me deixou feliz também.",
+    "c": "Churro"
+  },
+  "104": {
+    "t": "Agora que notei, você só faz Mont Blancs. Vende mais alguma coisa?",
+    "c": "Subaru"
+  },
+  "105": {
+    "t": "Aquele bolo chiffon que você acabou de assar também ficou incrível.",
+    "c": "Subaru"
+  },
+  "106": {
+    "t": "Eu compro vários tipos de ingredientes e experimento novas receitas.",
+    "c": "Churro"
+  },
+  "107": {
+    "t": "No entanto, o único doce que tenho confiança suficiente para colocar à venda é o pãozinho de castanha com mel — ou 'Mont Blanc', como você chama, Subaru-san.",
+    "c": "Churro"
+  },
+  "108": {
+    "t": "É mesmo? Mas por que você tem tanta confiança só nos Mont Blancs?",
+    "c": "Subaru"
+  },
+  "109": {
+    "t": "Porque o 'Mont Blanc' foi a única coisa que meu pai me ensinou a fazer.",
+    "c": "Churro"
+  },
+  "110": {
+    "t": "Ah, é, algo que você aprendeu com um mestre artesão vai estar em outro nível.",
+    "c": "Subaru"
+  },
+  "111": {
+    "t": "Mesmo assim, eu queria muito oferecer mais variedade para o festival.",
+    "c": "Churro"
+  },
+  "112": {
+    "t": "Se ao menos eu tivesse uma boa ideia...",
+    "c": "Churro"
+  },
+  "113": {
+    "t": "—Se esse é o caso, deixa comigo!",
+    "c": "Subaru"
+  },
+  "114": {
+    "t": "Subaru-san?",
+    "c": "Churro"
+  },
+  "115": {
+    "t": "Minha terra natal tinha toneladas de doces deliciosos. Que tal eu te ensinar alguns, Churro?",
+    "c": "Subaru"
+  },
+  "116": {
+    "t": "Isso seria de uma ajuda enorme! Só não posso garantir que vou conseguir assar tudo direitinho.",
+    "c": "Churro"
+  },
+  "117": {
+    "t": "Você conseguiu fazer Mont Blancs e bolos chiffon como aqueles! Tenho certeza de que consegue recriar!",
+    "c": "Subaru"
+  },
+  "118": {
+    "t": "Temos os ingredientes, então vamos tentar primeiro.",
+    "c": "Subaru"
+  },
+  "119": {
+    "t": "Sim! Estou em suas mãos!",
+    "c": "Churro"
+  },
+  "120": {
+    "t": "Está pronto!",
+    "c": "Churro"
+  },
+  "121": {
+    "t": "Essa qualidade é absurda! É uma torta de frutas perfeita!",
+    "c": "Subaru"
+  },
+  "122": {
+    "t": "Uma sobremesa com muitas frutas! É doce, azedinha e tem um gosto super fresco.",
+    "c": "Churro"
+  },
+  "123": {
+    "t": "Isso é ótimo. Vamos adicionar à nossa lista de candidatos.",
+    "c": "Churro"
+  },
+  "124": {
+    "t": "Beleza, o próximo!",
+    "c": "Subaru"
+  },
+  "125": {
+    "t": "Este é o bolo crepe, um enorme sucesso entre as mulheres!",
+    "c": "Subaru"
+  },
+  "126": {
+    "t": "A textura é tão única. Macio, mas com um sabor suave. Eu... acho que vou gostar bastante disso.",
+    "c": "Churro"
+  },
+  "127": {
+    "t": "A gente ainda não terminou! Tem muito mais de onde isso veio!",
+    "c": "Subaru"
+  },
+  "128": {
+    "t": "Sim!",
+    "c": "Churro"
+  },
+  "129": {
+    "t": "Então vamos caprichar e fazer um clássico! O lendário shortcake de morango!",
+    "c": "Subaru"
+  },
+  "130": {
+    "t": "...Shortcake?",
+    "c": "Churro"
+  },
+  "131": {
+    "t": "Você coloca creme e stiloberries fatiadas entre camadas de bolo esponja, cobre tudo por fora com creme e finaliza com uma stiloberry em cima!",
+    "c": "Subaru"
+  },
+  "132": {
+    "t": "Isso é...",
+    "c": "Churro"
+  },
+  "133": {
+    "t": "Churro?",
+    "c": "Subaru"
+  },
+  "134": {
+    "t": "Subaru-san. Na verdade, eu também conheço essa sobremesa. É só que... não é muito a minha cara.",
+    "c": "Churro"
+  },
+  "135": {
+    "t": "—Você poderia me ensinar outra sobremesa, em vez dela?",
+    "c": "Churro"
+  },
+  "136": {
+    "t": "...Ah, entendi. Então, que tal bolo de chocolate?",
+    "c": "Subaru"
+  },
+  "137": {
+    "t": "...Bolo de chocolate?",
+    "c": "Churro"
+  },
+  "138": {
+    "t": "É uma sobremesa doce e amarguinha coberta com 'chocolate'!",
+    "c": "Subaru"
+  },
+  "139": {
+    "t": "No meu país, todo mundo adorava, das crianças aos adultos!",
+    "c": "Subaru"
+  },
+  "140": {
+    "t": "Isso realmente soa muito interessante.",
+    "c": "Churro"
+  },
+  "141": {
+    "t": "Isso! Vamos fechar com um bolo de chocolate!",
+    "c": "Subaru"
+  },
+  "142": {
+    "t": "Então é isso... um 'Bolo de Chocolate'.",
+    "c": "Churro"
+  }
+}

@@ -1,0 +1,778 @@
+{
+  "58": {
+    "t": "……",
+    "c": "Elsa"
+  },
+  "72": {
+    "t": "！！",
+    "c": "Subaru"
+  },
+  "93": {
+    "t": "――！！",
+    "c": "Subaru"
+  },
+  "97": {
+    "t": "…………",
+    "c": "Subaru"
+  },
+  "144": {
+    "t": "……",
+    "c": "Subaru"
+  },
+  "145": {
+    "t": "……",
+    "c": "Menina Cabelos Prateados"
+  },
+  "154": {
+    "t": "……",
+    "c": "Wilhelm"
+  },
+  "157": {
+    "t": "――――",
+    "c": "Menina Cabelos Prateados"
+  },
+  "1": {
+    "t": "――Indo para a casa de pilhagem para continuar a conversa, Subaru sente frustração enquanto suas palavras não são ouvidas. O tempo passa em vão e, eventualmente..."
+  },
+  "2": {
+    "t": "――Dentro da casa de pilhagem, noite"
+  },
+  "3": {
+    "t": "Entendi o que você está dizendo, grandalhão.",
+    "c": "Felt"
+  },
+  "4": {
+    "t": "Mas se eu simplesmente aceitasse tudo o que você disse pelo valor de face, meu negócio iria à falência.",
+    "c": "Felt"
+  },
+  "5": {
+    "t": "Se você quer me convencer, é melhor trazer alguma prova concreta.",
+    "c": "Felt"
+  },
+  "6": {
+    "t": "――Tudo bem. Então vamos mudar de assunto.",
+    "c": "Subaru"
+  },
+  "7": {
+    "t": "Vamos falar de negócios, Felt. Estou pensando em comprar essa insígnia que você tem por um preço alto. O que acha?",
+    "c": "Subaru"
+  },
+  "8": {
+    "t": "Oh? O que é isso, grandalhão? Então, você só queria fechar o negócio antes do meu cliente, hein?",
+    "c": "Felt"
+  },
+  "9": {
+    "t": "Se você pudesse fazer isso por mim, seria de grande ajuda.",
+    "c": "Subaru"
+  },
+  "10": {
+    "t": "Bem, isso facilita as coisas. Esta é a insígnia que você está procurando. Cuidado agora, não toque nela diretamente enquanto verifica.",
+    "c": "Felt"
+  },
+  "11": {
+    "t": "Hmm, entendo. Isso é definitivamente autêntico...",
+    "c": "Ferris"
+  },
+  "12": {
+    "t": "Minha cliente ofereceu dez moedas de ouro sagradas. Então, quanto você está oferecendo, grandalhão...?",
+    "c": "Felt"
+  },
+  "13": {
+    "t": "Subaru-dono, parece que chegou a hora――",
+    "c": "Wilhelm"
+  },
+  "14": {
+    "t": "...Estou surpresa. Achei que tinha mascarado bem a minha presença.",
+    "c": "Elsa"
+  },
+  "15": {
+    "t": "Mesmo que você pretendesse se misturar à escuridão, sua sede de sangue não pode ser escondida.",
+    "c": "Wilhelm"
+  },
+  "16": {
+    "t": "Presença? E sede de sangue? Do que diabos vocês estão falando?",
+    "c": "Felt",
+    "b": [
+      [
+        "Argumentar",
+        "Em outras palavras, essa mulher estava considerando outras opções além de uma troca justa, né?"
+      ],
+      [
+        "Afirmar",
+        "Significa que a loja deveria ser mais cuidadosa com quem escolhe como cliente."
+      ]
+    ]
+  },
+  "17": {
+    "t": "Oh, isso é ofensivo. Eu vim aqui com toda a intenção de comprar adequadamente o item solicitado.",
+    "c": "Elsa"
+  },
+  "18": {
+    "t": "Então, o que exatamente você pretende fazer sobre essa situação?",
+    "c": "Subaru"
+  },
+  "19": {
+    "t": "Bem... já que vocês estão todos aqui, não parece que uma troca adequada vai acontecer. Portanto...",
+    "c": "Elsa"
+  },
+  "20": {
+    "t": "Portanto...?",
+    "c": "Subaru"
+  },
+  "21": {
+    "t": "Decidi fazer vocês desaparecerem.",
+    "c": "Elsa"
+  },
+  "22": {
+    "t": "――!! Você pediu para a gente te acompanhar porque previu essa situação...?",
+    "c": "Ferris",
+    "b": [
+      [
+        "Confirmar",
+        "Isso mesmo. Estou contando com vocês dois."
+      ],
+      [
+        "Pedir desculpas",
+        "É patético, mas é isso mesmo. Eu queria muito resolver isso com calma sozinho, no entanto."
+      ]
+    ]
+  },
+  "23": {
+    "t": "Uau, confiando nos outros, hein? Bem, já que o Velho Wil é quem vai lutar, não me importo que você saiba seus limites.",
+    "c": "Ferris"
+  },
+  "24": {
+    "t": "Ei, ei! Não saia dizendo o que bem entender!",
+    "c": "Felt"
+  },
+  "25": {
+    "t": "Pare com isso, Felt! Você vai acabar sendo arrastada para isso também!",
+    "c": "Velho Rom"
+  },
+  "26": {
+    "t": "Mas, Velho Rom...",
+    "c": "Felt"
+  },
+  "27": {
+    "t": "Já chega de briga, vocês dois. Eu trouxe ajuda poderosa especificamente para isso.",
+    "c": "Subaru"
+  },
+  "28": {
+    "t": "Você... é como se soubesse que eu faria isso. Nós já nos conhecemos de algum lugar?",
+    "c": "Elsa"
+  },
+  "29": {
+    "t": "Acho que nos encontramos algumas vezes em pesadelos. Dito isso, tudo daqui para frente é um completo mistério.",
+    "c": "Subaru"
+  },
+  "30": {
+    "t": "Que coisa estranha de se dizer. Fico imaginando como aquele sonho terminou?",
+    "c": "Elsa"
+  },
+  "31": {
+    "t": "――A batalha entre a revelada Elsa e Wilhelm começa. Enquanto eles trocam golpes sem ceder um centímetro, Subaru..."
+  },
+  "32": {
+    "t": "――Dentro da casa de pilhagem, noite"
+  },
+  "33": {
+    "t": "Isso não parece o tipo de situação que pode ser resolvida com uma conversa, né...",
+    "c": "Ferris"
+  },
+  "34": {
+    "t": "Eu te avisei, não avisei? Ela é uma pessoa muito perigosa. Deixarei o resto com você, Wilhelm-san!",
+    "c": "Subaru"
+  },
+  "35": {
+    "t": "Eu preferiria recomendar que você recuasse silenciosamente, mas...",
+    "c": "Wilhelm"
+  },
+  "36": {
+    "t": "Oh, que inesperado. Você não parecia o tipo de cavalheiro que faz piadas.",
+    "c": "Elsa"
+  },
+  "37": {
+    "t": "――Felt, vamos recuar! Este não é mais o momento para negociações!",
+    "c": "Velho Rom"
+  },
+  "38": {
+    "t": "Mas aquela insígnia...!",
+    "c": "Felt"
+  },
+  "39": {
+    "t": "Sua vida é o que mais importa. Deixe este lugar para os veteranos. Estamos indo embora, me siga!",
+    "c": "Velho Rom"
+  },
+  "40": {
+    "t": "Droga, lembre-se disso, sua mulher vestida de preto! Eu nunca vou te perdoar!",
+    "c": "Felt"
+  },
+  "41": {
+    "t": "Ora, ora, eles realmente fugiram com muita energia.",
+    "c": "Subaru"
+  },
+  "42": {
+    "t": "Uma fuga revigorante. Mas é uma decisão sábia, não é?",
+    "c": "Ferris"
+  },
+  "43": {
+    "t": "Fico feliz se alguém com motivação ficou para trás. Que tal você...?",
+    "c": "Elsa",
+    "b": [
+      [
+        "Especular",
+        "De qualquer forma, você não pretende me deixar ir, certo?"
+      ],
+      [
+        "Expressar determinação",
+        "Eu já me decidi!"
+      ]
+    ]
+  },
+  "44": {
+    "t": "Fufu, é isso mesmo. Se eu deixar você viva, isso interferiria no meu trabalho.",
+    "c": "Elsa"
+  },
+  "45": {
+    "t": "Vocês dois! Eu posso curar seus ferimentos, mas não ousem morrer!",
+    "c": "Ferris"
+  },
+  "46": {
+    "t": "Oh, obrigado pelas palavras de incentivo! Vou dar o meu melhor!",
+    "c": "Subaru"
+  },
+  "47": {
+    "t": "Subaru-dono, por favor, tenha cuidado para não baixar a guarda.",
+    "c": "Wilhelm"
+  },
+  "48": {
+    "t": "――Lá vou eu!",
+    "c": "Wilhelm"
+  },
+  "49": {
+    "t": "Agora, vamos nos divertir?",
+    "c": "Elsa"
+  },
+  "50": {
+    "t": "Droga, ela é incrivelmente forte...!",
+    "c": "Subaru"
+  },
+  "105": {
+    "t": "Entendo, então é assim. Valeu muito a pena o nosso esforço para ajudar.",
+    "c": "Wilhelm"
+  },
+  "106": {
+    "t": "Hum, eu não entendo muito bem a situação, o que está acontecendo aqui?",
+    "c": "Menina Cabelos Prateados"
+  },
+  "107": {
+    "t": "—Subaru e os outros recuperaram com sucesso a insígnia na casa de pilhagem. A garota de cabelos prateados, sua dona, apareceu diante deles..."
+  },
+  "108": {
+    "t": "—Dentro da casa de pilhagem, sob o luar."
+  },
+  "109": {
+    "t": "Bem então. Conseguimos recuperar a insígnia, mas há algo que preciso confirmar aqui.",
+    "c": "Subaru"
+  },
+  "110": {
+    "t": "...C-com licença?",
+    "c": "Menina Cabelos Prateados"
+  },
+  "111": {
+    "t": "Sim, sim, o que posso fazer por você, minha dama!",
+    "c": "Subaru"
+  },
+  "112": {
+    "t": "Ferri-chan me disse que vocês estavam tentando recuperar a insígnia daquela garota, mas...",
+    "c": "Menina Cabelos Prateados"
+  },
+  "113": {
+    "t": "Você está em um estado tão acabado... Por quê? Por que você iria tão longe por mim?",
+    "c": "Menina Cabelos Prateados"
+  },
+  "114": {
+    "t": "Bem, é para pagar uma dívida.",
+    "c": "Subaru"
+  },
+  "115": {
+    "t": "Pagar uma dívida... comigo?",
+    "c": "Menina Cabelos Prateados"
+  },
+  "116": {
+    "t": "Ok, ok, não se preocupe com isso. Você me ajudou quando nem sabia disso.",
+    "c": "Subaru"
+  },
+  "117": {
+    "t": "Ok...? Mesmo que você diga isso...",
+    "c": "Menina Cabelos Prateados"
+  },
+  "118": {
+    "t": "E então, Subaru-dono, o que é que você deseja confirmar?",
+    "c": "Wilhelm"
+  },
+  "119": {
+    "t": "Sim. Pode parecer um pouco tarde, mas é importante tanto para mim quanto para esta garota.",
+    "c": "Subaru"
+  },
+  "120": {
+    "t": "Oh, o que poderia ser?",
+    "c": "Ferris"
+  },
+  "121": {
+    "t": "Eu estava procurando por esta insígnia. Mas parece que ela é importante para você e para o Wilhelm-san também, certo?",
+    "c": "Subaru"
+  },
+  "122": {
+    "t": "Hmm.",
+    "c": "Wilhelm"
+  },
+  "123": {
+    "t": "Hum, só para confirmar, vocês dois não vão tirar a insígnia dela, vão?",
+    "c": "Subaru"
+  },
+  "124": {
+    "t": "...Miau.",
+    "c": "Ferris"
+  },
+  "125": {
+    "t": "Miau?",
+    "c": "Subaru"
+  },
+  "126": {
+    "t": "Hahaha!",
+    "c": "Ferris"
+  },
+  "127": {
+    "t": "...Eh? O quê, o quê? Eu disse algo tão estranho assim?",
+    "c": "Subaru"
+  },
+  "128": {
+    "t": "Entendo. Do seu ponto de vista, Subaru-dono, nós somos meros colaboradores atraídos pela isca da insígnia.",
+    "c": "Wilhelm"
+  },
+  "129": {
+    "t": "Eh... não... eu não quis duvidar de vocês dois...",
+    "c": "Subaru"
+  },
+  "130": {
+    "t": "Fique tranquilo. Em relação ao paradeiro da insígnia, nossos desejos não são diferentes dos seus, Subaru-dono.",
+    "c": "Wilhelm"
+  },
+  "131": {
+    "t": "O-oh, entendo...",
+    "c": "Subaru"
+  },
+  "132": {
+    "t": "Entendo... Certo, é isso!",
+    "c": "Subaru"
+  },
+  "133": {
+    "t": "Eh?",
+    "c": "Menina Cabelos Prateados"
+  },
+  "134": {
+    "t": "Levou algum tempo, mas aqui está o que você estava procurando. Não sei os detalhes, mas é importante, certo? Não a perca de novo!",
+    "c": "Subaru"
+  },
+  "135": {
+    "t": "O-obrigada...",
+    "c": "Menina Cabelos Prateados"
+  },
+  "136": {
+    "t": "Tudo bem, terminamos por aqui.",
+    "c": "Subaru"
+  },
+  "137": {
+    "t": "Hmm... Mas eu ainda não entendo por que você foi tão gentil comigo...",
+    "c": "Menina Cabelos Prateados"
+  },
+  "138": {
+    "t": "Mas, como ela disse, por favor, tenha muito cuidado. Seria um desastre se a insígnia fosse perdida novamente.",
+    "c": "Ferris",
+    "b": [
+      [
+        "Questionar o tom",
+        "...Espere? Por que você está usando uma linguagem tão formal?"
+      ],
+      [
+        "Questionar o conhecimento comum",
+        "Oh? Você parece saber muito sobre a situação."
+      ]
+    ]
+  },
+  "139": {
+    "t": "Eh? Subaru-kyun, você realmente não sabe quem é essa pessoa?",
+    "c": "Ferris"
+  },
+  "140": {
+    "t": "Bem, não importa, tudo deu certo, não é? Tudo está bem quando termina bem!",
+    "c": "Subaru"
+  },
+  "141": {
+    "t": "Eh~, você não está escondendo algo? A Ferri-chan não está convencida~",
+    "c": "Ferris"
+  },
+  "142": {
+    "t": "Vamos recuar por enquanto. Parece que Subaru-dono tem alguém com quem deseja conversar.",
+    "c": "Wilhelm"
+  },
+  "143": {
+    "t": "Hmm. Bem, tudo bem.",
+    "c": "Ferris"
+  },
+  "146": {
+    "t": "Ufa... Que desvio enorme. Mas finalmente cheguei aqui.",
+    "c": "Subaru"
+  },
+  "147": {
+    "t": "Meu nome é Subaru Natsuki! Finalmente realizei meu objetivo!",
+    "c": "Subaru"
+  },
+  "148": {
+    "t": "...Subaru. Subaru, é? Esta insígnia é extremamente importante para mim. Muito obrigada por recuperá-la.",
+    "c": "Menina Cabelos Prateados",
+    "b": [
+      [
+        "Sentir-se tímida",
+        "Ah, ser chamada pelo meu nome de forma tão formal... é surpreendentemente embaraçoso."
+      ],
+      [
+        "Ela é linda",
+        "Aquele sorriso... é tão deslumbrante... Valeu a pena arriscar minha vida por ele."
+      ]
+    ]
+  },
+  "149": {
+    "t": "Sério? É mesmo? De alguma forma, você é uma pessoa muito estranha.",
+    "c": "Menina Cabelos Prateados"
+  },
+  "150": {
+    "t": "Bem, bem, escute só. Resumindo, eu sou quem deu uma contribuição enorme!",
+    "c": "Subaru"
+  },
+  "151": {
+    "t": "E você é a heroína que foi salva por isso!",
+    "c": "Subaru"
+  },
+  "152": {
+    "t": "Nesse caso, não seria apropriado ganhar uma recompensa? Ou não!?",
+    "c": "Subaru"
+  },
+  "153": {
+    "t": "...Eu entendo. Contanto que seja algo que eu possa fazer, claro.",
+    "c": "Menina Cabelos Prateados"
+  },
+  "155": {
+    "t": "Ora, ora...",
+    "c": "Ferris"
+  },
+  "156": {
+    "t": "Bem então, eu só tenho um desejo, apenas um. Sim, meu desejo é—",
+    "c": "Subaru"
+  },
+  "158": {
+    "t": "Hehe.",
+    "c": "Menina Cabelos Prateados"
+  },
+  "51": {
+    "t": "Vocês dois, não se esforcem demais. Se se machucarem, recuem imediatamente!",
+    "c": "Ferris"
+  },
+  "52": {
+    "t": "Fufu... maravilhoso, simplesmente maravilhoso! Porque decidi que preciso cortar sua barriga, não importa o que aconteça.",
+    "c": "Elsa"
+  },
+  "53": {
+    "t": "Devo recusar esse pedido. Embora eu seja um velho, ainda tenho coisas a fazer nesta vida.",
+    "c": "Wilhelm"
+  },
+  "54": {
+    "t": "Bom, bom... Ah, que agudeza você possui.",
+    "c": "Elsa"
+  },
+  "55": {
+    "t": "—Hah!",
+    "c": "Wilhelm"
+  },
+  "56": {
+    "t": "!? ...Ugh!",
+    "c": "Elsa"
+  },
+  "57": {
+    "t": "Tomei sua arma. Sem ela, você não tem chance de vencer. Por que não se rende pacificamente?",
+    "c": "Wilhelm"
+  },
+  "59": {
+    "t": "Wilhelm! Não baixe a guarda! Ela está escondendo uma segunda!",
+    "c": "Subaru"
+  },
+  "60": {
+    "t": "—!? Ugh!!",
+    "c": "Elsa"
+  },
+  "61": {
+    "t": "—! Tsk! Que tenaz...!",
+    "c": "Wilhelm"
+  },
+  "62": {
+    "t": "Estou surpresa. Pensar que você conseguiria desviar daquele ataque...",
+    "c": "Elsa"
+  },
+  "63": {
+    "t": "Subaru, meus agradecimentos. Fui pego quase desprevenido.",
+    "c": "Wilhelm"
+  },
+  "64": {
+    "t": "Ehh!? Incrível, como você sabia disso agora há pouco!?",
+    "c": "Ferris"
+  },
+  "65": {
+    "t": "Heh, deixe comigo. Eu sei tudo o que há para saber sobre essa mulher. Força das circunstâncias, sabe como é!",
+    "c": "Subaru"
+  },
+  "66": {
+    "t": "...Raramente me sinto um pouco irritada.",
+    "c": "Elsa",
+    "b": [
+      [
+        "Dar o golpe final",
+        "Desista, você não tem mais chance."
+      ],
+      [
+        "Provocá-la",
+        "Quer que eu te irrite ainda mais?"
+      ]
+    ]
+  },
+  "67": {
+    "t": "Agora, será mesmo?",
+    "c": "Elsa"
+  },
+  "68": {
+    "t": "Até a grande 'Caçadora de Entranhas' ficou sem opções, não é?",
+    "c": "Subaru"
+  },
+  "69": {
+    "t": "Fufu... de fato, este é um desenrolar mais maravilhoso do que eu imaginava.",
+    "c": "Elsa",
+    "b": [
+      [
+        "Ir com tudo",
+        "Ela está sem truques. Vamos acabar com isso de uma vez!"
+      ],
+      [
+        "Jogar com segurança",
+        "Contanto que fiquemos atentos a ataques surpresa, temos a vantagem. Agora só precisamos encurralá-la!"
+      ]
+    ]
+  },
+  "70": {
+    "t": "De fato, vamos prosseguir.",
+    "c": "Wilhelm"
+  },
+  "71": {
+    "t": "Parece que as probabilidades estão contra mim, afinal.",
+    "c": "Elsa"
+  },
+  "73": {
+    "t": "Vamos deixar por isso hoje. Eventualmente, cortarei as barrigas de vocês também.",
+    "c": "Elsa"
+  },
+  "74": {
+    "t": "Cuidem bem de suas entranhas até nos encontrarmos novamente.",
+    "c": "Elsa"
+  },
+  "75": {
+    "t": "Dispenso, não volte nunca mais!",
+    "c": "Subaru"
+  },
+  "76": {
+    "t": "...Então ela escapou.",
+    "c": "Wilhelm"
+  },
+  "77": {
+    "t": "—Após repelir Elsa, Subaru e os outros permanecem na casa de penhores onde o dono fugiu. Então, alguém inesperado chega..."
+  },
+  "78": {
+    "t": "—Dentro da casa de pilhagem, sob o luar."
+  },
+  "79": {
+    "t": "Meu Deus, finalmente posso me acalmar e tratar esses ferimentos. Vocês dois estão bem?",
+    "c": "Ferris"
+  },
+  "80": {
+    "t": "Sim, estou aguentando firme. Isso é graças ao conselho preciso de Subaru; agradeço mais uma vez.",
+    "c": "Wilhelm"
+  },
+  "81": {
+    "t": "Não, não, não! Eu não tive nada a ver com isso, fui eu quem arrastei vocês para essa confusão!",
+    "c": "Subaru"
+  },
+  "82": {
+    "t": "Eu não teria conseguido fazer nada sozinho. Vocês realmente me salvaram. Obrigado!",
+    "c": "Subaru"
+  },
+  "83": {
+    "t": "Hmm. Suspeito que todo esse caso não seja totalmente alheio à Ferri-chan e aos outros também.",
+    "c": "Ferris"
+  },
+  "84": {
+    "t": "Mesmo que diga respeito a uma facção inimiga, não poderíamos simplesmente ignorar... poderíamos?",
+    "c": "Ferris"
+  },
+  "85": {
+    "t": "Sim. Na verdade, graças às informações de Subaru, evitamos um grande desastre.",
+    "c": "Wilhelm"
+  },
+  "86": {
+    "t": "...Eu não entendi muito bem, mas isso significa que vocês dois também estão envolvidos com a insígnia?",
+    "c": "Subaru"
+  },
+  "87": {
+    "t": "Agora, sobre essa insígnia...",
+    "c": "Wilhelm"
+  },
+  "88": {
+    "t": "O velho aqui fugiu e deixou a insígnia para trás, não foi?",
+    "c": "Ferris"
+  },
+  "89": {
+    "t": "Não há sinal de que ele vá voltar, então não deve ser um problema pegá-la como compensação por salvar nossas vidas, certo!",
+    "c": "Subaru"
+  },
+  "90": {
+    "t": "A propósito, Subaru. Quem é o dono desta insígnia...",
+    "c": "Wilhelm"
+  },
+  "91": {
+    "t": "Oh, aqueles dois voltaram?",
+    "c": "Ferris"
+  },
+  "92": {
+    "t": "Não, cuidado! Pode ser a Elsa voltando, vocês vão morrer!",
+    "c": "Subaru"
+  },
+  "94": {
+    "t": "Eu não vou matar ninguém, eu não faria algo tão assustador de repente.",
+    "c": "Menina Cabelos Prateados"
+  },
+  "95": {
+    "t": "…………!",
+    "c": "Subaru"
+  },
+  "96": {
+    "t": "……O-o que...?",
+    "c": "Menina Cabelos Prateados"
+  },
+  "98": {
+    "t": "………… Você estava…… a salvo……?",
+    "c": "Subaru"
+  },
+  "99": {
+    "t": "……Eh? Você quer dizer eu?",
+    "c": "Menina Cabelos Prateados"
+  },
+  "100": {
+    "t": "……Graças a Deus……! De qualquer forma, estou feliz por poder te ver!",
+    "c": "Subaru"
+  },
+  "101": {
+    "t": "Ah, quem é você? Nós nos vimos em algum lugar antes...",
+    "c": "Menina Cabelos Prateados",
+    "b": [
+      [
+        "Não se preocupe com isso",
+        "Isso é um detalhe irrelevante! O que importa é que você está a salvo e que nos encontramos assim!"
+      ],
+      [
+        "Ficar triste",
+        "Acho que você realmente não se lembra... Eu sabia, mas ouvir isso realmente dói."
+      ]
+    ]
+  },
+  "102": {
+    "t": "——? Do que você está falando?",
+    "c": "Menina Cabelos Prateados"
+  },
+  "103": {
+    "t": "Yaho, Srta. Emilia. Fico feliz em ver que você está a salvo.",
+    "c": "Ferris"
+  },
+  "104": {
+    "t": "Eh? Você é o Ferris, não é! Por que está em um lugar como este?",
+    "c": "Menina Cabelos Prateados"
+  },
+  "159": {
+    "t": "—Emilia.",
+    "c": "Menina Cabelos Prateados"
+  },
+  "160": {
+    "t": "Eh...",
+    "c": "Subaru"
+  },
+  "161": {
+    "t": "Meu nome é Emilia. Apenas Emilia.",
+    "c": "Emilia"
+  },
+  "162": {
+    "t": "Obrigado, Subaru. Por ter me salvado.",
+    "c": "Emilia"
+  },
+  "163": {
+    "t": "Hmph, que revigorante. Isso realmente faz valer todo o esforço que dedicamos.",
+    "c": "Wilhelm"
+  },
+  "164": {
+    "t": "Não sei se você é altruísta ou o quê... Até a Ferri-chan está surpresa.",
+    "c": "Ferris"
+  },
+  "165": {
+    "t": "(Depois de ser ferido tantas vezes, sofrer tanto, sentir tanta dor e lutar arriscando minha vida...)",
+    "c": "Subaru"
+  },
+  "166": {
+    "t": "(A recompensa é apenas o nome dela e um único sorriso—)",
+    "c": "Subaru"
+  },
+  "167": {
+    "t": "Ah, cara... realmente não compensa.",
+    "c": "Subaru"
+  },
+  "168": {
+    "t": "Foi realmente tão perigoso assim!? ...Por que você iria tão longe por mim?",
+    "c": "Menina Cabelos Prateados"
+  },
+  "169": {
+    "t": "Será que, Subaru-kyun, você realmente não sabia de nada enquanto tentava recuperar a insígnia?",
+    "c": "Ferris"
+  },
+  "170": {
+    "t": "Eu... eu realmente não acho que já te conheci antes...",
+    "c": "Menina Cabelos Prateados"
+  },
+  "171": {
+    "t": "De fato. Acredito que é vital não baixarmos a guarda aqui.",
+    "c": "Wilhelm"
+  },
+  "172": {
+    "t": "Você tem bastante espaço para fazer comentários tão despreocupados.",
+    "c": "Elsa"
+  },
+  "173": {
+    "t": "Tudo bem. Vou abrir esse seu estômago. Essa é a única coisa que sei fazer bem.",
+    "c": "Elsa"
+  },
+  "174": {
+    "t": "É porque ele conhece seus próprios limites, né? Nesse caso, não há nada de que se envergonhar, não é?",
+    "c": "Ferris"
+  },
+  "175": {
+    "t": "Você é bem confiante no seu próprio julgamento. Ouvir você dizer isso me faz sentir um pouco ferida.",
+    "c": "Elsa"
+  },
+  "45173": {
+    "t": "—!?",
+    "c": "Subaru"
+  }
+}

@@ -7,70 +7,90 @@
       "end_ms": 6764,
       "en": "I...",
       "ru": "Я...",
-      "es": "Yo..."
+      "es": "Yo...",
+      "fr": "Je...",
+      "pt": "Eu..."
     },
     {
       "timeline_ms": 7974,
       "end_ms": 9144,
       "en": "will...",
       "ru": "обязательно...",
-      "es": "te..."
+      "es": "te...",
+      "fr": "vais...",
+      "pt": "vou..."
     },
     {
       "timeline_ms": 15854,
       "end_ms": 17564,
       "en": "save you!",
       "ru": "спасу тебя!",
-      "es": "¡salvaré!"
+      "es": "¡salvaré!",
+      "fr": "te sauver !",
+      "pt": "salvar você!"
     },
     {
       "timeline_ms": 29994,
       "end_ms": 33084,
       "en": "I guess after spending all day\nholed up in their room gaming,",
       "ru": "Видимо, если весь день просидеть\nвзаперти в комнате за играми,",
-      "es": "Supongo que después de pasarte todo el día\nencerrado en tu cuarto jugando videojuegos,"
+      "es": "Supongo que después de pasarte todo el día\nencerrado en tu cuarto jugando videojuegos,",
+      "fr": "Je suppose qu'après avoir passé la journée\nenfermée dans sa chambre à jouer,",
+      "pt": "Imagino que, depois de passar o dia inteiro\ntrancado no quarto jogando,\n"
     },
     {
       "timeline_ms": 33084,
       "end_ms": 35164,
       "en": "anyone would start seeing things.",
       "ru": "у любого начнут мерещиться всякие вещи.",
-      "es": "cualquiera empezaría a alucinar."
+      "es": "cualquiera empezaría a alucinar.",
+      "fr": "n'importe qui commencerait à avoir des hallucinations.",
+      "pt": "qualquer um começaria a ver coisas."
     },
     {
       "timeline_ms": 56394,
       "end_ms": 58154,
       "en": "What's going on?",
       "ru": "Что происходит?",
-      "es": "¿Qué está pasando?"
+      "es": "¿Qué está pasando?",
+      "fr": "Que se passe-t-il ?",
+      "pt": "O que está acontecendo?"
     },
     {
       "timeline_ms": 63784,
       "end_ms": 66824,
       "en": "This stuff obviously isn't fake.",
       "ru": "Это явно не постановка.",
-      "es": "Esto claramente no es falso."
+      "es": "Esto claramente no es falso.",
+      "fr": "Ce truc n'est clairement pas un faux.",
+      "pt": "Isso obviamente não é falso."
     },
     {
       "timeline_ms": 67534,
       "end_ms": 69244,
       "en": "Wait...",
       "ru": "Погоди...",
-      "es": "Espera..."
+      "es": "Espera...",
+      "fr": "Attends...",
+      "pt": "Espera..."
     },
     {
       "timeline_ms": 72204,
       "end_ms": 73334,
       "en": "Does this mean that...",
       "ru": "Неужели это значит, что...",
-      "es": "¿Significa que..."
+      "es": "¿Significa que...",
+      "fr": "Cela signifie-t-il que...",
+      "pt": "Será que isso significa que..."
     },
     {
       "timeline_ms": 73334,
       "end_ms": 79504,
       "en": "I've been summoned into a different world!?",
       "ru": "Меня призвали в другой мир?!",
-      "es": "¡¿fui sumergido en otro mundo?!"
+      "es": "¡¿fui sumergido en otro mundo?!",
+      "fr": "j'ai été invoqué dans un autre monde !?",
+      "pt": "fui invocado para outro mundo!?"
     }
   ],
   "adv_movie_10102": [
@@ -79,14 +99,18 @@
       "end_ms": 2510,
       "en": "All of you!",
       "ru": "А ну все!",
-      "es": "¡Todos ustedes!"
+      "es": "¡Todos ustedes!",
+      "fr": "Vous tous !",
+      "pt": "Tod vocês!"
     },
     {
       "timeline_ms": 2510,
       "end_ms": 4260,
       "en": "Outta my way!",
       "ru": "С дороги!",
-      "es": "¡Quítense de mi camino!"
+      "es": "¡Quítense de mi camino!",
+      "fr": "Poussez-vous !",
+      "pt": "Saiam da minha frente!"
     }
   ],
   "adv_movie_10103": [],
@@ -96,21 +120,27 @@
       "end_ms": 13041,
       "en": "Who the hell are you!?",
       "ru": "Да кто ты такая?!",
-      "es": "¡¿Quién diablos eres tú?!"
+      "es": "¡¿Quién diablos eres tú?!",
+      "fr": "Qui diable êtes-vous !?",
+      "pt": "Quem diabos é você!?"
     },
     {
       "timeline_ms": 13041,
       "end_ms": 14951,
       "en": "If you do it now, I'll let it slide.",
       "ru": "Если сделаешь это сейчас — я тебя прощу.",
-      "es": "Si lo haces ahora, lo dejaré pasar."
+      "es": "Si lo haces ahora, lo dejaré pasar.",
+      "fr": "Si tu le fais maintenant, je laisserai couler.",
+      "pt": "Se fizer isso agora, eu deixo passar."
     },
     {
       "timeline_ms": 14951,
       "end_ms": 17791,
       "en": "So kindly return what you stole from me.",
       "ru": "Так что будь добра, верни то, что у меня украла.",
-      "es": "Así que ten la amabilidad de devolver lo que me robaste."
+      "es": "Así que ten la amabilidad de devolver lo que me robaste.",
+      "fr": "Alors, rends gentiment ce que tu m'as volé.",
+      "pt": "Então, por favor, devolva o que roubou de mim."
     }
   ],
   "adv_movie_10105": [],
@@ -120,7 +150,9 @@
       "end_ms": 3041,
       "en": "Ow! My... eyes...",
       "ru": "Ай! Мои... глаза...",
-      "es": "¡Ay! Mis... ojos..."
+      "es": "¡Ay! Mis... ojos...",
+      "fr": "Aïe ! Mes... yeux...",
+      "pt": "Ai! Meus... olhos..."
     }
   ],
   "adv_movie_10107": [],
@@ -131,28 +163,36 @@
       "end_ms": 7897,
       "en": "Just wait...",
       "ru": "Подожди...",
-      "es": "Solo espera..."
+      "es": "Solo espera...",
+      "fr": "Attends juste...",
+      "pt": "Só espera..."
     },
     {
       "timeline_ms": 8887,
       "end_ms": 10427,
       "en": "I...",
       "ru": "Я...",
-      "es": "Yo..."
+      "es": "Yo...",
+      "fr": "Je...",
+      "pt": "Eu..."
     },
     {
       "timeline_ms": 10427,
       "end_ms": 11487,
       "en": "will...",
       "ru": "обязательно...",
-      "es": "te..."
+      "es": "te...",
+      "fr": "vais...",
+      "pt": "vou..."
     },
     {
       "timeline_ms": 12757,
       "end_ms": 15497,
       "en": "save you!",
       "ru": "спасу тебя!",
-      "es": "salvaré!"
+      "es": "salvaré!",
+      "fr": "te sauver !",
+      "pt": "salvar você!"
     }
   ],
   "adv_movie_10110": [
@@ -161,14 +201,18 @@
       "end_ms": 1714,
       "en": "Oh...",
       "ru": "О...",
-      "es": "Oh..."
+      "es": "Oh...",
+      "fr": "Oh...",
+      "pt": "Ah..."
     },
     {
       "timeline_ms": 2204,
       "end_ms": 4264,
       "en": "So you're with them.",
       "ru": "Так ты с ними заодно.",
-      "es": "Así que estás con ellos."
+      "es": "Así que estás con ellos.",
+      "fr": "Alors tu es avec eux.",
+      "pt": "Então você está com eles."
     }
   ],
   "adv_movie_10111": [
@@ -178,14 +222,18 @@
       "en": "I-I...",
       "ru": "Я-я...",
       "hdOnly": true,
-      "es": "Y-Yo..."
+      "es": "Y-Yo...",
+      "fr": "J-Je...",
+      "pt": "E-Eu..."
     },
     {
       "timeline_ms": 2462,
       "end_ms": 3732,
       "en": "Blessing of the Wind?",
       "ru": "Благословение Ветра?",
-      "es": "¿Bendición del Viento?"
+      "es": "¿Bendición del Viento?",
+      "fr": "La Bénédiction du Vent ?",
+      "pt": "Bênção do Vento?"
     }
   ],
   "adv_movie_10112": [
@@ -194,91 +242,117 @@
       "end_ms": 1486,
       "en": "Am I dead?",
       "ru": "Я умер?",
-      "es": "¿Estoy muerto?"
+      "es": "¿Estoy muerto?",
+      "fr": "Suis-je mort ?",
+      "pt": "Eu estou morta?"
     },
     {
       "timeline_ms": 1486,
       "end_ms": 2486,
       "en": "I'm still alive?",
       "ru": "Я ещё жив?",
-      "es": "¿Sigo vivo?"
+      "es": "¿Sigo vivo?",
+      "fr": "Je suis encore en vie ?",
+      "pt": "Ainda estou vivo?"
     },
     {
       "timeline_ms": 2486,
       "end_ms": 3446,
       "en": "When will I die?",
       "ru": "Когда я умру?",
-      "es": "¿Cuándo voy a morir?"
+      "es": "¿Cuándo voy a morir?",
+      "fr": "Quand vais-je mourir ?",
+      "pt": "Quando eu vou morrer?"
     },
     {
       "timeline_ms": 3446,
       "end_ms": 4306,
       "en": "When will I die!?",
       "ru": "Когда же я умру?!",
-      "es": "¡¿Cuándo voy a morir?!"
+      "es": "¡¿Cuándo voy a morir?!",
+      "fr": "Quand vais-je mourir !?",
+      "pt": "Quando eu vou morrer!?"
     },
     {
       "timeline_ms": 4306,
       "end_ms": 6736,
       "en": "I'm scared. I'm scared. I'm scared.",
       "ru": "Мне страшно. Мне страшно. Мне страшно.",
-      "es": "Tengo miedo. Tengo miedo. Tengo miedo."
+      "es": "Tengo miedo. Tengo miedo. Tengo miedo.",
+      "fr": "J'ai peur. J'ai peur. J'ai peur.",
+      "pt": "Estou com medo. Estou com medo. Estou com medo."
     },
     {
       "timeline_ms": 4306,
       "end_ms": 11026,
       "en": "Slowly, slowly, slowly, slowly...",
       "ru": "Медленно, медленно, медленно, медленно...",
-      "es": "Lenta, lenta, lenta, lentamente..."
+      "es": "Lenta, lenta, lenta, lentamente...",
+      "fr": "Lentement, lentement, lentement, lentement...",
+      "pt": "Devagar, devagar, devagar, devagar..."
     },
     {
       "timeline_ms": 6736,
       "end_ms": 11026,
       "en": "I'm scared! I'm scared! I'm scared!",
       "ru": "Мне страшно! Мне страшно! Мне страшно!",
-      "es": "¡Tengo miedo! ¡Tengo miedo! ¡Tengo miedo!"
+      "es": "¡Tengo miedo! ¡Tengo miedo! ¡Tengo miedo!",
+      "fr": "J'ai peur ! J'ai peur ! J'ai peur !",
+      "pt": "Estou com medo! Estou com medo! Estou com medo!"
     },
     {
       "timeline_ms": 11026,
       "end_ms": 13136,
       "en": "I'm gonna die! I'm gonna die! I'm gonna die!",
       "ru": "Я умру! Я умру! Я умру!",
-      "es": "¡Voy a morir! ¡Voy a morir! ¡Voy a morir!"
+      "es": "¡Voy a morir! ¡Voy a morir! ¡Voy a morir!",
+      "fr": "Je vais mourir ! Je vais mourir ! Je vais mourir !",
+      "pt": "Vou morrer! Vou morrer! Vou morrer!"
     },
     {
       "timeline_ms": 13136,
       "end_ms": 15486,
       "en": "I'm gonna die! I'm gonna die! I'm gonna die!",
       "ru": "Я умру! Я умру! Я умру!",
-      "es": "¡Voy a morir! ¡Voy a morir! ¡Voy a morir!"
+      "es": "¡Voy a morir! ¡Voy a morir! ¡Voy a morir!",
+      "fr": "Je vais mourir ! Je vais mourir ! Je vais mourir !",
+      "pt": "Vou morrer! Vou morrer! Vou morrer!"
     },
     {
       "timeline_ms": 13136,
       "end_ms": 15486,
       "en": "Yes, you're slowly losing body heat...",
       "ru": "Да, тепло медленно покидает твоё тело...",
-      "es": "Sí, estás perdiendo calor corporal poco a poco..."
+      "es": "Sí, estás perdiendo calor corporal poco a poco...",
+      "fr": "Oui, tu perds lentement ta chaleur corporelle...",
+      "pt": "Sim, você está perdendo o calor do corpo aos poucos..."
     },
     {
       "timeline_ms": 15486,
       "end_ms": 17236,
       "en": "I'm gonna die!",
       "ru": "Я умру!",
-      "es": "¡Voy a morir!"
+      "es": "¡Voy a morir!",
+      "fr": "Je vais mourir !",
+      "pt": "Vou morrer!"
     },
     {
       "timeline_ms": 17236,
       "end_ms": 20136,
       "en": "You're slowly growing cold...",
       "ru": "Ты медленно остываешь...",
-      "es": "Te estás enfriando poco a poco..."
+      "es": "Te estás enfriando poco a poco...",
+      "fr": "Tu te refroidis lentement...",
+      "pt": "Você está ficando frio aos poucos..."
     },
     {
       "timeline_ms": 20136,
       "end_ms": 21120,
       "en": "Oh.",
       "ru": "А...",
-      "es": "Oh."
+      "es": "Oh.",
+      "fr": "Oh.",
+      "pt": "Ah."
     }
   ],
   "adv_movie_10113": [],
@@ -290,21 +364,27 @@
       "end_ms": 5062,
       "en": "Red hair.",
       "ru": "Рыжие волосы.",
-      "es": "Cabello rojo."
+      "es": "Cabello rojo.",
+      "fr": "Des cheveux roux.",
+      "pt": "Cabelo vermelho."
     },
     {
       "timeline_ms": 5972,
       "end_ms": 8692,
       "en": "And a knight's sword marked by scratches from dragon claws.",
       "ru": "И рыцарский меч со следами драконьих когтей.",
-      "es": "Y la espada de un caballero marcada por rasguños de garras de dragón."
+      "es": "Y la espada de un caballero marcada por rasguños de garras de dragón.",
+      "fr": "Et l'épée d'un chevalier marquée par des griffes de dragon.",
+      "pt": "E uma espada de cavaleiro marcada por arranhões de garras de dragão."
     },
     {
       "timeline_ms": 9272,
       "end_ms": 10155,
       "en": "Seriously?",
       "ru": "Серьёзно?",
-      "es": "¿En serio?"
+      "es": "¿En serio?",
+      "fr": "Sérieusement ?",
+      "pt": "Sério?"
     }
   ],
   "adv_movie_10203": [
@@ -313,7 +393,9 @@
       "end_ms": 17858,
       "en": "Kill you? I wouldn't do something so terrifying.",
       "ru": "Убить тебя? Я бы не сделала ничего столь ужасного.",
-      "es": "¿Matarte? No haría algo tan aterrador."
+      "es": "¿Matarte? No haría algo tan aterrador.",
+      "fr": "Te tuer ? Je ne ferais jamais quelque chose d'aussi terrifiant.",
+      "pt": "Matar você? Não faria algo tão aterrorizante."
     }
   ],
   "adv_movie_10301": [
@@ -323,7 +405,9 @@
       "en": "I haven't introduced myself yet, have I?",
       "ru": "Я ведь ещё не представилась, верно?",
       "hdOnly": true,
-      "es": "Todavía no me he presentado, ¿verdad?"
+      "es": "Todavía no me he presentado, ¿verdad?",
+      "fr": "Je ne me suis pas encore présenté, n'est-ce pas ?",
+      "pt": "Ainda não me apresentei, não é?"
     }
   ],
   "adv_movie_10302": [
@@ -333,7 +417,9 @@
       "en": "Take my name with you...",
       "ru": "Забери моё имя с собой...",
       "hdOnly": true,
-      "es": "¡Llévate mi nombre..."
+      "es": "¡Llévate mi nombre...",
+      "fr": "Emporte mon nom avec toi...",
+      "pt": "Leve meu nome com você..."
     },
     {
       "timeline_ms": 548,
@@ -341,7 +427,9 @@
       "en": "to your grave!",
       "ru": "в могилу!",
       "hdOnly": true,
-      "es": "a la tumba!"
+      "es": "a la tumba!",
+      "fr": "dans ta tombe !",
+      "pt": "para o seu túmulo!"
     }
   ],
   "adv_movie_10303": [],
@@ -351,7 +439,9 @@
       "end_ms": 1214,
       "en": "Not gonna happen!",
       "ru": "Ну уж нет!",
-      "es": "¡Ni hablar!"
+      "es": "¡Ni hablar!",
+      "fr": "Pas question !",
+      "pt": "Não vai acontecer!"
     }
   ],
   "adv_movie_10305": [
@@ -360,35 +450,45 @@
       "end_ms": 14566,
       "en": "It looks like I cut it close,",
       "ru": "Похоже, я успел в самый последний момент,",
-      "es": "Parece que estuvo cerca,"
+      "es": "Parece que estuvo cerca,",
+      "fr": "On dirait que c'était juste à temps,",
+      "pt": "Parece que cheguei por pouco,"
     },
     {
       "timeline_ms": 14566,
       "end_ms": 15936,
       "en": "but I'm glad I made it in time.",
       "ru": "но рад, что не опоздал.",
-      "es": "pero me alegra haber llegado a tiempo."
+      "es": "pero me alegra haber llegado a tiempo.",
+      "fr": "mais je suis content d'être arrivé à temps.",
+      "pt": "mas estou feliz por ter chegado a tempo."
     },
     {
       "timeline_ms": 16856,
       "end_ms": 18156,
       "en": "Now...",
       "ru": "Что ж...",
-      "es": "Ahora..."
+      "es": "Ahora...",
+      "fr": "Maintenant...",
+      "pt": "Agora..."
     },
     {
       "timeline_ms": 18156,
       "end_ms": 19616,
       "en": "You're...",
       "ru": "Ты...",
-      "es": "Tú..."
+      "es": "Tú...",
+      "fr": "Tu es...",
+      "pt": "Você é..."
     },
     {
       "timeline_ms": 22196,
       "end_ms": 24696,
       "en": "Shall we put an end to this?",
       "ru": "Покончим с этим?",
-      "es": "¿Damos por concluido esto?"
+      "es": "¿Damos por concluido esto?",
+      "fr": "Si on en finissait ?",
+      "pt": "Vamos encerrar isso?"
     }
   ],
   "adv_movie_10306": [
@@ -398,7 +498,9 @@
       "en": "The rumors are true.",
       "ru": "Слухи не лгут.",
       "hdOnly": true,
-      "es": "Los rumores son ciertos."
+      "es": "Los rumores son ciertos.",
+      "fr": "Les rumeurs sont vraies.",
+      "pt": "Os boatos são verdadeiros."
     }
   ],
   "adv_movie_10307": [
@@ -407,21 +509,27 @@
       "end_ms": 4684,
       "en": "My name is Emilia. Just Emilia.",
       "ru": "Меня зовут Эмилия. Просто Эмилия.",
-      "es": "Mi nombre es Emilia. Solo Emilia."
+      "es": "Mi nombre es Emilia. Solo Emilia.",
+      "fr": "Je m'appelle Emilia. Juste Emilia.",
+      "pt": "Meu nome é Emilia. Só Emilia."
     },
     {
       "timeline_ms": 5434,
       "end_ms": 6974,
       "en": "Thank you, Subaru.",
       "ru": "Спасибо тебе, Субару.",
-      "es": "Gracias, Subaru."
+      "es": "Gracias, Subaru.",
+      "fr": "Merci, Subaru.",
+      "pt": "Obrigada, Subaru."
     },
     {
       "timeline_ms": 8014,
       "end_ms": 9894,
       "en": "Thank you for saving me.",
       "ru": "Спасибо, что спас меня.",
-      "es": "Gracias por salvarme."
+      "es": "Gracias por salvarme.",
+      "fr": "Merci de m'avoir sauvée.",
+      "pt": "Obrigada por me salvar."
     }
   ],
   "adv_movie_10401": [
@@ -430,7 +538,9 @@
       "end_ms": 7302,
       "en": "I suppose you are one\nprofoundly aggravating man.",
       "ru": "Полагаю, ты на редкость\nневыносимый человек.",
-      "es": "Supongo que eres un hombre\nprofundamente exasperante."
+      "es": "Supongo que eres un hombre\nprofundamente exasperante.",
+      "fr": "Je suppose que tu es un homme profondément exaspérant, je suppose.",
+      "pt": "Imagino que você seja um homem\nprofundamente irritante."
     }
   ],
   "adv_movie_10402": [
@@ -440,7 +550,9 @@
       "en": "N-No way.",
       "ru": "Н-не может быть.",
       "hdOnly": true,
-      "es": "N-No puede ser."
+      "es": "N-No puede ser.",
+      "fr": "P-Pas possible.",
+      "pt": "N-Não pode ser."
     }
   ],
   "adv_movie_10403": [],
@@ -450,14 +562,18 @@
       "end_ms": 12434,
       "en": "Emergency escape!",
       "ru": "Экстренное бегство!",
-      "es": "¡Escape de emergencia!"
+      "es": "¡Escape de emergencia!",
+      "fr": "Échappatoire d'urgence !",
+      "pt": "Fuga de emergência!"
     },
     {
       "timeline_ms": 13144,
       "end_ms": 13739,
       "en": "I saw it!",
       "ru": "Я всё видел!",
-      "es": "¡Lo vi!"
+      "es": "¡Lo vi!",
+      "fr": "Je l'ai vu !",
+      "pt": "Eu vi!"
     }
   ],
   "adv_movie_10701": [
@@ -466,7 +582,9 @@
       "end_ms": 5512,
       "en": "This is no laughing matter!",
       "ru": "Тут совсем не до смеха!",
-      "es": "¡Esto no es ninguna broma!"
+      "es": "¡Esto no es ninguna broma!",
+      "fr": "Ce n'est pas une plaisanterie !",
+      "pt": "Isso não é motivo para riso!"
     }
   ],
   "adv_movie_10702": [
@@ -476,7 +594,9 @@
       "en": "I'll save you!",
       "ru": "Я спасу тебя!",
       "hdOnly": true,
-      "es": "¡Te salvaré!"
+      "es": "¡Te salvaré!",
+      "fr": "Je vais te sauver !",
+      "pt": "Eu vou salvar você!"
     }
   ],
   "adv_movie_10801": [
@@ -485,7 +605,9 @@
       "end_ms": 15110,
       "en": "Okay, that's it.",
       "ru": "Ладно, хватит.",
-      "es": "Bien, se acabó."
+      "es": "Bien, se acabó.",
+      "fr": "D'accord, ça suffit.",
+      "pt": "Certo, chega."
     }
   ],
   "adv_movie_10802": [
@@ -494,7 +616,9 @@
       "end_ms": 9942,
       "en": "It's been rough.",
       "ru": "Мне было так тяжело.",
-      "es": "Ha sido duro."
+      "es": "Ha sido duro.",
+      "fr": "C'était rude.",
+      "pt": "Tem sido pesado."
     }
   ],
   "adv_movie_10901": [
@@ -503,21 +627,27 @@
       "end_ms": 29784,
       "en": "Witchfiend! Witchfiend! Witchfiend! Witchfiend!",
       "ru": "Ведьмин зверь! Ведьмин зверь! Ведьмин зверь! Ведьмин зверь!",
-      "es": "¡Engendro de bruja! ¡Engendro de bruja! ¡Engendro de bruja! ¡Engendro de bruja!"
+      "es": "¡Engendro de bruja! ¡Engendro de bruja! ¡Engendro de bruja! ¡Engendro de bruja!",
+      "fr": "Mabête ! Mabête ! Mabête ! Mabête !",
+      "pt": "Bruxa! Bruxa! Bruxa! Bruxa!"
     },
     {
       "timeline_ms": 29784,
       "end_ms": 31124,
       "en": "Witch!",
       "ru": "Ведьма!",
-      "es": "¡Bruja!"
+      "es": "¡Bruja!",
+      "fr": "Sorcière !",
+      "pt": "Bruxa!"
     },
     {
       "timeline_ms": 31124,
       "end_ms": 34464,
       "en": "Witchfiend! Witchfiend! Witchfiend! Witchfiend!",
       "ru": "Ведьмин зверь! Ведьмин зверь! Ведьмин зверь! Ведьмин зверь!",
-      "es": "¡Engendro de bruja! ¡Engendro de bruja! ¡Engendro de bruja! ¡Engendro de bruja!"
+      "es": "¡Engendro de bruja! ¡Engendro de bruja! ¡Engendro de bruja! ¡Engendro de bruja!",
+      "fr": "Mabête ! Mabête ! Mabête ! Mabête !",
+      "pt": "Bruxa! Bruxa! Bruxa! Bruxa!"
     }
   ],
   "adv_movie_10902": [
@@ -526,14 +656,18 @@
       "end_ms": 13144,
       "en": "That...",
       "ru": "Это...",
-      "es": "¡Eso..."
+      "es": "¡Eso...",
+      "fr": "Ça...",
+      "pt": "Isso..."
     },
     {
       "timeline_ms": 13144,
       "end_ms": 14486,
       "en": "doesn't hurt!",
       "ru": "совсем не больно!",
-      "es": "no duele!"
+      "es": "no duele!",
+      "fr": "ne fait pas mal !",
+      "pt": "não dói!"
     }
   ],
   "adv_movie_10903": [],
@@ -544,7 +678,9 @@
       "end_ms": 21823,
       "en": "If I let this chance slip by,\nI won't have another!",
       "ru": "Если упущу этот шанс,\nдругого уже не будет!",
-      "es": "¡Si dejo escapar esta oportunidad,\nno tendré otra!"
+      "es": "¡Si dejo escapar esta oportunidad,\nno tendré otra!",
+      "fr": "Si je laisse passer cette chance, je n'en aurai pas d'autre !",
+      "pt": "Se eu deixar essa chance escapar,\nnão terei outra!"
     }
   ],
   "adv_movie_11004": [
@@ -553,14 +689,18 @@
       "end_ms": 2516,
       "en": "Heave...",
       "ru": "И-и...",
-      "es": "¡Uno..."
+      "es": "¡Uno...",
+      "fr": "Hisse...",
+      "pt": "Hã..."
     },
     {
       "timeline_ms": 2516,
       "end_ms": 4096,
       "en": "Ho!",
       "ru": "Взяли!",
-      "es": "dos!"
+      "es": "dos!",
+      "fr": "Haut !",
+      "pt": "Hã!"
     }
   ],
   "adv_movie_11005": [],
@@ -571,14 +711,18 @@
       "end_ms": 5181,
       "en": "You are demoniacally possessed.",
       "ru": "Ты и правда одержим демоном.",
-      "es": "Estás poseído demoníacamente."
+      "es": "Estás poseído demoníacamente.",
+      "fr": "Tu es possédé par un démon.",
+      "pt": "Você está possuída demoniacamente."
     },
     {
       "timeline_ms": 7311,
       "end_ms": 8351,
       "en": "Right?",
       "ru": "Верно?",
-      "es": "¿Verdad?"
+      "es": "¿Verdad?",
+      "fr": "N'est-ce pas ?",
+      "pt": "Não é?"
     }
   ],
   "adv_movie_11201": [],
@@ -589,14 +733,18 @@
       "end_ms": 5264,
       "en": "Now, let us discuss how\nthe royal selection will proceed.",
       "ru": "А теперь обсудим, как будут\nпроходить королевские выборы.",
-      "es": "Ahora bien, discutamos cómo\nse llevará a cabo la selección real."
+      "es": "Ahora bien, discutamos cómo\nse llevará a cabo la selección real.",
+      "fr": "Maintenant, discutons du déroulement de la sélection royale.",
+      "pt": "Agora, vamos discutir como\na Seleção Real vai prosseguir."
     },
     {
       "timeline_ms": 6974,
       "end_ms": 8354,
       "en": "What's going on!?",
       "ru": "Что происходит?!",
-      "es": "¡¿Qué está pasando?!"
+      "es": "¡¿Qué está pasando?!",
+      "fr": "Que se passe-t-il !?",
+      "pt": "O que está acontecendo!?"
     }
   ],
   "adv_movie_11401": [],
@@ -607,7 +755,9 @@
       "end_ms": 12523,
       "en": "You're too late.",
       "ru": "Ты опоздал.",
-      "es": "Llegas demasiado tarde."
+      "es": "Llegas demasiado tarde.",
+      "fr": "Tu es trop en retard.",
+      "pt": "Você chegou tarde demais."
     }
   ],
   "adv_movie_11502": [],
@@ -617,7 +767,9 @@
       "end_ms": 6974,
       "en": "My brain trembles.",
       "ru": "Мой мозг трепещет.",
-      "es": "Mi cerebro tiembla."
+      "es": "Mi cerebro tiembla.",
+      "fr": "Mon cerveau tremble.",
+      "pt": "Meu cérebro está tremendo."
     }
   ],
   "adv_movie_11504": [],
@@ -627,7 +779,9 @@
       "end_ms": 3892,
       "en": "Betelgeuse!",
       "ru": "Петельгейзе!",
-      "es": "¡Petelgeuse!"
+      "es": "¡Petelgeuse!",
+      "fr": "Petelgeuse !",
+      "pt": "Betelgeuse!"
     }
   ],
   "adv_movie_11506": [
@@ -636,7 +790,9 @@
       "end_ms": 2710,
       "en": "Along with my daughter.",
       "ru": "Вместе с моей дочерью.",
-      "es": "Junto con mi hija."
+      "es": "Junto con mi hija.",
+      "fr": "Avec ma fille.",
+      "pt": "Junto com minha filha."
     }
   ],
   "adv_movie_11601": [],
@@ -646,7 +802,9 @@
       "end_ms": 3346,
       "en": "Subaru-kun!",
       "ru": "Субару-кун!",
-      "es": "¡Subaru-kun!"
+      "es": "¡Subaru-kun!",
+      "fr": "Subaru-kun !",
+      "pt": "Subaru-kun!"
     }
   ],
   "adv_movie_11702": [],
@@ -659,7 +817,9 @@
       "en": "I suppose, at the very least,\nI will protect the mansion.",
       "ru": "Полагаю, как минимум\nособняк я защищу.",
       "hdOnly": true,
-      "es": "Supongo que, al menos,\nprotegeré la mansión."
+      "es": "Supongo que, al menos,\nprotegeré la mansión.",
+      "fr": "Je suppose que, pour le moins, je protégerai le manoir, je suppose.",
+      "pt": "Imagino que, no mínimo,\nvou proteger o casarão."
     }
   ],
   "adv_movie_11706": [],
@@ -670,7 +830,9 @@
       "end_ms": 8306,
       "en": "What are you doing?",
       "ru": "Что ты делаешь?",
-      "es": "¿Qué estás haciendo?"
+      "es": "¿Qué estás haciendo?",
+      "fr": "Que fais-tu ?",
+      "pt": "O que você está fazendo?"
     }
   ],
   "adv_movie_11801": [],
@@ -684,7 +846,9 @@
       "en": "Half as many...",
       "ru": "Вдвое меньше...",
       "hdOnly": true,
-      "es": "La mitad..."
+      "es": "La mitad...",
+      "fr": "La moitié moins...",
+      "pt": "Metade disso..."
     },
     {
       "timeline_ms": 1178,
@@ -692,7 +856,9 @@
       "en": "a mere half of what Satella could do.",
       "ru": "лишь половина того, на что была способна Сателла.",
       "hdOnly": true,
-      "es": "¡Apenas la mitad de lo que Satella podía hacer!"
+      "es": "¡Apenas la mitad de lo que Satella podía hacer!",
+      "fr": "Une simple moitié de ce que Satella est capable de faire.",
+      "pt": "apenas metade do que a Satella seria capaz."
     }
   ],
   "adv_movie_11806": [],
@@ -707,7 +873,9 @@
       "end_ms": 11904,
       "en": "I get it now.",
       "ru": "Теперь я всё понял.",
-      "es": "¡Ahora lo entiendo!"
+      "es": "¡Ahora lo entiendo!",
+      "fr": "Je viens de comprendre.",
+      "pt": "Agora eu entendi."
     }
   ],
   "adv_movie_11904": [],
@@ -737,7 +905,9 @@
       "en": "Thanks for coming to meet me.",
       "ru": "Спасибо, что пришёл мне навстречу.",
       "hdOnly": true,
-      "es": "¡Gracias por venir a recibirme!"
+      "es": "¡Gracias por venir a recibirme!",
+      "fr": "Merci d'être venu me chercher.",
+      "pt": "Obrigado por vir me encontrar."
     }
   ],
   "adv_movie_12202": [
@@ -746,21 +916,27 @@
       "end_ms": 1430,
       "en": "Proof of love...",
       "ru": "Доказательство любви...",
-      "es": "Prueba de amor..."
+      "es": "Prueba de amor...",
+      "fr": "Preuve d'amour...",
+      "pt": "Prova de amor..."
     },
     {
       "timeline_ms": 1430,
       "end_ms": 4820,
       "en": "Proof! Proof! Proof! Proof!",
       "ru": "Доказательство! Доказательство! Доказательство! Доказательство!",
-      "es": "¡Prueba! ¡Prueba! ¡Prueba! ¡Prueba!"
+      "es": "¡Prueba! ¡Prueba! ¡Prueba! ¡Prueba!",
+      "fr": "Preuve ! Preuve ! Preuve ! Preuve !",
+      "pt": "Prova! Prova! Prova! Prova!"
     },
     {
       "timeline_ms": 6060,
       "end_ms": 6760,
       "en": "Huh?",
       "ru": "А?",
-      "es": "¿Eh?"
+      "es": "¿Eh?",
+      "fr": "Eh ?",
+      "pt": "Hã?"
     }
   ],
   "adv_movie_12203": [],
@@ -772,7 +948,9 @@
       "en": "...take you on!",
       "ru": "...приму твой вызов!",
       "hdOnly": true,
-      "es": "¡...te enfrentaré!"
+      "es": "¡...te enfrentaré!",
+      "fr": "...je vais te faire face !",
+      "pt": "...aceito o desafio!"
     }
   ],
   "adv_movie_12206": [],
@@ -782,7 +960,9 @@
       "end_ms": 1556,
       "en": "Subaru-dono!",
       "ru": "Субару-доно!",
-      "es": "¡Subaru-dono!"
+      "es": "¡Subaru-dono!",
+      "fr": "Subaru-dono !",
+      "pt": "Subaru-dono!"
     }
   ],
   "adv_movie_12208": [],
@@ -801,7 +981,9 @@
       "end_ms": 3222,
       "en": "Yes.",
       "ru": "Да.",
-      "es": "Sí."
+      "es": "Sí.",
+      "fr": "Oui.",
+      "pt": "Sim."
     }
   ],
   "adv_movie_12309": [
@@ -810,21 +992,27 @@
       "end_ms": 4592,
       "en": "Wait! Wait! Wait! Wait! Wait! Wait! Wait!",
       "ru": "Стой! Стой! Стой! Стой! Стой! Стой! Стой!",
-      "es": "¡Espera! ¡Espera! ¡Espera! ¡Espera! ¡Espera! ¡Espera! ¡Espera!"
+      "es": "¡Espera! ¡Espera! ¡Espera! ¡Espera! ¡Espera! ¡Espera! ¡Espera!",
+      "fr": "Attendez ! Attendez ! Attendez ! Attendez ! Attendez ! Attendez !",
+      "pt": "Espere! Espere! Espere! Espere! Espere! Espere! Espere!"
     },
     {
       "timeline_ms": 4592,
       "end_ms": 6352,
       "en": "Wait, right there!",
       "ru": "А ну стой на месте!",
-      "es": "¡Espera, quédate ahí!"
+      "es": "¡Espera, quédate ahí!",
+      "fr": "Attendez, là !",
+      "pt": "Espere, aí mesmo!"
     },
     {
       "timeline_ms": 7102,
       "end_ms": 10432,
       "en": "You cowardly, foolish, insolent, little man!",
       "ru": "Трусливый, глупый, дерзкий человечишка!",
-      "es": "¡Cobarde, necio, insolente, hombrecito!"
+      "es": "¡Cobarde, necio, insolente, hombrecito!",
+      "fr": "Lâche ! Insolent ! Petit homme !",
+      "pt": "Seu homenzinho covarde, tolo e insolente!"
     }
   ],
   "adv_movie_12310": [],
@@ -834,14 +1022,18 @@
       "end_ms": 1886,
       "en": "Ah!",
       "ru": "Ах!",
-      "es": "¡Ah!"
+      "es": "¡Ah!",
+      "fr": "Ah !",
+      "pt": "Ah!"
     },
     {
       "timeline_ms": 2926,
       "end_ms": 4266,
       "en": "My!",
       "ru": "Моё!",
-      "es": "¡Oh!"
+      "es": "¡Oh!",
+      "fr": "Mon !",
+      "pt": "Ora!"
     }
   ],
   "adv_movie_12312": [],
@@ -851,7 +1043,9 @@
       "end_ms": 6550,
       "en": "Oh...",
       "ru": "О...",
-      "es": "Oh..."
+      "es": "Oh...",
+      "fr": "Oh...",
+      "pt": "Oh..."
     }
   ],
   "adv_movie_12314": [],
@@ -861,7 +1055,9 @@
       "end_ms": 4511,
       "en": "Yes!",
       "ru": "Да!",
-      "es": "¡Sí!"
+      "es": "¡Sí!",
+      "fr": "Oui !",
+      "pt": "Sim!"
     },
     {
       "timeline_ms": 9561,
@@ -869,7 +1065,9 @@
       "en": "Ah...",
       "ru": "Ах...",
       "hdOnly": true,
-      "es": "Ah..."
+      "es": "Ah...",
+      "fr": "Ah...",
+      "pt": "Ah..."
     }
   ],
   "adv_movie_12316": [],
@@ -880,14 +1078,18 @@
       "end_ms": 4532,
       "en": "Your words have opened my eyes.",
       "ru": "Твои слова открыли мне глаза.",
-      "es": "Tus palabras me han abierto los ojos."
+      "es": "Tus palabras me han abierto los ojos.",
+      "fr": "Tes mots m'ont ouvert les yeux.",
+      "pt": "Suas palavras abriram meus olhos."
     },
     {
       "timeline_ms": 4532,
       "end_ms": 6443,
       "en": "Thank you! Thank you!",
       "ru": "Спасибо! Спасибо!",
-      "es": "¡Gracias! ¡Gracias!"
+      "es": "¡Gracias! ¡Gracias!",
+      "fr": "Merci ! Merci !",
+      "pt": "Obrigado! Obrigado!"
     }
   ],
   "adv_movie_12403": [],
@@ -897,7 +1099,9 @@
       "end_ms": 2264,
       "en": "Let's go, Patrasche!",
       "ru": "Вперёд, Патраш!",
-      "es": "¡Vamos, Patrasche!"
+      "es": "¡Vamos, Patrasche!",
+      "fr": "Allons-y, Patrasche !",
+      "pt": "Vamos, Patrasche!"
     }
   ],
   "adv_movie_12405": [
@@ -906,14 +1110,18 @@
       "end_ms": 1620,
       "en": "Futile! Impossible!",
       "ru": "Тщетно! Невозможно!",
-      "es": "¡Inútil! ¡Imposible!"
+      "es": "¡Inútil! ¡Imposible!",
+      "fr": "Vain ! Impossible !",
+      "pt": "Fútil! Impossível!"
     },
     {
       "timeline_ms": 1620,
       "end_ms": 5310,
       "en": "Vanish in the face of my diligence!",
       "ru": "Исчезни перед лицом моего усердия!",
-      "es": "¡Desaparece ante mi dedicación!"
+      "es": "¡Desaparece ante mi dedicación!",
+      "fr": "Disparaître devant ma diligence !",
+      "pt": "Desapareça diante da minha diligência!"
     }
   ],
   "adv_movie_12406": [],
@@ -924,14 +1132,18 @@
       "end_ms": 2902,
       "en": "Sloth! Sloth! Sloth!",
       "ru": "Лень! Лень! Лень!",
-      "es": "¡Pereza! ¡Pereza! ¡Pereza!"
+      "es": "¡Pereza! ¡Pereza! ¡Pereza!",
+      "fr": "Paresse ! Paresse ! Paresse !",
+      "pt": "Preguiça! Preguiça! Preguiça!"
     },
     {
       "timeline_ms": 2902,
       "end_ms": 4224,
       "en": "Sloth!",
       "ru": "Лень!",
-      "es": "¡Pereza!"
+      "es": "¡Pereza!",
+      "fr": "Paresse !",
+      "pt": "Preguiça!"
     }
   ],
   "adv_movie_12409": [],
@@ -942,7 +1154,9 @@
       "en": "Curse you! Curse you! Curse you! Curse you!",
       "ru": "Будь ты проклят! Будь ты проклят! Будь ты проклят! Будь ты проклят!",
       "hdOnly": true,
-      "es": "¡Maldición! ¡Maldición! ¡Maldición! ¡Maldición!"
+      "es": "¡Maldición! ¡Maldición! ¡Maldición! ¡Maldición!",
+      "fr": "Que tu sois maudit ! Que tu sois maudit ! Que tu sois maudit ! Que tu sois maudit !",
+      "pt": "Maldito! Maldito! Maldito! Maldito!"
     },
     {
       "timeline_ms": 2128,
@@ -950,7 +1164,9 @@
       "en": "Curse you!",
       "ru": "Будь ты проклят!",
       "hdOnly": true,
-      "es": "¡Maldición!"
+      "es": "¡Maldición!",
+      "fr": "Que tu sois maudit !",
+      "pt": "Maldito!"
     }
   ],
   "adv_movie_12411": [],
@@ -964,7 +1180,9 @@
       "end_ms": 3136,
       "en": "What is this?",
       "ru": "Что это такое?",
-      "es": "¿Qué es esto?"
+      "es": "¿Qué es esto?",
+      "fr": "Qu'est-ce que c'est ?",
+      "pt": "O que é isso?"
     }
   ],
   "adv_movie_12506": [
@@ -973,14 +1191,18 @@
       "end_ms": 5428,
       "en": "Witch! Witch!",
       "ru": "Ведьма! Ведьма!",
-      "es": "¡Bruja! ¡Bruja!"
+      "es": "¡Bruja! ¡Bruja!",
+      "fr": "Sorcière ! Sorcière !",
+      "pt": "Bruxa! Bruxa!"
     },
     {
       "timeline_ms": 10058,
       "end_ms": 12728,
       "en": "Give me your love...",
       "ru": "Дай мне свою любовь...",
-      "es": "Dame tu amor..."
+      "es": "Dame tu amor...",
+      "fr": "Donne-moi ton amour...",
+      "pt": "Me dê seu amor..."
     }
   ],
   "adv_movie_12507": [
@@ -989,7 +1211,9 @@
       "end_ms": 7318,
       "en": "We're gonna die!",
       "ru": "Мы сейчас умрём!",
-      "es": "¡Nos vamos a morir!"
+      "es": "¡Nos vamos a morir!",
+      "fr": "On va mourir !",
+      "pt": "A gente vai morrer!"
     }
   ],
   "adv_movie_12509": [],
@@ -999,14 +1223,18 @@
       "end_ms": 2130,
       "en": "A lot.",
       "ru": "Немало.",
-      "es": "Mucho."
+      "es": "Mucho.",
+      "fr": "Beaucoup.",
+      "pt": "Bastante."
     },
     {
       "timeline_ms": 2130,
       "end_ms": 5260,
       "en": "But the old man's strength is nothing to mess with.",
       "ru": "Но с силой старика шутки плохи.",
-      "es": "Pero la fuerza del viejo no es cosa de juego."
+      "es": "Pero la fuerza del viejo no es cosa de juego.",
+      "fr": "Mais la force de ce vieil homme n'est pas à prendre à la légère.",
+      "pt": "Mas a força do velho não é brincadeira."
     }
   ],
   "adv_movie_12511": [],
@@ -1019,7 +1247,9 @@
       "en": "I... I won't...",
       "ru": "Я... я не...",
       "hdOnly": true,
-      "es": "Yo... no voy a..."
+      "es": "Yo... no voy a...",
+      "fr": "Je... Je ne vais pas...",
+      "pt": "Eu... eu não vou..."
     }
   ],
   "adv_movie_12515": [
@@ -1028,7 +1258,9 @@
       "end_ms": 10144,
       "en": "Natsuki Subaru!",
       "ru": "Нацуки Субару!",
-      "es": "¡Natsuki Subaru!"
+      "es": "¡Natsuki Subaru!",
+      "fr": "Natsuki Subaru !",
+      "pt": "Natsuki Subaru!"
     }
   ],
   "adv_movie_12516": [],
@@ -1043,7 +1275,9 @@
       "end_ms": 2223,
       "en": "Looks amazing!",
       "ru": "Выглядит потрясающе!",
-      "es": "¡Se ve increíble!"
+      "es": "¡Se ve increíble!",
+      "fr": "Ça a l'air incroyable !",
+      "pt": "Parece incrível!"
     }
   ]
 }

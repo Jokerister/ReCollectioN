@@ -16,7 +16,7 @@ internal sealed record HdMoviesArtifact(string Version, string Name, string Url,
 internal sealed record BaseRelease(string Version, Artifact[] Parts, Artifact? Opening = null, HdMoviesArtifact? HdMovies = null);
 internal sealed record AddOnRelease(string Version, Artifact Archive);
 internal sealed record LauncherRelease(string Version, Artifact Archive);
-internal sealed record FeedNotice(string? Id = null, string? Platform = null, string? En = null, string? Ru = null, string? Ja = null, string? Es = null);
+internal sealed record FeedNotice(string? Id = null, string? Platform = null, string? En = null, string? Ru = null, string? Ja = null, string? Es = null, string? Fr = null, string? Pt = null);
 internal sealed record Feed(BaseRelease Base, AddOnRelease AddOn, LauncherRelease? Launcher = null, string? UpdateUrl = null, FeedNotice? Notice = null);
 internal sealed record AvailableFeed(Feed Data, Uri Location, string? Notice = null);
 internal sealed record InstallState(string? BaseAssets = null, string? BaseVersion = null, string? AddOnVersion = null);

@@ -1,0 +1,831 @@
+{
+  "75980": {
+    "t": "――――",
+    "c": "Meilii"
+  },
+  "57453": {
+    "t": "……？",
+    "c": "Subaru"
+  },
+  "38368": {
+    "t": "――",
+    "c": "Emilia"
+  },
+  "59803": {
+    "t": "――――。",
+    "c": "Subaru"
+  },
+  "15016": {
+    "t": "――？",
+    "c": "Subaru"
+  },
+  "1": {
+    "t": "Subaru veio à Vila Arlam com a Rem. Ele está empolgado para explorar o local para seu encontro com a Emilia, mas..."
+  },
+  "2": {
+    "t": "Mercado da Vila Arlam - Dia"
+  },
+  "3": {
+    "t": "...Mas, poder explorar um local para um encontro antes mesmo de fazer a promessa é uma coisa boa, né?",
+    "c": "Subaru"
+  },
+  "4": {
+    "t": "Já pesquisei os pontos turísticos e os campos de flores! Agora, vamos ver...",
+    "c": "Subaru"
+  },
+  "5": {
+    "t": "Subaru!",
+    "c": "Dine"
+  },
+  "6": {
+    "t": "Ele está aqui de novo!",
+    "c": "Mild"
+  },
+  "7": {
+    "t": "Ele está fazendo aquela cara estranha de novo!",
+    "c": "Lucas"
+  },
+  "8": {
+    "t": "Preciso garantir que esses caras não me encontrem...",
+    "c": "Subaru"
+  },
+  "9": {
+    "t": "O que você quer dizer com 'não te encontrem'?",
+    "c": "Dine"
+  },
+  "10": {
+    "t": "A gente tá brincando de esconde-esconde?",
+    "c": "Mild"
+  },
+  "11": {
+    "t": "Você fez xixi nas calças?",
+    "c": "Lucas"
+  },
+  "12": {
+    "t": "Ei! Calma aí, seus pirralhos! Eu acabei de brincar com vocês, não foi?",
+    "c": "Subaru"
+  },
+  "13": {
+    "t": "Brinca mais!",
+    "c": "Dine"
+  },
+  "14": {
+    "t": "Brinca com a gente, brinca com a gente!",
+    "c": "Mild"
+  },
+  "15": {
+    "t": "Vai trocar de calça!",
+    "c": "Lucas"
+  },
+  "16": {
+    "t": "Escutem aqui, pessoal. Vou voltar aqui para um encontro da próxima vez. Certifiquem-se de não atrapalhar quando isso acontecer.",
+    "c": "Subaru"
+  },
+  "17": {
+    "t": "Ah, mas vou abrir uma exceção para aquele bichinho ficar com a Emilia-tan.",
+    "c": "Subaru"
+  },
+  "18": {
+    "t": "Nhac!",
+    "c": "puppy"
+  },
+  "19": {
+    "t": "Gyaaaah! De novo não!!",
+    "c": "Subaru"
+  },
+  "20": {
+    "t": "Subaru-kun, desculpe por fazer você esperar. Você está bem?",
+    "c": "Rem"
+  },
+  "21": {
+    "t": "Sim, estou bem, estou bem. Rem-rin, você terminou suas compras também?",
+    "c": "Subaru"
+  },
+  "22": {
+    "t": "Sim, tudo correu bem.",
+    "c": "Rem"
+  },
+  "23": {
+    "t": "Tudo bem então, vejo vocês depois!",
+    "c": "Subaru"
+  },
+  "24": {
+    "t": "Ué? Você já vai embora?",
+    "c": "Dine"
+  },
+  "25": {
+    "t": "Não vai embora!",
+    "c": "Mild"
+  },
+  "26": {
+    "t": "Você tem mesmo para onde voltar?",
+    "c": "Lucas"
+  },
+  "27": {
+    "t": "No caminho de volta - Entardecer"
+  },
+  "28": {
+    "t": "Subaru-kun, você era bem popular por lá.",
+    "c": "Rem"
+  },
+  "29": {
+    "t": "Eu sempre tive essa constituição que faz as crianças gostarem de mim por algum motivo.",
+    "c": "Subaru"
+  },
+  "30": {
+    "t": "Crianças são como animais; elas classificam as pessoas com base no caráter. Elas sabem instintivamente se alguém é alguém que podem menosprezar ou não.",
+    "c": "Rem"
+  },
+  "31": {
+    "t": "Esses pirralhos... eles não têm respeito nenhum por mim.",
+    "c": "Subaru"
+  },
+  "32": {
+    "t": "Você mostrou às crianças algo digno de respeito, Subaru-kun?",
+    "c": "Rem"
+  },
+  "33": {
+    "t": "É um bom ponto! Mas ainda assim, não acho certo ser menosprezado desde o início...",
+    "c": "Subaru"
+  },
+  "34": {
+    "t": "A Ram provavelmente lidaria bem com esse tipo de coisa, não é?",
+    "c": "Subaru"
+  },
+  "35": {
+    "t": "Minha irmã é maravilhosa, não é?",
+    "c": "Rem"
+  },
+  "36": {
+    "t": "Honestamente, com a personalidade da Ram, sinto que ela causaria atrito com frequência, embora...",
+    "c": "Subaru"
+  },
+  "37": {
+    "t": "A destemor dela também é parte do charme da minha irmã.",
+    "c": "Rem"
+  },
+  "38": {
+    "t": "É algo que eu nunca conseguiria fazer.",
+    "c": "Rem"
+  },
+  "39": {
+    "t": "A propósito, como estão os seus estudos, Subaru-kun?",
+    "c": "Rem"
+  },
+  "40": {
+    "t": "Vou apenas dizer que estão progredindo de forma constante. Surpreendentemente, a Ram está me ensinando direito.",
+    "c": "Subaru"
+  },
+  "41": {
+    "t": "Embora eu agradeceria se ela não dormisse na cama no meio da aula, já que isso acaba com a minha motivação.",
+    "c": "Subaru"
+  },
+  "42": {
+    "t": "Minha irmã age assim de propósito para tentar despertar a sua motivação, Subaru-kun.",
+    "c": "Rem"
+  },
+  "43": {
+    "t": "O que é essa confiança absoluta na sua irmã? É algo de outro mundo.",
+    "c": "Subaru"
+  },
+  "44": {
+    "t": "Você é seriamente 'oni-gakar' (demoníaca/divina).",
+    "c": "Subaru"
+  },
+  "45": {
+    "t": "Oni... gakar...?",
+    "c": "Rem"
+  },
+  "46": {
+    "t": "É a versão 'oni' de 'kami-gakar' (divino). 'Oni-gakar' — não soa legal?",
+    "c": "Subaru"
+  },
+  "47": {
+    "t": "Você gosta de oni?",
+    "c": "Rem"
+  },
+  "48": {
+    "t": "Talvez até mais do que deuses. Porque deuses basicamente não fazem nada por você, mas...",
+    "c": "Subaru"
+  },
+  "49": {
+    "t": "Dizem que se você falar sobre suas perspectivas futuras para um oni, eles vão rir com você?",
+    "c": "Subaru"
+  },
+  "50": {
+    "t": "Ouvi dizer que eles até caem na risada se você falar sobre o ano que vem...",
+    "c": "Subaru"
+  },
+  "51": {
+    "t": "Hehe.",
+    "c": "Rem",
+    "b": [
+      [
+        "Avaliar em dólares",
+        "Esse sorriso vale uma vista de um milhão de dólares."
+      ],
+      [
+        "Avaliar em voltagem",
+        "Esse sorriso é de um milhão de volts!"
+      ]
+    ]
+  },
+  "52": {
+    "t": "Dólares? O que isso significa?",
+    "c": "Rem"
+  },
+  "53": {
+    "t": "Ah, é verdade. Uh, eu me pergunto quanto seria na moeda daqui?",
+    "c": "Subaru"
+  },
+  "54": {
+    "t": "De qualquer forma, o que eu quero dizer é que é um sorriso que vale uma fortuna.",
+    "c": "Subaru"
+  },
+  "55": {
+    "t": "Vou contar isso para a Emilia-sama.",
+    "c": "Rem"
+  },
+  "56": {
+    "t": "Não foi isso que eu quis dizer ao te paquerar!?",
+    "c": "Subaru"
+  },
+  "57": {
+    "t": "Hall de entrada da Mansão Roswaal - Entardecer"
+  },
+  "58": {
+    "t": "Ofegante... estou acabado... minhas pernas estão pesadas como chumbo...",
+    "c": "Subaru"
+  },
+  "59": {
+    "t": "Você é tão desleixado, Subaru-kun.",
+    "c": "Rem"
+  },
+  "60": {
+    "t": "Não, mesmo que você diga isso, é impossível para duas pessoas carregarem tantas compras!",
+    "c": "Subaru"
+  },
+  "61": {
+    "t": "Além disso, eu carreguei quase tudo...",
+    "c": "Subaru"
+  },
+  "62": {
+    "t": "Não foi o Subaru-kun quem sugeriu isso? A Rem disse que ajudaria, não disse?",
+    "c": "Rem"
+  },
+  "63": {
+    "t": "Quer dizer, é verdade, mas...",
+    "c": "Subaru"
+  },
+  "64": {
+    "t": "Será que eu tentei parecer legal demais?",
+    "c": "Subaru"
+  },
+  "65": {
+    "t": "Ah, vocês dois, acabaram de voltar das compras?",
+    "c": "Emilia"
+  },
+  "66": {
+    "t": "Emilia-sama. Sim, nós retornamos.",
+    "c": "Rem"
+  },
+  "67": {
+    "t": "E-Emilia-tan, ofegante... Compras, concluídas.",
+    "c": "Subaru"
+  },
+  "68": {
+    "t": "Subaru, você está bem? Você parece suuuper cansado...",
+    "c": "Emilia",
+    "b": [
+      [
+        "Fingir que não está cansado",
+        "Não estou nem um pouco cansado! Tenho energia de sobra!"
+      ],
+      [
+        "Falar a verdade",
+        "Na verdade... estou exausto. Subestimei a distância."
+      ]
+    ]
+  },
+  "69": {
+    "t": "Agora há pouco você disse que suas pernas estavam como chumbo—",
+    "c": "Rem"
+  },
+  "70": {
+    "t": "Sh-shhh! Isso foi só da sua imaginação! Uma alucinação auditiva!",
+    "c": "Subaru"
+  },
+  "71": {
+    "t": "Hehe... Bom trabalho, Subaru.",
+    "c": "Emilia"
+  },
+  "72": {
+    "t": "Emilia-sama, vou guardar esses suprimentos, então, por favor, me dê licença.",
+    "c": "Rem"
+  },
+  "73": {
+    "t": "Ah, eu vou fazer isso até o fim, então só me diga onde levar.",
+    "c": "Subaru"
+  },
+  "74": {
+    "t": "Subaru-kun, você é o mordomo pessoal da Emilia-sama, então priorizar passar tempo com ela vem primeiro.",
+    "c": "Rem"
+  },
+  "75": {
+    "t": "Eh, não, mas...",
+    "c": "Subaru"
+  },
+  "76": {
+    "t": "Subaru, você poderia me fazer companhia por um tempinho? Eu estava pensando em fazer uma pausa.",
+    "c": "Emilia"
+  },
+  "77": {
+    "t": "Ah, oh, se é assim, então—",
+    "c": "Subaru"
+  },
+  "78": {
+    "t": "Então, Subaru-kun, deixo a Emilia-sama sob seus cuidados.",
+    "c": "Rem"
+  },
+  "79": {
+    "t": "É isso aí!",
+    "c": "Subaru"
+  },
+  "80": {
+    "t": "(Será que as duas estavam sendo gentis comigo só porque eu estava completamente exausto?)",
+    "c": "Subaru"
+  },
+  "155": {
+    "t": "E conforme suas pálpebras pesavam, sua visão começou a escurecer."
+  },
+  "156": {
+    "t": "N-não, não! Fique acordado!",
+    "c": "Subaru"
+  },
+  "157": {
+    "t": "Percebendo que quase tinha caído no sono, ele balançou a cabeça violentamente, tentando espantar a sonolência."
+  },
+  "158": {
+    "t": "Mas sua resistência foi em vão; a sonolência se aprofundou e Subaru sentiu sua consciência escapar."
+  },
+  "159": {
+    "t": "Mas no momento seguinte, aquela sonolência se transformou em algo completamente diferente."
+  },
+  "160": {
+    "t": "…Q-que é isso?",
+    "c": "Subaru"
+  },
+  "161": {
+    "t": "T-tão frio…",
+    "c": "Subaru"
+  },
+  "162": {
+    "t": "Isso é ruim. Que diabos é isso?",
+    "c": "Subaru"
+  },
+  "163": {
+    "t": "…Gah!",
+    "c": "Subaru"
+  },
+  "164": {
+    "t": "Atingido por um calafrio súbito e intenso, Subaru desabou no chão. Sem nem entender o que estava acontecendo, ele começou a vomitar repetidamente."
+  },
+  "165": {
+    "t": "Gah… ugh, ugh…! Uwaaa… a-alguém… me ajude…!",
+    "c": "Subaru"
+  },
+  "166": {
+    "t": "— Corredor da Mansão Roswaal, Tarde da Noite"
+  },
+  "167": {
+    "t": "Ugh… ah, hah… hah…!!",
+    "c": "Subaru"
+  },
+  "168": {
+    "t": "Alguém… ajude…!",
+    "c": "Subaru"
+  },
+  "169": {
+    "t": "Subaru conseguiu chegar ao corredor com passos instáveis, mas seu desespero estava longe de acabar."
+  },
+  "170": {
+    "t": "Mesmo que tentasse pedir ajuda, era o meio da noite; não havia uma alma por perto."
+  },
+  "171": {
+    "t": "(Não consigo… soltar a voz… O que diabos… está acontecendo… comigo?)",
+    "c": "Subaru"
+  },
+  "172": {
+    "t": "Emilia…!",
+    "c": "Subaru"
+  },
+  "173": {
+    "t": "Emilia…",
+    "c": "Subaru"
+  },
+  "174": {
+    "t": "Em seu coração, a pessoa que Subaru mais buscava era, como sempre, Emilia."
+  },
+  "175": {
+    "t": "Mesmo que significasse expor seu estado patético, ele só queria chegar até Emilia."
+  },
+  "176": {
+    "t": "Com esse único pensamento, ele lançou seu corpo para frente, rastejando pelo corredor, em direção ao quarto de Emilia."
+  },
+  "177": {
+    "t": "Ugh, guh, gaaaaah! Ughhhhhhh!!",
+    "c": "Subaru"
+  },
+  "178": {
+    "t": "Hah, hah, hah… hah…",
+    "c": "Subaru"
+  },
+  "179": {
+    "t": "—? Uma corrente…?",
+    "c": "Subaru"
+  },
+  "180": {
+    "t": "Ugaaaah!",
+    "c": "Subaru"
+  },
+  "181": {
+    "t": "O som de metal raspando começou a ecoar, quebrando o silêncio. No momento em que percebeu que era o som de uma corrente, o corpo de Subaru foi arremessado pelo ar."
+  },
+  "182": {
+    "t": "O-o quê…?",
+    "c": "Subaru"
+  },
+  "183": {
+    "t": "Atingido contra o chão, Subaru tentou se levantar sem entender a situação, mas não conseguiu encontrar forças."
+  },
+  "184": {
+    "t": "Ele tentou se levantar repetidas vezes, mas como falhava a cada tentativa, começou a sentir até uma sensação de irritação. Ele olhou para o seu lado esquerdo, que não respondia."
+  },
+  "185": {
+    "t": "—Hã?",
+    "c": "Subaru"
+  },
+  "186": {
+    "t": "O que deveria estar ali tinha sumido. Seu braço esquerdo tinha sido arrancado do ombro, e o membro que costumava estar ali estava jogado em um lugar impossível."
+  },
+  "187": {
+    "t": "Agaaaaaah! A, a, aah, aghaaaaa! Haha! Ah, aaaaah-aaaaaaah!",
+    "c": "Subaru"
+  },
+  "188": {
+    "t": "Conforme a realidade da situação se instalava, o desespero e uma dor indescritível assaltaram todo o seu corpo."
+  },
+  "189": {
+    "t": "Dói, dói, dói, dói! Estou morrendo, quero morrer, quero morrer, quero morrer! Me deixe morrer, por favor, só me deixe morrer—",
+    "c": "Subaru"
+  },
+  "190": {
+    "t": "Subaru desejava a morte por causa da dor e do desespero insuportáveis, mas, ironicamente, foi essa mesma dor que o manteve vivo."
+  },
+  "191": {
+    "t": "Aquele desespero, que parecia que duraria para sempre, finalmente chegou ao fim junto com o som da corrente mais uma vez."
+  },
+  "192": {
+    "t": "Enquanto o crânio de Subaru era esmagado—."
+  },
+  "193": {
+    "t": "Um campo de flores, hein?",
+    "c": "Emilia"
+  },
+  "194": {
+    "t": "Se é um lugar sem ninguém, então…",
+    "c": "Emilia"
+  },
+  "195": {
+    "t": "Deixe comigo! Já que é um encontro só para nós dois, não vou deixar ninguém atrapalhar!",
+    "c": "Subaru"
+  },
+  "196": {
+    "t": "Isso deve ter sido difícil. Mas acho admirável que você tenha se esforçado tanto.",
+    "c": "Emilia"
+  },
+  "197": {
+    "t": "Você está me tratando como uma criancinha…!?",
+    "c": "Subaru"
+  },
+  "198": {
+    "t": "Hã!? Não, o que você quer dizer, como eu deveria explicar isso?",
+    "c": "Subaru"
+  },
+  "199": {
+    "t": "É isso! É tipo, zap! Como ser atingido por um raio—",
+    "c": "Subaru"
+  },
+  "200": {
+    "t": "Foi assim que o seu sorriso me chocou.",
+    "c": "Subaru"
+  },
+  "201": {
+    "t": "Raio? O que isso significa?",
+    "c": "Rem"
+  },
+  "41915": {
+    "t": "Ah…",
+    "c": "Subaru"
+  },
+  "81": {
+    "t": "— Mansão Roswaal - Entrada Principal, Entardecer"
+  },
+  "82": {
+    "t": "Como foi na vila?",
+    "c": "Emilia"
+  },
+  "83": {
+    "t": "Mais movimentada do que eu esperava.",
+    "c": "Subaru"
+  },
+  "84": {
+    "t": "E tinha uma vibe bem tranquila e pacífica.",
+    "c": "Subaru"
+  },
+  "85": {
+    "t": "Fico feliz que tenha gostado. Oh? Essa mão…?",
+    "c": "Emilia"
+  },
+  "86": {
+    "t": "Notando o ferimento na mão de Subaru de onde um cachorro o mordeu na vila, Emilia franziu a testa com preocupação."
+  },
+  "87": {
+    "t": "Hã? Ah, isso? Eu só levei uma mordida de um cachorro na vila, não precisa se preocupar com algo assim.",
+    "c": "Subaru"
+  },
+  "88": {
+    "t": "Sério? Devo usar magia de cura?",
+    "c": "Emilia"
+  },
+  "89": {
+    "t": "Não, estou bem, sério, estou ótimo. A Rem já cuidou disso para mim na vila.",
+    "c": "Subaru"
+  },
+  "90": {
+    "t": "Além disso, ficar preocupada assim, Emilia-tan, é a cura definitiva para esse ferimento!",
+    "c": "Subaru"
+  },
+  "91": {
+    "t": "Entendo… Se ainda doer, não guarde para si e me avise, tá bom?",
+    "c": "Emilia"
+  },
+  "92": {
+    "t": "Eu fico um pouco preocupada porque parece que, no momento em que eu desviar o olhar, você vai acabar se machucando feio em algum lugar, Subaru.",
+    "c": "Emilia"
+  },
+  "93": {
+    "t": "Eu estou sendo tratado completamente como uma criança que dá trabalho!?",
+    "c": "Subaru"
+  },
+  "94": {
+    "t": "Embora, o fato de você não conseguir simplesmente deixar um cara assim de lado seja a prova de que a Emilia-tan é um anjo…",
+    "c": "Subaru"
+  },
+  "95": {
+    "t": "Poxa… Você está dizendo coisas estranhas de novo.",
+    "c": "Emilia"
+  },
+  "96": {
+    "t": "— A quarta noite desde que Subaru começou a trabalhar. A pessoa que o ajudou a estudar foi um rosto inesperado…"
+  },
+  "97": {
+    "t": "— Quarto do Subaru, Noite"
+  },
+  "98": {
+    "t": "Calma, calma, meu coração...!",
+    "c": "Subaru"
+  },
+  "99": {
+    "t": "— Então, Ram e Rem disseram que não podiam passar no quarto do Subaru hoje à noite.",
+    "c": "Emilia"
+  },
+  "100": {
+    "t": "Então eu assumi a supervisão dos seus estudos. Não posso fazer nada muito importante, mas somos a 'Aliança de Estudos Juntos', afinal.",
+    "c": "Emilia"
+  },
+  "101": {
+    "t": "Então, onde você está agora?",
+    "c": "Emilia"
+  },
+  "102": {
+    "t": "…E-estamos escrevendo e memorizando os caracteres básicos 'I'…!",
+    "c": "Subaru"
+  },
+  "103": {
+    "t": "Eh? Você está realmente concentrado e estudando mais do que eu esperava, Subaru.",
+    "c": "Emilia"
+  },
+  "104": {
+    "t": "…E-esse livro de contos de fadas é para crianças e é escrito principalmente com caracteres 'I',",
+    "c": "Subaru"
+  },
+  "105": {
+    "t": "então meu objetivo por enquanto é conseguir lê-lo…!",
+    "c": "Subaru"
+  },
+  "106": {
+    "t": "M-mais importante ainda, hum…!",
+    "c": "Subaru"
+  },
+  "107": {
+    "t": "Hm?",
+    "c": "Emilia"
+  },
+  "108": {
+    "t": "…A-a lua está linda hoje à noite, não está?",
+    "c": "Subaru"
+  },
+  "109": {
+    "t": "Eh?",
+    "c": "Emilia"
+  },
+  "110": {
+    "t": "— Espera, não!",
+    "c": "Subaru"
+  },
+  "111": {
+    "t": "Hum. Tenho um favor a te pedir, Emilia-tan, você pode me ouvir?",
+    "c": "Subaru"
+  },
+  "112": {
+    "t": "Vou me esforçar a partir de amanhã e vou estudar também, então considere isso como minha recompensa...",
+    "c": "Subaru"
+  },
+  "113": {
+    "t": "Vamos sair em um encontro!",
+    "c": "Subaru"
+  },
+  "114": {
+    "t": "…Um encontro? O que você faz nisso?",
+    "c": "Emilia"
+  },
+  "115": {
+    "t": "Heh. Quando um homem e uma mulher saem sozinhos, isso já é um encontro.",
+    "c": "Subaru"
+  },
+  "116": {
+    "t": "O que acontece nesse meio tempo é algo que só a deusa do amor sabe!",
+    "c": "Subaru"
+  },
+  "117": {
+    "t": "Então isso significa que hoje, o Subaru foi a um encontro com a Rem, né?",
+    "c": "Emilia"
+  },
+  "118": {
+    "t": "Gah, um contra-ataque inesperado! Não conta! Por favor, não conta!",
+    "c": "Subaru"
+  },
+  "119": {
+    "t": "Eu entendo que você queira sair junto, mas para onde vocês vão?",
+    "c": "Emilia"
+  },
+  "120": {
+    "t": "Na verdade, tem um cachorrinho super adorável em uma vila próxima,",
+    "c": "Subaru"
+  },
+  "121": {
+    "t": "É aquele que você disse que te mordeu mais cedo—",
+    "c": "Emilia"
+  },
+  "122": {
+    "t": "S-Só comigo! Ele não vai morder a Emilia-tan, eu não vou deixar ele te morder!",
+    "c": "Subaru"
+  },
+  "123": {
+    "t": "Ah, e também tem um campo de flores e outras coisas.",
+    "c": "Subaru"
+  },
+  "124": {
+    "t": "Emilia-tan e um campo de flores desabrochando—eu definitivamente quero capturar esse momento eterno com meu 'Meteor'!",
+    "c": "Subaru"
+  },
+  "125": {
+    "t": "Hum... Uma vila, é?",
+    "c": "Emilia"
+  },
+  "126": {
+    "t": "O cachorrinho é super fofo, vamos lá!",
+    "c": "Subaru"
+  },
+  "127": {
+    "t": "Mas, eu posso acabar sendo um incômodo para você, Subaru. E para os moradores da vila também...",
+    "c": "Emilia",
+    "b": [
+      [
+        "As crianças",
+        "As crianças são anjinhos inocentes, vamos lá!"
+      ],
+      [
+        "O campo de flores",
+        "O campo de flores é super colorido e maravilhoso também!"
+      ]
+    ]
+  },
+  "128": {
+    "t": "Se forem apenas as crianças da vila...",
+    "c": "Emilia"
+  },
+  "129": {
+    "t": "Não, mas ainda assim—",
+    "c": "Emilia"
+  },
+  "130": {
+    "t": "Se você está preocupada com as pessoas olhando, eu vou tirar todo mundo de lá!",
+    "c": "Subaru"
+  },
+  "131": {
+    "t": "…Sinceramente, tudo bem. Não tem jeito. Eu vou com você.",
+    "c": "Emilia"
+  },
+  "132": {
+    "t": "— Sério!?",
+    "c": "Subaru"
+  },
+  "133": {
+    "t": "Se é só isso que é preciso para te deixar motivado a partir de amanhã, Subaru, então eu te farei companhia.",
+    "c": "Emilia"
+  },
+  "134": {
+    "t": "…S-Siiiiim!",
+    "c": "Subaru"
+  },
+  "135": {
+    "t": "Tenho certeza de que amanhã fará um tempo bom.",
+    "c": "Emilia"
+  },
+  "136": {
+    "t": "É. E vai ser um dia que nunca vamos esquecer.",
+    "c": "Subaru"
+  },
+  "137": {
+    "t": "Lá vem você de novo, Subaru...",
+    "c": "Emilia"
+  },
+  "138": {
+    "t": "Hm?",
+    "c": "Subaru"
+  },
+  "139": {
+    "t": "Agora há pouco, Subaru...",
+    "c": "Emilia"
+  },
+  "140": {
+    "t": "…Não. Não é nada.",
+    "c": "Emilia"
+  },
+  "141": {
+    "t": "Quando você começa a dizer algo e para, isso deixa o coração de um cara super ansioso, sabe.",
+    "c": "Subaru"
+  },
+  "142": {
+    "t": "Muito bem então, mordomo exclusivo Subaru-kun. Faça o seu melhor.",
+    "c": "Emilia"
+  },
+  "143": {
+    "t": "Recompensas só são dadas para crianças boazinhas que se esforçam, então é uma recompensa~",
+    "c": "Emilia"
+  },
+  "144": {
+    "t": "— Quarto do Subaru, Meia-noite"
+  },
+  "145": {
+    "t": "Muito bem, vamos ter uma partida, Lady Destino! Eu definitivamente não vou dormir esta noite.",
+    "c": "Subaru"
+  },
+  "146": {
+    "t": "Vou receber a manhã da nossa promessa exatamente assim—!",
+    "c": "Subaru"
+  },
+  "147": {
+    "t": "Cara, será que eu sou um aluno do primário que não consegue dormir antes de uma excursão?",
+    "c": "Subaru"
+  },
+  "148": {
+    "t": "Me lembra de quando eu perdi a hora na excursão da escola...",
+    "c": "Subaru"
+  },
+  "149": {
+    "t": "As coisas terminaram bem diferentes do último loop, mas",
+    "c": "Subaru"
+  },
+  "150": {
+    "t": "Eu consegui me dar bem com a Ram e a Rem, então na verdade está bem melhor do que antes...",
+    "c": "Subaru"
+  },
+  "151": {
+    "t": "Quanto ao que mudou, tem a Emilia, mas deveria ter mudado para melhor, pelo menos.",
+    "c": "Subaru"
+  },
+  "152": {
+    "t": "…Além disso, se eu tenho algum arrependimento, é que eu não disse boa noite para a Beatrice desta vez.",
+    "c": "Subaru"
+  },
+  "153": {
+    "t": "A gente só trocava insultos sempre que nos víamos, mas eu provavelmente deveria ter pelo menos dito obrigado...",
+    "c": "Subaru"
+  },
+  "154": {
+    "t": "Mesmo enquanto ele repassava esses pensamentos em sua mente, ele não conseguiu vencer a sonolência que se aproximava, e sua cabeça começou a pesar."
+  }
+}

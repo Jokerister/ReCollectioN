@@ -1,0 +1,607 @@
+{
+  "64440": {
+    "t": "――",
+    "c": "Subaru"
+  },
+  "35463": {
+    "t": "――――",
+    "c": "Subaru"
+  },
+  "45443": {
+    "t": "――――――――",
+    "c": "Subaru"
+  },
+  "62727": {
+    "t": "――――",
+    "c": "Ram"
+  },
+  "1": {
+    "t": "Après avoir combattu la horde de Mabêtes et sauvé le manoir et le village, Subaru se tourne vers sa prochaine mission importante..."
+  },
+  "2": {
+    "t": "C'était un combat effroyable... !",
+    "c": "Subaru"
+  },
+  "3": {
+    "t": "Nous avons été maudits par une force inconnue... (Maudits par une entité mystérieuse...)",
+    "c": "Subaru"
+  },
+  "5": {
+    "t": "Attaqués en pure perte par une horde de... (Assaillis par une nuée de Mabêtes...)",
+    "c": "Subaru"
+  },
+  "6": {
+    "t": "Engagés dans un combat à mort contre Bossgarm... ! (Un duel de mort contre Bossgarm...)",
+    "c": "Subaru"
+  },
+  "7": {
+    "t": "Puis... des jours paisibles bien mérités sont arrivés... (Et enfin, un moment de paix est arrivé...)",
+    "c": "Subaru"
+  },
+  "8": {
+    "t": "La menace de la dernière bête, Urgarm, a disparu ! (La menace des Mabêtes a disparu...)",
+    "c": "Subaru"
+  },
+  "9": {
+    "t": "Et le village était sauvé pour de bon ! (Le village est en sécurité...)",
+    "c": "Subaru"
+  },
+  "10": {
+    "t": "Mais...",
+    "c": "Subaru"
+  },
+  "12": {
+    "t": "J'ai encore une mission à remplir ! (Il me reste une mission à accomplir !)",
+    "c": "Subaru"
+  },
+  "13": {
+    "t": "Une mission secrète que je dois exécuter... (Cette mission ultra-secrète est...)",
+    "c": "Subaru"
+  },
+  "14": {
+    "t": "Repérer un programme de rendez-vous avec Emilia-tan... !",
+    "c": "Subaru"
+  },
+  "15": {
+    "t": "--Village d'Arbam - Jour"
+  },
+  "16": {
+    "t": "Ah, Subaru !",
+    "c": "Petra"
+  },
+  "17": {
+    "t": "Subaru, tu fais quoi ?",
+    "c": "village children"
+  },
+  "18": {
+    "t": "Pourquoi tu fais l'important ?",
+    "c": "village children"
+  },
+  "19": {
+    "t": "C'est pas du tout un secret ! Trois secondes après le début de la mission, et je suis déjà grillé !",
+    "c": "Subaru"
+  },
+  "20": {
+    "t": "C'est quoi, une mission ?",
+    "c": "village children"
+  },
+  "21": {
+    "t": "C'est quoi, ultra-secrète ?",
+    "c": "village children"
+  },
+  "22": {
+    "t": "Gaaah ! Je suis occupé ! Arrêtez de me tirer les vêtements, arrêtez de me tirer la cape, arrêtez de vous accrocher à moi. Allez-vouseeee !",
+    "c": "Subaru"
+  },
+  "23": {
+    "t": "Et surtout, n'osez pas gâcher le vrai rendez-vous !",
+    "c": "Subaru"
+  },
+  "24": {
+    "t": "Un rendez-vous ? C'est quoi, un rendez-vous ?",
+    "c": "Petra"
+  },
+  "25": {
+    "t": "Un rendez-vous, c'est un petit moment doux, grisant et secret entre deux personnes qui s'aiment !",
+    "c": "Subaru"
+  },
+  "26": {
+    "t": "C'est quoi, doux et grisant ?",
+    "c": "village children"
+  },
+  "27": {
+    "t": "Allez, voyons ! Tu peux pas leur dire quelque chose, Petra ?",
+    "c": "Subaru"
+  },
+  "28": {
+    "t": "Hmph... !",
+    "c": "Petra"
+  },
+  "29": {
+    "t": "C-C'est quoi cette réaction... ?",
+    "c": "Subaru"
+  },
+  "30": {
+    "t": "Si c'est un secret, nous on le sait aussi !",
+    "c": "village children"
+  },
+  "31": {
+    "t": "Par ici, par ici !",
+    "c": "village children"
+  },
+  "32": {
+    "t": "Hé, je vous ai dit d'arrêter de me tirer !",
+    "c": "Subaru"
+  },
+  "33": {
+    "t": "--Champ de fleurs - Jour"
+  },
+  "34": {
+    "t": "Whoa... !",
+    "c": "Subaru"
+  },
+  "35": {
+    "t": "Regarde, regarde, notre place secrète !",
+    "c": "village children"
+  },
+  "36": {
+    "t": "C'est merveilleux... !",
+    "c": "Subaru"
+  },
+  "37": {
+    "t": "Emilia-tan va adorer, c'est sûr ! Mission accomplie !",
+    "c": "Subaru"
+  },
+  "38": {
+    "t": "--Jardin du manoir Roswaal - Jour"
+  },
+  "39": {
+    "t": "Ma sœur, regarde cette fleur...",
+    "c": "Rem"
+  },
+  "40": {
+    "t": "Je me demande ce qui ne va pas. Elle vient à peine d'éclorer.",
+    "c": "Ram"
+  },
+  "41": {
+    "t": "Oui, ce n'est pas seulement cette fleur.",
+    "c": "Rem"
+  },
+  "42": {
+    "t": "Allons donc, qu'est-ce que c'est que ça...",
+    "c": "Roswaal"
+  },
+  "43": {
+    "t": "Seigneur Roswaal.",
+    "c": "Ram"
+  },
+  "44": {
+    "t": "En un temps pareil, juste avant la Sélection royale, il semble qu'un invité encombrant soit arrivé-aaah...",
+    "c": "Roswaal"
+  },
+  "45": {
+    "t": "En se réveillant, Subaru remarque que le manoir est inhabituellement froid."
+  },
+  "107": {
+    "t": "Sérieusement !?",
+    "c": "Subaru"
+  },
+  "108": {
+    "t": "Je ne sais pas ce que est ce « site secret », mais si tu veux le voir, Subaru, je peux être ta gardienne et le voir avec toi...",
+    "c": "Emilia"
+  },
+  "109": {
+    "t": "Ah, tu es une buveuse, Emilia-tan ? Une Emilia-tan complètement grise et séduisante, c'est mignon aussi.",
+    "c": "Subaru"
+  },
+  "110": {
+    "t": "Désolée, je n'ai aucune idée de ce dont tu parles. Mais pour l'alcool, je n'en ai jamais bu.",
+    "c": "Emilia"
+  },
+  "111": {
+    "t": "Quel dommage ! Si tu savais boire, le rendez-vous de demain serait un rendez-vous d'adultes. Contempler les cerisiers en fleurs, une boisson à la main...",
+    "c": "Subaru"
+  },
+  "112": {
+    "t": "Oups. Voilà un spoiler que je n'aurais pas dû lâcher...",
+    "c": "Subaru"
+  },
+  "113": {
+    "t": "Je vois. Demain, c'est un ra-dez-vous...",
+    "c": "Emilia"
+  },
+  "114": {
+    "t": "Ouais, demain enfin. Je suis trop excité. Je me réveillerai tôt et je préparerai un bento, alors sois impatiente. Le plat principal, c'est des crevettes sautées à la mayonnaise !",
+    "c": "Subaru"
+  },
+  "115": {
+    "t": "C-C'est ça. Enfin, c'est... quelque chose à attendre...",
+    "c": "Emilia"
+  },
+  "116": {
+    "t": "J'espère qu'il fera beau et chaud demain.",
+    "c": "Subaru"
+  },
+  "117": {
+    "t": "Ah !",
+    "c": "Emilia"
+  },
+  "118": {
+    "t": "Attends, Emilia-tan, tu n'as pas froid, habillée comme ça ?",
+    "c": "Subaru"
+  },
+  "119": {
+    "t": "Eh ? Non. Je n'ai pas froid du tout, tu sais ?",
+    "c": "Emilia"
+  },
+  "120": {
+    "t": "Si j'ai plutôt chaud, même ? Vraiment très à l'aise.",
+    "c": "Emilia"
+  },
+  "121": {
+    "t": "--- ? Ça va, Emilia-tan ? Tu te comportes bizarrement...",
+    "c": "Subaru"
+  },
+  "122": {
+    "t": "Ah, enfin, j'ai une affaire urgente à régler.",
+    "c": "Emilia"
+  },
+  "123": {
+    "t": "Une affaire ultra-urgente.",
+    "c": "Emilia"
+  },
+  "124": {
+    "t": "À bientôt !",
+    "c": "Emilia"
+  },
+  "125": {
+    "t": "Elle a filé...",
+    "c": "Subaru"
+  },
+  "126": {
+    "t": "Ha !",
+    "c": "Ram"
+  },
+  "127": {
+    "t": "Une affaire urgente signifie des futilités qui ne valent pas qu'on en parle. En d'autres termes, Barusu compte moins que de telles futilités.",
+    "c": "Ram"
+  },
+  "128": {
+    "t": "Ce n'est pas ça, c'est bien ça, regarde ! C'est comme si je divaguais parce que je suis trop excité pour le rendez-vous de demain ! Je suis juste timide !",
+    "c": "Subaru"
+  },
+  "129": {
+    "t": "——Chambre de Subaru - Nuit"
+  },
+  "130": {
+    "t": "Bouteille d'eau, coché. Pain pour le bento du déjeuner, coché. Programme du rendez-vous, coché. Mouchoir, coché. Sous-vêtements porte-bonheur, coché !",
+    "c": "Subaru"
+  },
+  "131": {
+    "t": "Et——réveil réglé, coché !",
+    "c": "Subaru"
+  },
+  "132": {
+    "t": "Il ne reste plus qu'à faire une sieste et à préparer le rendez-vous de demain !",
+    "c": "Subaru"
+  },
+  "133": {
+    "t": "Rien à faire, je suis trop nerveux pour dormir !",
+    "c": "Subaru"
+  },
+  "134": {
+    "t": "Je sais, dans de tels moments !",
+    "c": "Subaru",
+    "b": [
+      [
+        "Compter des moutons",
+        "Un Pack, deux Packs, trois Packs――"
+      ],
+      [
+        "Faire de l'exercice",
+        "On part sur la stratégie du sport à fond pour s'épuiser"
+      ]
+    ]
+  },
+  "135": {
+    "t": "Un instant. J'ai un furieux sentiment de déjà-vu. Je suis presque sûr que quelque chose de similaire s'est déjà produit.",
+    "c": "Subaru"
+  },
+  "136": {
+    "t": "Juste au moment où je suis arrivé pour la première fois dans ce manoir. À l'époque, j'étais aussi stressé par mon rendez-vous avec Emilia-tan, et ce soir-là, je me suis fait maudire...",
+    "c": "Subaru"
+  },
+  "137": {
+    "t": "Mords-toi la langue ! Pack n'y peut rien ! En des temps pareils... !",
+    "c": "Subaru"
+  },
+  "139": {
+    "t": "Emilia-tan une, Emilia-tan deux, Emilia-tan trois――",
+    "c": "Subaru"
+  },
+  "140": {
+    "t": "C'est le paradis ?! Attends, j'ai déjà fait ça aussi !",
+    "c": "Subaru"
+  },
+  "141": {
+    "t": "Très bien, place à une nouvelle approche ! Roswaal une, Roswaal deux, Roswaal trois――",
+    "c": "Subaru"
+  },
+  "142": {
+    "t": "Non mais iiiiiiii !",
+    "c": "Subaru"
+  },
+  "143": {
+    "t": "Attends, c'est moi ou il fait de plus en plus froid ? Le rendez-vous de demain va tenir dans un temps pareil ?",
+    "c": "Subaru"
+  },
+  "144": {
+    "t": "J'espère que le champ de fleurs dont Petra et les autres m'ont parlé n'est pas fané ou quoi...",
+    "c": "Subaru"
+  },
+  "145": {
+    "t": "Non, demain, il va definitely faire beau ! Ça va le faire ! Croire en ça... !",
+    "c": "Subaru"
+  },
+  "146": {
+    "t": "Chez moi, je faisais des exercices de renforcement tous les jours. Mais depuis que je suis ici, je laisse un peu tomber...",
+    "c": "Subaru"
+  },
+  "147": {
+    "t": "Le travail de majordome, c'est du travail physique aussi, donc je ne pense pas avoir perdu toute ma forme, mais... Commençons par des pompes.",
+    "c": "Subaru"
+  },
+  "148": {
+    "t": "Un, deux, trois―――",
+    "c": "Subaru"
+  },
+  "149": {
+    "t": "C-c-cent... !",
+    "c": "Subaru"
+  },
+  "150": {
+    "t": "Ha ! Haaaah ! Je suis mort ! Mais non ! Mon corps est épuisé, mais pour une raison quelconque, je suis hyper réveillé !",
+    "c": "Subaru"
+  },
+  "46": {
+    "t": "--Chambre de Subaru - Matin"
+  },
+  "47": {
+    "t": "Gyaaaaaaah— !",
+    "c": "Subaru"
+  },
+  "48": {
+    "t": "Pffou... Quoi, c'était juste un rêve. Rêver d'un truc pareil un jour où j'ai déjà repéré le parcours du rendez-vous et où on est sur le point de l'avoir... C'est du masochisme.",
+    "c": "Subaru"
+  },
+  "49": {
+    "t": "Vous allez bien, Subaru-kun ?",
+    "c": "Rem"
+  },
+  "50": {
+    "t": "Ouais, ça va...",
+    "c": "Subaru"
+  },
+  "51": {
+    "t": "Attends, Rem !? Pourquoi tu es là juste à côté de moi, comme si c'était totally normal ?!",
+    "c": "Subaru"
+  },
+  "52": {
+    "t": "Il est presque l'heure de commencer le travail, alors, tout en contemplant le visage endormi de Subaru-kun...",
+    "c": "Rem"
+  },
+  "53": {
+    "t": "...Je rassemblais mon courage de combattante !",
+    "c": "Rem"
+  },
+  "54": {
+    "t": "Mais quel genre de courage de combattante ça rassemble, au juste... ?",
+    "c": "Subaru"
+  },
+  "55": {
+    "t": "Cela dit, quel genre de rêve était-ce ?",
+    "c": "Rem"
+  },
+  "56": {
+    "t": "C'est un cauchemar qui devient réalité si je le dis à voix haute. Ne t'en fais pas.",
+    "c": "Subaru"
+  },
+  "57": {
+    "t": "--Hé, Rem, il fait un peu froid aujourd'hui, non ?",
+    "c": "Subaru"
+  },
+  "58": {
+    "t": "En effet. Ce matin, il fait peut-être un peu froid.",
+    "c": "Rem"
+  },
+  "59": {
+    "t": "Comme on peut s'y attendre de Subaru-kun, vous avez l'œil.",
+    "c": "Rem"
+  },
+  "60": {
+    "t": "Nan, n'importe qui le remarquerait avec un froid pareil, tu sais.",
+    "c": "Subaru"
+  },
+  "61": {
+    "t": "--Cuisine du manoir Roswaal - Matin"
+  },
+  "62": {
+    "t": "--Et pourtant, hier après-midi, il faisait un temps où on transpirait, et un tel écart de température en une seule nuit.",
+    "c": "Subaru"
+  },
+  "63": {
+    "t": "Ah oui, Rem.",
+    "c": "Subaru"
+  },
+  "64": {
+    "t": "Qu'est-ce donc ?",
+    "c": "Rem"
+  },
+  "65": {
+    "t": "Vous ne changez pas en tenues de servante adaptées à la saison ? Avec cette tenue, ça doit être dur, non ?",
+    "c": "Subaru"
+  },
+  "66": {
+    "t": "Quand la pleine Saison des Glaces s'installe, nous passons aux uniformes de servante d'hiver. Le tissu est épais et doublé de coton, donc il fait très chaud.",
+    "c": "Rem"
+  },
+  "67": {
+    "t": "Avec ce froid, les vêtements de la Saison des Glaces seraient plus adaptés, tu crois pas ? Si c'est difficile d'en parler, je peux aller directement voir Ros-chi et plaider ma cause.",
+    "c": "Subaru"
+  },
+  "68": {
+    "t": "Les deux, Rem et Onee‑sama, sont habituées, donc on va bien. Ce n'est pas la peine de troubler Roswaal‑sama.",
+    "c": "Rem"
+  },
+  "69": {
+    "t": "Bon, si Rem le dit...",
+    "c": "Subaru"
+  },
+  "70": {
+    "t": "--Au fait, où est donc cette fameuse Onee-sama ?",
+    "c": "Subaru"
+  },
+  "71": {
+    "t": "Oui, Onee-sama a dit que ce matin il faisait trop froid et qu'elle ne voulait pas sortir du lit, alors elle dort un peu.",
+    "c": "Rem"
+  },
+  "72": {
+    "t": "Juste après avoir dit que toi et Onee-sama vous y êtes habituées !?!",
+    "c": "Subaru"
+  },
+  "73": {
+    "t": "On ne peut pas laisser passer ça ! Que ce soit froid ou chaud, je vais lui apprendre qu'une servante résidante n'a pas le droit de refaire dodo !",
+    "c": "Subaru"
+  },
+  "74": {
+    "t": "On y va, Rem !",
+    "c": "Subaru"
+  },
+  "75": {
+    "t": "Mais Onee-sama est fatiguée par son travail quotidien, alors profiter d'un jour de froid rare pour dormir un peu plus...",
+    "c": "Rem"
+  },
+  "76": {
+    "t": "On y va, Rem !",
+    "c": "Subaru"
+  },
+  "78": {
+    "t": "Compris, si Subaru-kun l'ordonne !",
+    "c": "Rem"
+  },
+  "79": {
+    "t": "--Réserve du manoir Roswaal - Matin"
+  },
+  "80": {
+    "t": "...Il y a encore autant de poussière. À refaire. Barusu, tu es vraiment inutile.",
+    "c": "Ram"
+  },
+  "81": {
+    "t": "Juste parce que je t'ai sortie du lit de force, ne m'en veux pas pour autant à vie !",
+    "c": "Subaru"
+  },
+  "82": {
+    "t": "Ha !",
+    "c": "Ram"
+  },
+  "83": {
+    "t": "Réveille-toi, enfin... On est une équipe à deux, tu te souviens ? Si Ram ne travaille pas, on est une équipe à un quart, non ?",
+    "c": "Subaru"
+  },
+  "84": {
+    "t": "Cesser d'avoir honte de sa propre incompétence, c'est la fin de l'humanité... Tu es désespérée, Barusu.",
+    "c": "Ram"
+  },
+  "85": {
+    "t": "J'ai dit désolé de t'avoir réveillée par ce froid ! Mais à ce rythme, le ménage ne sera jamais fini !",
+    "c": "Subaru"
+  },
+  "86": {
+    "t": "D'ailleurs, pourquoi une réserve qu'on utilise si rarement a-t-elle autant de poussière ?",
+    "c": "Subaru"
+  },
+  "87": {
+    "t": "Ce manoir ne sert que de base pour la Sélection royale d'Emilia-sama ; à la base, c'est une villa de campagne. Cette réserve ne reçoit que le strict minimum de nettoyage.",
+    "c": "Ram"
+  },
+  "88": {
+    "t": "Hé, ça, c'est une nouvelle pour moi.",
+    "c": "Subaru"
+  },
+  "89": {
+    "t": "...Oh ? Ram. Il y a une trappe au sol ici, tu sais ce qu'il y a dedans ?",
+    "c": "Subaru"
+  },
+  "90": {
+    "t": "Qui sait, Ram n'en a aucune idée.",
+    "c": "Ram"
+  },
+  "91": {
+    "t": "Je l'ouvre un peu ?",
+    "c": "Subaru"
+  },
+  "92": {
+    "t": "Ne fais pas ça, Barusu. Et si des bestioles s'en échappent dès que tu l'ouvres, tu feras quoi ? Sors dehors et ferme la porte d'abord.",
+    "c": "Ram"
+  },
+  "93": {
+    "t": "Pourquoi la fermer ? Et de toute façon, c'est déjà trop tard.",
+    "c": "Subaru"
+  },
+  "94": {
+    "t": "Whoa, c'est... Assez chargé. Tout ça, c'est de l'alcool ?",
+    "c": "Subaru"
+  },
+  "95": {
+    "t": "Vous dites ça, mais j'ai entendu dire que la grand-mère de Roswaal-sama était grosse buveuse. Ça vient peut-être de cette époque.",
+    "c": "Ram"
+  },
+  "96": {
+    "t": "La grand-mère de Ros-chi... Je n'arrive pas à l'imaginer.",
+    "c": "Subaru"
+  },
+  "97": {
+    "t": "Après, avec des spiritueux aussi vieux, ça doit valoir une petite fortune, non ?",
+    "c": "Subaru"
+  },
+  "98": {
+    "t": "Aussi pénible que soit la vie quotidienne, tu ne dois pas boire à tout va, Barusu.",
+    "c": "Ram"
+  },
+  "99": {
+    "t": "Je vais pas boire ça !",
+    "c": "Subaru"
+  },
+  "100": {
+    "t": "Ah, Subaru et Ram... J'ai entendu du bruit et je suis venue voir, c'était vous deux.",
+    "c": "Emilia"
+  },
+  "101": {
+    "t": "Ah, Emilia-tan.",
+    "c": "Subaru"
+  },
+  "102": {
+    "t": "Qu'est-ce que vous faites dans un endroit comme celui-ci ?",
+    "c": "Emilia"
+  },
+  "103": {
+    "t": "Nous mettions simplement en garde Barusu pour qu'il ne fuie pas dans l'alcool, même si la vie devient dure.",
+    "c": "Ram"
+  },
+  "104": {
+    "t": "C'est ça... Subaru. Si c'est si dur pour toi, tu aurais juste eu à me le dire...",
+    "c": "Emilia"
+  },
+  "105": {
+    "t": "Ce n'est pas ça qu'elle voulait dire ! Je ne bois pas et je ne fuie pas. D'ailleurs, je suis toujours mineur, moins de vingt ans, l'âge où je ne peux même pas consulter des sites louches sans un tuteur, tu sais ?",
+    "c": "Subaru"
+  },
+  "106": {
+    "t": "Je ne sais pas ce qu'est un site louche... mais pour l'alcool, à Lugunica, dès 15 ans, il n'y a aucun problème pour en boire, tu sais ?",
+    "c": "Emilia"
+  },
+  "63146": {
+    "t": "……Hmph.",
+    "c": "Petra"
+  }
+}

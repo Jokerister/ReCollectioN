@@ -1,0 +1,785 @@
+{
+  "12500": {
+    "t": "――――",
+    "c": "Le vieux Rom"
+  },
+  "54445": {
+    "t": "――――",
+    "c": "Felt"
+  },
+  "62631": {
+    "t": "――――",
+    "c": "Subaru"
+  },
+  "48583": {
+    "t": "―― ?",
+    "c": "bosch"
+  },
+  "70488": {
+    "t": "―― !",
+    "c": "Vicomte Lane"
+  },
+  "89613": {
+    "t": "―― !",
+    "c": "bosch"
+  },
+  "81": {
+    "t": "Ne parle pas de mon visage ! Occupe-toi de tes affaires !",
+    "c": "Subaru"
+  },
+  "82": {
+    "t": "...Et je ne cherche pas à fuir. J'ai un plan complètement différent.",
+    "c": "Subaru"
+  },
+  "83": {
+    "t": "—Et maintenant, vieux Rom ?",
+    "c": "Subaru"
+  },
+  "84": {
+    "t": "Eh bien, pour toi, je dirais que c'est pas mal du tout.",
+    "c": "Le vieux Rom"
+  },
+  "85": {
+    "t": "—Hé !? Où diable est passé le gamin !?",
+    "c": "bosch"
+  },
+  "86": {
+    "t": "Derrière le gros vieil homme, n'est-ce pas ?",
+    "c": "Syrah"
+  },
+  "87": {
+    "t": "Non, il n'est pas là !? Juste la corde coupée...",
+    "c": "bosch"
+  },
+  "88": {
+    "t": "Vieillard, où as-tu emmené le gamin !?",
+    "c": "bosch"
+  },
+  "89": {
+    "t": "Alors, comment dire—",
+    "c": "Le vieux Rom"
+  },
+  "90": {
+    "t": "Pour l'instant, bon travail pour nous gagner du temps.",
+    "c": "Le vieux Rom"
+  },
+  "91": {
+    "t": "Ce n'était rien.",
+    "c": "Subaru"
+  },
+  "92": {
+    "t": "—! Ne me dis pas que tu attirais l'attention pour laisser le gamin s'échapper dès le début...",
+    "c": "bosch"
+  },
+  "93": {
+    "t": "Vous êtes vraiment lents à comprendre, les imbéciles !",
+    "c": "Felt"
+  },
+  "94": {
+    "t": "—! La pierre magique de feu ! Le gamin va la faire exploser !",
+    "c": "Syrah"
+  },
+  "95": {
+    "t": "Elle va faire sauter le mur pour s'échapper !?",
+    "c": "bosch"
+  },
+  "96": {
+    "t": "Ça va exploser, hein ? Hein ? Ça va exploser, non ?",
+    "c": "Syrah"
+  },
+  "97": {
+    "t": "Cours !",
+    "c": "bosch"
+  },
+  "98": {
+    "t": "Couf, couf, couf... Quoi ? L'explosion n'a pas été bien forte... Juste un peu de bruit et un peu de fumée.",
+    "c": "bosch"
+  },
+  "99": {
+    "t": "Hahaha, quel idiot. Elle avait si peur de prendre l'explosion en pleine figure qu'elle l'a rendue trop faible.",
+    "c": "bosch"
+  },
+  "100": {
+    "t": "Non, c'est toi l'idiot ! Juste du bruit et de la fumée... Ça veut dire que ça a marché !",
+    "c": "Felt"
+  },
+  "101": {
+    "t": "Quoi... !?",
+    "c": "bosch"
+  },
+  "102": {
+    "t": "Franchement, je ne voulais pas dépendre du pouvoir de ce type...",
+    "c": "Felt"
+  },
+  "103": {
+    "t": "Je me suis donné tant de mal pour m'échapper, et maintenant tout ça ne sert à rien !",
+    "c": "Felt"
+  },
+  "104": {
+    "t": "—Le manoir du vicomte Lane, en journée"
+  },
+  "105": {
+    "t": "L'horloge recule d'un petit pas."
+  },
+  "106": {
+    "t": "Non, non, non, seigneur Reinhard, je suis si heureux que vous soyez venu !",
+    "c": "Vicomte Lane"
+  },
+  "107": {
+    "t": "Entrez, entrez, par ici. Vous, apportez à manger et à boire, tout de suite ! Faire attendre le Saint de l'Épée serait une honte pour cette maison !",
+    "c": "Vicomte Lane"
+  },
+  "108": {
+    "t": "Non... Plus important encore, j'ai une question à vous poser.",
+    "c": "Reinhard"
+  },
+  "109": {
+    "t": "Laquelle ?",
+    "c": "Vicomte Lane"
+  },
+  "110": {
+    "t": "Dans quel but m'avez-vous invité ici aujourd'hui ?",
+    "c": "Reinhard"
+  },
+  "111": {
+    "t": "Je crois que vous aviez une mauvaise opinion de mademoiselle Felt, vicomte Lane.",
+    "c": "Reinhard"
+  },
+  "112": {
+    "t": "Bien que vous ayez publiquement apporté votre soutien aux cinq candidates, en vérité, dans les coulisses—",
+    "c": "Reinhard"
+  },
+  "113": {
+    "t": "Vous semblez estimer qu'une gamine des bas-fonds ou une demi-elfe ne devrait pas participer à la Sélection royale...",
+    "c": "Reinhard"
+  },
+  "114": {
+    "t": "Vous êtes bien informé. C'est exact. La demi-elfe n'est pas un problème ; elle ne pourra jamais devenir reine de toute façon. Le problème, c'est la gamine.",
+    "c": "Vicomte Lane"
+  },
+  "115": {
+    "t": "Après tout, vous — le Saint de l'Épée — la soutenez. Je vous ai fait venir aujourd'hui parce que je voulais que vous y réfléchissiez—",
+    "c": "Vicomte Lane"
+  },
+  "116": {
+    "t": "Alors que tous deux discutaient..."
+  },
+  "117": {
+    "t": "Boum !"
+  },
+  "118": {
+    "t": "Une explosion retentit au loin. En regardant par la fenêtre, on aperçoit un panache de fumée noire—"
+  },
+  "119": {
+    "t": "C'était quoi, à l'instant... ?",
+    "c": "Reinhard"
+  },
+  "120": {
+    "t": "Quelle importance ? Nous sommes en plein dans la conversation.",
+    "c": "Vicomte Lane"
+  },
+  "121": {
+    "t": "C'était probablement le bruit d'une pierre magique de feu qui explose—",
+    "c": "Reinhard"
+  },
+  "122": {
+    "t": "Oh là là, vous avez l'ouïe fine. Moi, je n'ai rien entendu... D'ailleurs, et si on goûtait un peu de vin ? Vous savez boire, pas vrai ?",
+    "c": "Vicomte Lane"
+  },
+  "123": {
+    "t": "...J'irai voir. À ma vitesse, ce n'est pas assez loin pour prendre beaucoup de temps—",
+    "c": "Reinhard"
+  },
+  "124": {
+    "t": "Je ne vous le permettrai pas.",
+    "c": "Vicomte Lane"
+  },
+  "125": {
+    "t": "Vous resterez ici encore un moment.",
+    "c": "Vicomte Lane"
+  },
+  "126": {
+    "t": "Je suis vraiment désolé, mais... ma position ne changera pas.",
+    "c": "Reinhard"
+  },
+  "127": {
+    "t": "Je crois donc qu'il n'y a plus de raison pour que je reste, n'est-ce pas ?",
+    "c": "Reinhard"
+  },
+  "128": {
+    "t": "Non. Jusqu'à ce que votre avis change... Non, je vous ferai changer d'avis, coûte que coûte.",
+    "c": "Vicomte Lane"
+  },
+  "129": {
+    "t": "...C'est assez musclé, de votre part.",
+    "c": "Reinhard"
+  },
+  "130": {
+    "t": "La Sélection royale doit être un concours pur entre ceux qui, par leur naissance, sont dignes de devenir roi.",
+    "c": "Vicomte Lane"
+  },
+  "131": {
+    "t": "On ne doit jamais laisser d'impuretés se mêler à elle. Les impuretés doivent être brûlées—",
+    "c": "Vicomte Lane"
+  },
+  "132": {
+    "t": "...Je vois.",
+    "c": "Reinhard"
+  },
+  "133": {
+    "t": "L'attitude anormale du vicomte Lane. La lueur trouble et sombre au fond de ses yeux—"
+  },
+  "134": {
+    "t": "Reinhard avait tout compris."
+  },
+  "135": {
+    "t": "Vicomte, si vous vouliez ourdir un complot, vous auriez dû le faire avec plus de mesure.",
+    "c": "Reinhard"
+  },
+  "136": {
+    "t": "Vous devriez vous rendre immédiatement à la garnison des Chevaliers et avouer vos crimes. Le capitaine Marcos vous traiterait équitablement.",
+    "c": "Reinhard"
+  },
+  "137": {
+    "t": "Oh ho, de tels propos grossiers, sans la moindre preuve. Le vin, qui doit vous être inconnu, vous a sans doute troublé l'esprit—",
+    "c": "Vicomte Lane"
+  },
+  "138": {
+    "t": "Sortez, tous ! Saisissez le seigneur Astrea !",
+    "c": "Vicomte Lane"
+  },
+  "139": {
+    "t": "Bien sûr, Reinhard n'avait pas bu une seule goutte. Mais dans ce manoir, personne ne pouvait en témoigner."
+  },
+  "140": {
+    "t": "Tout devait avoir été prévu à l'avance. Plus de dix gardes se ruèrent dans la salle d'un seul coup—"
+  },
+  "141": {
+    "t": "Ce sont des élites que j'ai sélectionnés moi-même. Certains sont des vétérans qui se sont fait un nom dans les tournois d'arts martiaux de la région.",
+    "c": "Vicomte Lane"
+  },
+  "142": {
+    "t": "Même le Saint de l'Épée ne pourra pas les venir à bout si facilement—",
+    "c": "Vicomte Lane"
+  },
+  "143": {
+    "t": "...Pardonnez-moi de couper court à notre conversation. Je suis un peu pressé.",
+    "c": "Reinhard"
+  },
+  "144": {
+    "t": "En le disant, il ramassa une cuillère sur la table—"
+  },
+  "145": {
+    "t": "Et frappa d'un grand geste dans le vide."
+  },
+  "146": {
+    "t": "L'instant d'après, les soldats s'effondrèrent tous sur place..."
+  },
+  "147": {
+    "t": "Quoi !?",
+    "c": "Vicomte Lane"
+  },
+  "148": {
+    "t": "De plus, la poitrine du vicomte se fendit d'une petite déchirure, juste au-dessus du cœur."
+  },
+  "149": {
+    "t": "C'était une menace. Un message de mort : je peux vous ôter la vie à tout instant—"
+  },
+  "150": {
+    "t": "Pour l'homme qu'on appelle le Saint de l'Épée, il importait peu que l'arme à sa main fût une épée ou une cuillère."
+  },
+  "151": {
+    "t": "—Venez vous rendre.",
+    "c": "Reinhard"
+  },
+  "152": {
+    "t": "—Je refuse ! C'est vous et le gamin que vous portez qu'il faudrait offrir à ce pays !",
+    "c": "Vicomte Lane"
+  },
+  "153": {
+    "t": "Vous comptiez sur une histoire où je perds la tête dans le manoir du vicomte et où l'on doit me tuer, n'est-ce pas... ?",
+    "c": "Reinhard"
+  },
+  "154": {
+    "t": "Pourquoi détestez-vous Lady Felt à ce point ?",
+    "c": "Reinhard"
+  },
+  "155": {
+    "t": "Pourquoi... ?! Comme si ce pays pouvait être laissé à une gamine des bas-fonds !",
+    "c": "Vicomte Lane"
+  },
+  "156": {
+    "t": "Ne... l'aimez-vous pas, ce pays ?!",
+    "c": "Vicomte Lane"
+  },
+  "157": {
+    "t": "Si, je l'aime de tout mon cœur ! Ce pays ! Votre beau pays ! Aimez la patrie ! ...On me l'a appris dès ma plus tendre enfance !",
+    "c": "Vicomte Lane"
+  },
+  "158": {
+    "t": "—C'était une déraison fanatique et monomaniaque. Le vicomte, qui aimait la patrie — une entité sans substance —, était rempli de haine pour tous ceux qui la menaçaient."
+  },
+  "159": {
+    "t": "Tuez-moi, alors ! Si vous me tuez, je pourrai mourir en patriote !",
+    "c": "Vicomte Lane"
+  },
+  "160": {
+    "t": "—Je ne vous tuerai pas.",
+    "c": "Reinhard"
+  },
+  "1": {
+    "t": "—Subaru et les autres avaient entendu par hasard un complot ourdi par des hommes suspects dans une ruelle. Ils ont tenté de les arrêter, mais ce sont eux qui ont fini capturés..."
+  },
+  "2": {
+    "t": "—Un entrepôt sordide dans une ruelle. En plein jour."
+  },
+  "3": {
+    "t": "Hé ! La corde me serre encore trop ! Desserrez-la ! Défaites-moi, vraiment !",
+    "c": "Felt"
+  },
+  "4": {
+    "t": "N-nous ne allons pas te défaire, et nous ne allons pas te laisser t'échapper.",
+    "c": "Syrah"
+  },
+  "5": {
+    "t": "Hein... ? Hé, hé, cette gamine aux cheveux blonds et aux yeux rouges... ce n'est pas cette Felt dont tout le monde parle ?",
+    "c": "bosch"
+  },
+  "6": {
+    "t": "Hein ? Comment diable connaissez-vous mon nom ?",
+    "c": "Felt"
+  },
+  "7": {
+    "t": "Eh bien, quelle chance. C'est toi notre véritable cible depuis le début.",
+    "c": "bosch"
+  },
+  "8": {
+    "t": "Je suis votre cible ? Ça veut dire quoi, exactement ?!",
+    "c": "Felt"
+  },
+  "9": {
+    "t": "—Donc c'est lié à la Sélection royale.",
+    "c": "Subaru"
+  },
+  "10": {
+    "t": "Exactement. Tu comprends vite.",
+    "c": "bosch"
+  },
+  "11": {
+    "t": "Je suis déjà passé par quelque chose de semblable. Merde.",
+    "c": "Subaru"
+  },
+  "12": {
+    "t": "Merde ! Je le savais bien — les candidats à la Sélection royale, c'est que des ennuis !",
+    "c": "Felt"
+  },
+  "13": {
+    "t": "Votre cible est Felt, une candidate royale. J'ai bien compris ça, mais à quoi sert la pierre de magie de feu ?",
+    "c": "Le vieux Rom"
+  },
+  "14": {
+    "t": "Haha ! Est-ce que ça se voit tant que ça ? Petite gosse, on va—",
+    "c": "bosch"
+  },
+  "15": {
+    "t": "Soit mettre la ville entière au feu et te brûler vive, soit profiter du chaos pour t'enlever — c'était le plan !",
+    "c": "bosch"
+  },
+  "16": {
+    "t": "...Quel plan grossier.",
+    "c": "Le vieux Rom"
+  },
+  "17": {
+    "t": "Vous allez faire un tel carnage juste pour me tuer ?",
+    "c": "Felt"
+  },
+  "18": {
+    "t": "Vous êtes complètement fous.",
+    "c": "Felt"
+  },
+  "19": {
+    "t": "Taisez-vous ! C'est une guerre sainte juste, pour une noble cause ! C'est ce qu'on appelle la politique !",
+    "c": "bosch"
+  },
+  "20": {
+    "t": "Une gamine des bas-fonds comme toi ose prétendre devenir roi ? C'est de ta faute, tu sais ? Tu n'es pas capable de protéger ce pays !",
+    "c": "bosch"
+  },
+  "21": {
+    "t": "C'est vrai, c'est vrai ! Le Patron l'a dit ! Il n'y a aucune erreur ! N'est-ce pas ? Hein ? N'est-ce pas ?",
+    "c": "Syrah"
+  },
+  "22": {
+    "t": "...Ce fameux « Patron » me met mal à l'aise. Qui diable est-il ?",
+    "c": "Subaru"
+  },
+  "23": {
+    "t": "Quelqu'un qui voit Felt comme un encombrant...",
+    "c": "Le vieux Rom"
+  },
+  "24": {
+    "t": "Autrement dit, quelqu'un à qui cela dérangerait si elle devenait reine...",
+    "c": "Le vieux Rom"
+  },
+  "25": {
+    "t": "Nous allons sauver le pays ! Et le Saint de l'Épée est absent aujourd'hui, de toute façon !",
+    "c": "bosch"
+  },
+  "26": {
+    "t": "S'ils savent même que le Saint de l'Épée est absent, cela réduit le nombre de suspects pour le cerveau du complot...",
+    "c": "Le vieux Rom"
+  },
+  "27": {
+    "t": "...Malgré tout, ce plan est bâclé. Et les types qui l'exécutent ont l'air un peu louches, aussi.",
+    "c": "Subaru"
+  },
+  "28": {
+    "t": "Peut-être que le cerveau ne pense pas que le plan aboutisse, de toute façon.",
+    "c": "Le vieux Rom"
+  },
+  "29": {
+    "t": "Donc ces types sont des pions jetables. Le cerveau envoie un message : « Nous sommes prêts à aller jusque-là. »",
+    "c": "Subaru"
+  },
+  "30": {
+    "t": "Q-quoi que tu racontes ?",
+    "c": "Syrah"
+  },
+  "31": {
+    "t": "Tais-toi. Bon, maintenant que vous m'avez capturée, inutile de brûler la ville, non ?",
+    "c": "Felt"
+  },
+  "32": {
+    "t": "Ne causons pas de problèmes pour rien.",
+    "c": "Felt"
+  },
+  "33": {
+    "t": "Oui... En fait non — bon, puisqu'on s'est donné tant de mal, je vais bien la brûler.",
+    "c": "bosch"
+  },
+  "34": {
+    "t": "Hein ?",
+    "c": "Felt"
+  },
+  "35": {
+    "t": "Allez, ça t'intéresse pas de voir la ville brûler ? Surtout le quartier des nobles. Hahahaha !",
+    "c": "bosch"
+  },
+  "36": {
+    "t": "D'ailleurs, si on ne fait pas un beau spectacle, on ne sera peut-être pas payés !",
+    "c": "bosch"
+  },
+  "37": {
+    "t": "Si on a l'air de vous avoir attrapés par hasard, ils vont nous marchander la récompense.",
+    "c": "bosch"
+  },
+  "38": {
+    "t": "—! Qu'est-ce qui ne va pas dans ces types ?!",
+    "c": "Felt"
+  },
+  "39": {
+    "t": "Au fond, ils veulent juste s'amuser et gagner de l'argent !",
+    "c": "Felt"
+  },
+  "40": {
+    "t": "Felt...",
+    "c": "Le vieux Rom"
+  },
+  "41": {
+    "t": "J'aime pas ça ! Pas du tout, Vieux Rom !",
+    "c": "Felt"
+  },
+  "42": {
+    "t": "J'aurai pas peace avant de leur foutre une raclée !",
+    "c": "Felt"
+  },
+  "43": {
+    "t": "—Ah, je vois. Donc vous êtes des patriotes, c'est bien ça ?",
+    "c": "Subaru"
+  },
+  "44": {
+    "t": "Hein ? Ça vient d'où, lui, tout à coup ?",
+    "c": "bosch"
+  },
+  "45": {
+    "t": "P-patriote ? Les mots compliqués, ça passe au-dessus de ma tête.",
+    "c": "Syrah"
+  },
+  "46": {
+    "t": "La Capitale royale déborde de pauvres, mais les gros bonnets courent partout en s'inquiétant de savoir qui sera le prochain roi.",
+    "c": "Subaru"
+  },
+  "47": {
+    "t": "Alors vous vous unissez et vous vous soulevez pour changer le monde — c'est bien ça, non ? Waouh, quelle noble ambition.",
+    "c": "Subaru"
+  },
+  "48": {
+    "t": "Ce type dit exactement la même chose que le Patron.",
+    "c": "Syrah"
+  },
+  "49": {
+    "t": "—Et le fait que monsieur Bosch ici parvienne à remuer autant de sbires pour quelques pièces, c'est aussi grâce à sa noble ambition.",
+    "c": "Subaru"
+  },
+  "50": {
+    "t": "O-oui ! C'est ça ! Je fais ça uniquement pour la cause...",
+    "c": "bosch"
+  },
+  "51": {
+    "t": "Q-quelques pièces ? Ce n'est pas ça. On touche une grosse somme du Patron, non ? N'est-ce pas ?",
+    "c": "Syrah"
+  },
+  "52": {
+    "t": "Hein ? Mais c'est vous qui avez réuni tant de monde. Si on partage entre tous, les sbires n'auraient droit qu'à miettes, non ?",
+    "c": "Subaru"
+  },
+  "53": {
+    "t": "Hein ? On ne nous a jamais rien dit à propos d'argent.",
+    "c": "minions"
+  },
+  "54": {
+    "t": "En y repensant, personne n'a jamais parlé de notre solde.",
+    "c": "minions"
+  },
+  "55": {
+    "t": "Bon, mec... tu touchais vraiment autant ?",
+    "c": "minions"
+  },
+  "56": {
+    "t": "Si c'est le cas, tu aurais dû nous le dire. C'est pas équitable, hein ? Les gars ?",
+    "c": "minions"
+  },
+  "57": {
+    "t": "E-ez ! À ce propos... je comptais bien en parler plus tard !",
+    "c": "bosch"
+  },
+  "58": {
+    "t": "« Plus tard »... ça sent mauvais, non ? C'est l'excuse classique de tout le monde...",
+    "c": "Subaru"
+  },
+  "59": {
+    "t": "Ne me dites pas, monsieur Bosch, que vous comptiez vous approprier toute la somme ?",
+    "c": "Subaru"
+  },
+  "60": {
+    "t": "Le Patron s'est donné du mal pour se soucier des pauvres ; ce ne serait pas très correct de sa part, n'est-ce pas ?",
+    "c": "Subaru"
+  },
+  "61": {
+    "t": "M-mec, est-ce que ce qu'il dit est vrai ? Hein ? Si c'est vrai, même toi tu n'es pas excusable, mec !",
+    "c": "Syrah"
+  },
+  "62": {
+    "t": "Idiot, non ! Je comptais bien partager l'argent équitablement entre tout le monde !",
+    "c": "bosch"
+  },
+  "63": {
+    "t": "O-oh, c'était ça, alors. Comme on s'y attendait de ta part, mec.",
+    "c": "Syrah"
+  },
+  "64": {
+    "t": "Hein ?",
+    "c": "bosch"
+  },
+  "65": {
+    "t": "Dans ce cas, vous devriez peut-être demander combien vous allez toucher ?",
+    "c": "Subaru"
+  },
+  "66": {
+    "t": "Ça vous motiverait davantage, non ?",
+    "c": "Subaru"
+  },
+  "67": {
+    "t": "Ah, c'est vrai ! La comptabilité transparente, c'est important !",
+    "c": "minions"
+  },
+  "68": {
+    "t": "C-combien on touche ?",
+    "c": "Syrah"
+  },
+  "69": {
+    "t": "Je... je vous l'ai bien dit, c'est, euh...",
+    "c": "bosch"
+  },
+  "70": {
+    "t": "...À peu près comme ça.",
+    "c": "bosch"
+  },
+  "71": {
+    "t": "C'est si peu !!",
+    "c": "Syrah"
+  },
+  "72": {
+    "t": "C'est parce que si je vous donnais une grosse quantité, vous gaspilleriez juste !!",
+    "c": "bosch"
+  },
+  "73": {
+    "t": "Plutôt que ça, c'est mieux si je le garde et que je l'épargne pour vos lendemains —",
+    "c": "bosch"
+  },
+  "74": {
+    "t": "I-I je vois...",
+    "c": "Syrah"
+  },
+  "75": {
+    "t": "Ne te laisse pas avoir. Là où je viens, on appelle ça la 'Maternelle des Mères'. L'argent ne revient jamais.",
+    "c": "Subaru"
+  },
+  "76": {
+    "t": "I-I savais que tu mentais !!",
+    "c": "Syrah"
+  },
+  "77": {
+    "t": "Uwaaaagh !!",
+    "c": "Syrah"
+  },
+  "78": {
+    "t": "Hé ! Hé ! Ne fais pas de crise ! Arrête ! Crois pas un mot à ce type !",
+    "c": "bosch"
+  },
+  "79": {
+    "t": "C'est un piège. Il essaie de nous retourner les uns contre les autres et de s'enfuir pendant que nous y sommes.",
+    "c": "bosch"
+  },
+  "80": {
+    "t": "Regarde son visage. Il a la même gueule de méchant que nous !",
+    "c": "bosch"
+  },
+  "161": {
+    "t": "Tout le monde aime ce pays — c'est la même chose.",
+    "c": "Reinhard"
+  },
+  "162": {
+    "t": "Mais chaque personne l'aime à sa manière. Chacun cherche sa propre 'liberté' —",
+    "c": "Reinhard"
+  },
+  "163": {
+    "t": "N'importe quoi ! Une nation n'existe que par un bel ordre !",
+    "c": "Vicomte Lane"
+  },
+  "164": {
+    "t": "La liberté du mendiant de rue que vous défendez n'est rien d'autre que saleté répugnante et désordonnée !",
+    "c": "Vicomte Lane"
+  },
+  "165": {
+    "t": "...C'est exactement pourquoi un homme comme vous devrait vivre la Sélection royale.",
+    "c": "Reinhard"
+  },
+  "166": {
+    "t": "Tout comme le patriotisme peut être une fuite pour un sot, la mort aussi est une fuite définitive.",
+    "c": "Reinhard"
+  },
+  "167": {
+    "t": "Fuite ! Vous dites que je fuis ! Mais de quoi, dites-vous donc !",
+    "c": "Vicomte Lane"
+  },
+  "168": {
+    "t": "...De votre propre faiblesse. La faiblesse qui craint les gens d'être 'libres'...",
+    "c": "Reinhard"
+  },
+  "169": {
+    "t": "Un instant, le vicomte porta la main à le poignard à sa poitrine —"
+  },
+  "170": {
+    "t": "C'est pourquoi je ne vous laisserai pas non plus prendre votre vie.",
+    "c": "Reinhard"
+  },
+  "171": {
+    "t": "Plus vite que le poignard ne parvînt à sa gorge, la cuillère de Reinhard frappa le dos de sa main, et le poignard tomba sans résistance."
+  },
+  "172": {
+    "t": "Kh... Vous n'permettez même pas la mort. Comme attendu du 'Saint de l'Épée'...",
+    "c": "Vicomte Lane"
+  },
+  "173": {
+    "t": "Mais retenez vos mots. Quoi que vous soyez, la force d'un homme a ses limites.",
+    "c": "Vicomte Lane"
+  },
+  "174": {
+    "t": "Un jour, vous serez vaincu par les conspirations et la pourriture qui rongent cette belle nation... par la malice — un adversaire contre lequel aucune épée ne peut rien !",
+    "c": "Vicomte Lane"
+  },
+  "175": {
+    "t": "...J'apprécie l'avertissement.",
+    "c": "Reinhard"
+  },
+  "176": {
+    "t": "Alors je m'en vais. Excusez-moi de partir sans avoir touché mon repas. Cependant —",
+    "c": "Reinhard"
+  },
+  "177": {
+    "t": "Mon maître m'appelle.",
+    "c": "Reinhard"
+  },
+  "178": {
+    "t": "—Un entrepôt sordide dans une ruelle. En plein jour."
+  },
+  "179": {
+    "t": "Ce type... ?",
+    "c": "bosch"
+  },
+  "180": {
+    "t": "Juste alors — quelque chose traversa le plafond."
+  },
+  "181": {
+    "t": "Felt et les autres savaient ce que ce 'quelque chose' était."
+  },
+  "182": {
+    "t": "Cela me blesse. Si ma force peut servir, vous êtes les bienvenus pour me compter sur vous à tout moment.",
+    "c": "???"
+  },
+  "183": {
+    "t": "Vous... !",
+    "c": "bosch"
+  },
+  "184": {
+    "t": "Après tout, je suis le chevalier de Lady Felt.",
+    "c": "Reinhard"
+  },
+  "185": {
+    "t": "Le 'Saint de l'Épée' — Reinhard van Astrea...",
+    "c": "bosch"
+  },
+  "186": {
+    "t": "Tch. Pour quelqu'un qui se dit chevalier, vous n'avez même pas apporté d'épée correcte.",
+    "c": "Felt"
+  },
+  "187": {
+    "t": "Reinhard, attrappe !",
+    "c": "Felt"
+  },
+  "188": {
+    "t": "Et ce que Felt lança fut —"
+  },
+  "189": {
+    "t": "—Une épée bon marché, couverte de rouille. Elle l'avait secrètement glissée parmi l'un des hommes stupéfaits de l'arrivée du 'Saint de l'Épée'."
+  },
+  "190": {
+    "t": "Merci, Lady Felt. —J'ai bien reçu cette lame dans ma main.",
+    "c": "Reinhard"
+  },
+  "191": {
+    "t": "Ne dites pas ça comme si ça voulait dire quelque chose !",
+    "c": "Felt"
+  },
+  "192": {
+    "t": "Bien alors, vous lot —",
+    "c": "Reinhard"
+  },
+  "193": {
+    "t": "On abaisse le rideau ?",
+    "c": "Reinhard"
+  },
+  "194": {
+    "t": "Quoi... !?",
+    "c": "bosch"
+  },
+  "195": {
+    "t": "Non, tu es le fou ! C'était juste du bruit et de la fumée... C'est comme ça qu'on sait que ça a fonctionné !",
+    "c": "Felt"
+  },
+  "196": {
+    "t": "Honnêtement, je veux pas emprunter la puissance de ce type ou quoi que ce soit...",
+    "c": "Felt"
+  }
+}

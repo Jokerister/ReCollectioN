@@ -1,0 +1,421 @@
+{
+  "38114": {
+    "t": "―― !",
+    "c": "Subaru"
+  },
+  "31446": {
+    "t": "――――",
+    "c": "Chef de la cellule"
+  },
+  "1": {
+    "t": "--Sur ses gardes face au chef de la prison, le temps file jusqu'au septième jour, celui où il est mort précédemment."
+  },
+  "2": {
+    "t": "--Parloir de la prison de Gilmore - Jour"
+  },
+  "3": {
+    "t": "Cet uniforme de prisonnier te va à ravir. Tu as l'impression d'avoir enfin trouvé ta demeure pour l'éternité, je suppose ?",
+    "c": "Ram"
+  },
+  "4": {
+    "t": "Il n'y a pas vraiment de quoi rire, alors tu pourrais épargner ton ironie ?",
+    "c": "Subaru"
+  },
+  "5": {
+    "t": "......C'est quand même assez surprenant. Je ne m'attendais pas à ce que Ram vienne me rendre visite.",
+    "c": "Subaru"
+  },
+  "6": {
+    "t": "(C'était pas arrivé la dernière fois... Quelque chose a changé... ?)",
+    "c": "Subaru"
+  },
+  "7": {
+    "t": "Rem a mentionné qu'à chaque visite, Barusu clamait son innocence, alors j'étais juste un tout petit peu curieuse.",
+    "c": "Ram"
+  },
+  "8": {
+    "t": "De plus, Rem s'occupe actuellement de Lady Emilia et ne peut pas se déplacer.",
+    "c": "Ram"
+  },
+  "9": {
+    "t": "Il est arrivé quelque chose à Emilia !?",
+    "c": "Subaru"
+  },
+  "10": {
+    "t": "Idiot. S'il était arrivé quoi que ce soit à Lady Emilia, je ne serais pas dans un endroit pareil.",
+    "c": "Ram"
+  },
+  "11": {
+    "t": "Ah, bon, c'est pas faux...",
+    "c": "Subaru"
+  },
+  "12": {
+    "t": "Il est vrai, en revanche, qu'il y a de agissements suspects dans la capitale royale.",
+    "c": "Ram"
+  },
+  "13": {
+    "t": "Suspects... Ricardo et les autres ont aussi dit qu'Anastasia-san avait évoqué un truc du genre.",
+    "c": "Subaru"
+  },
+  "14": {
+    "t": "C'est aussi en partie pour cela que la réinvestigation de l'affaire de Barusu n'avance pas.",
+    "c": "Ram"
+  },
+  "15": {
+    "t": "Je vois... C'est pas hyper clair, mais ils sont sur leurs gardes, hein...",
+    "c": "Subaru"
+  },
+  "16": {
+    "t": "On a l'impression d'être constamment à la traîne. Il n'y a rien que Barusu lui-même ait remarqué ?",
+    "c": "Ram"
+  },
+  "17": {
+    "t": "(Elle a capté mon appel à l'aide et s'est dit qu'elle découvrirait peut-être un truc... Quelle grande sœur, fidèle à elle-même !)",
+    "c": "Subaru"
+  },
+  "18": {
+    "t": "(Mais...)",
+    "c": "Subaru"
+  },
+  "19": {
+    "t": "Je trouve aussi cette situation bizarre. Mais je n'ai aucune idée de ce qu'il se trame.",
+    "c": "Subaru"
+  },
+  "20": {
+    "t": "Quel manque de clairvoyance.",
+    "c": "Ram",
+    "b": [
+      [
+        "Être sarcastique",
+        "Retiens l'envie de dire « On est tous deux perdus, non... ! »"
+      ],
+      [
+        "Déprimer",
+        "Tu peux me juger... ? Je suis déjà dépassé de vivre dans une prison inconnue..."
+      ]
+    ]
+  },
+  "21": {
+    "t": "Tu le dis à haute voix, ce qui prouve que tu ne te retiens absolument pas.",
+    "c": "Ram"
+  },
+  "22": {
+    "t": "Ha !",
+    "c": "Ram"
+  },
+  "23": {
+    "t": "Enfin, peu importe. Je savais qu'attendre quoi que ce soit de Barusu serait une perte de temps.",
+    "c": "Ram"
+  },
+  "24": {
+    "t": "Quoi qu'il en soit, comme je l'ai expliqué, il faudra un peu plus de temps pour sortir Barusu d'ici, alors prépare-toi.",
+    "c": "Ram"
+  },
+  "25": {
+    "t": "Compris... Bref, merci d'être venue.",
+    "c": "Subaru"
+  },
+  "26": {
+    "t": "Et concernant l'en-cas que Rem t'avait préparé à emporter――",
+    "c": "Ram"
+  },
+  "27": {
+    "t": "Oh, tu en as apporté aujourd'hui aussi ! Tu es toujours si bonne avec moi...",
+    "c": "Subaru"
+  },
+  "28": {
+    "t": "Ram a eu faim en chemin et l'a mangé, donc il n'en reste plus pour Barusu.",
+    "c": "Ram"
+  },
+  "29": {
+    "t": "T'es une oni !? Non attends, t'es littéralement une oni !",
+    "c": "Subaru"
+  },
+  "30": {
+    "t": "--Hormis la visite de Ram, les choses ne changent pas par rapport à la dernière fois, sans le moindre indice concret. Subaru essaie simplement de se concentrer sur sa survie."
+  },
+  "31": {
+    "t": "--Cellule de Subaru - Nuit"
+  },
+  "32": {
+    "t": "(La septième nuit... La dernière fois, c'est là que j'ai été jeté au cachot et tué...)",
+    "c": "Subaru"
+  },
+  "33": {
+    "t": "(Je n'ai toujours aucune idée de pourquoi j'ai été tué, ni de qui est le coupable...)",
+    "c": "Subaru"
+  },
+  "34": {
+    "t": "Calme-toi... Vu la situation actuelle, le vieux est tout près, et il y a un autre prisonnier dans la cellule d'à côté.",
+    "c": "Subaru"
+  },
+  "35": {
+    "t": "Le coupable ne devrait pas pouvoir faire un coup trop voyant...",
+    "c": "Subaru"
+  },
+  "36": {
+    "t": "Reste juste dans le coin et fais profil bas pour éviter de finir au cachot...",
+    "c": "Subaru"
+  },
+  "37": {
+    "t": "C'est un gardien en patrouille ? Merde, nos regards se sont croisés...",
+    "c": "Subaru"
+  },
+  "38": {
+    "t": "Qu'est-ce qu'il y a, 459... À te recroqueviller dans ton coin comme ça, t'as mal au ventre ?",
+    "c": "fat guard",
+    "b": [
+      [
+        "Être énergique",
+        "Non, non, je vais très bien ! En pleine forme, comme un cheval, monsieur !"
+      ],
+      [
+        "Agir naturellement",
+        "Hein ? Non, ce n'est pas du tout ça."
+      ]
+    ]
+  },
+  "39": {
+    "t": "Tu n'as pas l'air d'avoir une once d'énergie, à mes yeux. Viens là. Je vais t'examiner.",
+    "c": "fat guard"
+  },
+  "40": {
+    "t": "Vraiment ? Avance d'un pas. Je vais t'ausculter.",
+    "c": "fat guard"
+  },
+  "41": {
+    "t": "Hein... ?",
+    "c": "Subaru"
+  },
+  "42": {
+    "t": "Dépêche-toi !",
+    "c": "fat guard"
+  },
+  "43": {
+    "t": "O-D'accord, c'est bon !",
+    "c": "Subaru"
+  },
+  "44": {
+    "t": "(C'est quoi ce délire ? Pourquoi autant de force ? Merde, je peux pas me défendre, mais...)",
+    "c": "Subaru"
+  },
+  "45": {
+    "t": "...Tu dors mal ? Tu as une mine affreuse.",
+    "c": "fat guard"
+  },
+  "46": {
+    "t": "C'est de naissance... J-Je peux y aller ?",
+    "c": "Subaru"
+  },
+  "47": {
+    "t": "Non, tu ne peux pas. Tu ne peux pas dormir correctement en partageant ta cellule avec le 231, si ? Je vais te préparer une cellule d'isolement spéciale.",
+    "c": "fat guard"
+  },
+  "48": {
+    "t": "Quoi !?- A-Attends une seconde ! Ça-Ça veut dire que...",
+    "c": "Subaru"
+  },
+  "49": {
+    "t": "Pas de timidité ! Allez, ouste.",
+    "c": "fat guard"
+  },
+  "50": {
+    "t": "N-Non, attends ! Allez, lâche-moi !",
+    "c": "Subaru"
+  },
+  "51": {
+    "t": "Te lâcher quoi ? Je te dis que je vais te guider vers une chambre douillette.",
+    "c": "fat guard"
+  },
+  "52": {
+    "t": "H-Hé, tu fais que regarder ! Tu pourrais m'aider un peu !",
+    "c": "Subaru"
+  },
+  "53": {
+    "t": "Hahahahaha ! Ce type connaît sa place. Il n'interfère pas dans notre travail.",
+    "c": "fat guard"
+  },
+  "54": {
+    "t": "Considère que tu n'as pas de chance et accepte ton sort.",
+    "c": "Chef de la cellule"
+  },
+  "55": {
+    "t": "Quoi... !",
+    "c": "Subaru"
+  },
+  "56": {
+    "t": "Il faut bien donner l'exemple avec les prisonniers. Et nous, les gardiens, on a besoin de se détendre. Tu piges, non ?",
+    "c": "fat guard"
+  },
+  "57": {
+    "t": "S-Sales bâtards... !",
+    "c": "Subaru"
+  },
+  "58": {
+    "t": "Allez, dégage ! Ou je t'immobilise et je te porte ?",
+    "c": "fat guard"
+  },
+  "59": {
+    "t": "--Cachot de la prison de Gilmore - Nuit"
+  },
+  "60": {
+    "t": "Merde ! Pourquoi ça finit toujours comme ça... !",
+    "c": "Subaru"
+  },
+  "61": {
+    "t": "J'ai fait un truc ? Non, c'est pas ça... Ils ont totalement inventé un prétexte pour me jeter au cachot... !",
+    "c": "Subaru"
+  },
+  "62": {
+    "t": "Ils ont parlé de donner l'exemple, mais c'est faux. Tout ce scénario est truqué... !",
+    "c": "Subaru"
+  },
+  "63": {
+    "t": "Exactement comme la dernière fois, j'ai été balancé en isolement. À ce rythme, je... !",
+    "c": "Subaru"
+  },
+  "64": {
+    "t": "Si je suis jeté dans un endroit pareil, je suis un rat pris au piège... !",
+    "c": "Subaru"
+  },
+  "65": {
+    "t": "Il n'y a rien ? Aucun moyen d'inverser la vapeur... !",
+    "c": "Subaru"
+  },
+  "66": {
+    "t": "T-Tu es celui de tout à l'heure... !",
+    "c": "Subaru"
+  },
+  "67": {
+    "t": "Guh... !? G-Gaaaaaaah... !",
+    "c": "Subaru"
+  },
+  "68": {
+    "t": "C'est mauvais... ! À ce rythme, je vais bientôt plus pouvoir bouger, et après... !",
+    "c": "Subaru"
+  },
+  "69": {
+    "t": "Avant que l'électricité du collier ne le paralyse complètement, Subaru agrippa les barreaux de fer fixés au châssis de la fenêtre du cachot."
+  },
+  "70": {
+    "t": "En cas de foudroiement, porter du métal augmente vos chances de survie car l'électricité a tendance à se diriger vers le métal."
+  },
+  "71": {
+    "t": "La petite connaissance glanée dans une émission éducative quand il était gosse lui a été utile. Mais il n'a pas eu la moitié d'une seconde pour s'en réjouir."
+  },
+  "72": {
+    "t": "A-Aah, agah ! Uaaaaaah !",
+    "c": "Subaru"
+  },
+  "73": {
+    "t": "(Ça fait mal, ça fait mal... ! Tuez-moi vite... Pense à rien, pense à rien du tout... !)",
+    "c": "Subaru"
+  },
+  "74": {
+    "t": "Que signifie cette odeur de brûlé qui s'échappe de tout son corps, et quel état cela révèle-t-il ?"
+  },
+  "75": {
+    "t": "Il éteint toute pensée, serre des dents de toutes ses forces et encaisse."
+  },
+  "76": {
+    "t": "(Ça fait mal, ça fait mal mal mal mal mal mal mal mal mal mal mal mal mal mal mal mal !)",
+    "c": "Subaru"
+  },
+  "77": {
+    "t": "Aah, aaaaah ! Uoek ! U-Ueeek !",
+    "c": "Subaru"
+  },
+  "78": {
+    "t": "Tch, arrête de faire un tel gâchis !",
+    "c": "???"
+  },
+  "79": {
+    "t": "Franchement, tous ces ennuis pour rien... Je suis occupé ce soir. Ne me fais pas perdre mon temps.",
+    "c": "fat guard"
+  },
+  "80": {
+    "t": "Ah... ! Tu... Tu... !",
+    "c": "Subaru"
+  },
+  "81": {
+    "t": "Heh, je ne sais pas comment tu as tenu jusque-là, mais de toute façon, tu ne peux plus bouger correctement.",
+    "c": "fat guard"
+  },
+  "82": {
+    "t": "Ha... Tu vas me tuer... avec ce couteau... ?",
+    "c": "Subaru"
+  },
+  "83": {
+    "t": "Ouais. Peu importe à quel point tu as essayé de tenir, le résultat ne changera pas. Quel gâchis.",
+    "c": "fat guard"
+  },
+  "84": {
+    "t": "Qu'est-ce que j'ai bien pu faire... !",
+    "c": "Subaru"
+  },
+  "85": {
+    "t": "Tu as dit des choses inutiles et tu m'as créé du travail. Voilà.",
+    "c": "fat guard"
+  },
+  "86": {
+    "t": "Tu... Lâche l'aff――",
+    "c": "Subaru"
+  },
+  "87": {
+    "t": "D'un dernier soubresaut de son corps en pièces, Subaru tenta une ultime et désespérée résistance."
+  },
+  "88": {
+    "t": "Son placage à pleine puissance n'a même pas fait vaciller son adversaire, et il sentit une vague de chaleur dans son abdomen engourdi."
+  },
+  "89": {
+    "t": "Gah... !",
+    "c": "Subaru"
+  },
+  "90": {
+    "t": "Sincèrement, ça m'amuserait de prendre mon temps et de te faire souffrir davantage... mais je suis occupé ce soir, alors je vais te mettre fin à tes jours.",
+    "c": "fat guard"
+  },
+  "91": {
+    "t": "(Ah…… Non, non, non, non…… ! Je ne veux pas mourir, je ne veux pas mourir, je ne veux pas mourir, je ne veux pas mourir, je ne veux pas mourir, je ne veux pas mourir)",
+    "c": "Subaru"
+  },
+  "92": {
+    "t": "Ne pleure pas. Tu es calciné de la tête aux pieds, tu n'as aucune chance de survivre. Te mettre fin à tes jours est une marque de clémence.",
+    "c": "fat guard"
+  },
+  "93": {
+    "t": "Ghaaaahhh !",
+    "c": "Subaru"
+  },
+  "94": {
+    "t": "Ne trouve-t-il pas que je suis d'une grande bonté ?",
+    "c": "fat guard"
+  },
+  "95": {
+    "t": "Ah, ah…… !",
+    "c": "Subaru"
+  },
+  "96": {
+    "t": "Le couteau planté droit dans le cœur, le corps de Subaru, couvert de sang et de vomi, cessa de bouger."
+  },
+  "97": {
+    "t": "Dis-le. Dis que je suis bon.",
+    "c": "fat guard"
+  },
+  "98": {
+    "t": "Je pensais sincèrement... non, j'étais certaine que Barusu avait un casier judiciaire.",
+    "c": "Ram"
+  },
+  "99": {
+    "t": "Mais comment diable un paquet de pure bienveillance comme moi peut-il en avoir un ?!",
+    "c": "Subaru"
+  },
+  "74534": {
+    "t": "――Gh !",
+    "c": "Subaru"
+  },
+  "30225": {
+    "t": "――Ah.",
+    "c": "Subaru"
+  }
+}

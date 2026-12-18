@@ -1,0 +1,652 @@
+{
+  "37284": {
+    "t": "……",
+    "c": "Emilia"
+  },
+  "44256": {
+    "t": "Subaru ……",
+    "c": "Subaru"
+  },
+  "27598": {
+    "t": "――",
+    "c": "Beatrice"
+  },
+  "45648": {
+    "t": "――！",
+    "c": "Subaru"
+  },
+  "82132": {
+    "t": "――",
+    "c": "Beatrice"
+  },
+  "57446": {
+    "t": "――",
+    "c": "Ram"
+  },
+  "76023": {
+    "t": "――！",
+    "c": "Subaru"
+  },
+  "1": {
+    "t": "――Em meio a uma batalha feroz contra as Mabestas semelhantes a cães, Subaru perdeu a consciência..."
+  },
+  "2": {
+    "t": "Você vai desistir, então?",
+    "c": "Rem"
+  },
+  "3": {
+    "t": "――Não há outra maneira de salvá-los?",
+    "c": "Rem"
+  },
+  "4": {
+    "t": "――Eu suponho. Faça como quiser daqui em diante, eu acho.",
+    "c": "Beatrice"
+  },
+  "5": {
+    "t": "――Eu vou salvá-los, não importa o que aconteça.",
+    "c": "Rem"
+  },
+  "6": {
+    "t": "――Vila Arlam, área residencial, amanhecer."
+  },
+  "7": {
+    "t": "Quando Subaru acordou, a noite já havia passado e a paz estava retornando à vila."
+  },
+  "8": {
+    "t": "Um teto desconhecido, de novo...",
+    "c": "Subaru"
+  },
+  "9": {
+    "t": "Ai...",
+    "c": "Subaru"
+  },
+  "10": {
+    "t": "Não consigo mover meu corpo... Estou coberto de cicatrizes da cabeça aos pés...",
+    "c": "Subaru"
+  },
+  "11": {
+    "t": "Mal consegui sobreviver, então acho que este é o resultado de ter sido tratado...",
+    "c": "Subaru"
+  },
+  "12": {
+    "t": "Emilia...",
+    "c": "Subaru"
+  },
+  "13": {
+    "t": "Será que acabei ficando em dívida com ela de novo...?",
+    "c": "Subaru"
+  },
+  "14": {
+    "t": "Eu não teria tanta certeza disso...",
+    "c": "Puck"
+  },
+  "15": {
+    "t": "Desta vez, você alcançou resultados dignos do esforço, então não acho que a Lia sinta que você deve algo a ela.",
+    "c": "Puck"
+  },
+  "16": {
+    "t": "Puck...",
+    "c": "Subaru"
+  },
+  "17": {
+    "t": "Ei. Bom dia, Subaru.",
+    "c": "Puck"
+  },
+  "18": {
+    "t": "Você diz 'resultados dignos', mas, sinceramente, não me lembro de nada depois de ser mordido por aqueles cães na floresta.",
+    "c": "Subaru"
+  },
+  "19": {
+    "t": "'Mordido' é uma forma fofa de dizer.",
+    "c": "Puck"
+  },
+  "20": {
+    "t": "Mas, na realidade, foi mais como 'nhac-croc-rasga-estraçalha-splat'.",
+    "c": "Puck"
+  },
+  "21": {
+    "t": "Com efeitos sonoros desses, eu definitivamente estaria morto. Esse é o tipo de cenário em que eu estaria faltando cinco ou seis braços.",
+    "c": "Subaru"
+  },
+  "22": {
+    "t": "É, então, bem, a empregada de cabelo azul também estava em péssimo estado por causa do dano excessivo.",
+    "c": "Puck"
+  },
+  "23": {
+    "t": "――É verdade! Rem!",
+    "c": "Subaru",
+    "b": [
+      [
+        "Perguntar sobre ela",
+        "A Rem está bem!?"
+      ],
+      [
+        "Expressar ansiedade",
+        "Em péssimo estado... não me diga..."
+      ]
+    ]
+  },
+  "24": {
+    "t": "Ora, ora, acalme-se.",
+    "c": "Puck"
+  },
+  "25": {
+    "t": "No caso dela, os efeitos da transformação Oni significam que seus ferimentos cicatrizam bem rapidamente.",
+    "c": "Puck"
+  },
+  "26": {
+    "t": "Quando ela te trouxe de volta para a vila, você já não tinha nenhuma ferida visível.",
+    "c": "Puck"
+  },
+  "27": {
+    "t": "Entendi... que alívio... Enfim, então a Rem também voltou para a vila.",
+    "c": "Subaru"
+  },
+  "28": {
+    "t": "E as crianças? A maldição foi desfeita?",
+    "c": "Subaru"
+  },
+  "29": {
+    "t": "Isso também já foi resolvido. Betty e eu cuidamos disso perfeitamente, então não há problema nenhum.",
+    "c": "Puck"
+  },
+  "30": {
+    "t": "Subaru, seu julgamento foi certeiro. Palmas, palmas, palmas.",
+    "c": "Puck"
+  },
+  "31": {
+    "t": "A Emilia ficou aqui a noite toda?",
+    "c": "Subaru"
+  },
+  "32": {
+    "t": "Ela se esgotou drenando seu ódio para te tratar. Pode deixar a menina dormir, né?",
+    "c": "Puck"
+  },
+  "33": {
+    "t": "――Vila de Arlam, praça, manhã."
+  },
+  "34": {
+    "t": "Minhas articulações estão doendo, mas de algum jeito consigo me mexer. Devo ir ver como todo mundo está...",
+    "c": "Subaru"
+  },
+  "35": {
+    "t": "Barusu, você acordou.",
+    "c": "Ram"
+  },
+  "36": {
+    "t": "Ram... Olha, sobre aquilo... a respeito da Rem...",
+    "c": "Subaru"
+  },
+  "37": {
+    "t": "Ah...!",
+    "c": "Subaru"
+  },
+  "38": {
+    "t": "E pensar que, tão gravemente ferido, você já implora por comida assim que acorda. Que basiceira.",
+    "c": "Ram"
+  },
+  "39": {
+    "t": "Você pegou \"cachorro\" de ter sido mordido por eles?",
+    "c": "Ram"
+  },
+  "40": {
+    "t": "Que tipo de estado é \"pegar cachorro\", mesmo?",
+    "c": "Subaru"
+  },
+  "41": {
+    "t": "Coma.",
+    "c": "Ram"
+  },
+  "42": {
+    "t": "Suh-foh-hooz!",
+    "c": "Subaru"
+  },
+  "43": {
+    "t": "Ram enfiou na boca de Subaru uma batata saindo fumaça que ela estava segurando."
+  },
+  "44": {
+    "t": "Hah-fuh! Hah-fuh!",
+    "c": "Subaru"
+  },
+  "45": {
+    "t": "Está delicioso, não está?",
+    "c": "Ram"
+  },
+  "46": {
+    "t": "...Eu achei que fosse morrer! Mas estava bom, sim!",
+    "c": "Subaru"
+  },
+  "47": {
+    "t": "Feita na hora... não, cozida no vapor na hora.",
+    "c": "Ram"
+  },
+  "48": {
+    "t": "O que é essa cara de satisfeita!",
+    "c": "Subaru"
+  },
+  "49": {
+    "t": "Sim, sim, eu te dou outra. Então cale a boca e engula.",
+    "c": "Ram"
+  },
+  "50": {
+    "t": "...Bem, sobre a noite passada, vou te agradecer com sinceridade. Bom trabalho.",
+    "c": "Ram",
+    "b": [
+      [
+        "Ser sarcástico",
+        "Você é sempre tão condescendente, até na hora de dizer \"bom trabalho\". Isso é algo que você deva me agradecer?"
+      ],
+      [
+        "Ficar envergonhado",
+        "Para com isso. Fico toda arrepiada quando você me agradece."
+      ]
+    ]
+  },
+  "51": {
+    "t": "Se algum mal atingir os moradores da vila, o senhor será o responsável――",
+    "c": "Ram"
+  },
+  "52": {
+    "t": "Pensando em como as crianças estavam sendo ameaçadas por aquela matilha de Wolgarm, suas ações foram corretas, Barusu.",
+    "c": "Ram"
+  },
+  "53": {
+    "t": "Wolgarm... É esse o nome daquelas Mabestras negras...?",
+    "c": "Subaru"
+  },
+  "54": {
+    "t": "Sim. Mas está tudo bem――",
+    "c": "Ram"
+  },
+  "55": {
+    "t": "Refiz a barreira da floresta que estava se desfazendo, então a vila está segura.",
+    "c": "Ram"
+  },
+  "56": {
+    "t": "Passei a noite inteira patrulhando para garantir que não houvesse problemas na barreira, então não deve haver motivo para se preocupar com Wolgarm atravessando a fronteira até a vila.",
+    "c": "Ram"
+  },
+  "57": {
+    "t": "Então, fique tranquilo.",
+    "c": "Ram"
+  },
+  "58": {
+    "t": "Entendi...!",
+    "c": "Subaru"
+  },
+  "59": {
+    "t": "――Subaru visita as crianças atacadas pelos Wolgarm e fica tranquilo. Porém, Beatrice lhe diz que o próprio problema dele ainda continua..."
+  },
+  "60": {
+    "t": "――Vila de Arlam, praça, manhã."
+  },
+  "61": {
+    "t": "As crianças também parecem bem. Bom, acho que valeu o esforço...",
+    "c": "Subaru"
+  },
+  "62": {
+    "t": "Agora, só falta a Rem――",
+    "c": "Subaru"
+  },
+  "63": {
+    "t": "――! Ei, Betty!",
+    "c": "Subaru"
+  },
+  "64": {
+    "t": "Na verdade, você chegou na hora certa.",
+    "c": "Beatrice"
+  },
+  "65": {
+    "t": "...Ouvi que você ajudou a desfez a maldição das crianças? Obrigado.",
+    "c": "Subaru"
+  },
+  "66": {
+    "t": "...Não foi nada.",
+    "c": "Beatrice"
+  },
+  "67": {
+    "t": "Betty só fez isso porque o Nii-chan pediu, eu acho.",
+    "c": "Beatrice"
+  },
+  "68": {
+    "t": "Mais importante ainda, na verdade eu tenho algo para te contar.",
+    "c": "Beatrice"
+  },
+  "69": {
+    "t": "――Arredores da Vila de Arlam, manhã"
+  },
+  "70": {
+    "t": "Você deu o trabalho de me trazer até aqui. Então, do que se trata?",
+    "c": "Subaru"
+  },
+  "71": {
+    "t": "――Em menos de meio dia, você vai morrer, eu acho.",
+    "c": "Beatrice",
+    "b": [
+      [
+        "Ficar em silêncio",
+        "――"
+      ],
+      [
+        "Agir com surpresa",
+        "Whaaa――!? Você tá me pegando do nada mesmo, néeeeeee!? "
+      ]
+    ]
+  },
+  "72": {
+    "t": "Você não está tão abalado quanto eu pensava. Eu esperava que você choramingasse e chorasse mais, na verdade.",
+    "c": "Beatrice"
+  },
+  "73": {
+    "t": "……Então, você ainda não conseguiu quebrar a maldição?",
+    "c": "Subaru"
+  },
+  "74": {
+    "t": "Quando você foi atacado pela matilha de Mabestras na floresta, outras maldições foram colocadas por cima, eu acho.",
+    "c": "Beatrice"
+  },
+  "75": {
+    "t": "Pode me dizer por que a maldição não pode ser quebrada?",
+    "c": "Subaru"
+  },
+  "76": {
+    "t": "É simples, na verdade. As maldições colocadas em você se acumularam tanto que ficaram complexas demais para serem desfeitas, eu acho.",
+    "c": "Beatrice"
+  },
+  "77": {
+    "t": "As maldições... se acumulam?",
+    "c": "Subaru"
+  },
+  "78": {
+    "t": "Se houvesse só uma maldição, eu poderia rastreá-la e desfazê-la facilmente, eu acho.",
+    "c": "Beatrice"
+  },
+  "79": {
+    "t": "Mas as maldições colocadas em você são como muitos fios embaraçados e embeberrados num caos complexo, na verdade.",
+    "c": "Beatrice"
+  },
+  "80": {
+    "t": "Já entendi que o nível de dificuldade é alto. Mas por que meio dia?",
+    "c": "Subaru"
+  },
+  "81": {
+    "t": "Em meio dia, as Mabestras vão buscar mana e ativar o ritual, eu acho.",
+    "c": "Beatrice"
+  },
+  "82": {
+    "t": "Aquela maldição da Mabestra é do tipo \"drena mana do alvo\", na verdade.",
+    "c": "Beatrice"
+  },
+  "83": {
+    "t": "Em outras palavras, você foi transformado em isca para as Mabestras, eu acho.",
+    "c": "Beatrice",
+    "b": [
+      [
+        "Aceitar",
+        "Então elas atacam as pessoas porque estão com fome. Animais selvagens típicos, é simples assim."
+      ],
+      [
+        "Ficar deprimido",
+        "Minha mana não pode ter um bom gosto..."
+      ]
+    ]
+  },
+  "84": {
+    "t": "Acho que devo ser grato por eles não terem tido fome até agora.",
+    "c": "Subaru"
+  },
+  "85": {
+    "t": "Você não tem medo, eu acho?",
+    "c": "Beatrice"
+  },
+  "86": {
+    "t": "Hã?",
+    "c": "Subaru"
+  },
+  "87": {
+    "t": "Isso que estou te dizendo é uma sentença de morte para você, na verdade.",
+    "c": "Beatrice"
+  },
+  "88": {
+    "t": "Bom, eu estou com medo, mas...",
+    "c": "Subaru"
+  },
+  "89": {
+    "t": "Não acho que você seja maldosa a ponto de vir até aqui só para dar uma sentença de morte, né?",
+    "c": "Subaru"
+  },
+  "90": {
+    "t": "……O que você poderia saber sobre a Betty, eu acho?",
+    "c": "Beatrice"
+  },
+  "91": {
+    "t": "Pelo menos, sinto que já faz quatro vezes mais tempo que eu te conheço do que você imagina.",
+    "c": "Subaru"
+  },
+  "92": {
+    "t": "Não entendo o que você quer dizer. Mas é um fato que as chances de você ser salvo são extremamente baixas, na verdade.",
+    "c": "Beatrice"
+  },
+  "93": {
+    "t": "Vamos ouvir isso, então――essa sua chance remota.",
+    "c": "Subaru"
+  },
+  "94": {
+    "t": "Esta é uma refeição mediada por um ritual. É lógico que, se quem come perde a vida, a refeição é interrompida, eu acho.",
+    "c": "Beatrice"
+  },
+  "95": {
+    "t": "É só isso? Então só preciso derrubar quem me amaldiçoou...",
+    "c": "Subaru"
+  },
+  "96": {
+    "t": "Mas eles são demais para isso.",
+    "c": "Subaru"
+  },
+  "97": {
+    "t": "É por isso também que o Nii-cha está mantendo segredo sobre a maldição para aquela garota, eu acho.",
+    "c": "Beatrice"
+  },
+  "98": {
+    "t": "Você tem razão... Se a Emilia descobrisse, ela com certeza se esforçaria demais.",
+    "c": "Subaru"
+  },
+  "99": {
+    "t": "Eu fico super feliz com isso, mas... é super assustador também.",
+    "c": "Subaru"
+  },
+  "100": {
+    "t": "A dificuldade é seriamente demoníaca. Não tem como, é impossível. Eu desisto――",
+    "c": "Subaru"
+  },
+  "101": {
+    "t": "――Então, você vai desistir?",
+    "c": "Rem"
+  },
+  "102": {
+    "t": "――Não existe outra forma de salvá-la?",
+    "c": "Rem"
+  },
+  "103": {
+    "t": "De repente, uma voz ecoou na mente de Subaru."
+  },
+  "104": {
+    "t": "Não pode ser...",
+    "c": "Subaru"
+  },
+  "105": {
+    "t": "É só isso. O resto depende de você, eu acho.",
+    "c": "Beatrice"
+  },
+  "106": {
+    "t": "Eu definitivamente vou salvar você.",
+    "c": "Rem"
+  },
+  "107": {
+    "t": "……Onde está a Rem?",
+    "c": "Subaru"
+  },
+  "108": {
+    "t": "Beako... Beatrice. Onde está a Rem!?",
+    "c": "Subaru"
+  },
+  "109": {
+    "t": "Se você estivesse no lugar dela, o que você faria, eu acho?",
+    "c": "Beatrice"
+  },
+  "110": {
+    "t": "Eu não posso ignorar o que acabei de ouvir.",
+    "c": "Ram"
+  },
+  "111": {
+    "t": "Ram――――",
+    "c": "Subaru"
+  },
+  "112": {
+    "t": "Srta. Beatrice. Será que a Rem foi para a floresta sozinha...?",
+    "c": "Ram"
+  },
+  "113": {
+    "t": "A Rem precisa... A Rem tem que fazer isso sozinha...",
+    "c": "Rem"
+  },
+  "114": {
+    "t": "Se machucar é... o suficiente apenas para a Rem...",
+    "c": "Rem"
+  },
+  "115": {
+    "t": "Por que... por que a Rem iria tão longe por minha causa!?",
+    "c": "Subaru"
+  },
+  "116": {
+    "t": "Subaru agarrou o braço de Ram para impedi-la enquanto ela tentava sair sem dizer uma palavra."
+  },
+  "117": {
+    "t": "Espere!",
+    "c": "Subaru"
+  },
+  "118": {
+    "t": "Me solte, Barusu. A Ram não tem paciência agora, então não posso ser gentil com você.",
+    "c": "Ram"
+  },
+  "119": {
+    "t": "Se você quer salvar a Rem... e se você me considera pelo menos um pouco como um aliado, me escute. Você sabe onde a Rem está?",
+    "c": "Subaru"
+  },
+  "120": {
+    "t": "Sim, eu sei. Se eu usar minha Clarividência.",
+    "c": "Ram"
+  },
+  "121": {
+    "t": "Clarividência?",
+    "c": "Subaru"
+  },
+  "122": {
+    "t": "É o poder de compartilhar a visão de 'seres que compartilham o mesmo comprimento de onda que a Ram'.",
+    "c": "Ram"
+  },
+  "123": {
+    "t": "Pássaros, insetos, animais... existem muitos seres vivos na floresta.",
+    "c": "Ram"
+  },
+  "124": {
+    "t": "Então é como uma câmera de segurança usando os olhos deles...",
+    "c": "Subaru"
+  },
+  "125": {
+    "t": "De qualquer forma, se isso me permitir encontrar a Rem, é perfeito.",
+    "c": "Subaru"
+  },
+  "126": {
+    "t": "Então, você é o tipo de empregada que sabe lutar?",
+    "c": "Subaru"
+  },
+  "127": {
+    "t": "Em que sentido você está perguntando isso?",
+    "c": "Ram"
+  },
+  "128": {
+    "t": "Quero dizer que vou entrar na floresta com você.",
+    "c": "Subaru"
+  },
+  "129": {
+    "t": "Você pretende me seguir?",
+    "c": "Ram"
+  },
+  "130": {
+    "t": "É. Eu vou ser um peso enorme se uma luta começar, afinal.",
+    "c": "Subaru"
+  },
+  "131": {
+    "t": "Se você espera que eu lute tão bem quanto a Rem quando ela está na forma Oni, isso é impossível.",
+    "c": "Ram"
+  },
+  "132": {
+    "t": "Vocês duas são gêmeas, certo? Se a Rem é uma Oni, isso não significa que você também é?",
+    "c": "Subaru"
+  },
+  "133": {
+    "t": "Diferente da Rem, a Ram é 'sem chifre'.",
+    "c": "Ram"
+  },
+  "134": {
+    "t": "Eu só consigo usar magia de vento de forma um pouco agressiva.",
+    "c": "Ram"
+  },
+  "135": {
+    "t": "Trazer sua irmã de volta significa desistir da sua própria vida, eu acho.",
+    "c": "Beatrice"
+  },
+  "136": {
+    "t": "Você entende isso, eu acho?",
+    "c": "Beatrice"
+  },
+  "137": {
+    "t": "Isso é um pouco diferente, deixe-me corrigir você.",
+    "c": "Subaru"
+  },
+  "138": {
+    "t": "Se acostumar a morrer e criar o hábito de desistir é patético. A vida é preciosa, você só tem uma.",
+    "c": "Subaru"
+  },
+  "139": {
+    "t": "Eu percebi isso porque vocês lutaram tanto para me manter seguindo em frente.",
+    "c": "Subaru"
+  },
+  "140": {
+    "t": "É por isso que eu vou lutar, mesmo que seja feio.",
+    "c": "Subaru"
+  },
+  "141": {
+    "t": "Vamos conseguir dar a volta por cima. Já conseguimos mudar as coisas a partir de um estado tão terrível.",
+    "c": "Subaru"
+  },
+  "142": {
+    "t": "Eu sou ganancioso, então vou ser eu mesmo — eu simplesmente não consigo evitar querer ver o desfecho onde eu ainda estou por perto.",
+    "c": "Subaru"
+  },
+  "143": {
+    "t": "Vamos lá, vamos ter um confronto final. Pode vir, Destino!",
+    "c": "Subaru"
+  },
+  "144": {
+    "t": "Espere, é realmente delicioso?",
+    "c": "Subaru"
+  },
+  "145": {
+    "t": "Você está sendo descaradamente falso, na verdade. Pessoas que estão verdadeiramente abaladas não agem surpresas de uma maneira tão exagerada, eu acho.",
+    "c": "Beatrice"
+  },
+  "146": {
+    "t": "Isso só significa que você trouxe isso para si mesmo.",
+    "c": "Ram"
+  },
+  "147": {
+    "t": "Você deveria realmente ouvir as pessoas até o fim.",
+    "c": "Puck"
+  },
+  "82622": {
+    "t": "…*Inspira*…",
+    "c": "Emilia"
+  }
+}

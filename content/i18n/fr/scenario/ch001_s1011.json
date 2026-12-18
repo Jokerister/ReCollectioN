@@ -1,0 +1,407 @@
+{
+  "19435": {
+    "t": "――――.",
+    "c": "Subaru"
+  },
+  "1": {
+    "t": "—Subaru a réussi à duper Elsa et à l'éloigner de la maison du butin. Il était survolté à l'idée de pouvoir néguler enfin l'achat de l'insigne en toute tranquillité."
+  },
+  "2": {
+    "t": "—Boutique de bric-à-brac, le soir"
+  },
+  "3": {
+    "t": "Bon sang, elle est en retard. L'heure convenue est déjà passée.",
+    "c": "Felt"
+  },
+  "4": {
+    "t": "C'est bien ce que je te dis, elle ne viendra probablement pas. Lâche l'affaire et négocie avec moi.",
+    "c": "Subaru"
+  },
+  "5": {
+    "t": "Comme si je pouvais faire ça. C'est une question de réputation.",
+    "c": "Felt"
+  },
+  "6": {
+    "t": "Ce n'est pas parce que les conditions sont un peu meilleures que je peux trahir un accord passé.",
+    "c": "Felt"
+  },
+  "7": {
+    "t": "Quelle reputation a une voleuse, au juste... ? Et puis, je te le dis, Elsa ne vient plus.",
+    "c": "Subaru"
+  },
+  "8": {
+    "t": "Tu as dit quelque chose ?",
+    "c": "Felt"
+  },
+  "9": {
+    "t": "Ahem ! Rien ! Bref, il est temps, non ? Tu as assez rempli ton devoir, non ?",
+    "c": "Subaru"
+  },
+  "10": {
+    "t": "Le garçon a raison. Si elle compte la faire attendre aussi longtemps, elle a rempli son obligation.",
+    "c": "Le vieux Rom"
+  },
+  "11": {
+    "t": "Bien vu ! Tu vois, le vieux Rom dit la même chose...",
+    "c": "Subaru"
+  },
+  "12": {
+    "t": "Tch, d'accord. Peu importe. Négocions donc, mon grand.",
+    "c": "Felt"
+  },
+  "13": {
+    "t": "Hein ?",
+    "c": "Subaru"
+  },
+  "14": {
+    "t": "Whoa, mais... On dirait qu'elle est arrivée au tout dernier moment.",
+    "c": "Felt"
+  },
+  "15": {
+    "t": "(I-impossible, Elsa !? Elle est revenue !?)",
+    "c": "Subaru"
+  },
+  "16": {
+    "t": "(Si c'est le cas, elle a sûrement découvert que j'ai menti. C'est mauvais, mauvais, mauvais, mauvais, mauvais !)",
+    "c": "Subaru"
+  },
+  "17": {
+    "t": "Ne l'ouvre pas ! Tu vas te faire tuer !!",
+    "c": "Subaru"
+  },
+  "18": {
+    "t": "—Tuer... Je ne ferais pas un truc aussi flippant d'entrée de jeu.",
+    "c": "Fille aux cheveux argentés"
+  },
+  "19": {
+    "t": "Vous êtes... !",
+    "c": "Subaru"
+  },
+  "20": {
+    "t": "—? Tu es qui, toi ? Tu me connais ?",
+    "c": "Fille aux cheveux argentés"
+  },
+  "21": {
+    "t": "Euh, c'est une longue histoire...",
+    "c": "Subaru"
+  },
+  "22": {
+    "t": "Bon ! Je t'ai enfin retrouvé ! Ne t'inquiète pas. L'insigne que tu cherchais est...",
+    "c": "Subaru"
+  },
+  "23": {
+    "t": "Cet insigne — !",
+    "c": "Fille aux cheveux argentés"
+  },
+  "24": {
+    "t": "Je ne sais pas qui tu es, mais si tu es là, c'est que tu es quelqu'un de mauvais !",
+    "c": "Fille aux cheveux argentés",
+    "b": [
+      [
+        "Calme-toi",
+        "Hé, calme-toi !"
+      ],
+      [
+        "Écoute-moi",
+        "Non, non, à vrai dire, je suis..."
+      ]
+    ]
+  },
+  "25": {
+    "t": "N'essaie pas de me faire baisser la garde avec des phrases comme ça !",
+    "c": "Fille aux cheveux argentés"
+  },
+  "26": {
+    "t": "Hé ! Ne vous énervez pas tout seuls, là !",
+    "c": "Felt"
+  },
+  "27": {
+    "t": "Et puis, qui vous prenez-vous, à vous entrer chez les gens sans frapper ? Vous avez donc aucun sens commun ?",
+    "c": "Felt"
+  },
+  "28": {
+    "t": "C'est pas vraiment ta maison, quand même.",
+    "c": "Le vieux Rom"
+  },
+  "29": {
+    "t": "J-Je m'excuse d'être entrée sans permission.",
+    "c": "Fille aux cheveux argentés"
+  },
+  "30": {
+    "t": "Mais ça devrait valoir pour vous aussi, d'avoir volé un objet si important pour quelqu'un d'autre ?",
+    "c": "Fille aux cheveux argentés",
+    "b": [
+      [
+        "Restons calmes",
+        "Hé Felt, s'il te plaît, ne complique pas les choses."
+      ],
+      [
+        "Rends l'insigne",
+        "On en a déjà parlé, Felt. Rends-lui simplement l'insigne."
+      ]
+    ]
+  },
+  "31": {
+    "t": "C'est moi qu'on a cambriolée sans prévenir ! Comment je pourrais ne pas être énervée !",
+    "c": "Felt"
+  },
+  "32": {
+    "t": "Je comprends pas vraiment, mais... si vous voulez vous battre, faites-le quand je suis pas là !",
+    "c": "Fille aux cheveux argentés"
+  },
+  "33": {
+    "t": "S'il te plaît, écoute-moi !",
+    "c": "Subaru"
+  },
+  "34": {
+    "t": "Non, je n'ai plus rien à dire à un voleur !",
+    "c": "Fille aux cheveux argentés"
+  },
+  "35": {
+    "t": "Cette posture... C-calm-toi — !!",
+    "c": "Subaru"
+  },
+  "36": {
+    "t": "Assez parlé ! Puck, tu peux le faire ?",
+    "c": "Fille aux cheveux argentés"
+  },
+  "37": {
+    "t": "Je suis un peu somnolente, mais ça va. Bon, terminons ça vite.",
+    "c": "Puck"
+  },
+  "38": {
+    "t": "Attends, attends, attends ! Ne sois pas précipitée !!",
+    "c": "Subaru"
+  },
+  "39": {
+    "t": "Felt ! Vieux Rom ! Cachez-vous !!",
+    "c": "Subaru"
+  },
+  "40": {
+    "t": "Q-Qu'est-ce que c'est que ça !!",
+    "c": "Le vieux Rom"
+  },
+  "41": {
+    "t": "Waaaaah !!",
+    "c": "Felt"
+  },
+  "42": {
+    "t": "Gyaaaaaah !!",
+    "c": "Subaru"
+  },
+  "43": {
+    "t": "—Subaru fut traité en plein vilain par la jeune fille aux cheveux d'argent. Même s'il s'est senti seul de ne pas même avoir pu lui demander son nom, il a été subjugué par son allure digne."
+  },
+  "44": {
+    "t": "—Boutique de bric-à-brac, le soir"
+  },
+  "45": {
+    "t": "Aïe... Elle m'a vraiment tapé fort...",
+    "c": "Subaru"
+  },
+  "46": {
+    "t": "Cette gamine, c'était une utilisatrice d'esprits. Bon sang, on a bien pris unerousse.",
+    "c": "Le vieux Rom"
+  },
+  "47": {
+    "t": "Ça fait mal, c'est affreux, c'est pas une blague ! Quel désastre...",
+    "c": "Felt",
+    "b": [
+      [
+        "Voir le bon côté",
+        "Bon, au moins on n'est pas morts... Voyons ça comme ça ?"
+      ],
+      [
+        "Pleurer sa malchance",
+        "Tu me dis ça... Et de penser que je me ferais tabasser aussi..."
+      ]
+    ]
+  },
+  "48": {
+    "t": "Hein ? Tu la défends ? Mon plan a été complètement fichu, alors me taken pas pour un jouet.",
+    "c": "Felt"
+  },
+  "49": {
+    "t": "A-Attends ! Sa présence ici si tôt, c'était inattendu pour moi aussi !",
+    "c": "Subaru"
+  },
+  "50": {
+    "t": "Alors, en résumé, tu connaissais cette gamine ?",
+    "c": "Le vieux Rom",
+    "b": [
+      [
+        "Pleurer son sort",
+        "Pff, si seulement elle s'était souvenue de moi..."
+      ],
+      [
+        "Répondre à la question",
+        "Je reconnaissais son visage. Mais le nom qu'elle m'a donné a l'air d'être un faux..."
+      ]
+    ]
+  },
+  "51": {
+    "t": "À quoi bon cette tête renfrognée ? C'est moi qui devrais pleurer, là.",
+    "c": "Le vieux Rom"
+  },
+  "52": {
+    "t": "Bref, cet insigne a l'air d'avoir été un objet emmerdant. Oublie vite toute idée de faire un profit.",
+    "c": "Le vieux Rom"
+  },
+  "53": {
+    "t": "On dirait bien. Merde, on s'est fait avoir.",
+    "c": "Felt"
+  },
+  "54": {
+    "t": "J'ai aussi donné du fil à retordre au vieux Rom, et j'en ai assez de ce type.",
+    "c": "Felt"
+  },
+  "55": {
+    "t": "Eh, moi ?",
+    "c": "Subaru"
+  },
+  "56": {
+    "t": "Du coup, tu pourrais pas juste nous laisser la paix ?",
+    "c": "Felt",
+    "b": [
+      [
+        "Rationaliser la perte",
+        "Non, j'ai récupéré mon téléphone, et toi t'as pas perdu tant que ça, non ?"
+      ],
+      [
+        "Résister fermement",
+        "Me prends pas pour le seul méchant ! Tu as bien vu que j'ai vécu la même chose !"
+      ]
+    ]
+  },
+  "57": {
+    "t": "Ce type m'est aussi inutile ! Qui sait quels ennuis il va nous amener ensuite !",
+    "c": "Felt"
+  },
+  "58": {
+    "t": "Je l'ai dit, l'arrivée de cette gamine, c'était totalement imprévu !",
+    "c": "Subaru"
+  },
+  "59": {
+    "t": "Et puis, ça a mal tourné uniquement parce que je suis intervenu, tu vois ?",
+    "c": "Subaru"
+  },
+  "60": {
+    "t": "Ça a mal tourné, comment ça ! C'est un désastre total !",
+    "c": "Felt"
+  },
+  "61": {
+    "t": "Bref, je ne veux plus jamais avoir le moindre rapport avec vous !",
+    "c": "Felt"
+  },
+  "62": {
+    "t": "D'habitude, je te ferais payer les dégâts de la boutique, mais je pense comme Felt.",
+    "c": "Le vieux Rom"
+  },
+  "63": {
+    "t": "Beuh... quel ingrat... ! C'est moi qui vous ai sauvé la vie... !",
+    "c": "Subaru"
+  },
+  "64": {
+    "t": "Arrête de dire de la foutaise ! Sors d'ici avant que je pète les plombs !",
+    "c": "Felt"
+  },
+  "65": {
+    "t": "Non, tu es déjà en train de perdre les pétales !",
+    "c": "Subaru"
+  },
+  "66": {
+    "t": "Si tu sais ça, alors sors d'ici tout de suite !!",
+    "c": "Felt"
+  },
+  "67": {
+    "t": "Maudit soit tout !!",
+    "c": "Subaru"
+  },
+  "68": {
+    "t": "—Quartier pauvre, nuit"
+  },
+  "69": {
+    "t": "Soupir...",
+    "c": "Subaru"
+  },
+  "70": {
+    "t": "Comment en suis-je arrivé là... !",
+    "c": "Subaru"
+  },
+  "71": {
+    "t": "Où est-ce que j'ai bien pu foirer ?",
+    "c": "Subaru"
+  },
+  "72": {
+    "t": "Je dois faire quoi, maintenant ? Je n'ai même plus d'objectif...",
+    "c": "Subaru"
+  },
+  "73": {
+    "t": "J'ai perdu mon but, et je n'ai aucun pouvoir d'« autre-monde ». Mon équipement de départ est pathétique. Même un mauvais jeu aurait de meilleurs objets...",
+    "c": "Subaru"
+  },
+  "74": {
+    "t": "Attends, j'ai bien un équipement correct !",
+    "c": "Subaru"
+  },
+  "75": {
+    "t": "Si je vends ce téléphone, je devrais pouvoir vivre un bon moment !",
+    "c": "Subaru"
+  },
+  "76": {
+    "t": "Non, ça ne marchera pas. Même si ça passe pour l'instant, je finirai par crever de faim...",
+    "c": "Subaru"
+  },
+  "77": {
+    "t": "Impossible qu'on vienne me sauver par hasard. Je dois me résoudre à vivre dans ce monde.",
+    "c": "Subaru"
+  },
+  "78": {
+    "t": "Dans ce cas, il faut que je trouve un genre de boulot...",
+    "c": "Subaru"
+  },
+  "79": {
+    "t": "Sauf que je ne sais même pas lire ni écrire la langue de ce monde. Se faire embaucher va être assez compliqué...",
+    "c": "Subaru"
+  },
+  "80": {
+    "t": "Non, dans un cas pareil, la théorie, c'est d'utiliser ses connaissances modernes pour faire de l'argent, non ?",
+    "c": "Subaru"
+  },
+  "81": {
+    "t": "Heureusement, j'ai de quoi servir de capital ! Alors, avec quoi faire de l'argent ?",
+    "c": "Subaru"
+  },
+  "82": {
+    "t": "Quelque chose qui colle à mes connaissances, qui est réalisable, et que les gens de ce monde accepteraient...",
+    "c": "Subaru"
+  },
+  "83": {
+    "t": "Haha, rien qu'à y penser, je m'excite !",
+    "c": "Subaru"
+  },
+  "84": {
+    "t": "Et attends de voir ! Cette fois, je vais vivre la vie de rêve dans un autre monde !!",
+    "c": "Subaru"
+  },
+  "85": {
+    "t": "Et alors, si on était dans le même bateau ! C'est toi qui as causé tout ce problème au départ !",
+    "c": "Felt"
+  },
+  "86": {
+    "t": "Cela dit, ils ne semblaient pas savoir qui tu étais.",
+    "c": "Le vieux Rom"
+  },
+  "87": {
+    "t": "Ne fais pas l'autruche. Ce type a été attiré ici par toi, non ?",
+    "c": "Felt"
+  },
+  "88": {
+    "t": "Tu avais dit que c'était réglé, mais ne me dis pas que tu es complice de cette femme !? Tout ce marché n'était qu'un moyen de gagner du temps, n'est-ce pas ?",
+    "c": "Felt"
+  },
+  "89": {
+    "t": "Désolée, mais je n'ai pas le temps d'entendre les histoires d'un voleur !",
+    "c": "Fille aux cheveux argentés"
+  }
+}

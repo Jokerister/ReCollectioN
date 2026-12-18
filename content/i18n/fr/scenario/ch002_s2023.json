@@ -1,0 +1,567 @@
+{
+  "50075": {
+    "t": "…………",
+    "c": "Meilii"
+  },
+  "56107": {
+    "t": "……？",
+    "c": "Subaru"
+  },
+  "17273": {
+    "t": "――",
+    "c": "Emilia"
+  },
+  "33107": {
+    "t": "――？",
+    "c": "Subaru"
+  },
+  "1": {
+    "t": "—Subaru est arrivé au village d'Arlam, près du manoir de Roswaal, accompagné de Rem. Il est motivé, persuadé que ce voyage lui servira aussi de repérage pour son rendez-vous avec Emilia, mais..."
+  },
+  "2": {
+    "t": "—Marché du village d'Arlam, en journée"
+  },
+  "3": {
+    "t": "...Mais c'est bien de pouvoir repérer un lieu de rendez-vous avant de faire la promesse, non ?",
+    "c": "Subaru"
+  },
+  "4": {
+    "t": "Repérage des sites pittoresques et des champs de fleurs, terminé ! Voyons un peu...",
+    "c": "Subaru"
+  },
+  "5": {
+    "t": "Subaru !",
+    "c": "Dine"
+  },
+  "6": {
+    "t": "Il est encore là !",
+    "c": "Mild"
+  },
+  "7": {
+    "t": "Il refait sa drôle de tête !",
+    "c": "Lucas"
+  },
+  "8": {
+    "t": "Je dois vraiment faire attention à ce qu'ils ne me repèrent pas...",
+    "c": "Subaru"
+  },
+  "9": {
+    "t": "Comment ça, « qu'ils ne te repèrent pas » ?",
+    "c": "Dine"
+  },
+  "10": {
+    "t": "On joue à cache-cache ?",
+    "c": "Mild"
+  },
+  "11": {
+    "t": "Tu as fait pipi au lit ?",
+    "c": "Lucas"
+  },
+  "12": {
+    "t": "Gah ! Calmez-vous, les garnements ! On s'est pas bien amusés ensemble tout à l'heure, non ?!",
+    "c": "Subaru"
+  },
+  "13": {
+    "t": "Jouez encore avec nous !",
+    "c": "Dine"
+  },
+  "14": {
+    "t": "On veut jouer, on veut jouer !",
+    "c": "Mild"
+  },
+  "15": {
+    "t": "Va changer ton pantalon !",
+    "c": "Lucas"
+  },
+  "16": {
+    "t": "Écoutez-moi bien. La prochaine fois, je reviens ici en rendez-vous. Alors, essayez de faire attention à la situation.",
+    "c": "Subaru"
+  },
+  "17": {
+    "t": "Ah, mais ce petit animal là-bas, lui, a le droit de se rouler par terre avec Emilia-tan.",
+    "c": "Subaru"
+  },
+  "18": {
+    "t": "Crocc !",
+    "c": "puppy"
+  },
+  "19": {
+    "t": "Yaaaah ! Pas encore !!",
+    "c": "Subaru"
+  },
+  "20": {
+    "t": "Subaru-kun, désolée de vous avoir fait attendre. Allez-vous bien ?",
+    "c": "Rem"
+  },
+  "21": {
+    "t": "Ouais, ça va, ça va. Rem-rin, tes courses sont terminées aussi ?",
+    "c": "Subaru"
+  },
+  "22": {
+    "t": "Oui, tout s'est très bien passé.",
+    "c": "Rem"
+  },
+  "23": {
+    "t": "Très bien, alors, à plus. Ciao !",
+    "c": "Subaru"
+  },
+  "24": {
+    "t": "Hein, tu pars déjà ?",
+    "c": "Dine"
+  },
+  "25": {
+    "t": "Non, reste !",
+    "c": "Mild"
+  },
+  "26": {
+    "t": "T'as même une maison où rentrer, toi ?",
+    "c": "Lucas"
+  },
+  "27": {
+    "t": "Subaru-kun, tu étais plutôt populaire, non ?",
+    "c": "Rem"
+  },
+  "28": {
+    "t": "J'ai toujours eu cette constitution qui fait que les gamins m'apprécient, pour une raison inconnue.",
+    "c": "Subaru"
+  },
+  "29": {
+    "t": "Les enfants sont comme des animaux : ils classent les gens selon leur caractère. D'instinct, ils savent si quelqu'un est quelqu'un sur qui ils peuvent regarder de haut ou non.",
+    "c": "Rem",
+    "b": [
+      [
+        "Se fâcher",
+        "Ces garnements... Ils manquent cruellement de respect."
+      ],
+      [
+        "Chercher des excuses",
+        "Non, non, non, ils m'apprécient sincèrement. Tout le monde est simplement fasciné par la sincérité qui débordede de moi !"
+      ]
+    ]
+  },
+  "30": {
+    "t": "As-tu montré aux enfants quoi que ce soit digne de respect, Subaru-kun ?",
+    "c": "Rem"
+  },
+  "31": {
+    "t": "C'est juste, ce que tu dis ! Mais je ne pense pas non plus qu'ils me regardent de haut dès le départ...",
+    "c": "Subaru"
+  },
+  "32": {
+    "t": "Ram saurait sûrement bien gérer ce genre de situation, non ?",
+    "c": "Subaru"
+  },
+  "33": {
+    "t": "Onee-sama est formidable, n'est-ce pas ?",
+    "c": "Rem"
+  },
+  "34": {
+    "t": "Je suis désolée, je n'ai aucune idée de ce dont vous parlez.",
+    "c": "Rem"
+  },
+  "35": {
+    "t": "C'était direct !",
+    "c": "Subaru"
+  },
+  "36": {
+    "t": "Bon, j'en ai conscience, quand même. Ram saurait sûrement bien gérer ce genre de situation, non ?",
+    "c": "Subaru"
+  },
+  "37": {
+    "t": "Onee-sama est formidable, n'est-ce pas ?",
+    "c": "Rem"
+  },
+  "38": {
+    "t": "Franchement, avec son caractère à Ram, j'ai l'impression que ça créerait des frictions assez souvent.",
+    "c": "Subaru"
+  },
+  "39": {
+    "t": "Son absence de crainte fait aussi partie du charme de Onee-sama.",
+    "c": "Rem"
+  },
+  "40": {
+    "t": "Serait impossible pour Rem.",
+    "c": "Rem"
+  },
+  "41": {
+    "t": "D'ailleurs, où en est ton étude, Subaru-kun ?",
+    "c": "Rem"
+  },
+  "42": {
+    "t": "Disons que ça avance régulièrement. Ram m'enseigne pas mal de choses, en réalité.",
+    "c": "Subaru"
+  },
+  "43": {
+    "t": "Cela dit, j'aimerais bien qu'elle ne s'endorme pas en plein milieu sur le lit, ça tue vraiment ma motivation.",
+    "c": "Subaru"
+  },
+  "44": {
+    "t": "Onee-sama agit ainsi exprès, pour essayer de stimuler ta motivation, Subaru-kun.",
+    "c": "Rem"
+  },
+  "45": {
+    "t": "C'est quoi, cette confiance aveugle en ta sœur ? Elle dépasse les bornes.",
+    "c": "Subaru"
+  },
+  "46": {
+    "t": "C'est vraiment oni-gakari (démoniaquement divin).",
+    "c": "Subaru"
+  },
+  "47": {
+    "t": "Oni-gakari... ?",
+    "c": "Rem"
+  },
+  "48": {
+    "t": "C'est la version « oni » de « kami-gakari » (divin). « Oni-gakari » — ça ne te semble pas cool ?",
+    "c": "Subaru"
+  },
+  "49": {
+    "t": "Tu aimes les oni ?",
+    "c": "Rem"
+  },
+  "50": {
+    "t": "Peut-être plus que les dieux. Parce que les dieux, en gros, ils ne font rien pour toi, mais...",
+    "c": "Subaru"
+  },
+  "51": {
+    "t": "Apparemment, si tu parles de tes perspectives d'avenir à un oni, il se moque avec toi ?",
+    "c": "Subaru"
+  },
+  "52": {
+    "t": "On dit que si tu parles de l'année prochaine, il se moque jusqu'au bout...",
+    "c": "Subaru"
+  },
+  "53": {
+    "t": "Hehe.",
+    "c": "Rem",
+    "b": [
+      [
+        "Noter en dollars",
+        "Ce sourire vaut un million de dollars."
+      ],
+      [
+        "Noter en volts",
+        "Ce sourire vaut un million de volts !"
+      ]
+    ]
+  },
+  "54": {
+    "t": "Je vais le dire à Emilia-sama.",
+    "c": "Rem"
+  },
+  "55": {
+    "t": "Ce n'était pas de la drague, ça !?",
+    "c": "Subaru"
+  },
+  "56": {
+    "t": "—La quatrième nuit depuis le début du travail de Subaru. La personne qui l'a aidé pour l'étude de la calligraphie était quelqu'un d'inattendu..."
+  },
+  "57": {
+    "t": "—Chambre de Subaru, la nuit"
+  },
+  "58": {
+    "t": "Calme-toi, calme-toi, mon cœur... !",
+    "c": "Subaru"
+  },
+  "59": {
+    "t": "—Alors, comme Ram et Rem ont dit qu'elles ne pouvaient pas se montrer chez toi ce soir,",
+    "c": "Emilia"
+  },
+  "60": {
+    "t": "j'ai pris le relais comme surveillante de tes études. Mais je ne peux pas faire grand-chose.",
+    "c": "Emilia"
+  },
+  "61": {
+    "t": "E-je suis en train d'écrire et d'apprendre par cœur les caractères de base « I »... !",
+    "c": "Subaru"
+  },
+  "62": {
+    "t": "Hein. Tu te concentres vraiment plus sur tes études que je ne pensais, Subaru.",
+    "c": "Emilia"
+  },
+  "63": {
+    "t": "E-euh, ce livre de contes est destiné aux enfants et il est écrit presque entièrement en caractères « I », alors...",
+    "c": "Subaru"
+  },
+  "64": {
+    "t": "Être capable de le lire, c'est mon objectif pour l'instant.",
+    "c": "Subaru"
+  },
+  "65": {
+    "t": "D-de toute façon, euh... !",
+    "c": "Subaru"
+  },
+  "66": {
+    "t": "Hm ?",
+    "c": "Emilia"
+  },
+  "67": {
+    "t": "...La lune est belle, n'est-ce pas ?",
+    "c": "Subaru"
+  },
+  "68": {
+    "t": "Eh ?",
+    "c": "Emilia"
+  },
+  "69": {
+    "t": "—Non, attends, ce n'est pas ça !",
+    "c": "Subaru"
+  },
+  "70": {
+    "t": "Euh, j'ai une faveur à te demander, Emilia-tan. Tu m'écoutes ?",
+    "c": "Subaru"
+  },
+  "71": {
+    "t": "Je me suis donné du mal jusqu'à aujourd'hui, et je continuerai demain, donc je veux une récompense. Alors...",
+    "c": "Subaru"
+  },
+  "72": {
+    "t": "On part en rendez-vous amoureux !",
+    "c": "Subaru"
+  },
+  "73": {
+    "t": "...Un rendez-vous amoureux ? On y fait quoi, déjà ?",
+    "c": "Emilia"
+  },
+  "74": {
+    "t": "Heh. Quand un homme et une femme sortent ensemble, rien qu'à deux, c'est déjà un rendez-vous amoureux.",
+    "c": "Subaru"
+  },
+  "75": {
+    "t": "Ce qui se passe pendant ce moment-là, seule la déesse de l'amour le sait.",
+    "c": "Subaru"
+  },
+  "76": {
+    "t": "Alors, tu es sorti en rendez-vous amoureux avec Rem aujourd'hui, Subaru ?",
+    "c": "Emilia"
+  },
+  "77": {
+    "t": "Whoa, une contre-attaque inattendue ! Pas de comptage ! Je t'en prie, pas de comptage !",
+    "c": "Subaru"
+  },
+  "78": {
+    "t": "Je comprends que tu veuilles qu'on sorte ensemble, mais où comptes-tu m'emmener ?",
+    "c": "Emilia"
+  },
+  "79": {
+    "t": "En fait, il y a un chien super mignon dans un village pas loin. Et il y a aussi des champs de fleurs.",
+    "c": "Subaru"
+  },
+  "80": {
+    "t": "Je veux absolument capturer à jamais, avec mon « Météore », la performance que tu feras parmi les fleurs en fleurs.",
+    "c": "Subaru"
+  },
+  "81": {
+    "t": "Hmm... Un village, hein ?",
+    "c": "Emilia"
+  },
+  "82": {
+    "t": "Le chien est super mignon, on y va !",
+    "c": "Subaru"
+  },
+  "83": {
+    "t": "Mais je pourrais te causer des ennuis, Subaru. Et aux villageois aussi...",
+    "c": "Emilia",
+    "b": [
+      [
+        "Les enfants",
+        "Les enfants et tout le monde sont innocents, c'est comme une petite armée d'anges, on y va !"
+      ],
+      [
+        "Les champs de fleurs",
+        "Les champs de fleurs sont aussi super colorés et magnifiques !"
+      ]
+    ]
+  },
+  "84": {
+    "t": "...Oh, d'accord. Je n'ai pas le choix. J'accepte d'y aller avec toi.",
+    "c": "Emilia"
+  },
+  "85": {
+    "t": "—Sérieusement !?",
+    "c": "Subaru"
+  },
+  "86": {
+    "t": "Je ne comprends pas vraiment ce que tu dis, mais bon. Oh, je n'ai pas le choix. J'accepte d'y aller avec toi.",
+    "c": "Emilia"
+  },
+  "87": {
+    "t": "—Sérieusement !?",
+    "c": "Subaru"
+  },
+  "88": {
+    "t": "Si c'est ce qu'il faut pour que tu te mettes au travail dès demain, je bien sûr que oui.",
+    "c": "Emilia"
+  },
+  "89": {
+    "t": "...O-oui ! Génial !",
+    "c": "Subaru"
+  },
+  "90": {
+    "t": "Je suis sûre qu'il fera beau demain.",
+    "c": "Emilia"
+  },
+  "91": {
+    "t": "Ouais. Et ce sera un jour que je n'oublierai jamais.",
+    "c": "Subaru"
+  },
+  "92": {
+    "t": "Subaru, tu recommences...",
+    "c": "Emilia"
+  },
+  "93": {
+    "t": "Hm ?",
+    "c": "Subaru"
+  },
+  "94": {
+    "t": "À l'instant, tu...",
+    "c": "Emilia"
+  },
+  "95": {
+    "t": "...Non, ce n'est rien.",
+    "c": "Emilia"
+  },
+  "96": {
+    "t": "Quand tu commences une phrase puis que tu t'arrêtes, ça met un mec super nerveux, tu sais ?",
+    "c": "Subaru"
+  },
+  "97": {
+    "t": "Eh bien, Subaru-kun le majordome. Donne-toi à fond.",
+    "c": "Emilia"
+  },
+  "98": {
+    "t": "Les récompenses ne sont réservées qu'à ceux qui travaillent dur, donc c'est bien une récompense.",
+    "c": "Emilia"
+  },
+  "99": {
+    "t": "――Chambre de Subaru, en pleine nuit"
+  },
+  "100": {
+    "t": "Bon, alors, face à face, le Destin. Je ne vais definitely pas dormir cette nuit.",
+    "c": "Subaru"
+  },
+  "101": {
+    "t": "Je vais tenir jusqu'au matin de notre promesse, comme ça――",
+    "c": "Subaru"
+  },
+  "102": {
+    "t": "(Avec un cœur qui bat aussi fort, aucune chance que je dorme. C'est ça, le sentiment d'attendre autant un rendez-vous avec Emilia ?)",
+    "c": "Subaru"
+  },
+  "103": {
+    "t": "Hé, hé, je suis donc un écolier incapable de dormir la veille d'une sortie scolaire ? Ça me rappelle quand j'ai dormi trop longtemps le jour du voyage... C'est pas ça, en fait.",
+    "c": "Subaru"
+  },
+  "104": {
+    "t": "Je n'ai pas vraiment eu le temps de rejouer la boucle précédente, mais...",
+    "c": "Subaru"
+  },
+  "105": {
+    "t": "Je me suis bien entendu avec Ram et Rem, donc en fait, c'est mieux qu'avant, non ?",
+    "c": "Subaru"
+  },
+  "106": {
+    "t": "...Et aussi, si j'ai un regret, c'est de ne pas avoir fait mes adieux à Beatrice cette fois.",
+    "c": "Subaru"
+  },
+  "107": {
+    "t": "On s'insultait juste dès qu'on se croisait, mais j'aurais peut-être au moins dû la remercier.",
+    "c": "Subaru"
+  },
+  "108": {
+    "t": "...Q-quoi c'est que ça ?",
+    "c": "Subaru"
+  },
+  "109": {
+    "t": "Son cœur s'est mis à battre plus fort encore. Sa peau s'est couverte de chair de poule de tout son corps, et ses dents se sont mises à claquer. Son corps était froid jusqu'aux os, et tremblait sans contrôle."
+  },
+  "110": {
+    "t": "J-j'ai horriblement froid...",
+    "c": "Subaru"
+  },
+  "111": {
+    "t": "C'est mauvais, qu'est-ce que c'est que ça ?",
+    "c": "Subaru"
+  },
+  "112": {
+    "t": "...Ugh !",
+    "c": "Subaru"
+  },
+  "113": {
+    "t": "Gah... ugh, ugh... ! Uwaaa... !",
+    "c": "Subaru"
+  },
+  "114": {
+    "t": "Il s'est vidé l'estomac à cause d'une nausée soudaine, mais la léthargie qui attaquait tout son corps n'a fait qu'augmenter."
+  },
+  "115": {
+    "t": "S-s'il vous plaît, quelqu'un... !",
+    "c": "Subaru"
+  },
+  "116": {
+    "t": "Que se passe-t-il donc ? Subaru se retourne avec son corps tremblant pour demander de l'aide et quitte sa chambre."
+  },
+  "117": {
+    "t": "――Couloir du manoir Roswaal, en pleine nuit"
+  },
+  "118": {
+    "t": "Ugh... ah, hah... hah... !!",
+    "c": "Subaru"
+  },
+  "119": {
+    "t": "Quelqu'un... à mon secours... !",
+    "c": "Subaru"
+  },
+  "120": {
+    "t": "Ugh... !",
+    "c": "Subaru"
+  },
+  "121": {
+    "t": "Après avoir vomi à plusieurs reprises, Subaru avance à quatre pattes."
+  },
+  "122": {
+    "t": "Il ne parvenait plus à réfléchir clairement, et seule l'image d'une jeune fille se formait dans son esprit."
+  },
+  "123": {
+    "t": "Emi...lia... !",
+    "c": "Subaru"
+  },
+  "124": {
+    "t": "Emilia...",
+    "c": "Subaru"
+  },
+  "125": {
+    "t": "Il devait rejoindre Emilia. Un sens de la mission, un sens du devoir et des émotions qu'il n'aurait pu mettre en mots poussaient Subaru en avant."
+  },
+  "126": {
+    "t": "――? Une ch...aîne... ?",
+    "c": "Subaru"
+  },
+  "127": {
+    "t": "Ugaaaaah !",
+    "c": "Subaru"
+  },
+  "128": {
+    "t": "Au moment où il crut entendre un son métallique aigu, le corps de Subaru fut envoyé en l'air par quelque chose."
+  },
+  "129": {
+    "t": "Q-quoi... ?",
+    "c": "Subaru"
+  },
+  "130": {
+    "t": "――Huh ?",
+    "c": "Subaru"
+  },
+  "131": {
+    "t": "Agaaaaaah !",
+    "c": "Subaru"
+  },
+  "132": {
+    "t": "(Ça fait mal, ça fait mal, ça fait mal, ça fait mal――. Non, je suis en train de mourir, je meurs, je meurs, je ne veux pas mourir, je ne veux pas――)",
+    "c": "Subaru"
+  },
+  "84386": {
+    "t": "O...",
+    "c": "Subaru"
+  }
+}

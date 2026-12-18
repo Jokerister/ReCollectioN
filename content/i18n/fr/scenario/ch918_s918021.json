@@ -1,0 +1,525 @@
+{
+  "21040": {
+    "t": "――――",
+    "c": "Subaru"
+  },
+  "80424": {
+    "t": "――――",
+    "c": "Subaru"
+  },
+  "56800": {
+    "t": "――――",
+    "c": "Reinhard"
+  },
+  "26": {
+    "t": "Heh, on commence tout de suite ? Tu es vraiment pressé, hein ? Peu importe, je suis prêt !",
+    "c": "Felt"
+  },
+  "27": {
+    "t": "Merci. Maintenant alors—",
+    "c": "Reinhard"
+  },
+  "28": {
+    "t": "Puisque nous sommes tous réunis, permettez-moi de montrer le 'terrain de baseball' à tout le monde.",
+    "c": "Reinhard"
+  },
+  "29": {
+    "t": "—Attendez, on a vraiment un match !?",
+    "c": "Felt"
+  },
+  "30": {
+    "t": "—Je n'aurais jamais cru trouver un terrain de baseball dans ce monde.",
+    "c": "Subaru"
+  },
+  "31": {
+    "t": "Et l'équipement autour du filet arrière aussi—vous avez bien travaillé avec tout ça. L'overtechno a ses avantages.",
+    "c": "Subaru"
+  },
+  "32": {
+    "t": "—Hm ? Il semble que quelqu'un se cache derrière le filet là-bas...",
+    "c": "Subaru"
+  },
+  "33": {
+    "t": "—'Yakyū octayaki' pour pimenter le combat ! Mangez ça en regardant le match, et votre cœur et votre langue subiront une grande brûlure !",
+    "c": "???"
+  },
+  "34": {
+    "t": "Si ça ne se vend pas, c'est vous qui allez vous brûler...",
+    "c": "???"
+  },
+  "35": {
+    "t": "Quelqu'un reconnaît cette voix-!?",
+    "c": "Subaru"
+  },
+  "36": {
+    "t": "—Oh, c'est toi, jeune homme ! Merci de m'avoir donné une si grande chance de gagner de l'argent !",
+    "c": "Marchand"
+  },
+  "37": {
+    "t": "Attends, qu'est-ce que tu veux dire, une chance de gagner de l'argent ? As-tu su qu'on avait un match ?",
+    "c": "Subaru"
+  },
+  "38": {
+    "t": "Qu'est-ce que tu racontes ? L'info s'est répandue partout. Tes gars vont combattre un gros poisson, non ?",
+    "c": "Marchand"
+  },
+  "39": {
+    "t": "Quand Dad a appris, il nous réservait une place dès le matin !",
+    "c": "son of a stall"
+  },
+  "40": {
+    "t": "Bien sûr. Dès que la foule commencera à arriver, il n'y aura plus de place pour installer mon étal.",
+    "c": "Marchand"
+  },
+  "41": {
+    "t": "Même en parlant, les gens ont commencé à se rassembler au terrain de baseball, attirés comme des papillons par une flamme."
+  },
+  "42": {
+    "t": "—Heh, exactement comme je m'y attendais ! Même si un rival apparaît, j'ai déjà sécurisé la meilleure place !",
+    "c": "Marchand"
+  },
+  "43": {
+    "t": "Hé, Oncle, de qui as-tu appris le match de baseball au début ?",
+    "c": "Subaru"
+  },
+  "44": {
+    "t": "Huh ? Oh, cette fille là-bas—",
+    "c": "Marchand"
+  },
+  "45": {
+    "t": "Bienvenue ! Nous avons des bento !",
+    "c": "???"
+  },
+  "46": {
+    "t": "Miss Anastasia !?",
+    "c": "Subaru"
+  },
+  "47": {
+    "t": "Oh, si c'est Natsuki-kun. Merci d'avoir eu une idée aussi intéressante.",
+    "c": "Anastasia"
+  },
+  "48": {
+    "t": "De rien— non, attends ! Pourquoi Miss Anastasia est ici ?",
+    "c": "Subaru"
+  },
+  "49": {
+    "t": "Pourquoi ? Là où il y a un événement, il y a un marchand. Là où il y a une foule, il y a du bento.",
+    "c": "Anastasia"
+  },
+  "50": {
+    "t": "—Achetez-le avant le match et c'est réduit ! 'Bento yakyū', prix spécial pour vous !",
+    "c": "Ricardo"
+  },
+  "51": {
+    "t": "Ton ventre ne peut pas être plus vide. Tu devrais acheter un bento !",
+    "c": "Mimi"
+  },
+  "52": {
+    "t": "Vous appuyez vraiment à fond là !?",
+    "c": "Subaru"
+  },
+  "53": {
+    "t": "Mais en fait, quelqu'un m'a dit qu'il avait appris le match d'Anastasia...",
+    "c": "Subaru"
+  },
+  "54": {
+    "t": "--C'était moi qui ai parlé avec Lady Anastasia.",
+    "c": "Julius"
+  },
+  "55": {
+    "t": "--Huh, Julius !",
+    "c": "Subaru"
+  },
+  "56": {
+    "t": "--Natsuki Subaru. J'attends avec impatience le match d'aujourd'hui.",
+    "c": "Julius"
+  },
+  "57": {
+    "t": "Je ne serais pas heureux même si tu m'encouragais ! De plus, d'où as-tu appris le match ?",
+    "c": "Subaru"
+  },
+  "58": {
+    "t": "Naturellement, de Reinhard. Lady Felt a dit à tout le monde qu'il l'avait invitée au match de 'yakyu'.",
+    "c": "Julius"
+  },
+  "60": {
+    "t": "Et voilà que ça a fait le tour pour finir chez Reinhard !",
+    "c": "Subaru"
+  },
+  "61": {
+    "t": "Affronter le « Saint de l'Épée » Reinhard. Ce serait gâcher un match aussi intéressant que de le garder secret, alors permettez que je vous fasse un peu de publicité.",
+    "c": "Anastasia"
+  },
+  "62": {
+    "t": "Cela dit, nous ne sommes que des spectatrices cette fois, ne vous souciez pas de nous. Ayez un bon match, d'accord ?",
+    "c": "Anastasia"
+  },
+  "63": {
+    "t": "Puis-je vous demander une chose ?",
+    "c": "Julius"
+  },
+  "64": {
+    "t": "Hein ? Quoi donc ?",
+    "c": "Subaru"
+  },
+  "65": {
+    "t": "Bien que le match se joue au « yakyu », êtes-vous vraiment sérieux au sujet de la défaite de Reinhard ?",
+    "c": "Julius"
+  },
+  "66": {
+    "t": "Bien sûr que si. C'est exactement pour ça qu'on s'entraîne tous.",
+    "c": "Subaru"
+  },
+  "67": {
+    "t": "--Je vois. Je suis contente de vous l'entendre dire. Je suis impatiente de voir ce match.",
+    "c": "Julius"
+  },
+  "68": {
+    "t": "On dirait une visite d'inspection d'une école rivale... Mais il n'est là que comme spectateur, non ?",
+    "c": "Subaru"
+  },
+  "69": {
+    "t": "--Cela signifie que bien des gens s'intéressent à cette bataille.",
+    "c": "???"
+  },
+  "70": {
+    "t": "--Ouais, Subaru-kun ! Fais de ton mieux pour le match de « yakyu » !",
+    "c": "???"
+  },
+  "71": {
+    "t": "--Hein ?! Crusch-san, et Ferris ?",
+    "c": "Subaru"
+  },
+  "72": {
+    "t": "Ne me dites pas que vous êtes venues à cause de la pub d'Anastasia, aussi ?",
+    "c": "Subaru"
+  },
+  "73": {
+    "t": "Non, j'ai entendu ça de Reinhard. Je l'ai croisé dans la salle de pause l'autre jour, et il en parlait avec beaucoup d'enthousiasme.",
+    "c": "Ferris"
+  },
+  "74": {
+    "t": "Il l'a dit à Ferris aussi, hein. Il a dû vraiment attendre ce match avec impatience...",
+    "c": "Subaru"
+  },
+  "75": {
+    "t": "Je prierai pour votre réussite dans ce défi au « Saint de l'Épée ». Ce serait un honneur pour moi d'assister à ce match.",
+    "c": "Crusch"
+  },
+  "76": {
+    "t": "Si quelqu'un se blesse, je le soignerai, alors n'hésitez pas à appeler Ferri-chan.",
+    "c": "Ferris"
+  },
+  "1": {
+    "t": "――Subaru et les autres entrent enfin sur le lieu du match. Mais ce qui les attendait était une sight inattendue…"
+  },
+  "2": {
+    "t": "――Terrain de baseball · Jour"
+  },
+  "3": {
+    "t": "――Ma-mais c'est quoi, ce truc ?!",
+    "c": "Subaru"
+  },
+  "4": {
+    "t": "C'était juste un champ ouvert, avant. Comment diable y a-t-il un truc pareil ici maintenant ?",
+    "c": "Felt"
+  },
+  "5": {
+    "t": "Tu as raison… ! C'est un—un terrain de baseball !",
+    "c": "Subaru"
+  },
+  "6": {
+    "t": "Un « terrain de baseball » ? Ah, c'est de ça que parlait mon grand frère avant.",
+    "c": "Felt"
+  },
+  "7": {
+    "t": "Il y a un filet super haut ! Mais avec ça, je ne pense pas que la « balle » aille très loin…",
+    "c": "Emilia"
+  },
+  "8": {
+    "t": "C'est ça, l'idée. Un coup à moitié bon ne passera pas par-dessus ce filet. C'est pour ça que les coups de circuit valent de l'or.",
+    "c": "Subaru"
+  },
+  "9": {
+    "t": "Je vois. Hmm, je me demande si je parviendrais à la frapper aussi loin...",
+    "c": "Emilia"
+  },
+  "10": {
+    "t": "Mon, c'est plus large que je ne le pensais. Pas étonnant que neuf personnes soient nécessaires pour le défendre.",
+    "c": "Roswaal"
+  },
+  "11": {
+    "t": "Sœur ! Ce coussin de base est bien plus moelleux que celui qu'on utilisait sur le terrain.",
+    "c": "Rem"
+  },
+  "12": {
+    "t": "Oui, avec ça, la pause en vaut la peine. On ne s'ennuie pas même en restant debout sur une base.",
+    "c": "Ram"
+  },
+  "13": {
+    "t": "Une base n'est pas une zone de repos, vous savez !?",
+    "c": "Subaru"
+  },
+  "14": {
+    "t": "Mais sérieusement, pourquoi un terrain de baseball est-il apparu là où il y avait un champ... ?",
+    "c": "Subaru"
+  },
+  "15": {
+    "t": "--Je l'ai construit.",
+    "c": "Reinhard"
+  },
+  "16": {
+    "t": "Reinhard ! Tu as entendu cette histoire et tu l'as construit toi-même-- ?",
+    "c": "Subaru"
+  },
+  "17": {
+    "t": "Si l'on veut jouer au baseball comme il faut, il faut un terrain de baseball. C'est Subaru qui l'a dit.",
+    "c": "Reinhard"
+  },
+  "18": {
+    "t": "Cela dit, j'ai rempli un bon nombre de choses avec mon propre imagination. Je me demande s'il y a quelque chose d'étrange ?",
+    "c": "Reinhard"
+  },
+  "19": {
+    "t": "Nan, le terrain est entièrement préparé, et il y a même un filet de protection. C'est sérieusement parfait, c'est presque flippant.",
+    "c": "Subaru"
+  },
+  "20": {
+    "t": "Je suis content. J'ai beaucoup travaillé dessus, alors ça me fait plaisir.",
+    "c": "Reinhard"
+  },
+  "21": {
+    "t": "--Hé, hé, pendant qu'on s'entraînait, tu as construit un truc pareil ?",
+    "c": "Felt"
+  },
+  "22": {
+    "t": "J'apprécie que tu aies aménagé l'endroit, mais ne t'en sers pas d'excuse si tu perds.",
+    "c": "Felt"
+  },
+  "23": {
+    "t": "Je ne chercherais pas d'excuse. Je l'ai fait pour qu'on puisse jouer au baseball sans regret.",
+    "c": "Reinhard"
+  },
+  "24": {
+    "t": "Une chose, si Lady Felt et les autres sont là, il y avait quelque chose que je voulais faire--",
+    "c": "Reinhard"
+  },
+  "25": {
+    "t": "--Est-ce que cela vous derait si je le faisais maintenant ?",
+    "c": "Reinhard"
+  },
+  "77": {
+    "t": "...Sérieusement, tous les grands noms sont là ? Et si c'était aussi l'œuvre de Priscilla—",
+    "c": "Subaru"
+  },
+  "78": {
+    "t": "Ne prononcez pas mon nom avec tant de familiarité, imbécile.",
+    "c": "Priscilla"
+  },
+  "79": {
+    "t": "Yo, mec, j'ai appris la nouvelle. Tu joues au baseball avec ce « Saint de l'Épée » ?",
+    "c": "Al"
+  },
+  "80": {
+    "t": "Je m'en doutais bien ! Non, je veux dire, je l'avais pressenti !",
+    "c": "Subaru"
+  },
+  "81": {
+    "t": "Et ça alors ? Laisse tomber—je suis reconnaissant, mec. Jamais je n'aurais cru voir du vrai baseball.",
+    "c": "Al"
+  },
+  "82": {
+    "t": "Tiens, donc Al l'a appris de Reinhard aussi ?",
+    "c": "Subaru"
+  },
+  "83": {
+    "t": "Oh, malin, hein ? J'étais en train d'acheter du bois en ville, et je suis tombé directement sur le « Saint de l'Épée ».",
+    "c": "Al"
+  },
+  "84": {
+    "t": "Il avait un truc qui ressemblait à une batte, alors j'ai juste eu à aller lui parler.",
+    "c": "Al"
+  },
+  "85": {
+    "t": "On dirait que tout le monde se fait aspirer par Reinhard comme avec un aspirateur.",
+    "c": "Subaru"
+  },
+  "86": {
+    "t": "J'ai vraiment dû me creuser la tête—faire venir la princesse regarder un match de baseball, ce n'est pas une mince affaire.",
+    "c": "Al"
+  },
+  "87": {
+    "t": "Eh bien, je peine vraiment à imaginer Priscilla en train de regarder du baseball, non plus...",
+    "c": "Subaru"
+  },
+  "88": {
+    "t": "Al n'a fait que du vacarme, et ce « baseball » que vous avez inventé ne m'intéresse pas le moins du monde.",
+    "c": "Priscilla"
+  },
+  "89": {
+    "t": "Puisque vous m'avez entraînée jusqu'ici, faites en sorte de me divertir, bouffon.",
+    "c": "Priscilla"
+  },
+  "90": {
+    "t": "Il y a vraiment une spectatrice aussi autoritaire ici !?",
+    "c": "Subaru"
+  },
+  "91": {
+    "t": "Allez, allez, princesse. Je vais vous faire goûter au plaisir du baseball. Prenons une bonne place derrière le filet.",
+    "c": "Al"
+  },
+  "92": {
+    "t": "N'osez pas me toucher avec une telle familiarité.",
+    "c": "Priscilla"
+  },
+  "93": {
+    "t": "—Tu veux déjà rentrer à la maison ?!",
+    "c": "Al"
+  },
+  "94": {
+    "t": "—Toutes les factions rivales sont de la partie, hein ? Fini les jeux bâclés, à partir de maintenant.",
+    "c": "Subaru"
+  },
+  "95": {
+    "t": "—Alors ? J'espère du fond du cœur que le « terrain de baseball » vous a plu.",
+    "c": "Reinhard"
+  },
+  "96": {
+    "t": "La terre était facile à courir, et l'herbe était super belle ! Je vais peut-être adorer le « terrain de baseball ».",
+    "c": "Emilia"
+  },
+  "97": {
+    "t": "La conversation a dérapé en cours de route, mais le filet et les lignes blanches étaient en parfait état. Il n'y a pas de meilleur endroit pour jouer au baseball.",
+    "c": "Subaru"
+  },
+  "98": {
+    "t": "Subaru-kun, il y a aussi des parasols sur le côté. Quand vous serez fatigué, veuillez vous reposer avec Rem.",
+    "c": "Rem"
+  },
+  "99": {
+    "t": "Ouais, on dirait que même si quelqu'un se blesse, on pourra s'en occuper. On peut atteindre les endroits les plus difficiles d'accès.",
+    "c": "Subaru"
+  },
+  "100": {
+    "t": "L'endroit mis à part, on ne m'a pas dit qu'il y aurait des spectateurs.",
+    "c": "Beatrice"
+  },
+  "101": {
+    "t": "Être observée par autant de gens n'est pas très agréable, je dois le dire.",
+    "c": "Beatrice"
+  },
+  "103": {
+    "t": "Betty est timide, n'est-ce pas~",
+    "c": "Puck"
+  },
+  "104": {
+    "t": "Ça va, Bea-ko ? Pour te détendre, on dit qu'il faut imaginer le public comme des légumes.",
+    "c": "Subaru"
+  },
+  "105": {
+    "t": "Ouais, Ram ne pense pas à Barusu plus qu'à un caillou au bord du chemin.",
+    "c": "Ram"
+  },
+  "106": {
+    "t": "Même pas à des légumes ?!",
+    "c": "Subaru"
+  },
+  "107": {
+    "t": "Qu'avez-vous pensé du « terrain de baseball » ? J'ai beaucoup travaillé dessus, alors dites-moi s'il y a un problème.",
+    "c": "Reinhard"
+  },
+  "108": {
+    "t": "Non, il n'y a aucun problème. Plutôt, c'est presque flippant à quel point il n'y en a aucun.",
+    "c": "Subaru"
+  },
+  "109": {
+    "t": "Je vois, c'est une bonne nouvelle.",
+    "c": "Reinhard"
+  },
+  "110": {
+    "t": "Eh bien, cet endroit est parfait pour que nous, les « Tueurs de Géants », on vous écrase.",
+    "c": "Felt"
+  },
+  "111": {
+    "t": "Excusez-moi, Felt. C'est quoi, ces « Tueurs de Géants » ?",
+    "c": "Reinhard"
+  },
+  "112": {
+    "t": "C'est un nom que mon frère a trouvé.",
+    "c": "Felt"
+  },
+  "113": {
+    "t": "Ah, je n'avais pas dit ça à Reinhard.",
+    "c": "Subaru"
+  },
+  "114": {
+    "t": "Un nom d'équipe, c'est un nom qu'on utilise quand on joue au baseball.",
+    "c": "Subaru"
+  },
+  "115": {
+    "t": "Je vois, donc une telle chose existe. Dans ce cas, puis-je en décider un maintenant ?",
+    "c": "Reinhard"
+  },
+  "116": {
+    "t": "D'accord, mais tu peux vraiment trouver un nom aussi vite ?",
+    "c": "Subaru"
+  },
+  "117": {
+    "t": "――Il m'est venu à l'esprit.",
+    "c": "Reinhard"
+  },
+  "118": {
+    "t": "――L'équipe s'appellera « Moi et le Base-ball ».",
+    "c": "Reinhard"
+  },
+  "119": {
+    "t": "C'est un peu philosophique, je suppose. Ou peut-être pas... D'ailleurs, qu'est-ce que tu veux dire par « il t'est venu à l'esprit » ?",
+    "c": "Subaru"
+  },
+  "121": {
+    "t": "C'est la « Protection divine de la Nomenclature ».",
+    "c": "Reinhard"
+  },
+  "122": {
+    "t": "Tu utilises une Protection divine juste pour choisir un nom d'équipe !?",
+    "c": "Subaru"
+  },
+  "123": {
+    "t": "――Ah, peu importe. Maintenant qu'on a assez de monde et un nom d'équipe, on commence ?",
+    "c": "Subaru"
+  },
+  "124": {
+    "t": "Ouais, vas-y. Reinhard, tu es prêt ?",
+    "c": "Felt"
+  },
+  "125": {
+    "t": "Oui, je suis tout à fait prêt.",
+    "c": "Reinhard"
+  },
+  "126": {
+    "t": "Très bien, alors passons aux salutations d'avant-match ! Tout le monde, en file !",
+    "c": "Subaru"
+  },
+  "127": {
+    "t": "Et voici les « Tueurs de Géants » et――!",
+    "c": "Subaru"
+  },
+  "128": {
+    "t": "Et « Moi et le Base-ball »――!",
+    "c": "Subaru"
+  },
+  "129": {
+    "t": "--Que le jeu commence ! Les deux équipes, inclinez-vous !",
+    "c": "Subaru"
+  },
+  "130": {
+    "t": "--Bonne partie à tous !",
+    "c": "Tout le monde"
+  },
+  "131": {
+    "t": "Dix voix résonnent fort et clair dans le ciel baigné de soleil."
+  },
+  "132": {
+    "t": "Et c'est ainsi que commença, très probablement, le premier match de base-ball de ce monde."
+  }
+}

@@ -1,0 +1,799 @@
+{
+  "71434": {
+    "t": "――――。",
+    "c": "Subaru"
+  },
+  "21050": {
+    "t": "Ram",
+    "c": "Ram"
+  },
+  "27977": {
+    "t": "――――。",
+    "c": "Ram"
+  },
+  "14259": {
+    "t": "――――。",
+    "c": "Subaru"
+  },
+  "47348": {
+    "t": "――――",
+    "c": "Rem"
+  },
+  "58403": {
+    "t": "――――",
+    "c": "Rem"
+  },
+  "17568": {
+    "t": "――――",
+    "c": "Rem"
+  },
+  "1": {
+    "t": "――Ao ouvir os pensamentos da Emilia sobre a Seleção Real, Subaru sente mais uma vez um forte desejo de ser útil. No entanto, ele não consegue esconder sua perplexidade à medida que a situação começa a mudar gradualmente..."
+  },
+  "2": {
+    "t": "――Grande Casa de Banho da Mansão Roswaal - Noite"
+  },
+  "3": {
+    "t": "(Eu deveria ter seguido exatamente o mesmo fluxo da última vez... ou era o que eu pensava...)",
+    "c": "Subaru"
+  },
+  "4": {
+    "t": "Isso está totalmente diferente de antes, não está?!",
+    "c": "Subaru"
+  },
+  "5": {
+    "t": "Eu preparei uma cola e tudo mais, mas quando finalmente olhei para a prova, parecia que a matéria era completamente diferente...",
+    "c": "Subaru"
+  },
+  "6": {
+    "t": "Bem, fico feliz por ter conseguido me aproximar da Emilia-tan, pelo menos...",
+    "c": "Subaru"
+  },
+  "7": {
+    "t": "Posso me juntar a vooocê?",
+    "c": "Roswaal"
+  },
+  "8": {
+    "t": "Passo.",
+    "c": "Subaru"
+  },
+  "9": {
+    "t": "Esta é uma instalação na minha própria mansão, e você é minha propriedade, não é? Farei o que eu quiseeer.",
+    "c": "Roswaal"
+  },
+  "10": {
+    "t": "Então não pergunte! Vá tomar banho sozinho.",
+    "c": "Subaru"
+  },
+  "11": {
+    "t": "Ohhh meu, que rude. E você simplesmente não entende. Claro, esta casa de banho é minha propriedade, mas...",
+    "c": "Roswaal"
+  },
+  "12": {
+    "t": "Como alguém na posição de servo, você não poderia ser dito como minha propriedade também?",
+    "c": "Roswaal"
+  },
+  "13": {
+    "t": "*Mordida*",
+    "c": "Subaru"
+  },
+  "14": {
+    "t": "Você morde sem hesitar nem um segundo, não é?",
+    "c": "Roswaal"
+  },
+  "15": {
+    "t": "Essa é mais uma reviravolta que eu não esperava...",
+    "c": "Subaru"
+  },
+  "16": {
+    "t": "Não saba~be o que o incomoda, mas o mundo está cheio de coisas que simplesmente não saem do seu jeit~o.",
+    "c": "Roswaal"
+  },
+  "17": {
+    "t": "A propósito, você está se dando bem com a Ram e a Rem?",
+    "c": "Roswaal",
+    "b": [
+      [
+        "Responder honestamente",
+        "Eu ainda não tenho muita intimidade com a Rem, mas com a Ram está dando certo."
+      ],
+      [
+        "Responder de forma vaga",
+        "Bem, creio que as coisas estão indo a mil, não é?"
+      ]
+    ]
+  },
+  "18": {
+    "t": "Oh-ho~oo?",
+    "c": "Roswaal"
+  },
+  "19": {
+    "t": "Na verdade, sinto que a Ram é um pouco íntima demais. Surpreende até ela conseguir ser uma empregada.",
+    "c": "Subaru"
+  },
+  "20": {
+    "t": "Quaaaê, o que faltar, a Rem compensa. Como são irmãs, têm que ajudar uma à outraa.",
+    "c": "Roswaal"
+  },
+  "21": {
+    "t": "Nesse sentido, aquelas duas estão fazendoo um trabalho maravilhoso juntas.",
+    "c": "Roswaal"
+  },
+  "22": {
+    "t": "A Rem faz todo o trabalho pesado, e a Ram é basicamente a versão inferior dela!",
+    "c": "Subaru"
+  },
+  "23": {
+    "t": "E ainda tem a coragem de dizer: \"Sou a irmã mais velha, então a Ram é superior\". Sério, isso me quebra.",
+    "c": "Subaru"
+  },
+  "24": {
+    "t": "Falando em coragem, eu diria que você não é de todo menos corajoso também, huh~um.",
+    "c": "Roswaal"
+  },
+  "25": {
+    "t": "――Grande Casa de Banho da Mansão Roswaal - Noite"
+  },
+  "26": {
+    "t": "Droga, a água quente me deu tontura. Maldito seja você, Roswaal...",
+    "c": "Subaru"
+  },
+  "27": {
+    "t": "Whoaaaah?!",
+    "c": "Subaru"
+  },
+  "28": {
+    "t": "Guarde essa coisa patética.",
+    "c": "Ram"
+  },
+  "29": {
+    "t": "O que você está fazendo aqui?!",
+    "c": "Subaru"
+  },
+  "30": {
+    "t": "Estou apenas esperando aqui para ajudar Roswaal-sama a trocar de roupa.",
+    "c": "Ram"
+  },
+  "31": {
+    "t": "Infelizmente, Ram já terminou o banho, então ela não vai trocar.",
+    "c": "Ram"
+  },
+  "32": {
+    "t": "Ninguém estava pensando nisso! E olha, você está mimando ele demais. Deixe-o trocar a própria roupa!",
+    "c": "Subaru"
+  },
+  "33": {
+    "t": "Ram não tolerará desrespeito a Roswaal-sama na presença de Ram. Da próxima vez, Ram recorrerá à força física.",
+    "c": "Ram"
+  },
+  "34": {
+    "t": "Insistir mais é só chamar por problemas...",
+    "c": "Subaru"
+  },
+  "35": {
+    "t": "Aliás, Barusu, você tem planos depois disso?",
+    "c": "Ram"
+  },
+  "36": {
+    "t": "Planos? Nem pensar, vou só dormir. Claro, faço uns alongamentos depois do banho, mas é só isso.",
+    "c": "Subaru"
+  },
+  "37": {
+    "t": "Nesse caso, Ram passará por aí mais tarde. Então espere no seu quarto.",
+    "c": "Ram"
+  },
+  "38": {
+    "t": "――Hã?",
+    "c": "Subaru"
+  },
+  "39": {
+    "t": "――Subaru tenta recriar o loop anterior, mas as coisas se recusam a sair do seu jeito. Nesse ínterim, Ram diz que precisa falar com ele no quarto dele..."
+  },
+  "40": {
+    "t": "――Quarto do Subaru - Noite"
+  },
+  "41": {
+    "t": "Sem segundas intenções, sem segundas intenções aqui. Acalme a mente, acalme a mente. Sou devoto só à Emilia-tan, apenas à Emilia-tan.",
+    "c": "Subaru"
+  },
+  "42": {
+    "t": "Calma, calma. Quando isso acontece, você tem que contar alguma coisa.",
+    "c": "Subaru",
+    "b": [
+      [
+        "Emilia",
+        "Uma Emilia-tan, duas Emilia-tans, três Emilia-tans..."
+      ],
+      [
+        "Puck",
+        "Um pacote, dois pacotes, três pacotes..."
+      ]
+    ]
+  },
+  "43": {
+    "t": "Isso é o céu!",
+    "c": "Subaru"
+  },
+  "44": {
+    "t": "Você está fazendo barulho, Barusu. Já é de noite, então abaixe a voz.",
+    "c": "Ram"
+  },
+  "45": {
+    "t": "Argh!",
+    "c": "Subaru"
+  },
+  "46": {
+    "t": "Barusu, venha aqui.",
+    "c": "Ram"
+  },
+  "47": {
+    "t": "E-Espera! A pessoa de quem meu coração já escolheu é a Emilia-tan――",
+    "c": "Subaru"
+  },
+  "48": {
+    "t": "Do que exatamente você está falando? Disse para você se sentar rápido, para Ram te ensinar a ler e escrever.",
+    "c": "Ram"
+  },
+  "49": {
+    "t": "É a primeira vez que escapo disso?! Mas por que do nada...",
+    "c": "Subaru"
+  },
+  "50": {
+    "t": "Dá para perceber que você não sabe ler nem escrever só de te observar hoje. Então Ram vai te ensinar.",
+    "c": "Ram"
+  },
+  "51": {
+    "t": "Se você não sabe ler nem escrever, Ram não pode te mandar às compras, nem você pode deixar recados escritos.",
+    "c": "Ram"
+  },
+  "52": {
+    "t": "Vamos começar com um simples livro de histórias infantis. Ram vai acompanhá-lo nos estudos todas as noites, de agora em diante.",
+    "c": "Ram"
+  },
+  "53": {
+    "t": "Por que você está sendo tão legal comigo?",
+    "c": "Subaru"
+  },
+  "54": {
+    "t": "É óbvio. Para que Ram tenha uma vida mais fáci...",
+    "c": "Ram"
+  },
+  "55": {
+    "t": "Não, para que eu possa relaxar mais.",
+    "c": "Ram"
+  },
+  "56": {
+    "t": "Você nem nem mudou a frase! Você nunca sai do personagem, né?",
+    "c": "Subaru"
+  },
+  "57": {
+    "t": "Naturalmente. Quanto mais coisas o Barusu for capaz de fazer, menos trabalho a Ram terá.",
+    "c": "Ram"
+  },
+  "58": {
+    "t": "E se o trabalho da Ram diminuir, o trabalho da Rem inevitavelmente diminuirá também. É uma vitória para todos.",
+    "c": "Ram"
+  },
+  "59": {
+    "t": "Só que sou eu que vou ficar soterrado debaixo de uma montanha de trabalho?!",
+    "c": "Subaru"
+  },
+  "60": {
+    "t": "Primeiro, o caractere básico \"Eu\". \"Ro\" e \"Ha\" ficarão esperando até que seu \"Eu\" esteja impecável.",
+    "c": "Ram"
+  },
+  "61": {
+    "t": "Existem três tipos diferentes?! Só de ouvir isso já dá vontade de desistir.",
+    "c": "Subaru"
+  },
+  "62": {
+    "t": "Ainda assim, estudar caracteres... Nhéc, nhéc, nhéc...",
+    "c": "Subaru"
+  },
+  "63": {
+    "t": "Você não tem tempo para desenhar e ficar brincando.",
+    "c": "Ram"
+  },
+  "64": {
+    "t": "Amanhã começamos cedo, e nosso tempo é limitado. Além disso, Ram está com sono.",
+    "c": "Ram"
+  },
+  "65": {
+    "t": "Não odeio esse vislumbre dos seus verdadeiros sentimentos no final, senpai.",
+    "c": "Subaru"
+  },
+  "66": {
+    "t": "Ram considera sua sinceridade uma de suas virtudes também. Agora, vamos começar. Primeiro, este caractere――",
+    "c": "Ram"
+  },
+  "67": {
+    "t": "--Quarto de Subaru - Noite"
+  },
+  "68": {
+    "t": "Esse é o tipo de trabalho repetitivo que te deixa louco...",
+    "c": "Subaru"
+  },
+  "69": {
+    "t": "Ainda assim, sabe, mesmo que ela tenha dito que foi só para facilitar as coisas, eu fiquei feliz com isso. Sério, não achava que ela me gostasse tanto assim.",
+    "c": "Subaru"
+  },
+  "70": {
+    "t": "Tenho certeza de que ainda vou dar muita dor de cabeça, mas vou me tornar uma peça útil o mais rápido que puder――",
+    "c": "Subaru"
+  },
+  "71": {
+    "t": "Ram... Zzz... *ronco*",
+    "c": "Ram"
+  },
+  "72": {
+    "t": "Bem, é esse o jeito de encerrar a cena!",
+    "c": "Subaru"
+  },
+  "73": {
+    "t": "--Subaru se esforça como servo, na esperança de se dar bem com a Rem, a Ram e os outros, mas..."
+  },
+  "74": {
+    "t": "--Vestiário da Mansão Roswaal - Dia"
+  },
+  "75": {
+    "t": "Ele recebeu o uniforme de mordomo feito sob medida e enfiou os braços. O caimento era absolutamente perfeito."
+  },
+  "76": {
+    "t": "Há algum problema?",
+    "c": "Rem"
+  },
+  "77": {
+    "t": "Não poderia estar mais perfeito. Isso é inacreditável...",
+    "c": "Subaru"
+  },
+  "78": {
+    "t": "Ouvi da Ram que seu uniforme de mordomo ficou pronto, Subaru?",
+    "c": "???"
+  },
+  "79": {
+    "t": "Emilia-tan, dê uma olhada! Serve como uma luva, né?",
+    "c": "Subaru"
+  },
+  "80": {
+    "t": "Você tem razão. Ficou ótimo em você. O trabalho da Rem na costura é sempre impecável.",
+    "c": "Emilia"
+  },
+  "81": {
+    "t": "Obrigada pelas palavras gentis.",
+    "c": "Rem"
+  },
+  "82": {
+    "t": "Pois é, ficou tão perfeito que nem deu para meus poderes de costura brilharem.",
+    "c": "Subaru"
+  },
+  "83": {
+    "t": "Poderes... o que é isso?",
+    "c": "Emilia"
+  },
+  "84": {
+    "t": "Significa técnicas! E eu aqui achando que poderia exibir minha habilidade artesã.",
+    "c": "Subaru"
+  },
+  "85": {
+    "t": "Hum... então, basicamente, você está dizendo que sabe costurar, Subaru?",
+    "c": "Emilia"
+  },
+  "86": {
+    "t": "Mais ou menos. Afinal, sou o mordomo exclusivo da Emilia-tan, então é só dar a ordem se um dia precisar de algo.",
+    "c": "Subaru"
+  },
+  "87": {
+    "t": "Entendi. Talvez eu te peça para fazer algumas para mim, então?",
+    "c": "Emilia"
+  },
+  "88": {
+    "t": "Pode deixar comigo!",
+    "c": "Subaru"
+  },
+  "89": {
+    "t": "A propósito, eu estava me perguntando: todas as roupas daqui são da Emilia-tan?",
+    "c": "Subaru"
+  },
+  "90": {
+    "t": "Sim, é isso mesmo. De tudo daqui até ali.",
+    "c": "Emilia"
+  },
+  "91": {
+    "t": "Uau... cada uma dessas é uma escolha requintada que realça a fofura da Emilia-tan!",
+    "c": "Subaru"
+  },
+  "92": {
+    "t": "Só posso supor que foi obra de alguém que realmente entende disso!",
+    "c": "Subaru"
+  },
+  "93": {
+    "t": "Como você escolhe essas roupas, aliás? Você mesma escolhe? Ou a Rem e as outras?",
+    "c": "Subaru"
+  },
+  "94": {
+    "t": "Deixo todas as minhas roupas para o Puck. Não sou muito boa com esse tipo de coisa.",
+    "c": "Emilia"
+  },
+  "95": {
+    "t": "Sasuga, Puck-sensei, ótimo trabalho!",
+    "c": "Subaru"
+  },
+  "96": {
+    "t": "Mas, se todas essas são roupas da Emilia-tan, o resto deve ser do Roswaal, o que significa que não há nada para a Rem e as outras.",
+    "c": "Subaru"
+  },
+  "97": {
+    "t": "Rem e a Nee-sama só precisamos desse uniforme, então é suficiente para nós.",
+    "c": "Rem"
+  },
+  "98": {
+    "t": "Não, não... Normalmente, as meninas gostam de usar algo mais estiloso nos dias de folga, né?",
+    "c": "Subaru"
+  },
+  "99": {
+    "t": "Rem e a Nee-sama não temos folga do nosso trabalho, então isso é desnecessário.",
+    "c": "Rem"
+  },
+  "100": {
+    "t": "Também é prático, pois mostra nossa posição de forma clara, sem precisar de explicação alguma.",
+    "c": "Rem"
+  },
+  "101": {
+    "t": "Não é sobre ser prático... É mais tipo, meninas bonitas têm o dever de se arrumar pra ficar fofas",
+    "c": "Subaru"
+  },
+  "102": {
+    "t": "e alegrar os olhos das pessoas, ou pelo menos é isso que eu gostaria de defender.",
+    "c": "Subaru"
+  },
+  "103": {
+    "t": "Tirando a Nee-sama, ninguém ficaria feliz se a Rem se arrumasse.",
+    "c": "Rem",
+    "b": [
+      [
+        "Perguntar à Emilia",
+        "Você acha mesmo? O que você acha, Emilia-tan?"
+      ],
+      [
+        "Responder por conta própria",
+        "Você acha mesmo? Eu acho que todo mundo ficaria feliz. Eu ficaria."
+      ]
+    ]
+  },
+  "104": {
+    "t": "Deixando as outras de lado, será que vale a pena deixar o Subaru-kun feliz?",
+    "c": "Rem"
+  },
+  "105": {
+    "t": "Pode até dar um ânimo novo à minha vida de servo e aumentar minha produtividade.",
+    "c": "Subaru"
+  },
+  "106": {
+    "t": "Isso pode ser importantíssimo, você sabe.",
+    "c": "Emilia"
+  },
+  "107": {
+    "t": "Né?",
+    "c": "Subaru"
+  },
+  "108": {
+    "t": "Rem nem consegue imaginar que tipo de força motiva o Subaru-kun tanto assim, mas...",
+    "c": "Rem"
+  },
+  "109": {
+    "t": "Bom, eu tenho um interesse pessoal nisso também. Fico pensando como seria se vocês mudassem o penteado e as roupas. Não seria chato se vocês, duas irmãs, usassem sempre exatamente a mesma coisa?",
+    "c": "Subaru"
+  },
+  "110": {
+    "t": "Existe algum tipo de problema em a Rem ser igual à Irmã?",
+    "c": "Rem"
+  },
+  "111": {
+    "t": "A Rem tem outros deveres a cumprir...",
+    "c": "Rem"
+  },
+  "112": {
+    "t": "Hã? E-Espera aí!",
+    "c": "Subaru"
+  },
+  "113": {
+    "t": "Será que eu deixei ela chateada...?",
+    "c": "Subaru"
+  },
+  "114": {
+    "t": "No fundo, a Rem respeita muito, muito a Ram...",
+    "c": "Emilia"
+  },
+  "115": {
+    "t": "Entendi... Usar a mesma roupa é uma demonstração desse respeito, né.",
+    "c": "Subaru"
+  },
+  "116": {
+    "t": "Eu talvez tenha dito algo meio desnecessário também...",
+    "c": "Emilia"
+  },
+  "117": {
+    "t": "Você tá tranquila, Emilia-tan. Vou lá me desculpar!",
+    "c": "Subaru"
+  },
+  "118": {
+    "t": "Sim. --E boa sorte com o trabalho.",
+    "c": "Emilia"
+  },
+  "119": {
+    "t": "Pode deixar! Vou me esforçar ao máximo!",
+    "c": "Subaru"
+  },
+  "120": {
+    "t": "No dia seguinte--"
+  },
+  "121": {
+    "t": "--Cozinha da Mansão Roswaal - Dia"
+  },
+  "122": {
+    "t": "Espera só, batata... Dessa vez vou tirar só a sua pele, limpinho--Guaaah!",
+    "c": "Subaru"
+  },
+  "123": {
+    "t": "Barusu, você não sabe segurar uma faca direito.",
+    "c": "Ram"
+  },
+  "124": {
+    "t": "Eu sei, eu sei! A faca fica parada e a gente gira o legume, né!",
+    "c": "Subaru"
+  },
+  "125": {
+    "t": "Você fica me deixando tímido quando me encara com tanta empolgação... Tem algo?",
+    "c": "Subaru"
+  },
+  "126": {
+    "t": "...Não, é só que...",
+    "c": "Rem"
+  },
+  "127": {
+    "t": "O aspecto descuidado do Barusu provavelmente chamou a atenção dela. Especialmente a cabeça dele--falta qualquer senso de refinamento.",
+    "c": "Ram"
+  },
+  "128": {
+    "t": "Ei, fui eu mesmo que fiz isso e achei que tinha cortado bem direitinho.",
+    "c": "Subaru"
+  },
+  "129": {
+    "t": "--Jardim da Mansão Roswaal - Dia"
+  },
+  "130": {
+    "t": "A propósito, é a Rem quem cuida do cabelo de todo mundo na mansão.",
+    "c": "Ram"
+  },
+  "131": {
+    "t": "É a Rem quem penteia o cabelo da Ram e a veste de manhã. Impressionante, né?",
+    "c": "Ram"
+  },
+  "132": {
+    "t": "Dá uma colaborada pra sua irmã, Irmã!",
+    "c": "Subaru"
+  },
+  "133": {
+    "t": "Sempre tão animado desde que o Subaru chegou.",
+    "c": "???"
+  },
+  "134": {
+    "t": "Emilia-sama, aconteceu alguma coisa?",
+    "c": "Ram"
+  },
+  "135": {
+    "t": "Só saí pra tomar um ar. Ouvi as vozes de todo mundo enquanto descansava.",
+    "c": "Emilia"
+  },
+  "136": {
+    "t": "Como está o Subaru?",
+    "c": "Emilia"
+  },
+  "137": {
+    "t": "--Sinceramente, meu trabalho rende muito mais quando ele não está por perto.",
+    "c": "Ram"
+  },
+  "138": {
+    "t": "Isso não é sincero demais?",
+    "c": "Subaru"
+  },
+  "139": {
+    "t": "Rem? Aconteceu alguma coisa? Tem algo no rosto do Subaru?",
+    "c": "Emilia"
+  },
+  "140": {
+    "t": "Não, não é nada disso--",
+    "c": "Rem"
+  },
+  "141": {
+    "t": "A Rem parece estar incomodada com a aparência do Barusu.",
+    "c": "Ram"
+  },
+  "142": {
+    "t": "Aparência? Sério? Não me incomoda...",
+    "c": "Emilia"
+  },
+  "143": {
+    "t": "Isso porque a Lia é totalmente indiferente a esse tipo de coisa.",
+    "c": "Puck"
+  },
+  "144": {
+    "t": "Por exemplo, olhe bem aqui a franja dele, está completamente irregular.",
+    "c": "Puck"
+  },
+  "145": {
+    "t": "Puck!? Você surgiu do nada e agora tá me criticando assim?!",
+    "c": "Subaru"
+  },
+  "146": {
+    "t": "Eu diria que ele está bem abaixo do mínimo de higiene exigido de um servo da mansão, não é?",
+    "c": "Puck"
+  },
+  "147": {
+    "t": "Oof... E-E você também?!",
+    "c": "Subaru"
+  },
+  "148": {
+    "t": "T-Tá tudo bem, Subaru.",
+    "c": "Emilia"
+  },
+  "149": {
+    "t": "Do jeito que o Puck falou agora, quer dizer que ainda falta um empurrãozinho final...",
+    "c": "Emilia"
+  },
+  "150": {
+    "t": "Rem, arrume o cabelo do Barusu.",
+    "c": "Ram"
+  },
+  "151": {
+    "t": "Irmã?",
+    "c": "Rem"
+  },
+  "152": {
+    "t": "Você estava incomodada com isso, não estava?",
+    "c": "Ram"
+  },
+  "153": {
+    "t": "...Sim, estava. Acho que só pentear e aparar as pontas já faria uma enorme diferença na aparência.",
+    "c": "Rem"
+  },
+  "154": {
+    "t": "Seria bom se, já que está nisso, você mudasse também esse olhar assustador dele.",
+    "c": "Puck"
+  },
+  "155": {
+    "t": "Não peça o impossível!",
+    "c": "Subaru"
+  },
+  "156": {
+    "t": "Além do mais, uma garota fofa mexendo no meu cabelo faz meu coração acelerar tanto que vou acabar me enrolando tudo...",
+    "c": "Subaru"
+  },
+  "157": {
+    "t": "Se você não gostar, Rem, acho que só devia dizer. Não é que eu queira que você não goste, mas...",
+    "c": "Subaru"
+  },
+  "158": {
+    "t": "Não, não é isso. É um fato que a Rem está um pouco curiosa, bastante curiosa, muito curiosa a respeito.",
+    "c": "Rem"
+  },
+  "159": {
+    "t": "Enfim, já entendi que você está muito curiosa a respeito!",
+    "c": "Subaru"
+  },
+  "160": {
+    "t": "――Banho da Mansão Roswaal, Noite"
+  },
+  "161": {
+    "t": "Fafo, sendo desse tamanho, limpar o banho é um baita trampo...",
+    "c": "Subaru"
+  },
+  "162": {
+    "t": "Umm, Subaru-kun...",
+    "c": "Rem"
+  },
+  "163": {
+    "t": "Ah, Rem. O que é, veio ajudar?",
+    "c": "Subaru"
+  },
+  "164": {
+    "t": "Não. É sobre aquilo que conversamos durante o dia...",
+    "c": "Rem"
+  },
+  "165": {
+    "t": "Durante o dia...? Ah, a questão do cabelo. Achei que fosse só uma piada do momento, mas você vai fazer mesmo?",
+    "c": "Subaru"
+  },
+  "166": {
+    "t": "Não, achei que já tinha dito algo atrevido...",
+    "c": "Rem"
+  },
+  "167": {
+    "t": "Estou muito desculpada. Mesmo sendo colegas, o Subaru-kun é o benfeitor da senhorita Emilia, e nossas posições são diferentes.",
+    "c": "Rem"
+  },
+  "168": {
+    "t": "É isso que você está pensando? Desculpe por me preocupar.",
+    "c": "Subaru"
+  },
+  "169": {
+    "t": "Não, sou eu quem disse algo inevitável. Esqueça.",
+    "c": "Rem"
+  },
+  "170": {
+    "t": "Hmm... essa é a parte complicada de ser humano, não é tão fácil simplesmente esquecer...",
+    "c": "Subaru"
+  },
+  "171": {
+    "t": "Então, vou te propor uma condição. Se você aceitar, eu esqueço tudo o que acabamos de conversar.",
+    "c": "Subaru"
+  },
+  "172": {
+    "t": "Uma condição...? Entendido. Vou ouvir o que quer que seja.",
+    "c": "Rem"
+  },
+  "173": {
+    "t": "Se você aparar e arrumar as pontas do meu cabelo e deixar ele mais leve, eu te perdoo.",
+    "c": "Subaru"
+  },
+  "174": {
+    "t": "...Na verdade, dói um pouquinho quando você escolhe o silêncio, sabia?",
+    "c": "Subaru"
+  },
+  "175": {
+    "t": "Como a senhorita Emilia disse, você é realmente um homem sem ganância, Subaru-kun.",
+    "c": "Rem"
+  },
+  "176": {
+    "t": "Que estranho. Eu estava preparando uma cena em que você se apaixonaria por mim de novo, em vez de ficar decepcionada...",
+    "c": "Subaru"
+  },
+  "177": {
+    "t": "Minha irmã me disse que você dá olhares lascivos quando está a sós com alguém...",
+    "c": "Rem"
+  },
+  "178": {
+    "t": "Então, honestamente, a Rem estava um pouco preparada para a sua proposta atual também.",
+    "c": "Rem"
+  },
+  "179": {
+    "t": "Isso é um dano terrível à minha reputação!",
+    "c": "Subaru"
+  },
+  "180": {
+    "t": "Eu aceito a sua condição. Vou acompanhar o seu objetivo, Subaru-kun.",
+    "c": "Rem"
+  },
+  "181": {
+    "t": "Então, por favor, faça isso depois que eu tiver cumprido minha promessa à Emilia-tan com segurança.",
+    "c": "Subaru"
+  },
+  "182": {
+    "t": "Uma promessa com a Srta. Emilia...?",
+    "c": "Rem"
+  },
+  "183": {
+    "t": "Bem, eu ainda não fiz a promessa, na verdade.",
+    "c": "Subaru"
+  },
+  "184": {
+    "t": "É verdade, eu também gostaria de ver a Rem em várias roupas diferentes.",
+    "c": "Emilia"
+  },
+  "185": {
+    "t": "Até a Lady Emilia dizendo essas coisas...",
+    "c": "Rem"
+  },
+  "186": {
+    "t": "Exatamente. Além disso, assim todo mundo vai ficar mais motivado.",
+    "c": "Subaru"
+  },
+  "187": {
+    "t": "Um... um inferno fofinho...!",
+    "c": "Subaru"
+  },
+  "188": {
+    "t": "Hmm.",
+    "c": "Roswaal"
+  }
+}

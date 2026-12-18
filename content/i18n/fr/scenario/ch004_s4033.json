@@ -1,0 +1,759 @@
+{
+  "53603": {
+    "t": "――――",
+    "c": "Otto"
+  },
+  "47574": {
+    "t": "――――",
+    "c": "Subaru"
+  },
+  "79974": {
+    "t": "――――",
+    "c": "Subaru"
+  },
+  "31875": {
+    "t": "————。",
+    "c": "Subaru"
+  },
+  "73613": {
+    "t": "————。",
+    "c": "Subaru"
+  },
+  "16452": {
+    "t": "――――",
+    "c": "Subaru"
+  },
+  "52119": {
+    "t": "――――",
+    "c": "Subaru"
+  },
+  "14802": {
+    "t": "――――",
+    "c": "Subaru"
+  },
+  "1": {
+    "t": "—Subaru dort dans une auberge de bourgade. Lorsqu'il se réveille..."
+  },
+  "2": {
+    "t": "—Village Fleur, journée"
+  },
+  "3": {
+    "t": "Le lendemain—"
+  },
+  "4": {
+    "t": "...Ugh, matin ?",
+    "c": "Subaru"
+  },
+  "5": {
+    "t": "—Huh ! Non, quel connerie est-ce que je suis en train de dire !?",
+    "c": "Subaru"
+  },
+  "6": {
+    "t": "Rem, réveille-toi ! On a dormi comme des marmottes—",
+    "c": "Subaru"
+  },
+  "7": {
+    "t": "...Rem ?",
+    "c": "Subaru"
+  },
+  "8": {
+    "t": "La chambre où Rem aurait dû être était complètement vide."
+  },
+  "9": {
+    "t": "—Village Fleur Auberge, réception, journée"
+  },
+  "10": {
+    "t": "Eh bien, eh bien, bonjour—",
+    "c": "innkeeper"
+  },
+  "11": {
+    "t": "Qu'est devenue la fille aux cheveux bleus qui séjournait avec moi !?",
+    "c": "Subaru"
+  },
+  "12": {
+    "t": "T-ta compagne, bien, hier nuit—",
+    "c": "innkeeper"
+  },
+  "13": {
+    "t": "Je t'entends pas !",
+    "c": "Subaru"
+  },
+  "14": {
+    "t": "Elle est partie pendant la nuit ! Voici vos affaires, et aussi une lettre—",
+    "c": "innkeeper"
+  },
+  "15": {
+    "t": "Quoi... que penses-tu, Rem... ?",
+    "c": "Subaru"
+  },
+  "16": {
+    "t": "Je pensais que tu me comprenais... !",
+    "c": "Subaru"
+  },
+  "17": {
+    "t": "À Subaru-kun",
+    "c": "letter from rem"
+  },
+  "18": {
+    "t": "Lorsque Subaru-kun lit cette lettre, je suis sûr qu'il doit être très en colère contre Rem.",
+    "c": "letter from rem"
+  },
+  "19": {
+    "t": "Je ne te demanderai pas de m'excuser pour être partie laissant Subaru-kun derrière moi et être allée au manoir.",
+    "c": "letter from rem"
+  },
+  "20": {
+    "t": "Mais s'il te plaît, comprends. Amener le Subaru-kun actuel au manoir serait très dangereux.",
+    "c": "letter from rem"
+  },
+  "21": {
+    "t": "Alors s'il te plaît, attends ici que Rem revienne, Subaru-kun.",
+    "c": "letter from rem"
+  },
+  "22": {
+    "t": "Alors toi aussi tu dis que je suis un bon à rien impuissant, Rem... !?",
+    "c": "Subaru"
+  },
+  "23": {
+    "t": "Des questions et des doutes surgissent. Colère et tristesse—car même la personne qui le comprenait avait projeté son malentendu sur lui."
+  },
+  "24": {
+    "t": "Si personne d'autre, Rem au moins—il avait cru qu'elle croirait en la valeur de Subaru."
+  },
+  "25": {
+    "t": "Le domaine Mathers ? Pas à cette époque de l'année.",
+    "c": "peddler"
+  },
+  "26": {
+    "t": "Ouais, mais peut-être, si c'est lui—",
+    "c": "another peddler"
+  },
+  "27": {
+    "t": "Otto là-bas pourrait accepter ta proposition.",
+    "c": "another peddler"
+  },
+  "28": {
+    "t": "Tu es Otto ?",
+    "c": "Subaru"
+  },
+  "29": {
+    "t": "Je m'appelle Natsuki Subaru. J'ai entendu dire que tu pourrais accepter ma demande...",
+    "c": "Subaru"
+  },
+  "30": {
+    "t": "—Ugh, dégoûtant ! Tu sens l'alcool ! Bleugh, juste l'odeur me rend ivre !",
+    "c": "Subaru"
+  },
+  "31": {
+    "t": "J'suis là—urp—J'ai l'honneur d'être présenté—nom d'Otto—urp.",
+    "c": "Otto"
+  },
+  "32": {
+    "t": "Un marché ? Tu voulais un marché ? Urp—un marché avec moi, urp, ahaha, urp. C'est pas marrant, urp ?",
+    "c": "Otto"
+  },
+  "33": {
+    "t": "Hé, qu'est-ce qui se passe ! Conduire en état d'ivresse ce n'est pas mignon. Comme ça, il se ferait arrêter par les flics même à pied.",
+    "c": "Subaru"
+  },
+  "34": {
+    "t": "Attendez, attend. Je ne t'ai pas eu.",
+    "c": "another peddler"
+  },
+  "35": {
+    "t": "Si tu l'as vraiment présenté, je devrais remettre en question comment ton cerveau fonctionne.",
+    "c": "Subaru"
+  },
+  "36": {
+    "t": "Otto ! Hé, réveille-toi, connard ! C'était toi qui disait de t'introduire s'il y avait une chance de renverser la situation, n'est-ce pas !",
+    "c": "another peddler"
+  },
+  "37": {
+    "t": "Une chance de faire un retour fracassant—!?",
+    "c": "Otto"
+  },
+  "38": {
+    "t": "Ses oreilles tressaillent. L'expression d'Otto, qui jusque-là semblait mort, change."
+  },
+  "39": {
+    "t": "Mes excuses les plus profondes. Je m'appelle Otto Suwen. Je suis un humble marchand qui gagne sa vie comme marchand ambulant.",
+    "c": "Otto"
+  },
+  "40": {
+    "t": "Il se leva comme si son état d'ivresse avait été un mensonge."
+  },
+  "41": {
+    "t": "Bon, allons droit au but. —Qu'est-ce que tu cherches, client ?",
+    "c": "Otto"
+  },
+  "42": {
+    "t": "Ce sera une demande un peu rude, mais...",
+    "c": "Subaru"
+  },
+  "43": {
+    "t": "Le jeune marchand demanda à Subaru ce qu'il voulait qu'il fasse—"
+  },
+  "44": {
+    "t": "Je vois—je ne m'en soucie pas, oui. Cependant...",
+    "c": "Otto"
+  },
+  "45": {
+    "t": "M-merci ! Tu vas donc le faire ! Tu es un sauveur ! Vraiment, un vrai sauveur !",
+    "c": "Subaru"
+  },
+  "46": {
+    "t": "Ow ! Ow ow ow ! Hé, tu es trop fort ! Ne saisis pas ma main et ne la balance pas ! Et j'ai aussi des conditions !",
+    "c": "Otto"
+  },
+  "47": {
+    "t": "Un dragon-carrosse est mon outil de commerce... ou plutôt, ma ligne de vie. J'attends que tu me payes généreusement.",
+    "c": "Otto"
+  },
+  "48": {
+    "t": "Surtout qu'il y a beaucoup à craindre en allant au domaine Mathers pour le moment.",
+    "c": "Otto"
+  },
+  "49": {
+    "t": "C'est un point équitable. Je ne peux pas dire que je paierai ce que tu demanderas, mais—alors, combien ?",
+    "c": "Subaru"
+  },
+  "50": {
+    "t": "Subaru devient un peu anxieux, se demandant ce qu'il fera s'il se fait citer un prix outrageux. La seule récompense qu'il peut offrir est ce qu'il a sur lui."
+  },
+  "51": {
+    "t": "Car s'il n'est pas assez, il devra marchander. Otto donna à Subaru—qui était ouvertement méfiant—un sourire espiègle."
+  },
+  "52": {
+    "t": "Heh, tout à fait juste. Alors combien d'argent as-tu sur toi ?",
+    "c": "Otto"
+  },
+  "53": {
+    "t": "Otto posa sa condition, essayant de prendre l'initiative et de saisir l'initiative dans la négociation."
+  },
+  "54": {
+    "t": "Bouche contre bouche. Langue contre langue. Le rideau se lève sur une bataille de négociation, opposant éloquence et esprit d'affaires—"
+  },
+  "55": {
+    "t": "C'est bon pour toi ? Got it. Alors je te donne ce sac. On peut partir tout de suite ?",
+    "c": "Subaru"
+  },
+  "56": {
+    "t": "Ce n'est pas comme ça que ça s'est passé."
+  },
+  "57": {
+    "t": "Attendez, ça ne marche pas comme ça ! Normalement, à partir d'ici, nous aurions une guerre de mots pour trouver un compromis entre nos exigences et parvenir à un accord...",
+    "c": "Otto"
+  },
+  "58": {
+    "t": "C'est une perte de temps. Si tout mon argent le règle, c'est exactement ce que j'espérais.",
+    "c": "Subaru"
+  },
+  "59": {
+    "t": "Celui-ci... Est-ce que je suis tombé sur une personne extrêmement gênante ?",
+    "c": "Otto"
+  },
+  "60": {
+    "t": "Ne t'inquiète pas. Je n'ai pas l'intention de te causer de problèmes—enfin dans mon cœur.",
+    "c": "Subaru"
+  },
+  "61": {
+    "t": "La façon dont tu mets ça me rend encore plus anxieux, et ça me gêne vraiment !?",
+    "c": "Otto"
+  },
+  "130": {
+    "t": "—Subaru court à nouveau."
+  },
+  "131": {
+    "t": "Il se dirigea vers le manoir avec une détermination obsessionnelle, comme s'il essayait d'écarter la peur et le sentiment nauséeux."
+  },
+  "132": {
+    "t": "Hah... hah...",
+    "c": "Subaru"
+  },
+  "133": {
+    "t": "La direction où les ombres étaient partis était vers l'endroit où Otto et le dragon-carrosse étaient, mais—"
+  },
+  "134": {
+    "t": "Il ne lui prêta pas une seule pensée."
+  },
+  "135": {
+    "t": "En arrêtant ses pensées, comme pour se convaincre que seule la fuite le sauverait..."
+  },
+  "136": {
+    "t": "Même si Subaru-kyun s'en va, la situation ne changera pas.",
+    "c": "ferris voice"
+  },
+  "137": {
+    "t": "N'est-il pas temps que tu admettes tes propres limites ?",
+    "c": "Julius's voice"
+  },
+  "138": {
+    "t": "Tais-toi...",
+    "c": "Subaru"
+  },
+  "139": {
+    "t": "Tu n'y connais rien, espèce de... !",
+    "c": "Subaru"
+  },
+  "140": {
+    "t": "Qu'as-tu retiré de ce duel ?",
+    "c": "Reinhardt's voice"
+  },
+  "141": {
+    "t": "Emilia et moi sommes des ennemies, sans rancune aucune.",
+    "c": "Crusch's voice"
+  },
+  "142": {
+    "t": "Non... je n'ai rien fait de mal.",
+    "c": "Subaru"
+  },
+  "143": {
+    "t": "Emilia... a besoin de moi. Elle ne peut pas faire ça sans moi... !",
+    "c": "Subaru"
+  },
+  "144": {
+    "t": "Je te dis que je ne comprends pas !",
+    "c": "Voix d'Emilia"
+  },
+  "145": {
+    "t": "Merde... !",
+    "c": "Subaru"
+  },
+  "146": {
+    "t": "Finalement, l'aube se leva."
+  },
+  "147": {
+    "t": "Je suis... de retour...",
+    "c": "Subaru"
+  },
+  "149": {
+    "t": "Pourquoi ? Il n'y avait personne dans le village. Était-ce parce qu'il faisait encore très matin?"
+  },
+  "150": {
+    "t": "Subaru visita les maisons une par une, mais—"
+  },
+  "151": {
+    "t": "Les autres maisons étaient les mêmes. Dans chacune, personne. Pas de réponse. Vides. Désertes."
+  },
+  "152": {
+    "t": "Même en criant assez fort pour se déchirer la gorge, aucune réponse. Même en frappant si fort aux portes des maisons et des granges qu'il se fendit les ongles."
+  },
+  "153": {
+    "t": "Chercher davantage était inutile. Il n'y avait plus personne dans le village."
+  },
+  "154": {
+    "t": "Subaru abandonna et alla au centre du village, mais même là—rien de suspect."
+  },
+  "155": {
+    "t": "Il n'y avait qu'un cadavre calciné d'où s'échappait une fumée blanche."
+  },
+  "156": {
+    "t": "Il enjamba le cadavre abandonné d'un jeune homme. Il marchait avec précaution pour ne pas glisser dans la boue sanglante. Passant à côté d'un jeune couple étendu l'un sur l'autre, il entra sur la place."
+  },
+  "157": {
+    "t": "Les restes des vies rassemblées sur la place étaient innombrables, et Subaru les fouilla du regard, cherchant un écho de vie."
+  },
+  "158": {
+    "t": "Il ne cherchait que cela—cette rédemption—que quelqu'un prononce son nom."
+  },
+  "159": {
+    "t": "Il n'y avait rien. Il n'y en avait jamais eu. Tout ce qui se trouvait ici, c'était de la vermine. Including Subaru, rien que de la vermine..."
+  },
+  "161": {
+    "t": "Il ne pouvait pas s'y soustraire."
+  },
+  "162": {
+    "t": "Ugh... ah...",
+    "c": "Subaru"
+  },
+  "163": {
+    "t": "Uwaaaaaaaaah—!!",
+    "c": "Subaru"
+  },
+  "164": {
+    "t": "Ses dents claquaient. Ses yeux, douloureux d'avoir trop pleuré, clignotaient, et son regard instable se leva vers le ciel."
+  },
+  "165": {
+    "t": "Sous ce ciel bleu, le manoir attend Subaru. L'endroit auquel il tenait tant à revenir, qui n'était plus qu'à quelques pas de lui—"
+  },
+  "166": {
+    "t": "semblait désormais bien terrifiant. Ce qui avait transformé le village en enfer ne ferait sûrement pas de cadeau à cet endroit."
+  },
+  "167": {
+    "t": "Rem? Qu'est-ce qui... est arrivé à Rem...?",
+    "c": "Subaru"
+  },
+  "168": {
+    "t": "Au fond de lui, Subaru savait ce que signifiait appeler ce prénom. Et pourtant, il choisit de le prononcer."
+  },
+  "169": {
+    "t": "Prétextant se soucier du sort de Rem, Subaru essaya de tromper son propre cœur par le moyen le plus bas."
+  },
+  "170": {
+    "t": "Si Rem était revenue... elle n'aurait pas pu ignorer que le village était dans cet état...",
+    "c": "Subaru"
+  },
+  "171": {
+    "t": "C'était un prétexte. Le pire. C'était affreux. Il ne voulait pas le comprendre, mais il le savait. La fille qu'il aimait—"
+  },
+  "172": {
+    "t": "Plutôt que d'envisager la possibilité qu'Emilia ait disparu, plutôt que de briser son cœur à cause de cela—"
+  },
+  "173": {
+    "t": "Il valait mieux sacrifier quelqu'un d'autre. Feignant de ne pas voir la totale turpitude de son cœur, Subaru prononça un mensonge destiné à ne tromper que lui-même."
+  },
+  "174": {
+    "t": "Le sourire de la fille aux cheveux bleus, la chaleur qui s'était blottie contre lui, la voix qui appelait son nom—tout cela semblait s'éloigner, très loin."
+  },
+  "175": {
+    "t": "Rem... Rem...",
+    "c": "Subaru"
+  },
+  "176": {
+    "t": "«—Alors, Subaru-kun, attends que Rem revienne, te plaît.»",
+    "c": "letter from rem"
+  },
+  "177": {
+    "t": "«Une fois tout réglé, Rem viendra sûrement te chercher.»",
+    "c": "letter from rem"
+  },
+  "178": {
+    "t": "«Prends soin de toi, te plaît.»",
+    "c": "letter from rem"
+  },
+  "179": {
+    "t": "«En attendant le retour de Rem, attends-la. Je t'en prie.»",
+    "c": "letter from rem"
+  },
+  "180": {
+    "t": "«De Rem, à Subaru-kun.»",
+    "c": "letter from rem"
+  },
+  "181": {
+    "t": "J-Je dois refuser! Un dragon terrestre dans un tel état, ce n'est pas une situation normale!",
+    "c": "Otto"
+  },
+  "182": {
+    "t": "Quoi?! Tu ne veux pas de la récompense?! C'est une somme énorme!",
+    "c": "Subaru"
+  },
+  "183": {
+    "t": "La vie avant tout!",
+    "c": "Otto"
+  },
+  "184": {
+    "t": "Tch...!",
+    "c": "Subaru"
+  },
+  "185": {
+    "t": "Faites place ! Laissez-moi prendre les rênes !",
+    "c": "Subaru"
+  },
+  "186": {
+    "t": "Ah, vous ne pouvez pas— !",
+    "c": "Otto"
+  },
+  "187": {
+    "t": "Subaru tenta de prendre les rênes de force, mais—"
+  },
+  "188": {
+    "t": "Whoa !?",
+    "c": "Subaru"
+  },
+  "62": {
+    "t": "Subaru pénétrait dans le domaine de Mathers dans le carrosse à dragon du marchand Otto, mais en chemin..."
+  },
+  "63": {
+    "t": "—Route de Lifaus, le soir"
+  },
+  "64": {
+    "t": "Notre destination est le domaine du margrave Mathers... correct ?",
+    "c": "Otto"
+  },
+  "65": {
+    "t": "La rumeur à propos de la Sélection royale est-elle vraie... ?",
+    "c": "Otto"
+  },
+  "66": {
+    "t": "Quelle rumeur ?",
+    "c": "Subaru"
+  },
+  "67": {
+    "t": "Que la personne à laquelle le margrave apporte son soutien est une jeune dame demi-elfe.",
+    "c": "Otto"
+  },
+  "68": {
+    "t": "Un « Eh ben ouais » désabusé s'insinua dans la poitrine de Subaru. Il savait depuis le début ce qu'on allait lui demander."
+  },
+  "69": {
+    "t": "La voix anxieuse d'Otto traduisait trop clairement qu'il avait peur de confirmer si c'était vrai."
+  },
+  "70": {
+    "t": "C'est vrai. La candidate soutenue par le margrave est une demi-elfe. Mais elle n'est pas ce que vous croyez...",
+    "c": "Subaru"
+  },
+  "71": {
+    "t": "Encore une fois, Emilia serait rabaissée à cause de ses origines. Tentant d'éviter cela, Subaru se hâta de contredire le préjugé. Cependant—"
+  },
+  "72": {
+    "t": "Je vois. —Tant mieux.",
+    "c": "Otto"
+  },
+  "73": {
+    "t": "La réaction d'Otto ne fut pas celle que Subaru attendait."
+  },
+  "74": {
+    "t": "Non, depuis que j'ai entendu cette rumeur... je ne sais pourquoi, mais je me suis mis à espérer pour elle.",
+    "c": "Otto"
+  },
+  "75": {
+    "t": "Espérer pour... Emilia ?",
+    "c": "Subaru"
+  },
+  "76": {
+    "t": "Oui, enfin. Étant demi-elfe, elle a dû vivre des choses difficiles de bien des façons, non ?",
+    "c": "Otto"
+  },
+  "77": {
+    "t": "Quelqu'un dont la situation n'a pas dû être facile s'est dressé pour la Sélection royale sans se laisser abattre. ...Ouais, c'est impressionnant.",
+    "c": "Otto"
+  },
+  "78": {
+    "t": "Cela peut être impoli de comparer ça aux épreuves de Lady Emilia, mais je sais aussi ce que c'est d'être mal compris par les autres...",
+    "c": "Otto"
+  },
+  "79": {
+    "t": "C'est une forme d'empathie étrange. Je sais que devenir roi sera difficile, mais j'ai simplement pensé que ce serait bien si elle donnait le meilleur d'elle-même.",
+    "c": "Otto"
+  },
+  "80": {
+    "t": "Normalement, Subaru aurait dû être tellement touché par ces mots qu'il aurait pu remercier Otto."
+  },
+  "81": {
+    "t": "Le chemin d'Emilia est obstrué par des obstacles insensés. Mais même dans un tel monde, tout le monde ne la déteste pas."
+  },
+  "82": {
+    "t": "Ce fait serait sans doute pour Emilia une salvation plus grande que tout. Et pourtant."
+  },
+  "83": {
+    "t": "Pour une raison quelconque, Subaru ne pouvait ni exprimer sa gratitude à Otto ni avaler le sentiment inexpliqué qui lui serrait la poitrine—"
+  },
+  "84": {
+    "t": "Ne pouvant faire l'un ni l'autre, il se laissa simplement bercer dans le carrosse à dragon."
+  },
+  "85": {
+    "t": "Natsuki-san, nous allons entrer dans le domaine de Mathers.",
+    "c": "Otto"
+  },
+  "86": {
+    "t": "Bon travail, Otto.",
+    "c": "Subaru"
+  },
+  "87": {
+    "t": "Attends-moi. Bientôt... très bientôt.",
+    "c": "Subaru"
+  },
+  "88": {
+    "t": "C'est pour Emilia. Elle ne peut pas y arriver sans moi.",
+    "c": "Subaru"
+  },
+  "89": {
+    "t": "Le paysage commençait à devenir familier pour Subaru aussi."
+  },
+  "90": {
+    "t": "À ce rythme, ils atteindraient le manoir de Roswaal en moins d'une heure. —C'est du moins ce qui était prévu."
+  },
+  "91": {
+    "t": "—Oh non !",
+    "c": "Otto"
+  },
+  "92": {
+    "t": "Natsuki-san, je stoppe le carrosse ! Accrochez-vous !",
+    "c": "Otto"
+  },
+  "93": {
+    "t": "Gah !? Aïe, je me suis pris le dos...! Hé ! C'était quoi, cette conduite tout à l'heure—",
+    "c": "Subaru"
+  },
+  "94": {
+    "t": "…Je suis désolé. Pourrions-nous faire demi-tour ici, s'il vous plaît ?",
+    "c": "Otto"
+  },
+  "95": {
+    "t": "Hein ? Après être arrivés jusque là—",
+    "c": "Subaru"
+  },
+  "96": {
+    "t": "Le dragon terrestre… a peur.",
+    "c": "Otto"
+  },
+  "97": {
+    "t": "Les dragons terrestres savent instinctivement les endroits qu'ils ne doivent pas approcher…!",
+    "c": "Otto"
+  },
+  "98": {
+    "t": "Hé ! Tu veux vraiment me faire avaler ça—",
+    "c": "Subaru"
+  },
+  "99": {
+    "t": "Natsuki-san, je vous en prie. Je ne peux pas aller plus loin.",
+    "c": "Otto"
+  },
+  "100": {
+    "t": "Le visage blême d'Otto et les remous nerveux du dragon terrestre, comme un avertissement du danger. Subaru comprit que quelque chose d'inimaginable les attendait."
+  },
+  "101": {
+    "t": "…On est où, maintenant ?",
+    "c": "Subaru"
+  },
+  "102": {
+    "t": "Nous sommes déjà dans les terres des Mather. Près d'un village nommé Arlam—",
+    "c": "Otto"
+  },
+  "103": {
+    "t": "Compris. Dans ce cas—",
+    "c": "Subaru",
+    "b": [
+      [
+        "Fais-moi descendre ici",
+        "Je ferai le reste du chemin tout seul."
+      ],
+      [
+        "On force le passage",
+        "On accélère et on force le passage. Je ne sais pas ce qui nous attend, mais on n'a pas le temps."
+      ]
+    ]
+  },
+  "104": {
+    "t": "Natsuki-san, vous ne pouvez pas y aller ! Faisons demi-tour ensemble !",
+    "c": "Otto"
+  },
+  "105": {
+    "t": "C'est assez loin, Otto. Garde tout l'argent, ainsi que les bagages.",
+    "c": "Subaru"
+  },
+  "106": {
+    "t": "Je ne peux pas faire ça…! Je vous en prie, réfléchissez…",
+    "c": "Otto"
+  },
+  "107": {
+    "t": "Je ne te en voudrai pas d'avoir fait demi-tour. Au contraire, revenir sur ses pas dès qu'on sait que c'est dangereux est la bonne décision. Savoir ça à l'avance suffit amplement.",
+    "c": "Subaru"
+  },
+  "108": {
+    "t": "—Natsuki-san !",
+    "c": "Otto"
+  },
+  "109": {
+    "t": "La voix d'Otto restait inquiète pour Subaru jusqu'au bout. Laissant cela derrière lui, Subaru se mit à courir sur la route bordée d'arbres."
+  },
+  "110": {
+    "t": "Hou, hou… ha, ha…",
+    "c": "Subaru"
+  },
+  "111": {
+    "t": "—Subaru traverse la forêt en courant."
+  },
+  "112": {
+    "t": "Il fait nuit, mais c'est un chemin qu'il connaît. Une seule route menant au village."
+  },
+  "113": {
+    "t": "Le marchand Otto avait dit que les dragons terrestres savaient instinctivement les endroits qu'ils ne devaient pas approcher, mais…"
+  },
+  "114": {
+    "t": "Même Subaru, un simple humain, pouvait vaguely pressentir une chose à ce point…"
+  },
+  "115": {
+    "t": "Ha, ha… ha, ha…",
+    "c": "Subaru"
+  },
+  "116": {
+    "t": "—? Qu'est-ce que… c'est… ?",
+    "c": "Subaru"
+  },
+  "117": {
+    "t": "Quelque chose ne va pas… C'est trop silencieux… non ?",
+    "c": "Subaru"
+  },
+  "118": {
+    "t": "Même à minuit, il devrait entendre les oiseaux et les bêtes—"
+  },
+  "119": {
+    "t": "Qu… quoi !?",
+    "c": "Subaru"
+  },
+  "120": {
+    "t": "Sous le choc, Subaru recula d'instinct."
+  },
+  "121": {
+    "t": "Ils étaient apparus devant lui sans un bruit. Des silhouettes impossibles à identifier, en capuches et en vêtements noirs."
+  },
+  "122": {
+    "t": "Et ils étaient plus d'un—"
+  },
+  "123": {
+    "t": "Des dizaines d'entre eux."
+  },
+  "124": {
+    "t": "Subaru était incapable de bouger, et à fortiori de hurler."
+  },
+  "125": {
+    "t": "Mais, pour une raison inconnue, les ombres s'inclinèrent révérencieusement devant Subaru, puis—"
+  },
+  "126": {
+    "t": "Elles disparurent. Elles s'en allèrent quelque part."
+  },
+  "127": {
+    "t": "Sans un son, laissant Subaru seul dans l'obscurité."
+  },
+  "128": {
+    "t": "C'était quoi, ce truc…?",
+    "c": "Subaru"
+  },
+  "129": {
+    "t": "Je n'ai pas le temps de m'en occuper… Je dois y aller, au manoir…",
+    "c": "Subaru"
+  },
+  "189": {
+    "t": "Le dragon terrestre avait jeté Subaru hors du siège du cocher et avait fondu à toute vitesse sur la route…"
+  },
+  "190": {
+    "t": "Aïe… Ce maudit dragon terrestre—il ose—",
+    "c": "Subaru"
+  },
+  "191": {
+    "t": "Hé ! Reviens ici !!",
+    "c": "Subaru"
+  },
+  "192": {
+    "t": "Non ! Il court pour me protéger ! —Je vous en prie, arrêtez !",
+    "c": "Otto"
+  },
+  "193": {
+    "t": "Monsieur Natsuki, vous devez courir aussi !",
+    "c": "Otto"
+  },
+  "194": {
+    "t": "…Bon, merde ! J'y vais tout seul !",
+    "c": "Subaru"
+  },
+  "195": {
+    "t": "Ha, ha… ha, ha…",
+    "c": "Subaru"
+  },
+  "26209": {
+    "t": "Parmi eux, il y a même des gens comme Otto qui, connaissant la situation d'Emilia, veulent l'encourager."
+  },
+  "31073": {
+    "t": "—!!",
+    "c": "earth dragon"
+  },
+  "43864": {
+    "t": "—?!",
+    "c": "Subaru"
+  },
+  "51666": {
+    "t": "Quoi...",
+    "c": "Subaru"
+  }
+}

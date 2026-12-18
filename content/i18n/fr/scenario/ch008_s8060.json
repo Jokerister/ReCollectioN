@@ -1,0 +1,663 @@
+{
+  "35940": {
+    "t": "Rem ――――",
+    "c": "Rem"
+  },
+  "39594": {
+    "t": "Meleo",
+    "c": "Meleo"
+  },
+  "52744": {
+    "t": "――――",
+    "c": "Subaru"
+  },
+  "12566": {
+    "t": "Young Wilhelm ――――",
+    "c": "Jeune Wilhelm"
+  },
+  "56973": {
+    "t": "Young Wilhelm ――――",
+    "c": "Jeune Wilhelm"
+  },
+  "76125": {
+    "t": "――――",
+    "c": "Wilhelm"
+  },
+  "69448": {
+    "t": "――――",
+    "c": "Subaru"
+  },
+  "21221": {
+    "t": "――――",
+    "c": "Subaru"
+  },
+  "26378": {
+    "t": "――――",
+    "c": "Wilhelm"
+  },
+  "62": {
+    "t": "Emilie-san !",
+    "c": "Emilia"
+  },
+  "63": {
+    "t": "Emilie se précipita et lança un sort de guérison sur l'abdomen de Wilhelm."
+  },
+  "64": {
+    "t": "Emilia-sama, bien faite—",
+    "c": "Wilhelm"
+  },
+  "65": {
+    "t": "Emilie — J'ai juste acheté le temps de soigner vos blessures, Wilhelm-san. Je vous dirai le plan de Meleo-san maintenant.",
+    "c": "Emilia"
+  },
+  "66": {
+    "t": "Emilie — Il dit d'attirer l'ennemi sur le côté ouest de cette place. Une fois que vous l'aurez fait, il explosera les pierres de magie du feu enterrées dans le sol.",
+    "c": "Emilia"
+  },
+  "67": {
+    "t": "Meleo-dono a dit ça...?",
+    "c": "Wilhelm"
+  },
+  "68": {
+    "t": "Emilie — Je ne l'ai pas tout à fait compris moi-même, mais il a dit qu'il ne pouvait plus se permettre de mourir.",
+    "c": "Emilia"
+  },
+  "69": {
+    "t": "Emilie — Et il a laissé un message : 'Désolé d'avoir gêné le duel d'un épéiste.'",
+    "c": "Emilia"
+  },
+  "70": {
+    "t": "—Si Meleo-dono a trouvé sa résolution, alors c'est une affaire triviale.",
+    "c": "Wilhelm"
+  },
+  "71": {
+    "t": "—Wilhelm-sama !",
+    "c": "Rem"
+  },
+  "72": {
+    "t": "Alors que Rem se repliait vers Wilhelm et les autres, le réplique ennemi abattit son épée, toujours revêtue de glace."
+  },
+  "73": {
+    "t": "—Je ne vous le permettrai pas !",
+    "c": "Wilhelm"
+  },
+  "74": {
+    "t": "Wilhelm, ses blessures guéries, se porta en avant."
+  },
+  "75": {
+    "t": "Le vieux soldat se jeta entre Rem et le réplique, interceptant la lame qui allait la trancher en deux."
+  },
+  "76": {
+    "t": "—Hmph !",
+    "c": "Wilhelm"
+  },
+  "77": {
+    "t": "—Haaah !",
+    "c": "Jeune Wilhelm"
+  },
+  "78": {
+    "t": "Les lames s'entrechoquèrent, et le duel entre les deux « Démon de l'Épée » recommença."
+  },
+  "79": {
+    "t": "—Juste avant qu'Emilia et Rem n'aille porter secours à Wilhelm."
+  },
+  "80": {
+    "t": "C'est par ici.",
+    "c": "Meleo"
+  },
+  "81": {
+    "t": "Subaru et Meleo contournèrent les deux « Démon de l'Épée » livrés à un combat féroce et atteignirent le flanc ouest de la place forte au sommet."
+  },
+  "82": {
+    "t": "Donc les pierres de magie incendiaires sont enterrées ici... ? Je ne arrive pas à les distinguer du reste du sol.",
+    "c": "Subaru"
+  },
+  "83": {
+    "t": "S'ils étaient reconnaissables, il serait impossible d'y attirer ce salaud.",
+    "c": "Meleo"
+  },
+  "84": {
+    "t": "Meleo attacha un dispositif à un fil qui sortait du sol, puis l'enterra à son tour."
+  },
+  "85": {
+    "t": "C'est quoi, ça ?",
+    "c": "Subaru"
+  },
+  "86": {
+    "t": "Une mèche pour faire détoner les pierres à distance. Si je l'allume trop près, je serai pris dans l'explosion moi aussi.",
+    "c": "Meleo"
+  },
+  "87": {
+    "t": "En travaillant, Meleo montra à Subaru une boîte de bois d'environ la taille d'une paume, avec un levier qui en sortait."
+  },
+  "88": {
+    "t": "J'imagine que le but est de la déclencher à distance dès que l'adversaire entre à portée des pierres de magie."
+  },
+  "89": {
+    "t": "C'est plutôt du boulot. Les mines qui explosent dès qu'on marche dessus, ça n'existe pas ici, hein...",
+    "c": "Subaru"
+  },
+  "90": {
+    "t": "Si on les laisse dans un état excité trop longtemps, les pierres de magie s'usent et n'explosent plus au moment où on en a besoin.",
+    "c": "Meleo"
+  },
+  "91": {
+    "t": "On a déjà développé quelque chose d'aussi pratique, chez vous ?",
+    "c": "Meleo"
+  },
+  "92": {
+    "t": "Ah, non, rien, je marmonnais pour moi. Ne t'en fais pas.",
+    "c": "Subaru"
+  },
+  "93": {
+    "t": "Peu à peu, les grandes pierres de magie enterrées se mirent à luisir de rouge, et la terre environnante se se mit à briller."
+  },
+  "94": {
+    "t": "Hé, ça se voit de plus en plus !",
+    "c": "Subaru"
+  },
+  "95": {
+    "t": "Pas de panique. C'est exactement à ça que ça sert.",
+    "c": "Meleo"
+  },
+  "96": {
+    "t": "Meleo sortit un tissu noir et le tendit sur le sol luisant pour le couvrir."
+  },
+  "97": {
+    "t": "Non, mais quand même—",
+    "c": "Subaru"
+  },
+  "98": {
+    "t": "Regarde.",
+    "c": "Meleo"
+  },
+  "99": {
+    "t": "Quand Meleo posa la main sur le tissu noir, il se mit à changer de couleur, des bords vers le centre, pour épouser celui du sol."
+  },
+  "100": {
+    "t": "Je me souviens que la dernière fois, Meleo avait montré qu'il pouvait changer la couleur de ses vêtements à volonté."
+  },
+  "101": {
+    "t": "Donc, s'il s'agit d'un tissu fait par lui, il peut l'utiliser comme ça."
+  },
+  "102": {
+    "t": "Les préparatifs sont terminés. Retirons-nous dans un endroit où nous ne serons pas pris dans l'explosion.",
+    "c": "Meleo"
+  },
+  "103": {
+    "t": "Ouais—",
+    "c": "Subaru"
+  },
+  "104": {
+    "t": "Mais—",
+    "c": "Subaru"
+  },
+  "105": {
+    "t": "Est-ce vraiment nécessaire de préparer une explosion aussi massive ?",
+    "c": "Subaru"
+  },
+  "106": {
+    "t": "Inquiet pour Wilhelm, qui se jetait en première ligne pour attirer l'ennemi, Subaru posa la question."
+  },
+  "107": {
+    "t": "On ne pourrait pas simplement l'immobiliser avec un piège à ours ou quelque chose du genre... ?",
+    "c": "Subaru"
+  },
+  "108": {
+    "t": "Un truc comme ça ne pourrait pas sceller ses mouvements.",
+    "c": "Meleo"
+  },
+  "109": {
+    "t": "Même s'il marchait dessus, il détruirait le piège avec son épée avant même qu'il ne se referme.",
+    "c": "Meleo"
+  },
+  "110": {
+    "t": "Il fait vraiment des trucs qui ne sont pas humainement possibles...",
+    "c": "Subaru"
+  },
+  "111": {
+    "t": "À cet instant, un chœur de cris de guerre provenant d'un grand nombre de personnes résonna depuis le nord."
+  },
+  "112": {
+    "t": "Qu'est-ce que c'est... ?",
+    "c": "Subaru"
+  },
+  "113": {
+    "t": "C'est mauvais... L'armée du royaume, s'étant mise en mouvement en synchronisation avec l'apparition de ce faux, est déjà là.",
+    "c": "Meleo"
+  },
+  "114": {
+    "t": "Normalement, Meleo aurait mené les soldats de l'alliance demi-humaine pour les retenir, mais cette fois, il a été trop lent à agir."
+  },
+  "115": {
+    "t": "S'ils envahissent cette forteresse, c'est fini. Il faut en finir ici.",
+    "c": "Meleo"
+  },
+  "116": {
+    "t": "Subaru avala sa salive et observa Wilhelm et les autres livrer leur combat acharné."
+  },
+  "117": {
+    "t": "La coordination d'Emilia et Rem fonctionna à la perfection, portant une attaque majeure directement sur le replicant ennemi."
+  },
+  "118": {
+    "t": "Ça va, ils ne sont qu'un et nous sommes trois. En plus, les préparatifs de Meleo sont terminés.",
+    "c": "Subaru"
+  },
+  "119": {
+    "t": "— Non, les choses pourraient mal tourner de notre côté aussi.",
+    "c": "Meleo"
+  },
+  "120": {
+    "t": "Hein—",
+    "c": "Subaru"
+  },
+  "121": {
+    "t": "Meleo grogna en observant le combat de Wilhelm."
+  },
+  "122": {
+    "t": "J'ai sous-estimé la puissance magique de la fille aux cheveux argentés... Si elle disperse de la glace sur cette portée,",
+    "c": "Meleo"
+  },
+  "123": {
+    "t": "il y a une possibilité que l'appareil à distance que j'ai enterré soit fichu.",
+    "c": "Meleo"
+  },
+  "124": {
+    "t": "Comme l'avait dit Meleo, la glace qu'Emilia avait déchaînée avait atteint la zone où la bombe était plantée."
+  },
+  "125": {
+    "t": "Qu-qu'est-ce qu'on fait ?",
+    "c": "Subaru"
+  },
+  "126": {
+    "t": "Il est trop tard pour vérifier maintenant. C'est tout ou rien. Tu ne peux rien faire, alors contente-toi de prier.",
+    "c": "Meleo",
+    "b": [
+      [
+        "Se blesser",
+        "Je suis en fait vachement inquiet, ne le dis pas aussi brutalement !"
+      ],
+      [
+        "Prier",
+        "Ô dieux, ô esprits, ô Emilia-tan !!"
+      ]
+    ]
+  },
+  "127": {
+    "t": "Je rigole.",
+    "c": "Meleo"
+  },
+  "128": {
+    "t": "Même en cas d'imprévus, c'est ton talent qui nous a menés jusqu'ici.",
+    "c": "Meleo"
+  },
+  "129": {
+    "t": "Ton coup de poing m'a fait mal, tu sais.",
+    "c": "Meleo"
+  },
+  "130": {
+    "t": "Meleo...",
+    "c": "Subaru"
+  },
+  "131": {
+    "t": "Subaru, tu es le commandant suprême. Assieds-toi et fais le important.",
+    "c": "Meleo"
+  },
+  "132": {
+    "t": "Non, c'est pas vraiment mon genre...",
+    "c": "Subaru"
+  },
+  "133": {
+    "t": "Quelqu'un qui essaie de tout faire sur le champ de bataille meurt jeune. Se battre et gérer les pièges, c'est pas ton boulot.",
+    "c": "Meleo"
+  },
+  "134": {
+    "t": "Comme je te l'ai déjà dit, contente-toi de prier les dieux.",
+    "c": "Meleo"
+  },
+  "135": {
+    "t": "Haa !",
+    "c": "Rem"
+  },
+  "136": {
+    "t": "Yah !",
+    "c": "Emilia"
+  },
+  "137": {
+    "t": "Chut !",
+    "c": "Wilhelm"
+  },
+  "138": {
+    "t": "L'épée de Wilhelm et la magie de glace d'Emilia et de Rem ont acculé le double ennemi."
+  },
+  "139": {
+    "t": "Wilhelm en fut impressionné, en son for intérieur."
+  },
+  "140": {
+    "t": "Ils l'avaient sans doute appris de Meleo, mais tous deux avaient compris la portée de l'ennemi et se battaient en maintenant cette distance."
+  },
+  "142": {
+    "t": "J'étais assez arrogant pour croire que je ne devrais pas demander ton aide...",
+    "c": "Wilhelm"
+  },
+  "143": {
+    "t": "La magie de glace, concentrée à contenir l'ennemi, érodait malgré tout son endurance et lui ravissait sa liberté de mouvement."
+  },
+  "144": {
+    "t": "Je peux le faire.",
+    "c": "Wilhelm"
+  },
+  "145": {
+    "t": "Uraaaa !!",
+    "c": "Jeune Wilhelm"
+  },
+  "146": {
+    "t": "Peut-être s'étant rendu compte qu'il était acculé, le double ennemi se jeta sur Wilhelm avec fureur, tentant de percer la ligne."
+  },
+  "147": {
+    "t": "Quand ils laissent bouillir leur sang, ils sont faciles à manier.",
+    "c": "Wilhelm"
+  },
+  "148": {
+    "t": "Il dévia l'épée de l'adversaire et enchaîna quelques chocs de lames."
+  },
+  "149": {
+    "t": "Là où ils étaient pris au piège, la magie d'Emilia et de Rem fondit dessus, accentuant encore leur encerclement."
+  },
+  "150": {
+    "t": "S'il n'avait pas à porter le coup fatal à l'épée seule, Wilhelm pouvait facilement compenser la simple différence de force par l'expérience."
+  },
+  "151": {
+    "t": "Ce jeune acier, qui connaissait déjà l'importance des camarades, et qui a pourtant dû rester seul...",
+    "c": "Wilhelm"
+  },
+  "152": {
+    "t": "Eh bien, ce vieil arbre va te briser !",
+    "c": "Wilhelm"
+  },
+  "153": {
+    "t": "La taille de Wilhelm projeta l'ennemi là où était enterrée la pierre de magie de feu."
+  },
+  "154": {
+    "t": "Maintenant !",
+    "c": "Emilia"
+  },
+  "155": {
+    "t": "Allez, saute dessus, Meleo !",
+    "c": "Subaru"
+  },
+  "156": {
+    "t": "Pas besoin de me le répéter deux fois !",
+    "c": "Meleo"
+  },
+  "157": {
+    "t": "Meleo actionna le levier du dispositif à distance."
+  },
+  "158": {
+    "t": "Cependant..."
+  },
+  "159": {
+    "t": "L'explosion n'eut pas lieu."
+  },
+  "161": {
+    "t": "Il n'y a aucun dieu, en ce monde, qui écoute les vœux des roturiers, après tout.",
+    "c": "Meleo"
+  },
+  "162": {
+    "t": "C'est toi qui m'as dit de prier ! D'ailleurs, Emilia-tan existe bel et bien !",
+    "c": "Subaru"
+  },
+  "163": {
+    "t": "Aïe, pourquoi je me suis-elle laissée emballer par un type comme toi ?",
+    "c": "Meleo"
+  },
+  "65601": {
+    "t": "Al—",
+    "c": "Rem"
+  },
+  "47596": {
+    "t": "—!!",
+    "c": "Jeune Wilhelm"
+  },
+  "30227": {
+    "t": "—!?",
+    "c": "Jeune Wilhelm"
+  },
+  "66141": {
+    "t": "—!",
+    "c": "Wilhelm"
+  },
+  "38149": {
+    "t": "—!!",
+    "c": "Wilhelm"
+  },
+  "67916": {
+    "t": "—!?",
+    "c": "Wilhelm"
+  },
+  "28542": {
+    "t": "—!?",
+    "c": "Jeune Wilhelm"
+  },
+  "45864": {
+    "t": "—!!",
+    "c": "Jeune Wilhelm"
+  },
+  "1": {
+    "t": "――Après avoir reçu le coup suivant légué par Madara, Melio entame la bataille pour sa survie. Subaru et les autres parviendront-ils à mettre fin à ce cauchemar... ?"
+  },
+  "2": {
+    "t": "――Forteresse du sommet des hauts plateaux des Lobos, le matin"
+  },
+  "3": {
+    "t": "――Hmph !",
+    "c": "Jeune Wilhelm"
+  },
+  "4": {
+    "t": "Ngh !",
+    "c": "Wilhelm"
+  },
+  "5": {
+    "t": "La lame du Réplicateur, toujours plus féroce, frôla le flanc de Wilhelm."
+  },
+  "6": {
+    "t": "Le souffle de l'estocade divine traversa ses vêtements, et le sang se mit à jaillir."
+  },
+  "7": {
+    "t": "Wilhelm était déjà couvert de blessures semblables partout sur le corps. Un spectacle effroyable."
+  },
+  "8": {
+    "t": "La perte de sang épuisait les forces du vieux soldat, et la barrage implacable de l'ennemi érodait son moral."
+  },
+  "9": {
+    "t": "Et pourtant, l'indomptable esprit de combat qui grandissait à mesure que l'adversaire gagnait en puissance maintenait la volonté de Wilhelm de se battre."
+  },
+  "10": {
+    "t": "Se demander si tu peux reproduire mon épée d'il y a quarante ans à ce point...",
+    "c": "Wilhelm"
+  },
+  "11": {
+    "t": "Dois-je y voir la puissance terrifiante du « Manuscrit Fantôme » ?",
+    "c": "Wilhelm"
+  },
+  "12": {
+    "t": "Aussi bien Tarko connaissait-il l'épée de Wilhelm, Wilhelm sentait que cela touchait à un domaine qui ne devrait pas être reproductible."
+  },
+  "13": {
+    "t": "Il ignorait à quel genre de magie le « Manuscrit Fantôme » faisait appel, mais..."
+  },
+  "14": {
+    "t": "Plus il se rappelait son épée d'autrefois, plus il sentait le déclin causé par l'âge."
+  },
+  "15": {
+    "t": "Ma foi, ma foi, la voie de l'épée est vraiment profonde...",
+    "c": "Wilhelm"
+  },
+  "16": {
+    "t": "Hors de cette situation, j'aurais été excité comme un enfant à l'idée de réexaminer ma propre épée.",
+    "c": "Wilhelm"
+  },
+  "17": {
+    "t": "Même acculé, Wilhelm déployait un esprit de combat féroce."
+  },
+  "18": {
+    "t": "La passion des jours où l'on le nommait le « Démon de l'Épée », où il poursuivait la force avec une dévotion totale, brûlait encore en lui, intacte."
+  },
+  "19": {
+    "t": "――Hmph !",
+    "c": "Wilhelm"
+  },
+  "20": {
+    "t": "――Rurara !",
+    "c": "Jeune Wilhelm"
+  },
+  "21": {
+    "t": "Les épées s'entrechoquèrent, et le son de l'acier résonna."
+  },
+  "22": {
+    "t": "Sachant qu'il perdrait au bras de fer, il n'entrelaçait pas les lames, mais déviait pour enchaîner sur une seconde frappe."
+  },
+  "23": {
+    "t": "Les lames s'entrecroisant, les étincelles se dispersèrent, déployant une danse d'escrime divine."
+  },
+  "24": {
+    "t": "――Kuh !?",
+    "c": "Jeune Wilhelm"
+  },
+  "25": {
+    "t": "Les deux épées se brisèrent au milieu, presque au même instant."
+  },
+  "26": {
+    "t": "Le Réplicateur abandonna son épée brisée et porta une estocade précise dans l'abdomen de Wilhelm."
+  },
+  "27": {
+    "t": "――Guh !",
+    "c": "Wilhelm"
+  },
+  "28": {
+    "t": "Avec une frappe qui s'insinua entre ses côtes, Wilhelm en oublia de respirer et se plia en deux."
+  },
+  "29": {
+    "t": "S'il parvint à ne pas tomber à genoux, il avait incontestablement créé une ouverture fatale."
+  },
+  "30": {
+    "t": "――――!?",
+    "c": "Wilhelm"
+  },
+  "32": {
+    "t": "Cependant, aucune attaque ne suivit. Le Réplicateur du « Démon de l'Épée » lança une grande épée vers Wilhelm, déséquilibré."
+  },
+  "33": {
+    "t": "C'est...",
+    "c": "Wilhelm"
+  },
+  "34": {
+    "t": "C'était l'une des épées jumelles que Tarko portait au dos."
+  },
+  "35": {
+    "t": "Le Réplicateur éprouvait l'autre, celle qu'il n'avait pas donnée à Wilhelm, comme sa propre arme."
+  },
+  "36": {
+    "t": "La pointe de la lame dirigée vers le sol, il lui indiquait de ramasser l'épée."
+  },
+  "37": {
+    "t": "Se demander si mon ancien moi me ferait grâce...",
+    "c": "Wilhelm"
+  },
+  "38": {
+    "t": "Tarko, je vais emprunter celle-ci――",
+    "c": "Wilhelm"
+  },
+  "39": {
+    "t": "Il se prépara à l'épée de Tarko. Pour un Wilhelm blessé, c'était une lame un peu lourde."
+  },
+  "40": {
+    "t": "――Voilà le poids de mes péchés.",
+    "c": "Wilhelm"
+  },
+  "41": {
+    "t": "Cependant, porter ces péchés, et dans son état actuel avec une grave blessure à l'abdomen, il ne pourrait probablement pas vaincre l'ennemi devant lui."
+  },
+  "42": {
+    "t": "Si ce vieil arbre doit se flétrir au combat, il le considérera comme le vœu de son cœur.",
+    "c": "Wilhelm"
+  },
+  "43": {
+    "t": "Il y a quelqu'un qu'il doit protéger, au prix de sa propre vie. En tant que l'un de ceux qui ont conduit Tarko jusque-là, il a une dette à rembourser."
+  },
+  "44": {
+    "t": "Se contenter de laisser l'ennemi lui trancher la chair ne suffirait pas. Pour briser les os de l'adversaire, il devrait offrir les siens."
+  },
+  "45": {
+    "t": "Wilhelm se prépara à la mort. À cet instant――."
+  },
+  "46": {
+    "t": "――Wilhelm-san !",
+    "c": "Emilia"
+  },
+  "47": {
+    "t": "Emilia apparut soudainement derrière lui et lâcha un sort de glace sur le Réplicateur de l'ennemi."
+  },
+  "48": {
+    "t": "Mademoiselle Emilia—!?",
+    "c": "Wilhelm"
+  },
+  "49": {
+    "t": "Haah !",
+    "c": "Emilia"
+  },
+  "50": {
+    "t": "D'innombrables blocs de glace massifs attaquèrent le Réplicateur en face de Wilhelm."
+  },
+  "51": {
+    "t": "L'adversaire brisa la glace d'un seul coup et, au milieu de la poussière de glace tourbillonnante, tenta de fondre sur Emilia d'un seul bond, mais—."
+  },
+  "52": {
+    "t": "Avant que cela ne se produise, il aperçut Rem, déjà à sa portée, et abattit sa lame."
+  },
+  "53": {
+    "t": "La glace se brisa."
+  },
+  "54": {
+    "t": "Ce que le Réplicateur ennemi avait tranché était Rem, reflétée dans le miroir de glace."
+  },
+  "55": {
+    "t": "Immédiatement après—."
+  },
+  "56": {
+    "t": "Huma !",
+    "c": "Rem"
+  },
+  "57": {
+    "t": "Rem, ayant pris l'adversaire par derrière, déchaîna un sort de glace massif."
+  },
+  "58": {
+    "t": "Comment—",
+    "c": "Wilhelm"
+  },
+  "59": {
+    "t": "Les yeux de Wilhelm s'écarquillèrent. Le premier coup d'Emilia, bien qu'il semblât n'être qu'une diversion, était une feinte pour préparer le miroir de glace."
+  },
+  "60": {
+    "t": "Il est probable que les éclats de glace dansant autour de l'adversaire étaient également incrustés dans la glace afin d'émousser légèrement ses sens aiguisés."
+  },
+  "61": {
+    "t": "Et Rem, en se positionnant pour être reflétée dans le miroir créé par Emilia, porta un coup direct de magie de glace à l'ennemi."
+  },
+  "47193": {
+    "t": "—!?",
+    "c": "Subaru"
+  },
+  "56364": {
+    "t": "—!?",
+    "c": "Jeune Wilhelm"
+  },
+  "26143": {
+    "t": "—!?",
+    "c": "Jeune Wilhelm"
+  },
+  "22041": {
+    "t": "—!?",
+    "c": "Jeune Wilhelm"
+  }
+}

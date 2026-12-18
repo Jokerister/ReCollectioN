@@ -1,0 +1,688 @@
+{
+  "43611": {
+    "t": "――！",
+    "c": "Churro"
+  },
+  "28664": {
+    "t": "――――",
+    "c": "masked man"
+  },
+  "53220": {
+    "t": "――――",
+    "c": "Sours"
+  },
+  "29922": {
+    "t": "――！",
+    "c": "masked man"
+  },
+  "15223": {
+    "t": "――！",
+    "c": "Ricardo"
+  },
+  "28499": {
+    "t": "――――",
+    "c": "Churro"
+  },
+  "75630": {
+    "t": "――――！",
+    "c": "Churro"
+  },
+  "57318": {
+    "t": "――！",
+    "c": "masked man"
+  },
+  "37311": {
+    "t": "――――",
+    "c": "masked man"
+  },
+  "11397": {
+    "t": "――！",
+    "c": "masked man"
+  },
+  "64303": {
+    "t": "――――",
+    "c": "masked man"
+  },
+  "73855": {
+    "t": "――！",
+    "c": "Namon"
+  },
+  "56164": {
+    "t": "――――",
+    "c": "Namon"
+  },
+  "61114": {
+    "t": "――――",
+    "c": "Bitter"
+  },
+  "1": {
+    "t": "――Les ingrédients étant retrouvés, la finale est devenue une bataille de pure douceur. Qui deviendra le plus grand confiseur, je me demande..."
+  },
+  "2": {
+    "t": "――Terrain du festival, en journée"
+  },
+  "3": {
+    "t": "Désolée de vous faire attendre ! On repart ! Match, start !",
+    "c": "Mimi"
+  },
+  "4": {
+    "t": "La « Pâtisserie Douceur ~Douceur~ », c'est la même qu'avant ! Une douceur blanche !",
+    "c": "Mimi"
+  },
+  "5": {
+    "t": "Super rapide ! Tu peux déjà la faire ? C'est prêt !?",
+    "c": "Mimi"
+  },
+  "6": {
+    "t": "――Tu dois gagner, Namon.",
+    "c": "Bitter"
+  },
+  "7": {
+    "t": "Tu es ma lumière... ! Pour moi, tu es la plus grande des douceurs ! Maintenant, et dans le passé !",
+    "c": "Bitter"
+  },
+  "8": {
+    "t": "La « Pâtisserie de Churro » ! T'es super en retard, mais ça va !?",
+    "c": "Mimi"
+  },
+  "9": {
+    "t": "...Oh ? Ce que tu prépares, c'est pareil que pour la demi-finale ?",
+    "c": "Mimi"
+  },
+  "10": {
+    "t": "Non, ce n'est pas un simple « gâteau au chocolat ».",
+    "c": "Churro"
+  },
+  "11": {
+    "t": "C'est une douceur complètement différente――",
+    "c": "Rem"
+  },
+  "12": {
+    "t": "La plus grande douceur que nous ayons créée――",
+    "c": "Subaru"
+  },
+  "13": {
+    "t": "――le « Shortcake au Chocolat » !!",
+    "c": "Subaru, Rem et Churo"
+  },
+  "14": {
+    "t": "――Whoa, c'est quoi !? C'est super, je suis super curieuse !",
+    "c": "Mimi"
+  },
+  "15": {
+    "t": "――C'est terminé. C'est terminé.",
+    "c": "masked man"
+  },
+  "16": {
+    "t": "――La nôtre est terminée aussi !",
+    "c": "Churro"
+  },
+  "17": {
+    "t": "――Les deux sont terminés !",
+    "c": "Mimi"
+  },
+  "18": {
+    "t": "Les deux ont l'air super délicieux ! Mais ! Il n'y a qu'un seul plus grand confiseur !",
+    "c": "Mimi"
+  },
+  "19": {
+    "t": "Les juges, c'est les mêmes ! Ricardo, Clairem et Emilia-tan !",
+    "c": "Mimi"
+  },
+  "20": {
+    "t": "Alors, ça a une forme similaire, mais les couleurs sont exactement l'inverse, non ?",
+    "c": "Ricardo"
+  },
+  "21": {
+    "t": "La « Douceur Blanche Pure ». Et face à elle, le « Shortcake au Chocolat », hein ? Je vois, vraiment intéressant.",
+    "c": "clairem"
+  },
+  "22": {
+    "t": "Blanc et noir, ils ont l'air de frères quand on les aligne. Mais les deux ont l'air super délicieux.",
+    "c": "Emilia"
+  },
+  "23": {
+    "t": "――J'ai tout donné.",
+    "c": "Churro"
+  },
+  "24": {
+    "t": "Ouais, j'ai tout vu. Churro, t'es vraiment un artisan génial.",
+    "c": "Subaru"
+  },
+  "25": {
+    "t": "Oui, le désir de gagner s'en dégageait clairement. Je crois qu'il est aussi infusé dans la douceur.",
+    "c": "Rem"
+  },
+  "26": {
+    "t": "Bien sûr ! Parce que j'ai mis toutes sortes de choses dans cette douceur.",
+    "c": "Churro"
+  },
+  "27": {
+    "t": "Vraiment, toutes sortes de choses――",
+    "c": "Churro"
+  },
+  "28": {
+    "t": "Bien joué, Namon ! Je le vois juste en la regardant, c'est une douceur suprême qui dépasse la demi-finale !",
+    "c": "Bitter"
+  },
+  "29": {
+    "t": "Oui, je suis sûre que les juges la loueront aussi.",
+    "c": "Sours"
+  },
+  "30": {
+    "t": "L'adversaire disait quelque chose, mais au fond, c'est la même chose qu'ils ont apportée en demi-finale !",
+    "c": "Bitter"
+  },
+  "31": {
+    "t": "――Non. À l'intérieur de la pâte au « chocolat », je peux voir une couche différente.",
+    "c": "masked man"
+  },
+  "32": {
+    "t": "Il y a une sorte de truc là-dedans.",
+    "c": "masked man"
+  },
+  "33": {
+    "t": "Hmph... Ils ont l'air d'utiliser de petits trucs mesquins, mais ils ne pourront pas te battre.",
+    "c": "Bitter"
+  },
+  "34": {
+    "t": "Ma douceur aussi a évolué depuis ce jour-là. Il n'y a aucune raison que je perde.",
+    "c": "masked man"
+  },
+  "35": {
+    "t": "C'est ça, Namon. Parce que ta douceur est la meilleure au monde.",
+    "c": "Bitter"
+  },
+  "36": {
+    "t": "――Elle a quel goût ? C'est bon ? C'est super bon !?",
+    "c": "Mimi"
+  },
+  "37": {
+    "t": "Oh, c'est la « Douceur Blanche Pure » de la demi-finale ! Elle a l'air exactement pareille, mais――",
+    "c": "Ricardo"
+  },
+  "38": {
+    "t": "――！ C'est different ! Elle a évolué par rapport à celle que j'ai mangée en demi-finale !",
+    "c": "Ricardo"
+  },
+  "39": {
+    "t": "Elle est moelleuse, et boum ! La douceur et la puissance de la douceur ont doublé !",
+    "c": "Ricardo"
+  },
+  "40": {
+    "t": "――Je vois. La douceur et la texture de la pâte se sont toutes les deux améliorées. Combien d'ajustements as-tu faits en un seul jour ?",
+    "c": "clairem"
+  },
+  "81": {
+    "t": "――Annonce des résultats ! Oh ? C'est―― !!",
+    "c": "Mimi"
+  },
+  "82": {
+    "t": "――Q-qu-quoi ?!",
+    "c": "Mimi"
+  },
+  "83": {
+    "t": "Je suis super choquée ! En cette finale, c'est encore 3 à 0 !",
+    "c": "Mimi"
+  },
+  "84": {
+    "t": "La gagnante choisie par tout le monde est ! La « Pâtisserie de Churro » !",
+    "c": "Mimi"
+  },
+  "85": {
+    "t": "Un tonnerre de cris et de acclamations a éclaté sur le site. Puis, un applaudissement assourdissant a résonné."
+  },
+  "86": {
+    "t": "J'ai réussi... J'ai vraiment réussi ?",
+    "c": "Churro"
+  },
+  "87": {
+    "t": "Hé, Churro ! Regarde bien, c'est nous !",
+    "c": "Subaru"
+  },
+  "88": {
+    "t": "Churro-san, tu as gagné !",
+    "c": "Rem"
+  },
+  "89": {
+    "t": "R-réellement, j'ai―― !",
+    "c": "Churro"
+  },
+  "90": {
+    "t": "――Ne me faites pas rire !!",
+    "c": "Bitter"
+  },
+  "91": {
+    "t": "Cet homme, il n'y a aucune façon qu'il perde ! C'est une sorte d'erreur !",
+    "c": "Bitter"
+  },
+  "92": {
+    "t": "Peu importe combien sa réputation a été salie, peu importe combien ses talents ont été rabaisés, c'est un homme qui n'a jamais perdu !",
+    "c": "Bitter"
+  },
+  "93": {
+    "t": "Le plus grand pâtissier du monde ne peut pas perdre !",
+    "c": "Bitter"
+  },
+  "95": {
+    "t": "Nan, ce « Blanc Pur » était sacrément bon aussi. Mais ce « Shortcake au chocolat », ça m'a touché droit au cœur.",
+    "c": "Ricardo"
+  },
+  "96": {
+    "t": "Je ressens la même chose. En mangeant le « Shortcake au chocolat », le visage de la personne qui s'est tant donné de peine pour le préparer m'est passé par la tête.",
+    "c": "Emilia"
+  },
+  "97": {
+    "t": "...Et alors, ça ?! Tu dis que cet homme est inférieur pour une pareille raison ?!",
+    "c": "Bitter"
+  },
+  "98": {
+    "t": "Arrête, Bitter. Écoutons ce que disent les juges.",
+    "c": "masked man"
+  },
+  "99": {
+    "t": "Mais―― !",
+    "c": "Bitter"
+  },
+  "100": {
+    "t": "――En effet, les douceurs de la « Pâtisserie Amami ~Amami~ » étaient stupéfiantes. Sur le plan de la perfection, elles ont gagné.",
+    "c": "clairem"
+  },
+  "101": {
+    "t": "Cependant, la « Pâtisserie de Churro » a aussi servi une douceur qui nous a à la fois surpris et comblés. La fusion de la douceur et de l'amertume était magnifique.",
+    "c": "clairem"
+  },
+  "102": {
+    "t": "Mais ce qui différait entre les deux, c'étaient les sentiments qui y étaient versés.",
+    "c": "clairem"
+  },
+  "103": {
+    "t": "――Les sentiments versés, dis-tu ?",
+    "c": "masked man"
+  },
+  "104": {
+    "t": "Ô pâtissier masqué. Pour qui as-tu préparé cette douceur, en souhaitant qu'elle la mange ?",
+    "c": "clairem"
+  },
+  "105": {
+    "t": "――Il n'y a personne que je veuille la voir manger.",
+    "c": "masked man"
+  },
+  "106": {
+    "t": "...Namon.",
+    "c": "Bitter"
+  },
+  "107": {
+    "t": "C'est la vérité. Il n'est personne à qui je veuille me dédier.",
+    "c": "masked man"
+  },
+  "108": {
+    "t": "Une telle personne... ! Je l'ai perdue il y a très, très longtemps.",
+    "c": "masked man"
+  },
+  "109": {
+    "t": "――Aussi bonne qu'une douceur soit-elle, si les sentiments n'en transparaissent pas, elle reste insuffisante. Mais qu'en est-il de la « Pâtisserie de Churro » ?",
+    "c": "clairem"
+  },
+  "110": {
+    "t": "Eux, ils nous ont atteints. Ce désir qu'elle soit mangée par toi, et toi seul, rien que toi.",
+    "c": "clairem"
+  },
+  "111": {
+    "t": "――Mais, Churro-san. La personne pour qui tu veux vraiment manger cette douceur, ce n'est pas nous, n'est-ce pas ?",
+    "c": "clairem"
+  },
+  "112": {
+    "t": "―― ! C'e... c'est vrai.",
+    "c": "Churro"
+  },
+  "113": {
+    "t": "Je le pensais bien. Alors, artisan masqué, tu devrais goûter toi aussi le « Shortcake au chocolat ».",
+    "c": "clairem"
+  },
+  "114": {
+    "t": "La réponse à ce résultat se trouve là.",
+    "c": "clairem"
+  },
+  "115": {
+    "t": "Hé, Churro. Vas-y !",
+    "c": "Subaru"
+  },
+  "116": {
+    "t": "...Oui !",
+    "c": "Churro"
+  },
+  "117": {
+    "t": "――S'il vous plaît, goûtez.",
+    "c": "Churro"
+  },
+  "118": {
+    "t": "――Tu veux que je... mange ça ?",
+    "c": "masked man"
+  },
+  "119": {
+    "t": "Je me suis beaucoup battue pour le préparer ! Je ne te laisserai pas t'enfuir.",
+    "c": "Churro"
+  },
+  "120": {
+    "t": "...Je l'accepte.",
+    "c": "masked man"
+  },
+  "121": {
+    "t": "――C'est quoi, ça... ?",
+    "c": "masked man"
+  },
+  "122": {
+    "t": "...Tu as essayé de le recoller, mais c'est loin d'être parfait. La surface a un goût correct, mais tu as dû le bâcler à la hâte.",
+    "c": "masked man"
+  },
+  "123": {
+    "t": "La pâte s'est améliorée depuis la dernière fois, mais c'est toujours l'ouvrage d'un amateur.",
+    "c": "masked man"
+  },
+  "124": {
+    "t": "Bon, l'amertume a ses mérites, mais cette « douceur blanche pure », c'est quoi ?",
+    "c": "masked man"
+  },
+  "125": {
+    "t": "...Cette douceur, elle ne convient pas. Pour moi, elle est beaucoup trop sucrée.",
+    "c": "masked man"
+  },
+  "126": {
+    "t": "...C'est parce que tu as toujours aimé les sucreries, hein, Papa ?",
+    "c": "Churro"
+  },
+  "127": {
+    "t": "Churro, pourquoi tu... !",
+    "c": "masked man"
+  },
+  "128": {
+    "t": "...Je sais juste ! Parce que tu es mon papa !",
+    "c": "Churro"
+  },
+  "129": {
+    "t": "...Churro.",
+    "c": "masked man"
+  },
+  "130": {
+    "t": "Hé, tu te souviens de notre promesse... ? Tu ne l'as pas oubliée, hein... ?",
+    "c": "Churro"
+  },
+  "131": {
+    "t": "...Mais je n'ai même plus le droit de me tenir devant toi――",
+    "c": "masked man"
+  },
+  "132": {
+    "t": "...Tu n'as pas besoin d'un tel droit !",
+    "c": "Churro"
+  },
+  "133": {
+    "t": "...Je...",
+    "c": "masked man"
+  },
+  "134": {
+    "t": "L'homme masqué――Namon――retira son masque, les mains tremblantes."
+  },
+  "135": {
+    "t": "...J'y ai pensé, tout le temps. Qu'il fallait que je m'excuse auprès de Churro...",
+    "c": "Namon"
+  },
+  "136": {
+    "t": "...Tu es en retard ! Tu as aucune idée de combien de temps... je t'ai cherché... !",
+    "c": "Churro"
+  },
+  "137": {
+    "t": "Je ne te pardonnerai jamais ! Je ne te laisserai plus jamais t'en aller... !",
+    "c": "Churro"
+  },
+  "138": {
+    "t": "Je pensais... que si je restais, je ne serais qu'un fardeau pour toi, et que tu en souffrirais... !",
+    "c": "Namon"
+  },
+  "139": {
+    "t": "...C'est faux ! Si ça a fait si mal, c'est justement parce que tu n'étais pas là... !",
+    "c": "Churro"
+  },
+  "140": {
+    "t": "...Pardon de t'avoir fait souffrir.",
+    "c": "Namon"
+  },
+  "141": {
+    "t": "...Hé, Papa. Ma douceur, elle était comment ?",
+    "c": "Churro"
+  },
+  "142": {
+    "t": "― Elle est délicieuse. Elle ne pouvait pas en être autrement.",
+    "c": "Namon"
+  },
+  "143": {
+    "t": "...Tu t'améliores en pâtisserie. Tu t'es vraiment beaucoup battue, Churro... !",
+    "c": "Namon"
+  },
+  "144": {
+    "t": "...Ouais ! Je me suis super battue, avec l'aide de tout le monde.",
+    "c": "Churro"
+  },
+  "145": {
+    "t": "...Alors, euh, tu peux me faire un caprice, s'il te plaît ?",
+    "c": "Churro"
+  },
+  "146": {
+    "t": "...Dis ce que tu veux. Je te promets que je le ferai.",
+    "c": "Namon"
+  },
+  "147": {
+    "t": "...Vraiment ?!",
+    "c": "Churro"
+  },
+  "148": {
+    "t": "Ouais, vraiment. Parce que je suis――",
+    "c": "Namon"
+  },
+  "149": {
+    "t": "― le papa de Churro, après tout.",
+    "c": "Namon"
+  },
+  "150": {
+    "t": "― Eh bien, le verdict est tombé. Bitter-san, vous n'êtes toujours pas convaincu ?",
+    "c": "Anastasia"
+  },
+  "151": {
+    "t": "Moi, je trouve vraiment que le shortcake au chocolat de Churro est délicieux.",
+    "c": "Anastasia"
+  },
+  "152": {
+    "t": "...Hmph, ne dites pas de bêtises. Je l'ai goûté, et mon avis n'a pas changé.",
+    "c": "Bitter"
+  },
+  "153": {
+    "t": "Le goût, la texture, la présentation――peu importe ce qu'on regarde, celle de Namon est supérieure.",
+    "c": "Bitter"
+  },
+  "154": {
+    "t": "Cependant... cependant, cette saveur qui brille à travers l'amertume... cette douceur...",
+    "c": "Bitter"
+  },
+  "155": {
+    "t": "― C'est la saveur que j'ai tant recherchée autrefois.",
+    "c": "Bitter"
+  },
+  "156": {
+    "t": "Nous avons perdu.",
+    "c": "Bitter"
+  },
+  "157": {
+    "t": "― Annonce des résultats finaux ! Trois à zéro ! Ce qui fait que la gagnante est la « Pâtisserie de Churro » !",
+    "c": "Mimi"
+  },
+  "158": {
+    "t": "La meilleure pâtissière de la grande grande classe est la « Pâtisserie de Churro » !",
+    "c": "Mimi"
+  },
+  "159": {
+    "t": "――Des hourras s'élevèrent dans la salle."
+  },
+  "160": {
+    "t": "Avec la naissance d'un nouvel artisan pâtissier hors pair, l'enthousiasme atteignit des sommets inconnus."
+  },
+  "41": {
+    "t": "J'étais déjà stupéfaite de son niveau de fabrication en demi-finale――mais il faut le dire maintenant, elle est véritablement accomplie.",
+    "c": "clairem"
+  },
+  "42": {
+    "t": "Une douceur meilleure que celle-ci... Hmm, même je n'en ai jamais rencontré. C'est vraiment une saveur qui fait réjouir tout le corps.",
+    "c": "clairem"
+  },
+  "43": {
+    "t": "Il y a des stylobaies à l'intérieur des couches aussi ! Je crois que celui-ci va me plaire encore plus que celui de la demi-finale. Il est supeeer, supeeer bon !",
+    "c": "Emilia"
+  },
+  "44": {
+    "t": "Oups, je l'ai mangé en un clin d'œil !",
+    "c": "Emilia"
+  },
+  "45": {
+    "t": "―Et ensuite, la « Pâtisserie de Churro » ! Et son... « Shortcake au chocolat » !",
+    "c": "Mimi"
+  },
+  "46": {
+    "t": "Eh bien, ça a l'air pas mal du tout, mais battre cette saveur de l'autre fois, c'est une sacrée mission――",
+    "c": "Ricardo"
+  },
+  "47": {
+    "t": "H-Hé, c'est franchement bon ! Ça n'a rien à voir avec l'autre, ça le dépasse complètement !",
+    "c": "Ricardo"
+  },
+  "48": {
+    "t": "Juste après la première bouchée acide-amère, une vague de douceur fond tout d'un coup !",
+    "c": "Ricardo"
+  },
+  "49": {
+    "t": "C'est sucré et amer, et amer et sucré――mes mains, je n'arrive plus à m'arrêter d'en manger !",
+    "c": "Ricardo"
+  },
+  "50": {
+    "t": "―Hmm, je vois !",
+    "c": "clairem"
+  },
+  "51": {
+    "t": "Le « Gâteau au chocolat » servi en demi-finale était déjà une fusion merveilleuse d'amertume et de douceur.",
+    "c": "clairem"
+  },
+  "52": {
+    "t": "Cependant, ce « Shortcake au chocolat » franchit un pas supplémentaire, et de loin.",
+    "c": "clairem"
+  },
+  "53": {
+    "t": "La couche blanche glissée à l'intérieur de la génoise. Elle reprend le style de la « Douceur blanche pure » que nous venons de goûter.",
+    "c": "clairem"
+  },
+  "54": {
+    "t": "—Je suis stupéfait que la douceur et l'amertume puissent se superposer avec autant d'harmonie.",
+    "c": "clairem"
+  },
+  "55": {
+    "t": "Oh, tu as raison ! C'est un peu amer, et supeeer doux !",
+    "c": "Emilia"
+  },
+  "56": {
+    "t": "Même si le biscuit a tellement de parties sombres, la douceur l'emporte quand même... C'est un peu mystérieux, non ?",
+    "c": "Emilia"
+  },
+  "57": {
+    "t": "Et puis, les stylobaies sont encore plus sucrées que dans la dernière. Je me demande pourquoi ?",
+    "c": "Emilia"
+  },
+  "58": {
+    "t": "Ils les ont enrobées de miel, comme touche secrète. C'est pour cela que l'acidité ne se heurte pas à la douceur du biscuit, créant une unité remarquable.",
+    "c": "clairem"
+  },
+  "59": {
+    "t": "Du miel ! C'est donc pour ça. Mettre autant de réflexion là-dessus, c'est incroyable !",
+    "c": "Emilia"
+  },
+  "60": {
+    "t": "Il a fallu travailler le miel quotidiennement, de façon très approfondie, pour en venir à une telle idée.",
+    "c": "clairem"
+  },
+  "61": {
+    "t": "Néanmoins, d'où diable est venue l'inspiration d'associer ce « Douceur Blanche Pure » et ce « Gâteau au chocolat »—",
+    "c": "clairem"
+  },
+  "62": {
+    "t": "—Dans mes souvenirs de pâtissière, j'ai vécu beaucoup de moments douloureux.",
+    "c": "Churro"
+  },
+  "63": {
+    "t": "Cependant, après avoir rencontré mes compagnons actuels, je me suis rappelée combien il était agréable de faire des douceurs.",
+    "c": "Churro"
+  },
+  "64": {
+    "t": "Dans ma vie de pâtissière, il y a des souvenirs doux et joyeux, mais aussi des souvenirs amers et douloureux.",
+    "c": "Churro"
+  },
+  "65": {
+    "t": "Et pourtant, l'un ne va pas sans l'autre, et tous deux ont été précieux pour moi.",
+    "c": "Churro"
+  },
+  "66": {
+    "t": "Les douceurs sont pareilles. Quand j'essayais de créer quelque chose de vraiment délicieux, je ne parvenais pas à l'exprimer avec un seul côté.",
+    "c": "Churro"
+  },
+  "67": {
+    "t": "C'est pourquoi j'ai créé une douceur qui combine les deux. Avec tout le monde ici !",
+    "c": "Churro"
+  },
+  "68": {
+    "t": "Ah, putain, j'étais si occupé à savourer le doux et l'amer qu'il a fondu comme de la neige !",
+    "c": "Ricardo"
+  },
+  "69": {
+    "t": "J'ai terminé la mienne aussi. Malgré mon âge, je me suis complètement plongée dans la dégustation.",
+    "c": "clairem"
+  },
+  "70": {
+    "t": "Oooh... Elles étaient tellement bonnes que j'ai trop mangé... Puck va me gronder demain.",
+    "c": "Emilia"
+  },
+  "71": {
+    "t": "Mais elles étaient toutes les deux suuuper délicieuses, alors que faire... Je n'arrive pas à choisir.",
+    "c": "Emilia"
+  },
+  "72": {
+    "t": "Même si tu n'arrives pas à choisir, nous, on a choisi ! « La Douceur du Sucre ~Douceur~ » et ! « La Pâtisserie de Churro » !",
+    "c": "Mimi"
+  },
+  "73": {
+    "t": "Laquelle est la pâtissière la plus supeeer-douée ?!",
+    "c": "Mimi"
+  },
+  "74": {
+    "t": "(—S'il te plaît, laisse-moi te l'offrir.)",
+    "c": "Churro"
+  },
+  "75": {
+    "t": "(Tout ce que je voulais dire, je l'ai mis tout entier dans cette douceur.)",
+    "c": "Churro"
+  },
+  "76": {
+    "t": "(—Alors, s'il te plaît, accepte-la.)",
+    "c": "Churro"
+  },
+  "77": {
+    "t": "(—Qui aurait cru qu'elle sortirait une douceur pareille.)",
+    "c": "masked man"
+  },
+  "78": {
+    "t": "(C'est à des lieues de ce que j'ai vu en premier au festival.)",
+    "c": "masked man"
+  },
+  "79": {
+    "t": "(Malgré tout, je ne me permets pas de perdre.)",
+    "c": "masked man"
+  },
+  "80": {
+    "t": "(Depuis le jour où j'ai endossé ce masque, la défaite m'est interdite—!)",
+    "c": "masked man"
+  }
+}

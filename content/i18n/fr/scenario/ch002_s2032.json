@@ -1,0 +1,657 @@
+{
+  "14": {
+    "t": "！?",
+    "c": "Subaru"
+  },
+  "54462": {
+    "t": "――",
+    "c": "Ram"
+  },
+  "38041": {
+    "t": "Ram",
+    "c": "Ram"
+  },
+  "42620": {
+    "t": "Ram",
+    "c": "Ram"
+  },
+  "24420": {
+    "t": "Ram",
+    "c": "Ram"
+  },
+  "30323": {
+    "t": "Ram",
+    "c": "Ram"
+  },
+  "1": {
+    "t": "――Pour découvrir l'identité de l'agresseur, Subaru avait choisi de devenir l'invité du manoir afin de recueillir des informations, mais..."
+  },
+  "2": {
+    "t": "――Manoir Roswaal, Couloir, le jour"
+  },
+  "3": {
+    "t": "Je pensais qu'en tant qu'invité, sans être retenu par les tâches du manoir, je pourrais rassembler des informations sur l'agresseur, mais...",
+    "c": "Subaru"
+  },
+  "4": {
+    "t": "Que dois-je faire pour recueillir des informations ? Pour l'instant, je devrais peut-être demander autour de moi, comme ça... ?",
+    "c": "Subaru"
+  },
+  "5": {
+    "t": "Hm ?",
+    "c": "Subaru"
+  },
+  "6": {
+    "t": "Ah, l'endroit où je suis tombé !",
+    "c": "Subaru"
+  },
+  "7": {
+    "t": "――Manoir Roswaal, Jardin, le jour"
+  },
+  "8": {
+    "t": "Désolé pour les ennuis causés...",
+    "c": "Subaru"
+  },
+  "9": {
+    "t": "Excusez-moi, invité.",
+    "c": "Rem"
+  },
+  "10": {
+    "t": "Eh ? Attendez... Je n'ai même pas eu le temps de parler...",
+    "c": "Subaru"
+  },
+  "11": {
+    "t": "Ugh... Pour l'instant, je vais faire le tour du manoir pour voir s'il n'y a rien de suspect.",
+    "c": "Subaru"
+  },
+  "12": {
+    "t": "――Manoir Roswaal, Salle à manger, le jour"
+  },
+  "13": {
+    "t": "Hmm... rien d'anormal ici...",
+    "c": "Subaru"
+  },
+  "15": {
+    "t": "Quooooi ? Qu'est-ce que tu n'as pas ?",
+    "c": "Roswaal"
+  },
+  "16": {
+    "t": "Bon, Ros-chi, ne me fais pas sursauter ! Tu m'as retourné !",
+    "c": "Subaru"
+  },
+  "17": {
+    "t": "Hm ?",
+    "c": "Roswaal"
+  },
+  "18": {
+    "t": "――Manoir Roswaal, Chambre de l'invité, le soir"
+  },
+  "19": {
+    "t": "Essayons de faire le point...",
+    "c": "Subaru"
+  },
+  "20": {
+    "t": "Une magie qui tue par épuisement pendant le sommeil... le bruit de chaînes...",
+    "c": "Subaru"
+  },
+  "21": {
+    "t": "C'est confus, mais le bruit des chaînes de Ros-chi est probablement différent...",
+    "c": "Subaru"
+  },
+  "22": {
+    "t": "Voilà.",
+    "c": "Subaru"
+  },
+  "23": {
+    "t": "Invité, je vous ai apporté votre thé.",
+    "c": "Ram"
+  },
+  "24": {
+    "t": "Ah, merci. Tu en veux avec moi ?",
+    "c": "Subaru"
+  },
+  "25": {
+    "t": "Non merci, invité.",
+    "c": "Ram"
+  },
+  "26": {
+    "t": "Bon, bon, tu sais bien que tu peux être un peu moins formelle avec moi, hein ?",
+    "c": "Subaru"
+  },
+  "27": {
+    "t": "...Excusez-moi.",
+    "c": "Ram"
+  },
+  "28": {
+    "t": "...Bon, c'est à peine le premier jour, sans doute que c'est comme ça.",
+    "c": "Subaru"
+  },
+  "29": {
+    "t": "――Manoir Roswaal, Bibliothèque interdite, le matin"
+  },
+  "30": {
+    "t": "Hey.",
+    "c": "Subaru"
+  },
+  "31": {
+    "t": "Tu entres ici tous les jours sans même frapper. Tu es vraiment quelqu'un de très impoli, en fait.",
+    "c": "Beatrice"
+  },
+  "32": {
+    "t": "Avant de te faire balayer, il serait dans ton intérêt de disparaître, je suppose.",
+    "c": "Beatrice",
+    "b": [
+      [
+        "Poser une question",
+        "Attends, attends, attends ! Il y a quelque chose que je veux te demander !"
+      ],
+      [
+        "Prépare-toi",
+        "Non, non, non ! Je t'en prie, épargne-moi, ne me fais pas balayer !"
+      ]
+    ]
+  },
+  "33": {
+    "t": "Quelque chose que tu veux demander ?",
+    "c": "Beatrice"
+  },
+  "34": {
+    "t": "Est-ce qu'il existe... un genre de magie qui draine quelqu'un et le tue comme s'il dormait !?",
+    "c": "Subaru"
+  },
+  "35": {
+    "t": "...Si tu demandes si ça existe, eh bien oui, ça existe, en fait.",
+    "c": "Beatrice"
+  },
+  "36": {
+    "t": "Ça existe...",
+    "c": "Subaru"
+  },
+  "37": {
+    "t": "C'est plus proche d'une malédiction que d'une magie, je suppose. Il existe de nombreuses techniques de ce genre, dans lesquelles les utilisateurs de malédictions excellent.",
+    "c": "Beatrice"
+  },
+  "38": {
+    "t": "Les utilisateurs de malédictions... ?",
+    "c": "Subaru"
+  },
+  "39": {
+    "t": "Les utilisateurs de malédictions, ou lanceurs de sorts maudits, sont une sous-espèce de la magie et des arts spirituels issue du pays du nord, Gusteko, je suppose.",
+    "c": "Beatrice"
+  },
+  "40": {
+    "t": "Même s'ils sont pour la plupart des ratés et qu'on ne peut pas vraiment les maîtriser, en fait.",
+    "c": "Beatrice"
+  },
+  "41": {
+    "t": "Mais il existe une méthode encore plus simple qu'une malédiction, je suppose.",
+    "c": "Beatrice"
+  },
+  "42": {
+    "t": "Plus simple ?",
+    "c": "Subaru"
+  },
+  "43": {
+    "t": "Tu devrais la connaître personnellement, en fait.",
+    "c": "Beatrice"
+  },
+  "44": {
+    "t": "Ne me dis pas... !",
+    "c": "Subaru"
+  },
+  "45": {
+    "t": "Il y a une possibilité que je meure d'un drainage de mana aussi brutal !?",
+    "c": "Subaru"
+  },
+  "46": {
+    "t": "Le mana est la force vitale elle-même, je suppose. Si on le draine de force encore et encore, on peut provoquer la mort par épuisement, en fait.",
+    "c": "Beatrice"
+  },
+  "47": {
+    "t": "Tu ne penses pas... que c'est toi qui m'as tué, si...!?",
+    "c": "Subaru"
+  },
+  "48": {
+    "t": "Malheureusement, Betty est occupée, je n'ai donc pas le temps de me donner la peine de te tuer, en fait.",
+    "c": "Beatrice"
+  },
+  "49": {
+    "t": "Est-ce que n'importe qui peut faire ce truc de succion de mana ?",
+    "c": "Subaru"
+  },
+  "50": {
+    "t": "Cette formulation est extrêmement insultante, je suppose.",
+    "c": "Beatrice"
+  },
+  "51": {
+    "t": "...Dans ce manoir, seules Betty et Nii-cha savent le faire ; même Roswaal n'y parvient pas, en fait.",
+    "c": "Beatrice"
+  },
+  "52": {
+    "t": "Ah bon. C'est une compétence étonnamment rare, donc.",
+    "c": "Subaru"
+  },
+  "53": {
+    "t": "Ne le sucke pas à tout va, d'accord ?",
+    "c": "Subaru"
+  },
+  "54": {
+    "t": "Surtout pas de moi, vu que je manque cruellement de sang en ce moment, je tomberais mort d'épuisement très facilement.",
+    "c": "Subaru"
+  },
+  "55": {
+    "t": "Ah, j'ai remis tes boyaux en place, mais je suppose que je n'ai pas remis le sang, en fait.",
+    "c": "Beatrice"
+  },
+  "56": {
+    "t": "Bon, Betty n'a aucune obligation d'aller jusque-là pour toi, en fait.",
+    "c": "Beatrice"
+  },
+  "57": {
+    "t": "Les boyaux ?",
+    "c": "Subaru"
+  },
+  "58": {
+    "t": "Vu la façon dont tu viens de le dire, on croirait que c'est toi qui as refermé mes plaies ?",
+    "c": "Subaru"
+  },
+  "59": {
+    "t": "Voler le mérite à Emilia, c'est assez mesquin, tu sais.",
+    "c": "Subaru"
+  },
+  "60": {
+    "t": "Cette demi-idio... euh, cette jeune fille n'a pas encore le pouvoir de soigner des blessures mortelles, je suppose.",
+    "c": "Beatrice"
+  },
+  "61": {
+    "t": "Nii-cha et la jeune fille ont stabilisé les blessures, puis Betty les a soignées, en fait.",
+    "c": "Beatrice"
+  },
+  "62": {
+    "t": "Haah !? Sérieusement !? Non ? C'est un mensonge ? Ou pas ? Mentir, c'est mal. Mentir, c'est interdit, absolument.",
+    "c": "Subaru"
+  },
+  "63": {
+    "t": "Tu es bruyant, je suppose. Tu t'accroches bien trop. Si tu ne vaux pas qu'on te soigne, alors dégage, en fait.",
+    "c": "Beatrice"
+  },
+  "64": {
+    "t": "Waaaah !?",
+    "c": "Subaru"
+  },
+  "65": {
+    "t": "――Manoir de Roswaal, jardin, matin"
+  },
+  "66": {
+    "t": "Euh, ça va aujourd'hui ?",
+    "c": "Emilia"
+  },
+  "67": {
+    "t": "...O-oui, ça va... hahaha...",
+    "c": "Subaru"
+  },
+  "68": {
+    "t": "Subaru passe son temps en vain, incapable de trouver le moindre indice sur son agresseur..."
+  },
+  "69": {
+    "t": "Manoir de Roswaal, chambre des invités - soir"
+  },
+  "70": {
+    "t": "Au final, les mots-clés sont « malédiction » et « chaîne ». Je ne sais rien d'autre...",
+    "c": "Subaru"
+  },
+  "71": {
+    "t": "Si les conditions du « Retour par la mort » sont les mêmes qu'avant, je suis mort trois fois dans la boucle de la capitale, et j'ai réussi à briser la boucle à la quatrième.",
+    "c": "Subaru"
+  },
+  "72": {
+    "t": "Mais ça ne veut pas dire que j'ai l'intention de sacrer au loin la manche de cette partie-ci.",
+    "c": "Subaru"
+  },
+  "73": {
+    "t": "C'est pour ça que j'ai demandé à Puck de veiller sur la sécurité d'Emilia...",
+    "c": "Subaru"
+  },
+  "74": {
+    "t": "Hm ? Entrez ?",
+    "c": "Subaru"
+  },
+  "75": {
+    "t": "Excusez ma présence, invité.",
+    "c": "ram's voice"
+  },
+  "76": {
+    "t": "Tu travailles dur, tu avoues ?",
+    "c": "Ram"
+  },
+  "77": {
+    "t": "Tu es super impolie, tu sais. Je suis un invité de ce manoir, nom de nom.",
+    "c": "Subaru"
+  },
+  "78": {
+    "t": "Un parasite du nom d'« invité payant ». C'est ainsi que je te considère, invité.",
+    "c": "Ram"
+  },
+  "79": {
+    "t": "Voilà. Tu devrais le boire avec gratitude.",
+    "c": "Ram"
+  },
+  "80": {
+    "t": "Merci.",
+    "c": "Subaru",
+    "b": [
+      [
+        "Impression évasive",
+        "Les saveurs uniques s'entremêlent de façon complexe dans ma bouche, créant un effet synergique intense."
+      ],
+      [
+        "Impression honnête",
+        "Ouais... c'est toujours dégueulasse."
+      ]
+    ]
+  },
+  "81": {
+    "t": "C'est le genre de commentaire qui attire la colère des dieux, pour un thé de la plus haute qualité servi dans ce manoir.",
+    "c": "Ram"
+  },
+  "82": {
+    "t": "—*Soupir*",
+    "c": "Ram"
+  },
+  "83": {
+    "t": "C'est simplement parce que ton palais est fade, invité.",
+    "c": "Ram"
+  },
+  "84": {
+    "t": "—*Soupir*",
+    "c": "Ram"
+  },
+  "85": {
+    "t": "Une servante qui paresse en buvant le thé qu'elle vient de servir devant l'invité... Je suis sans voix devant un tel culot.",
+    "c": "Subaru"
+  },
+  "86": {
+    "t": "C'est toi qui m'as dit d'être plus familière au début, non, invité ?",
+    "c": "Ram"
+  },
+  "87": {
+    "t": "Ram se contente de répondre à ta demande.",
+    "c": "Ram"
+  },
+  "88": {
+    "t": "Alors, ton étude avance ?",
+    "c": "Ram"
+  },
+  "89": {
+    "t": "Ouais. J'arrive à lire un conte de fées comme celui-là.",
+    "c": "Subaru"
+  },
+  "90": {
+    "t": "Tu l'as fini, de le lire ?",
+    "c": "Ram"
+  },
+  "91": {
+    "t": "Ouais. C'était intéressant d'apprécier les subtiles différences de bon sens. C'était comme un véritable échange interculturel, tu vois ?",
+    "c": "Subaru"
+  },
+  "92": {
+    "t": "Peut-être que je devrais importer des contes de fées de mon monde d'origine aussi.",
+    "c": "Subaru"
+  },
+  "93": {
+    "t": "Comme « Le méchant ogre qui criait au loup ».",
+    "c": "Subaru"
+  },
+  "94": {
+    "t": "Le méchant ogre qui criait au loup... ?",
+    "c": "Ram"
+  },
+  "95": {
+    "t": "Tu veux que je te raconte l'histoire ?",
+    "c": "Subaru"
+  },
+  "96": {
+    "t": "Très bien, alors, je vais écouter.",
+    "c": "Subaru"
+  },
+  "97": {
+    "t": "Il était une fois un ogre rouge et un ogre bleu. Les deux étaient très bons amis.",
+    "c": "Subaru"
+  },
+  "98": {
+    "t": "L'ogre rouge voulait devenir ami avec les villageois. Mais ceux-ci avaient peur et n'osaient pas s'approcher de lui.",
+    "c": "Subaru"
+  },
+  "99": {
+    "t": "L'ogre bleu, voyant cela, mit au point un plan pour l'ogre rouge.",
+    "c": "Subaru"
+  },
+  "100": {
+    "t": "Je vais aller faire du tapage dans le village, et toi, l'ogre rouge, tu pourras m'arrêter.",
+    "c": "Subaru"
+  },
+  "101": {
+    "t": "Les villageois finiront par te faire confiance.",
+    "c": "Subaru"
+  },
+  "102": {
+    "t": "Le plan réussit, et l'ogre rouge devint ami avec les humains. Mais avec le temps, quelque chose commença à le tracasser.",
+    "c": "Subaru"
+  },
+  "103": {
+    "t": "C'était au sujet de l'ogre bleu, qui n'était pas venu depuis ce jour-là.",
+    "c": "Subaru"
+  },
+  "104": {
+    "t": "Un jour, l'ogre rouge alla voir l'ogre bleu chez lui. Il trouva la porte grande fermée, avec un mot laissé derrière.",
+    "c": "Subaru"
+  },
+  "105": {
+    "t": "Le mot était écrit ainsi :",
+    "c": "Subaru"
+  },
+  "106": {
+    "t": "Ogre rouge, vis heureux et vit en paix avec les humains.",
+    "c": "Subaru"
+  },
+  "107": {
+    "t": "Si tu continues à traîner avec moi comme ça, les gens finiront par te prendre pour un méchant ogre.",
+    "c": "Subaru"
+  },
+  "108": {
+    "t": "Alors j'ai décidé de partir en voyage. Mais je ne t'oublierai jamais. Adieu.",
+    "c": "Subaru"
+  },
+  "109": {
+    "t": "Prends soin de toi. Ton ami pour toujours, l'Ogre bleu.",
+    "c": "Subaru"
+  },
+  "110": {
+    "t": "L'ogre rouge lut le mot encore et encore, en silence. Il pleura, en versant des larmes...",
+    "c": "Subaru"
+  },
+  "111": {
+    "t": "Fin.",
+    "c": "Subaru"
+  },
+  "112": {
+    "t": "...C'est une histoire triste.",
+    "c": "Ram"
+  },
+  "113": {
+    "t": "Ouais. Mais je trouve aussi que c'est une histoire gentille.",
+    "c": "Subaru"
+  },
+  "114": {
+    "t": "Ram pense que tous les personnages sont des idiots. Le ogre rouge, le ogre bleu, et les villageois aussi.",
+    "c": "Ram"
+  },
+  "115": {
+    "t": "C'est une évaluation sévère. Bon, je ne peux pas vraiment le nier, pourtant.",
+    "c": "Subaru"
+  },
+  "116": {
+    "t": "C'est pourquoi j'aime et déteste cette histoire à la fois.",
+    "c": "Subaru"
+  },
+  "117": {
+    "t": "L'auto-sacrifice du ogre bleu est super cool, mais c'est super non récompensé et stupide.",
+    "c": "Subaru"
+  },
+  "118": {
+    "t": "Je suis du genre à vouloir être récompensé pour l'effort que j'ai fourni.",
+    "c": "Subaru"
+  },
+  "119": {
+    "t": "Alors, c'est comme ça que tu te sens par rapport au ogre bleu... mais Ram pense que le ogre rouge est le plus désespéré.",
+    "c": "Ram"
+  },
+  "120": {
+    "t": "Il a entraîné le ogre bleu dans ses propres désirs, et au final, il n'a rien perdu tandis que le ogre bleu a tout perdu.",
+    "c": "Ram"
+  },
+  "121": {
+    "t": "Que penses-tu que les deux ogres auraient dû faire ?",
+    "c": "Subaru"
+  },
+  "122": {
+    "t": "Si le ogre rouge voulait vraiment s'entendre avec les humains, il aurait dû juste casser ses cornes et descendre au village.",
+    "c": "Ram"
+  },
+  "123": {
+    "t": "Il aurait dû faire le sacrifice avant que le ogre bleu ne puisse plus le supporter.",
+    "c": "Ram"
+  },
+  "124": {
+    "t": "C'est un avis assez extrême, hé.",
+    "c": "Subaru"
+  },
+  "125": {
+    "t": "Est-ce que c'est... ? Quel ogre voudrais-tu être ami, invité ?",
+    "c": "Ram"
+  },
+  "126": {
+    "t": "Avec... les deux ogres ?",
+    "c": "Subaru"
+  },
+  "127": {
+    "t": "Le ogre rouge qui ne souhaite que ça et laisse le sale travail aux autres, et le ogre bleu stupide qui s'enlise dans l'auto-sacrifice.",
+    "c": "Ram"
+  },
+  "128": {
+    "t": "...Une réponse ennuyeux. Vouloir être ami avec les deux... tu es changeant et indécis, invité.",
+    "c": "Ram"
+  },
+  "129": {
+    "t": "Tu le regretteras un jour.",
+    "c": "Ram"
+  },
+  "130": {
+    "t": "Je m'en souviens pas avoir été une histoire de ce genre !",
+    "c": "Subaru"
+  },
+  "131": {
+    "t": "Mettons de côté les contes de fées de ton pays d'origine... qu'est-ce qui t'a marqué dans ce livre ?",
+    "c": "Ram"
+  },
+  "132": {
+    "t": "Eh bien... ce qui a retenu mon attention, c'est définitivement l'histoire du dragon au milieu, et l'histoire de la sorcière à la fin.",
+    "c": "Subaru"
+  },
+  "133": {
+    "t": "J'ai enfin compris l'origine du nom 'Lugunica, le Royaume du Dragon'.",
+    "c": "Subaru"
+  },
+  "134": {
+    "t": "C'est ça ?",
+    "c": "Ram"
+  },
+  "135": {
+    "t": "Il était question d'un pacte entre la famille royale et un dragon, donc c'est plutôt une légende ancienne qu'un conte, non ?",
+    "c": "Subaru"
+  },
+  "136": {
+    "t": "Exact. Parce que c'est un fait.",
+    "c": "Ram"
+  },
+  "137": {
+    "t": "Même aujourd'hui, le dragon bleu veille de loin sur la paix de ce pays, au-delà de la Grande Chute.",
+    "c": "Ram"
+  },
+  "138": {
+    "t": "Jusqu'au jour où la promesse faite à la famille royale sera accomplie.",
+    "c": "Ram"
+  },
+  "139": {
+    "t": "Attends ? Le clan qui a passé ce pacte avec le dragon... ne s'est-il pas éteint il y a peu ?",
+    "c": "Subaru"
+  },
+  "140": {
+    "t": "C'est exact. Et assez facilement, en plus.",
+    "c": "Ram"
+  },
+  "141": {
+    "t": "Ce que le dragon recherche, cela reste une inconnue.",
+    "c": "Ram"
+  },
+  "142": {
+    "t": "Comment le dragon agira dans la situation actuelle... seul Dieu le sait... ou plutôt, seul le dragon le sait, invité.",
+    "c": "Ram"
+  },
+  "143": {
+    "t": "Hmm...",
+    "c": "Subaru"
+  },
+  "144": {
+    "t": "Ah oui, Ram. Cette histoire de la sorcière...",
+    "c": "Subaru"
+  },
+  "145": {
+    "t": "Je ne veux pas parler de cela.",
+    "c": "Ram"
+  },
+  "146": {
+    "t": "Eh ?",
+    "c": "Subaru"
+  },
+  "147": {
+    "t": "Je m'attarde trop.",
+    "c": "Ram"
+  },
+  "148": {
+    "t": "Invité, je viendrai vous réveiller à l'heure du dîner.",
+    "c": "Ram"
+  },
+  "149": {
+    "t": "Ah, d'accord...",
+    "c": "Subaru"
+  },
+  "150": {
+    "t": "À propos de l'histoire tout à l'heure... celle des ogres. Merci de ne pas la raconter à Rem. Cette enfant n'apprécierait pas du tout.",
+    "c": "Ram"
+  },
+  "151": {
+    "t": "Hmm... donc l'histoire de la sorcière est un sujet interdit... est-ce vraiment si terrible ?",
+    "c": "Subaru"
+  },
+  "152": {
+    "t": "La sorcière effrayante, la sorcière terrifiante. Il faisait peur de prononcer son nom.",
+    "c": "Subaru"
+  },
+  "153": {
+    "t": "Tout le monde l'appelait ainsi. La « Sorcière de l'Envie »...",
+    "c": "Subaru"
+  },
+  "154": {
+    "t": "C'est vraiment trop ridicule, en fait. Je me demande même pourquoi vous êtes venu, je suppose.",
+    "c": "Beatrice"
+  },
+  "155": {
+    "t": "Je suis venu parce que j'ai quelque chose à te demander.",
+    "c": "Subaru"
+  },
+  "35325": {
+    "t": "............Je vois.",
+    "c": "Ram"
+  }
+}

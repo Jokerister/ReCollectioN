@@ -1,0 +1,958 @@
+{
+  "74": {
+    "t": "Voyageur ――――",
+    "c": "Voyageur"
+  },
+  "75": {
+    "t": "Demi-humain Voyageur ――――",
+    "c": "Voyageur demi-homme"
+  },
+  "77": {
+    "t": "Felt ――――",
+    "c": "Felt"
+  },
+  "104": {
+    "t": "Felt ――――",
+    "c": "Felt"
+  },
+  "126": {
+    "t": "Felt ――――。",
+    "c": "Felt"
+  },
+  "197": {
+    "t": "Felt ――――。",
+    "c": "Felt"
+  },
+  "208": {
+    "t": "Chevalier aux cheveux rouges ――――。",
+    "c": "Chevalier aux cheveux roux"
+  },
+  "215": {
+    "t": "Chevalier aux cheveux rouges ――――",
+    "c": "Chevalier aux cheveux roux"
+  },
+  "75517": {
+    "t": "Chevalier aux cheveux rouges ――――",
+    "c": "Chevalier aux cheveux roux"
+  },
+  "105": {
+    "t": "Garde ……Un demi-humain ? Tu m'as causé une inutile perte de temps.",
+    "c": "Veilleur"
+  },
+  "106": {
+    "t": "Garde D'accord, tout va bien avec tout le monde. Merci de ta coopération. Tu peux sortir la carriole dragon.",
+    "c": "Veilleur"
+  },
+  "108": {
+    "t": "—Merci.",
+    "c": "Felt"
+  },
+  "109": {
+    "t": "—On y est arrivés, hein ? « Tout va bien », mon œil. J'ai failli faire une crise cardiaque...",
+    "c": "Subaru"
+  },
+  "110": {
+    "t": "C'est pas ma faute, non ?",
+    "c": "Felt"
+  },
+  "111": {
+    "t": "Je ne pensais pas m'en sortir vivant, ceci dit...",
+    "c": "Subaru"
+  },
+  "112": {
+    "t": "Enfin, bref, je suis contente qu'on ait pu passer sans encombre.",
+    "c": "Felt",
+    "b": [
+      [
+        "Se satisfaire",
+        "Tu en penses quoi du plan maître aux oreilles de chat ? Content de les avoir mises, hein ?"
+      ],
+      [
+        "Se plaindre",
+        "C'était quoi ce truc « juste parler au cocher » ? Ils ont fait une inspection aux petits oignons."
+      ]
+    ]
+  },
+  "113": {
+    "t": "Je te dis que le fait que ces trucs soient utiles prouve qu'on est dans une sacrée merde.",
+    "c": "Felt"
+  },
+  "114": {
+    "t": "On peut dire qu'on ne peut pas baisser la garde à partir de maintenant non plus.",
+    "c": "Subaru"
+  },
+  "115": {
+    "t": "C'est pas comme si des trucs dangereux arrivaient chaque seconde. Pour l'instant, prions juste pour qu'il n'y ait plus de points de contrôle.",
+    "c": "Felt"
+  },
+  "116": {
+    "t": "Haha... Je suis d'accord avec ça.",
+    "c": "Subaru"
+  },
+  "117": {
+    "t": "—Après avoir franchi le point de contrôle et changé de dragon terrestre, Subaru et Felt sont arrivés dans une ville portuaire loin de la capitale royale."
+  },
+  "118": {
+    "t": "—Rue principale de la ville portuaire, jour."
+  },
+  "119": {
+    "t": "—Enfin, je suis libre !",
+    "c": "Subaru"
+  },
+  "120": {
+    "t": "Je suis enfin descendu de ce carrosse. J'ai mal partout.",
+    "c": "Subaru"
+  },
+  "121": {
+    "t": "Je suis soulagée de pouvoir enfin enlever ce manteau miteux.",
+    "c": "Felt"
+  },
+  "122": {
+    "t": "En ville, porter un truc pareil nous ferait encore plus remarquer.",
+    "c": "Subaru"
+  },
+  "123": {
+    "t": "Mais ça donnait vraiment l'air de touristes, donc on a évité les soupçons, non ?",
+    "c": "Subaru"
+  },
+  "124": {
+    "t": "Tu dis ça comme si c'était un exploit, mais c'était du vol chez le vieux Rom, non ? J'ai le souvenir de l'avoir piqué.",
+    "c": "Felt"
+  },
+  "125": {
+    "t": "L'habileté sauve la mise... ou quelque chose comme ça. C'est pas un talent dont on peut être fier, mais on peut pas faire les difficiles.",
+    "c": "Subaru"
+  },
+  "127": {
+    "t": "Felt ?",
+    "c": "Subaru"
+  },
+  "128": {
+    "t": "…J'ai toujours eu l'intention de quitter les taudis un jour. Mais pas comme ça.",
+    "c": "Felt"
+  },
+  "129": {
+    "t": "Je comptais partir avec le vieux Rom, alors pourquoi ça a tourné comme ça…",
+    "c": "Felt"
+  },
+  "130": {
+    "t": "J'espère que le vieux Rom va bien. Qu'il ne s'est pas battu avec le chevalier qui me pourchassait.",
+    "c": "Felt"
+  },
+  "131": {
+    "t": "Felt…",
+    "c": "Subaru"
+  },
+  "132": {
+    "t": "S'inquiéter sert à rien. Le vieux Rom gérera.",
+    "c": "Subaru"
+  },
+  "133": {
+    "t": "C'est pas ce qu'il a dit, le vieux Rom ? Que ça se calmerait avec le temps. Après, tu pourras juste rentrer.",
+    "c": "Subaru"
+  },
+  "134": {
+    "t": "…Désolée de t'avoir embarqué là-dedans, grand frère.",
+    "c": "Felt"
+  },
+  "135": {
+    "t": "Hein… ?",
+    "c": "Subaru"
+  },
+  "136": {
+    "t": "Tu n'as plus à rester avec moi. Séparons-nous ici.",
+    "c": "Felt",
+    "b": [
+      [
+        "Être surpris",
+        "—!? Qu'est-ce que tu dis, Felt ?"
+      ],
+      [
+        "Être en colère",
+        "…Tu es sérieuse là ?"
+      ]
+    ]
+  },
+  "137": {
+    "t": "C'est quoi cette tête ? C'est évident, non ? Ça n'avait rien à voir avec toi depuis le début.",
+    "c": "Felt"
+  },
+  "138": {
+    "t": "Absolument pas ! Le vieux Rom me l'a demandé, à moi aussi !",
+    "c": "Subaru"
+  },
+  "139": {
+    "t": "C'est peut-être vrai. Mais on s'est enfuis jusqu'ici. Ça suffit pour rembourser la dette d'un repas et d'une nuit.",
+    "c": "Felt"
+  },
+  "140": {
+    "t": "C'est… c'est à moi de décider.",
+    "c": "Subaru"
+  },
+  "141": {
+    "t": "Même si tu détestes ça, je vais rester avec toi jusqu'à ce que JE décide que la dette est entièrement remboursée !",
+    "c": "Subaru"
+  },
+  "142": {
+    "t": "—Ha.",
+    "c": "Felt"
+  },
+  "143": {
+    "t": "Soupir… bon, tant pis. Fais ce que tu veux.",
+    "c": "Felt"
+  },
+  "144": {
+    "t": "Beurk… !",
+    "c": "Felt"
+  },
+  "145": {
+    "t": "Héhé. Bizarrement, la dispute m'a donné faim.",
+    "c": "Subaru"
+  },
+  "146": {
+    "t": "Attends-moi, j'vais acheter un truc dans cette boutique !",
+    "c": "Subaru"
+  },
+  "147": {
+    "t": "Oh, d'accord…",
+    "c": "Felt"
+  },
+  "148": {
+    "t": "…Bon sang. Il pense même pas que je pourrais m'enfuir.",
+    "c": "Felt"
+  },
+  "149": {
+    "t": "Désolé pour l'attente ! Tiens, celui-ci est pour toi, Felt.",
+    "c": "Subaru"
+  },
+  "150": {
+    "t": "Hein, encore la moitié ? T'es radin, toi.",
+    "c": "Felt"
+  },
+  "151": {
+    "t": "On aura peut-être besoin de sous plus tard. Faut économiser un peu.",
+    "c": "Subaru"
+  },
+  "152": {
+    "t": "Hum. Donc t'as quand même un cerveau qui pense à l'avenir, après tout.",
+    "c": "Felt"
+  },
+  "153": {
+    "t": "Qu'est-ce que tu veux dire par « après tout » ! J'en ai un !",
+    "c": "Subaru"
+  },
+  "154": {
+    "t": "Oh, wow ! Cette pomme est plus grosse que celles de la capitale !",
+    "c": "Felt"
+  },
+  "155": {
+    "t": "Écoute-moi !",
+    "c": "Subaru"
+  },
+  "156": {
+    "t": "—Subaru réfléchit à se cacher dans la ville portuaire qu'il a atteinte. Pendant ce temps, Felt ne peut cacher sa confusion de quitter la capitale pour la première fois…"
+  },
+  "157": {
+    "t": "—Près du port de la ville portuaire, jour"
+  },
+  "158": {
+    "t": "Bon, ça règle la faim. Maintenant, faut décider de la suite.",
+    "c": "Subaru"
+  },
+  "159": {
+    "t": "Hum ? Ah... ouais...",
+    "c": "Felt"
+  },
+  "160": {
+    "t": "D'abord, il nous faut un logement. On peut pas se payer le luxe, mais si c'est trop cheap, on sera pas en sécurité non plus.",
+    "c": "Subaru"
+  },
+  "161": {
+    "t": "Ben, je suppose...",
+    "c": "Felt"
+  },
+  "162": {
+    "t": "Hé, pourquoi tu es dans la lune ? Reprends-toi un peu.",
+    "c": "Subaru"
+  },
+  "163": {
+    "t": "Tu penses encore au vieux Rom ? Je comprends que t'inquiètes, mais...",
+    "c": "Subaru"
+  },
+  "164": {
+    "t": "C'est en partie ça. Mais pas seulement.",
+    "c": "Felt"
+  },
+  "165": {
+    "t": "Je te l'ai déjà dit, non ? J'ai bossé toute ma vie pour sortir des taudis.",
+    "c": "Felt"
+  },
+  "166": {
+    "t": "Et maintenant que j'y suis arrivée, qu'est-ce qui se passe ? J'ai aucune idée de quoi faire ni où aller.",
+    "c": "Felt"
+  },
+  "167": {
+    "t": "Putain, c'est ridicule... J'étais vraiment capable que de ça ? Je me sens pathétique.",
+    "c": "Felt"
+  },
+  "168": {
+    "t": "Felt...",
+    "c": "Subaru"
+  },
+  "169": {
+    "t": "Je peux pas dire que je comprends pas ce que tu ressens. Mais on est pourchassés là. On a pas le choix : faut continuer à fuir et se cacher.",
+    "c": "Subaru"
+  },
+  "170": {
+    "t": "Concentre-toi sur ce qui est devant toi pour l'instant. Considère juste cette fuite des taudis comme un... faux départ. Ça compte pas.",
+    "c": "Subaru"
+  },
+  "171": {
+    "t": "Un... faux départ ?",
+    "c": "Felt"
+  },
+  "172": {
+    "t": "Ça veut dire que ça compte pas dans le total. Ou vois ça comme une répétition générale avant le vrai truc.",
+    "c": "Subaru"
+  },
+  "173": {
+    "t": "Considère ça comme une mission de reconnaissance pour quand toi et le vieux Rom quitterez les taudis pour de bon.",
+    "c": "Subaru"
+  },
+  "174": {
+    "t": "...Une mission de reconnaissance, hein ? Haha, hahahaha !",
+    "c": "Felt"
+  },
+  "175": {
+    "t": "Quoi ? J'ai dit un truc bizarre ?",
+    "c": "Subaru"
+  },
+  "176": {
+    "t": "Lâche-moi un peu. C'est pas comme si tu disais jamais des trucs normaux, frère.",
+    "c": "Felt"
+  },
+  "177": {
+    "t": "Ma réputation est si pourrie que ça d'habitude !?",
+    "c": "Subaru"
+  },
+  "178": {
+    "t": "Ah, ça m'a fait un bon rire. Putain, t'es vraiment... hm ?",
+    "c": "Felt"
+  },
+  "179": {
+    "t": "Q-qu'est-ce que c'est que ça... !?",
+    "c": "Felt"
+  },
+  "180": {
+    "t": "—! Qu'est-ce qu'il y a !? Dis pas que nos poursuivants sont...",
+    "c": "Subaru"
+  },
+  "181": {
+    "t": "C-cet truc derrière le bâtiment... Un truc énorme bouge...",
+    "c": "Felt"
+  },
+  "182": {
+    "t": "—Attends, c'est quoi ? C'est juste un bateau. Il est grand, ok, mais c'est pas si rare, non ?",
+    "c": "Subaru"
+  },
+  "183": {
+    "t": "Un bateau ? Tu appelles ça un bateau ? Ça n'a rien à voir avec ceux de la rivière à la capitale !",
+    "c": "Felt"
+  },
+  "184": {
+    "t": "Appeler ça un bateau... Hé ! Allons voir de plus près !",
+    "c": "Felt"
+  },
+  "185": {
+    "t": "Hein ? O-oh ! D'accord ! J'ai compris, arrête de me tirer !",
+    "c": "Subaru"
+  },
+  "186": {
+    "t": "—Port, jour"
+  },
+  "187": {
+    "t": "Whoa ! C'est quoi ça !",
+    "c": "Felt"
+  },
+  "188": {
+    "t": "Un truc aussi énorme, ça flotte vraiment sur l'eau... !",
+    "c": "Felt"
+  },
+  "189": {
+    "t": "Comment ça marche ? De la magie ? Ou y a un autre truc ? Incroyable ! Dingue ! C'est énorme !",
+    "c": "Felt"
+  },
+  "190": {
+    "t": "Héhé.",
+    "c": "Subaru"
+  },
+  "191": {
+    "t": "—!? Q-quoi ! Ne ricane pas !",
+    "c": "Felt"
+  },
+  "192": {
+    "t": "Je peux pas m'en empêcher ! C'est la première fois que je vois un truc pareil !",
+    "c": "Felt"
+  },
+  "193": {
+    "t": "Je te l'ai déjà dit. C'est ma première fois hors de la capitale. Donc tout est nouveau pour moi.",
+    "c": "Felt"
+  },
+  "194": {
+    "t": "J'ai rien dit. ...Mais je trouve ça bien.",
+    "c": "Subaru"
+  },
+  "195": {
+    "t": "C'est vachement mieux que de broyer du noir ou de rester bloquée parce que tu sais pas quoi faire.",
+    "c": "Subaru"
+  },
+  "196": {
+    "t": "T'as bien meilleure mine avec cette étincelle dans les yeux.",
+    "c": "Subaru"
+  },
+  "198": {
+    "t": "...Étincelle ? Tu pouvais pas trouver mieux comme formulation ? C'est comme ça qu'on parle à une demoiselle en fleur ?",
+    "c": "Felt"
+  },
+  "199": {
+    "t": "Des fleurs ? Une demoiselle ? Où ?",
+    "c": "Subaru"
+  },
+  "200": {
+    "t": "Va crever ! Ugh, bon. Comme tu dis, grand frère, je vais garder le moral !",
+    "c": "Felt"
+  },
+  "201": {
+    "t": "C'est une mission de repérage pour l'avenir. Grâce à ça, je n'aurai pas à avoir l'air idiote devant le vieux Rom parce que je me serai enthousiasmée devant un gros bateau.",
+    "c": "Felt"
+  },
+  "202": {
+    "t": "C'est dans cet état d'esprit, non ?",
+    "c": "Felt",
+    "b": [
+      [
+        "Confirmer",
+        "Ouais, c'est ça."
+      ],
+      [
+        "Démentir",
+        "Non, le monde est encore plein de surprises."
+      ]
+    ]
+  },
+  "203": {
+    "t": "Mais je parie qu'il y a encore plein de choses formidables là-bas.",
+    "c": "Felt"
+  },
+  "204": {
+    "t": "On ne peut pas rester plantés là. Alons-y voir encore plus de choses !",
+    "c": "Felt"
+  },
+  "205": {
+    "t": "Ouais, d'accord. ...Attends une seconde, Felt ! Ne te dépêche pas autant !",
+    "c": "Subaru"
+  },
+  "206": {
+    "t": "C'est toi qui m'as dit de me remotiver, non ? Assume ce que tu dis !",
+    "c": "Felt"
+  },
+  "207": {
+    "t": "C'est vrai, ça, mais—",
+    "c": "Subaru"
+  },
+  "51": {
+    "t": "Ce n'est pas grand-chose, mais take un peu d'argent pour le voyage. Ne te soucie pas de me le rendre, prends ce dont tu as besoin.",
+    "c": "Le vieux Rom"
+  },
+  "52": {
+    "t": "Cet argent... c'est quoi ? Je ne peux pas l'accepter comme ça... !",
+    "c": "Felt"
+  },
+  "53": {
+    "t": "Alors je le garde pour toi. On n'est pas vraiment dans le moment le plus opportun pour être timide.",
+    "c": "Subaru"
+  },
+  "54": {
+    "t": "Gamin, je compte sur toi cette fois. Je confie Felt entre tes mains.",
+    "c": "Le vieux Rom"
+  },
+  "55": {
+    "t": "J'ai fait de grosses bêtises hier. Je vais bien faire les choses cette fois pour me racheter.",
+    "c": "Subaru"
+  },
+  "56": {
+    "t": "Le vieux Rom... Qu'est-ce que j'ai bien pu faire ?",
+    "c": "Felt"
+  },
+  "57": {
+    "t": "Tu n'as rien fait de mal. Le gamin non plus, ni personne d'autre...",
+    "c": "Le vieux Rom"
+  },
+  "58": {
+    "t": "Le vieux Rom...",
+    "c": "Felt"
+  },
+  "59": {
+    "t": "...Sois forte, Felt. Il n'y a pas d'autre solution.",
+    "c": "Le vieux Rom"
+  },
+  "60": {
+    "t": "...Je ne comprends pas. Je n'y comprends vraiment rien !",
+    "c": "Felt"
+  },
+  "61": {
+    "t": "—Maudit soit tout !",
+    "c": "Felt"
+  },
+  "62": {
+    "t": "Felt, il est temps...",
+    "c": "Subaru"
+  },
+  "63": {
+    "t": "Je sais ! Ugh, merde ! Bon, j'ai décidé, je le ferai !",
+    "c": "Felt"
+  },
+  "64": {
+    "t": "Mais écoute bien, je reviens, c'est certain ! Alors souviens-t'en, vieux Rom !",
+    "c": "Felt"
+  },
+  "65": {
+    "t": "Quand je serai revenue, tu me raconteras tout, jusqu'au moindre détail !",
+    "c": "Felt"
+  },
+  "66": {
+    "t": "...Ouais, je comprends. Pour que ce soit possible, contente-toi de t'en sortir vivant.",
+    "c": "Le vieux Rom"
+  },
+  "67": {
+    "t": "Compris !",
+    "c": "Felt"
+  },
+  "68": {
+    "t": "C'est dans cet état d'esprit... Vieux Rom, je vais aller chercher tout ce qui pourrait servir dans la boutique !",
+    "c": "Subaru"
+  },
+  "69": {
+    "t": "Vas-y. Mais ne prends pas plus que tu ne peux porter.",
+    "c": "Le vieux Rom"
+  },
+  "70": {
+    "t": "Très bien... On y va, grand frère !",
+    "c": "Felt"
+  },
+  "71": {
+    "t": "Ouais ! Exode !",
+    "c": "Subaru"
+  },
+  "72": {
+    "t": "—Pour échapper aux recherches, Subaru et Felt ont quitté la capitale. Le carrosse dragon dans lequel ils voyageaient s'approchait du point de contrôle."
+  },
+  "73": {
+    "t": "—À l'intérieur du carrosse dragon, en journée"
+  },
+  "76": {
+    "t": "(J'ai réussi à me glisser dans le carrosse, somehow... Si c'était un voyage tranquille, je serais excité par cette première fois en carrosse dragon, mais...)",
+    "c": "Subaru"
+  },
+  "78": {
+    "t": "(En pleine fuite avec une compagne, je n'ai pas le luxe de m'émerveiller... Bref, pour l'instant—)",
+    "c": "Subaru"
+  },
+  "79": {
+    "t": "...Hé, grand frère. Combien de temps encore je dois porter ça ? Ça sent le moisi et ça me rend folle.",
+    "c": "Felt"
+  },
+  "80": {
+    "t": "Ça sent le moisi, dis-tu... Supporte. Tu te rends compte que tu es une recherchée ?",
+    "c": "Subaru"
+  },
+  "81": {
+    "t": "Ils se comportaient comme si tu étais un énorme criminel. Tant que c'est le cas, garde-le jusqu'à ce qu'on soit hors de la capitale... Non, jusqu'à ce qu'on soit encore plus loin.",
+    "c": "Subaru"
+  },
+  "82": {
+    "t": "Tch, c'est loin. Pourquoi est-ce que je me retrouve dans cette situation... ?",
+    "c": "Felt"
+  },
+  "83": {
+    "t": "C'est aussi ma question. Finalement, le vieux Rom ne nous a pas tout dit...",
+    "c": "Subaru"
+  },
+  "84": {
+    "t": "...Je me demande si le vieux Rom va bien.",
+    "c": "Felt"
+  },
+  "85": {
+    "t": "Même s'ils fouillent la maison de butin du sol au plafond, ils ne te trouveront pas. Je doute que le vieux Rom soit en danger.",
+    "c": "Subaru"
+  },
+  "86": {
+    "t": "J'espère que tu as raison...",
+    "c": "Felt"
+  },
+  "87": {
+    "t": "— ? Qu'y a-t-il ? Le carrosse ralentit... On s'arrête quelque part ?",
+    "c": "Subaru"
+  },
+  "88": {
+    "t": "Quelque part... ? Ah, on dirait qu'on a atteint le point de contrôle.",
+    "c": "Felt"
+  },
+  "89": {
+    "t": "Un point de contrôle ? Il y a une chose pareille ? Ça va aller, ou pas ?",
+    "c": "Subaru"
+  },
+  "90": {
+    "t": "Ne panique pas, grand frère. Ce carrosse va vers une destination à l'intérieur du royaume. Ce ne sera rien de bien grave.",
+    "c": "Felt"
+  },
+  "91": {
+    "t": "Ils parleront juste au conducteur, ils ne vérifieront pas l'identité des passagers...",
+    "c": "Felt"
+  },
+  "92": {
+    "t": "...Non, tu es sûre ? Ça devient bruyant dehors...",
+    "c": "Subaru"
+  },
+  "93": {
+    "t": "Guard — Tout le monde, descendez du carrosse ! Formez la file !",
+    "c": "Veilleur"
+  },
+  "94": {
+    "t": "Hé, hé, hé... !?",
+    "c": "Subaru"
+  },
+  "95": {
+    "t": "C'est quoi cet engin...",
+    "c": "Felt"
+  },
+  "96": {
+    "t": "Guard — Très bien, vous êtes tous là.",
+    "c": "Veilleur"
+  },
+  "97": {
+    "t": "Guard — Nous avons reçu des ordres de la capitale ce matin. Des avis de recherche circulent, alors tout le monde, formez la file et laissez-nous voir votre visage !",
+    "c": "Veilleur"
+  },
+  "98": {
+    "t": "—Oh non !?",
+    "c": "Subaru"
+  },
+  "99": {
+    "t": "Guard — Très bien, très bien. Très bien, suivant. Très bien, suivant... Hmm ?",
+    "c": "Veilleur"
+  },
+  "100": {
+    "t": "Guard — ...Et toi ? Je ne peux pas confirmer ton identité comme ça, montre-moi bien ton visage.",
+    "c": "Veilleur"
+  },
+  "101": {
+    "t": "Felt — !",
+    "c": "Felt"
+  },
+  "102": {
+    "t": "Guard — Dépêche-toi ! On n'a pas toute la journée. Ne me dis pas que c'est toi celui de l'avis de recherche...",
+    "c": "Veilleur"
+  },
+  "103": {
+    "t": "Très bien, très bien. Tiens—",
+    "c": "Felt"
+  },
+  "1": {
+    "t": "—Pour une raison inconnue, Subaru et les autres ont été abordés par un chevalier dans le quartier commercial. Au fil de la nuit, une journée ordinaire semblait sur le point de commencer, mais..."
+  },
+  "2": {
+    "t": "—Maison de butin, le matin"
+  },
+  "3": {
+    "t": "Un nouveau jour, un ciel exaspérant de clarté ! Je suis déterminée à donner le meilleur, mais...",
+    "c": "Subaru"
+  },
+  "4": {
+    "t": "(C'est à cause de ce qui s'est passé hier. J'espère que mon mauvais pressentiment ne se réalisera pas.)",
+    "c": "Subaru"
+  },
+  "5": {
+    "t": "Tu es en pleine forme pour une heure pareille. Tu t'ennuies autant que ça ?",
+    "c": "Le vieux Rom",
+    "b": [
+      [
+        "Insister",
+        "Hé, tu regardes quoi ? Je faisais juste l'idiot en montrant à quel point je travaille dur."
+      ],
+      [
+        "Nier",
+        "Pas du tout, je ne m'ennuie pas. Je suis occupé à être chased par le travail tous les jours dans un lieu de travail où il n'y a qu'un vieux géant."
+      ]
+    ]
+  },
+  "6": {
+    "t": "C'est toi qui marmonnais vers le ciel ? C'était si flippant que j'ai hésité à même t'appeler.",
+    "c": "Le vieux Rom"
+  },
+  "7": {
+    "t": "Au fait, il y avait ce collier que Felt a apporté hier. N'oublie pas de le faire briller aussi.",
+    "c": "Le vieux Rom"
+  },
+  "8": {
+    "t": "Je l'ai terminé hier soir. Mais honnêtement, vieux Rom, tu es trop mou avec Felt, tu la laisses essayer de le vendre juste pour un peu plus.",
+    "c": "Subaru"
+  },
+  "9": {
+    "t": "Hmph. Dis ce que tu veux.",
+    "c": "Le vieux Rom"
+  },
+  "10": {
+    "t": "Ouais, ouais. Dans ce cas, je vais aller trier les babioles de ce carton aujourd'hui.",
+    "c": "Subaru"
+  },
+  "11": {
+    "t": "Des babioles, dis-tu ? Ne dis pas de bêtises, ce sont tous des produits de qualité. Manipule-les plus délicatement que ta propre vie !",
+    "c": "Le vieux Rom"
+  },
+  "12": {
+    "t": "Est-ce que ma vie est légère, ou est-ce que ces trucs sont lourds... ? Mais attends, c'est quoi ça ? C'est dégueulasse. C'est un chiffon ou quelque chose ?",
+    "c": "Subaru"
+  },
+  "13": {
+    "t": "Idiot, c'est un manteau en cuir de haute qualité. Il est parfait pour se protéger du vent et de la pluie.",
+    "c": "Le vieux Rom"
+  },
+  "14": {
+    "t": "Et voilà... Non mais, tu rigoles, c'est ça!?",
+    "c": "Subaru"
+  },
+  "15": {
+    "t": "Un bandeau à oreilles de chat!? Il y a aussi une demande pour les oreilles de chat ici!?",
+    "c": "Subaru"
+  },
+  "16": {
+    "t": "Une demande...? J'ai bien idée que tu ne sais pas de quoi tu es étonné, mais c'est assez rare. Une fois qu'on le met, vois-tu, impossible de le distinguer d'un demi-humain.",
+    "c": "Le vieux Rom"
+  },
+  "17": {
+    "t": "Hé, vieux! Pense à ton âge! À qui ça profite, que le vieux Rom porte des oreilles de chat? Réfléchis! Tu es fou? Tu es fou!!",
+    "c": "Subaru"
+  },
+  "18": {
+    "t": "P-pourquoi tu t'énerves autant...? Il n'y a pas besoin d'en arriver là.",
+    "c": "Le vieux Rom"
+  },
+  "19": {
+    "t": "—Vieux Rom, tu es là!?",
+    "c": "Felt"
+  },
+  "20": {
+    "t": "Ah! Felt, tu tombes à pic! Mes yeux viennent juste d'être souillés par le vieux Rom. Toi, tu iras. Mets ça et purifie-les.",
+    "c": "Subaru"
+  },
+  "21": {
+    "t": "Hein? C'est quoi, des oreilles de demi-humain? Beuh, ce n'est pas le moment de s'attarder là-dessus!",
+    "c": "Felt"
+  },
+  "22": {
+    "t": "Calme-toi, Felt. Tu es si pressée, qu'est-ce qui se passe?",
+    "c": "Le vieux Rom"
+  },
+  "23": {
+    "t": "Ce qui se passe...? Regarde ça!",
+    "c": "Felt"
+  },
+  "24": {
+    "t": "Hein? C'est quoi? Un avis de recherche... de Felt!?",
+    "c": "Subaru"
+  },
+  "25": {
+    "t": "Ils sont partout...! Pas seulement dans les bidonvilles! Ils sont collés un peu partout dans la capitale!",
+    "c": "Felt"
+  },
+  "26": {
+    "t": "Un avis de recherche de Felt? Se pourrait-il que—",
+    "c": "Le vieux Rom"
+  },
+  "27": {
+    "t": "—? Vieux Rom, tu sais quelque chose?",
+    "c": "Felt"
+  },
+  "28": {
+    "t": "...Gaminne, tu te souviens de ce que je t'ai dit avant?",
+    "c": "Le vieux Rom"
+  },
+  "29": {
+    "t": "Ce que tu m'as dit avant...? Ne me dis pas, l'insigne...?",
+    "c": "Subaru"
+  },
+  "30": {
+    "t": "C'est ça. Où est-il, maintenant?",
+    "c": "Le vieux Rom"
+  },
+  "31": {
+    "t": "L'insigne? Ah, ça, je l'ai encore, non?",
+    "c": "Felt"
+  },
+  "32": {
+    "t": "Comme je le pensais...",
+    "c": "Le vieux Rom"
+  },
+  "33": {
+    "t": "C-c'est quoi! C'est quelque chose de grave?",
+    "c": "Felt"
+  },
+  "34": {
+    "t": "Guh... Je suis désolé, vieux Rom. Même si tu m'avais prévenu, j'ai mal fait les choses.",
+    "c": "Subaru"
+  },
+  "35": {
+    "t": "En fait, hier, dans le quartier commercial—",
+    "c": "Subaru"
+  },
+  "36": {
+    "t": "...Je vois. C'est donc ça, l'histoire.",
+    "c": "Le vieux Rom"
+  },
+  "37": {
+    "t": "Tu as eu un mauvais timing. Ce n'est pas ta seule faute. Ne t'en fais pas trop.",
+    "c": "Le vieux Rom",
+    "b": [
+      [
+        "Surpris",
+        "Même prévenu, je n'aurais jamais imaginé que ça tourne à une telle affaire..."
+      ],
+      [
+        "Douter",
+        "Et pourtant, c'est arrivé hier. Leur réaction est un peu rapide, non, peu importe comment on la voit?"
+      ]
+    ]
+  },
+  "38": {
+    "t": "Je te l'ai dit, ne t'en fais pas. J'y suis aussi pour quelque chose, je n'ai pas été assez ferme avec toi.",
+    "c": "Le vieux Rom"
+  },
+  "39": {
+    "t": "Hé, qu'est-ce qu'il se passe! Pourquoi vous parlez derrière mon dos!",
+    "c": "Felt"
+  },
+  "40": {
+    "t": "—Il n'y a plus d'autre solution, maintenant.",
+    "c": "Le vieux Rom"
+  },
+  "41": {
+    "t": "Felt. Prépare tes affaires immédiatement et quitte les bidonvilles.",
+    "c": "Le vieux Rom"
+  },
+  "42": {
+    "t": "...Hein!?",
+    "c": "Felt"
+  },
+  "43": {
+    "t": "Les gardes seront là bientôt. Il sera trop tard une fois qu'ils seront là. Sors de la capitale tant que tu peux encore.",
+    "c": "Le vieux Rom"
+  },
+  "44": {
+    "t": "T-tu rigoles, c'est ça. Pourquoi je devrais fuir? Je ne peux pas accepter ça...",
+    "c": "Felt"
+  },
+  "45": {
+    "t": "J'aimerais bien t'accompagner, mais je suis trop visible. Alors...",
+    "c": "Le vieux Rom"
+  },
+  "46": {
+    "t": "—Eh?",
+    "c": "Subaru"
+  },
+  "47": {
+    "t": "Gaminne, va avec Felt. Je peux te confier ça?",
+    "c": "Le vieux Rom"
+  },
+  "48": {
+    "t": "M-moi...? Bon, c'était aussi ma faute. Si je peux me rattraper...",
+    "c": "Subaru"
+  },
+  "49": {
+    "t": "Hé, ne décide pas tout seul! Tu embarques aussi ce type là-dedans, explique-toi correctement!!",
+    "c": "Felt"
+  },
+  "50": {
+    "t": "Il n'y a pas le temps d'expliquer en détail. Tiens bon jusqu'à ce que les choses se calmassent.",
+    "c": "Le vieux Rom"
+  },
+  "209": {
+    "t": "—!? Merde! Par ici, monsieur!",
+    "c": "Felt"
+  },
+  "210": {
+    "t": "Hein!? C-c'est quoi ce soudain...",
+    "c": "Subaru"
+  },
+  "211": {
+    "t": "—Ruelle du port, en journée"
+  },
+  "212": {
+    "t": "Hé, Felt! Qu'est-ce que tu— Mmph!",
+    "c": "Subaru"
+  },
+  "213": {
+    "t": "Chut! Tais-toi. Compris? Ne fais aucun bruit.",
+    "c": "Felt"
+  },
+  "214": {
+    "t": "Regarde de l'autre côté. Sors pas la tête pour autant.",
+    "c": "Felt"
+  },
+  "216": {
+    "t": "Cet accoutrement...! Ne me dis pas qu'un chevalier est venu jusqu'ici...?",
+    "c": "Subaru"
+  },
+  "217": {
+    "t": "Ouais, on dirait bien. Quels zélés.",
+    "c": "Felt"
+  },
+  "218": {
+    "t": "Et pour couronner le tout, cette rousse est célèbre jusque dans la capitale.",
+    "c": "Felt"
+  },
+  "219": {
+    "t": "C'est sûrement le type qu'on appelle le « Saint de l'Épée ».",
+    "c": "Felt"
+  },
+  "220": {
+    "t": "Un « Saint de l'Épée »... Ce titre est inquiétant rien qu'à l'entendre.",
+    "c": "Subaru"
+  },
+  "221": {
+    "t": "C'est un avis de recherche d'elle qu'il tient...? Oublie l'hypothèse selon laquelle il n'était là que pour d'autres affaires.",
+    "c": "Subaru"
+  },
+  "222": {
+    "t": "J'ai eu toutes les peines du monde à fuir la capitale, et maintenant je tombe sur le « Saint de l'Épée »...?",
+    "c": "Felt"
+  },
+  "223": {
+    "t": "Merde! Qu'est-ce que j'ai fait pour mériter ça?!",
+    "c": "Felt"
+  },
+  "224": {
+    "t": "Bon, qu'il vienne. S'il veut me surprendre, je suis prête à tout.",
+    "c": "Felt"
+  },
+  "225": {
+    "t": "Évidemment. Tu n'as pas à t'en mêler davantage, monsieur.",
+    "c": "Felt"
+  },
+  "226": {
+    "t": "Comment je pourrais savoir...? Bref, on ne peut pas se laisser aller.",
+    "c": "Felt"
+  },
+  "227": {
+    "t": "Eh bien, vu l'ampleur des choses, ça ne surprend pas vraiment.",
+    "c": "Le vieux Rom"
+  },
+  "228": {
+    "t": "Tu parles comme si je te faisais travailler jusqu'à l'épuisement, mais si ça ne te plaît pas, tu es libre de partir.",
+    "c": "Le vieux Rom"
+  },
+  "12596": {
+    "t": "Hein? Un truc énorme...?",
+    "c": "Subaru"
+  }
+}

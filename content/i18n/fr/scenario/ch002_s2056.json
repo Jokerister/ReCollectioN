@@ -1,0 +1,515 @@
+{
+  "43731": {
+    "t": "――――",
+    "c": "Rem"
+  },
+  "57451": {
+    "t": "――――",
+    "c": "Subaru"
+  },
+  "72976": {
+    "t": "――――",
+    "c": "Rem"
+  },
+  "1": {
+    "t": "Subaru, Emilia et Rem arrivent au village. Comme prévu, les enfants d'Arlam ont disparu, ce qui a provoqué un sacré remue-ménage..."
+  },
+  "2": {
+    "t": "Entrée du village d'Arlam - Nuit"
+  },
+  "3": {
+    "t": "Dain ! Cain ! Meina ! Luca !",
+    "c": "Youth leader"
+  },
+  "4": {
+    "t": "Mild ! Petra ! Je vous en prie, répondez-nous !!",
+    "c": "youth"
+  },
+  "5": {
+    "t": "Qu'est-ce qui s'est passé ?",
+    "c": "Rem"
+  },
+  "6": {
+    "t": "Depuis le manoir... ! Oui ! Des enfants du village ont disparu. Les adultes sont tous partis à leur recherche.",
+    "c": "youth"
+  },
+  "7": {
+    "t": "J'arrive trop tard... !",
+    "c": "Subaru"
+  },
+  "8": {
+    "t": "Par là !",
+    "c": "Subaru"
+  },
+  "9": {
+    "t": "Subaru ?",
+    "c": "Emilia"
+  },
+  "10": {
+    "t": "Périphérie du village d'Arlam - Nuit"
+  },
+  "11": {
+    "t": "C'est... Emilia-sama !",
+    "c": "Rem"
+  },
+  "12": {
+    "t": "Oui, on dirait que quelqu'un a forcé la barrière...",
+    "c": "Emilia"
+  },
+  "13": {
+    "t": "Comment !?",
+    "c": "youth"
+  },
+  "14": {
+    "t": "Qu'est-ce qui se passe si on coupe la barrière ?",
+    "c": "Subaru"
+  },
+  "15": {
+    "t": "Des Mabêtes pourront franchir cette ligne de démarcation et pénétrer de ce côté.",
+    "c": "Emilia"
+  },
+  "16": {
+    "t": "Mabeasts ?",
+    "c": "Subaru"
+  },
+  "17": {
+    "t": "Les Mabêtes sont des créatures créées par la Sorcière, et ce sont des ennemis de l'humanité dotés de magie. Après tout, la forêt est leur foyer.",
+    "c": "Rem"
+  },
+  "18": {
+    "t": "C'est pourquoi il y a de nombreuses barrières dressées ici pour éloigner les Mabêtes.",
+    "c": "Emilia"
+  },
+  "19": {
+    "t": "Je vois, c'est donc... Hein ? Ce sont des empreintes... !",
+    "c": "Subaru"
+  },
+  "20": {
+    "t": "Ça ne fait aucun doute, alors. Les enfants sont dans la forêt ! Prévenez tout le monde !",
+    "c": "Subaru"
+  },
+  "21": {
+    "t": "— !? O-Oui ! Compris !",
+    "c": "youth"
+  },
+  "22": {
+    "t": "— ! Subaru-kun, qu'est-ce que tu fais !?",
+    "c": "Rem"
+  },
+  "23": {
+    "t": "Je dois aller sauver ces gamins.",
+    "c": "Subaru"
+  },
+  "24": {
+    "t": "Attends, je t'en prie. Tu ne peux pas prendre une telle décision tout seul...",
+    "c": "Rem"
+  },
+  "25": {
+    "t": "— Non. Allons-y.",
+    "c": "Emilia"
+  },
+  "26": {
+    "t": "Emilia-sama !?",
+    "c": "Rem"
+  },
+  "27": {
+    "t": "Même s'il s'agit d'un piège tendu pendant l'absence de Roswaal, je crois que la cible, c'est moi.",
+    "c": "Emilia"
+  },
+  "28": {
+    "t": "Tant que je suis là, je ne les laisserai pas faire leur volonté.",
+    "c": "Emilia"
+  },
+  "29": {
+    "t": "Et puis, je n'absolument pas pu abandonner les enfants !",
+    "c": "Emilia"
+  },
+  "30": {
+    "t": "Emilia-tan a raison.",
+    "c": "Subaru"
+  },
+  "31": {
+    "t": "Et ce n'est pas seulement un problème pour les enfants. Si ça continue, tout le village est en danger.",
+    "c": "Subaru"
+  },
+  "32": {
+    "t": "Allons-y, Rem. C'est pour ça que nous sommes venus.",
+    "c": "Emilia"
+  },
+  "33": {
+    "t": "Emilia-sama, oui, mais pourquoi Subaru-kun va-t-il jusque-là ?",
+    "c": "Rem"
+  },
+  "34": {
+    "t": "Quel lien Subaru-kun entretient-il avec ce village... ?",
+    "c": "Rem"
+  },
+  "35": {
+    "t": "――Petra, elle veut travailler à la confection de vêtements dans la capitale quand elle sera grande.",
+    "c": "Subaru"
+  },
+  "36": {
+    "t": "...Hein ?",
+    "c": "Rem"
+  },
+  "37": {
+    "t": "Luca dit qu'il va reprendre le métier de meilleur bûcheron du village, comme son père.",
+    "c": "Subaru"
+  },
+  "38": {
+    "t": "Mild veut fabriquer une couronne avec des fleurs cueillies dans les champs pour l'offrir à sa maman.",
+    "c": "Subaru"
+  },
+  "39": {
+    "t": "Meina était si contente en disant qu'elle aurait bientôt un petit frère ou une petite sœur.",
+    "c": "Subaru"
+  },
+  "40": {
+    "t": "Et les frères Dain et Cain se disputent pour savoir qui des deux épousera Petra.",
+    "c": "Subaru"
+  },
+  "41": {
+    "t": "Ce n'est pas que je n'aie aucun lien. Je connais leurs visages, leurs noms et ce qu'ils veulent faire demain.",
+    "c": "Subaru"
+  },
+  "42": {
+    "t": "Subaru...",
+    "c": "Emilia"
+  },
+  "43": {
+    "t": "Et puis, j'ai promis qu'on referait la gymnastique radio demain.",
+    "c": "Subaru"
+  },
+  "44": {
+    "t": "Je suis du genre à tenir mes promesses, et à faire en sorte que les autres tiennent les leurs.",
+    "c": "Subaru"
+  },
+  "45": {
+    "t": "――Je vais definitely refaire la gymnastique radio avec ces enfants. C'est pour ça que je rentre.",
+    "c": "Subaru"
+  },
+  "46": {
+    "t": "...Ça ne peut pas être aidé, alors.",
+    "c": "Rem"
+  },
+  "47": {
+    "t": "La tâche que Rem doit accomplir est de protéger Emilia-sama, mais...",
+    "c": "Rem"
+  },
+  "48": {
+    "t": "Faire ce que Emilia-sama souhaite fait aussi partie du devoir de Rem.",
+    "c": "Rem"
+  },
+  "49": {
+    "t": "Rem... merci.",
+    "c": "Emilia"
+  },
+  "50": {
+    "t": "Ouais, et bien sûr, je ferai de mon mieux pour protéger Emilia-tan aussi, même si mon aide est minime !",
+    "c": "Subaru"
+  },
+  "51": {
+    "t": "Non, Subaru-kun n'est pas obligé de se forcer.",
+    "c": "Rem"
+  },
+  "52": {
+    "t": "Tu as sorti un truc vraiment costaud !",
+    "c": "Subaru"
+  },
+  "53": {
+    "t": "C'est pour la défense personnelle.",
+    "c": "Rem"
+  },
+  "54": {
+    "t": "Ouais, c'est super rassurant ! On y va !",
+    "c": "Emilia"
+  },
+  "55": {
+    "t": "À l'intérieur de la forêt - Nuit"
+  },
+  "56": {
+    "t": "Cela dit, Subaru, tu connais bien les enfants.",
+    "c": "Emilia",
+    "b": [
+      [
+        "\"C'est partie du boulot\"",
+        "Tisser des liens avec les villageois fait partie du devoir d'un serviteur, après tout."
+      ],
+      [
+        "\"Je ne sais pas pourquoi, mais\"",
+        "Je ne sais pas pourquoi, mais j'ai toujours été étrangement populaire auprès des enfants..."
+      ]
+    ]
+  },
+  "57": {
+    "t": "Hehe... Si c'était vraiment ton attitude, je pense que les enfants s'en rendraient compte.",
+    "c": "Emilia"
+  },
+  "58": {
+    "t": "J'ai besoin d'apprendre de toi, Subaru.",
+    "c": "Emilia"
+  },
+  "59": {
+    "t": "Quand Emilia-tan me dit ça, je suis un peu gêné...",
+    "c": "Subaru"
+  },
+  "60": {
+    "t": "Vous deux, ne baissez pas votre garde. Ce ne serait pas étonnant de croiser une Mabête à tout moment.",
+    "c": "Rem"
+  },
+  "61": {
+    "t": "Snif... ――C'est proche. Je sens une créature vivante.",
+    "c": "Rem"
+  },
+  "62": {
+    "t": "Ce sont les enfants ?",
+    "c": "Subaru"
+  },
+  "63": {
+    "t": "Je ne suis pas sûre, mais ça ne sent pas la bête. C'est par là.",
+    "c": "Rem"
+  },
+  "64": {
+    "t": "D'accord !",
+    "c": "Subaru"
+  },
+  "65": {
+    "t": "Attends, Subaru ! Je comprends que tu sois anxieux, mais tu ne peux pas partir seul comme ça !",
+    "c": "Emilia"
+  },
+  "66": {
+    "t": "—Une pente en forêt, la nuit."
+  },
+  "67": {
+    "t": "Je les ai trouvés ! Ce sont les gosses !",
+    "c": "Subaru"
+  },
+  "68": {
+    "t": "B-Beurk...",
+    "c": "Petra"
+  },
+  "69": {
+    "t": "Ils sont en vie. Ils sont vraiment en vie !",
+    "c": "Subaru"
+  },
+  "70": {
+    "t": "Non, ils respirent encore, mais leur état est gravement affaibli. À ce rythme...",
+    "c": "Rem"
+  },
+  "71": {
+    "t": "Affaiblis... C'est une malédiction ?!",
+    "c": "Subaru"
+  },
+  "72": {
+    "t": "Je m'en doutais, mais dès le départ... !",
+    "c": "Subaru"
+  },
+  "73": {
+    "t": "Emilia-tan, je peux te laisser ça ?",
+    "c": "Subaru"
+  },
+  "74": {
+    "t": "Oui, laisse-moi faire !",
+    "c": "Emilia"
+  },
+  "75": {
+    "t": "Puck, s'il te plaît !",
+    "c": "Emilia"
+  },
+  "76": {
+    "t": "C'est parti alors ! Mon tour est arrivé bien plus tôt que prévu.",
+    "c": "Puck"
+  },
+  "77": {
+    "t": "Qu'est-ce que c'est que cette entrée grandiose et dramatique... ?",
+    "c": "Subaru",
+    "b": [
+      [
+        "\"À propos de Puck\"",
+        "Ah ! Au fait, les heures de travail de Puck ! Tu peux même l'invoquer à cette heure ?"
+      ],
+      [
+        "\"À propos d'Emilia\"",
+        "Attends une minute ? Si je me souviens bien, essayer d'invoquer Puck à cette heure-là impose un fardeau lourd à Emilia-tan, non ?"
+      ]
+    ]
+  },
+  "78": {
+    "t": "Pas de souci~",
+    "c": "Puck"
+  },
+  "79": {
+    "t": "Hein ? Attends, c'est quoi cette histoire d'heures de travail ?!",
+    "c": "Subaru"
+  },
+  "80": {
+    "t": "C'est juste une ligne directrice. Faut bien garder de l'énergie en réserve pour les urgences, tu sais.",
+    "c": "Puck"
+  },
+  "81": {
+    "t": "Puck, comment c'est ? Tu peux faire quelque chose ?",
+    "c": "Emilia"
+  },
+  "82": {
+    "t": "Hmm, voyons voir ? Ah, je vois, c'est ce genre de chose... C'est pas difficile, mais y en a beaucoup.",
+    "c": "Puck"
+  },
+  "83": {
+    "t": "Ça va prendre un peu de temps.",
+    "c": "Puck"
+  },
+  "84": {
+    "t": "N'importe quoi ! Sauve-les juste !",
+    "c": "Subaru"
+  },
+  "85": {
+    "t": "Laisse-moi faire~",
+    "c": "Puck"
+  },
+  "86": {
+    "t": "Bon, avec ça, d'une manière ou d'une autre...",
+    "c": "Subaru"
+  },
+  "87": {
+    "t": "Suba, ru... ?",
+    "c": "Petra"
+  },
+  "88": {
+    "t": "Alors que le soin magique se poursuit, Petra entrouvre lentement les paupières."
+  },
+  "89": {
+    "t": "Tu es réveillée, Petra ? Brave fille, t'es une gamine forte. Mais force pas.",
+    "c": "Subaru"
+  },
+  "90": {
+    "t": "Tu iras mieux bientôt, d'accord ? Dors tranquille pour l'instant.",
+    "c": "Subaru"
+  },
+  "91": {
+    "t": "Encore un, au fond... Encore, au fond...",
+    "c": "Petra"
+  },
+  "92": {
+    "t": "Hé, tu as dit quoi ? Petra ?",
+    "c": "Subaru"
+  },
+  "93": {
+    "t": "En entendant les mots de Petra, Subaru examine anxieusement les environs."
+  },
+  "94": {
+    "t": "Ah zut... Sérieusement ? La petite aux tresses est introuvable.",
+    "c": "Subaru"
+  },
+  "95": {
+    "t": "Elle a dit au fond d'elle-même... qu'il fallait aller la chercher.",
+    "c": "Subaru"
+  },
+  "96": {
+    "t": "P-Pardon. C'est vraiment trop dangereux. Et puis, si elle a été emportée par une Mabête, alors déjà...",
+    "c": "Rem"
+  },
+  "97": {
+    "t": "Je comprends ce que tu veux dire. Vraiment.",
+    "c": "Subaru"
+  },
+  "98": {
+    "t": "Mais tu vois, Rem. Petra a dit qu'une autre personne avait été enlevée avec elle.",
+    "c": "Subaru"
+  },
+  "99": {
+    "t": "Avant même de demander à être sauvée, elle s'inquiétait pour son amie. Elle a placé son amie avant elle-même.",
+    "c": "Subaru"
+  },
+  "100": {
+    "t": "Je veux honorer l'esprit de Petra. Si on reprend les choses en main, il faut faire l'effort de reprendre tout le monde.",
+    "c": "Subaru"
+  },
+  "101": {
+    "t": "Si vous êtes trop vorace, vous risquez de renverser même ce que vous auriez pu ramener.",
+    "c": "Rem"
+  },
+  "102": {
+    "t": "Ça n'arrivera pas.",
+    "c": "Emilia"
+  },
+  "103": {
+    "t": "Emilia-sama ?",
+    "c": "Rem"
+  },
+  "104": {
+    "t": "Laissez-moi vous y conduire, Rem. Vous allez avec Subaru chercher l'autre enfant.",
+    "c": "Emilia"
+  },
+  "105": {
+    "t": "Enfin...",
+    "c": "Rem"
+  },
+  "106": {
+    "t": "Je suis là, donc ça ira. Quel que soit le Mabeast qui apparaît, je ne laisserai personne leur porter atteinte, Lia.",
+    "c": "Puck"
+  },
+  "107": {
+    "t": "Je compte sur toi, Puck.",
+    "c": "Emilia"
+  },
+  "108": {
+    "t": "Hem-hem ! Je suis très sollicité !",
+    "c": "Puck"
+  },
+  "109": {
+    "t": "—Compris. Je vais chercher avec Subaru-kun.",
+    "c": "Rem"
+  },
+  "110": {
+    "t": "Bien, je compte sur toi pour prendre soin de Subaru.",
+    "c": "Emilia"
+  },
+  "111": {
+    "t": "Oui.",
+    "c": "Rem"
+  },
+  "112": {
+    "t": "Allez, avec Rem qui vient, je me sens beaucoup plus confiant.",
+    "c": "Subaru"
+  },
+  "113": {
+    "t": "En fait, je pense que Subaru-kun devrait probablement rester ici à la place...",
+    "c": "Rem"
+  },
+  "114": {
+    "t": "Non, si je faisais ça, ça aurait l'air que je ne gêne que Emilia-sama, donc laissez-moi quand même vous accompagner.",
+    "c": "Rem"
+  },
+  "115": {
+    "t": "Un tel confiance absolue ! Attendez, quand nos positions se sont-elles inversées ?!",
+    "c": "Subaru"
+  },
+  "116": {
+    "t": "On ne peut pas l'aider, c'est Subaru après tout.",
+    "c": "Puck"
+  },
+  "117": {
+    "t": "Une fois que les conditions de ces enfants se stabiliseront, le reste de nous rattrapera immédiatement !",
+    "c": "Emilia"
+  },
+  "118": {
+    "t": "Ouais ! ...Tenez bon, je vous sauverai sûrement !",
+    "c": "Subaru"
+  },
+  "119": {
+    "t": "Comme prévu, vous vous souvenez bien. Mais on gérera les choses avec souplesse, vous savez.",
+    "c": "Puck"
+  },
+  "120": {
+    "t": "Quelle perte... Ne dites pas de telles choses. Je suis sûr que les enfants pourraient voir le bon côté de Subaru.",
+    "c": "Emilia"
+  },
+  "121": {
+    "t": "Je veux devenir quelqu'un qu'ils peuvent ressentir ainsi aussi.",
+    "c": "Emilia"
+  },
+  "21864": {
+    "t": "—Guh !",
+    "c": "Emilia"
+  }
+}

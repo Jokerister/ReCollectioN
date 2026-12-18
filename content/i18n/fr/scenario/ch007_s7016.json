@@ -1,0 +1,839 @@
+{
+  "78768": {
+    "t": "――――",
+    "c": "Beatrice"
+  },
+  "80548": {
+    "t": "――――",
+    "c": "Subaru"
+  },
+  "60353": {
+    "t": "――。",
+    "c": "Ram"
+  },
+  "72647": {
+    "t": "――――",
+    "c": "Beatrice"
+  },
+  "42276": {
+    "t": "――――",
+    "c": "Beatrice"
+  },
+  "56885": {
+    "t": "――――。",
+    "c": "Beatrice"
+  },
+  "35151": {
+    "t": "――――",
+    "c": "Emilia"
+  },
+  "46519": {
+    "t": "――――",
+    "c": "Emilia"
+  },
+  "51928": {
+    "t": "――――。",
+    "c": "Puck"
+  },
+  "56370": {
+    "t": "――――",
+    "c": "Subaru"
+  },
+  "1": {
+    "t": "――Le festival des neige s'est achevé avec succès, et un banquet est organisé au manoir Roswaal pour le célébrer."
+  },
+  "2": {
+    "t": "――Salle des banquets du manoir de Roswaal - La nuit"
+  },
+  "3": {
+    "t": "Eh bien, merci à tous d'avoir participé au Festival de la Neige du manoir de Roswaal aujourd'hui ! Et du bon travail, tout le monde !",
+    "c": "Subaru"
+  },
+  "4": {
+    "t": "On s'est bien amusés, d'une manière ou d'une autre. L'année prochaine, quand Puck sera de nouveau en période de diffusion de magie, refaisons un festival de la neige !",
+    "c": "Subaru"
+  },
+  "5": {
+    "t": "Et cette fois, on le rend encore plus spectaculaire !",
+    "c": "Subaru"
+  },
+  "6": {
+    "t": "Alors... santé !",
+    "c": "Subaru"
+  },
+  "7": {
+    "t": "Santé !",
+    "c": "Tout le monde"
+  },
+  "8": {
+    "t": "Bon travail aujourd'hui, Subaru-kun.",
+    "c": "Rem"
+  },
+  "9": {
+    "t": "Merci, Rem. Tu t'es occupée de toutes sortes de choses, ça a dû être dur. Je te le rendrai sûrement un jour.",
+    "c": "Subaru"
+  },
+  "10": {
+    "t": "Ce n'est rien. En revanche, j'ai décidé de contempler un peu plus longtemps que d'habitude ton visage endormi, ce soir.",
+    "c": "Rem"
+  },
+  "11": {
+    "t": "C'est ça, aussi généreux... hein ?",
+    "c": "Subaru"
+  },
+  "12": {
+    "t": "Tu as dit quelque chose d'étrange, non ? Ton visage endormi ?",
+    "c": "Subaru"
+  },
+  "13": {
+    "t": "Non ? Je n'ai rien dit d'étrange du tout~.",
+    "c": "Rem"
+  },
+  "14": {
+    "t": "Et pourtant, songer qu'il reste autant d'alcool dans la cave de ce domaine~.",
+    "c": "Roswaal"
+  },
+  "15": {
+    "t": "Ouais. D'ailleurs, merci à toi aussi, Roz-ch. On a utilisé les alcools de ta grand-mère pour ce banquet.",
+    "c": "Subaru"
+  },
+  "16": {
+    "t": "N'en parle pas. L'alcool est fait pour être bu, après tout~. D'ailleurs, je ne bois pas autant que ma grand-mère.",
+    "c": "Roswaal"
+  },
+  "17": {
+    "t": "Je me demande à quoi ressemblait la grand-mère de Roz-ch. J'arrive même pas à l'imaginer.",
+    "c": "Subaru"
+  },
+  "18": {
+    "t": "Qui sait ? Ma famille a l'habitude d'avoir une vie courte~. Je n'ai jamais même connu ma grand-mère.",
+    "c": "Roswaal"
+  },
+  "19": {
+    "t": "Et le temps passé avec mon père et ma mère n'a pas été bien long non plus~.",
+    "c": "Roswaal"
+  },
+  "20": {
+    "t": "Ah, désolé. Je ne voulais pas fouiller.",
+    "c": "Subaru"
+  },
+  "21": {
+    "t": "Ça ne me dérange pas. D'ailleurs, Subaru-kun, tu tiens bien l'alcool, toi ?",
+    "c": "Roswaal"
+  },
+  "22": {
+    "t": "Tu es du genre à pouvoir en boire sans t'arrêter ? Ou plutôt, tu rougis dès que tu en sens l'odeur—",
+    "c": "Roswaal"
+  },
+  "23": {
+    "t": "『Ce soir, je ne veux pas rentrer...』",
+    "c": "Roswaal"
+  },
+  "24": {
+    "t": "Ou tu es du genre à commencer à sortir des trucs du genre thaaaat~ ?",
+    "c": "Roswaal"
+  },
+  "25": {
+    "t": "Cette rumeur sur la phrase qu'on sort en rendez-vous de groupe, elle existe aussi ici... ?",
+    "c": "Subaru"
+  },
+  "26": {
+    "t": "Je n'ai jamais vraiment bu d'alcool de moi-même. Il faut attendre ses vingt ans, chez nous.",
+    "c": "Subaru"
+  },
+  "27": {
+    "t": "Oh oh, quelle vision à très long terme~.",
+    "c": "Roswaal"
+  },
+  "28": {
+    "t": "Avec ton caractère, Subaru-kun, je vous croyais bien décidé à faire l'audacieux et à goûter aux petits plaisirs des adultes...",
+    "c": "Roswaal"
+  },
+  "29": {
+    "t": "Je ne dirai pas que je n'ai pas eu envie. Mais la première fois que j'ai essayé, mon père m'a pris une grosse grasse matinée verbale.",
+    "c": "Subaru"
+  },
+  "30": {
+    "t": "Et même maman s'est mise à me gronder, pour la pire des raisons.",
+    "c": "Subaru"
+  },
+  "31": {
+    "t": "Il est interdit aux enfants de boire de l'alcool, tu sais. Ça empêche de grandir.",
+    "c": "Emilia"
+  },
+  "32": {
+    "t": "Sache-le, je ne suis pas un gamin qui enfreint les lois du royaume !",
+    "c": "Subaru"
+  },
+  "33": {
+    "t": "J'ai 18 ans cette année ! Une adulte, une vraie adulte !",
+    "c": "Subaru"
+  },
+  "34": {
+    "t": "Je ne crois pas que les adultes se targuent autant. Mais Subaru a 18 ans, hein. Sououuu inattendu... Je te croyais bien plus jeune.",
+    "c": "Emilia"
+  },
+  "35": {
+    "t": "Au fait, je faisais quel âge, à ton avis ?",
+    "c": "Subaru"
+  },
+  "36": {
+    "t": "12... non, 13 ans ! Aux alentours de 13 !",
+    "c": "Emilia"
+  },
+  "37": {
+    "t": "Je suis plus jeune que Felt ! Changer de réponse ne change pas grand-chose, tu sais !",
+    "c": "Subaru"
+  },
+  "38": {
+    "t": "Plus important, et toi, Emilia-tan ?",
+    "c": "Subaru"
+  },
+  "39": {
+    "t": "Moi non plus, je n'ai jamais bu d'alcool. Ah, mais j'ai bien l'âge d'en boire, maintenant. Je n'ai pas 13 ans.",
+    "c": "Emilia"
+  },
+  "40": {
+    "t": "Je n'en doutais pas. Si Emilia-tan avait 13 ans, je serais un criminel.",
+    "c": "Subaru"
+  },
+  "41": {
+    "t": "Pourquoi Subaru serait un criminel ?",
+    "c": "Emilia"
+  },
+  "42": {
+    "t": "Parce qu'Emilia-tan est si mignonne qu'un garçon en vient à vouloir commettre un crime...",
+    "c": "Subaru"
+  },
+  "43": {
+    "t": "Et puis, pour l'alcool, Puck a dit que je n'avais pas le droit d'en boire~",
+    "c": "Emilia"
+  },
+  "44": {
+    "t": "Tu m'as entendu et tu as complètement ignoré tout ça !?",
+    "c": "Subaru"
+  },
+  "45": {
+    "t": "Évidemment. L'alcool est la boisson des mauvais adultes. Ma fille adorable n'a aucune raison d'y toucher.",
+    "c": "Puck"
+  },
+  "46": {
+    "t": "Tout alcool qui approche de Lia, je le bois jusqu'à la dernière goutte. Je ne te laisserai rien boire, Lia. Floc, floc !",
+    "c": "Puck"
+  },
+  "47": {
+    "t": "Bon, ce n'est pas grave pour ce soir, non ? Regarde, on a toute cette liqueur vieillie qu'on a trouvée dans la cave à vin~",
+    "c": "Roswaal"
+  },
+  "48": {
+    "t": "Je vous en prie, Emilia-sama.",
+    "c": "Roswaal"
+  },
+  "49": {
+    "t": "M-merci, Rozwaal...",
+    "c": "Emilia"
+  },
+  "50": {
+    "t": "Hm~ ? Quoi, Subaru ? D'une manière ou d'une autre... haha, quel visage sououuu drôle.",
+    "c": "Emilia"
+  },
+  "51": {
+    "t": "Et puis, tu apparais de plus en plus en ce moment, ce n'est pas juste. Subaru garde tous les bonbons pour lui tout seul~",
+    "c": "Emilia"
+  },
+  "52": {
+    "t": "M'insulter en disant que mon visage est drôle, ça fait mal, et je ne me multiplie pas ! Ah, allez, Emilia-tan, arrête. Regarde, tu renverses partout...",
+    "c": "Subaru"
+  },
+  "53": {
+    "t": "Miam... L'alcool est délicieux. Songer qu'ils m'ont caché ça jusqu'ici, c'est tellement injuste.",
+    "c": "Emilia"
+  },
+  "54": {
+    "t": "Tout le monde me le cache et agit en cachette... en cachette ? En cachette, hein, fufufu~.",
+    "c": "Emilia"
+  },
+  "55": {
+    "t": "Aïe, put...ain, elle est trop mignonne !",
+    "c": "Subaru"
+  },
+  "56": {
+    "t": "Pour ce que j'attendais, c'est exactement ce que j'attendais, et pour l'image que je m'en faisais, c'est parfaitement ça, mais...",
+    "c": "Subaru"
+  },
+  "57": {
+    "t": "Emilia-tan ne supporte vraiment pas l'alcool et devient totalement une catastrophe quand elle boit, hein...",
+    "c": "Subaru"
+  },
+  "58": {
+    "t": "Si je pouvais, je l'empêcherais de boire et je lui chanterais une berceuse pour l'endormir...",
+    "c": "Subaru"
+  },
+  "59": {
+    "t": "――Subaru-kun.",
+    "c": "Rem"
+  },
+  "60": {
+    "t": "Oui, qu'est-ce qu'il y a, Rem-san ?",
+    "c": "Subaru"
+  },
+  "121": {
+    "t": "Je ne sais pas ce que doit être ce M, et ça ne ressemble à aucune forme du tout, je suppose.",
+    "c": "Beatrice"
+  },
+  "122": {
+    "t": "Qu'est-ce que tu fais, Barusu ?",
+    "c": "Ram"
+  },
+  "123": {
+    "t": "C'est quoi, c'est quoi ? Une conversation secrète ?",
+    "c": "Emilia"
+  },
+  "124": {
+    "t": "Subaru-kun, Subaru-kun, Subaru-kun...",
+    "c": "Rem"
+  },
+  "125": {
+    "t": "Allez, tout le monde, venez écouter. On parle des étoiles qui brillent dans le ciel nocturne.",
+    "c": "Subaru"
+  },
+  "126": {
+    "t": "Des étoiles~ !",
+    "c": "Emilia"
+  },
+  "127": {
+    "t": "Très bien, alors, c'est le moment !",
+    "c": "Subaru"
+  },
+  "128": {
+    "t": "Cherchons les Pléiades ensemble, d'accord ?",
+    "c": "Subaru"
+  },
+  "129": {
+    "t": "...Hein ?",
+    "c": "Beatrice"
+  },
+  "130": {
+    "t": "Attends, attends, attends, n'aie pas pitié de moi et ne me méprise pas ! Non, « Subaru » est mon nom, mais il est en fait tiré du nom d'une étoile, à la base !",
+    "c": "Subaru"
+  },
+  "131": {
+    "t": "Donner à quelqu'un le nom d'une étoile qui scintille dans le ciel nocturne... Tes parents ont dû te faire quelque chose de cruel, je suppose.",
+    "c": "Beatrice"
+  },
+  "132": {
+    "t": "Arrête avec tes insultes déguisées qui disent que mon nom ne me correspond pas !",
+    "c": "Subaru"
+  },
+  "133": {
+    "t": "Porte un nom d'étoile, mais incapable de briller et d'attirer le regard de qui que ce soit. Comme c'est pathétique.",
+    "c": "Ram"
+  },
+  "134": {
+    "t": "Et arrête aussi de le dire aussi directement en face !",
+    "c": "Subaru"
+  },
+  "135": {
+    "t": "Ce n'est pas grave. Les étoiles sont un symbole d'espoir, tu sais. Il reste de l'espoir pour Subaru aussi.",
+    "c": "Puck"
+  },
+  "136": {
+    "t": "Tu prends trop de plaisir là !",
+    "c": "Subaru"
+  },
+  "137": {
+    "t": "――Regarde, regarde ! Des étoiles scintillantes, et souuuuut autant de lutins de neige !",
+    "c": "Emilia"
+  },
+  "138": {
+    "t": "Alors, le festival de la neige t'a plu aussi ?",
+    "c": "Subaru"
+  },
+  "139": {
+    "t": "...Je suppose que je peux dire que ce n'était pas mal.",
+    "c": "Beatrice"
+  },
+  "140": {
+    "t": "Eh bien, en utilisant le mana qu'il me reste—",
+    "c": "Puck"
+  },
+  "141": {
+    "t": "De la neige pour tout le monde, dans la capitale royale~ !",
+    "c": "Puck"
+  },
+  "142": {
+    "t": "Oh, oh, votre petite rencontre avec Subaru-kun vous suffit déjà ?",
+    "c": "Roswaal"
+  },
+  "143": {
+    "t": "Garde les blagues pour ton physique, je suppose. Ce n'est pas une affaire à rire.",
+    "c": "Beatrice"
+  },
+  "144": {
+    "t": "Tu crois vraiment que Betty passerait du bon temps avec ce truc, je suppose ?",
+    "c": "Beatrice"
+  },
+  "145": {
+    "t": "Tu n'es vraiment pas honnête du touuuut. Tu ne changes jamais là-dessus~.",
+    "c": "Roswaal"
+  },
+  "146": {
+    "t": "Oh mon Dieu, quel air effrayant. Qu'est-ce qui t'arrive ? Une telle mine ne sied pas à une joyeuse réunion, tu ne trouves pas ?",
+    "c": "Roswaal"
+  },
+  "147": {
+    "t": "J'espère que les festivités d'aujourd'hui et tous ceux réunis ici nous rapprocheront un petit peu. Vous compris, ne~.",
+    "c": "Roswaal"
+  },
+  "148": {
+    "t": "Arrêtez de dire des choses qui ne vous vont pas, je suppose.",
+    "c": "Beatrice"
+  },
+  "149": {
+    "t": "Pas du tout. Nous devrons coopérer pour affronter les problèmes qui s'annoncent, vous voyez.",
+    "c": "Roswaal"
+  },
+  "150": {
+    "t": "Le moment où notre contrat, si long, si long, sera accompli approche. Votre souhait le plus cher, comme le mien.",
+    "c": "Roswaal"
+  },
+  "151": {
+    "t": "......Quoi qu'il en soit, j'espère le triomphe de votre existence. C'est l'un de mes rares sentiments vrais.",
+    "c": "Roswaal"
+  },
+  "152": {
+    "t": "C'est un sentiment pointless, ça ? Tu l'appelles sympathie, je suppose ?",
+    "c": "Beatrice"
+  },
+  "153": {
+    "t": "C'est de l'empathie. Parce que toi et moi, nous sommes les seuls complices de ce monde, vois-tu.",
+    "c": "Roswaal"
+  },
+  "154": {
+    "t": "C'est ton partage. C'est cruel d'être invité à un banquet et de ne pouvoir toucher une seule goutte d'alcool. L'enfant qui te gronderait pour boire est actuellement fasciné par la neige, après tout.",
+    "c": "Roswaal"
+  },
+  "155": {
+    "t": "Je passe, je suppose.",
+    "c": "Beatrice"
+  },
+  "156": {
+    "t": "――Lorsque la date fut enfin arrivée, le sujet entre Emilia, Puck et Subaru était..."
+  },
+  "157": {
+    "t": "――La chambre d'Emilia - Jour"
+  },
+  "158": {
+    "t": "J'aurais dû consulter Subaru sur la période de décharge de mana dès le départ.",
+    "c": "Emilia"
+  },
+  "160": {
+    "t": "Ensuite, je n'aurais pas eu à passer tout ce temps à m'inquiéter et à me tourmenter.",
+    "c": "Emilia"
+  },
+  "161": {
+    "t": "C'est vrai. Mais tu ne devrais pas devenir le genre d'enfant qui laisse tout aux autres.",
+    "c": "Puck"
+  },
+  "162": {
+    "t": "Même si tu ne peux pas le gérer, tu fais de ton mieux de ton côté jusqu'à ce que tu réalises ça. Non ?",
+    "c": "Puck"
+  },
+  "163": {
+    "t": "Okaay. Je comprends.",
+    "c": "Emilia"
+  },
+  "164": {
+    "t": "Bien.",
+    "c": "Puck"
+  },
+  "165": {
+    "t": "...Tu te souviens de ce que Subaru a dit quand nous avons porté un toast ?",
+    "c": "Emilia"
+  },
+  "166": {
+    "t": "――L'année prochaine, quand la période de décharge de mana arrivera à nouveau, tenons un festival de neige.",
+    "c": "Puck"
+  },
+  "167": {
+    "t": "La plupart des gens détesteraient probablement ça, mais Somehow j'ai l'impression que ce gamin en ferait un énorme festival.",
+    "c": "Puck"
+  },
+  "169": {
+    "t": "Ce côté de Subaru... Somehow je pense que c'est juste... tu sais.",
+    "c": "Emilia"
+  },
+  "170": {
+    "t": "C'est vrai, je pense que c'est ça aussi.",
+    "c": "Puck"
+  },
+  "171": {
+    "t": "L'année prochaine, huh. ...Je n'ai aucune idée de ce qui est si loin. Je me demande comment les choses seront.",
+    "c": "Emilia"
+  },
+  "172": {
+    "t": "Juste comme Lia l'espère. J'espère que ça se passera comme ça, en tout cas.",
+    "c": "Puck"
+  },
+  "173": {
+    "t": "À part le fait de savoir si nous pouvons vraiment faire ce que Subaru en parlait d'ici là, bien sûr.",
+    "c": "Puck"
+  },
+  "174": {
+    "t": "Puck, tu es contre le festival de neige ?",
+    "c": "Emilia"
+  },
+  "175": {
+    "t": "Pas du tout. J'ai pris du plaisir, et tu semblais aussi profiter.",
+    "c": "Puck"
+  },
+  "176": {
+    "t": "...Mais je ne sais pas si je serai à tes côtés jusqu'à l'année prochaine, ou si Subaru sera heureux.",
+    "c": "Puck"
+  },
+  "177": {
+    "t": "La blessure sur son ventre, la cicatrice laissée par la morsure d'un Mabeast — les cicatrices laissées sur ce garçon sont le résultat de vos actions.",
+    "c": "Puck"
+  },
+  "178": {
+    "t": "Tu n'es pas le genre de personne à oublier ça, mais tu ne dois pas oublier de le garder à l'esprit.",
+    "c": "Puck"
+  },
+  "179": {
+    "t": "Ouais.",
+    "c": "Emilia"
+  },
+  "180": {
+    "t": "Cela dit, ce serait sympa de recommencer l'an prochain, le festival de la neige.",
+    "c": "Puck"
+  },
+  "181": {
+    "t": "Être capable de le faire l'année prochaine signifie que j'aurai assez de mana en réserve pour déclencher une période de décharge de mana, après tout.",
+    "c": "Puck"
+  },
+  "182": {
+    "t": "Et personne d'autre ne pourrait mener le festival à côté de Subaru, non ?",
+    "c": "Puck"
+  },
+  "61": {
+    "t": "*Nom*",
+    "c": "Rem"
+  },
+  "62": {
+    "t": "Ouch, ça fait mal, Rem-san.",
+    "c": "Subaru"
+  },
+  "63": {
+    "t": "Et pourtant, qui aurait cru que Rem était une légère aussi ? Je n'aurais jamais imaginé que l'odeur de l'alcool puisse l'ivrogner autant.",
+    "c": "Subaru"
+  },
+  "64": {
+    "t": "Bien que, dans ce cas, qu'en est-il quand tu utilises de l'alcool en cuisine ? Tu dois verser du vin pour Ros-chi et tout le temps, non ?",
+    "c": "Subaru"
+  },
+  "65": {
+    "t": "Ne te moque pas de moi, Subaru-kun. Subaru-kun. Subaru-kun.",
+    "c": "Rem"
+  },
+  "66": {
+    "t": "Tu as appelé mon nom trois fois comme d'habitude. Eh, qu'est-ce qui se passe ?",
+    "c": "Subaru"
+  },
+  "67": {
+    "t": "C'est toujours un travail important, donc je dois garder mon garde-chasse.",
+    "c": "Rem"
+  },
+  "68": {
+    "t": "Mais, aujourd'hui c'est une réunion sympathique, donc j'ai baissé ma garde un peu. C'esth pourquoi, c'esth le fault de Subaru-kun.",
+    "c": "Rem"
+  },
+  "69": {
+    "t": "Es-tu un chat ?! Tu devrais être un Oni... attends, d'après ce que je sais, les Onis sont censés être grands buveurs.",
+    "c": "Subaru"
+  },
+  "70": {
+    "t": "C'est vrai que la race Oni a une tolérance naturelle élevée à l'alcool. Ram organisait des concours de boisson avec les adultes aux banquets depuis qu'elle était petite, vous savez.",
+    "c": "Ram"
+  },
+  "71": {
+    "t": "Tu avoues casuellement une consommation mineure. Je ne suis pas là pour faire respecter les règles Oni, bien que.",
+    "c": "Subaru"
+  },
+  "72": {
+    "t": "Toutefois, en fait, la complexion de Ram et sa façon de parler n'ont pas changé du tout.",
+    "c": "Subaru"
+  },
+  "73": {
+    "t": "Naturellement. Ma formation est différente.",
+    "c": "Ram"
+  },
+  "74": {
+    "t": "Rem semble profiter de la fête des boissons. C'est touchant.",
+    "c": "Ram"
+  },
+  "75": {
+    "t": "Si tu considères que c'est profiter... ben, je suppose qu'elle a l'air de profiter à fond.",
+    "c": "Subaru"
+  },
+  "76": {
+    "t": "Et, hélas, il semble que je sois plutôt doué avec l'alcool, même si pas tout à fait au niveau d'un Oni.",
+    "c": "Subaru"
+  },
+  "77": {
+    "t": "Ce serait génial si j'étais devenu ivre comme Emilia-tan ou Rem et avais débloqué un nouveau charme.",
+    "c": "Subaru"
+  },
+  "78": {
+    "t": "Au final, les enseignements que j'ai retirés de cette réunion sont le goût de l'alcool et la leçon selon laquelle il ne faut pas laisser les filles boire sans modération.",
+    "c": "Subaru"
+  },
+  "79": {
+    "t": "Cela ressemble aussi à aller à l'extrême.",
+    "c": "Ram"
+  },
+  "80": {
+    "t": "Ram est une grosse buveuse comme je m'y attendais, Ros-chi tient son coup comme je m'y attendais, et Puck est—",
+    "c": "Subaru"
+  },
+  "81": {
+    "t": "Ahaha, ahahaha~",
+    "c": "Puck"
+  },
+  "82": {
+    "t": "Un bain d'alcool dans un verre de saké. Il a vraiment voulu dire qu'il boirait tout l'alcool d'Emilia-tan.",
+    "c": "Subaru"
+  },
+  "83": {
+    "t": "Il a parlé de la façon dont il ne laisserait pas Emilia-tan boire, mais il semble avoir complètement oublié ce sentiment...",
+    "c": "Subaru"
+  },
+  "84": {
+    "t": "Bon, de toute façon, c'est super que tout le monde semble profiter de la fête de fin... — tiens, et Beako, où est-elle ?",
+    "c": "Subaru"
+  },
+  "85": {
+    "t": "Oh, putain, Beako, ce mec... Bon ben, direction la teasing time.",
+    "c": "Subaru"
+  },
+  "86": {
+    "t": "Disons que, avec Rem qui s'appuie sur moi comme ça...",
+    "c": "Subaru",
+    "b": [
+      [
+        "Demander à Emilia",
+        "Emilia-tan, désolé, tu peux prendre soin de Rem ?"
+      ],
+      [
+        "Moi-même m'en occuper",
+        "Je ne peux pas la laisser comme ça, hein ?"
+      ]
+    ]
+  },
+  "87": {
+    "t": "Hmm ? Mhm, compris. Allez, allez, Rem, par ici. Héhé, sho cute.",
+    "c": "Emilia"
+  },
+  "88": {
+    "t": "Whoa, oh... Deux jolies filles qui se frotte les joues. ...Je veux prendre une photo.",
+    "c": "Subaru"
+  },
+  "89": {
+    "t": "Ram va graver ça dans ses rétines.",
+    "c": "Ram"
+  },
+  "90": {
+    "t": "Remarque que Beatrice n'était pas à la fête de fin, Subaru..."
+  },
+  "91": {
+    "t": "――Balcon du manoir Roswaal - Nuit"
+  },
+  "92": {
+    "t": "Ne va pas rester tout seul dans un coin. Si tu t'assois tout seul, c'est juste douloureux à regarder, tu sais ?",
+    "c": "Subaru"
+  },
+  "93": {
+    "t": "Nonfondé calomnie, je suppose. Et d'ailleurs, occupe-toi de tes affaires, en fait.",
+    "c": "Beatrice"
+  },
+  "94": {
+    "t": "...Avant tout, n'étais-tu pas celui qui a commencé à dire à Betty de ne pas boire d'alcool ? Que veux-tu que je fasse à ce sujet, je suppose ?",
+    "c": "Beatrice"
+  },
+  "95": {
+    "t": "Avec ton apparence, boire de l'alcool est visuellement inacceptable. Je ne veux même pas imaginer une petite fille qui goûte secrètement au vin et qui boit toute seule dans la Bibliothèque Interdite, c'est trop déprimant.",
+    "c": "Subaru"
+  },
+  "96": {
+    "t": "De plus, n'est-ce pas le genre de chose que Puck devrait arrêter ? Pourtant, ce chat profite actuellement d'un bain d'alcool.",
+    "c": "Subaru"
+  },
+  "97": {
+    "t": "Je n'autorise pas à parler mal de Bub. De plus, l'attitude de Bub est la preuve de la confiance qu'il accorde à Betty, je suppose.",
+    "c": "Beatrice"
+  },
+  "98": {
+    "t": "Donc je ne suis pas du tout seule... Betty, je suppose.",
+    "c": "Beatrice"
+  },
+  "99": {
+    "t": "Whoa, Emilia-tan et Rem sont plus proches qu'avant... gah !",
+    "c": "Subaru"
+  },
+  "100": {
+    "t": "Toi, tu as fait tout ce chemin et là, tu parles à Betty en étant dans la lune, c'est d'une grossièreté totale, je suppose !",
+    "c": "Beatrice"
+  },
+  "101": {
+    "t": "Aïe ! Non, tu te trompes complètement !",
+    "c": "Subaru"
+  },
+  "102": {
+    "t": "Ce n'est pas que mon cœur a été volé par Emilia-tan et Rem là-bas, toutes mignonnes comme ça, ce qui plairait énormément à n'importe quel garçon, mais bon, j'aimerais bien avoir une caméra.",
+    "c": "Subaru"
+  },
+  "103": {
+    "t": "Ce n'est ni convaincant ni cohérent, je suppose !",
+    "c": "Beatrice"
+  },
+  "104": {
+    "t": "Allez, allez. Ce n'est pas de l'alcool, mais bois ça à la place. C'est du jus de Ringa fraîchement pressé.",
+    "c": "Subaru"
+  },
+  "105": {
+    "t": "Ne me traite pas comme une enfant, je suppose. Parmi tout le monde ici, j'ai presque autant d'ancienneté que Bub...",
+    "c": "Beatrice"
+  },
+  "106": {
+    "t": "Hé, pour l'instant, levons nos coupes. Santé.",
+    "c": "Subaru"
+  },
+  "107": {
+    "t": "Il y a tellement d'étoiles ce soir... Bon, je vais te raconter une belle histoire, vu que tu t'ennuies.",
+    "c": "Subaru"
+  },
+  "108": {
+    "t": "En fait, je voulais profiter du ciel étoilé pour amener un sujet romantique et chauffer l'atmosphère avec Emilia-tan, mais l'alcool a complètement fait dérailler le plan.",
+    "c": "Subaru"
+  },
+  "109": {
+    "t": "Cela ressemble simplement à un manipulateur pris dans son propre piège, je suppose.",
+    "c": "Beatrice"
+  },
+  "110": {
+    "t": "C'est vrai, mais quand même ! Laisse ça de côté une seconde !",
+    "c": "Subaru"
+  },
+  "111": {
+    "t": "Dans le monde d'où je viens, chaque étoile qui brille dans le ciel nocturne a son propre nom et sa propre légende, tu vois...",
+    "c": "Subaru"
+  },
+  "112": {
+    "t": "(À chaque fois, je me rappelle que ces formes sont complètement différentes des constellations que je connais.)",
+    "c": "Subaru"
+  },
+  "113": {
+    "t": "...On dirait que tu as complètement oublié. Si tu n'as rien, j'y vais, je suppose.",
+    "c": "Beatrice"
+  },
+  "114": {
+    "t": "Je n'ai pas oublié ! Il y en avait juste trop et j'ai mélangé... D'abord, celle-là.",
+    "c": "Subaru"
+  },
+  "115": {
+    "t": "Cette étoile qui brille là-bas, avec un air tout fier, c'est l'étoile du Nord. Si tu te perds un jour, fie-toi à elle. De ce côté, c'est le nord.",
+    "c": "Subaru"
+  },
+  "116": {
+    "t": "C'est le sud. C'est exactement l'inverse, je suppose.",
+    "c": "Beatrice"
+  },
+  "117": {
+    "t": "Alors c'est l'étoile du Sud.",
+    "c": "Subaru"
+  },
+  "118": {
+    "t": "Comment ça, « alors » ?! On dirait que tu improvises en direct, je suppose !",
+    "c": "Beatrice"
+  },
+  "119": {
+    "t": "On sert de cette étoile du Sud comme point de départ pour trouver les autres étoiles. Baisse un peu les yeux, tu vois ces cinq étoiles alignées en « M » ?",
+    "c": "Subaru"
+  },
+  "120": {
+    "t": "C'est Cassiopée.",
+    "c": "Subaru"
+  },
+  "183": {
+    "t": "Pour organiser un festival des neiges comme celui-ci, il nous faudrait bien d'autres éléments.",
+    "c": "Puck"
+  },
+  "184": {
+    "t": "—J'espère qu'on y arrivera. Le festival des neiges.",
+    "c": "Puck"
+  },
+  "185": {
+    "t": "Oui, c'est ça. —Mm, j'espère aussi.",
+    "c": "Emilia"
+  },
+  "187": {
+    "t": "Puck, est-ce que quelque chose ne va pas ?",
+    "c": "Emilia"
+  },
+  "188": {
+    "t": "Hmm, ce n'est rien. Il paraît qu'il fera chaud aujourd'hui, alors prends soin de toi.",
+    "c": "Puck"
+  },
+  "190": {
+    "t": "D'accord, je vais sortir.",
+    "c": "Emilia"
+  },
+  "191": {
+    "t": "—Jardin du manoir Roswaal, journée"
+  },
+  "192": {
+    "t": "Tu as attendu longtemps ?",
+    "c": "Emilia"
+  },
+  "193": {
+    "t": "Non, je viens d'arriver.",
+    "c": "Subaru"
+  },
+  "194": {
+    "t": "Eh bien, en route !",
+    "c": "Subaru"
+  },
+  "195": {
+    "t": "Ouais.",
+    "c": "Emilia"
+  },
+  "196": {
+    "t": "Subaru et Emilia se mettent à marcher côte à côte sur un chemin où la neige du récent désordre est encore visible."
+  },
+  "197": {
+    "t": "Le jour qu'ils avaient tous les deux tant attendu. Une journée agréable ne faisait que commencer."
+  },
+  "199": {
+    "t": "Hé, Rem, tu peux tenir debout ? Tu vas bien, Emilia-tan ?",
+    "c": "Subaru"
+  },
+  "200": {
+    "t": "Oui, je peux tenir debout. Subaru-kun, Subaru-kun, on va où, -desu ?",
+    "c": "Rem"
+  },
+  "201": {
+    "t": "Comment ça, « tu vas bien » ? Subaru n'a que douze ans, alors laisse-moi m'en occuper !",
+    "c": "Emilia"
+  },
+  "202": {
+    "t": "Whoa, gérer des filles bourrées, c'est épuisant !",
+    "c": "Subaru"
+  },
+  "203": {
+    "t": "Mais bon, j'ai l'impression de porter le fardeau le plus heureux du monde en ce moment !",
+    "c": "Subaru"
+  },
+  "65692": {
+    "t": "...Ronron",
+    "c": "Rem"
+  }
+}

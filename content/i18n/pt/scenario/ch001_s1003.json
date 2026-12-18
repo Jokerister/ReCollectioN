@@ -1,0 +1,533 @@
+{
+  "14": {
+    "t": "……？",
+    "c": "Satella (?)"
+  },
+  "30": {
+    "t": "――――。",
+    "c": "Subaru"
+  },
+  "52": {
+    "t": "――――。",
+    "c": "Subaru"
+  },
+  "1": {
+    "t": "──Embora devesse ter sido morto por Elsa, Subaru acorda mais uma vez sem um arranhão. Atordoado ao ser recebido com um olhar gelado de Satella, com quem se reencontrou, ele fica completamente pasmo, mas..."
+  },
+  "2": {
+    "t": "──Distrito Comercial da Capital - Dia"
+  },
+  "3": {
+    "t": "Vou te perguntar uma última vez. Por que você me chama pelo nome da \"Bruxa da Inveja\"?",
+    "c": "Satella",
+    "b": [
+      [
+        "Confuso",
+        "\"A Bruxa da Inveja\"...? O que é isso...?"
+      ],
+      [
+        "Justificar-se",
+        "Não, é que... Você me mandou te chamar assim..."
+      ]
+    ]
+  },
+  "4": {
+    "t": "Não finja demência! Não vou deixar que finja que não sabe.",
+    "c": "Satella"
+  },
+  "5": {
+    "t": "E-Ei... Eu errei, então desculp...",
+    "c": "Subaru"
+  },
+  "6": {
+    "t": "Não sei quem te convenceu a fazer isso, mas seu senso de humor é horrível. E entrar na brincadeira é tão ruim quanto.",
+    "c": "Satella"
+  },
+  "7": {
+    "t": "O símbolo do tabu, a \"Bruxa da Inveja\". Chamar alguém por um nome tão terrível que é proibido até de ser dito em voz alta...",
+    "c": "Satella (?)",
+    "b": [
+      [
+        "Pensativo",
+        "Proibido de ser dito em voz alta? Por que alguém usaria um nome desses...?"
+      ],
+      [
+        "Perguntar novamente",
+        "Hã? Espere um segundo. Isso significa que... Satella é um nome falso? Então qual é o seu nome verdadeiro..."
+      ]
+    ]
+  },
+  "8": {
+    "t": "Até quando pretende se fazer de bobo? Já estou farta disso.",
+    "c": "Satella (?)"
+  },
+  "9": {
+    "t": "...Se você não tem nada para tratar comigo, estou indo embora. Tenho coisas melhores para fazer.",
+    "c": "Satella (?)"
+  },
+  "10": {
+    "t": "Ah...!",
+    "c": "Subaru"
+  },
+  "11": {
+    "t": "Hehe...!",
+    "c": "???"
+  },
+  "12": {
+    "t": "Felt...!",
+    "c": "Subaru"
+  },
+  "15": {
+    "t": "Ah! Não pode ser...!",
+    "c": "Satella (?)"
+  },
+  "16": {
+    "t": "...Sumiram!",
+    "c": "Satella (?)"
+  },
+  "17": {
+    "t": "Roubados? Essa distração foi feita para... Você está envolvido nisso também!?",
+    "c": "Satella (?)",
+    "b": [
+      [
+        "Negar",
+        "E-Espere! É um mal-entendido!"
+      ],
+      [
+        "Confuso",
+        "...Hã? Ela acabou de ser roubada? Que diabos está acontecendo aqui?"
+      ]
+    ]
+  },
+  "18": {
+    "t": "Eu ouvi claramente você chamar o nome daquela garota agora pouco! Se vocês não são parceiros, como sabe o nome dela!?",
+    "c": "Satella (?)"
+  },
+  "19": {
+    "t": "Não, podemos resolver isso depois, temos que ir atrás dela!",
+    "c": "Satella (?)"
+  },
+  "20": {
+    "t": "Ei, espere um segundo! Eu sou...",
+    "c": "Subaru"
+  },
+  "21": {
+    "t": "──Para esclarecer o mal-entendido, Subaru sai em perseguição à garota de cabelos prateados. Atordoado e perdendo completamente a compostura, ele corre para um beco e..."
+  },
+  "22": {
+    "t": "──Becos da Capital - Dia"
+  },
+  "23": {
+    "t": "Haaah... haaah...",
+    "c": "Subaru"
+  },
+  "24": {
+    "t": "Droga...! Alguém... seja mais legal comigo...! Que tipo de invocação para outro mundo é essa...!",
+    "c": "Subaru"
+  },
+  "25": {
+    "t": "O que você está resmungando aí?",
+    "c": "Capanga Baixinho"
+  },
+  "26": {
+    "t": "Se não quer se machucar, entrega o que tem.",
+    "c": "Capanga Magrelo",
+    "b": [
+      [
+        "Desanimado",
+        "...Você só pode estar brincando comigo."
+      ],
+      [
+        "Irritado",
+        "Me dá um tempo! Existe um limite para o quão incorrigível você pode ser!"
+      ]
+    ]
+  },
+  "27": {
+    "t": "Eu entendo que você esteja com medo, mas se cooperar, não vai se machucar.",
+    "c": "Capanga Magrelo"
+  },
+  "28": {
+    "t": "Saiam da minha frente! Tenho um lugar para ir!",
+    "c": "Subaru"
+  },
+  "29": {
+    "t": "──Hã?",
+    "c": "Subaru"
+  },
+  "31": {
+    "t": "Ah, droga, eu fiz besteira...",
+    "c": "Capanga Magrelo"
+  },
+  "32": {
+    "t": "Guaah... ghh...",
+    "c": "Subaru"
+  },
+  "33": {
+    "t": "Ei! Você realmente esfaqueou ele!?",
+    "c": "Capanga Musculoso"
+  },
+  "34": {
+    "t": "(Você só pode estar brincando... Dói... Dói tanto...)",
+    "c": "Subaru"
+  },
+  "35": {
+    "t": "E-Eu não fiz! Ele que veio para cima por conta pró...",
+    "c": "Capanga Magrelo",
+    "b": [
+      [
+        "Agonia",
+        "──Ugh..."
+      ],
+      [
+        "Pedir ajuda",
+        "Alguém... me... ajude..."
+      ]
+    ]
+  },
+  "36": {
+    "t": "Agh, isso é ruim. Os órgãos dele foram destruídos, ele vai morrer.",
+    "c": "Capanga Musculoso"
+  },
+  "37": {
+    "t": "──Ngh?",
+    "c": "Subaru"
+  },
+  "38": {
+    "t": "(Meus… salgadinhos de sopa de milho… O velho Rom já comeu eles… Como…?)",
+    "c": "Subaru"
+  },
+  "39": {
+    "t": "...qualquer coisa, pegue... o dinheiro...",
+    "c": "Capanga Baixinho"
+  },
+  "40": {
+    "t": "...Droga! Os guardas estão... vindo!",
+    "c": "Capanga Musculoso"
+  },
+  "41": {
+    "t": "...Vamos sair daqui! Isso é ruim!",
+    "c": "Capanga Magrelo"
+  },
+  "42": {
+    "t": "(Está frio, não consigo colocar força no meu corpo...)",
+    "c": "Subaru"
+  },
+  "43": {
+    "t": "(Vou morrer de novo? Sem conseguir fazer nada, de novo...)",
+    "c": "Subaru"
+  },
+  "44": {
+    "t": "(De novo? O que quer dizer com de novo? Acabou se eu morrer, então por quê?)",
+    "c": "Subaru"
+  },
+  "45": {
+    "t": "(Não dá. Minha cabeça não está funcionando. O sangue está esvaindo e não consigo pensar.)",
+    "c": "Subaru"
+  },
+  "46": {
+    "t": "(Pelo menos, alguma coisa...)",
+    "c": "Subaru"
+  },
+  "47": {
+    "t": "(Pelo menos? Pelo menos o quê?)",
+    "c": "Subaru"
+  },
+  "48": {
+    "t": "(Não sei. Mas se eu morrer assim, aquela garota...)",
+    "c": "Subaru"
+  },
+  "49": {
+    "t": "(Aquela garota... quem era mesmo—?)",
+    "c": "Subaru"
+  },
+  "50": {
+    "t": "──Frente da Loja de Maçãs - Dia"
+  },
+  "51": {
+    "t": "Ei, amigo, vai comprar maçãs?",
+    "c": "Comerciante de Maçãs"
+  },
+  "53": {
+    "t": "...Ei, velho. Quantas vezes você já viu esse meu rosto?",
+    "c": "Subaru"
+  },
+  "54": {
+    "t": "Quantas vezes? Esta é a primeira, obviamente. Então, amigo, vai comprar maçãs?",
+    "c": "Comerciante de Maçãs"
+  },
+  "55": {
+    "t": "Desculpe, mas estou completamente, totalmente sem um centavo!",
+    "c": "Subaru"
+  },
+  "56": {
+    "t": "Dê o fora, então!",
+    "c": "Comerciante de Maçãs"
+  },
+  "57": {
+    "t": "Caramba, você é um velho esquentado não importa quando eu te encontre...",
+    "c": "Subaru"
+  },
+  "58": {
+    "t": "...Sério, não importa quando eu te encontre, hein.",
+    "c": "Subaru"
+  },
+  "59": {
+    "t": "Vai ser um problema se alguém nos vir. Ei, vamos sair daqui rápido!",
+    "c": "Capanga Musculoso"
+  },
+  "60": {
+    "t": "──Emboscado por três bandidos em um beco e esfaqueado, Subaru recuperou a consciência e se viu em uma cama em uma mansão desconhecida..."
+  },
+  "61": {
+    "t": "──Quarto de Hóspedes da Mansão de Crusch - Dia"
+  },
+  "62": {
+    "t": "...Um teto desconhecido.",
+    "c": "Subaru"
+  },
+  "63": {
+    "t": "Ah, finalmente acordou?",
+    "c": "???"
+  },
+  "64": {
+    "t": "Você é... Espere, uauaaa!?",
+    "c": "Subaru"
+  },
+  "65": {
+    "t": "Uau! Uma beleza de orelhas de gato da cabeça aos pés! Uma beleza de orelhas de gato dos sonhos, de verdade! Esse é o verdadeiro valor de outro mundo?!",
+    "c": "Subaru"
+  },
+  "66": {
+    "t": "Ooh, bajulação não vai te levar a lugar nenhum. Você é um garoto estranho, nya. Bem, eu não odeio isso, no entanto~",
+    "c": "Garota Orelhuda de Gato"
+  },
+  "67": {
+    "t": "Então, como está se sentindo? Alguma coisa estranha acontecendo, nya?",
+    "c": "Garota Orelhuda de Gato",
+    "b": [
+      [
+        "Onde estou?",
+        "Sentindo? Bem, estou me sentindo ótimo... Espere, o quê? Onde estou?! Isso não é um beco..."
+      ],
+      [
+        "São orelhas de gato.",
+        "Oh... Não importa quantas vezes eu olhe, é real... Da perspectiva de um amante de fofura de alto nível, esse nível de fofura é supremo...!"
+      ]
+    ]
+  },
+  "68": {
+    "t": "Sim, sim, parece que você entendeu a situação. Nada mal, nada mal, está indo bem.",
+    "c": "Garota Orelhuda de Gato"
+  },
+  "69": {
+    "t": "É isso mesmo! Eu fui esfaqueado no beco... Mas não tem nenhum ferimento na minha barriga...",
+    "c": "Subaru"
+  },
+  "70": {
+    "t": "──Parece que você acordou.",
+    "c": "Beleza Andrógina"
+  },
+  "71": {
+    "t": "Ah...",
+    "c": "Subaru"
+  },
+  "72": {
+    "t": "Ferris encontrou você e cuidou dos seus ferimentos. Ouvi dizer que o corte era profundo e seu estado era crítico. Acredito que o tratamento do Ferris não deixa motivos para preocupação, mas...",
+    "c": "Beleza Andrógina"
+  },
+  "73": {
+    "t": "Ah, Srta. Crusch, você está me elogiando demais. Se disser isso de um jeito tão direto e legal, o coração da Ferri-chan derrete todinho~",
+    "c": "Garota Orelhuda de Gato",
+    "b": [
+      [
+        "Preste atenção no “sama”",
+        "\"Senhor\"? Isso significa que... Você é o mestre daquela criança de orelhas de gato ali?"
+      ],
+      [
+        "Cuidado com as orelhas de gato",
+        "Hum, então isso significa que a pessoa de orelhas de gato... Ferris? A criança chamada Ferris me salvou?"
+      ]
+    ]
+  },
+  "74": {
+    "t": "Sua mente parece estar bem clara. Ainda assim, me chamar de \"você\"... Que forma maravilhosamente refrescante de ser tratada.",
+    "c": "Crusch"
+  },
+  "75": {
+    "t": "Srta. Crusch, Srta. Crusch, é mesmo nisso que você está focando?",
+    "c": "Ferris"
+  },
+  "76": {
+    "t": "Isso significa que...",
+    "c": "Subaru"
+  },
+  "77": {
+    "t": "Sim, sim. Bem, foi só um pequeno capricho e coincidência, sabe? Deixe com a Ferri-chan que é moleza♪",
+    "c": "Ferris"
+  },
+  "78": {
+    "t": "Isso significa que...",
+    "c": "Subaru"
+  },
+  "79": {
+    "t": "A Ferri-chan curou o ferimento na sua barriga com magia. E agora você está se recuperando em uma mansão luxuosa.",
+    "c": "Ferris",
+    "b": [
+      [
+        "Admirar o Ferris",
+        "Então você é um usuário de magia com orelhas de gato! Isso é incrível, são características demais de uma vez só!"
+      ],
+      [
+        "Agradecer às pessoas importantes",
+        "E-Entendo... Devo agradecer à pessoa importante desta mansão mais tarde. Obrigado por me salvar."
+      ]
+    ]
+  },
+  "80": {
+    "t": "Mhm, sim, sim. Bem, agora, seguindo em frente—",
+    "c": "Ferris"
+  },
+  "81": {
+    "t": "Ainda estou um pouco perdido na situação, mas quem é a bela irmã mais velha ali...?",
+    "c": "Subaru"
+  },
+  "82": {
+    "t": "Perdoe minha apresentação tardia. Eu sou Crusch Karsten. Chefe da família Karsten e dona desta mansão.",
+    "c": "Crusch"
+  },
+  "83": {
+    "t": "E este é Ferris, meu cavaleiro. Ele possui as melhores habilidades de magia de cura do reino. Dou-lhe as boas-vindas para descansar aqui temporariamente e ficar em nossa propriedade.",
+    "c": "Crusch"
+  },
+  "84": {
+    "t": "Uau, isso é informação demais de uma vez só! A irmã mais velha é a Crusch-san, uma duquesa, chefe da família e uma beldade?!",
+    "c": "Subaru"
+  },
+  "85": {
+    "t": "Ahaha, você está totalmente confuso! Tudo bem, pode continuar preocupado. Então, qual é o seu nome, hum?",
+    "c": "Ferris"
+  },
+  "86": {
+    "t": "Ah... Meu nome é Subaru Natsuki. Sem um tostão e sem sorte, eu acho?",
+    "c": "Subaru"
+  },
+  "87": {
+    "t": "Você não precisa ficar tão ansioso, não vamos pegar seu dinheiro nem nada~ Ah, sério",
+    "c": "Ferris"
+  },
+  "88": {
+    "t": "――Resgatado por Ferris e com seus ferimentos cicatrizando, Subaru reflete sobre tudo o que aconteceu enquanto está deitado na cama."
+  },
+  "89": {
+    "t": "――Mansão da Crusch - Quarto de Hóspedes, Noite"
+  },
+  "90": {
+    "t": "(Aquela garota... Satella... será que era um nome falso? Era um nome falso, né... Mas por que usar um nome falso...)",
+    "c": "Subaru"
+  },
+  "91": {
+    "t": "(E esse ferimento no meu estômago... A história é que a criança chamada Ferris o curou, mas e antes disso? O que aconteceu lá na casa de pilhagem?)",
+    "c": "Subaru"
+  },
+  "92": {
+    "t": "(Será que eu só tive um sonho? Não, para um sonho, aquilo foi...)",
+    "c": "Subaru"
+  },
+  "93": {
+    "t": "(Mas se isso for verdade, por que ainda estou vivo...?)",
+    "c": "Subaru"
+  },
+  "94": {
+    "t": "(Um sonho muito ruim... É a única forma de encarar isso...?)",
+    "c": "Subaru"
+  },
+  "95": {
+    "t": "Subaru-kyun, você está acordado~?",
+    "c": "Ferris"
+  },
+  "96": {
+    "t": "Ah, é o Ferris. Sim, estou acordado.",
+    "c": "Subaru"
+  },
+  "97": {
+    "t": "Só vim ver como você estava... Mhm. Você parece bem melhor, nya.",
+    "c": "Ferris"
+  },
+  "98": {
+    "t": "Sim, a dor praticamente sumiu. Não tenho como agradecer o suficiente ao Ferris.",
+    "c": "Subaru"
+  },
+  "99": {
+    "t": "Parece que já consigo me mover, tem algo em que eu possa ajudar? É estranho ficar aqui parado sem fazer nada.",
+    "c": "Subaru"
+  },
+  "100": {
+    "t": "De jeito~ nenhum. Seu ferimento pode ter fechado, mas você está completamente sem sangue. Então fique parado e comporte-se, tá bom?",
+    "c": "Ferris"
+  },
+  "101": {
+    "t": "Gguh, ainda é um não, hein... Eu realmente me sinto totalmente bem, no entanto...",
+    "c": "Subaru"
+  },
+  "102": {
+    "t": "Subaru Natsuki. Perdoe a intrusão.",
+    "c": "Crusch"
+  },
+  "103": {
+    "t": "Srta. Crusch, algo está errado?",
+    "c": "Ferris"
+  },
+  "104": {
+    "t": "Ah, o Ferris também está aqui. Subaru Natsuki, como está sua condição?",
+    "c": "Crusch"
+  },
+  "105": {
+    "t": "Ele estava perguntando se havia algo em que pudesse ajudar, e eu estava dizendo para ele descansar mais um pouco, nya.",
+    "c": "Ferris"
+  },
+  "106": {
+    "t": "Entendo. Pela sua aparência, sua recuperação está progredindo bem.",
+    "c": "Crusch"
+  },
+  "107": {
+    "t": "No entanto, você ainda não se recuperou totalmente, não é? Agora é hora de descansar o corpo.",
+    "c": "Crusch"
+  },
+  "108": {
+    "t": "Se deseja nos retribuir, fazer isso mais tarde não será tarde demais, certo?",
+    "c": "Crusch"
+  },
+  "109": {
+    "t": "Exatamente. Além disso, seria um incômodo se você andasse por aí sem estar totalmente curado, então comporte-se até melhorar de verdade, tá?",
+    "c": "Ferris"
+  },
+  "110": {
+    "t": "...Acho que você tem razão. Entendido.",
+    "c": "Subaru"
+  },
+  "111": {
+    "t": "Isso é um elogio? Você está zombando de mim? Não consigo dizer, nya.",
+    "c": "Ferris"
+  },
+  "112": {
+    "t": "Você escapa da morte e acorda, e essa é a primeira coisa com a qual se importa? Será que encontrei uma criança estranha?",
+    "c": "Garota Orelhuda de Gato"
+  },
+  "113": {
+    "t": "Qual é a desse seu jeito!?",
+    "c": "Capanga Baixinho"
+  },
+  "114": {
+    "t": "Vocês não são cúmplices no roubo...? Mas vocês sabem o nome daquela garota? O que está acontecendo?",
+    "c": "Satella (?)"
+  },
+  "115": {
+    "t": "Não sei quem colocou essas ideias na sua cabeça, mas não tenho obrigação de lhe dizer meu nome.",
+    "c": "Satella (?)"
+  },
+  "116": {
+    "t": "! ...Isso significa――",
+    "c": "Satella"
+  }
+}

@@ -15,7 +15,7 @@
       globalThis.__L2D_LINEAR = params.get('l2dlinear') === '1';
       let saved;
       try { saved = JSON.parse(localStorage.getItem('rezelos.settings') || '{}')?.lang; } catch {}
-      const valid = lang => ['ja', 'en', 'ru'].includes(lang);
+      const valid = lang => ['ja', 'en', 'ru', 'fr', 'pt'].includes(lang);
       const requested = params.get('lang')?.toLowerCase();
       document.documentElement.lang = valid(requested) ? requested : valid(saved) ? saved : 'en';
     }
@@ -25,11 +25,15 @@
     <div class="opening-controls">
       <button id="opening-unmute" type="button" hidden>
         <span lang="en">Tap for sound</span>
+        <span lang="fr">Activer le son</span>
+        <span lang="pt">Ativar som</span>
         <span lang="ru">Включить звук</span>
         <span lang="ja">タップで音声オン</span>
       </button>
       <button id="opening-skip" type="button">
         <span lang="en">Skip</span>
+        <span lang="fr">Passer</span>
+        <span lang="pt">Pular</span>
         <span lang="ru">Пропустить</span>
         <span lang="ja">スキップ</span>
       </button>
@@ -48,9 +52,13 @@
     <p class="startup-edition">ReCollectioN</p>
     <button id="startup-skip" type="button" autofocus>
       <span class="startup-prompt" lang="en">Click to skip</span>
+      <span class="startup-prompt" lang="fr">Cliquez pour passer</span>
+      <span class="startup-prompt" lang="pt">Clique para pular</span>
       <span class="startup-prompt" lang="ru">Нажмите, чтобы пропустить</span>
       <span class="startup-prompt" lang="ja">タップでスキップ</span>
       <span class="startup-loading" lang="en">Loading…</span>
+      <span class="startup-loading" lang="fr">Chargement…</span>
+      <span class="startup-loading" lang="pt">Carregando…</span>
       <span class="startup-loading" lang="ru">Загрузка…</span>
       <span class="startup-loading" lang="ja">読み込み中…</span>
     </button>

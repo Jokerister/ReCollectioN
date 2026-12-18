@@ -1110,7 +1110,7 @@ export class Shell {
       const primaryBtns = [
         menuBtn(t('shell_home_chapters'), 'book', () => this.show('story')),
         menuBtn(t('shell_load'), 'load', () => this.openSaves('load')),
-        menuBtn(localLabel('Персонаж', 'Character', 'キャラ', 'Personaje'), 'chara', () => this.show('chara')),
+        menuBtn(localLabel('Персонаж', 'Character', 'キャラ', 'Personaje','Personnage','Personagem'), 'chara', () => this.show('chara')),
       ];
       let exitBtn = null;
       if (desktopWindow) {
@@ -1431,12 +1431,17 @@ export class Shell {
   }
   chapterLabel(ch) {
     if (ch.id === 0) return t('shell_prologue_short');
+    if (['fr', 'pt'].includes(getLang()) && ch.name && tr(ch.name) !== ch.name) {
+      const title = tr(ch.name).replace(/\s*\([^)]*\)$/, '');
+      return this.isEvent(ch) ? title : title.split(/\s*:\s*/)[0];
+    }
     if (this.isEvent(ch)) return tr(ch.name.replace(/\s*\([^)]*\)$/, ''));
     return t('adv_select_cell_title', ch.id) || tr(ch.title);
   }
   // the chapter's full title: 第N章 and its name, or the name as it is for chapters that are not numbered (新章4 名探偵スバル)
   chapterTitle(ch) {
     if (ch.id === 0) return t('shell_prologue');
+    if (['fr', 'pt'].includes(getLang()) && tr(ch.name) !== ch.name) return tr(ch.name);
     return /^第\d+章/.test(ch.name) ? `${this.chapterLabel(ch)}  ${tr(ch.name.replace(/^第\d+章\s*/, ''))}` : tr(ch.name);
   }
   sectionLabel(s) {
@@ -1634,16 +1639,16 @@ export class Shell {
       }
       if (this.i18nManifest) {
         const parts = [];
-        for (const l of ['en', 'ru']) {
+        for (const l of LANGS.filter(code => code !== 'ja')) {
           const st = this.i18nManifest[l]?.[String(ch.id)];
           if (st && st[0] > 0) parts.push(st[0] >= st[1] ? l.toUpperCase() : `${l.toUpperCase()} ${Math.round(100 * st[0] / st[1])}%`);
         }
         if (parts.length) {
           const b = new PIXI.Container();
-          b.position.set(0, -145);
-          const pill = new PIXI.Graphics().beginFill(0x281e46, 0.88).lineStyle(2, 0xb8a2ff, 0.85).drawRoundedRect(-72, -16, 144, 32, 16).endFill();
+          b.position.set(0, -108);
+          const pill = new PIXI.Graphics().beginFill(0x281e46, 0.88).lineStyle(2, 0xb8a2ff, 0.85).drawRoundedRect(-110, -16, 220, 32, 16).endFill();
           b.addChild(pill);
-          labelAt(b, parts.join(' · '), 0, -1, { size: 20, color: '#f0eaff', w: 136, font: 'B' });
+          labelAt(b, parts.join('  '), 0, -1, { size: 20, color: '#f0eaff', w: 212, font: 'B' });
           face.addChild(b);
         }
       }
@@ -2428,7 +2433,7 @@ export class Shell {
     stateTag.position.set(x0+252,PREVIEW_TOP+PREVIEW_H-57)
     f.addChild(stateTag)
     let draftBg=null
-    const apply=commonButton(localLabel('Применить','Apply','適用','Aplicar'),()=>{
+    const apply=commonButton(localLabel('Применить','Apply','適用','Aplicar','Appliquer','Aplicar'),()=>{
       if(draftBg==null)return
       settings.homeBg=draftBg;saveSettings();draftBg=null;apply.visible=false
     },{kind:'purple',w:220,h:80,size:31})
@@ -2442,7 +2447,7 @@ export class Shell {
     const setPreview = async (id, react = false, voice = false) => {
       previewId = id;
       stateTag.removeChildren().forEach(c=>c.destroy({children:true}))
-      crystal(stateTag,436,72,current===id?t('menu_home_character_setting'):localLabel('Предпросмотр','Preview','プレビュー','Vista previa'),32,current===id)
+      crystal(stateTag,436,72,current===id?t('menu_home_character_setting'):localLabel('Предпросмотр','Preview','プレビュー','Vista previa','Aperçu','Visualizar'),32,current===id)
       if (voice) this.stopHomeVoice();
       const chara = getCharacter(id);
       const models = await this.homeModels(chara);
@@ -2638,7 +2643,20 @@ export class Shell {
     const { wide, narrow, x0, w } = getVis();
     this.galleryData ??= await fetch('/data/gallery.json').then(r => (r.ok ? r.json() : null)).catch(() => null);
     this.cardVoices ??= await fetch('/data/card_voices.json').then(r => (r.ok ? r.json() : null)).catch(() => null) || {};
-    const data = this.galleryData || { characters: [], memory: [] };
+    // Older or incomplete indexes can have only one tab, or cards without artwork.
+    const array = value => Array.isArray(value) ? value : [];
+    const usable = item => item?.id != null && (item.rarity == null ||
+      (Number.isInteger(Number(item.rarity)) && item.rarity >= 0 && item.rarity <= 3));
+    const data = {
+      characters: array(this.galleryData?.characters).filter(g => typeof g?.name === 'string')
+        .map(g => ({ ...g, cards: array(g.cards).filter(c => usable(c) &&
+          Array.isArray(c.variants) && c.variants.length && c.variants.every(v => typeof v === 'string')) }))
+        .filter(g => g.cards.length),
+      memory: array(this.galleryData?.memory).filter(usable),
+    };
+    // Sprite.from caches by URL. During navigation the incoming and outgoing grids
+    // can share thumbnails until the outgoing rows have been disposed.
+    const thumbUsers = this.galleryThumbUsers ??= new WeakMap();
     const view = new PIXI.Container();
     view.addChild(cover('/ui/bg_common_01.png'));
     const f = frame();
@@ -2670,7 +2688,7 @@ export class Shell {
     if (tab === 'cards' && !charGroups.length) tab = memoryItems.length ? 'memory' : 'bgm';
     let sel = Math.min(this.galleryGroup ?? 0, Math.max(0, charGroups.length - 1));
     let rare = 0;
-    this.favs ??= new Set(settings.favPictures || []);
+    this.favs ??= new Set(array(settings.favPictures));
 
     const TAB_Y = 212;
     const TOP = 278, BOTTOM = FH - 210;
@@ -2680,10 +2698,10 @@ export class Shell {
     const GX_FULL = x0 + 44, GW_FULL = w - 88 - 26;
 
     const tabs = [
-      { id: 'cards', label: localLabel('Карты', 'Cards', 'カード', 'Cartas') },
-      { id: 'memory', label: localLabel('Кристаллы', 'Crystals', '記憶結晶', 'Cristales') },
-      { id: 'favs', label: localLabel('Избранное', 'Favorites', 'お気に入り', 'Favoritas') },
-      { id: 'bgm', label: '♫ ' + localLabel('Музыка', 'Music', 'BGM', 'Música') },
+      { id: 'cards', label: localLabel('Карты', 'Cards', 'カード', 'Cartas','Cartes','Cartas') },
+      { id: 'memory', label: localLabel('Кристаллы', 'Crystals', '記憶結晶', 'Cristales','Cristaux','Cristais') },
+      { id: 'favs', label: localLabel('Избранное', 'Favorites', 'お気に入り', 'Favoritas','Favoris','Favoritos') },
+      { id: 'bgm', label: '♫ ' + localLabel('Музыка', 'Music', 'BGM', 'Música','Musique','Música') },
     ];
     const tabBar = new PIXI.Container();
     f.addChild(tabBar);
@@ -2819,7 +2837,7 @@ export class Shell {
           : allPictures.filter(it => this.favs.has(it.kind + it.id));
 
       const pills = [
-        { r: 0, label: localLabel('Все', 'All', 'すべて', 'Todas') },
+        { r: 0, label: localLabel('Все', 'All', 'すべて', 'Todas','Tout','Todos') },
         { r: 1, label: '★' },
         { r: 2, label: '★★' },
         { r: 3, label: '★★★' },
@@ -2842,8 +2860,8 @@ export class Shell {
       const items = sourceItems.filter(it => !rare || it.rarity === rare);
       if (!items.length) {
         const emptyMsg = tab === 'favs' && !sourceItems.length
-          ? localLabel('Пока нет избранных карт (нажмите ♡ при просмотре)', 'No favorites yet (tap ♡ when viewing a card)', 'お気に入りはまだありません', 'Aún no hay favoritas (pulsa ♡ al ver una carta)')
-          : localLabel('Нет совпадений', 'No matches', '該当なし', 'Sin resultados');
+          ? localLabel('Пока нет избранных карт (нажмите ♡ при просмотре)', 'No favorites yet (tap ♡ when viewing a card)', 'お気に入りはまだありません', 'Aún no hay favoritas (pulsa ♡ al ver una carta)','Aucun favori pour l\'instant (appuie sur ♡ en voyant une carte)','Nenhum favorito ainda (toque em ♡ ao visualizar uma carta)')
+          : localLabel('Нет совпадений', 'No matches', '該当なし', 'Sin resultados','Aucun résultat','Nenhum resultado');
         labelAt(filters, emptyMsg, GW / 2, 220, { size: 32, color: '#605373', w: GW - 40, wrap: true });
       }
       const COLS = isCards ? 3 : (wide ? 5 : narrow ? 3 : 4);
@@ -2856,14 +2874,24 @@ export class Shell {
           for (let c = 0; c < COLS; c++) {
             const k = r * COLS + c, it = items[k];
             if (!it) continue;
-            const cell = this.galleryCell(it, CELL, () => this.openPicture(items, k), sp => rowThumbs.push(sp));
+            const cell = this.galleryCell(it, CELL, () => this.openPicture(items, k), sp => {
+              const texture = sp.texture;
+              thumbUsers.set(texture, (thumbUsers.get(texture) || 0) + 1);
+              rowThumbs.push(texture);
+            });
             cell.position.set(c * CELL + CELL / 2, CELL / 2 + 6);
             row.addChild(cell);
           }
           const destroy = row.destroy.bind(row);
           row.destroy = opts => {
-            for (const sp of rowThumbs) {
-              if (!sp.destroyed && sp.texture && !sp.texture.destroyed) sp.texture.destroy(true);
+            if (row.destroyed) return;
+            for (const texture of rowThumbs) {
+              const remaining = thumbUsers.get(texture) - 1;
+              if (remaining > 0) thumbUsers.set(texture, remaining);
+              else {
+                thumbUsers.delete(texture);
+                if (!texture.destroyed) texture.destroy(true);
+              }
             }
             destroy({ ...(opts || {}), children: true, texture: false, baseTexture: false });
           };
@@ -2934,7 +2962,7 @@ export class Shell {
     const $ = q => el.querySelector(q);
     const imgEl = $('img');
     const fav=document.createElement('button')
-    fav.className='pv-fav';fav.title=localLabel('Избранное','Favorites','お気に入り','Favoritas')
+    fav.className='pv-fav';fav.title=localLabel('Избранное','Favorites','お気に入り','Favoritas','Favoris','Favoritos')
     $('.pv-bar').prepend(fav)
     this.favs??=new Set(settings.favPictures||[])
     const mark=()=>{const it=items[k];fav.textContent=this.favs.has(it.kind+it.id)?'♥':'♡'}
@@ -3224,11 +3252,13 @@ export class Shell {
           this.openMenu();
         }
         this.openSettings(0);
-      }, { kind: active ? 'purple' : 'white', w: 184, h: 72, size: 28 });
-      b.position.set((i - (LANGS.length - 1) / 2) * 198, y + 36);
+      }, { kind: active ? 'purple' : 'white', w: 236, h: 66, size: 28 });
+      const col = i % 3;
+      const row = Math.floor(i / 3);
+      b.position.set((col - 1) * 254, y + 34 + row * 78);
       body.addChild(b);
     });
-    y += 105;
+    y += Math.ceil(LANGS.length / 3) * 78 + 26;
     section(t('menu_adv_text_speed_title'));
     body.addChild(this.slide3([t('menu_adv_text_speed_middle'), t('menu_adv_text_speed_high'), t('menu_adv_text_speed_all')],
       settings.textSpeed, v => { settings.textSpeed = v; this.player.textOption = v; saveSettings(); }, y));
@@ -3959,7 +3989,7 @@ function crystal(face,w,h,text,size=34,on=false){
   l.view.position.set(10-w/2,3-h/2);face.addChild(l.view)
   return face
 }
-function localLabel(ru,en,ja,es){return ({ru,en,ja,es})[getLang()]||en}
+function localLabel(ru,en,ja,es,fr,pt){return ({ru,en,ja,es,fr,pt})[getLang()]||en}
 
 function diamond(x,y,r){
  const g=new PIXI.Graphics().lineStyle(3,0xe4ceff).beginFill(0x684899).drawPolygon([-r,0,0,-r,r,0,0,r]).endFill()

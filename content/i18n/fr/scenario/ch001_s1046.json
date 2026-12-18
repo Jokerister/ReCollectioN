@@ -1,0 +1,778 @@
+{
+  "58": {
+    "t": "……",
+    "c": "Elsa"
+  },
+  "72": {
+    "t": "！！",
+    "c": "Subaru"
+  },
+  "93": {
+    "t": "――！！",
+    "c": "Subaru"
+  },
+  "97": {
+    "t": "…………",
+    "c": "Subaru"
+  },
+  "144": {
+    "t": "……",
+    "c": "Subaru"
+  },
+  "145": {
+    "t": "……",
+    "c": "Fille aux cheveux argentés"
+  },
+  "154": {
+    "t": "……",
+    "c": "Wilhelm"
+  },
+  "157": {
+    "t": "――――",
+    "c": "Fille aux cheveux argentés"
+  },
+  "1": {
+    "t": "――Se rendant à la maison du butin pour poursuivre la conversation, Subaru se sent frustré, ses mots tombant dans le vide. Le temps passe en vain, et finalement..."
+  },
+  "2": {
+    "t": "――À l'intérieur de la maison du butin, la nuit"
+  },
+  "3": {
+    "t": "J'ai cerné ce que tu veux dire, grand gaillard.",
+    "c": "Felt"
+  },
+  "4": {
+    "t": "Mais si je prenais tout ce que tu dis pour argent comptant, mon commerce ferait faillite.",
+    "c": "Felt"
+  },
+  "5": {
+    "t": "Si tu veux me convaincre, il va falloir apporter de vraies preuves.",
+    "c": "Felt"
+  },
+  "6": {
+    "t": "――Très bien. Alors changeons de sujet.",
+    "c": "Subaru"
+  },
+  "7": {
+    "t": "Parlons affaires, Felt. Je compte t'acheter cet insigne à un prix élevé. Qu'en dis-tu ?",
+    "c": "Subaru"
+  },
+  "8": {
+    "t": "Oh ? Qu'est-ce donc, grand gaillard ? Alors tu voulais juste conclure l'affaire avant mon client, hein ?",
+    "c": "Felt"
+  },
+  "9": {
+    "t": "Si tu pouvais faire ça pour moi, tu me rendrais un immense service.",
+    "c": "Subaru"
+  },
+  "10": {
+    "t": "Eh bien, ça simplifie les choses. Voici l'insigne que tu cherches. Attention, ne le touche pas directement en l'examinant.",
+    "c": "Felt"
+  },
+  "11": {
+    "t": "Hmm, je vois. C'est définitivement l'original...",
+    "c": "Ferris"
+  },
+  "12": {
+    "t": "Mon client m'a offert dix pièces d'or sacré. Alors, combien offres-tu, gros bonhomme...?",
+    "c": "Felt"
+  },
+  "13": {
+    "t": "Subaru-dono, il semble que le moment soit venu――",
+    "c": "Wilhelm"
+  },
+  "14": {
+    "t": "...Je suis surprise. Je pensais avoir bien masqué ma présence.",
+    "c": "Elsa"
+  },
+  "15": {
+    "t": "Même si vous aviez l'intention de vous fondre dans les ténèbres, votre fureur sanguinaire ne peut être cachée.",
+    "c": "Wilhelm"
+  },
+  "16": {
+    "t": "Présence ? Et fureur sanguinaire ? Que dites-vous donc ?",
+    "c": "Felt",
+    "b": [
+      [
+        "Arguer",
+        "En d'autres termes, cette femme envisageait des options autres qu'un échange équitable, n'est-ce pas ?"
+      ],
+      [
+        "Affirmer",
+        "Cela signifie que le magasin devrait être plus prudent dans le choix de ses clients."
+      ]
+    ]
+  },
+  "17": {
+    "t": "Oh, c'est blessant. Je suis venue ici dans l'intention d'acheter correctement l'objet demandé.",
+    "c": "Elsa"
+  },
+  "18": {
+    "t": "Alors, que comptez-vous faire exactement de cette situation ?",
+    "c": "Subaru"
+  },
+  "19": {
+    "t": "Eh bien... tant que vous êtes tous là, il ne semble pas qu'un échange correct puisse avoir lieu. Donc...",
+    "c": "Elsa"
+  },
+  "20": {
+    "t": "Donc... ?",
+    "c": "Subaru"
+  },
+  "21": {
+    "t": "J'ai décidé de vous faire disparaître.",
+    "c": "Elsa"
+  },
+  "22": {
+    "t": "――!! Vous nous avez accompagnés parce que vous anticipiez cette situation... ?",
+    "c": "Ferris",
+    "b": [
+      [
+        "Confirmer",
+        "C'est vrai. Je compte sur vous deux."
+      ],
+      [
+        "S'excuser",
+        "C'est pathétique, mais c'est vrai. J'aurais vraiment voulu résoudre ça coolement toute seule, pourtant."
+      ]
+    ]
+  },
+  "23": {
+    "t": "Hé, compter sur les autres, hein ? Bon, comme c'est le vieux Wil qui se bat, je m'en fiche que tu connaisses tes limites.",
+    "c": "Ferris"
+  },
+  "24": {
+    "t": "Hé, hé ! Arrête de dire n'importe quoi !",
+    "c": "Felt"
+  },
+  "25": {
+    "t": "Arrête, Felt ! Tu vas te faire embarquer là-dedans !",
+    "c": "Le vieux Rom"
+  },
+  "26": {
+    "t": "Mais, le vieux Rom...",
+    "c": "Felt"
+  },
+  "27": {
+    "t": "Assez de bagarres, vous deux. J'ai apporté de l'aide puissante précisément pour ça.",
+    "c": "Subaru"
+  },
+  "28": {
+    "t": "Vous... ça fait comme si vous savais que je ferais ça. Nous nous sommes déjà rencontrés quelque part ?",
+    "c": "Elsa"
+  },
+  "29": {
+    "t": "Je pense nous être rencontrés quelques fois dans de mauvais rêves. Disons que tout à partir d'ici est complètement inconnu.",
+    "c": "Subaru"
+  },
+  "30": {
+    "t": "Quelle étrange chose à dire. Je me demande comment ce rêve s'est terminé ?",
+    "c": "Elsa"
+  },
+  "31": {
+    "t": "――Le combat entre l'Elsa révélée et Wilhelm commence. Alors qu'ils s'échangent des coups sans rien céder, Subaru..."
+  },
+  "32": {
+    "t": "――À l'intérieur de la maison du butin, la nuit"
+  },
+  "33": {
+    "t": "Ça ne ressemble pas à une situation qui puisse être résolue par la conversation, n'est-ce pas...",
+    "c": "Ferris"
+  },
+  "34": {
+    "t": "Je vous l'ai dit, non ? Elle est une personne très dangereuse. Je laisse le reste à vous, Wilhelm-san !",
+    "c": "Subaru"
+  },
+  "35": {
+    "t": "J'aurais préféré vous recommander de vous retirer silencieusement, mais...",
+    "c": "Wilhelm"
+  },
+  "36": {
+    "t": "Oh, inattendu. Vous ne ressembliez pas au type de gentleman à faire des blagues.",
+    "c": "Elsa"
+  },
+  "37": {
+    "t": "――Flet, retraitons ! Ce n'est plus le moment du commerce !",
+    "c": "Le vieux Rom"
+  },
+  "38": {
+    "t": "Mais cet insigne... !",
+    "c": "Felt"
+  },
+  "39": {
+    "t": "Votre vie est ce qui compte le plus. Laissez cet endroit aux vieux de la vieille. Nous partons, suivez-moi !",
+    "c": "Le vieux Rom"
+  },
+  "40": {
+    "t": "Putain, retenez ceci, femme en noir ! Je ne vous pardonnerai jamais !",
+    "c": "Felt"
+  },
+  "41": {
+    "t": "Oh mon dieu, ils sont partis avec beaucoup d'entrain.",
+    "c": "Subaru"
+  },
+  "42": {
+    "t": "Une évasion rafraîchissante. Mais c'est une sage décision, n'est-ce pas ?",
+    "c": "Ferris"
+  },
+  "43": {
+    "t": "Je suis heureuse qu'il y en ait eu un avec de la motivation pour rester. Et vous... ?",
+    "c": "Elsa",
+    "b": [
+      [
+        "Spéculer",
+        "De toute façon, vous n'avez pas l'intention de me laisser partir, n'est-ce pas ?"
+      ],
+      [
+        "Exprimer la résolution",
+        "J'ai déjà pris ma décision !"
+      ]
+    ]
+  },
+  "44": {
+    "t": "Fufu, c'est vrai. Si je vous laissais vivants, ça empiéterait sur mon travail.",
+    "c": "Elsa"
+  },
+  "45": {
+    "t": "Vous deux ! Je peux soigner vos blessures, mais n'osez pas mourir !",
+    "c": "Ferris"
+  },
+  "46": {
+    "t": "Oh, merci pour les mots encourageants ! Je vais faire de mon mieux !",
+    "c": "Subaru"
+  },
+  "47": {
+    "t": "Subaru-dono, veuillez faire attention à ne pas laisser votre garde baisser.",
+    "c": "Wilhelm"
+  },
+  "48": {
+    "t": "――J'y vais !",
+    "c": "Wilhelm"
+  },
+  "49": {
+    "t": "Maintenant, allons-nous nous amuser ?",
+    "c": "Elsa"
+  },
+  "50": {
+    "t": "Putain, elle est incroyablement forte... !",
+    "c": "Subaru"
+  },
+  "105": {
+    "t": "Je vois, c'est comme ça. Ça en valait vraiment la peine de venir en aide.",
+    "c": "Wilhelm"
+  },
+  "106": {
+    "t": "Euh, je ne comprends vraiment pas la situation, qu'est-ce qui se passe ici ?",
+    "c": "Fille aux cheveux argentés"
+  },
+  "107": {
+    "t": "—Subaru et les autres ont récupéré avec succès l'insigne. La fille aux cheveux argentés, sa propriétaire, est apparue devant eux..."
+  },
+  "108": {
+    "t": "—À l'intérieur de la maison de butin, lumière de lune."
+  },
+  "109": {
+    "t": "Bon alors. Nous avons réussi à récupérer l'insigne, mais il y a quelque chose que je dois confirmer ici.",
+    "c": "Subaru"
+  },
+  "110": {
+    "t": "...E-Excusez-moi ?",
+    "c": "Fille aux cheveux argentés"
+  },
+  "111": {
+    "t": "Oui, oui, que puis-je faire pour vous, ma lady !",
+    "c": "Subaru"
+  },
+  "112": {
+    "t": "Ferri-chan m'a dit que vous essayiez de récupérer l'insigne auprès de cette fille, mais...",
+    "c": "Fille aux cheveux argentés"
+  },
+  "113": {
+    "t": "Vous êtes dans un état si abîmé... Pourquoi ? Pourquoi seriez-vous allé aussi loin pour moi ?",
+    "c": "Fille aux cheveux argentés"
+  },
+  "114": {
+    "t": "Eh bien, c'est pour rembourser une dette.",
+    "c": "Subaru"
+  },
+  "115": {
+    "t": "Rembourser une dette... à moi ?",
+    "c": "Fille aux cheveux argentés"
+  },
+  "116": {
+    "t": "Okay, okay, ne vous inquiétez pas. Vous m'avez aidé alors que vous ne saviez même pas qui j'étais.",
+    "c": "Subaru"
+  },
+  "117": {
+    "t": "Okay...? Même si vous dites ça...",
+    "c": "Fille aux cheveux argentés"
+  },
+  "118": {
+    "t": "Et ainsi, Subaru-dono, qu'est-ce que vous souhaitez confirmer ?",
+    "c": "Wilhelm"
+  },
+  "119": {
+    "t": "Ouais. Ça peut sembler un peu tard, mais c'est important pour tous les deux, cette fille et moi.",
+    "c": "Subaru"
+  },
+  "120": {
+    "t": "Oh, qu'est-ce que ça pourrait bien être ?",
+    "c": "Ferris"
+  },
+  "121": {
+    "t": "Je cherchais cet insigne. Mais il semble qu'il soit important pour vous et Wilhelm-san aussi, non ?",
+    "c": "Subaru"
+  },
+  "122": {
+    "t": "Hmm.",
+    "c": "Wilhelm"
+  },
+  "123": {
+    "t": "Euh, juste pour confirmer, vous deux ne comptez pas vous emparer de l'insigne de sa part, n'est-ce pas ?",
+    "c": "Subaru"
+  },
+  "124": {
+    "t": "...Miaou.",
+    "c": "Ferris"
+  },
+  "125": {
+    "t": "Miaou ?",
+    "c": "Subaru"
+  },
+  "126": {
+    "t": "Hahaha !",
+    "c": "Ferris"
+  },
+  "127": {
+    "t": "...Euh ? Quoi, quoi ? Ai-je dit quelque chose de si étrange ?",
+    "c": "Subaru"
+  },
+  "128": {
+    "t": "Je vois. Du point de vue de Subaru-dono, nous ne sommes que des collaborateurs attirés par l'appât de l'insigne.",
+    "c": "Wilhelm"
+  },
+  "129": {
+    "t": "Euh... non... Je n'avais pas l'intention de douter de vous deux...",
+    "c": "Subaru"
+  },
+  "130": {
+    "t": "Sachez-le. Concernant le sort de l'insigne, nos désirs ne diffèrent pas des vôtres, Subaru-dono.",
+    "c": "Wilhelm"
+  },
+  "131": {
+    "t": "O-oh, je vois...",
+    "c": "Subaru"
+  },
+  "132": {
+    "t": "Je vois... Bon, c'est fait !",
+    "c": "Subaru"
+  },
+  "133": {
+    "t": "Euh ?",
+    "c": "Fille aux cheveux argentés"
+  },
+  "134": {
+    "t": "Ça a pris un peu de temps, mais voici ce que vous cherchiez. Je ne connais pas les détails, mais c'est important, non ? Ne le perdez plus !",
+    "c": "Subaru"
+  },
+  "135": {
+    "t": "M-merci...",
+    "c": "Fille aux cheveux argentés"
+  },
+  "136": {
+    "t": "Très bien, tout est réglé, maintenant.",
+    "c": "Subaru"
+  },
+  "137": {
+    "t": "Hmm... mais je ne comprends toujours pas pourquoi tu as été si gentil avec moi...",
+    "c": "Fille aux cheveux argentés"
+  },
+  "138": {
+    "t": "Mais, comme elle l'a dit, sois très prudent. Ce serait un désastre si l'insigne était encore perdu.",
+    "c": "Ferris",
+    "b": [
+      [
+        "Remarquer son ton",
+        "...Attends ? Pourquoi tu me parles sur le ton du vouvoiement ?"
+      ],
+      [
+        "Remarquer qu'il sait tout",
+        "Oh ? On dirait que tu connais bien la situation."
+      ]
+    ]
+  },
+  "139": {
+    "t": "Eh ? Subaru-kyun, tu ne sais vraiment pas qui c'est, cette personne ?",
+    "c": "Ferris"
+  },
+  "140": {
+    "t": "Bon, peu importe, tout s'est bien terminé, non ? Tous les bien venus qui finissent bien !",
+    "c": "Subaru"
+  },
+  "141": {
+    "t": "Eh~, tu caches quelque chose, non ? Ferri-chan n'est pas convaincue~",
+    "c": "Ferris"
+  },
+  "142": {
+    "t": "Revenons en arrière pour l'instant. Il semble que Subaru-dono ait quelqu'un qu'il souhaite voir.",
+    "c": "Wilhelm"
+  },
+  "143": {
+    "t": "Hmm. Bon, c'est bien.",
+    "c": "Ferris"
+  },
+  "146": {
+    "t": "Pfff... Quel détour. Mais me voilà enfin arrivé.",
+    "c": "Subaru"
+  },
+  "147": {
+    "t": "Je m'appelle Subaru Natsuki ! J'ai enfin atteint mon objectif !",
+    "c": "Subaru"
+  },
+  "148": {
+    "t": "...Subaru. Subaru, n'est-ce pas. Cet insigne compte énormément pour moi. Merci infiniment de me l'avoir rendu.",
+    "c": "Fille aux cheveux argentés",
+    "b": [
+      [
+        "Rester gêné",
+        "Ah, qu'on m'appelle par mon prénom avec un tel formalisme... c'est étonnamment gênant."
+      ],
+      [
+        "Elle est belle",
+        "Ce sourire... il est trop éblouissant... Ça valait bien que je risque la mort."
+      ]
+    ]
+  },
+  "149": {
+    "t": "Vraiment ? C'est ça ? D'une manière ou d'une autre, tu es une personne très étrange.",
+    "c": "Fille aux cheveux argentés"
+  },
+  "150": {
+    "t": "Eh bien, écoute donc. En résumé, c'est moi qui ai rendu d'immenses services !",
+    "c": "Subaru"
+  },
+  "151": {
+    "t": "Et toi, tu es l'héroïne qu'il a fallu sauver !",
+    "c": "Subaru"
+  },
+  "152": {
+    "t": "Dans ce cas, il serait logique que je reçoive une récompense, non ? Ou pas ?!",
+    "c": "Subaru"
+  },
+  "153": {
+    "t": "...Je comprends. À condition que ce soit quelque chose que je puisse faire, toutefois.",
+    "c": "Fille aux cheveux argentés"
+  },
+  "155": {
+    "t": "Oh là là...",
+    "c": "Ferris"
+  },
+  "156": {
+    "t": "Alors, je n'ai qu'un seul vœu, un unique vœu. Oui, mon vœu est—",
+    "c": "Subaru"
+  },
+  "158": {
+    "t": "Hehe.",
+    "c": "Fille aux cheveux argentés"
+  },
+  "51": {
+    "t": "Vous deux, ne vous épuisez pas. Si vous êtes blessés, reculez immédiatement !",
+    "c": "Ferris"
+  },
+  "52": {
+    "t": "Fufu... merveilleux, simplement merveilleux ! Car j'ai décidé que, quoi qu'il arrive, je devais absolument vous ouvrir le ventre.",
+    "c": "Elsa"
+  },
+  "53": {
+    "t": "Je dois refuser cette demande. Bien que je sois un vieil homme, il me reste des choses à faire en cette vie.",
+    "c": "Wilhelm"
+  },
+  "54": {
+    "t": "Bien, bien... Ah, quelle acuité tu possèdes.",
+    "c": "Elsa"
+  },
+  "55": {
+    "t": "—Hah !",
+    "c": "Wilhelm"
+  },
+  "56": {
+    "t": "!? ...Ugh !",
+    "c": "Elsa"
+  },
+  "57": {
+    "t": "Je t'ai pris ton arme. Sans elle, tu n'as aucune chance de gagner. Pourquoi ne pas rendre les armes calmement ?",
+    "c": "Wilhelm"
+  },
+  "59": {
+    "t": "Wilhelm ! Ne baisse pas la garde ! Elle en cache une deuxième !",
+    "c": "Subaru"
+  },
+  "60": {
+    "t": "—!? Ugh !!",
+    "c": "Elsa"
+  },
+  "61": {
+    "t": "—! Tsk! Quelle ténacité... !",
+    "c": "Wilhelm"
+  },
+  "62": {
+    "t": "Je suis surprise. Penser que tu aurais même pu dévier cette attaque...",
+    "c": "Elsa"
+  },
+  "63": {
+    "t": "Subaru, merci. J'ai failli être pris au dépourvu.",
+    "c": "Wilhelm"
+  },
+  "64": {
+    "t": "Ehh !? Incroyable, comment as-tu pu le savoir à l'instant !?",
+    "c": "Ferris"
+  },
+  "65": {
+    "t": "Heh, compte sur moi. Je connais cette femme sur le bout des doigts. C'est le hasard, tu vois !",
+    "c": "Subaru"
+  },
+  "66": {
+    "t": "...Il m'arrive rarement de m'irriter, ne fut-ce qu'un peu.",
+    "c": "Elsa",
+    "b": [
+      [
+        "Porter le coup final",
+        "Abandonne, tu n'as plus aucune chance."
+      ],
+      [
+        "La provoquer",
+        "Tu veux que je t'agaçe encore un peu plus ?"
+      ]
+    ]
+  },
+  "67": {
+    "t": "Hmm, nous verrons bien ?",
+    "c": "Elsa"
+  },
+  "68": {
+    "t": "Même la grande « Chasseuse de Boyaux » est à court d'options, non ?",
+    "c": "Subaru"
+  },
+  "69": {
+    "t": "Fufu... en effet, c'est un développement plus merveilleux que je ne l'imaginais.",
+    "c": "Elsa",
+    "b": [
+      [
+        "Attaquer de toutes ses forces",
+        "Elle n'a plus d'atouts en main. Terminons ça d'un coup !"
+      ],
+      [
+        "Rester prudent",
+        "Tant qu'on reste vigilants aux attaques surprises, on est avantagés. Il ne nous reste plus qu'à la coincer !"
+      ]
+    ]
+  },
+  "70": {
+    "t": "En effet, avançons.",
+    "c": "Wilhelm"
+  },
+  "71": {
+    "t": "Il semble que le sort en ait décidé autrement.",
+    "c": "Elsa"
+  },
+  "73": {
+    "t": "Contentons-nous de ça pour aujourd'hui. Un jour, j'ouvrirai aussi votre ventre.",
+    "c": "Elsa"
+  },
+  "74": {
+    "t": "Prenez bien soin de vos boyaux en attendant notre prochaine rencontre.",
+    "c": "Elsa"
+  },
+  "75": {
+    "t": "Non merci, ne reviens jamais !",
+    "c": "Subaru"
+  },
+  "76": {
+    "t": "...Elle a donc réussi à s'échapper.",
+    "c": "Wilhelm"
+  },
+  "77": {
+    "t": "—Après avoir repoussé Elsa, Subaru et les autres restent dans la maison du butin, où le maître des lieux a fui. Puis, quelqu'un d'inattendu arrive..."
+  },
+  "78": {
+    "t": "—À l'intérieur de la maison de butin, lumière de lune."
+  },
+  "79": {
+    "t": "Ouf, je peux enfin me poser et soigner ces blessures. Vous allez bien, tous les deux ?",
+    "c": "Ferris"
+  },
+  "80": {
+    "t": "Oui, je tiens encore debout. C'est grâce aux conseils précis de Subaru, je vous en suis reconnaissant une fois de plus.",
+    "c": "Wilhelm"
+  },
+  "81": {
+    "t": "Non non non ! Je n'y étais pour rien, c'est moi qui vous ai entraînés là-dedans !",
+    "c": "Subaru"
+  },
+  "82": {
+    "t": "Je n'aurais rien pu faire tout seul. Vous m'avez vraiment sauvés. Merci !",
+    "c": "Subaru"
+  },
+  "83": {
+    "t": "Hmm. Je soupçonne que cette affaire ne soit pas non plus totalement étrangère à Ferri-chan et aux autres.",
+    "c": "Ferris"
+  },
+  "84": {
+    "t": "Même s'il s'agit d'une faction ennemie, on ne pouvait pas faire semblant de ne rien voir... n'est-ce pas ?",
+    "c": "Ferris"
+  },
+  "85": {
+    "t": "Oui. C'est même grâce aux informations de Subaru que nous avons évité un grave désastre.",
+    "c": "Wilhelm"
+  },
+  "86": {
+    "t": "...Je ne comprends pas vraiment, mais est-ce que vous deux êtes aussi impliqués dans cette histoire d'insigne ?",
+    "c": "Subaru"
+  },
+  "87": {
+    "t": "Eh bien, à propos de cet insigne...",
+    "c": "Wilhelm"
+  },
+  "88": {
+    "t": "Le vieil homme est parti en courant et a laissé l'insigne derrière lui, non ?",
+    "c": "Ferris"
+  },
+  "89": {
+    "t": "Il n'a pas l'air de vouloir revenir, donc ça ne devrait pas poser de problème de le récupérer en dédommagement d'avoir sauvé nos vies, non !",
+    "c": "Subaru"
+  },
+  "90": {
+    "t": "Au fait, Subaru. À qui appartient cet insigne...",
+    "c": "Wilhelm"
+  },
+  "91": {
+    "t": "Oh là, ils sont revenus, tous les deux ?",
+    "c": "Ferris"
+  },
+  "92": {
+    "t": "Non, fais attention ! Ça pourrait être Elsa qui revient, elle va nous tuer !",
+    "c": "Subaru"
+  },
+  "94": {
+    "t": "Je ne vais tuer personne, je ne ferais pas un truc aussi flippant comme ça, d'un coup.",
+    "c": "Fille aux cheveux argentés"
+  },
+  "95": {
+    "t": "………… !",
+    "c": "Subaru"
+  },
+  "96": {
+    "t": "……C-quoi... ?",
+    "c": "Fille aux cheveux argentés"
+  },
+  "98": {
+    "t": "………… Tu étais…… en vie…… ?",
+    "c": "Subaru"
+  },
+  "99": {
+    "t": "……Eh ? Tu parles de moi ?",
+    "c": "Fille aux cheveux argentés"
+  },
+  "100": {
+    "t": "……Que c'est un soulagement…… ! Bref, je suis juste content de te revoir !",
+    "c": "Subaru"
+  },
+  "101": {
+    "t": "Ah, qui es-tu ? On s'est déjà rencontrés quelque part, non...",
+    "c": "Fille aux cheveux argentés",
+    "b": [
+      [
+        "Laisse tomber",
+        "C'est un détail ! L'essentiel est que tu sois saine et sauve et qu'on se soit retrouvées !"
+      ],
+      [
+        "Se sentir mal",
+        "Je me doutais bien que tu ne t'en souvenais pas... Mais l'entendre me fait quand même mal."
+      ]
+    ]
+  },
+  "102": {
+    "t": "—— ? De quoi tu parles ?",
+    "c": "Fille aux cheveux argentés"
+  },
+  "103": {
+    "t": "Yaho, Lady Emilia. Je suis contente de te voir saine et sauve.",
+    "c": "Ferris"
+  },
+  "104": {
+    "t": "Eh ? C'est toi, Ferris, non ? Qu'est-ce que tu fais dans un endroit pareil ?",
+    "c": "Fille aux cheveux argentés"
+  },
+  "159": {
+    "t": "—Emilia.",
+    "c": "Fille aux cheveux argentés"
+  },
+  "160": {
+    "t": "Eh...",
+    "c": "Subaru"
+  },
+  "161": {
+    "t": "Emilia. Mon nom est Emilia. Juste Emilia.",
+    "c": "Emilia"
+  },
+  "162": {
+    "t": "Merci, Subaru. De m'avoir sauvée.",
+    "c": "Emilia"
+  },
+  "163": {
+    "t": "Hmph, quel soulagement. Tous nos efforts valaient vraiment la peine.",
+    "c": "Wilhelm"
+  },
+  "164": {
+    "t": "Je sais pas si tu es désintéressée ou quoi... Même Ferri-chan est surprise.",
+    "c": "Ferris"
+  },
+  "165": {
+    "t": "(Après avoir tant souffert, tant pleuré, tant enduré, et tant combattu à mort...)",
+    "c": "Subaru"
+  },
+  "166": {
+    "t": "(La récompense se résume à son nom et à un simple sourire —)",
+    "c": "Subaru"
+  },
+  "167": {
+    "t": "Ah, putain... ça vaut vraiment pas le coup.",
+    "c": "Subaru"
+  },
+  "168": {
+    "t": "C'était vraiment si dangereux que ça ?! ...Pourquoi tu aurais fait autant pour moi ?",
+    "c": "Fille aux cheveux argentés"
+  },
+  "169": {
+    "t": "Ne me dis pas que, Subaru-kyun, tu ne savais vraiment rien en tentant de récupérer l'insigne ?",
+    "c": "Ferris"
+  },
+  "170": {
+    "t": "Je... je ne pense vraiment pas t'avoir déjà rencontré...",
+    "c": "Fille aux cheveux argentés"
+  },
+  "171": {
+    "t": "En effet. Il est vital que nous ne baissions pas la garde ici.",
+    "c": "Wilhelm"
+  },
+  "172": {
+    "t": "Vous avez bien hardiesse de tenir de tels propos légers.",
+    "c": "Elsa"
+  },
+  "173": {
+    "t": "Cela dit, je vais t'ouvrir le ventre. C'est le seul truc que je sais bien faire.",
+    "c": "Elsa"
+  },
+  "174": {
+    "t": "C'est parce qu'il connaît ses limites, non ? Dans ce cas, il n'y a rien de honteux, n'est-ce pas ?",
+    "c": "Ferris"
+  },
+  "175": {
+    "t": "Vous êtes bien confiant en votre jugement. Vous m'offensez un peu en disant ça.",
+    "c": "Elsa"
+  },
+  "45173": {
+    "t": "—!?",
+    "c": "Subaru"
+  }
+}

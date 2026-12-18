@@ -2,8 +2,8 @@
 // Base Japanese data files and scenario scripts stay untouched; translations are loaded
 // from /i18n/<lang>/ui.json, /i18n/<lang>/data.json, and /i18n/<lang>/scenario/<file>.
 
-export const LANGS = ['ja', 'en', 'ru', 'es'];
-export const LANG_LABELS = { ja: '日本語', en: 'English', ru: 'Русский', es: 'Español' };
+export const LANGS = ['ja', 'en', 'ru', 'es', 'fr', 'pt'];
+export const LANG_LABELS = { ja: '日本語', en: 'English', ru: 'Русский', es: 'Español', fr: 'Français', pt: 'Português' };
 
 const SETTINGS_KEY = 'rezelos.settings';
 const CJK_RE = /[\u3040-\u309F\u30A0-\u30FF\u4E00-\u9FFF]/;
@@ -202,6 +202,54 @@ const BUILTIN_FALLBACKS = {
     movie_hd_skip_hint_mobile: 'Toca de nuevo para saltar',
     movie_hd_fit: '16:9',
     movie_hd_fill: 'Llenar',
+  },
+  fr: {
+    shell_quickload: 'Chargement rapide',
+    shell_quicksave_done_mobile: 'Sauvegarde rapide prête',
+    shell_mobile_hint: 'Glisser haut : Historique · Bas : Masquer UI · Retour : Menu',
+    shell_render_quality: 'Qualité graphique',
+    shell_quality_low: 'Éco (0,75×)',
+    shell_quality_std: 'Standard (1×)',
+    shell_quality_high: 'Haute',
+    shell_opt_immersive: 'Plein écran (Immersif)',
+    shell_opt_portrait_fit: 'Ajustement vertical 9:16 sur mobile',
+    shell_home_show_ui: 'Afficher l\'UI',
+    shell_home_save_pos: 'Sauvegarder',
+    shell_home_reset_pos: 'Réinitialiser',
+    shell_home_pos_saved: 'Position du personnage sauvegardée',
+    shell_home_pos_reset: 'Position du personnage réinitialisée',
+    shell_home_pose_hint_pc: 'Clic droit : Déplacer · Molette : Zoom · R : Réinitialiser',
+    shell_home_pose_hint_mobile: 'Glisser : Déplacer · Pincer : Zoom',
+    shell_opt_hd_movies: 'Vidéos anime HD (1080p)',
+    shell_opt_hd_crop: 'Remplir l\'écran en vidéo HD (recadrage 16:9)',
+    movie_hd_skip_hint: 'Clique à nouveau pour passer',
+    movie_hd_skip_hint_mobile: 'Touche à nouveau pour passer',
+    movie_hd_fit: '16:9',
+    movie_hd_fill: 'Remplir',
+  },
+  pt: {
+    shell_quickload: 'Carregamento rápido',
+    shell_quicksave_done_mobile: 'Salvamento rápido pronto',
+    shell_mobile_hint: 'Deslize para cima: Histórico · Para baixo: Ocultar UI · Voltar: Menu',
+    shell_render_quality: 'Qualidade gráfica',
+    shell_quality_low: 'Econômica (0.75×)',
+    shell_quality_std: 'Padrão (1×)',
+    shell_quality_high: 'Alta',
+    shell_opt_immersive: 'Tela cheia (Imersivo)',
+    shell_opt_portrait_fit: 'Ajuste vertical 9:16 no celular',
+    shell_home_show_ui: 'Mostrar UI',
+    shell_home_save_pos: 'Salvar',
+    shell_home_reset_pos: 'Redefinir',
+    shell_home_pos_saved: 'Posição do personagem salva',
+    shell_home_pos_reset: 'Posição do personagem redefinida',
+    shell_home_pose_hint_pc: 'Clique dir.: Mover · Roda: Zoom · R: Redefinir',
+    shell_home_pose_hint_mobile: 'Arrastar: Mover · Pinçar: Zoom',
+    shell_opt_hd_movies: 'Vídeos de anime HD (1080p)',
+    shell_opt_hd_crop: 'Preencher tela em vídeos HD (corte 16:9)',
+    movie_hd_skip_hint: 'Clique de novo para pular',
+    movie_hd_skip_hint_mobile: 'Toque de novo para pular',
+    movie_hd_fit: '16:9',
+    movie_hd_fill: 'Preencher',
   },
 };
 

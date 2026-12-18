@@ -984,43 +984,61 @@ main().catch(e => {
 function showLegacyAndroidUpdateNotice() {
   if (!android || !window.ReCollectioNAndroid || typeof window.ReCollectioNAndroid.getAppVersion === 'function') return;
   try {
-    if (sessionStorage.getItem('recollection.notice.apk.0221') === '1') return;
+    if (sessionStorage.getItem('recollection.notice.apk.0223') === '1') return;
   } catch {}
   if (document.getElementById('android-apk-notice')) return;
   const RELEASE_URL = 'https://jokerister.github.io/ReCollectioN/';
   const copyText = {
     ru: {
       badge: 'ВАЖНО',
-      title: 'Скачайте и установите новый APK (v0.2.21)',
+      title: 'Скачайте и установите новый APK (v0.2.23)',
       callout: 'СКАЧАЙТЕ И УСТАНОВИТЕ НОВЫЙ APK ПОВЕРХ ТЕКУЩЕГО (НЕ УДАЛЯЙТЕ ПРИЛОЖЕНИЕ)',
-      body: 'Чтобы в игру пришли все исправления (а не только перевод), установите ReCollectioN-Android-0.2.21.apk поверх старого — все сохранения и файлы игры останутся на месте. Следующие обновления будут приходить уже внутри приложения.',
+      body: 'Чтобы в игру пришли все исправления (а не только перевод), установите ReCollectioN-Android-0.2.23.apk поверх старого — все сохранения и файлы игры останутся на месте. Следующие обновления будут приходить уже внутри приложения.',
       copy: 'Скопировать ссылку',
       copied: 'Скопировано!',
       close: 'Понятно',
     },
     ja: {
       badge: '重要',
-      title: '新しいAPKをダウンロードして上書きインストール（v0.2.21）',
+      title: '新しいAPKをダウンロードして上書きインストール（v0.2.23）',
       callout: '現在のアプリを削除せず、新しいAPKを上書きインストールしてください',
-      body: '翻訳だけでなくゲーム本体の修正をすべて反映するため、ReCollectioN-Android-0.2.21.apk をそのまま上書きインストールしてください（セーブデータとゲームファイルは保持されます）。次回からはアプリ内で直接アップデートが届きます。',
+      body: '翻訳だけでなくゲーム本体の修正をすべて反映するため、ReCollectioN-Android-0.2.23.apk をそのまま上書きインストールしてください（セーブデータとゲームファイルは保持されます）。次回からはアプリ内で直接アップデートが届きます。',
       copy: 'リンクをコピー',
       copied: 'コピーしました',
       close: '閉じる',
     },
     es: {
       badge: 'IMPORTANTE',
-      title: 'Descarga e instala el nuevo APK (v0.2.21)',
+      title: 'Descarga e instala el nuevo APK (v0.2.23)',
       callout: 'DESCARGA E INSTALA EL NUEVO APK ENCIMA DEL ACTUAL (NO DESINSTALES LA APP)',
-      body: 'Para recibir todas las correcciones del juego (y no solo la traducción), instala ReCollectioN-Android-0.2.21.apk encima de tu versión actual — tus partidas y archivos se mantendrán intactos. Las próximas actualizaciones llegarán dentro de la aplicación.',
+      body: 'Para recibir todas las correcciones del juego (y no solo la traducción), instala ReCollectioN-Android-0.2.23.apk encima de tu versión actual — tus partidas y archivos se mantendrán intactos. Las próximas actualizaciones llegarán dentro de la aplicación.',
       copy: 'Copiar enlace',
       copied: '¡Copiado!',
       close: 'Entendido',
     },
+    fr: {
+      badge: 'AVIS IMPORTANT',
+      title: 'Télécharge et installe le nouvel APK (v0.2.23)',
+      callout: 'TÉLÉCHARGE ET INSTALLE LE NOUVEL APK PAR-DESSUS L\'ACTUEL (NE DÉSINSTALLE PAS L\'APPLI)',
+      body: 'Pour recevoir toutes les corrections du jeu (et pas seulement la traduction), installe ReCollectioN-Android-0.2.23.apk par-dessus ta version actuelle — tes sauvegardes et fichiers resteront intacts. Les prochaines mises à jour arriveront directement dans l\'application.',
+      copy: 'Copier le lien',
+      copied: 'Copié !',
+      close: 'Compris',
+    },
+    pt: {
+      badge: 'IMPORTANTE',
+      title: 'Baixe e instale o novo APK (v0.2.23)',
+      callout: 'BAIXE E INSTALE O NOVO APK SOBRE O ATUAL (NÃO DESINSTALE O APP)',
+      body: 'Para receber todas as correções do jogo (e não apenas a tradução), instale o ReCollectioN-Android-0.2.23.apk sobre a sua versão atual — seus saves e arquivos permanecerão intactos. As próximas atualizações chegarão dentro do aplicativo.',
+      copy: 'Copiar link',
+      copied: 'Copiado!',
+      close: 'Entendido',
+    },
     en: {
       badge: 'IMPORTANT',
-      title: 'Download & Install the New APK (v0.2.21)',
+      title: 'Download & Install the New APK (v0.2.23)',
       callout: 'DOWNLOAD & INSTALL THE NEW APK OVER YOUR CURRENT APP (DO NOT UNINSTALL)',
-      body: 'To apply all game & engine fixes (not just translations), install ReCollectioN-Android-0.2.21.apk directly over your current version — your saves and game files will stay intact. Future updates will arrive automatically inside the app.',
+      body: 'To apply all game & engine fixes (not just translations), install ReCollectioN-Android-0.2.23.apk directly over your current version — your saves and game files will stay intact. Future updates will arrive automatically inside the app.',
       copy: 'Copy Releases Link',
       copied: 'Copied!',
       close: 'Got it',
@@ -1076,7 +1094,7 @@ function showLegacyAndroidUpdateNotice() {
   closeBtn.className = 'apk-notice-close';
   closeBtn.textContent = msg.close;
   closeBtn.onclick = () => {
-    try { sessionStorage.setItem('recollection.notice.apk.0221', '1'); } catch {}
+    try { sessionStorage.setItem('recollection.notice.apk.0223', '1'); } catch {}
     overlayEl.remove();
   };
   actions.append(copyBtn, closeBtn);

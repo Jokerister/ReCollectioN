@@ -1,0 +1,677 @@
+{
+  "73768": {
+    "t": "――――",
+    "c": "Beatrice"
+  },
+  "24657": {
+    "t": "――――",
+    "c": "Elsa"
+  },
+  "71074": {
+    "t": "――――",
+    "c": "Beatrice"
+  },
+  "15145": {
+    "t": "――――",
+    "c": "Subaru"
+  },
+  "30252": {
+    "t": "――――",
+    "c": "Ferris"
+  },
+  "39176": {
+    "t": "――――",
+    "c": "Subaru"
+  },
+  "52213": {
+    "t": "――――",
+    "c": "Subaru"
+  },
+  "26607": {
+    "t": "――――",
+    "c": "Subaru"
+  },
+  "75184": {
+    "t": "――――",
+    "c": "Ferris"
+  },
+  "58917": {
+    "t": "――――",
+    "c": "Subaru"
+  },
+  "12042": {
+    "t": "――――",
+    "c": "Beatrice"
+  },
+  "22719": {
+    "t": "――――",
+    "c": "Subaru"
+  },
+  "78356": {
+    "t": "――――",
+    "c": "Beatrice"
+  },
+  "32765": {
+    "t": "――――",
+    "c": "Elsa"
+  },
+  "31100": {
+    "t": "――――",
+    "c": "Subaru"
+  },
+  "40074": {
+    "t": "――――",
+    "c": "Subaru"
+  },
+  "1": {
+    "t": "――Dans le domaine de Riverk, après avoir repoussé l'attaque du majira, Subaru et les autres écoutent Mimi, qui est arrivée soudainement pour les aider."
+  },
+  "2": {
+    "t": "――La forêt du domaine de Riverk, la nuit."
+  },
+  "3": {
+    "t": "Nos affaires vont bien aussi, alors autant se reposer ici ce soir, comme prévu.",
+    "c": "Subaru"
+  },
+  "4": {
+    "t": "Subaru-kun, tu as une blessure à la main droite.",
+    "c": "Ferris"
+  },
+  "5": {
+    "t": "Hein ?",
+    "c": "Subaru"
+  },
+  "6": {
+    "t": "Il ne l'avait remarqué que parce qu'on se le signalait. Il y a une éraflure au dos de sa main droite."
+  },
+  "7": {
+    "t": "Laisse-moi voir. Je vais la soigner.",
+    "c": "Ferris"
+  },
+  "8": {
+    "t": "――Non, ça va. Une éraflure comme ça cicatrise vite, même sans rien faire.",
+    "c": "Subaru"
+  },
+  "9": {
+    "t": "Ne te fais pas de souci. Même une petite coupure comme celle-là peut devenir grave si de la saleté s'y infiltre.",
+    "c": "Ferris"
+  },
+  "10": {
+    "t": "Tu ne veux pas que ta main droite finisse comme ton bras gauche, hein?",
+    "c": "Ferris"
+  },
+  "11": {
+    "t": "――D'accord. J'ai compté sur toi.",
+    "c": "Subaru"
+  },
+  "12": {
+    "t": "Merci. Alors, du coup――",
+    "c": "Subaru"
+  },
+  "14": {
+    "t": "Mmm! Cette pomme est délicieuse!",
+    "c": "Mimi"
+  },
+  "15": {
+    "t": "Alors, euh… tu pourrais m'en dire un peu plus sur toi?",
+    "c": "Subaru"
+  },
+  "16": {
+    "t": "Ça s'infiltre directement dans les cinq organes et les six trucs-trucs!",
+    "c": "Mimi"
+  },
+  "17": {
+    "t": "On dit « les cinq organes et les six boyaux », tu sais.",
+    "c": "Subaru"
+  },
+  "18": {
+    "t": "Ouais, ouais! C'est ça!",
+    "c": "Mimi"
+  },
+  "19": {
+    "t": "Hm? Au fait, Grand Frère, tu disais quelque chose?",
+    "c": "Mimi"
+  },
+  "20": {
+    "t": "On dirait que tu es bien une grosse tête.",
+    "c": "Elsa"
+  },
+  "21": {
+    "t": "Mimi, ce nom…",
+    "c": "Ferris"
+  },
+  "22": {
+    "t": "Il me dit quelque chose. Tu étais avec les « Crocs de Fer », non?",
+    "c": "Ferris"
+  },
+  "23": {
+    "t": "Les Crocs de Fer! Mimi en faisait partie! Mimi était super importante, juste après le Chef!",
+    "c": "Mimi"
+  },
+  "24": {
+    "t": "Juste après le chef…? Tu veux dire la vice-capitaine?",
+    "c": "Subaru"
+  },
+  "25": {
+    "t": "Fufu, je comprends. Ça explique ton habileté tout à l'heure.",
+    "c": "Elsa"
+  },
+  "26": {
+    "t": "Grand Frère, encore des pommes! T'en as encore? Beaucoup?",
+    "c": "Mimi",
+    "b": [
+      [
+        "Hésiter",
+        "Non, s'il y en avait plus――"
+      ],
+      [
+        "Partager",
+        "Si ça te dérange pas de prendre ma part."
+      ]
+    ]
+  },
+  "27": {
+    "t": "Je l'ai partagée avec Patrasche, donc il n'en reste que la moitié.",
+    "c": "Subaru"
+  },
+  "28": {
+    "t": "Mimi est une « shoujou»――une championne――donc elle peut se débrouiller avec la moitié!",
+    "c": "Mimi"
+  },
+  "29": {
+    "t": "Ce n'est pas ça, « admirable », tu sais?",
+    "c": "Subaru"
+  },
+  "30": {
+    "t": "Nom nom nom nom… Hm?",
+    "c": "Mimi"
+  },
+  "31": {
+    "t": "Laisse tomber… Alors, pourquoi tu es ici?",
+    "c": "Subaru"
+  },
+  "32": {
+    "t": "Mimi est une mercenaire itinérante! Une alliée de la justice! Appelle-la et elle accourra n'importe où!",
+    "c": "Mimi"
+  },
+  "33": {
+    "t": "C'était donc un simple hasard. Elle n'a pas l'air d'être à deux faces, je pense qu'on peut lui faire confiance.",
+    "c": "Ferris"
+  },
+  "34": {
+    "t": "Ouais.",
+    "c": "Subaru"
+  },
+  "35": {
+    "t": "Mimi, laisse-moi t'expliquer. On se rend actuellement au domaine du comte Riverk.",
+    "c": "Subaru"
+  },
+  "36": {
+    "t": "Si on t'a rencontrée ici, c'est le destin. D'abord, je voudrais t'embaucher pour nous escorter jusqu'ici.",
+    "c": "Subaru"
+  },
+  "37": {
+    "t": "Riverk, le manoir…?",
+    "c": "Mimi"
+  },
+  "38": {
+    "t": "Ah! Ohh, cet endroit!",
+    "c": "Mimi"
+  },
+  "39": {
+    "t": "Il y a une tonne de mabêtes, et ça a une ambiance super dangereuse!",
+    "c": "Mimi"
+  },
+  "40": {
+    "t": "Lequel de nous est le plus dangereux, je me demande?",
+    "c": "Elsa"
+  },
+  "41": {
+    "t": "C'est vous, Grande Sœur, sans aucun doute!",
+    "c": "Mimi"
+  },
+  "42": {
+    "t": "Je vois. Comme c'est décevant.",
+    "c": "Elsa"
+  },
+  "43": {
+    "t": "Pourquoi les Grand Frères vont là-bas?",
+    "c": "Mimi"
+  },
+  "44": {
+    "t": "C'est pour la vengeance――celle de Subaru-kun, tu sais.",
+    "c": "Ferris"
+  },
+  "45": {
+    "t": "Hé――",
+    "c": "Subaru"
+  },
+  "46": {
+    "t": "Ce n'est pas un secret, non?",
+    "c": "Ferris"
+  },
+  "47": {
+    "t": "J'ai entendu dire qu'un Archevêque du Péché du Culte de la Sorcière a tué quelqu'un qui lui était précieux.",
+    "c": "Ferris"
+  },
+  "48": {
+    "t": "Whoa! Le Culte de la Sorcière! Ces types sont super méchants!",
+    "c": "Mimi"
+  },
+  "49": {
+    "t": "Les frères de Mimi ont aussi été tués par le Culte de la Sorcière.",
+    "c": "Mimi"
+  },
+  "50": {
+    "t": "Mais Mimi a déjà accompli sa vengeance!",
+    "c": "Mimi"
+  },
+  "51": {
+    "t": "La vengeance, c'est trop bon! Ça fait un sentiment super grisant!",
+    "c": "Mimi",
+    "b": [
+      [
+        "Douter",
+        "C'est pas… un mensonge, hein?"
+      ],
+      [
+        "Être impressionné",
+        "Donc tu es une aînée de la vengeance. On ne peut vraiment pas juger les gens à leur apparence."
+      ]
+    ]
+  },
+  "52": {
+    "t": "Grisant, hein… C'est bien. Avoir toutes ses inquiétudes qui disparaissent, je veux dire.",
+    "c": "Ferris"
+  },
+  "53": {
+    "t": "Ouais, ouais! S'inquiéter ne sert jamais à rien!",
+    "c": "Mimi"
+  },
+  "54": {
+    "t": "――Hé, Mimi. Donc tu poursuivais aussi des membres du Culte de la Sorcière.",
+    "c": "Subaru"
+  },
+  "55": {
+    "t": "Tu sais quelque chose à propos d'un type nommé Petelgeuse?",
+    "c": "Subaru"
+  },
+  "56": {
+    "t": "Hmm ? Voyons voir... Ah !",
+    "c": "Mimi"
+  },
+  "57": {
+    "t": "Je connais ce nom, du moins ! Mais ce n'était pas l'ennemi de Mimi.",
+    "c": "Mimi"
+  },
+  "58": {
+    "t": "Je vois...",
+    "c": "Subaru"
+  },
+  "59": {
+    "t": "Grand Frère, Mimi va t'aider à te venger aussi !",
+    "c": "Mimi"
+  },
+  "60": {
+    "t": "On va le mettre en pièces ! Le mal ne gagne jamais dans ce monde !",
+    "c": "Mimi"
+  },
+  "61": {
+    "t": "Subaru serra la petite main que Mimi lui tendait."
+  },
+  "62": {
+    "t": "Ouais... C'est vrai. Je compte sur toi, Mimi.",
+    "c": "Subaru"
+  },
+  "63": {
+    "t": "Béatrice les observe de loin, le regard vide."
+  },
+  "64": {
+    "t": "La nuit s'approfondit et le groupe alla se coucher pour se préparer au lendemain."
+  },
+  "65": {
+    "t": "Après avoir recruté une puissante alliée en la personne de Mimi, Subaru et son groupe arrivent au manoir du comte Libeck à la recherche du « Tueur d'esprits »."
+  },
+  "66": {
+    "t": "— Manoir de Libeck - Nuit"
+  },
+  "67": {
+    "t": "On est enfin arrivés...",
+    "c": "Subaru"
+  },
+  "68": {
+    "t": "Subaru et les autres étaient partis le matin pour arriver à midi, mais en chemin, ils avaient dû faire face à des attaques répétées de mabêtes."
+  },
+  "69": {
+    "t": "Du coup, on est arrivés de nuit, hein.",
+    "c": "Ferris"
+  },
+  "70": {
+    "t": "Maintenant qu'on est là, que ce soit le jour ou la nuit, ça ne change rien. Allons-y.",
+    "c": "Subaru"
+  },
+  "71": {
+    "t": "Ouhais !",
+    "c": "Mimi"
+  },
+  "72": {
+    "t": "— Shaa !",
+    "c": "Majira and others"
+  },
+  "73": {
+    "t": "Quel accueil pour un début !",
+    "c": "Subaru"
+  },
+  "74": {
+    "t": "Elsa, qui se tenait derrière Subaru, s'élança comme une flèche et éventra une mabête simiesque."
+  },
+  "75": {
+    "t": "—Gugyaaah !",
+    "c": "Majira and others"
+  },
+  "76": {
+    "t": "Vraiment, je commence à en avoir assez d'ouvrir le ventre à ces enfants.",
+    "c": "Elsa"
+  },
+  "77": {
+    "t": "Gaaaaah !",
+    "c": "Boss Majira"
+  },
+  "78": {
+    "t": "Alors, que dis-tu de celle-là, là-bas ?",
+    "c": "Subaru"
+  },
+  "79": {
+    "t": "Celle-là ne m'inspire plus rien non plus.",
+    "c": "Elsa"
+  },
+  "80": {
+    "t": "Grande sœur ! C'est un duel entre toi et Mimi ! Un concours pour voir qui en abattra une en premier !",
+    "c": "Mimi"
+  },
+  "81": {
+    "t": "Oh, voilà qui é veille un peu mon intérêt.",
+    "c": "Elsa"
+  },
+  "82": {
+    "t": "Gaaaaah !",
+    "c": "Boss Majira"
+  },
+  "83": {
+    "t": "Elsa et Mimi chargent le chef Majira et lancent un assaut féroce."
+  },
+  "84": {
+    "t": "Boum !",
+    "c": "Mimi"
+  },
+  "85": {
+    "t": "Gugaaaaah !",
+    "c": "Boss Majira"
+  },
+  "86": {
+    "t": "Face à la lame vicieuse d'Elsa et à la magie de Mimi, la gigantesque mabête ne tint même pas quelques secondes."
+  },
+  "87": {
+    "t": "Gagné ! Mimi a gagné ! C'est Mimi la gagnante !",
+    "c": "Mimi"
+  },
+  "88": {
+    "t": "Oh ? Mais je suis sûre d'avoir été plus rapide, non ?",
+    "c": "Elsa"
+  },
+  "89": {
+    "t": "Objection ! Monsieur, c'est qui qui a gagné ?",
+    "c": "Mimi"
+  },
+  "90": {
+    "t": "— Arrêtez vos pitreries.",
+    "c": "Subaru"
+  },
+  "91": {
+    "t": "Sincèrement, elles bougeaient si vite que les yeux de Subaru ne pouvaient pas suivre."
+  },
+  "92": {
+    "t": "Face à ces deux spécimens affichant une force d'un autre niveau, Subaru se sentit impuissant."
+  },
+  "93": {
+    "t": "Keta."
+  },
+  "94": {
+    "t": "Keta keta keta, keta keta keta. Keta keta keta, keta keta keta."
+  },
+  "95": {
+    "t": "Ce rire résonne à nouveau."
+  },
+  "96": {
+    "t": "Tu es toujours « Paresseux », DESU !",
+    "c": "Petelgeuse"
+  },
+  "97": {
+    "t": "S'il avait eu une force comme celle d'Elsa ou de Mimi, ne l'aurait-il pas emporté ce jour-là ?"
+  },
+  "98": {
+    "t": "Même s'il s'était laissé distraire par la possession d'un « Bout de doigt » et l'avait laissé s'échapper, il n'aurait peut-être pas eu besoin d'un chemin si détourné."
+  },
+  "99": {
+    "t": "Je dois me dépêcher. Si je perds du temps dans un endroit comme celui-ci, cet homme disparaîtra encore une fois."
+  },
+  "100": {
+    "t": "Keta keta keta keta keta keta keta keta keta keta Keta keta keta keta keta keta keta keta keta keta Keta keta keta keta keta keta keta keta keta keta"
+  },
+  "101": {
+    "t": "D'un cri étouffé, Subaru fit taire le rire moqueur qui résonnait dans son esprit."
+  },
+  "102": {
+    "t": "Se lamenter sur sa propre impuissance ne le mènerait nulle part."
+  },
+  "103": {
+    "t": "C'est vrai... Je n'ai pas leur force. C'est bien pour ça que je suis ici.",
+    "c": "Subaru"
+  },
+  "104": {
+    "t": "Ce que cherchait Subaru se trouvait quelque part qu'il ne pourrait jamais atteindre s'il ne l'acceptait pas."
+  },
+  "105": {
+    "t": "Dompter son impatience, mêler la haine et l'espoir pour en faire une force uniquement pour aller de l'avant."
+  },
+  "106": {
+    "t": "Avec autant de mabêtes vicieuses qui rôdent, il ne serait pas étonnant de trouver quelque chose à leur hauteur...",
+    "c": "Subaru"
+  },
+  "107": {
+    "t": "Le « Tueur d'esprits » est ici.",
+    "c": "Subaru"
+  },
+  "108": {
+    "t": "Je vais mettre la main sur le moyen de tuer Petelgeuse ici... !",
+    "c": "Subaru"
+  },
+  "109": {
+    "t": "Subaru-kun, tu marmonnes dans ton coin, ça fait un peu flipper, franchement.",
+    "c": "Ferris"
+  },
+  "110": {
+    "t": "Monsieur, tu as le visage tout blafard. Ça va ?",
+    "c": "Mimi"
+  },
+  "111": {
+    "t": "Si tu ne te sens pas bien, tu devrais te reposer. Ce serait problématique si tu forçais au point d'y rester.",
+    "c": "Ferris"
+  },
+  "112": {
+    "t": "Je vais bien. Rien que de penser à obtenir une arme capable de tuer ce type me fait trembler d'impatience.",
+    "c": "Subaru"
+  },
+  "113": {
+    "t": "Continuons. Aucune raison de traîner dans un endroit pareil.",
+    "c": "Subaru"
+  },
+  "114": {
+    "t": "Avec Elsa et Mimi dans les parages, les mabêtes qui nidaient dans le manoir ne faisaient pas le poids."
+  },
+  "116": {
+    "t": "Subaru et ses compagnons fouillèrent méticuleusement le manoir Libeck et découvrirent un escalier secret derrière la bibliothèque du bureau."
+  },
+  "117": {
+    "t": "Guidé par la lueur de minerai de lagmite, le groupe descendit marche après marche l'escalier menant vers de sombres profondeurs."
+  },
+  "118": {
+    "t": "— Salle du trésor du manoir de Libeck - Nuit"
+  },
+  "119": {
+    "t": "Cet endroit est...",
+    "c": "Ferris"
+  },
+  "120": {
+    "t": "On dirait bien que nous sommes arrivés à destination.",
+    "c": "Elsa"
+  },
+  "121": {
+    "t": "Wahou, du trésor, du trésor !",
+    "c": "Mimi"
+  },
+  "122": {
+    "t": "Le « Tueur d'esprits » est donc ici... Y a-t-il une épée capable de tuer ce type ?",
+    "c": "Subaru"
+  },
+  "123": {
+    "t": "Excité, Subaru s'avança au milieu des trésors et se mit en quête d'une lame qui en aurait l'air."
+  },
+  "124": {
+    "t": "Où est-elle ? Où est le « Tueur d'esprits »... ?!",
+    "c": "Subaru"
+  },
+  "125": {
+    "t": "Attends, Subaru-kun, tu n'y vas pas un peu trop à la légère ? Il y a peut-être des pièges.",
+    "c": "Ferris"
+  },
+  "126": {
+    "t": "Cette inquiétude semble superflue.",
+    "c": "Elsa"
+  },
+  "127": {
+    "t": "Hein ?",
+    "c": "Ferris"
+  },
+  "128": {
+    "t": "Du moins, les armures ici ne sont que de creuses imitations. Ça ne vaut guère plus que de simples décorations.",
+    "c": "Elsa"
+  },
+  "129": {
+    "t": "Elsa abattit sa lame sur l'armure complète exposée dans un coin de la salle du trésor."
+  },
+  "130": {
+    "t": "La dorure à la surface de l'armure s'écailla et les perles de verre incrustées se brisèrent."
+  },
+  "131": {
+    "t": "Cette femme a raison, je suppose. Tout ceci n'est que pacotille.",
+    "c": "Beatrice"
+  },
+  "132": {
+    "t": "La seule chose qui dégage le moindre soupçon de mana, c'est ce coffre posé là-bas, je suppose.",
+    "c": "Beatrice"
+  },
+  "133": {
+    "t": "En y regardant de plus près, même les tableaux exposés ici ont l'air de faux souvenirs, dis donc.",
+    "c": "Ferris"
+  },
+  "134": {
+    "t": "C'est pas possible...",
+    "c": "Subaru"
+  },
+  "135": {
+    "t": "Non, mais alors le « Tueur d'esprits » se trouve peut-être à l'intérieur de ce coffre !",
+    "c": "Subaru"
+  },
+  "136": {
+    "t": "Subaru ouvrit d'un coup sec le coffre au trésor que Béatrice avait désigné comme dégageant du mana."
+  },
+  "137": {
+    "t": "À l'intérieur se trouvaient environ une douzaine de pierres magiques."
+  },
+  "138": {
+    "t": "Oh, elles sont d'une excellente valeur. Elles se vendraient à bon prix.",
+    "c": "Elsa"
+  },
+  "139": {
+    "t": "Une pierre magique de feu, une pierre magique de terre... C'est un Cristal de Gravure Magique. Celui-là, c'est un « Signal Nocturne » utilisable comme fusée éclairante.",
+    "c": "Ferris"
+  },
+  "140": {
+    "t": "Hm ? Il y a quelque chose sous les pierres magiques.",
+    "c": "Ferris"
+  },
+  "141": {
+    "t": "Le bout des doigts de Ferris a ramassé un petit objet métallique en forme de flûte."
+  },
+  "142": {
+    "t": "On dirait une sorte de Météore, non ?",
+    "c": "Elsa"
+  },
+  "143": {
+    "t": "La « Flûte d'Appel »... C'est la responsable qui a transformé toute cette zone en nid de Mabêtes, je suppose.",
+    "c": "Beatrice"
+  },
+  "144": {
+    "t": "Quand Beatrice a posé la main sur la « Flûte d'Appel », le Météore s'est fendu net en deux."
+  },
+  "145": {
+    "t": "Le comte Revbarc était un idiot, tu sais.",
+    "c": "Ferris"
+  },
+  "146": {
+    "t": "Il a essayé de protéger ce qu'il devait, même si ça impliquait de tuer les vassaux et les sujets qui l'avaient soutenu tout ce temps,",
+    "c": "Ferris"
+  },
+  "147": {
+    "t": "et ça s'est révélé n'être qu'un tas de ferraille.",
+    "c": "Ferris"
+  },
+  "148": {
+    "t": "C'est le sort d'un homme qui a perdu de vue ce qu'il devait protéger et s'est laissé emporter.",
+    "c": "Beatrice"
+  },
+  "149": {
+    "t": "Accablé par la déception, Subaru s'est effondré à genoux sur place."
+  },
+  "150": {
+    "t": "C'est trop cool ! Seigi est de mon côté, et il ne ment jamais !",
+    "c": "Mimi"
+  },
+  "151": {
+    "t": "Au vu de ce que tu as démontré tout à l'heure, il est effectivement digne de confiance.",
+    "c": "Beatrice"
+  },
+  "152": {
+    "t": "Bon... Je suppose que c'est vrai.",
+    "c": "Subaru"
+  },
+  "154": {
+    "t": "Tu peux prendre une partie de ma ration.",
+    "c": "Elsa"
+  },
+  "155": {
+    "t": "Waouh ! Grande Sœur Elsa est trop généreuse !",
+    "c": "Mimi"
+  },
+  "156": {
+    "t": "On fait quoi... On ne semble pas pouvoir trouver plus de nourriture à partir d'ici, alors mangez tout tant que c'est frais.",
+    "c": "Subaru"
+  },
+  "49049": {
+    "t": "Mimi...",
+    "c": "Subaru"
+  },
+  "55229": {
+    "t": "Chut—",
+    "c": "Elsa"
+  },
+  "14636": {
+    "t": "—Mm !",
+    "c": "Subaru"
+  },
+  "81168": {
+    "t": "—Silence.",
+    "c": "Subaru"
+  }
+}

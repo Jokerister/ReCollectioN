@@ -1,0 +1,465 @@
+{
+  "1": {
+    "t": "――La héroïne Emilia et ses compagnons ont atteint une ville célèbre pour son casino. Ils ont voulu acheter du nouveau matériel, mais chaque objet affichait un prix exorbitant..."
+  },
+  "2": {
+    "t": "――Ville de Bariel — midi"
+  },
+  "3": {
+    "t": "Alors ça, c'est la prochaine ville. Euh, elle s'appelle comment déjà ?",
+    "c": "Subaru"
+  },
+  "4": {
+    "t": "Le panneau indique « ville de Bariel ». On dirait que le jeu est la principale attraction des lieux.",
+    "c": "Rem"
+  },
+  "5": {
+    "t": "Bariel... Vu comment les choses ont tourné jusqu'ici, c'est forcément Priscilla qui tient les rênes.",
+    "c": "Subaru"
+  },
+  "6": {
+    "t": "Regarde, il y a une boutique là-bas qui vend des armes et des armures.",
+    "c": "Emilia"
+  },
+  "7": {
+    "t": "La première chose à faire dans une ville nouvelle, c'est de repérer la boutique d'équipement. C'est comme ça, tout simplement.",
+    "c": "Subaru"
+  },
+  "8": {
+    "t": "Subaru ! Ils ont des trucs formidables en vente. On dit que cette bague rend plus fort rien qu'en la portant.",
+    "c": "Emilia"
+  },
+  "9": {
+    "t": "Il y a aussi de grandes armes par ici. Elles semblent fabriquées dans un matériau très résistant.",
+    "c": "Rem"
+  },
+  "10": {
+    "t": "Quel choix ! Bon, metons à niveau notre équipement ici !",
+    "c": "Subaru"
+  },
+  "11": {
+    "t": "Et du coup, nous, fraîchement renés, on va pouvoir regarder le Roi Démo— euh, attends, c'est hors de prix ! On n'a pas les moyens de rien acheter !",
+    "c": "Subaru"
+  },
+  "12": {
+    "t": "Je me demande combien de nuits à l'auberge de la capitale ça nous coûterait. Je n'arrive pas à croire que ce soit si cher.",
+    "c": "Emilia"
+  },
+  "13": {
+    "t": "Barusu, tu peux te payer cette arme.",
+    "c": "Ram"
+  },
+  "14": {
+    "t": "Bien vu, Ram ! Allez, montre-les-moi.",
+    "c": "Subaru"
+  },
+  "15": {
+    "t": "Des armes en papier ? Il y en a une cinquantaine, et chacune a un dessin différent— attends, ce sont juste des cartes à jouer !",
+    "c": "Subaru"
+  },
+  "16": {
+    "t": "Des atouts ? Mais ce ne sont pas des armes, non ?",
+    "c": "Emilia"
+  },
+  "17": {
+    "t": "Ce sont des jouets pour toutes sortes de jeux. Je ne crois pas avoir déjà vu quelqu'un se battre avec.",
+    "c": "Subaru"
+  },
+  "18": {
+    "t": "Puisque tu sortais des armes que je ne comprends pas, essaie aussi de tirer parti de celles-ci.",
+    "c": "Ram"
+  },
+  "19": {
+    "t": "Ne dis pas de bêtises ! Si quelqu'un sait te battre avec des cartes à jouer, c'est qu'il est assez fort pour s'en passer dès le départ !",
+    "c": "Subaru"
+  },
+  "20": {
+    "t": "Euh, il y a plein de choses que j'aimerais, mais il va falloir que j'y renonce.",
+    "c": "Emilia"
+  },
+  "61": {
+    "t": "Si tes cartes forment une main, tu gagnes ; sinon, tu as perdu. La meilleure main est la quinte flush royale, et la plus faible, c'est une simple paire.",
+    "c": "Subaru"
+  },
+  "62": {
+    "t": "J'en savais plus que je le croyais. Mes révisions paient— bon, à nous de jouer !",
+    "c": "Subaru"
+  },
+  "63": {
+    "t": "Waouh, elle commence fort ! J'ai une suite !",
+    "c": "Subaru"
+  },
+  "64": {
+    "t": "J'ai perdu. Deux paires.",
+    "c": "casino customer"
+  },
+  "65": {
+    "t": "Oui !",
+    "c": "Subaru"
+  },
+  "66": {
+    "t": "Je l'ai— un brelan !",
+    "c": "Subaru"
+  },
+  "67": {
+    "t": "Zut, rien du tout.",
+    "c": "casino customer"
+  },
+  "68": {
+    "t": "Belle carte. Au moins une couleur. Cette main a l'air gagnante aussi.",
+    "c": "Subaru"
+  },
+  "69": {
+    "t": "Mais, pour une raison inconnue, mon adversaire a l'air terriblement confiant. Je ne veux pas me coucher— hein ?",
+    "c": "Subaru"
+  },
+  "70": {
+    "t": "Oups, désolée, jeune homme. Full.",
+    "c": "casino customer"
+  },
+  "71": {
+    "t": "Attends. Tu n'es pas en train de sortir cette carte d'un endroit louche ?",
+    "c": "Subaru"
+  },
+  "72": {
+    "t": "Q-quoi ! Comment oseriez-vous ! Vous savez bien ce qui arrive à ceux qui trichent ici, n'est-ce pas ?",
+    "c": "casino customer"
+  },
+  "73": {
+    "t": "Je ne sais pas, mais si mes yeux ne me trompent pas, c'est bien ce que tu as fait. Vous avez vu ça, le croupier ?",
+    "c": "Subaru"
+  },
+  "74": {
+    "t": "Oui, j'ai remarqué quelque chose d'anormal—",
+    "c": "dealer"
+  },
+  "75": {
+    "t": "Alors la vraie question, c'est d'où sortaient les cartes—",
+    "c": "Subaru",
+    "b": [
+      [
+        "La manche.",
+        "Tu les as sorties de ta manche, c'est ça ?"
+      ],
+      [
+        "Le décolleté.",
+        "Tu as sorti les cartes de ton décolleté, c'est ça ?"
+      ]
+    ]
+  },
+  "76": {
+    "t": "—de votre manche, monsieur. Puis-je vous fouiller un instant ?",
+    "c": "dealer"
+  },
+  "77": {
+    "t": "Hé, arrêtez ! On ne peut pas soupçonner les clients rien que parce qu'ils gagnent une série !",
+    "c": "casino customer"
+  },
+  "78": {
+    "t": "C'est... il y a un appareil dans votre manche !",
+    "c": "dealer"
+  },
+  "80": {
+    "t": "Il avait même un gadget— c'est un vrai tricheur de cartes !",
+    "c": "Subaru"
+  },
+  "81": {
+    "t": "Taisez-vous ! C'est vous qui l'avez cherché à vous faire avoir !",
+    "c": "casino customer"
+  },
+  "41": {
+    "t": "Je n'ai jamais entendu une histoire pareille, mais est-ce vrai ?",
+    "c": "Ram"
+  },
+  "42": {
+    "t": "Ouais. Et puis, le casino, c'est la spécialité de cette ville, non ? C'est presque un « servez-vous ».",
+    "c": "Subaru"
+  },
+  "43": {
+    "t": "Et toi, tu en veux un essai, Emilia-tan ?",
+    "c": "Subaru"
+  },
+  "44": {
+    "t": "Hein, moi ?",
+    "c": "Emilia"
+  },
+  "45": {
+    "t": "Allez, goûte un peu.",
+    "c": "Subaru"
+  },
+  "46": {
+    "t": "Subaru, tu as vraiment une sale tête... ça m'a l'air un peu intéressant, quand même, mais...",
+    "c": "Emilia"
+  },
+  "47": {
+    "t": "Tout est un défi. Et puis, on ne mise que des jetons ici. Ils ne nous prendront pas la vi—",
+    "c": "Subaru"
+  },
+  "48": {
+    "t": "Subaru-kun ! Quelqu'un frappe sur la machine en pleurant !",
+    "c": "Rem"
+  },
+  "49": {
+    "t": "Oh non, on l'emmené par des hommes en noir !",
+    "c": "Emilia"
+  },
+  "50": {
+    "t": "Il crie qu'il ne veut pas aller dans une pièce séparée. C'est quoi, une pièce séparée, au juste ?",
+    "c": "Rem"
+  },
+  "51": {
+    "t": "Ce n'est pas le même genre de casino que dans notre monde !",
+    "c": "Subaru"
+  },
+  "52": {
+    "t": "On dirait que le rêve s'arrête là. Puisque tu as perdu, dépêche-toi de quitter les lieux.",
+    "c": "Ram"
+  },
+  "53": {
+    "t": "Non, je n'ai même pas encore misé une fois ! Mon chemin du jeu ne fait que commencer !",
+    "c": "Subaru"
+  },
+  "54": {
+    "t": "Subaru, tu es vraiment bien ? Moi, ça me fait encore un peu peur.",
+    "c": "Emilia"
+  },
+  "55": {
+    "t": "Ça va. Tu vois, un playboy n'est pas forcément utile au combat, mais une règle non écrite veut qu'il brille dans des endroits comme celui-ci.",
+    "c": "Subaru"
+  },
+  "56": {
+    "t": "Tu le répètes, mais cette « règle non écrite » est vraiment digne de confiance ?",
+    "c": "Ram"
+  },
+  "57": {
+    "t": "Je ne dis pas que je lui fais totalement confiance non plus. D'abord, on teste avec de petits jetons, et si ça marche, on mise gros. On part sur cette stratégie.",
+    "c": "Subaru"
+  },
+  "58": {
+    "t": "...Si c'est le cas, alors je comprends. Bonne chance, Subaru.",
+    "c": "Emilia"
+  },
+  "59": {
+    "t": "Je te soutiens !",
+    "c": "Rem"
+  },
+  "60": {
+    "t": "Le jeu le plus populaire, c'est le poker, hein. Un grand classique.",
+    "c": "Subaru"
+  },
+  "82": {
+    "t": "Homme en noir ! Il y a un tricheur parmi nous. Emmenez-le !",
+    "c": "dealer"
+  },
+  "83": {
+    "t": "Vous voulez dire... là-bas ?! Hé, j'ai eu tort, je vous en prie, pardonnez-moi. Non, non, je ne peux pas aller dans une pièce séparée, aaaaah !",
+    "c": "casino customer"
+  },
+  "84": {
+    "t": "C'est quoi, diable, cette histoire de « pièce séparée » ?!",
+    "c": "Subaru"
+  },
+  "85": {
+    "t": "Alors, ça vous va, tout le monde ? C'est ma spécialité !",
+    "c": "Subaru"
+  },
+  "86": {
+    "t": "Tant de jetons— incroyable ! Du poker ? Je n'ai pas vraiment compris les règles, mais je suis contente qu'on ait gagné.",
+    "c": "Emilia"
+  },
+  "87": {
+    "t": "Comme on s'y attendait, Subaru-kun ! Rem est remplie d'admiration !",
+    "c": "Rem"
+  },
+  "88": {
+    "t": "Héhé, ça me fait plaisir de sentir que je suis enfin utile.",
+    "c": "Subaru"
+  },
+  "89": {
+    "t": "Chacun a un talent, après tout. Et si tu abandonnais l'idée de vaincre le Roi Démo pour gagner ta vie au casino ?",
+    "c": "Ram"
+  },
+  "90": {
+    "t": "C'est juste un moyen de réunir de l'argent pour vaincre le Roi Démo. Gagner des jetons ne peut pas devenir un but en soi.",
+    "c": "Subaru"
+  },
+  "91": {
+    "t": "À ce rythme, je vais continuer à gagner des jetons pour tout le monde, alors réfléchis à ce que tu veux t'acheter. Allez, Nee-sama, toi non plus, ne te retiens pas...",
+    "c": "Subaru"
+  },
+  "92": {
+    "t": "Ram n'acceptera aucune faveure de Barusu. Ram obtient ce qu'elle veut par elle-même.",
+    "c": "Ram"
+  },
+  "93": {
+    "t": "Euh... d'accord, j'ai compris. Mais tu as déjà joué avant ?",
+    "c": "Subaru"
+  },
+  "94": {
+    "t": "Non.",
+    "c": "Ram"
+  },
+  "95": {
+    "t": "Tu es sûre ?! Écoute-moi, d'accord ? Ne mise pas tout d'un coup !",
+    "c": "Subaru"
+  },
+  "96": {
+    "t": "Quand quelqu'un de chanceux en rien tente de tout gagner d'un seul coup, il se fait plumer en un instant.",
+    "c": "Subaru"
+  },
+  "97": {
+    "t": "L'avenir de Barusu ?",
+    "c": "Ram"
+  },
+  "98": {
+    "t": "C'est un conseil venant de quelqu'un d'expérimenté ! ...Je viens de le dire à voix haute.",
+    "c": "Subaru"
+  },
+  "99": {
+    "t": "Peut-être que Nee-sama s'y est intéressée elle aussi.",
+    "c": "Rem"
+  },
+  "100": {
+    "t": "J'aimerais bien essayer aussi, un tout petit peu.",
+    "c": "Emilia"
+  },
+  "101": {
+    "t": "Ah, donc c'est enfin au tour d'Emilia-tan de découvrir le goût du casino.",
+    "c": "Subaru"
+  },
+  "21": {
+    "t": "Non, attends une seconde—",
+    "c": "Subaru"
+  },
+  "22": {
+    "t": "Subaru, qu'y a-t-il ? Tu fixes la carte de la ville depuis un moment.",
+    "c": "Emilia"
+  },
+  "23": {
+    "t": "Ram, merci. Une excellente idée vient de me traverser l'esprit.",
+    "c": "Subaru"
+  },
+  "24": {
+    "t": "Que comptes-tu faire ?",
+    "c": "Ram"
+  },
+  "25": {
+    "t": "Tout le monde, suivez-moi. Avec ces cartes, nous pourrions obtenir de meilleures armes et armures.",
+    "c": "Subaru"
+  },
+  "26": {
+    "t": "--Le casino du quartier de Bariel, le jour"
+  },
+  "27": {
+    "t": "Subaru, c'est quoi cet endroit ?",
+    "c": "Emilia"
+  },
+  "28": {
+    "t": "C'est un casino. On achète d'abord des jetons, puis on fait tourner la roulette ou on compare les cartes pour les augmenter.",
+    "c": "Subaru"
+  },
+  "29": {
+    "t": "Il y a des avantages à augmenter ses « jetons » ?",
+    "c": "Emilia"
+  },
+  "30": {
+    "t": "On peut échanger les jetons collectés contre des lots. Et les lots d'un endroit comme celui-ci sont presque toujours de grande qualité.",
+    "c": "Subaru"
+  },
+  "31": {
+    "t": "Les bagues et les armes que nous avons vues à la boutique tout à l'heure sont alignées ici.",
+    "c": "Rem"
+  },
+  "32": {
+    "t": "Donc même sans argent, si on collecte des jetons, on peut les obtenir ?",
+    "c": "Emilia"
+  },
+  "33": {
+    "t": "Oui. Si on gagne ici, on sera les rois du casino, libres d'échanger contre n'importe quel équipement puissant.",
+    "c": "Subaru"
+  },
+  "34": {
+    "t": "Barusu, tu ne dis pas vraiment de telles utopies, n'est-ce pas ?",
+    "c": "Ram"
+  },
+  "35": {
+    "t": "J'ai dit « si » on gagnait. Les rêves sont meilleurs en grand, non ?",
+    "c": "Subaru"
+  },
+  "36": {
+    "t": "Rem n'en a jamais vu, mais un casino est en gros... une salle de jeu, non ?",
+    "c": "Rem"
+  },
+  "37": {
+    "t": "D-du jeu ? Il ne faut pas jouer. Puck a dit que c'est effrayant.",
+    "c": "Emilia"
+  },
+  "38": {
+    "t": "La « maison » est organisée pour gagner à la fin, et on se fait avoir par de mauvaises gens et on se retrouve sans le sou.",
+    "c": "Emilia"
+  },
+  "39": {
+    "t": "Ça fait longtemps que personne n'a parlé de « skanpin »...",
+    "c": "Subaru"
+  },
+  "40": {
+    "t": "Ce n'est pas grave, Emilia-tan. D'après mes connaissances, les héros gagnent généralement une fortune au casino et s'équipent. C'est une étape que tout le monde franchit.",
+    "c": "Subaru"
+  },
+  "102": {
+    "t": "Ne le dis pas de façon aussi étrange ! Juste un petit peu ! Je vais seulement essayer ! Ce jeu de roulette a l'air mignon.",
+    "c": "Emilia"
+  },
+  "103": {
+    "t": "Rem aussi est intéressée. Les règles ont l'air simples. Vous ne voulez pas jouer à celui-ci aussi, Subaru-kun ?",
+    "c": "Rem"
+  },
+  "104": {
+    "t": "Désolée, Emilia-tan, Rem. En ce moment, j'ai une série de victoires au poker. Je ne peux pas laisser filer cette chance.",
+    "c": "Subaru"
+  },
+  "105": {
+    "t": "Vraiment ? Alors je te laisse le poker, Subaru.",
+    "c": "Emilia"
+  },
+  "106": {
+    "t": "Ouais, je compte sur vous deux pour ça ! Retrouvons-nous en millionnaires !",
+    "c": "Subaru"
+  },
+  "100076": {
+    "t": "Votre poche ! Excusez-moi, monsieur, un instant !",
+    "c": "dealer"
+  },
+  "100077": {
+    "t": "Hah, je ne cache pas de cartes dans un endroit pareil. Sur quels fondations vous vous basez pour soupçonner quelqu'un ?",
+    "c": "casino customer"
+  },
+  "100078": {
+    "t": "...Est-ce que j'ai imaginé ça ? Non, c'est impossible――",
+    "c": "Subaru"
+  },
+  "100079": {
+    "t": "――Hé, attendez ! Ne vérifiez pas même la doublure de mes vêtements !",
+    "c": "casino customer"
+  },
+  "100080": {
+    "t": "Hm ? Qu'est-ce que c'est ! N'est-ce pas la clé de la table de jeu !",
+    "c": "dealer"
+  },
+  "100081": {
+    "t": "N-non, je l'ai trouvée par terre, alors je l'ai gardée. Je pensais la rendre plus tard.",
+    "c": "casino customer"
+  },
+  "100082": {
+    "t": "Pas d'excuses ! C'est donc vous qui avez volé les jetons des machines à sous récemment !",
+    "c": "dealer"
+  },
+  "100083": {
+    "t": "Tch, taisez-vous ! La maison qui mène des affaires louches ne devrait pas discourir sur quelques jetons !",
+    "c": "casino customer"
+  },
+  "100084": {
+    "t": "J'ai trouvé quelque chose qui dépasse largement la simple triche......",
+    "c": "Subaru"
+  }
+}

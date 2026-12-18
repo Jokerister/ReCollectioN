@@ -1,0 +1,544 @@
+{
+  "90": {
+    "t": "Felt",
+    "c": "Felt"
+  },
+  "51": {
+    "t": "Plus de quatre fois sa valeur ?",
+    "c": "Subaru"
+  },
+  "52": {
+    "t": "C'est exact. Si j'étais à ta place, je le flatte un peu et j'obtiens quatre ou cinq pièces d'or. Et il y a des chances qu'il me rabatte à trois.",
+    "c": "Le vieux Rom"
+  },
+  "53": {
+    "t": "Donc le prix d'achat est pratiquement doublé. L'autre partie est bien sérieuse, ça.",
+    "c": "Subaru"
+  },
+  "54": {
+    "t": "Non, les pièces d'or sacrées sont forgées dans un or sacré rare, alors dix pièces d'or sacrées valent presque vingt pièces d'or.",
+    "c": "Le vieux Rom"
+  },
+  "55": {
+    "t": "Plus de quatre fois sa valeur ?!",
+    "c": "Subaru"
+  },
+  "56": {
+    "t": "Pourquoi tu es si surpris ? Ta « Meteora » vaut au moins vingt pièces d'or sacrées. Non, il y a même des collectionneurs qui paieraient plus.",
+    "c": "Le vieux Rom"
+  },
+  "57": {
+    "t": "E-est-ce vrai ?",
+    "c": "Subaru"
+  },
+  "58": {
+    "t": "Bon, ne t'en fais pas pour ça, grand frère.",
+    "c": "Felt"
+  },
+  "59": {
+    "t": "C'est là que se fait la négociation avec le client. Si tu es complètement désavantagé, mon profit risque de fondre aussi, tu sais ?",
+    "c": "Felt"
+  },
+  "60": {
+    "t": "Donc ça veut dire que tu vas me laisser m'asseoir à la table de négociation avec toi ?",
+    "c": "Subaru"
+  },
+  "61": {
+    "t": "Évidemment.",
+    "c": "Felt"
+  },
+  "62": {
+    "t": "...Ah. C'est probablement mon client. Je vais voir ça.",
+    "c": "Felt"
+  },
+  "63": {
+    "t": "—La personne qui avait demandé à Felt de voler l'insigne, celle qui l'a aussi convoité, est enfin apparue..."
+  },
+  "64": {
+    "t": "— Maison des butins, soir"
+  },
+  "65": {
+    "t": "À voir ça, j'ai l'impression qu'il y a trop d'intrus ici ?",
+    "c": "Femme en noir",
+    "b": [
+      [
+        "S'émerveiller de sa beauté",
+        "C'est une beauté totale. Je me sens tellement déplacé ici..."
+      ],
+      [
+        "Engager la conversation",
+        "Ah, non, je ne suis pas un intrus..."
+      ]
+    ]
+  },
+  "66": {
+    "t": "Oh, tu es plutôt doué. Mais on était censés avoir une discussion d'affaires importante, non ?",
+    "c": "Femme en noir"
+  },
+  "67": {
+    "t": "Je serais dans de beaux draps si tu essayais de me rouler. C'est la sagesse des faibles, tu sais.",
+    "c": "Felt"
+  },
+  "68": {
+    "t": "Je comprends pour le vieux ici, mais qui est ce jeune homme ?",
+    "c": "Femme en noir"
+  },
+  "69": {
+    "t": "Ce gamin est le partenaire de négociation de Felt. En d'autres termes, ton concurrent.",
+    "c": "Le vieux Rom",
+    "b": [
+      [
+        "Demander l'équité",
+        "Vieux, reste équitable !"
+      ],
+      [
+        "Demander un avantage",
+        "Vieux, tu es de mon côté, non ?"
+      ]
+    ]
+  },
+  "70": {
+    "t": "Bien sûr. Dans ce métier, la confiance, c'est tout.",
+    "c": "Le vieux Rom"
+  },
+  "71": {
+    "t": "... Je vois, je comprends la situation maintenant.",
+    "c": "Femme en noir"
+  },
+  "72": {
+    "t": "Bon, maintenant que c'est dit, commençons les négociations. Je vends au plus offrant, alors continuez d'enchérir !",
+    "c": "Felt",
+    "b": [
+      [
+        "Supplier",
+        "S'il te plaît, ne sois pas trop gourmande. Restons au prix du marché."
+      ],
+      [
+        "Mettre en garde",
+        "Tu es vraiment impitoyable... Tu vas finir par te faire poignarder un de ces jours !"
+      ]
+    ]
+  },
+  "73": {
+    "t": "Ne fais pas la pleurnicheuse ! Ma subsistance est en jeu, ici. J'en ai bavé, moi !",
+    "c": "Felt"
+  },
+  "74": {
+    "t": "J'aime ton cran. Très bien, commençons les négociations.",
+    "c": "Femme en noir"
+  },
+  "75": {
+    "t": "— Subaru, qui s'est retrouvé à concurrencer une femme en noir nommée Elsa pour l'insigne, décide de jouer cartes sur table..."
+  },
+  "76": {
+    "t": "— Maison des butins, soir"
+  },
+  "77": {
+    "t": "Alors, combien proposez-vous ?",
+    "c": "Elsa",
+    "b": [
+      [
+        "Confirmer",
+        "D'après Felt, Elsa-san, vous avez offert dix pièces d'or sacrées, c'est ça ?"
+      ],
+      [
+        "Déclarer",
+        "À vrai dire, ce que j'offre n'est pas de l'argent."
+      ]
+    ]
+  },
+  "78": {
+    "t": "Je vois. Ce n'est pas une somme que l'on offre facilement, n'est-ce pas ?",
+    "c": "Elsa"
+  },
+  "79": {
+    "t": "Ce que j'offre, c'est cette « Meteora ». D'après ce vieux géant là-bas, elle vaut au moins vingt pièces d'or sacrées.",
+    "c": "Subaru"
+  },
+  "80": {
+    "t": "Face à votre offre, je pense que je gagne largement. Vous pourriez bien abandonner, non ?",
+    "c": "Subaru"
+  },
+  "81": {
+    "t": "« Meteora »... Tu es intéressant. Se demander à apporter un tel objet.",
+    "c": "Elsa"
+  },
+  "82": {
+    "t": "En fait, mon employeur m'a donné un peu d'argent en plus. Je comptais surenchérir légèrement.",
+    "c": "Elsa",
+    "b": [
+      [
+        "Rester sur ses gardes",
+        "Ne me dites pas que vous allez surenchérir !?"
+      ],
+      [
+        "Rester optimiste",
+        "Eh bien, c'est normal. Mais vous ne pouvez quand même pas la doubler, hein ?"
+      ]
+    ]
+  },
+  "83": {
+    "t": "Fufu... Ce n'est pas ça.",
+    "c": "Elsa"
+  },
+  "84": {
+    "t": "Voilà toutes les pièces d'or sacrées que mon employeur m'a données. Est-ce un peu juste ?",
+    "c": "Elsa"
+  },
+  "85": {
+    "t": "...Exactement vingt pièces.",
+    "c": "Le vieux Rom",
+    "b": [
+      [
+        "Rester pessimiste",
+        "Eh ? Vieux Rom, ne me dites pas que... ?"
+      ],
+      [
+        "Rester optimiste",
+        "Si c'est la limite, ça risque d'être dur ! ...Pour toi."
+      ]
+    ]
+  },
+  "86": {
+    "t": "Ne fais pas une tête aussi pitoyable, tu es un homme.",
+    "c": "Le vieux Rom"
+  },
+  "87": {
+    "t": "Cette « Meteora » vaut au moins vingt pièces d'or sacrées. À mon avis, cette négociation penche du côté du gamin.",
+    "c": "Le vieux Rom"
+  },
+  "88": {
+    "t": "Je suis désolé pour toi et ton employeur, mais vous devrez remettre ces pièces dans votre sac et rentrer chez vous.",
+    "c": "Le vieux Rom"
+  },
+  "89": {
+    "t": "Oui !",
+    "c": "Subaru"
+  },
+  "91": {
+    "t": "Q-quoi ? C'est pas grave, hein ? Juste une petite pose de victoire ! J'étais content !",
+    "c": "Subaru"
+  },
+  "92": {
+    "t": "Je n'ai rien dit. Célèbre-toi autant que tu veux. Je suis contente si je fais un profit.",
+    "c": "Felt"
+  },
+  "93": {
+    "t": "Je vois. Tu gagnes, félicitations. Eh bien, je vais prendre congé.",
+    "c": "Elsa"
+  },
+  "94": {
+    "t": "Ah, désolé, Elsa-san. Tu vas probablement te faire gronder pour ça, non...",
+    "c": "Subaru"
+  },
+  "95": {
+    "t": "Ça ne peut pas être aidé. C'est la faute de l'employeur d'avoir cru pouvoir s'en tirer en payant si peu.",
+    "c": "Elsa"
+  },
+  "96": {
+    "t": "S'ils ont préparé vingt pièces d'or saintes et qu'on les traite encore de radins, cet employeur n'a vraiment pas de chance.",
+    "c": "Le vieux Rom"
+  },
+  "97": {
+    "t": "Gamin... T'as plus de cran que je pensais.",
+    "c": "Le vieux Rom"
+  },
+  "98": {
+    "t": "Non. Je peux payer exactement vingt pièces d'or saintes.",
+    "c": "Elsa"
+  },
+  "99": {
+    "t": "Qu'est-ce que ça veut dire ? Alors ce n'est même pas une négociation, si ?",
+    "c": "Elsa"
+  },
+  "100": {
+    "t": "Ha ! On ne fait pas ça pour le plaisir ! Et puis, tu crois que je suis assez insouciante pour me faire poignarder ?",
+    "c": "Felt"
+  },
+  "101": {
+    "t": "Ne dis pas des choses si gâtées. Bon, fais juste confiance à mon jugement et négocie avec assurance.",
+    "c": "Le vieux Rom"
+  },
+  "1": {
+    "t": "— Pour récupérer l'insigne, Subaru attend l'arrivée de Felt devant la maison des butins. Au bout d'un moment..."
+  },
+  "2": {
+    "t": "—Devant la maison de butin, le soir."
+  },
+  "3": {
+    "t": "Aïe, il va bientôt faire nuit. Cette gamine de Felt n'est toujours pas là ? Si elle ne se dépêche pas—",
+    "c": "Subaru"
+  },
+  "4": {
+    "t": "Hé, grand frère, qu'est-ce que tu fais dans un endroit comme ça ?",
+    "c": "???"
+  },
+  "5": {
+    "t": "Tu es juste en train de nous gêner, là.",
+    "c": "Felt"
+  },
+  "6": {
+    "t": "Felt !",
+    "c": "Subaru"
+  },
+  "7": {
+    "t": "Hein ? Tu es qui, toi ? Tu me connais ?",
+    "c": "Felt"
+  },
+  "8": {
+    "t": "Vous me connaissez ? J'attends votre arrivée depuis longtemps !",
+    "c": "Subaru"
+  },
+  "9": {
+    "t": "Plutôt, par hasard, vous ne me reconnaissez pas ?",
+    "c": "Subaru"
+  },
+  "10": {
+    "t": "—? Nous nous sommes déjà rencontrés ? En même temps, sauf si c'était une rencontre plutôt choquante, je n'ai pas le temps de me souvenir de chaque visage.",
+    "c": "Felt"
+  },
+  "11": {
+    "t": "C'était plutôt choquant, mais bon, ça n'a pas d'importance pour l'instant.",
+    "c": "Subaru"
+  },
+  "12": {
+    "t": "Ce qui importe, c'est que j'ai quelque chose à vous dire. Ça concerne l'insigne que vous avez volé. J'aimerais l'acheter, si possible.",
+    "c": "Subaru"
+  },
+  "13": {
+    "t": "...Heu, l'insigne ? Dans ce cas, d'accord. J'écouterai votre proposition.",
+    "c": "Felt"
+  },
+  "14": {
+    "t": "—Maison de butin, soirée."
+  },
+  "15": {
+    "t": "—Dès qu'ils furent entrés dans la boutique avec Felt, l'ancien servit à Subaru et à Felt chacun un verre de lait."
+  },
+  "16": {
+    "t": "Il ne m'aurait même pas donné un verre d'eau quand j'étais seul...",
+    "c": "Subaru"
+  },
+  "17": {
+    "t": "Le vieux Rom étant radin, ce n'est rien de nouveau, alors abandonnez l'idée.",
+    "c": "Felt"
+  },
+  "18": {
+    "t": "Alors, vous voulez cet insigne, n'est-ce pas ? Combien offrez-vous ?",
+    "c": "Felt",
+    "b": [
+      [
+        "Je n'ai pas d'argent",
+        "Honnêtement, je n'ai pas d'argent. Mais j'ai quelque chose qui peut être échangé contre de l'argent !"
+      ],
+      [
+        "J'ai des marchandises",
+        "Désolé, mais je suis à sec. Alors, comment on fait un échange par troc ?"
+      ]
+    ]
+  },
+  "19": {
+    "t": "Hein ? Ça veut dire quoi ça ?",
+    "c": "Felt"
+  },
+  "20": {
+    "t": "Attendez, attendez, attendez une seconde.",
+    "c": "Subaru"
+  },
+  "21": {
+    "t": "Regardez, j'ai sorti un outil magique qui fige le temps de toutes choses. Un 'téléphone portable' !",
+    "c": "Subaru"
+  },
+  "22": {
+    "t": "Qu'est-ce que c'est... ?",
+    "c": "Felt"
+  },
+  "23": {
+    "t": "Ancien Rom : Figer le temps de toutes choses... Vous commencez à dire des choses étranges à nouveau.",
+    "c": "Le vieux Rom",
+    "b": [
+      [
+        "Les surprendre",
+        "Ancien Rom : Mangez ça ! Tirade continue de neuf coups par seconde !"
+      ],
+      [
+        "Donner un avertissement",
+        "Ancien Rom : Je vais capturer votre temps, alors regardez ici ! Dis cheese !"
+      ]
+    ]
+  },
+  "24": {
+    "t": "W-quoi que ce soit que vous veniez de faire ! Ne faites pas de choses suspectes !",
+    "c": "Felt"
+  },
+  "25": {
+    "t": "Ancien Rom : Toi, essayez de me tuer ! Ne sous-estimez pas un vieux monsieur !",
+    "c": "Le vieux Rom"
+  },
+  "26": {
+    "t": "Désolé, désolé, je vous ai trop surpris. C'est inoffensif, alors calmez-vous, prenez une grande respiration, et regardez juste ça.",
+    "c": "Subaru"
+  },
+  "27": {
+    "t": "Ancien Rom : C'est... mon visage et celui de Felt. Quel tour de magie est-ce-ci ?",
+    "c": "Le vieux Rom"
+  },
+  "28": {
+    "t": "Vous ne m'avez pas dit ? J'ai utilisé cet outil pour couper votre temps et l'emprisonner dedans.",
+    "c": "Subaru"
+  },
+  "29": {
+    "t": "Ancien Rom : Je n'ai jamais vu ça auparavant... C'est quoi ça, un 'Météore' ?",
+    "c": "Le vieux Rom",
+    "b": [
+      [
+        "Confirmer",
+        "Ancien Rom : ...'Météore' ? C'est ainsi qu'on l'appelle ?"
+      ],
+      [
+        "Suivre le courant",
+        "Ancien Rom : Vous en avez entendu parler ! Oui, c'est ça ! Et alors, ça va en rapporter un bon prix, non ?"
+      ]
+    ]
+  },
+  "30": {
+    "t": "Ancien Rom : Je ne connais pas les détails, mais c'est un objet précieux que l'on ne voit pas tous les jours.",
+    "c": "Le vieux Rom"
+  },
+  "31": {
+    "t": "Vieux Rom, un 'Météore', voulez-vous dire *cet* objet ?",
+    "c": "Felt"
+  },
+  "32": {
+    "t": "Ancien Rom : En effet. C'est un outil qui permet même à ceux qui ne sont pas des mages — ceux dont les portes ne sont pas ouvertes — d'utiliser la magie.",
+    "c": "Le vieux Rom"
+  },
+  "33": {
+    "t": "—L'apparition de Felt et l'acceptation du 'téléphone portable' comme 'Météore' précieux semblaient faire avancer l'échange par troc, mais..."
+  },
+  "34": {
+    "t": "—Maison de butin, soirée."
+  },
+  "35": {
+    "t": "Ancien Rom : Même pour moi, c'est la première fois que je manipule un 'Météore'...",
+    "c": "Le vieux Rom"
+  },
+  "36": {
+    "t": "Ancien Rom : Pour le dire simplement, il n'y a pas photo. Cet insigne vaut beaucoup d'argent, mais il n'y a aucun doute que le 'Météore' rapportera beaucoup plus cher.",
+    "c": "Le vieux Rom"
+  },
+  "37": {
+    "t": "Vraiment !?",
+    "c": "Felt"
+  },
+  "38": {
+    "t": "Alors c'est acté. J'échangerai ce 'téléphone portable' contre l'insigne ! Oui ! Transaction conclue !",
+    "c": "Subaru"
+  },
+  "39": {
+    "t": "Non, pas encore.",
+    "c": "Felt",
+    "b": [
+      [
+        "Avide",
+        "Vous essayez de vous prendre ma tête ? Même si je suis suspendu à l'envers, rien d'autre ne sortira."
+      ],
+      [
+        "Incrédule",
+        "Hé, hé, ne me dites pas que vous doutez de l'évaluation du vieux Rom ?"
+      ]
+    ]
+  },
+  "40": {
+    "t": "Je ne suis pas avide. C'est autre chose, une simple affaire.",
+    "c": "Felt"
+  },
+  "41": {
+    "t": "En d'autres termes, vous n'êtes pas le seul avec qui je négocie.",
+    "c": "Felt"
+  },
+  "42": {
+    "t": "Vous n'êtes pas le seul à négocier... ?",
+    "c": "Subaru"
+  },
+  "43": {
+    "t": "À la base, j'ai volé cet insigne parce qu'on m'a demandé de le faire.",
+    "c": "Felt",
+    "b": [
+      [
+        "Surpris",
+        "Sérieux ? Donc la demande de vol était un engagement préalable..."
+      ],
+      [
+        "Provocateur",
+        "Une demande... ne pouvez-vous pas l'annuler ? Vous savez, inventer une excuse ou quelque chose comme ça."
+      ]
+    ]
+  },
+  "44": {
+    "t": "C'est comme ça. Pour moi, ça veut juste dire une personne de plus à négocier.",
+    "c": "Felt"
+  },
+  "45": {
+    "t": "En résumé, vous allez le vendre au plus offrant, n'est-ce pas ? Vous avez une vraie tête pour les affaires. ...Alors, Vieux Rom, quelles sont mes chances ?",
+    "c": "Subaru"
+  },
+  "46": {
+    "t": "Ancien Rom : Ça dépend de combien Felt a accepté de accepter de ce client.",
+    "c": "Le vieux Rom"
+  },
+  "47": {
+    "t": "Pour autant que cela arrive, l'échange est contre dix pièces d'or sacré.",
+    "c": "Felt",
+    "b": [
+      [
+        "Valeur des pièces d'or sacré",
+        "Dix pièces d'or sacré... Je ne suis pas vraiment sûr du taux du marché..."
+      ],
+      [
+        "Valeur de l'insigne",
+        "C'est beaucoup pour le prix de vente de cet insigne ?"
+      ]
+    ]
+  },
+  "48": {
+    "t": "Ancien Rom : Contrairement aux pièces d'or en circulation, les pièces d'or sacré sont faites d'un métal sacré rare. Donc leur valeur est environ le double d'une pièce d'or régulière.",
+    "c": "Le vieux Rom"
+  },
+  "49": {
+    "t": "Ugh, l'équivalent de vingt pièces d'or... Au fait, quel est le prix de vente de cet insigne...",
+    "c": "Subaru"
+  },
+  "50": {
+    "t": "Ancien Rom : Si c'était moi, je dirais quatre ou cinq pièces d'or, bien qu'il y ait une possibilité qu'on le fasse baisser à trois.",
+    "c": "Le vieux Rom"
+  },
+  "102": {
+    "t": "Pas un extérieur ? Que voulez-vous dire par là exactement ?",
+    "c": "Femme en noir"
+  },
+  "103": {
+    "t": "Il y a une façon de faire les choses, vous savez ? Pour ma part, si ce 'Météore' se vend plus cher que cet insigne, c'est un gain-gain.",
+    "c": "Felt"
+  },
+  "104": {
+    "t": "Je n'aurais jamais à douter du Vieux Rom. J'admets que ce 'Météore' du vôud vaut de l'argent. Mais ce n'est pas le point.",
+    "c": "Felt"
+  },
+  "105": {
+    "t": "Ancien Rom : Hmm, en effet, c'est assez rare. Il n'y a aucun doute qu'il se vendra à un prix élevé.",
+    "c": "Le vieux Rom"
+  },
+  "106": {
+    "t": "Ancien Rom : W-whoa !?",
+    "c": "Le vieux Rom"
+  },
+  "107": {
+    "t": "Whoa ! Quel bruit ! C'est éblouissant !",
+    "c": "Felt"
+  },
+  "108": {
+    "t": "Échange par troc ? Je n'accepterai rien d'autre que du cash.",
+    "c": "Felt"
+  }
+}

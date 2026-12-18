@@ -4,7 +4,7 @@ The Android launcher installs and updates the ReCollectioN viewer, fonts, and En
 
 ## Install on a phone
 
-1. Install `ReCollectioN-Android-0.2.22.apk` (or update over a previous install) to keep your installed game files and saves. Android 8 or later and an up-to-date Android System WebView are required. Keep the same signing key when updating between builds.
+1. Install `ReCollectioN-Android-0.2.23.apk` (or update over a previous install) to keep your installed game files and saves. Android 8 or later and an up-to-date Android System WebView are required. Keep the same signing key when updating between builds.
 2. Open **ReCollectioN**, tap **More ▾ → Choose game folder**, and select your local extracted `viewer/public` folder to import it into local app storage for offline play.
 3. Tap **Install** (or **Update**) to install and verify the ReCollectioN viewer, fonts, localization add-on, and any newer Android APK update directly inside the app (preserving saves and game data). Setup runs in a foreground notification service with a **Cancel** button, so switching apps briefly does not drop progress.
 4. Tap **Play** once setup finishes. Android Back opens or closes the in-game menu during a scene, returns to the previous in-game screen elsewhere, and opens the launcher from the game's home screen. **Check for updates** checks for newer localization add-on and APK updates. An existing installation can still play without visiting the update server.
@@ -22,4 +22,4 @@ Use Android Back to return to the launcher if the viewer is unresponsive. **Resu
 
 ## Build on Windows
 
-Run `.\android\Build-Debug.ps1 -ViewerVersion 0.5.2` from the repository root. It uses JDK 11 and Android SDK Platform / Build Tools 31. Override `-Sdk` or `-Jdk` if they are installed elsewhere. For signed release builds, pass `-Release -Keystore <path> -KeyAlias <alias>` (passwords via `-KeystorePass`/`-KeyPass` or `RECOLLECTION_KS_PASS`/`RECOLLECTION_KEY_PASS`). The builder downloads checksum-pinned build tools and dependencies into `out/`, bundles library notices, and generates an APK and `.sha256` file. The default debug signing key is kept in the developer's Android profile outside the repository.
+Run `.\android\Build-Debug.ps1 -ViewerVersion 0.6.0` from the repository root. It uses JDK 11 and Android SDK Platform / Build Tools 31. Override `-Sdk` or `-Jdk` if they are installed elsewhere. For signed release builds, pass `-Release -Keystore <path> -KeyAlias <alias>` (passwords via `-KeystorePass`/`-KeyPass` or `RECOLLECTION_KS_PASS`/`RECOLLECTION_KEY_PASS`). The builder downloads checksum-pinned build tools and dependencies into `out/`, bundles library notices, and generates an APK and `.sha256` file. The default debug signing key is kept in the developer's Android profile outside the repository.

@@ -1,0 +1,1244 @@
+{
+  "98": {
+    "t": "…………",
+    "c": "Homme au visage sévère"
+  },
+  "185": {
+    "t": "――――。",
+    "c": "Subaru"
+  },
+  "292": {
+    "t": "…………",
+    "c": "Subaru"
+  },
+  "1": {
+    "t": "—Jours passés à vendre de la « mayonnaise » aux côtés d'Otto. Au milieu de tout cela, Subaru sentit son lien avec Otto se renforcer."
+  },
+  "2": {
+    "t": "—Quartier pauvre, de jour"
+  },
+  "3": {
+    "t": "Comment ça se passe par ici ?",
+    "c": "Garde blindé"
+  },
+  "4": {
+    "t": "Pas de problème particulier.",
+    "c": "Collègue garde"
+  },
+  "5": {
+    "t": "Très bien, alors faisons une dernière ronde et on arrêtera là pour aujourd'hui.",
+    "c": "Garde blindé"
+  },
+  "6": {
+    "t": "Compris.",
+    "c": "Collègue garde"
+  },
+  "7": {
+    "t": "Je dois faire un rapport à Natsuki-san...",
+    "c": "Otto"
+  },
+  "8": {
+    "t": "—Calèche d'Otto, de jour"
+  },
+  "9": {
+    "t": "Hein ? Des gardes patrouillent dans le quartier pauvre ?",
+    "c": "Subaru"
+  },
+  "10": {
+    "t": "Oui. Il semblerait que les patrouilles aient été renforcées.",
+    "c": "Otto"
+  },
+  "11": {
+    "t": "Ils disent que la « mayonnaise » perturbe l'ordre public dans le quartier pauvre, ou un truc dans le genre...",
+    "c": "Otto"
+  },
+  "12": {
+    "t": "La mayonnaise est innocente ! Enfin, est-ce un crime d'être trop délicieuse... !?",
+    "c": "Subaru"
+  },
+  "13": {
+    "t": "Quoi qu'il en soit, nous devrions probablement cesser le commerce dans les rues.",
+    "c": "Otto"
+  },
+  "14": {
+    "t": "C'est vrai. Mais dans ce cas, il nous faut trouver un vrai partenaire commercial.",
+    "c": "Subaru"
+  },
+  "15": {
+    "t": "Ou peut-être embaucher un vendeur... Non, un commercial pour écouler le stock...",
+    "c": "Subaru"
+  },
+  "16": {
+    "t": "Si on passe par un commercial, la méthode de fabrication ne fuit pas, ce qui te tracassait, n'est-ce pas ?",
+    "c": "Subaru"
+  },
+  "17": {
+    "t": "Oui, c'est vrai, mais...",
+    "c": "Otto"
+  },
+  "18": {
+    "t": "Natsuki-san, est-ce que tu as seulement des contacts dans la vente ?",
+    "c": "Otto",
+    "b": [
+      [
+        "Répondre avec fierté",
+        "Haha, laisse ça entre mes mains !"
+      ],
+      [
+        "Répondre avec anxiété",
+        "Un peu ? Peut-être pas ?"
+      ]
+    ]
+  },
+  "19": {
+    "t": "C'est incroyable. Depuis quand tu as de telles relations ?",
+    "c": "Otto"
+  },
+  "20": {
+    "t": "Ahem... Bon, de toute façon, fais-moi confiance.",
+    "c": "Subaru"
+  },
+  "21": {
+    "t": "—Avec la répression accrue dans le quartier pauvre, Subaru et les autres peinent à écouler la « mayonnaise ». Ils décident d'embaucher un commercial, mais..."
+  },
+  "22": {
+    "t": "—Maison du Loot, de jour"
+  },
+  "23": {
+    "t": "Alors ? Avec quel front tu oses te montrer devant nous, frangin ?",
+    "c": "Felt"
+  },
+  "24": {
+    "t": "Oh, aller... Felt et moi, on est amis, non ?",
+    "c": "Subaru"
+  },
+  "25": {
+    "t": "T'avais pas dit que tu ne voulais plus jamais revoir cette tête ?",
+    "c": "Felt"
+  },
+  "26": {
+    "t": "N-Natsuki-san ? Ce n'est pas ce qu'on avait dit...",
+    "c": "Otto"
+  },
+  "27": {
+    "t": "Je suis en pleine négociation, alors la ferme et attends sagement.",
+    "c": "Subaru"
+  },
+  "28": {
+    "t": "Négociations ? On n'a aucune intention de négocier !",
+    "c": "Felt"
+  },
+  "29": {
+    "t": "T'es bien remontée... Et puis, je négocie avec le vieux Rom, pas avec toi.",
+    "c": "Subaru"
+  },
+  "30": {
+    "t": "Tu as déjà causé assez d'ennuis au vieux Rom !",
+    "c": "Felt"
+  },
+  "31": {
+    "t": "Dis-le-lui aussi, vieux Rom !",
+    "c": "Felt"
+  },
+  "32": {
+    "t": "Calme-toi, Felt. On dirait qu'il est venu ici avec une certaine détermination.",
+    "c": "Le vieux Rom"
+  },
+  "33": {
+    "t": "Pour l'instant, je vais au moins l'écouter.",
+    "c": "Le vieux Rom"
+  },
+  "34": {
+    "t": "Vieux Rom, tu es sérieux !?",
+    "c": "Felt"
+  },
+  "35": {
+    "t": "Alors, quel vent t'amène ici ?",
+    "c": "Le vieux Rom"
+  },
+  "36": {
+    "t": "Héhé, en fait... Otto, sors la marchandise.",
+    "c": "Subaru"
+  },
+  "37": {
+    "t": "Oui !",
+    "c": "Otto"
+  },
+  "38": {
+    "t": "Hmm ?",
+    "c": "Le vieux Rom"
+  },
+  "39": {
+    "t": "Qu'est-ce que c'est ? Tu ne nous ramènes pas un truc bizarre, j'espère ?",
+    "c": "Felt"
+  },
+  "40": {
+    "t": "Attends, hé, ça !",
+    "c": "Felt"
+  },
+  "41": {
+    "t": "C'est de la « mayonnaise » !!",
+    "c": "Felt"
+  },
+  "42": {
+    "t": "Quoi ? De la « mayonnaise », tu dis ? Serait-ce la fameuse « mayonnaise » ?",
+    "c": "Le vieux Rom"
+  },
+  "43": {
+    "t": "O-Ouais... J'en ai déjà vu, pas de doute.",
+    "c": "Felt"
+  },
+  "44": {
+    "t": "Je veux que tu me présentes un commercial pour m'aider à écouler ça.",
+    "c": "Subaru"
+  },
+  "45": {
+    "t": "Vieux Rom, tu dois bien connaître une ou deux personnes dans ce milieu, non ?",
+    "c": "Subaru"
+  },
+  "46": {
+    "t": "L'écouler ? Où est-ce que tu as déniché un truc pareil ?",
+    "c": "Felt"
+  },
+  "47": {
+    "t": "Où ? C'est nous qui le fabriquons.",
+    "c": "Subaru"
+  },
+  "48": {
+    "t": "Pensez donc... C'était vous qui fabriquiez la fameuse « mayonnaise » !",
+    "c": "Le vieux Rom"
+  },
+  "49": {
+    "t": "J-Je suis surprise. Tu faisais un truc pareille ?",
+    "c": "Felt"
+  },
+  "50": {
+    "t": "Je pensais que tu crèverais dans un fossé rapidement, mais tu as la vie dure, frangin.",
+    "c": "Felt"
+  },
+  "51": {
+    "t": "Tu me fais un compliment ou tu m'insultes, faudrait savoir ?!",
+    "c": "Subaru"
+  },
+  "52": {
+    "t": "Mais pourquoi t'as besoin de renfort maintenant ? Et d'un revendeur en plus... Tu devrais te faire plein de fric sans tout ça, non ?",
+    "c": "Felt"
+  },
+  "53": {
+    "t": "Eh bien, la répression dans le quartier pauvre s'est durcie, alors...",
+    "c": "Otto"
+  },
+  "54": {
+    "t": "Je vois. En effet, dans la situation actuelle, vendre dans la rue n'est guère judicieux.",
+    "c": "Le vieux Rom"
+  },
+  "55": {
+    "t": "Attends, cette répression... c'est de votre faute ?!",
+    "c": "Felt"
+  },
+  "56": {
+    "t": "Grâce à vous, bosser est devenu un vrai calvaire !",
+    "c": "Felt"
+  },
+  "57": {
+    "t": "On est dans le pétrin aussi, tu sais !",
+    "c": "Subaru"
+  },
+  "58": {
+    "t": "Bref, c'est pour ça qu'on doit trouver un vrai partenaire commercial ou embaucher un revendeur.",
+    "c": "Subaru"
+  },
+  "59": {
+    "t": "Sauf que trouver un partenaire est difficile, et je n'ai personne de confiance à embaucher.",
+    "c": "Subaru"
+  },
+  "60": {
+    "t": "Du coup, je me suis dit que je pouvais demander au vieux Rom, qui a le plus large réseau et semble être la personne la plus digne de confiance que je connaisse, de me présenter un revendeur.",
+    "c": "Subaru"
+  },
+  "61": {
+    "t": "Vu comment on s'est quittés, je m'étonne que tu aies osé pointer le bout de ton nez ici.",
+    "c": "Felt"
+  },
+  "62": {
+    "t": "Tu as un sacré toupet, non ?",
+    "c": "Felt"
+  },
+  "63": {
+    "t": "Je n'avais nulle part où aller, je n'avais pas le choix.",
+    "c": "Subaru"
+  },
+  "64": {
+    "t": "En plus, je m'en voulais d'avoir causé des ennuis à vous deux.",
+    "c": "Subaru"
+  },
+  "65": {
+    "t": "Mais sur le moment, je n'avais aucun moyen d'y remédier.",
+    "c": "Subaru"
+  },
+  "66": {
+    "t": "On dirait que tu as les moyens maintenant, hein ?",
+    "c": "Felt"
+  },
+  "67": {
+    "t": "Ouais, carrément ! Otto !",
+    "c": "Subaru"
+  },
+  "68": {
+    "t": "Oui !",
+    "c": "Otto"
+  },
+  "69": {
+    "t": "C-C'est quoi cette somme astronomique ?!",
+    "c": "Le vieux Rom"
+  },
+  "70": {
+    "t": "Des frais d'agence. Et ça inclut un dédommagement pour les ennuis.",
+    "c": "Subaru"
+  },
+  "71": {
+    "t": "En échange, je veux que tu me présentes un revendeur.",
+    "c": "Subaru"
+  },
+  "72": {
+    "t": "Hé, hé, hé, hé... Vous vous faites combien, au juste ?",
+    "c": "Felt"
+  },
+  "73": {
+    "t": "Considérez ça comme un investissement de départ. Même si c'était un gros sacrifice pour nous.",
+    "c": "Otto"
+  },
+  "74": {
+    "t": "Vous... vous avez l'air d'avoir trouvé un bon partenaire.",
+    "c": "Le vieux Rom"
+  },
+  "75": {
+    "t": "Hé, arrête. On n'est que des inconnus qui travaillent ensemble, c'est tout.",
+    "c": "Subaru"
+  },
+  "76": {
+    "t": "Et ça, tu le dis à ton complice ?!",
+    "c": "Otto"
+  },
+  "77": {
+    "t": "Je plaisante, je plaisante. ...Enfin, probably.",
+    "c": "Subaru"
+  },
+  "78": {
+    "t": "Ne me mettez pas stressé, je vous en prie ! Quand tout se passe trop bien, ce n'est pas moi... c'est terrifiant, en réalité !",
+    "c": "Otto"
+  },
+  "79": {
+    "t": "Ce type... il n'est simplement pas habitué au bonheur... !",
+    "c": "Subaru"
+  },
+  "80": {
+    "t": "Très bien, je comprends. Je connais quelqu'un qui pourra répondre à vos exigences.",
+    "c": "Le vieux Rom"
+  },
+  "81": {
+    "t": "Je vous le présenterai.",
+    "c": "Le vieux Rom"
+  },
+  "82": {
+    "t": "Ah ! Tu es un vrai sauveur, vieux Rom !",
+    "c": "Subaru"
+  },
+  "83": {
+    "t": "Ce n'est rien. J'ai reçu ce qui me revenait, je dois donc jouer mon rôle.",
+    "c": "Le vieux Rom"
+  },
+  "84": {
+    "t": "Felt, ça te convient, n'est-ce pas ?",
+    "c": "Le vieux Rom"
+  },
+  "85": {
+    "t": "Eh bien, je ne suis pas ravie, mais vu la somme astronomique que vous avez payée, je vais bien devoir laisser passer.",
+    "c": "Felt"
+  },
+  "86": {
+    "t": "Du coup, je suppose que la glace est enfin fondue.",
+    "c": "Subaru"
+  },
+  "87": {
+    "t": "Cela dit, ça ne va pas plus loin. Le reste des négociations vous regarde.",
+    "c": "Le vieux Rom"
+  },
+  "88": {
+    "t": "C'est là que j'interviens.",
+    "c": "Otto"
+  },
+  "89": {
+    "t": "Ouais ! Je compte sur toi, Otto !",
+    "c": "Subaru"
+  },
+  "90": {
+    "t": "— Bidonville, soirée"
+  },
+  "91": {
+    "t": "Pourtant, le vieux Rom nous menaçait, alors je m'attendais à autre chose...",
+    "c": "Subaru"
+  },
+  "92": {
+    "t": "Les négociations avec le chef du marchand se sont bien passées, et la pénurie de vendeurs est résolue. Tout se passe à merveille, Natsuki-san.",
+    "c": "Otto"
+  },
+  "93": {
+    "t": "Arrête, Otto. Dire de telles choses n'est que chercher ennuis.",
+    "c": "Subaru"
+  },
+  "94": {
+    "t": "C'est le schéma où quelque chose de mauvais est inévitable.",
+    "c": "Subaru"
+  },
+  "95": {
+    "t": "Oh, tu as soudain le cafard ? Tu es étonnamment lâche, Natsuki-san.",
+    "c": "Otto"
+  },
+  "96": {
+    "t": "Non, c'est juste d'après mon expérience passée...",
+    "c": "Subaru"
+  },
+  "97": {
+    "t": "Allez ! Au lieu de penser aux choses mauvaises, pensons aux bonnes.",
+    "c": "Otto"
+  },
+  "99": {
+    "t": "Le vieux Rom les a présentés à un marchand. Les ventes de « mayonnaise » marchent bien, mais..."
+  },
+  "100": {
+    "t": "— Banlieue des bidonvilles, jour"
+  },
+  "101": {
+    "t": "Comme prévu, avoir un marchand change tout !",
+    "c": "Subaru"
+  },
+  "152": {
+    "t": "T-tu es idiot ! Tu crois vraiment que je te laisserais tomber et que je courrais ?!",
+    "c": "Subaru"
+  },
+  "153": {
+    "t": "Il est impossible qu'on s'échappes tous les deux ! Alors, au moins toi, Natsuki-san !!",
+    "c": "Otto"
+  },
+  "154": {
+    "t": "Comme si je pouvais faire ça !!",
+    "c": "Subaru"
+  },
+  "155": {
+    "t": "Espèce de bâtard, tu m'— lâche-moi !",
+    "c": "Homme corpulent"
+  },
+  "156": {
+    "t": "Jamais ! Natsuki-san, je vous en prie, courez !!",
+    "c": "Otto"
+  },
+  "157": {
+    "t": "Ugh... !",
+    "c": "Subaru"
+  },
+  "158": {
+    "t": "(À ce rythme, on tombe tous les deux. Dans ce cas, le mieux est que l'un de nous s'échappe.)",
+    "c": "Subaru"
+  },
+  "159": {
+    "t": "(Je sais, je sais bien, mais...)",
+    "c": "Subaru"
+  },
+  "160": {
+    "t": "Natsuki-san— !",
+    "c": "Otto"
+  },
+  "161": {
+    "t": "M-mon Dieu— !!",
+    "c": "Subaru"
+  },
+  "162": {
+    "t": "Bon sang, attends ! Tu fais quoi ? Courrez après lui !",
+    "c": "Homme corpulent"
+  },
+  "163": {
+    "t": "Je ne vous laisserai pas le poursuivre !",
+    "c": "Otto"
+  },
+  "164": {
+    "t": "Ce type nous barre la route ! Lâche-moi ! Lâche-moi, espèce de— !!",
+    "c": "Homme au visage sévère"
+  },
+  "165": {
+    "t": "—Un coin de rue de la Capitale royale, en journée"
+  },
+  "166": {
+    "t": "Haa, haa, haa...",
+    "c": "Subaru"
+  },
+  "167": {
+    "t": "Est-ce que j'ai... perdu les hommes ?",
+    "c": "Subaru"
+  },
+  "168": {
+    "t": "Non, c'est grâce à Otto qui les a retenus.",
+    "c": "Subaru"
+  },
+  "169": {
+    "t": "Otto...",
+    "c": "Subaru"
+  },
+  "170": {
+    "t": "Qu'est-ce que je fais maintenant ? Je retourne là-bas ?",
+    "c": "Subaru"
+  },
+  "171": {
+    "t": "Non, à quoi ça servirait ?",
+    "c": "Subaru"
+  },
+  "172": {
+    "t": "Otto a risqué sa vie pour me faire échapper, alors si je rentre comme ça, tout sera pour rien...",
+    "c": "Subaru"
+  },
+  "173": {
+    "t": "Si, mais même ainsi, comment pourrais-je l'abandonner !",
+    "c": "Subaru"
+  },
+  "174": {
+    "t": "C'est mon partenaire. Un ami important que je me suis fait dans ce monde.",
+    "c": "Subaru"
+  },
+  "175": {
+    "t": "Il n'y a aucun moyen que je l'abandonne comme ça... !",
+    "c": "Subaru"
+  },
+  "176": {
+    "t": "Mais que puis-je faire ? Ils disent que l'adversaire, c'est le chef des bidonvilles.",
+    "c": "Subaru"
+  },
+  "177": {
+    "t": "Il ne fait aucun doute que ce ne sont pas des gens assez polis pour écouter, même si je m'inclinais et que je suppliais...",
+    "c": "Subaru"
+  },
+  "178": {
+    "t": "Comment négocier avec eux ?",
+    "c": "Subaru",
+    "b": [
+      [
+        "Comment faire de la mayo",
+        "Je suppose que je n'ai pas le choix, sinon leur apprendre à faire de la mayonnaise..."
+      ],
+      [
+        "Leur payer de l'argent",
+        "Existe-t-il un moyen de régler ça avec de l'argent ?"
+      ]
+    ]
+  },
+  "179": {
+    "t": "Non, non. Ce serait exactement ce qu'ils attendent.",
+    "c": "Subaru"
+  },
+  "180": {
+    "t": "Bon sang, j'ai toujours laissé les négociations à Otto.",
+    "c": "Subaru"
+  },
+  "181": {
+    "t": "Si j'avais su que ça arriverait, j'aurais dû étudier la négociation plus sérieusement.",
+    "c": "Subaru"
+  },
+  "182": {
+    "t": "Dans des moments comme celui-là, je déteste vraiment mon ignorance...",
+    "c": "Subaru"
+  },
+  "183": {
+    "t": "Il n'y a vraiment rien que je puisse faire ? Pour récupérer Otto, pour m'asseoir à la table des négociations avec eux...",
+    "c": "Subaru"
+  },
+  "184": {
+    "t": "Rien à faire... Je n'ai aucune relation avec des gens comme ça...",
+    "c": "Subaru"
+  },
+  "186": {
+    "t": "Attends, une seconde. Si j'en ai pas, est-ce que je ne peux pas m'en créer ?",
+    "c": "Subaru"
+  },
+  "187": {
+    "t": "Un moyen de retourner la situation et de contrer ces types...",
+    "c": "Subaru"
+  },
+  "188": {
+    "t": "C'est un pari, mais... peu importe. Si je reste comme ça, je vais perdre de toute façon.",
+    "c": "Subaru"
+  },
+  "189": {
+    "t": "Dans ce cas, n'importe quel pari vaut la peine d'être tenté— !",
+    "c": "Subaru"
+  },
+  "190": {
+    "t": "—Ciblé par le chef des bidonvilles, Subaru finit par s'échapper seul. Cependant, incapable d'abandonner Otto, Subaru..."
+  },
+  "191": {
+    "t": "—Un café de la Capitale royale, en journée"
+  },
+  "192": {
+    "t": "Eh bien, au sujet de cette rencontre, je suis vraiment...",
+    "c": "Subaru"
+  },
+  "193": {
+    "t": "Ce n'est pas grave, ce n'est pas grave. Inutile de tant de formalités.",
+    "c": "Fille aux cheveux violets"
+  },
+  "194": {
+    "t": "(C'est la tête de la Compagnie commerciale Hoshin, Anastasia Hoshin...)",
+    "c": "Subaru"
+  },
+  "195": {
+    "t": "(Je ne pensais pas vraiment qu'elle m'écouterait quand j'ai décidé d'aller la voir sur un coup de tête. J'étais prêt à me faire renvoyer à la porte...)",
+    "c": "Subaru"
+  },
+  "196": {
+    "t": "Alors ? Allons droit au but, peux-tu me montrer l'original ?",
+    "c": "Anastasia"
+  },
+  "197": {
+    "t": "Ah, oui...",
+    "c": "Subaru"
+  },
+  "198": {
+    "t": "Oh ma foi, alors c'est ça, la « mayonnaise »... Elle est difficile à obtenir, même dans la Capitale royale, alors j'étais très curieuse.",
+    "c": "Anastasia"
+  },
+  "199": {
+    "t": "Natsuki-kun, c'était ça, ton nom ? Où diable as-tu appris une chose pareille ?",
+    "c": "Anastasia"
+  },
+  "200": {
+    "t": "C-ça n'a pas d'importance où je l'ai apprise... Je veux dire, ça n'a pas d'importance.",
+    "c": "Subaru"
+  },
+  "201": {
+    "t": "Tu n'es pas obligée de te forcer à parler de cette manière, tu sais ? Ici, on négocie en égal, et toi et moi sommes sur un pied d'égalité.",
+    "c": "Anastasia"
+  },
+  "202": {
+    "t": "O-oh, je vois. Ça me soulage beaucoup.",
+    "c": "Subaru"
+  },
+  "203": {
+    "t": "Bref, tout ce que je peux offrir, c'est la recette de la mayonnaise.",
+    "c": "Subaru"
+  },
+  "204": {
+    "t": "L'essentiel, c'est la recette elle-même, la source n'a pas vraiment d'importance, non?",
+    "c": "Subaru"
+  },
+  "205": {
+    "t": "Bon, je suppose. J'étais juste un peu curieuse, c'est tout.",
+    "c": "Anastasia"
+  },
+  "206": {
+    "t": "Alors, en échange de m'apprendre à faire de la 'mayonnaise', qu'est-ce que tu me demandes, Subaru?",
+    "c": "Anastasia"
+  },
+  "207": {
+    "t": "—Je veux sauver Otto. S'il te plaît, prête-moi ton aide ! Je t'en prie !",
+    "c": "Subaru"
+  },
+  "208": {
+    "t": "J'admire ta détermination, mais un marchand ne doit pas baisser la tête aussi facilement.",
+    "c": "Anastasia"
+  },
+  "209": {
+    "t": "Si tu fais ça, les gens vont juste profiter de toi, tu sais?",
+    "c": "Anastasia"
+  },
+  "210": {
+    "t": "Je t'en prie, mais montrer ma sincérité est ma priorité en ce moment. Je baisserais la tête autant de fois que nécessaire.",
+    "c": "Subaru"
+  },
+  "211": {
+    "t": "Être aussi sérieux pourrait te faire échouer en tant que marchand, mais en tant que personne, je le trouve plutôt sympathique.",
+    "c": "Anastasia"
+  },
+  "212": {
+    "t": "Mais ta demande... en considérant qui nous avons en face, ça ressemble à un vrai casse-tête.",
+    "c": "Anastasia"
+  },
+  "213": {
+    "t": "Même pour toi, Anastasia-san?",
+    "c": "Subaru"
+  },
+  "214": {
+    "t": "Une fois qu'ils réaliseront que l'otage a de la valeur, ils essaieront probablement de nous presser pour tout ce qu'ils peuvent.",
+    "c": "Anastasia"
+  },
+  "215": {
+    "t": "Tu n'as pas l'intention de compromettre pour le bien de ton ami, n'est-ce pas?",
+    "c": "Anastasia"
+  },
+  "216": {
+    "t": "Compromis ? Comme quoi ?",
+    "c": "Subaru"
+  },
+  "217": {
+    "t": "Par exemple, manquant un membre ou deux, ou peut-être manquant tout ce qui est au-dessus du cou...",
+    "c": "Anastasia"
+  },
+  "218": {
+    "t": "C'est complètement contre-productif ! Bien sûr, je dois le ramener en un seul morceau !",
+    "c": "Subaru"
+  },
+  "219": {
+    "t": "Je plaisantais, mais c'est le principe. Tant qu'ils l'ont, les négociations dépendent entièrement de leurs exigences, n'est-ce pas ?",
+    "c": "Anastasia"
+  },
+  "220": {
+    "t": "Putain ! Alors que dois-je faire... ?",
+    "c": "Subaru"
+  },
+  "221": {
+    "t": "Eh bien, ne sois pas aussi abattu. C'est bon, ton choix était le bon.",
+    "c": "Anastasia"
+  },
+  "222": {
+    "t": "Puisque tu m'as choisie et que tu as joué ta meilleure carte, je dois à la hauteur.",
+    "c": "Anastasia"
+  },
+  "223": {
+    "t": "Hein ? Mais tu as dit que les négociations étaient impossibles...",
+    "c": "Subaru"
+  },
+  "224": {
+    "t": "J'ai dit que ce serait difficile, mais je n'ai jamais dit que c'était impossible.",
+    "c": "Anastasia"
+  },
+  "225": {
+    "t": "Bien que, gérer correctement ce genre d'adversaire soit une perte de temps, et je n'ai aucune intention de le faire de toute façon.",
+    "c": "Anastasia"
+  },
+  "226": {
+    "t": "Um... ? Alors que comptes-tu faire ?",
+    "c": "Subaru"
+  },
+  "227": {
+    "t": "C'est évident. —U-s-e f-o-r-c-e.",
+    "c": "Anastasia"
+  },
+  "228": {
+    "t": "Hein ?",
+    "c": "Subaru"
+  },
+  "229": {
+    "t": "—Contour du bidonville, journée"
+  },
+  "230": {
+    "t": "Raaaaah !",
+    "c": "Ricardo"
+  },
+  "231": {
+    "t": "Ugyaaaaaaah !",
+    "c": "Homme corpulent"
+  },
+  "232": {
+    "t": "Gyahiiiiii !",
+    "c": "Homme élancé"
+  },
+  "233": {
+    "t": "Otto ! Tu vas bien ?",
+    "c": "Subaru"
+  },
+  "234": {
+    "t": "N-Natsuki-san ? Pourquoi... ?",
+    "c": "Otto"
+  },
+  "235": {
+    "t": "Quoi ? 'Pourquoi' ? Je suis venu te sauver, c'est évident !",
+    "c": "Subaru"
+  },
+  "236": {
+    "t": "Je t'en remercie, mais... comment ? Et surtout, qui sont ces gens ?",
+    "c": "Otto"
+  },
+  "237": {
+    "t": "Ah, ce sont les 'Iron Fang', le groupe de mercenaires privé d'Anastasia-san de la Hoshin Trading Company.",
+    "c": "Subaru"
+  },
+  "238": {
+    "t": "'Iron Fang' !?",
+    "c": "Otto"
+  },
+  "239": {
+    "t": "La célèbre 'Iron Fang' ? Natsuki-san, comment as-tu connu Anastasia-san ?",
+    "c": "Otto"
+  },
+  "240": {
+    "t": "Désolé de faire ça sans te demander ton avis. En fait, je les ai fait aider en leur apprenant à faire de la mayonnaise.",
+    "c": "Subaru"
+  },
+  "241": {
+    "t": "Eeeeh !?",
+    "c": "Otto"
+  },
+  "242": {
+    "t": "Natsuki-san, comment as-tu pu... Pour quelqu'un comme moi...",
+    "c": "Otto"
+  },
+  "243": {
+    "t": "Ne dis pas 'quelqu'un comme moi'. C'est parce que c'est pour toi.",
+    "c": "Subaru"
+  },
+  "244": {
+    "t": "Comparé à ta vie, une recette de mayonnaise est un petit prix à payer.",
+    "c": "Subaru"
+  },
+  "245": {
+    "t": "Recommencons à zéro.",
+    "c": "Subaru"
+  },
+  "246": {
+    "t": "Na-Na-Natsukiiii-saaaaan !!",
+    "c": "Otto"
+  },
+  "247": {
+    "t": "Idiot ! Ne t'essuie le nez sur moi !!",
+    "c": "Subaru"
+  },
+  "248": {
+    "t": "Waaaaaaah !!",
+    "c": "Otto"
+  },
+  "249": {
+    "t": "—Grâce à l'aide d'Anastasia, Subaru réussit à sauver Otto. Cependant, le prix à payer était élevé..."
+  },
+  "250": {
+    "t": "—District commercial du Royal Capital, journée"
+  },
+  "251": {
+    "t": "Venez venez ! C'est la sauce tartare qui est à la mode ces temps-ci !",
+    "c": "Subaru"
+  },
+  "252": {
+    "t": "C'est délicieux avec des légumes, et encore mieux avec des fritures !",
+    "c": "Subaru"
+  },
+  "253": {
+    "t": "La 'Sauce tartare' marche pas mal, n'est-ce pas ?",
+    "c": "Otto"
+  },
+  "254": {
+    "t": "Sans doute ! Bon, Anastasia-san a récupéré tous les droits sur la mayonnaise, donc...",
+    "c": "Subaru"
+  },
+  "255": {
+    "t": "Si j'essaye de vendre de la mayonnaise tout seul, les frais et tout le reste seraient un gros coup.",
+    "c": "Subaru"
+  },
+  "256": {
+    "t": "Mais grâce à Anastasia-san, on peut installer ce stand aussi ouvertement.",
+    "c": "Otto"
+  },
+  "257": {
+    "t": "Ouais, la Hoshin Trading Company est un sauveur.",
+    "c": "Subaru"
+  },
+  "258": {
+    "t": "Depuis qu'on est sous l'égide de la Hoshin Trading Company, on n'a eu aucun souci avec les concurrents.",
+    "c": "Otto"
+  },
+  "259": {
+    "t": "Et surtout, juste avoir le nom Hoshin derrière nous fait une énorme différence de crédibilité.",
+    "c": "Otto"
+  },
+  "260": {
+    "t": "Si on avait fait ça dès le départ, n'aurait-on pas évité tout ce tracas inutile ?",
+    "c": "Subaru"
+  },
+  "261": {
+    "t": "Mais c'était précisément à cause de cet incident qu'on a pu se connecter avec la Hoshin Trading Company.",
+    "c": "Otto"
+  },
+  "262": {
+    "t": "Oh, je n'ai jamais vu ça auparavant... Ça sent absolument merveilleux.",
+    "c": "???"
+  },
+  "263": {
+    "t": "Oh, un client ! C'est le produit tendance dont tout le monde parle !",
+    "c": "Subaru"
+  },
+  "264": {
+    "t": "Oh, c'est ainsi ? Sauce tartare... quel drôle de nom.",
+    "c": "Fille aux cheveux argentés"
+  },
+  "265": {
+    "t": "Je n'ai pas entendu 'drôle' utilisé comme ça depuis un moment... Attends, tu es... !",
+    "c": "Subaru"
+  },
+  "266": {
+    "t": "—? Es-tu, par hasard, l'un de ces voleurs ?",
+    "c": "Fille aux cheveux argentés"
+  },
+  "267": {
+    "t": "Non, je n'étais pas voleur, ni membre de quelque bande que ce soit...",
+    "c": "Subaru"
+  },
+  "268": {
+    "t": "Natsuki-san, étiez-vous voleur ?",
+    "c": "Otto"
+  },
+  "269": {
+    "t": "Non ! Ce n'était qu'un différend d'opinion, c'est tout !",
+    "c": "Subaru"
+  },
+  "270": {
+    "t": "Fufu, tu as entamé une nouvelle vie et tu as un vrai métier. C'est bien pour toi.",
+    "c": "Fille aux cheveux argentés"
+  },
+  "271": {
+    "t": "Non, comme je l'ai dit, je ne suis jamais écarté du droit chemin au départ ! C'est un malentendu !",
+    "c": "Subaru"
+  },
+  "272": {
+    "t": "Bien, si je puis me permettre, ça avait l'air assez louche jusqu'à assez récemment.",
+    "c": "Otto"
+  },
+  "273": {
+    "t": "De quel côté es-tu, au final ?!",
+    "c": "Subaru"
+  },
+  "274": {
+    "t": "Oui, oui, ne vous disputez pas. Alors, qu'est-ce que cette 'sauce tartare' exactement ?",
+    "c": "Fille aux cheveux argentés"
+  },
+  "275": {
+    "t": "Voyant, c'est croire... ou dans ce cas, goûter, c'est croire. Allez, essayez un échantillon.",
+    "c": "Subaru"
+  },
+  "276": {
+    "t": "Oh ! Vous êtes sûr ? Je sens que je vous ai forcé la main.",
+    "c": "Fille aux cheveux argentés"
+  },
+  "277": {
+    "t": "C'est bon, c'est bon. Je le fais aussi pour les autres clients, donc ne vous inquiétez pas.",
+    "c": "Subaru"
+  },
+  "278": {
+    "t": "C'est plus facile pour les gens de comprendre ce que c'est s'ils l'essaient d'abord.",
+    "c": "Subaru"
+  },
+  "279": {
+    "t": "Tout le monde a des goûts différents, et j'aimerais pas qu'on achète ça et qu'on se rende compte qu'on n'aime pas.",
+    "c": "Subaru"
+  },
+  "280": {
+    "t": "Je vois... Alors, j'accepterai cette offre... *nom*",
+    "c": "Fille aux cheveux argentés"
+  },
+  "281": {
+    "t": "—!?",
+    "c": "Fille aux cheveux argentés"
+  },
+  "282": {
+    "t": "C'est délicieux ! C'est absolument merveilleux !",
+    "c": "Fille aux cheveux argentés"
+  },
+  "283": {
+    "t": "Ohhh ! Vraiment ? C'est super de l'entendre !",
+    "c": "Subaru"
+  },
+  "284": {
+    "t": "Si c'est aussi délicieux, je comprends tout à fait pourquoi tu as dit qu'il était si populaire.",
+    "c": "Fille aux cheveux argentés"
+  },
+  "285": {
+    "t": "Puisque je suis là, j'irai acheter quelques-uns en souvenir.",
+    "c": "Fille aux cheveux argentés"
+  },
+  "286": {
+    "t": "Merci de votre achat !",
+    "c": "Subaru"
+  },
+  "287": {
+    "t": "Mm, merci. Dis-moi, ton magasin sera-t-il ici pendant un moment ?",
+    "c": "Fille aux cheveux argentés"
+  },
+  "288": {
+    "t": "Oui, j'ai tous les permis, donc je prévois de rester ici.",
+    "c": "Subaru"
+  },
+  "289": {
+    "t": "Je vois... Alors, quand j'aurai fini, je passerai certainement à nouveau.",
+    "c": "Fille aux cheveux argentés"
+  },
+  "290": {
+    "t": "Oh, oui ! J'apprécierais ton patronage !",
+    "c": "Subaru"
+  },
+  "291": {
+    "t": "Jusqu'à la prochaine fois, alors. Continue comme ça.",
+    "c": "Fille aux cheveux argentés"
+  },
+  "293": {
+    "t": "Héhé héhé, j'ai vu ça, j'ai vu ça. J'ai tout vu, Natsuki-san.",
+    "c": "Otto"
+  },
+  "294": {
+    "t": "...Quel est ce comportement agaçant ?",
+    "c": "Subaru"
+  },
+  "295": {
+    "t": "Oh, rien. Juste à penser que ta vie est pleine de rebondissements, Natsuki-san. Est-ce que tu connais cette dame ?",
+    "c": "Otto"
+  },
+  "296": {
+    "t": "La connaître ? Je dirais que j'avais envie de mieux la connaître, c'est plutôt comme ça.",
+    "c": "Subaru"
+  },
+  "297": {
+    "t": "Bien, comme tu as pu le voir lors de notre échange, j'ai beaucoup trébuché au début !",
+    "c": "Subaru"
+  },
+  "298": {
+    "t": "Mais il semble que ton deuxième pas ait été beaucoup mieux, n'est-ce pas ?",
+    "c": "Otto"
+  },
+  "299": {
+    "t": "Je suppose ? Oui, tu as raison. Sans aucun doute.",
+    "c": "Subaru"
+  },
+  "300": {
+    "t": "Selon ses vêtements, elle doit être une jeune fille d'une famille aisée.",
+    "c": "Otto"
+  },
+  "301": {
+    "t": "Une romance entre deux classes sociales... Haha, c'est vraiment passionnant !",
+    "c": "Otto"
+  },
+  "302": {
+    "t": "Es-tu une demoiselle qui s'excite pour la vie amoureuse d'autrui ?",
+    "c": "Subaru"
+  },
+  "303": {
+    "t": "Venez, ne soyez pas comme ça. Alors, qui exactement est-elle ?",
+    "c": "Otto"
+  },
+  "304": {
+    "t": "Qui sait, je n'ai aucune idée de ça...",
+    "c": "Subaru"
+  },
+  "305": {
+    "t": "Attendez, aaaaaahhh !",
+    "c": "Subaru"
+  },
+  "306": {
+    "t": "W-whoa, vous m'avez fait peur. Qu'est-ce qui ne va pas, Natsuki-san ?",
+    "c": "Otto"
+  },
+  "307": {
+    "t": "J-J'ai oublié de demander leur nom à nouveau !!",
+    "c": "Subaru"
+  },
+  "308": {
+    "t": "Mais si c'est le cas, ça me fait sentir qu'ils me dévoreraient jusqu'à l'os.",
+    "c": "Subaru"
+  },
+  "309": {
+    "t": "Laquelle c'est !",
+    "c": "Otto"
+  },
+  "102": {
+    "t": "Ben, au moins, on peut se concentrer sur le stockage et la production maintenant.",
+    "c": "Otto"
+  },
+  "103": {
+    "t": "D'accord, allons-nous préparer pour demain ?",
+    "c": "Subaru"
+  },
+  "104": {
+    "t": "Oui, c'est... attendez ! Natsuki-san, un instant.",
+    "c": "Otto"
+  },
+  "105": {
+    "t": "Il y a quelqu'un à l'intérieur de notre carriole dragon.",
+    "c": "Otto"
+  },
+  "106": {
+    "t": "Quoi !?",
+    "c": "Subaru"
+  },
+  "107": {
+    "t": "On devrait s'éloigner d'ici pour l'instant.",
+    "c": "Otto"
+  },
+  "108": {
+    "t": "O-oui...",
+    "c": "Subaru"
+  },
+  "109": {
+    "t": "Whoa, où pensez-vous aller ?",
+    "c": "Homme corpulent"
+  },
+  "110": {
+    "t": "Ugh... vous êtes bien préparé, en amenant un autre avec vous.",
+    "c": "Otto"
+  },
+  "111": {
+    "t": "Hé, ne pense même pas à résister. J'ai entendu dire que vous aviez des 'Protections divines'.",
+    "c": "Homme corpulent"
+  },
+  "112": {
+    "t": "C'est pour ça que j'ai pris le soin de m'y préparer.",
+    "c": "Homme corpulent"
+  },
+  "113": {
+    "t": "Exactement. Vous étiez trop occupés à regarder la carriole pour remarquer votre environnement.",
+    "c": "Homme au visage sévère"
+  },
+  "114": {
+    "t": "Vous ne serez pas en fuite... Hehehe, préparez-vous... !",
+    "c": "Homme élancé"
+  },
+  "115": {
+    "t": "Putain, ils sortent tous des trous...",
+    "c": "Subaru"
+  },
+  "116": {
+    "t": "Qu'est-ce que vous voulez !",
+    "c": "Subaru"
+  },
+  "117": {
+    "t": "Vous deux semblez faire pas mal de bénéfices. Mais dites-moi, qui vous a donné la permission de faire des affaires ici ?",
+    "c": "Homme corpulent"
+  },
+  "118": {
+    "t": "Natsuki-san, cet homme est le chef des bas-fonds.",
+    "c": "Otto"
+  },
+  "119": {
+    "t": "Ah, c'est comme ça...",
+    "c": "Subaru"
+  },
+  "120": {
+    "t": "Excuses, patron. Je ne savais pas que c'était requis.",
+    "c": "Subaru"
+  },
+  "121": {
+    "t": "Alors, qu'est-ce que je dois faire pour avoir la permission ?",
+    "c": "Subaru"
+  },
+  "122": {
+    "t": "Pour la commission de courtage, le loyer, et la compensation des ennuis que vous avez causés jusqu'ici...",
+    "c": "Homme corpulent"
+  },
+  "123": {
+    "t": "Comment vous dire, 5 000 pièces d'or sacré ?",
+    "c": "Homme corpulent"
+  },
+  "124": {
+    "t": "Gah—!!",
+    "c": "Otto"
+  },
+  "125": {
+    "t": "Vous rigolez ! Il n'y a aucun moyen que nous ayons une telle somme !!",
+    "c": "Subaru"
+  },
+  "126": {
+    "t": "Oh mon, c'est ainsi ? Je supposais que vous auriez gagné au moins cette somme maintenant ?",
+    "c": "Homme corpulent"
+  },
+  "127": {
+    "t": "Même si nous le faisions, nous devons payer pour les matériaux et les vendeurs. Il n'y a aucun moyen que nous puissions payer ça.",
+    "c": "Subaru"
+  },
+  "128": {
+    "t": "Ben, ça pourrait être vrai.",
+    "c": "Homme corpulent"
+  },
+  "129": {
+    "t": "Et alors... Je serais heureux d'avoir aussi la recette du 'mayonnaise'.",
+    "c": "Homme corpulent"
+  },
+  "130": {
+    "t": "Tch, donc c'était votre vrai but !",
+    "c": "Subaru"
+  },
+  "131": {
+    "t": "W-on ne peut pas vous enseigner ça.",
+    "c": "Otto"
+  },
+  "132": {
+    "t": "Vous n'avez pas à m'enseigner. Mais en échange, vous ferez du 'mayonnaise' pour le reste de votre vie !",
+    "c": "Homme corpulent"
+  },
+  "133": {
+    "t": "Nous refusons les deux options !",
+    "c": "Otto"
+  },
+  "134": {
+    "t": "Whoa !?",
+    "c": "Homme corpulent"
+  },
+  "135": {
+    "t": "W-qu'est-ce qui soudainement... devant mes yeux... !",
+    "c": "Homme au visage sévère"
+  },
+  "136": {
+    "t": "Des insectes ? Putain ! Pourquoi y a-t-il autant d'insectes ici !?",
+    "c": "Homme élancé"
+  },
+  "137": {
+    "t": "Natsuki-san, maintenant !",
+    "c": "Otto"
+  },
+  "138": {
+    "t": "O-okay !",
+    "c": "Subaru"
+  },
+  "139": {
+    "t": "Sérieusement, qu'est-ce que ce essaim d'insectes ?",
+    "c": "Subaru"
+  },
+  "140": {
+    "t": "Un petit application de ma 'Protection divine du Langue'. Ne vous en souciez pas, allons !",
+    "c": "Otto"
+  },
+  "141": {
+    "t": "D'accord.",
+    "c": "Subaru"
+  },
+  "142": {
+    "t": "Revenez ici, vous les idiots !!",
+    "c": "Homme corpulent"
+  },
+  "143": {
+    "t": "Hey ! Ils sont surprenamment rapides ! Vous ne les avez pas du tout ralentis, Otto !!",
+    "c": "Subaru"
+  },
+  "144": {
+    "t": "C'est injuste à dire— !",
+    "c": "Otto"
+  },
+  "145": {
+    "t": "Uwoooooooo !!",
+    "c": "Homme corpulent"
+  },
+  "146": {
+    "t": "Putain ! Ils vont nous rattraper à ce rythme !",
+    "c": "Subaru"
+  },
+  "147": {
+    "t": "Si c'est le cas... Uryaaaaaa !!",
+    "c": "Otto"
+  },
+  "148": {
+    "t": "Guh !",
+    "c": "Homme corpulent"
+  },
+  "149": {
+    "t": "Gah !",
+    "c": "Homme au visage sévère"
+  },
+  "150": {
+    "t": "Ugh !",
+    "c": "Homme élancé"
+  },
+  "151": {
+    "t": "Maintenant c'est notre chance. Natsuki-san, fuyez !",
+    "c": "Otto"
+  }
+}

@@ -1,0 +1,948 @@
+{
+  "71023": {
+    "t": "……",
+    "c": "Chef de la cellule"
+  },
+  "14101": {
+    "t": "…………",
+    "c": "Chef de la cellule"
+  },
+  "55912": {
+    "t": "…………",
+    "c": "Chef de la cellule"
+  },
+  "30715": {
+    "t": "――",
+    "c": "fat guard"
+  },
+  "27800": {
+    "t": "――――。",
+    "c": "Subaru"
+  },
+  "91": {
+    "t": "Ah, ça a l'air d'être l'heure de retourner dans nos cellules ! On laissera le reste pour demain, ensuite.",
+    "c": "Ricardo"
+  },
+  "92": {
+    "t": "Exact. On a au moins décidé d'utiliser la canalisation, mais il faut déterminer ce qui vient après. Réfléchissons tous ce soir.",
+    "c": "Subaru"
+  },
+  "93": {
+    "t": "--Cellule de Subaru - Nuit"
+  },
+  "94": {
+    "t": "(Plus facile à dire qu'à faire... Ce n'est pas comme si s'évader était quelque chose que l'on peut facilement imaginer...)",
+    "c": "Subaru"
+  },
+  "95": {
+    "t": "Hé.",
+    "c": "Chef de la cellule"
+  },
+  "96": {
+    "t": "(Otto l'a trouvé. Il n'y a aucun moyen qu'on ne puisse pas utiliser une canalisation qui mène dehors.)",
+    "c": "Subaru"
+  },
+  "97": {
+    "t": "Numéro 459.",
+    "c": "Chef de la cellule"
+  },
+  "98": {
+    "t": "(Dans ce cas, d'abord il faut déterminer comment creuser un trou jusqu'à là-bas—)",
+    "c": "Subaru"
+  },
+  "99": {
+    "t": "Hé, numéro 459 !",
+    "c": "Chef de la cellule"
+  },
+  "100": {
+    "t": "Hein ?",
+    "c": "Subaru"
+  },
+  "101": {
+    "t": "Vous avez l'air de tellement planifier quelque chose que vous n'entendez même plus ce qui se passe autour de vous.",
+    "c": "Chef de la cellule"
+  },
+  "102": {
+    "t": "Vous prévoyez de vous évader, n'est-ce pas ?",
+    "c": "Chef de la cellule"
+  },
+  "103": {
+    "t": "(C'est grave ! Il a entendu ce qu'on discutait dans la cafétéria ? !)",
+    "c": "Subaru"
+  },
+  "104": {
+    "t": "N-Non, non, non, bien sûr pas... !",
+    "c": "Subaru"
+  },
+  "105": {
+    "t": "Je pourrais toujours prévenir les gardes, vous savez.",
+    "c": "Chef de la cellule"
+  },
+  "106": {
+    "t": "Gaah... Tu allais quand même dénoncer, n'est-ce pas ?",
+    "c": "Subaru"
+  },
+  "107": {
+    "t": "Je ne dénoncerais pas quelqu'un sans même entendre ce qu'il a à dire.",
+    "c": "Chef de la cellule"
+  },
+  "108": {
+    "t": "Bien que, selon ce que c'est, je pourrais bien le faire.",
+    "c": "Chef de la cellule"
+  },
+  "109": {
+    "t": "Du coup, je n'ai vraiment aucune autre choix que de parler, hein ? !",
+    "c": "Subaru"
+  },
+  "110": {
+    "t": "D'accord, je vais tout dire ! C'est des infos d'une servante très compétente qui travaille avec moi.",
+    "c": "Subaru"
+  },
+  "111": {
+    "t": "Dans quatre jours, la nuit, quelqu'un s'appelant Comte Iglesia va massacrer tous les prisonniers de cette prison.",
+    "c": "Subaru"
+  },
+  "112": {
+    "t": "--Quoi ?!",
+    "c": "Chef de la cellule"
+  },
+  "113": {
+    "t": "Si on ne s'évade pas, on va tous mourir.",
+    "c": "Subaru"
+  },
+  "114": {
+    "t": "C'est comme ça...",
+    "c": "Chef de la cellule"
+  },
+  "115": {
+    "t": "Vous me croyez ? Même avec une histoire aussi folle ?",
+    "c": "Subaru"
+  },
+  "116": {
+    "t": "J'ai mes soupçons... Je vais faire comme si je n'avais rien entendu. Faites ce que vous voulez, évadez-vous, whatever.",
+    "c": "Chef de la cellule"
+  },
+  "117": {
+    "t": "Attendez ! Si vous savez quelque chose, dites-le-moi. On manque cruellement d'informations ici !",
+    "c": "Subaru"
+  },
+  "118": {
+    "t": "Je suis sûr que vous avez vos raisons, mais... Ce n'est pas seulement nous, chaque prisonnier unique de cet endroit a une cible dans le dos...",
+    "c": "Subaru"
+  },
+  "119": {
+    "t": "S'il vous plaît, prêtez-nous votre force... !",
+    "c": "Subaru"
+  },
+  "120": {
+    "t": "Je vais vous prêter... Je vais vous aider à vous évader.",
+    "c": "Chef de la cellule"
+  },
+  "121": {
+    "t": "Vieux...",
+    "c": "Subaru"
+  },
+  "122": {
+    "t": "Considérez ça comme un retour pour vous avoir donné un coup de poing le jour un. Mais ne vous intéressez pas à mes affaires personnelles.",
+    "c": "Chef de la cellule"
+  },
+  "123": {
+    "t": "Si vous ne pouvez pas me faire confiance, c'est aussi bien... Je ne dirai rien. Je garderai le silence et je vous regarderai partir.",
+    "c": "Chef de la cellule"
+  },
+  "124": {
+    "t": "Je vous suis reconnaissant... À ce point, je suis tellement désespéré que j'accepterais même l'aide d'un rat—enfin, je prends littéralement l'aide d'un rat.",
+    "c": "Subaru"
+  },
+  "125": {
+    "t": "Juste...",
+    "c": "Subaru"
+  },
+  "126": {
+    "t": "Ne vous intéressez pas à mes affaires. J'ai mes propres comptes à régler...",
+    "c": "Chef de la cellule"
+  },
+  "127": {
+    "t": "Je n'ai aucune idée de ce dont vous parlez...",
+    "c": "Subaru"
+  },
+  "128": {
+    "t": "Probablement parce que je ne vous l'explique pas.",
+    "c": "Chef de la cellule"
+  },
+  "129": {
+    "t": "Avec vous étant aussi têtu, je n'ai vraiment aucune façon de vous convaincre, hein.",
+    "c": "Subaru"
+  },
+  "130": {
+    "t": "Ne vous inquiétez pas... La moitié de ça c'est juste pour ma propre paix d'esprit.",
+    "c": "Chef de la cellule"
+  },
+  "131": {
+    "t": "D'accord. Dites-moi si vous changez d'avis.",
+    "c": "Subaru"
+  },
+  "132": {
+    "t": "--Cellule de Subaru - Matin"
+  },
+  "133": {
+    "t": "J'ai parlé à des types aux langues délurées au sujet de l'évasion de prison. Ils sont tous disposés à aider.",
+    "c": "Chef de la cellule"
+  },
+  "134": {
+    "t": "Ils vont contacter les autres gars fiables qu'ils connaissent.",
+    "c": "Chef de la cellule"
+  },
+  "135": {
+    "t": "Bien sûr, on ne peut pas mettre tous les prisonniers d'accord, mais si une évacuation massive arrive, ils vont avoir fort à faire à s'en occuper.",
+    "c": "Chef de la cellule"
+  },
+  "136": {
+    "t": "J'ai ordonné strictement à tout le monde de suivre votre conduite. Faites en sorte que ça marche.",
+    "c": "Chef de la cellule"
+  },
+  "137": {
+    "t": "Vous êtes rapide et une vraie sauveuse... Plus on est nombreux, plus on a d'options.",
+    "c": "Subaru"
+  },
+  "138": {
+    "t": "Honnêtement, je commence à sentir qu'on pourrait vraiment réussir.",
+    "c": "Subaru"
+  },
+  "139": {
+    "t": "'Commencer à sentir' ne suffira pas. Les vies de chaque prisonnier de cet endroit dépendent de vos décisions, n'est-ce pas ?",
+    "c": "Chef de la cellule"
+  },
+  "140": {
+    "t": "Ha... Quand vous le dites comme ça, la responsabilité est si lourde qu'elle me donne mal au ventre.",
+    "c": "Subaru"
+  },
+  "141": {
+    "t": "Bref, merci de nous avoir mis en place ça.",
+    "c": "Subaru"
+  },
+  "142": {
+    "t": "Une canalisation menant dehors les murs... La deadline est serrée, mais si on utilise des tactiques d'humanité, on peut définitivement creuser un trou là-bas...",
+    "c": "Subaru"
+  },
+  "143": {
+    "t": "Non, je dois *croire* qu'on peut le faire...",
+    "c": "Subaru"
+  },
+  "144": {
+    "t": "Le problème c'est comment camoufler le trou pendant qu'on travaille dessus, et que faire avec toute la terre qu'on creuse...",
+    "c": "Subaru"
+  },
+  "145": {
+    "t": "Je déterminerai le camouflage une fois qu'on vérifiera vraiment l'endroit, mais le problème de la terre c'est...",
+    "c": "Subaru"
+  },
+  "146": {
+    "t": "--Cellule partagée - Jour"
+  },
+  "147": {
+    "t": "Un garde arrive par là. Essayez de ne pas vous faire prendre en train de vous murmurer à vous-même comme un étrange.",
+    "c": "Chef de la cellule"
+  },
+  "148": {
+    "t": "Ouais, je sais... Hein ? Se faire prendre, hein... ?",
+    "c": "Subaru"
+  },
+  "149": {
+    "t": "C'est ça... Et si j'attirais intentionnellement leur attention... ?",
+    "c": "Subaru"
+  },
+  "150": {
+    "t": "--Avec la coopération de ses camarades, Subaru commence les préparatifs de l'évasion de prison afin d'empêcher le massacre dans trois jours."
+  },
+  "151": {
+    "t": "--Cour d'exercice de Gilmore - Jour"
+  },
+  "152": {
+    "t": "Nord... tout clair. Sud... tout clair. Ouest et Est... tous deux clairs, vérifiez.",
+    "c": "skinny prison guard"
+  },
+  "153": {
+    "t": "C'est vraiment agréable aujourd'hui... Ce temps chaud me donne envie de dormir... Ah, bâillement... Oups, ne pas pouvoir le faire.",
+    "c": "skinny prison guard"
+  },
+  "154": {
+    "t": "Hein ? Qu'est-ce que les prisonniers font dans la cour d'exercice... Qu'est-ce qu'ils peuvent bien faire... ?",
+    "c": "skinny prison guard"
+  },
+  "155": {
+    "t": "D'accord, ensuite, levez les deux bras et étirez-vous -- !",
+    "c": "Subaru"
+  },
+  "156": {
+    "t": "Un, deux, trois, quatre -- !",
+    "c": "Otto"
+  },
+  "157": {
+    "t": "Deux, deux, trois, quatre -- !",
+    "c": "Ricardo"
+  },
+  "158": {
+    "t": "Cinq, six -- !",
+    "c": "bald prisoner"
+  },
+  "159": {
+    "t": "Sept, huit -- !",
+    "c": "skinny prisoner"
+  },
+  "160": {
+    "t": "Que diable sont-ils en train de faire ?",
+    "c": "Godorov"
+  },
+  "161": {
+    "t": "E-Eh bien, on dirait... des exercices de gymnastique ?",
+    "c": "fat guard"
+  },
+  "162": {
+    "t": "Des prisonniers commencent vraiment à se soucier de leur santé comme ça, sans raison ?",
+    "c": "fat guard"
+  },
+  "163": {
+    "t": "Des mouvements mous... À ce rythme-là, leurs muscles ne chanteront pas de joie.",
+    "c": "Godorov"
+  },
+  "164": {
+    "t": "...Au fait, pourquoi il y a autant de poussière qui soulève ? Est-ce qu'il y a du vent aujourd'hui ?",
+    "c": "Godorov"
+  },
+  "165": {
+    "t": "Allez, bon travail tout le monde ! Continuez comme ça et faites circuler cette énergie d'étirement dans chaque recoin de votre corps !",
+    "c": "Subaru"
+  },
+  "166": {
+    "t": "Oooh -- !",
+    "c": "Otto Ricardo"
+  },
+  "167": {
+    "t": "M-Mais qu'est-ce c'est, pourquoi on fait ce genre de trucs... Chef ! Pourquoi on écoute ces types ?!",
+    "c": "bald prisoner"
+  },
+  "168": {
+    "t": "Ouais ! On peut pas se faire prendre en train de faire une danse aussi nulle !",
+    "c": "skinny prisoner"
+  },
+  "169": {
+    "t": "Les idiots. Vous ne comprenez donc pas ?",
+    "c": "Chef de la cellule"
+  },
+  "170": {
+    "t": "P-Patron... ?",
+    "c": "bald prisoner"
+  },
+  "171": {
+    "t": "Grâce à ces exercices, on peut bouger sans se faire remarquer ni se blesser. Même les vieillards et les blessés peuvent y participer sans problème.",
+    "c": "Chef de la cellule"
+  },
+  "172": {
+    "t": "Regardez un peu.",
+    "c": "Chef de la cellule"
+  },
+  "173": {
+    "t": "Ah ! Même le vieux Moberi est en train de... !",
+    "c": "bald prisoner"
+  },
+  "174": {
+    "t": "Ça fait une éternité que j'avais pas vu le plus vieux de la prison bouger dans la cour...",
+    "c": "skinny prisoner"
+  },
+  "175": {
+    "t": "À force de ne pas bouger, le corps s'atrophie et ça provoque des maladies bizarres. Et ça plombe le moral. Cette routine, c'est notre façon de nous révolter. Vous aimez vous révolter, non ?",
+    "c": "Chef de la cellule"
+  },
+  "176": {
+    "t": "Chef... ! Je ne savais pas que vous alliez jusque-là... !",
+    "c": "skinny prisoner"
+  },
+  "177": {
+    "t": "Hah. Maintenant que tu sais, crie-le ! Je ne tolérerai aucun effort à moitié !",
+    "c": "Chef de la cellule"
+  },
+  "178": {
+    "t": "O-Oooh -- !! Un, deux, trois, quatre -- !",
+    "c": "bald prisoner"
+  },
+  "179": {
+    "t": "Cinq, six, sept, huit -- !",
+    "c": "skinny prisoner"
+  },
+  "180": {
+    "t": "Hmph.",
+    "c": "Chef de la cellule"
+  },
+  "1": {
+    "t": "Subaru s'est approché d'Otto au sujet de l'évasion. Cependant, comme ce serait inutile sans blanchir son nom, il se met en mouvement pour obtenir de nouvelles informations."
+  },
+  "2": {
+    "t": "Prison de Gilmore - Salle de visite - Jour"
+  },
+  "3": {
+    "t": "Alors, ceci dit, je compte sur toi, ma sœur.",
+    "c": "Subaru"
+  },
+  "4": {
+    "t": "J'ai du mal à comprendre ce que tu veux dire par « ceci dit ». Mais très bien. Je répondrai à tes attentes. Montre un peu de respect, Barusu.",
+    "c": "Ram"
+  },
+  "5": {
+    "t": "Respect, respect ! Alors ? Tu as découvert quelque chose ?",
+    "c": "Subaru"
+  },
+  "6": {
+    "t": "Haa, quelle approche mercenaire. ...J'ai identifié une personne qui aurait tout intérêt à assassiner le comte Keol et à plonger les modérés dans le désarroi.",
+    "c": "Ram"
+  },
+  "7": {
+    "t": "— ! Sérieusement ! Tu es la meilleure !",
+    "c": "Subaru"
+  },
+  "8": {
+    "t": "Il ne s'agit que d'une piste, pas d'une preuve formelle. Cependant, si l'on examine les mouvements de la Capitale royale ces derniers jours, des points suspects entourent le duc Iglesias.",
+    "c": "Ram"
+  },
+  "9": {
+    "t": "Le duc Iglesias... ?",
+    "c": "Subaru"
+  },
+  "10": {
+    "t": "C'est un dur à la tête de la faction conservatrice qui s'oppose à la Sélection royale... Il est dit qu'il est en désaccord avec le comte Keol, un modéré, depuis longtemps.",
+    "c": "Rem"
+  },
+  "11": {
+    "t": "Il y a d'autres nobles dans la même faction. Mais le duc Iglesias est celui qui a été le plus frénétique ces derniers jours.",
+    "c": "Ram"
+  },
+  "12": {
+    "t": "Mais ça ne suffit pas à être concluant...",
+    "c": "Subaru"
+  },
+  "13": {
+    "t": "Et si je te disais que le duc Iglesias est en bons termes avec le geôlier de la prison de Gilmore, lors des réunions régulières de la faction conservatrice ?",
+    "c": "Ram"
+  },
+  "14": {
+    "t": "Je vois... Cela renforce effectivement le soupçon. C'est quel genre de type, ce duc Iglesias ?",
+    "c": "Subaru"
+  },
+  "15": {
+    "t": "Il appartient à la faction qui s'oppose à la Sélection royale. Je ne l'aime pas.",
+    "c": "Ram"
+  },
+  "16": {
+    "t": "Non, je ne te demande pas ton avis personnel, ma sœur.",
+    "c": "Subaru"
+  },
+  "17": {
+    "t": "D'après ce que j'ai entendu, le duc Iglesias... Lord Rudal Iglesias, bien qu'il ait tendance à la précipitation, aurait mis en place une gestion solide et bonne.",
+    "c": "Rem"
+  },
+  "18": {
+    "t": "Une bonne gestion... Alors c'est un noble correct ?",
+    "c": "Subaru"
+  },
+  "19": {
+    "t": "Au moins, sa réputation auprès de ses sujets n'est pas mauvaise. Cependant, on dit qu'il a une autre facette.",
+    "c": "Rem"
+  },
+  "20": {
+    "t": "L'autre côté ?",
+    "c": "Subaru"
+  },
+  "21": {
+    "t": "On dit qu'il ne fait aucune grâce à ses ennemis. Quand il a mené la soumission des bandits dans son territoire, le sort des capturés était apparemment misérable.",
+    "c": "Ram"
+  },
+  "22": {
+    "t": "Torture et exécution — même si cela visait à servir d'avertissement aux autres, les deux étaient dites extrêmement cruelles.",
+    "c": "Ram"
+  },
+  "23": {
+    "t": "Je vois... Non, je suppose que ça peut être nécessaire pour un seigneur, mais pourquoi aller jusque-là ?",
+    "c": "Subaru"
+  },
+  "24": {
+    "t": "Je n'en connais pas les détails... Cependant, le territoire Iglesias a connu une succession de seigneurs en peu de temps, ce qui serait peut-être la raison.",
+    "c": "Rem"
+  },
+  "25": {
+    "t": "C'est donc une mise en scène pour rétablir l'ordre dans une terre chaotique, hein ? ...Et les mouvements frénétiques dans la Capitale royale, alors ?",
+    "c": "Subaru"
+  },
+  "26": {
+    "t": "Il rappelle son armée privée, qui était déployée à la frontière nord, dans la Capitale royale sous de prétendus motifs valables.",
+    "c": "Rem"
+  },
+  "27": {
+    "t": "Examiné cas par cas, ça pourrait ne pas être si anormal... mais vu d'un point de vue d'ensemble, ça sent le roussi.",
+    "c": "Ram"
+  },
+  "28": {
+    "t": "...Ouais. Il n'y a aucun doute, c'est le principal suspect.",
+    "c": "Subaru"
+  },
+  "29": {
+    "t": "Si on suppose que le duc Iglesias est le coupable, peut-on mettre la main sur lui ?",
+    "c": "Subaru"
+  },
+  "30": {
+    "t": "Dans la situation actuelle, où tout n'est que spéculation, c'est difficile.",
+    "c": "Ram"
+  },
+  "31": {
+    "t": "Pour libérer Subaru-kun, Roswaal-sama négocie également pour que la mort du comte Keol soit enquêtée une nouvelle fois.",
+    "c": "Rem"
+  },
+  "32": {
+    "t": "Cependant, la personne en charge de l'affaire avance lentement, et il trouve que c'est aussi suspect...",
+    "c": "Rem"
+  },
+  "33": {
+    "t": "Cette personne en charge de l'affaire est probablement un habitué des réunions de la faction conservatrice, elle aussi.",
+    "c": "Ram"
+  },
+  "34": {
+    "t": "Ils sont tous dans le merdier, hein... Donc tout le monde est un ami de ce type Iglesias.",
+    "c": "Subaru"
+  },
+  "35": {
+    "t": "Même si je m'y attendais jusqu'à un certain point, c'est une sacrée situation merdique...",
+    "c": "Subaru"
+  },
+  "36": {
+    "t": "Subaru-kun... Si Rem pouvait être à tes côtés, elle t'évaderait de force d'une prison comme celle-ci... !",
+    "c": "Rem"
+  },
+  "37": {
+    "t": "Je me retrouverais en prison pour femmes, alors ne prends pas de mauvaises décisions !",
+    "c": "Subaru"
+  },
+  "38": {
+    "t": "Bref, on a identifié le coupable. Ça, c'est déjà un énorme gain.",
+    "c": "Subaru"
+  },
+  "39": {
+    "t": "As-tu un plan ? Si le duc Iglesias envisage de faire disparaître Barusu, la situation est loin d'être drôle.",
+    "c": "Ram"
+  },
+  "40": {
+    "t": "Ce n'est pas parce que c'est le cas que je dois être pessimiste. Je ferai ce que je peux depuis l'intérieur de la prison. Alors, pour ce qui se passe dehors —",
+    "c": "Subaru"
+  },
+  "41": {
+    "t": "Laissez Rem et ma sœur vous le confier ! Roswaal-sama et Emilia-sama travaillent aussi aussi dur qu'elles le peuvent !",
+    "c": "Rem"
+  },
+  "42": {
+    "t": "...Je n'aime pas que ce soit pour Barusu, mais c'est aussi pour Rem. Je suppose que je n'ai pas le choix si ce n'est pas d'aider.",
+    "c": "Ram"
+  },
+  "43": {
+    "t": "Ouais, ça fait du bien ! Je te dois une fière chandelle ! Vraiment, vous êtes les seuls sur qui je peux compter.",
+    "c": "Subaru"
+  },
+  "44": {
+    "t": "Bref, quoi qu'il arrive, je vais survivre... !",
+    "c": "Subaru"
+  },
+  "45": {
+    "t": "Alors Rem, tu peux me donner cette nourriture que tu tiens ?",
+    "c": "Subaru"
+  },
+  "46": {
+    "t": "—. Oui ! Je l'ai préparée pour Subaru-kun, bien sûr !",
+    "c": "Rem"
+  },
+  "47": {
+    "t": "—Pour partager le plan d'évasion avec ses alliés, Subaru se rend à la cafétéria."
+  },
+  "48": {
+    "t": "—Prison de Gilmore - Cafétéria - Nuit"
+  },
+  "49": {
+    "t": "Une évasion, dis-tu.",
+    "c": "Tivey"
+  },
+  "50": {
+    "t": "Ouais, la raison est exactement comme je te l'ai dite.",
+    "c": "Subaru"
+  },
+  "51": {
+    "t": "Je crois ce que Ram et les autres ont découvert.",
+    "c": "Subaru"
+  },
+  "52": {
+    "t": "Un p-plan pour massacrer les prisonniers dans quatre jours pour les faire taire...",
+    "c": "Hetaro"
+  },
+  "53": {
+    "t": "C'est une histoire invraisemblable, mais...",
+    "c": "Tivey"
+  },
+  "54": {
+    "t": "Je suis dedans ! La jeune dame venue en visite a aussi dit que ça sentait le roussi !",
+    "c": "Ricardo"
+  },
+  "55": {
+    "t": "Capitaine, tu parles trop fort.",
+    "c": "Tivey"
+  },
+  "56": {
+    "t": "Ah, désolé, désolé !",
+    "c": "Ricardo"
+  },
+  "57": {
+    "t": "Nous accompagnerons le Capitaine, nous aussi. D'ailleurs... je suis sûr que notre grande sœur est inquiète aussi.",
+    "c": "Hetaro"
+  },
+  "58": {
+    "t": "J'apprécie ta rapidité à comprendre. Alors, où en est Otto ?",
+    "c": "Subaru"
+  },
+  "59": {
+    "t": "Oui, jusqu'ici, tout se passe bien.",
+    "c": "Otto"
+  },
+  "60": {
+    "t": "J'ai interrogé les rats, et j'ai déjà repéré l'itinéraire le plus court vers les égouts, il ne reste plus qu'à creuser.",
+    "c": "Otto"
+  },
+  "61": {
+    "t": "Un plan d'évasion impliquant de creuser un trou jusqu'aux conduits d'évacuation... Un de mes connaissances s'est échappé de la même manière.",
+    "c": "Ricardo"
+  },
+  "62": {
+    "t": "Je trouve que c'est un assez bon plan !",
+    "c": "Ricardo"
+  },
+  "63": {
+    "t": "Ça me fait plaisir de l'entendre.",
+    "c": "Subaru"
+  },
+  "64": {
+    "t": "Malgré tout, penser qu'ils nous diraient même l'emplacement des conduits d'évacuation, ces rats sont bien capables.",
+    "c": "Tivey"
+  },
+  "65": {
+    "t": "Non, ce n'est rien.",
+    "c": "Otto",
+    "b": [
+      [
+        "Le dire",
+        "Hé hé, c'est la personne qui est louée le rat, pas toi, Otto ?"
+      ],
+      [
+        "Suivre",
+        "Ces rats sont vraiment capables ! Comme prévu des rats trouvés par Otto."
+      ]
+    ]
+  },
+  "66": {
+    "t": "Non non, c'est moi qui ai négocié avec ces rats, donc merci à mes compétences de négociant marchand.",
+    "c": "Otto"
+  },
+  "67": {
+    "t": "Tu as raison sur toute la ligne ! Ce plan ne serait même pas commencé sans toi, Otto !",
+    "c": "Subaru"
+  },
+  "68": {
+    "t": "Ouais, ouais, vous méritez bien une mention « BRAVO » !",
+    "c": "Ricardo"
+  },
+  "69": {
+    "t": "R-réellement ? Héhéhé.",
+    "c": "Otto"
+  },
+  "70": {
+    "t": "C'est une personne facile à gérer.",
+    "c": "Tivey"
+  },
+  "71": {
+    "t": "Tu ne devrais pas dire ça à haute voix, même si tu y penses...",
+    "c": "Hetaro"
+  },
+  "72": {
+    "t": "Héhéhé.",
+    "c": "Otto"
+  },
+  "73": {
+    "t": "Hé Otto, reviens à la réalité maintenant.",
+    "c": "Subaru"
+  },
+  "74": {
+    "t": "Ah ! En y pensant, il y avait une chose de plus que je devrais te dire.",
+    "c": "Otto"
+  },
+  "75": {
+    "t": "Oh, tu es revenu. Alors, quelle est cette chose que tu voulais me dire ?",
+    "c": "Subaru"
+  },
+  "76": {
+    "t": "Oui, les rats m'ont dit, mais il y a quelque chose qui me gêne.",
+    "c": "Otto"
+  },
+  "77": {
+    "t": "Quelque chose te gêne ?",
+    "c": "Hetaro"
+  },
+  "78": {
+    "t": "Il semble que cette prison stocke beaucoup plus de vivres que le nombre d'inmates.",
+    "c": "Otto"
+  },
+  "79": {
+    "t": "Eh bien, les gardes sont là aussi, donc ils auraient besoin d'une quantité équitable, non ?",
+    "c": "Ricardo"
+  },
+  "80": {
+    "t": "Non, même en tenant compte de cela, la quantité de provisions est anormalement élevée.",
+    "c": "Otto"
+  },
+  "81": {
+    "t": "Selon mes estimations, c'est assez pour environ quatre cents personnes... soit environ le double de la capacité de la prison.",
+    "c": "Otto"
+  },
+  "82": {
+    "t": "Une partie des vivres est périssable, donc c'est clairement étrange.",
+    "c": "Otto"
+  },
+  "83": {
+    "t": "Je vois... C'est certainement non naturel.",
+    "c": "Ricardo"
+  },
+  "84": {
+    "t": "Et, dans un coin de cette énorme réserve, il semble qu'il y avait quelque chose écrit qui ressemblait à un nom...",
+    "c": "Otto"
+  },
+  "85": {
+    "t": "Les rats peuvent-ils même lire ?",
+    "c": "Subaru"
+  },
+  "86": {
+    "t": "Ah, non. Les rats ont reproduit les caractères, et j'ai été celui qui les a lus, mais...",
+    "c": "Otto"
+  },
+  "87": {
+    "t": "Ça a dit... Françoise...",
+    "c": "Otto"
+  },
+  "88": {
+    "t": "Françoise ?",
+    "c": "Subaru"
+  },
+  "89": {
+    "t": "Quel joli nom. C'est le nom d'un inmate ?",
+    "c": "Ricardo"
+  },
+  "90": {
+    "t": "Bien, je ne sais pas autant...",
+    "c": "Otto"
+  },
+  "181": {
+    "t": "Heh, c'est ce dont je parlais !",
+    "c": "Subaru"
+  },
+  "182": {
+    "t": "—Cafétéria de la prison Gilmore, nuit"
+  },
+  "183": {
+    "t": "Grâce à la coopération du patron de la prison, le camouflage est un énorme succès.",
+    "c": "Subaru"
+  },
+  "184": {
+    "t": "Hetaro, Tivey. Comment ça va de votre côté ?",
+    "c": "Subaru"
+  },
+  "185": {
+    "t": "Ça se passe bien pour la première journée.",
+    "c": "Tivey"
+  },
+  "186": {
+    "t": "Le dos du entrepôt ouest que Otosan nous a dit a de belles pavages en pierre posée, donc...",
+    "c": "Hetaro"
+  },
+  "187": {
+    "t": "Si on le rebouche avec ça, personne ne remarquera qu'on creuse un trou.",
+    "c": "Hetaro"
+  },
+  "188": {
+    "t": "Grâce à l'aide des taupes, je pense qu'on atteindra les conduites d'évacuation dans deux jours.",
+    "c": "Tivey"
+  },
+  "189": {
+    "t": "Pour l'instant, tout se passe selon le plan. Merci au 'Don divin de la Langue d'Âme'.",
+    "c": "Subaru"
+  },
+  "190": {
+    "t": "Bien... Je ne dirais pas ça.",
+    "c": "Otto"
+  },
+  "191": {
+    "t": "Disons-le, gamin, venir avec l'idée de cacher la terre que tu as creusée dans tes pantalons était plutôt malin.",
+    "c": "Ricardo"
+  },
+  "192": {
+    "t": "Eh bien, j'ai eu un peu d'aide... Ce n'est pas beaucoup de terre si tu le fais seul, mais comme nous sommes nombreux à aider, c'est un plan viable.",
+    "c": "Subaru"
+  },
+  "193": {
+    "t": "Il faut quand même faire attention à ce que personne ne voie tout le monde se diriger vers le trou, pourtant.",
+    "c": "Tivey"
+  },
+  "194": {
+    "t": "J'ai tremblé toute la journée, me demandant si un garde apparaîtrait... Phew.",
+    "c": "Hetaro"
+  },
+  "195": {
+    "t": "C'est pour ça qu'on fait les exercices de radio. On les utilisera pour attirer l'attention des gardes.",
+    "c": "Subaru"
+  },
+  "196": {
+    "t": "J'aimerais savoir, exactement quel est l'intérêt de ces mouvements ?",
+    "c": "Otto",
+    "b": [
+      [
+        "Répondre passionnément",
+        "Si ton corps devient rouillé, tu ne pourras pas te mouvoir quand ça compte ! C'est pourquoi tu as besoin d'un exercice adéquat !"
+      ],
+      [
+        "Répondre honnêtement",
+        "Honnêtement ? Il n'y a pas vraiment de sens à ça. C'était juste la première chose qui m'est venue à l'esprit."
+      ]
+    ]
+  },
+  "197": {
+    "t": "Ah ! Tu as tout à fait raison, gamin !",
+    "c": "Ricardo"
+  },
+  "198": {
+    "t": "Mais si l'objectif est juste d'attirer l'attention, n'y avait-il pas d'autres façons de faire ?",
+    "c": "Otto"
+  },
+  "199": {
+    "t": "Si c'est trop évident, ils vont juste devenir suspects, non ?",
+    "c": "Subaru"
+  },
+  "200": {
+    "t": "Si nous voulons attirer l'attention sans être trop flagrants, les exercices de radio calisthenics sont parfaits.",
+    "c": "Subaru"
+  },
+  "201": {
+    "t": "De plus, ça nous donne une excuse solide sur le fait d'avoir besoin de faire de l'exercice.",
+    "c": "Subaru"
+  },
+  "202": {
+    "t": "Tu as pensé aussi loin ? Pas mal, gamin.",
+    "c": "Ricardo"
+  },
+  "203": {
+    "t": "En fait, toute l'excuse du 'exercice' était l'idée du patron.",
+    "c": "Subaru"
+  },
+  "204": {
+    "t": "Ça a l'air très convaincant.",
+    "c": "Tivey"
+  },
+  "205": {
+    "t": "Alors, il ne reste qu'un seul problème : comment sortir de la cellule et aller au trou après-demain...",
+    "c": "Subaru"
+  },
+  "206": {
+    "t": "Nous devons trouver un moyen d'ouvrir les barres de fer.",
+    "c": "Subaru"
+  },
+  "207": {
+    "t": "La clé de la cellule, alors.",
+    "c": "Tivey"
+  },
+  "208": {
+    "t": "Que faire ? Je ne pense pas que ce serait trop difficile de désarmer un gardien et de prendre la clé, mais...",
+    "c": "Hetaro"
+  },
+  "209": {
+    "t": "Fou, c'est seulement si nous n'avions pas ces colliers. Même pour moi ou vous, si le collier s'active, nous serons incapables de bouger.",
+    "c": "Ricardo"
+  },
+  "210": {
+    "t": "Ah, c'est vrai...",
+    "c": "Hetaro"
+  },
+  "211": {
+    "t": "Je suis sûr qu'il y a d'autres clés que celles que les gardes portent, mais si nous les volons, je suis sûr qu'ils vont s'en rendre compte.",
+    "c": "Tivey"
+  },
+  "212": {
+    "t": "Eh bien, que devons-nous faire ?",
+    "c": "Ricardo"
+  },
+  "213": {
+    "t": "—Otto, je dois vérifier quelque chose. Penses-tu pouvoir faire voler un clé par les souris ?",
+    "c": "Subaru"
+  },
+  "214": {
+    "t": "Dans la salle de pause des gardes ? Si c'est juste voler, ça pourrait être possible selon comment je négocie.",
+    "c": "Otto"
+  },
+  "215": {
+    "t": "Mais comme l'a dit Tivey-san, s'ils manquent trop longtemps, les gardes vont remarquer. Je ne peux pas m'attendre à ce que les gardes soient aussi denses.",
+    "c": "Otto"
+  },
+  "216": {
+    "t": "Je sais. Je n'en ai besoin que pour une fois. Juste une fois, pour faire un moulage de la clé.",
+    "c": "Subaru"
+  },
+  "217": {
+    "t": "Un moulage de la clé... Tu ne veux pas me dire que tu vas le répliquer !?",
+    "c": "Otto"
+  },
+  "218": {
+    "t": "Ce n'est pas impossible. C'est un autre plan basé sur mes connaissances cinématographiques, pourtant.",
+    "c": "Subaru"
+  },
+  "219": {
+    "t": "Mais comment tu vas le répliquer ? Il n'y a rien ici que tu puisses utiliser pour faire une clé...",
+    "c": "Ricardo"
+  },
+  "220": {
+    "t": "Il y en a, dans vos chambres. Je devrai parler plus tard au patron de la prison et lui faire collecter depuis les autres prisonniers.",
+    "c": "Subaru"
+  },
+  "221": {
+    "t": "Qu'est-ce que vous comptez utiliser ?",
+    "c": "Otto"
+  },
+  "222": {
+    "t": "Pendant un moment, vous allez devoir vous en tenir à juste vous laver le corps avec de l'eau.",
+    "c": "Subaru"
+  },
+  "223": {
+    "t": "Tu ne veux pas dire...",
+    "c": "Hetaro"
+  },
+  "224": {
+    "t": "Ouais, exactement.",
+    "c": "Subaru"
+  },
+  "225": {
+    "t": "—Du savon.",
+    "c": "Subaru"
+  },
+  "226": {
+    "t": "Dans ce cas, n'y aurait-il pas un exercice plus intense ?",
+    "c": "Ricardo"
+  },
+  "227": {
+    "t": "En effet, ça pourrait attirer plus d'attention et se démarquer plus.",
+    "c": "Otto"
+  },
+  "228": {
+    "t": "Ce sont des enfants malins à la base. Mais le repérage par les souris n'était possible que parce que j'étais là pour le plan, après tout.",
+    "c": "Otto"
+  },
+  "53895": {
+    "t": "— !",
+    "c": "Subaru"
+  }
+}

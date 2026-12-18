@@ -1,0 +1,487 @@
+{
+  "53944": {
+    "t": "――――",
+    "c": "Ram"
+  },
+  "14317": {
+    "t": "――――",
+    "c": "Ram"
+  },
+  "1": {
+    "t": "――Enquanto procuram o cristal necessário para entrar no Castelo do Rei Demônio, eles seguem perguntando pela cidade…"
+  },
+  "2": {
+    "t": "――Esconderijo dos Ladrões – Dia"
+  },
+  "3": {
+    "t": "Foi mal por aquilo. Achei que dava pra arrancar um pouco mais dele.",
+    "c": "Felt"
+  },
+  "4": {
+    "t": "Tranquilo, só de saber que tem um cristal por aqui já é uma vitória. Valeu.",
+    "c": "Subaru"
+  },
+  "5": {
+    "t": "Você e suas irmãs estão procurando um cristal?",
+    "c": "Felt"
+  },
+  "6": {
+    "t": "É, pode ser que ele esteja por aqui mesmo. Posso dar uma volta pela cidade?",
+    "c": "Subaru"
+  },
+  "7": {
+    "t": "Claro, vai fundo. Só compartilha a sua parte quando achar, tá?",
+    "c": "Felt"
+  },
+  "8": {
+    "t": "Se tiver algo pra dividir, claro que sim.",
+    "c": "Subaru"
+  },
+  "9": {
+    "t": "Reinhard, a patrulha fica com você. Se acontecer alguma coisa, ajude esses caras.",
+    "c": "Felt"
+  },
+  "10": {
+    "t": "Entendido.",
+    "c": "Reinhard"
+  },
+  "11": {
+    "t": "Valeu! Muito bem, vou nessa.",
+    "c": "Subaru"
+  },
+  "12": {
+    "t": "Sobre a busca pelo cristal… Que tal começarmos pelo lado norte da cidade?",
+    "c": "Emilia"
+  },
+  "13": {
+    "t": "Tenho uma sugestão—",
+    "c": "Ram"
+  },
+  "14": {
+    "t": "O quê?",
+    "c": "Emilia"
+  },
+  "15": {
+    "t": "Como a cidade é tão grande, acho melhor dividirmos o grupo e procurarmos separados.",
+    "c": "Ram"
+  },
+  "16": {
+    "t": "Bom, dividir seria mais eficiente, sem dúvida.",
+    "c": "Subaru"
+  },
+  "17": {
+    "t": "Certo, então vamos dividir em dois grupos. Eu vou com a Rem para o lado norte. Subaru, você pode ficar com o lado sul, com a Ram?",
+    "c": "Emilia"
+  },
+  "18": {
+    "t": "Entendido. Muito bem, vamos encontrar logo, Nee-sama.",
+    "c": "Subaru"
+  },
+  "19": {
+    "t": "Devo dizer que ficar em dupla com o Subaru me deixa profundamente desconfortável.",
+    "c": "Ram"
+  },
+  "20": {
+    "t": "Nee-sama, se quiser, eu posso tomar o seu lugar!",
+    "c": "Rem"
+  },
+  "61": {
+    "t": "É mesmo. Se preparem para o que eu vou fazer daqui pra frente.",
+    "c": "Subaru"
+  },
+  "62": {
+    "t": "E―― isso serve para o combate?",
+    "c": "Ram",
+    "b": [
+      [
+        "Ficar quieto",
+        "――――"
+      ],
+      [
+        "Se esquivar",
+        "Sabe, levar um sorriso ao rosto de todos, erguer o moral e por aí vai."
+      ]
+    ]
+  },
+  "63": {
+    "t": "Suponho que isso signifique que você não será contado como efetivo de combate.",
+    "c": "Ram"
+  },
+  "64": {
+    "t": "Não, eu dou meu conta fora do combate. Além disso, quem sabe, talvez meus brinquedos sejam úteis em batalha no futuro também!",
+    "c": "Subaru"
+  },
+  "65": {
+    "t": "Não parece que você vai ser útil pra nada. Como eu pensei, volte pra casa, Barusu.",
+    "c": "Ram"
+  },
+  "66": {
+    "t": "Essa foi pesada!",
+    "c": "Subaru"
+  },
+  "67": {
+    "t": "Eu dei uma investigada, mas não tem nenhuma pista concreta.",
+    "c": "Subaru"
+  },
+  "68": {
+    "t": "O que eu descobri foi que os armazéns na cidade estavam completamente vazios quando foram confiscados.",
+    "c": "Subaru"
+  },
+  "69": {
+    "t": "Será que estão tirando os cristais e essas coisas da cidade?",
+    "c": "Subaru"
+  },
+  "70": {
+    "t": "...Bem, parece que não vamos conseguir mais nada. Ram, vamos nos reunir com a Emilia-tan e o pessoal por enquanto.",
+    "c": "Subaru"
+  },
+  "71": {
+    "t": "Ela não tá aqui! Ela tava andando logo atrás de mim agorinha mesmo.",
+    "c": "Subaru"
+  },
+  "72": {
+    "t": "O-ei, Ram! Para onde você foi?",
+    "c": "Subaru"
+  },
+  "73": {
+    "t": "Ela não tá em lugar nenhum... Será que voltou na nossa frente?",
+    "c": "Subaru"
+  },
+  "74": {
+    "t": "Waaaaah!",
+    "c": "girl"
+  },
+  "75": {
+    "t": "Hm?",
+    "c": "Subaru"
+  },
+  "76": {
+    "t": "Guh, uuuuuu…",
+    "c": "girl"
+  },
+  "77": {
+    "t": "O que foi? Se perdeu da sua mãe?",
+    "c": "Subaru"
+  },
+  "78": {
+    "t": "Uuu… Não, eu caí…",
+    "c": "girl"
+  },
+  "79": {
+    "t": "Não parece que você se ralou... mas deve ter sido uma queda feia. Doeu, né?",
+    "c": "Subaru"
+  },
+  "80": {
+    "t": "Waaaaaaaaah!",
+    "c": "girl"
+  },
+  "81": {
+    "t": "Espera, espera, não chora!",
+    "c": "Subaru"
+  },
+  "82": {
+    "t": "...Eu vou dar um jeito com os meus próprios poderes — Sair daqui de algum jeito!",
+    "c": "Subaru"
+  },
+  "83": {
+    "t": "Uma luz forte brilhou na mão de Subaru, e algo foi agarrado nela."
+  },
+  "84": {
+    "t": "Agora, vejam só. O que eu tirei daqui não é nada menos do que...!",
+    "c": "Subaru"
+  },
+  "85": {
+    "t": "Havia um balão murcho ali."
+  },
+  "86": {
+    "t": "Que diabo de balão murcho é esse!? Só vive aparecendo essas ferramentas esquisitas...!",
+    "c": "Subaru"
+  },
+  "87": {
+    "t": "Se for pra sair isso, eu preferia que saísse um pouco de maionese.",
+    "c": "Subaru"
+  },
+  "88": {
+    "t": "Uuuh, o que é isso...? Seu rosto tá assustador... Tô com medo...",
+    "c": "girl"
+  },
+  "89": {
+    "t": "— Ei, espera só um segundo! Se eu encher ele, vai virar uma coisa legal!",
+    "c": "Subaru"
+  },
+  "91": {
+    "t": "Ufa, ufa, ufa! P —!? Cof, cof!",
+    "c": "Subaru"
+  },
+  "92": {
+    "t": "I-irmãozinho!?",
+    "c": "girl"
+  },
+  "93": {
+    "t": "Ah não, isso vai me dar mal de altitude!",
+    "c": "Subaru"
+  },
+  "95": {
+    "t": "...Hehe, moço, você é engraçado.",
+    "c": "girl"
+  },
+  "96": {
+    "t": "Mas eu não fiz por mal, não. E eu achava que isso era algum tipo de boneca, mas...",
+    "c": "Subaru"
+  },
+  "97": {
+    "t": "...Será que é a sua boneca, moço?",
+    "c": "girl"
+  },
+  "98": {
+    "t": "É, eu mesmo fiquei surpreso, mas é a minha boneca sim.",
+    "c": "Subaru"
+  },
+  "99": {
+    "t": "...Nossa, é igualzinha a você, moço! E é meio molinha também.",
+    "c": "girl"
+  },
+  "100": {
+    "t": "É bem rara, né? Toma, se você quiser, eu te dou.",
+    "c": "Subaru"
+  },
+  "101": {
+    "t": "N-não, eu não quero!",
+    "c": "girl"
+  },
+  "102": {
+    "t": "Você tava elogiando tanto agorinha mesmo!?",
+    "c": "Subaru"
+  },
+  "21": {
+    "t": "Não, deixe o Barusu com a Ram. Rem, procure bem junto com a Emilia-sama.",
+    "c": "Ram"
+  },
+  "22": {
+    "t": "Entendi... Com a senhora aqui, Nee-sama, eu fico tranquila, mas por favor, certifique-se de que o Subaru-kun não se perca.",
+    "c": "Rem"
+  },
+  "23": {
+    "t": "Deixe comigo. A Ram vai ficar de olho nele...",
+    "c": "Ram"
+  },
+  "24": {
+    "t": "Quão ruim você acha que é o meu senso de direção!?",
+    "c": "Subaru"
+  },
+  "25": {
+    "t": "Vamos começar a procurar logo. Se acontecer qualquer coisa, nos encontramos no esconderijo dos bandidos.",
+    "c": "Emilia"
+  },
+  "26": {
+    "t": "Entendido!",
+    "c": "Subaru"
+  },
+  "27": {
+    "t": "— Cidade de Lugunica, Dia"
+  },
+  "28": {
+    "t": "Ouvir a palavra \"caça ao tesouro\" me deixa super animado, mas...",
+    "c": "Subaru"
+  },
+  "29": {
+    "t": "Poucas pistas, pra falar a verdade é tenso. ...Primeiro, vamos perguntar por aí.",
+    "c": "Subaru"
+  },
+  "30": {
+    "t": "Ram, vamos tentar perguntar pro pessoal da cidade.",
+    "c": "Subaru"
+  },
+  "31": {
+    "t": "Ei, o que foi, Ram?",
+    "c": "Subaru"
+  },
+  "32": {
+    "t": "Não é nada.",
+    "c": "Ram"
+  },
+  "33": {
+    "t": "Desde que a gente chegou nessa cidade, você tá meio estranha. A julgar pelo jeito avoada, ou talvez falando sozinha mais do que o normal.",
+    "c": "Subaru"
+  },
+  "34": {
+    "t": "Ouvir isso do Barusu é humilhante. Eu só tava pensando um pouco.",
+    "c": "Ram"
+  },
+  "35": {
+    "t": "É mesmo? Bem, se você tava bolando alguma estratégia, eu agradeço.",
+    "c": "Subaru"
+  },
+  "36": {
+    "t": "— Barusu...",
+    "c": "Ram"
+  },
+  "37": {
+    "t": "Hm?",
+    "c": "Subaru"
+  },
+  "38": {
+    "t": "Barusu, você acha mesmo que pode derrotar o Rei Demônio?",
+    "c": "Ram"
+  },
+  "39": {
+    "t": "Que pergunta do nada é essa? Esse é o objetivo da nossa jornada, então é claro que sim.",
+    "c": "Subaru"
+  },
+  "40": {
+    "t": "Entendo. Na Floresta Perdida, você pareceu bem hesitante. Não tá com medo?",
+    "c": "Ram"
+  },
+  "103": {
+    "t": "— Mas",
+    "c": "girl"
+  },
+  "104": {
+    "t": "É algo que meu irmão fez enquanto se esforçava pra me fazer rir...",
+    "c": "girl"
+  },
+  "105": {
+    "t": "Tudo bem, eu posso ficar mesmo?",
+    "c": "girl"
+  },
+  "106": {
+    "t": "Claro, com certeza.",
+    "c": "Subaru"
+  },
+  "107": {
+    "t": "Obrigada! Toma, vou te dar o meu tesouro em troca.",
+    "c": "girl"
+  },
+  "108": {
+    "t": "O-o que é isso? Uma pedra?",
+    "c": "Subaru"
+  },
+  "109": {
+    "t": "É! Eu achei numa rocha grande perto da cidade. Eu trouxe da área Proibida, então é segredo!",
+    "c": "girl"
+  },
+  "110": {
+    "t": "...Isso ainda é algo que você deveria aceitar?",
+    "c": "Subaru"
+  },
+  "111": {
+    "t": "Mas é um presente, e eu aprecio a intenção. Vou aceitar com gratidão.",
+    "c": "Subaru"
+  },
+  "112": {
+    "t": "Sim!",
+    "c": "girl"
+  },
+  "113": {
+    "t": "Certo! Em agradecimento pelo tesouro, aqui vai outra boneca do Subaru de presente!",
+    "c": "Subaru"
+  },
+  "114": {
+    "t": "Eu não preciso!",
+    "c": "girl"
+  },
+  "115": {
+    "t": "E o clima tava tão bom!?",
+    "c": "Subaru"
+  },
+  "116": {
+    "t": "Eu vim procurar o Subaru e os outros porque eles estão demorando muito...",
+    "c": "Emilia"
+  },
+  "117": {
+    "t": "Mas como sempre, o Subaru não mudou em nada, né?",
+    "c": "Emilia"
+  },
+  "118": {
+    "t": "Sim, o Subaru-kun é sempre gentil. É claro que com nós da Rem e os outros, e com as crianças também...",
+    "c": "Rem"
+  },
+  "100063": {
+    "t": "Ver as pessoas sorrirem eleva o moral delas?",
+    "c": "Ram"
+  },
+  "100064": {
+    "t": "É! Quando todo mundo tá sorrindo, eu sorrio também. É aquela coisa de ganha-ganha, sabe?",
+    "c": "Subaru"
+  },
+  "41": {
+    "t": "......Sendo sincero, se você me perguntar se eu tô com medo ou não, sim, eu tô com medo.",
+    "c": "Subaru"
+  },
+  "42": {
+    "t": "Mesmo com os Quatro Reis Celestiais e a Baleia Branca, o Rei Demônio tá acima de todos eles.",
+    "c": "Subaru"
+  },
+  "43": {
+    "t": "Você tá tremendo. Volte pra casa.",
+    "c": "Ram"
+  },
+  "44": {
+    "t": "Eu não vou voltar! A gente tá bem no castelo do Rei Demônio.",
+    "c": "Subaru"
+  },
+  "45": {
+    "t": "Além disso, o fato do Rei Demônio ser forte ou assustador não é motivo pra desistir.",
+    "c": "Subaru"
+  },
+  "46": {
+    "t": "Você nem passa pela cabeça a ideia de perder, hein.",
+    "c": "Ram"
+  },
+  "47": {
+    "t": "Ficar pensando não vai resolver. Você só descobre quando tenta.",
+    "c": "Subaru"
+  },
+  "48": {
+    "t": "O fato é que a gente chegou até aqui de um jeito ou de outro.",
+    "c": "Subaru"
+  },
+  "49": {
+    "t": "A Emilia-tan é forte, e o apoio da Ram e da Rem é perfeito.",
+    "c": "Subaru"
+  },
+  "50": {
+    "t": "Se unirmos nossas forças, com certeza conseguimos derrotar o Rei Demônio.",
+    "c": "Subaru"
+  },
+  "51": {
+    "t": "......Que reação morna é essa?",
+    "c": "Subaru"
+  },
+  "52": {
+    "t": "Eu já tinha perguntado isso quando a jornada começou, mas...",
+    "c": "Ram"
+  },
+  "53": {
+    "t": "No fim das contas, de que serve você, Barusu?",
+    "c": "Ram"
+  },
+  "54": {
+    "t": "......Bom, pensei em muita coisa. Mas vou apoiar a Emilia-tan como bobo da corte.",
+    "c": "Subaru"
+  },
+  "55": {
+    "t": "Como bobo da corte?",
+    "c": "Ram"
+  },
+  "56": {
+    "t": "Isso. A Emilia-tan parece ficar tensa demais durante as viagens.",
+    "c": "Subaru"
+  },
+  "57": {
+    "t": "Isso significa que ela tem um forte senso de responsabilidade.",
+    "c": "Ram"
+  },
+  "58": {
+    "t": "Exatamente. Mas se ela ficar sempre assim, tão tensa, vai chegar ao limite.",
+    "c": "Subaru"
+  },
+  "59": {
+    "t": "Por isso eu vou—— arrancar um sorriso da Emilia-tan como bobo da corte!",
+    "c": "Subaru"
+  },
+  "60": {
+    "t": "......Entendi. Você parece saber o que precisa fazer.",
+    "c": "Ram"
+  }
+}

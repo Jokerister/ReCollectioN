@@ -1,0 +1,865 @@
+{
+  "69": {
+    "t": "――――。",
+    "c": "Mulher de Preto"
+  },
+  "81": {
+    "t": "――――。",
+    "c": "Ram"
+  },
+  "86": {
+    "t": "――――。",
+    "c": "Ram"
+  },
+  "144": {
+    "t": "――？",
+    "c": "Elsa"
+  },
+  "208": {
+    "t": "Garota de Cabelos Prateados: ――――。",
+    "c": "Menina Cabelos Prateados"
+  },
+  "217": {
+    "t": "――――。",
+    "c": "Subaru"
+  },
+  "48348": {
+    "t": "――――。",
+    "c": "Subaru"
+  },
+  "1": {
+    "t": "—Enquanto esperava com Ram na loja de achados, Felt finalmente aparece. Mas ela não se lembra de Subaru."
+  },
+  "2": {
+    "t": "—Casa de Pilhagem, anoitecer"
+  },
+  "3": {
+    "t": "...Já é fim de tarde. Véio! A Felt ainda não chegou?",
+    "c": "Subaru"
+  },
+  "4": {
+    "t": "Não fique tão ansioso. A espera sempre parece longa, sabe.",
+    "c": "Velho Gigante"
+  },
+  "5": {
+    "t": "Eu sei, mas... se não nos apressarmos, a Ram vai chegar ao limite antes de mim. Se a Ram sair descontrolada, não tem jeito de parar ela.",
+    "c": "Subaru"
+  },
+  "6": {
+    "t": "Que comentário horrível. Meu frágil coração foi profundamente ferido.",
+    "c": "Ram"
+  },
+  "7": {
+    "t": "Não vou te perdoar.",
+    "c": "Ram"
+  },
+  "8": {
+    "t": "...Isso soou sério. E é super assustador.",
+    "c": "Subaru"
+  },
+  "9": {
+    "t": "...Hm, parece que ela chegou. Espere um momento.",
+    "c": "Velho Gigante"
+  },
+  "10": {
+    "t": "—Ngh, ela chegou.",
+    "c": "Subaru"
+  },
+  "11": {
+    "t": "Está chegando a hora da verdade sobre a veracidade das palavras do Barusu. Está pronto para se despedir da sua língua?",
+    "c": "Ram"
+  },
+  "12": {
+    "t": "Isso é tipo \"mentiroso perde a língua\"...? Não tô pronto! Isso é assustador!",
+    "c": "Subaru"
+  },
+  "13": {
+    "t": "Entendi. Então é melhor você não fazer nada errado.",
+    "c": "Ram"
+  },
+  "14": {
+    "t": "Ugh, tô exausta. Caramba, eles eram bem insistentes.",
+    "c": "Menina Loira"
+  },
+  "15": {
+    "t": "Mas pelo menos posso respirar um pouco... Espera, o quê? Quem são vocês?",
+    "c": "Menina Loira"
+  },
+  "16": {
+    "t": "Seu Rom! Tem estranhos aqui! Eu falei pra não deixar entrar ninguém!",
+    "c": "Menina Loira"
+  },
+  "17": {
+    "t": "Desculpa, desculpa, Felt. Mas esses dois são seus clientes.",
+    "c": "Velho Rom"
+  },
+  "18": {
+    "t": "Meus clientes?",
+    "c": "Felt"
+  },
+  "19": {
+    "t": "Aparentemente, eles têm negócios sobre o item que você roubou. Um emblema, não era?",
+    "c": "Velho Rom"
+  },
+  "20": {
+    "t": "...Hah. Você é bem bem-informada. Tudo bem, vou ouvir vocês.",
+    "c": "Felt"
+  },
+  "21": {
+    "t": "E aí. Vocês disseram que tinham negócios comigo?",
+    "c": "Felt"
+  },
+  "22": {
+    "t": "É, isso mesmo. Você é a Felt, né?",
+    "c": "Subaru"
+  },
+  "23": {
+    "t": "Sou eu. Tenho o item que vocês procuram.",
+    "c": "Felt"
+  },
+  "25": {
+    "t": "—? O que foi? Tem algo no meu rosto?",
+    "c": "Felt"
+  },
+  "26": {
+    "t": "Não, é só que... você não me reconhece?",
+    "c": "Subaru"
+  },
+  "27": {
+    "t": "Você? ...Não, nunca te vi. A gente já se conheceu em algum lugar?",
+    "c": "Felt"
+  },
+  "28": {
+    "t": "Não tô muito de folga, então, a menos que a gente tenha tido um encontro realmente chocante, eu não ia me lembrar de você.",
+    "c": "Felt"
+  },
+  "29": {
+    "t": "Bom, claro. O Barusu tem uma cara bem comum.",
+    "c": "Ram"
+  },
+  "30": {
+    "t": "Não queria muito ouvir isso, mas é a primeira vez que dizem que meus olhos afiados são \"comuns\".",
+    "c": "Subaru"
+  },
+  "31": {
+    "t": "Exato, aquilo foi mentira. A afiação dos olhos do Barusu é tão grandiosa que merece um lugar na história.",
+    "c": "Ram"
+  },
+  "32": {
+    "t": "Que tipo de olhos merece um lugar na história?!",
+    "c": "Subaru"
+  },
+  "33": {
+    "t": "Ei, espera aí, vocês dois. Não me deixem de lado enquanto vocês se divertem. Vocês têm negócios comigo, né?",
+    "c": "Felt"
+  },
+  "34": {
+    "t": "Por enquanto, é sobre o meu item. É um trabalho por encomenda, mas... pra começar, quanto vocês estão oferecendo?",
+    "c": "Felt"
+  },
+  "35": {
+    "t": "Gosto que você foi direto ao ponto. Mas...",
+    "c": "Subaru",
+    "b": [
+      [
+        "Eu tenho o dinheiro",
+        "Na verdade, eu não tenho dinheiro nenhum. Então a única condição que posso oferecer é uma troca."
+      ],
+      [
+        "Não tenho dinheiro",
+        "Se você tá pensando em me enganar, não adianta. Estou sem um centavo, e orgulhosa."
+      ]
+    ]
+  },
+  "36": {
+    "t": "Uma troca? Ei, ei, você acha que eu ia topar isso?",
+    "c": "Felt"
+  },
+  "37": {
+    "t": "Entendo sua frustração com o Barusu, mas vamos tentar resolver isso de forma pacífica, por enquanto.",
+    "c": "Ram"
+  },
+  "38": {
+    "t": "...Eu tava me perguntando faz um tempo, essa é a empregada dele?",
+    "c": "Felt"
+  },
+  "39": {
+    "t": "Não diga coisas nojentas dessas. Eu te derrubo.",
+    "c": "Ram"
+  },
+  "40": {
+    "t": "O que aconteceu com a conversa pacífica?!",
+    "c": "Subaru"
+  },
+  "41": {
+    "t": "Verdade, admito que perdi a compostura. Barusu, vá se desculpar.",
+    "c": "Ram"
+  },
+  "42": {
+    "t": "Ah, me desculpe pela minha incompetência... Por que eu?!",
+    "c": "Subaru"
+  },
+  "43": {
+    "t": "Quem pediu pra vocês fazerem número de comédia? Caramba, vocês me confundem.",
+    "c": "Felt"
+  },
+  "44": {
+    "t": "Não me coloque no mesmo saco que ele.",
+    "c": "Ram"
+  },
+  "45": {
+    "t": "Ei, você devia demitir essa empregada mal-educada de uma vez.",
+    "c": "Felt"
+  },
+  "46": {
+    "t": "Vou reavaliar as condições de trabalho dela depois. Mais importante...",
+    "c": "Subaru"
+  },
+  "47": {
+    "t": "Ah, o emblema, né? Toma, fica com ele.",
+    "c": "Felt"
+  },
+  "48": {
+    "t": "Então é isso... Nunca tinha visto o original. Deixa eu ver de perto.",
+    "c": "Subaru"
+  },
+  "49": {
+    "t": "Você é idiota? Se você arrancar ele da minha mão, nem seria engraçado.",
+    "c": "Felt"
+  },
+  "50": {
+    "t": "Se quer olhar de perto, vai ter que comprar de mim. No entanto...",
+    "c": "Felt"
+  },
+  "51": {
+    "t": "No entanto?",
+    "c": "Ram"
+  },
+  "156": {
+    "t": "Você é uma para falar. Arruma essa cara antes de abrir a boca.",
+    "c": "Ram"
+  },
+  "157": {
+    "t": "Não é o meu rosto, é a minha expressão! ...Ah, droga, eu tinha quase esquecido. Agora que lembrei, minhas pernas estão começando a doer...!",
+    "c": "Subaru"
+  },
+  "158": {
+    "t": "Bom, mesmo assim, nós ganhamos. Com isso—",
+    "c": "Subaru"
+  },
+  "159": {
+    "t": "—Ah.",
+    "c": "Ram"
+  },
+  "160": {
+    "t": "...Ram?",
+    "c": "Subaru"
+  },
+  "161": {
+    "t": "Que pena. Mas aquele último ataque realmente me fez sentir algo.",
+    "c": "Elsa"
+  },
+  "162": {
+    "t": "O quê...?!",
+    "c": "Subaru"
+  },
+  "163": {
+    "t": "Como esperado, é melhor estar preparado. Que bom que eu estava usando isto.",
+    "c": "Elsa"
+  },
+  "164": {
+    "t": "...!",
+    "c": "Ram"
+  },
+  "165": {
+    "t": "Ram—!! Seu maldito, como você ainda está inteira...?!",
+    "c": "Subaru"
+  },
+  "166": {
+    "t": "É simples. Minha capa tinha um feitiço tecido nela para anular magia uma única vez.",
+    "c": "Elsa"
+  },
+  "167": {
+    "t": "Graças a isso, eu fui salva.",
+    "c": "Elsa"
+  },
+  "168": {
+    "t": "—Su...",
+    "c": "Ram"
+  },
+  "169": {
+    "t": "—? O que foi? Se você tem algo a dizer...",
+    "c": "Elsa"
+  },
+  "170": {
+    "t": "Corra... embora... Su... ba... ru...",
+    "c": "Ram"
+  },
+  "171": {
+    "t": "—Maravilhoso.",
+    "c": "Elsa"
+  },
+  "172": {
+    "t": "Ra, Ram...",
+    "c": "Subaru"
+  },
+  "173": {
+    "t": "Mesmo numa situação como essa, você ainda se preocupa com sua amiga.",
+    "c": "Elsa"
+  },
+  "174": {
+    "t": "É admirável. E é exatamente por isso que é uma pena tanta.",
+    "c": "Elsa"
+  },
+  "175": {
+    "t": "Mesmo que essa garota se esforce tanto, você nem consegue ficar de pé.",
+    "c": "Elsa"
+  },
+  "176": {
+    "t": "Guh, ku...!",
+    "c": "Subaru"
+  },
+  "177": {
+    "t": "É realmente uma pena. Mas não há motivo para tristeza.",
+    "c": "Elsa"
+  },
+  "178": {
+    "t": "Em breve, vou mandar você e ela para o mesmo lugar.",
+    "c": "Elsa"
+  },
+  "179": {
+    "t": "Guh, giiaaaaa—!!",
+    "c": "Subaru"
+  },
+  "180": {
+    "t": "(Sangue, sangue!? Meu sangue...!? Ah... ahhh... sangue, o sangue... n, não para... uaaaa...)",
+    "c": "Subaru"
+  },
+  "181": {
+    "t": "Ter a barriga aberta ainda vivo... E aí? Essa é a única coisa em que sou boa.",
+    "c": "Elsa"
+  },
+  "182": {
+    "t": "(Mal, mal, mal, mal... O que é isso... tanto sangue... Doeu... a dor...!)",
+    "c": "Subaru"
+  },
+  "183": {
+    "t": "Ah, exatamente como eu pensava... Sempre achei que suas entranhas tinham uma cor muito bonita.",
+    "c": "Elsa"
+  },
+  "184": {
+    "t": "(Dói, dói, dói, dói, dói—)",
+    "c": "Subaru"
+  },
+  "185": {
+    "t": "Está doendo?",
+    "c": "Elsa"
+  },
+  "186": {
+    "t": "(Está doendo... não, será que não está doendo?)",
+    "c": "Subaru"
+  },
+  "187": {
+    "t": "Você está sofrendo? Está doendo? Está triste?",
+    "c": "Elsa"
+  },
+  "188": {
+    "t": "Quer morrer?",
+    "c": "Elsa"
+  },
+  "189": {
+    "t": "(Morrer? Eu morri? Ainda estou vivo? Quando eu vou morrer? Quando eu vou morrer—?)",
+    "c": "Subaru"
+  },
+  "190": {
+    "t": "Devagar, devagar, devagar...",
+    "c": "Elsa"
+  },
+  "191": {
+    "t": "(Medo medo medo medo medo medo medo medo medo medo medo medo medo medo medo medo medo medo medo medo medo medo medo medo medo—)",
+    "c": "Subaru"
+  },
+  "192": {
+    "t": "Isso mesmo, devagar, o calor vai se esvaindo...",
+    "c": "Elsa"
+  },
+  "193": {
+    "t": "Morre morre morre morre morre morre morre morre morre morre morre morre morre morre morre morre morre morre morre morre morre morre morre morre",
+    "c": "Subaru"
+  },
+  "194": {
+    "t": "Devagar, tudo fica frio...",
+    "c": "Elsa"
+  },
+  "195": {
+    "t": "Su... ba... ru...",
+    "c": "Ram"
+  },
+  "196": {
+    "t": "Ra—.",
+    "c": "Subaru"
+  },
+  "197": {
+    "t": "(...Ah, eu morri.)",
+    "c": "Subaru"
+  },
+  "198": {
+    "t": "—Em frente à loja de maçãs, durante o dia"
+  },
+  "199": {
+    "t": "Ei, garoto? Você está bem?",
+    "c": "Comerciante de Maçãs"
+  },
+  "200": {
+    "t": "Eu não... eu não entendo mais nada...",
+    "c": "Subaru"
+  },
+  "201": {
+    "t": "Oi...!",
+    "c": "Subaru"
+  },
+  "202": {
+    "t": "Você está bem, garoto? Eu não preciso do seu dinheiro. Toma, aqui. Bebe um pouco de água e coma uma maçã.",
+    "c": "Comerciante de Maçãs"
+  },
+  "203": {
+    "t": "(Mas que..., como, o quê...)",
+    "c": "Subaru"
+  },
+  "205": {
+    "t": "Á—",
+    "c": "Subaru"
+  },
+  "206": {
+    "t": "Espera, espera... espera... por favor, espera...",
+    "c": "Subaru"
+  },
+  "105": {
+    "t": "—Você bloqueou o caminho com magia de vento? Um jeito charmoso de ganhar tempo, não é?",
+    "c": "Mulher de Preto"
+  },
+  "106": {
+    "t": "Agora! Corra!",
+    "c": "Ram"
+  },
+  "107": {
+    "t": "Droga! Que diabos está acontecendo?!",
+    "c": "Felt"
+  },
+  "108": {
+    "t": "Felt! Não é hora pra isso! Deixe com a garota e corra!",
+    "c": "Velho Rom"
+  },
+  "109": {
+    "t": "Droga...! Maldições, nunca vou esquecer isso!",
+    "c": "Felt"
+  },
+  "110": {
+    "t": "Ram! E você, o que vai fazer?!",
+    "c": "Subaru"
+  },
+  "111": {
+    "t": "Se todos fugirem, quem vai segurar aquela mulher?",
+    "c": "Ram"
+  },
+  "112": {
+    "t": "M-mas mesmo assim...",
+    "c": "Subaru"
+  },
+  "113": {
+    "t": "—Você é bondoso. Não, você é ingênuo. Ou talvez só seja inexperiente?",
+    "c": "Mulher de Preto"
+  },
+  "114": {
+    "t": "De qualquer forma, o tempo acabou.",
+    "c": "Mulher de Preto"
+  },
+  "115": {
+    "t": "—Gah! Aaaaaah!!",
+    "c": "Subaru"
+  },
+  "116": {
+    "t": "Barusu!? Cortar o vento... que truque!",
+    "c": "Ram"
+  },
+  "117": {
+    "t": "A faca que a mulher arremessou raspou a perna de Subaru, e o sangue jorrou."
+  },
+  "118": {
+    "t": "Uma agonia terrível queimou seu cérebro. Dói, dói, dói, dói, dói, dói, dói, dói—!"
+  },
+  "119": {
+    "t": "Ora, ora, eu mirava bem no centro do seu estômago. Você desviou com o vento, não foi?",
+    "c": "Mulher de Preto"
+  },
+  "120": {
+    "t": "Que hábil. Mas quanto tempo você ainda vai aguentar?",
+    "c": "Mulher de Preto"
+  },
+  "121": {
+    "t": "Que nojo...!",
+    "c": "Ram"
+  },
+  "122": {
+    "t": "Não fique tão fria. É uma oportunidade rara. Vamos nos divertir, vamos?",
+    "c": "Mulher de Preto"
+  },
+  "123": {
+    "t": "—Infelizmente, terei que recusar!",
+    "c": "Ram"
+  },
+  "124": {
+    "t": "Sinto muito, que pena.",
+    "c": "Mulher de Preto"
+  },
+  "125": {
+    "t": "Venha, mulher de preto.",
+    "c": "Ram"
+  },
+  "126": {
+    "t": "—Eu sou Elsa. Elsa Granhiert.",
+    "c": "Mulher de Preto"
+  },
+  "127": {
+    "t": "Vou te mandar encontrar os anjos.",
+    "c": "Elsa"
+  },
+  "128": {
+    "t": "—Ram revida enquanto desvia por um triz dos ataques da mulher de preto. Subaru, que só pode assistir à luta, está..."
+  },
+  "129": {
+    "t": "—Casa de Despojos, Noite"
+  },
+  "130": {
+    "t": "Fufu, que maravilha. Mas até quando você vai continuar dançando?",
+    "c": "Elsa"
+  },
+  "131": {
+    "t": "Ugh!",
+    "c": "Ram"
+  },
+  "132": {
+    "t": "Ra... m...",
+    "c": "Subaru"
+  },
+  "133": {
+    "t": "(Minha perna, minha perna está doendo... parece que está pegando fogo. O que eu faço...!?)",
+    "c": "Subaru"
+  },
+  "134": {
+    "t": "Haa, haa...",
+    "c": "Ram"
+  },
+  "135": {
+    "t": "(A Ram também não parece estar bem... não posso ficar aqui deitado segurando a perna e chorando de dor...!)",
+    "c": "Subaru"
+  },
+  "136": {
+    "t": "Tem alguma coisa, qualquer coisa...?",
+    "c": "Subaru"
+  },
+  "137": {
+    "t": "Tem algo que eu possa fazer...!",
+    "c": "Subaru"
+  },
+  "138": {
+    "t": "—É isso...",
+    "c": "Subaru"
+  },
+  "139": {
+    "t": "Guh... ah!",
+    "c": "Ram"
+  },
+  "140": {
+    "t": "Parece que você chegou ao seu limite. Mas você se saiu bem, se saiu.",
+    "c": "Elsa"
+  },
+  "141": {
+    "t": "No mínimo, deixe-me me divertir com suas entranhas, que são ainda mais vivas que a cor do seu cabelo, antes do fim!",
+    "c": "Elsa"
+  },
+  "142": {
+    "t": "—Guh!",
+    "c": "Ram"
+  },
+  "143": {
+    "t": "Ei...! Olha pra cááá!!",
+    "c": "Subaru"
+  },
+  "145": {
+    "t": "Diga cheese—!!",
+    "c": "Subaru"
+  },
+  "146": {
+    "t": "—O, o quê!?",
+    "c": "Elsa"
+  },
+  "147": {
+    "t": "Ram, agora!",
+    "c": "Subaru"
+  },
+  "148": {
+    "t": "Muito bem, Barusu!",
+    "c": "Ram"
+  },
+  "149": {
+    "t": "Toma isso! Haaaaa!",
+    "c": "Ram"
+  },
+  "150": {
+    "t": "—Gah!",
+    "c": "Elsa"
+  },
+  "151": {
+    "t": "Haa, haa...",
+    "c": "Ram"
+  },
+  "152": {
+    "t": "Incrível... O prédio foi destruído pela metade...",
+    "c": "Subaru"
+  },
+  "153": {
+    "t": "Minha carta na manga... Isso deve acabar com ele de vez.",
+    "c": "Ram"
+  },
+  "154": {
+    "t": "Ram!?",
+    "c": "Subaru"
+  },
+  "155": {
+    "t": "Ei, você está péssima. Você está bem!?",
+    "c": "Subaru"
+  },
+  "207": {
+    "t": "Espera, Satella!",
+    "c": "Subaru"
+  },
+  "209": {
+    "t": "Não me ignora. A culpa foi minha, de ter sumido e não ter te escutado.",
+    "c": "Subaru"
+  },
+  "210": {
+    "t": "Mas eu também estava desesperado. Até fui à Casa de Despojos depois disso, mas não encontrei você...",
+    "c": "Subaru"
+  },
+  "211": {
+    "t": "Desculpa por ter pensado só em mim... Mas estou só feliz de você estar bem, Satella.",
+    "c": "Subaru"
+  },
+  "212": {
+    "t": "Você... o que está significando isso?",
+    "c": "Menina Cabelos Prateados"
+  },
+  "213": {
+    "t": "...Hã?",
+    "c": "Subaru"
+  },
+  "214": {
+    "t": "Não sei quem você é, mas chamar alguém pelo nome da 'Bruxa da Inveja'—o que você acha que está fazendo!?",
+    "c": "Menina Cabelos Prateados"
+  },
+  "215": {
+    "t": "—. —. —Mas que diabos está acontecendo?",
+    "c": "Subaru"
+  },
+  "216": {
+    "t": "Então a gente não pode conversar, é! Você está me zoando, seu maldito!?",
+    "c": "Felt"
+  },
+  "52": {
+    "t": "Tem outro comprador para isso. Vou comparar as ofertas e decidir qual é a melhor.",
+    "c": "Felt"
+  },
+  "53": {
+    "t": "--A condição da Felt era uma negociação direta com o cliente que encomendou o roubo. Subaru tenta iniciar as negociações com o cliente que apareceu na casa de penhores, mas...--"
+  },
+  "54": {
+    "t": "--Casa de Penhores, Fim da Tarde--"
+  },
+  "55": {
+    "t": "O cliente do roubo, hein? Sinceramente, não parece que vai ser fácil...",
+    "c": "Subaru"
+  },
+  "56": {
+    "t": "Isso é problema seu, não meu. Tá quase na hora do compromisso, então...",
+    "c": "Felt"
+  },
+  "57": {
+    "t": "Felt, qual é a senha?",
+    "c": "Velho Rom"
+  },
+  "58": {
+    "t": "Ah, não me disseram. Provavelmente é o meu cliente, vou lá ver.",
+    "c": "Felt"
+  },
+  "59": {
+    "t": "...Enfim o oponente aparece. Tô ficando nervoso.",
+    "c": "Subaru"
+  },
+  "60": {
+    "t": "--Barusu, cuidado.",
+    "c": "Ram"
+  },
+  "61": {
+    "t": "Hã?",
+    "c": "Subaru"
+  },
+  "62": {
+    "t": "Diferente do Barusu despreocupado, quem quer a insígnia tem Seus próprios motivos.",
+    "c": "Ram"
+  },
+  "63": {
+    "t": "Então, fique de olho.",
+    "c": "Ram"
+  },
+  "64": {
+    "t": "Ram... Certo, será que eu posso perguntar? Afinal, qual é a história por trás dessa insígnia...",
+    "c": "Subaru"
+  },
+  "65": {
+    "t": "--Desculpa a demora, pessoal.",
+    "c": "Felt"
+  },
+  "66": {
+    "t": "Era meu cliente no fim das contas. Me sigam.",
+    "c": "Felt"
+  },
+  "67": {
+    "t": "...Depois a gente conversa.",
+    "c": "Ram"
+  },
+  "68": {
+    "t": "É. Então, essa é a oponente...",
+    "c": "Subaru"
+  },
+  "70": {
+    "t": "Ela é uma gata de tirar o fôlego... mas com certeza tem uma áurea estranha.",
+    "c": "Subaru"
+  },
+  "71": {
+    "t": "--? É um pouco desconcertante ser encarada assim com tanta intensidade.",
+    "c": "Mulher de Preto"
+  },
+  "72": {
+    "t": "Ah, oh, desculpa, minha culpa. É que você é tão linda que eu não consegui evitar...",
+    "c": "Subaru"
+  },
+  "73": {
+    "t": "Ora, você é bem charmosa. Ainda assim... Sinto que tem penetras demais aqui. O que significa isso?",
+    "c": "Mulher de Preto"
+  },
+  "74": {
+    "t": "Eu estaria em apuros se você me desse o bolo. É só a sabedoria dos fracos, sabe?",
+    "c": "Felt"
+  },
+  "75": {
+    "t": "Além disso, aqueles dois ali são seus concorrentes.",
+    "c": "Felt"
+  },
+  "76": {
+    "t": "Concorrentes?",
+    "c": "Mulher de Preto"
+  },
+  "77": {
+    "t": "Igualzinho a você, eles estão atrás da insígnia. Então, pretendo vender para quem pagar mais.",
+    "c": "Felt"
+  },
+  "78": {
+    "t": "Entendo. Você tem bastante personalidade. Não desgosto disso.",
+    "c": "Mulher de Preto"
+  },
+  "79": {
+    "t": "Desculpa a intrusão repentina. Por causa disso, nós também vamos entrar na mesa de negociação.",
+    "c": "Subaru"
+  },
+  "80": {
+    "t": "É mesmo? --E isso inclui a empregada ali?",
+    "c": "Mulher de Preto"
+  },
+  "82": {
+    "t": "É, esse é o plano. A não ser que você tenha algum problema com isso...",
+    "c": "Subaru"
+  },
+  "83": {
+    "t": "--Você.",
+    "c": "Mulher de Preto"
+  },
+  "84": {
+    "t": "...O quê?",
+    "c": "Ram"
+  },
+  "85": {
+    "t": "Bons olhos. Você desconfia de mim. E além disso...",
+    "c": "Mulher de Preto"
+  },
+  "87": {
+    "t": "--E além disso, você nem esconde sua hostilidade.",
+    "c": "Mulher de Preto"
+  },
+  "88": {
+    "t": "--! Abaixem-se!!",
+    "c": "Ram"
+  },
+  "89": {
+    "t": "Uou!? Que, que, que que é isso!?",
+    "c": "Subaru"
+  },
+  "90": {
+    "t": "Q-que que foi isso do nada!?",
+    "c": "Felt"
+  },
+  "91": {
+    "t": "Eu avisei. Abaixem-se e fiquem para trás.",
+    "c": "Ram"
+  },
+  "92": {
+    "t": "Ra, Ram...?",
+    "c": "Subaru"
+  },
+  "93": {
+    "t": "Foi bem de repente... Mas você fez a escolha certa.",
+    "c": "Mulher de Preto"
+  },
+  "94": {
+    "t": "Se tivesse demorado um segundo a mais, eu teria atacado primeiro.",
+    "c": "Mulher de Preto"
+  },
+  "95": {
+    "t": "Q-q-quem é você...",
+    "c": "Subaru"
+  },
+  "96": {
+    "t": "Bem. Em suma, não precisamos mais negociar.",
+    "c": "Mulher de Preto"
+  },
+  "97": {
+    "t": "--Os participantes estavam reunidos e as negociações prestes a começar. Naquele instante, a batalha entre a mulher de preto e a Ram já havia começado.--"
+  },
+  "98": {
+    "t": "--Casa de Penhores, Fim da Tarde--"
+  },
+  "99": {
+    "t": "Parece uma oponente casca-grossa...",
+    "c": "Ram"
+  },
+  "100": {
+    "t": "De fato. Você parece bem habilidosa para uma mera empregada, mas...",
+    "c": "Mulher de Preto"
+  },
+  "101": {
+    "t": "Não acho que possa me vencer.",
+    "c": "Mulher de Preto"
+  },
+  "102": {
+    "t": "Ra, Ram...",
+    "c": "Subaru"
+  },
+  "103": {
+    "t": "...Vou tentar abrir uma brecha. Fujam enquanto podem!",
+    "c": "Ram"
+  },
+  "104": {
+    "t": "Isso é...",
+    "c": "Mulher de Preto"
+  }
+}

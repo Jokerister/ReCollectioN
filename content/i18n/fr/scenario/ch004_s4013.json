@@ -1,0 +1,753 @@
+{
+  "28163": {
+    "t": "――――",
+    "c": "Commandant des chevaliers de Marcos"
+  },
+  "18279": {
+    "t": "――――",
+    "c": "Subaru"
+  },
+  "75524": {
+    "t": "――――",
+    "c": "Subaru"
+  },
+  "60074": {
+    "t": "――――",
+    "c": "Subaru"
+  },
+  "69245": {
+    "t": "――――",
+    "c": "Emilia"
+  },
+  "82345": {
+    "t": "――――。",
+    "c": "Crusch"
+  },
+  "13914": {
+    "t": "――!!",
+    "c": "Tout le monde"
+  },
+  "1": {
+    "t": "—Subaru se dirige vers le château royal. Il est préoccupé par la façon dont il va entrer, mais..."
+  },
+  "2": {
+    "t": "—Capitale royale, Rue Principale, Jour"
+  },
+  "3": {
+    "t": "Putain, je suis le pire — toujours à dépendre de Rem...",
+    "c": "Subaru"
+  },
+  "4": {
+    "t": "—Quelques minutes plus tard."
+  },
+  "5": {
+    "t": "Subaru courut vers le château royal."
+  },
+  "6": {
+    "t": "Mais le problème, c'est comment entrer dans le château. ...Dans pareil cas, il faut forcément ça, non.",
+    "c": "Subaru",
+    "b": [
+      [
+        "Covoiturage !",
+        "Covoiturage !"
+      ],
+      [
+        "Se faufiler ?",
+        "Se faufiler — ou quoi ?"
+      ]
+    ]
+  },
+  "7": {
+    "t": "Hé ! Toi dans la carriole — donne-moi un lift !",
+    "c": "Subaru"
+  },
+  "8": {
+    "t": "Ha ha, vraiment pas... ? Il s'est arrêté tout de même.",
+    "c": "Subaru"
+  },
+  "9": {
+    "t": "Besoin d'un lift ?",
+    "c": "Al"
+  },
+  "10": {
+    "t": "Mais tout seul, je ne peux même pas m'infiltrer dans le château — putain, je ne peux même pas trouver de route.",
+    "c": "Subaru"
+  },
+  "11": {
+    "t": "Quand il s'agit de quelqu'un qui saurait ça, mes contacts dans la capitale sont... limités.",
+    "c": "Subaru"
+  },
+  "12": {
+    "t": "Celui qui a les meilleures chances est apparemment en garde à vue par Reinhard en ce moment, donc que faire...",
+    "c": "Subaru"
+  },
+  "13": {
+    "t": "Putain, quelqu'un va m'aider ?!",
+    "c": "Subaru"
+  },
+  "14": {
+    "t": "—Yo, bro ! Qu'est-ce que tu fais dans un endroit comme celui-ci ?",
+    "c": "???"
+  },
+  "15": {
+    "t": "Hein ?",
+    "c": "Subaru"
+  },
+  "16": {
+    "t": "W-quoi que c'est que ce dragon-car si voyant ça en fait rougir de honte !",
+    "c": "Subaru"
+  },
+  "17": {
+    "t": "Besoin d'un lift ?",
+    "c": "Al"
+  },
+  "18": {
+    "t": "Tu... hier... !",
+    "c": "Subaru"
+  },
+  "19": {
+    "t": "Ce dragon-carrosse, somptueux jusqu'à l'excès, appartenait à ce maître et cette servante d'hier."
+  },
+  "20": {
+    "t": "Avec la fille en robe et l'homme au casque, Subaru se dirige vers le château royal dans leur voiture à dragon—"
+  },
+  "21": {
+    "t": "T'as eu de la chance, frérot. Sois reconnaissant envers le hasard.",
+    "c": "Al"
+  },
+  "22": {
+    "t": "On se trouve juste être en route pour le château royal nous aussi.",
+    "c": "Al"
+  },
+  "23": {
+    "t": "Vous allez au château vous aussi—pourquoi faire ?",
+    "c": "Subaru"
+  },
+  "24": {
+    "t": "Il ne peut y avoir qu'une seule raison de se rendre au château royal un jour comme aujourd'hui.",
+    "c": "girl in red dress"
+  },
+  "25": {
+    "t": "Ça veut dire... que tu es vraiment...",
+    "c": "Subaru"
+  },
+  "26": {
+    "t": "Hein, tu ne savais pas ?",
+    "c": "Al"
+  },
+  "27": {
+    "t": "Celle qui nous honore de sa présence n'est autre que l'une des candidates au trône du Royaume de Lugunica—",
+    "c": "Al"
+  },
+  "28": {
+    "t": "l'unique Lady Priscilla Barielle.",
+    "c": "Al"
+  },
+  "29": {
+    "t": "Une candidate à la Sélection royale... ! Ça a du sens, mais pourquoi moi ? Y a aucune raison de s'embêter à m'emmener.",
+    "c": "Subaru"
+  },
+  "30": {
+    "t": "Ce n'est rien de plus qu'un caprice né de l'amusement. Une simple diversion.",
+    "c": "Priscilla"
+  },
+  "31": {
+    "t": "T'emmener à la Sélection royale rendra les choses plus « intéressantes ».",
+    "c": "Priscilla"
+  },
+  "32": {
+    "t": "I-intéressant, dis-tu...",
+    "c": "Subaru"
+  },
+  "33": {
+    "t": "Tout en ce monde est arrangé pour ma commodité. Ainsi, l'issue de toutes choses est déterminée pour me bénéficier.",
+    "c": "Priscilla"
+  },
+  "34": {
+    "t": "Je choisis donc simplement selon que cela m'amuse ou non.",
+    "c": "Priscilla"
+  },
+  "35": {
+    "t": "Moi, c'est une question de solidarité entre gens du même pays, tu vois.",
+    "c": "Al"
+  },
+  "36": {
+    "t": "—Hein ?",
+    "c": "Subaru"
+  },
+  "37": {
+    "t": "Qu'est-ce que t'as, hein ? Dis-moi pas que t'as pas remarqué.",
+    "c": "Al"
+  },
+  "38": {
+    "t": "Que je suis le seul et unique camarade qui peut partager tes galères, frérot.",
+    "c": "Al"
+  },
+  "39": {
+    "t": "—Hein ?",
+    "c": "Subaru"
+  },
+  "40": {
+    "t": "Attends. ...Attends. Partager mes galères... ? Toi—non, sérieusement ?",
+    "c": "Subaru"
+  },
+  "41": {
+    "t": "Est-ce que ça veut dire que cet homme aussi—comme Subaru—a été invoqué dans ce monde en tant qu'humain ?"
+  },
+  "42": {
+    "t": "Normalement, Subaru aurait dû être aux anges de rencontrer quelqu'un dans la même situation, mais—"
+  },
+  "43": {
+    "t": "C'est exact. J'ai été invoqué il y a dix-huit ans déjà... à l'époque où j'avais à peu près ton âge actuel, frérot.",
+    "c": "Al"
+  },
+  "44": {
+    "t": "Dix-hu—!?",
+    "c": "Subaru"
+  },
+  "45": {
+    "t": "Entendant cet écart de temps vertigineux, il se retrouva sans voix."
+  },
+  "46": {
+    "t": "Tu sais... la cause... ou quoi que ce soit... ?",
+    "c": "Subaru"
+  },
+  "47": {
+    "t": "Nan—j'ai pas exactement cherché activement la raison pour laquelle j'ai été appelé dans ce monde. ...J'étais trop occupé à juste survivre.",
+    "c": "Al"
+  },
+  "48": {
+    "t": "Même après toutes ces années, il ne savait pas comment rentrer—ni même pourquoi il avait été invoqué—"
+  },
+  "49": {
+    "t": "En plus de ça, il y avait les cicatrices couvrant tout le corps d'Al. Jusqu'à quel point c'était dur, vraiment, de vivre dans un autre monde sans personne sur qui compter... ?"
+  },
+  "50": {
+    "t": "Subaru a eu de la chance. S'il n'avait jamais rencontré Emilia, lui aussi aurait... Il en a pris conscience avec acuité."
+  },
+  "51": {
+    "t": "—Laissez-moi tranquille un instant, et deux hommes restent là à faire des têtes d'enterrement l'un en face de l'autre.",
+    "c": "Priscilla"
+  },
+  "52": {
+    "t": "Vous, les clowns qui prétendez venir de l'autre côté de la Grande Chute—parlez-moi au moins de quelque chose qui me divertisse davantage.",
+    "c": "Priscilla"
+  },
+  "53": {
+    "t": "Au-delà de la Grande Chute... ?",
+    "c": "Subaru"
+  },
+  "54": {
+    "t": "Tu ne sais pas ? Aux confins de la carte du continent, aux quatre coins du monde, la terre s'arrête, et là se trouve un torrent déchaîné qui emporte tout—c'est la Grande Chute.",
+    "c": "Priscilla"
+  },
+  "55": {
+    "t": "Il arrive que certains se vantent d'en venir, comme toi et Al. La plupart du temps, ce ne sont que des balivernes...",
+    "c": "Priscilla"
+  },
+  "56": {
+    "t": "Al est différent. Je le sens à l'intuition. Et toi... apparemment, c'est pareil.",
+    "c": "Priscilla"
+  },
+  "57": {
+    "t": "Tu diffères de la lie banale qui ne sait proférer que d'ennuyeux mensonges. —Une race rare et fine de clown.",
+    "c": "Priscilla"
+  },
+  "58": {
+    "t": "...C'est pour ça aussi que tu m'emmènes au château royal ? Parce que je suis un « bon clown » ?",
+    "c": "Subaru"
+  },
+  "59": {
+    "t": "En effet. Ne l'ai-je pas dit ? T'emmener rendra les choses « intéressantes ». Je le sens.",
+    "c": "Priscilla"
+  },
+  "60": {
+    "t": "—Mais s'il y a une autre raison que celle-là...",
+    "c": "Priscilla"
+  },
+  "61": {
+    "t": "Appa, alors.",
+    "c": "Priscilla"
+  },
+  "62": {
+    "t": "Le responsable des Appa, voulez-vous dire ?",
+    "c": "Capitaine chevalier Marcos"
+  },
+  "63": {
+    "t": "En effet. L'un de ces pitoyables clowns dont la mission suprême est de m'offrir des Appa rouges, sucrés et acidulés.",
+    "c": "Priscilla"
+  },
+  "64": {
+    "t": "Quoi—?!",
+    "c": "Subaru"
+  },
+  "65": {
+    "t": "Compris. Tout le monde attend déjà à l'intérieur. Veuillez vous presser.",
+    "c": "Capitaine chevalier Marcos"
+  },
+  "66": {
+    "t": "Faire attendre la plèbe est aussi une preuve de ma supériorité.",
+    "c": "Priscilla"
+  },
+  "67": {
+    "t": "—Guidé par Priscilla, Subaru arriva dans la salle du trône. Et là, il..."
+  },
+  "68": {
+    "t": "—Château royal, salle du trône — jour."
+  },
+  "69": {
+    "t": "Quand Subaru et les autres franchirent la porte, ils se retrouvèrent dans la salle du trône."
+  },
+  "70": {
+    "t": "C'était un espace magnifique, resplendissant, pavé de dalles de marbre et de tapis rouge."
+  },
+  "71": {
+    "t": "Et se tenant au centre de la pièce se trouvait—"
+  },
+  "72": {
+    "t": "—Subaru !?",
+    "c": "Emilia"
+  },
+  "73": {
+    "t": "Pourquoi... ?",
+    "c": "Emilia"
+  },
+  "74": {
+    "t": "Euh, Emilia... moi je...",
+    "c": "Subaru"
+  },
+  "75": {
+    "t": "Hmph. Qu'est-ce qu'il y a, misérable ?",
+    "c": "Priscilla"
+  },
+  "77": {
+    "t": "Quoi le—... !",
+    "c": "Subaru"
+  },
+  "78": {
+    "t": "Me fixer aussi intensément, ma servante—il s'est passé quelque chose, demi-portion ?",
+    "c": "Priscilla"
+  },
+  "79": {
+    "t": "Quoi—! L-lâche-moi ! Emilia-tan va mal comprendre !",
+    "c": "Subaru"
+  },
+  "80": {
+    "t": "Eh bie~n, eh bie~n, Lady Priscilla. Je dois m'excuser pour le terrible dérangement causé par le serviteur de ma maison cette fois-ci.",
+    "c": "Roswaal"
+  },
+  "81": {
+    "t": "Hmph. Voici le charlatan en chef venu faire le paon.",
+    "c": "Priscilla"
+  },
+  "82": {
+    "t": "Peu importe. Grâce au spectacle tordu de ce clown et de ce demi-portion là-bas, j'ai pu conjurer l'ennui du voyage comme il faut.",
+    "c": "Priscilla"
+  },
+  "83": {
+    "t": "Pourquoi... ? Pourquoi Subaru est-il ici ?",
+    "c": "Emilia"
+  },
+  "84": {
+    "t": "Je te l'ai dit, non ? D'attendre là sagement. Tu ne te souviens pas ?",
+    "c": "Emilia"
+  },
+  "85": {
+    "t": "Je m'en souviens. Je m'en souviens. Mais moi—",
+    "c": "Subaru"
+  },
+  "86": {
+    "t": "—Tout le monde, silence s'il vous plaît. Les membres du Conseil des Sages vont maintenant entrer.",
+    "c": "Capitaine chevalier Marcos"
+  },
+  "87": {
+    "t": "Le Conseil des Sages... ce sont ceux qui dirigent le pays à la place du roi, c'est ça... ?",
+    "c": "Subaru"
+  },
+  "88": {
+    "t": "Yo. On se met en rang là-bas, frérot.",
+    "c": "Al"
+  },
+  "89": {
+    "t": "C'est bon si je me mets en rang moi aussi ?",
+    "c": "Subaru"
+  },
+  "90": {
+    "t": "Je le pense~. Ce devrait être amusant, alors tu peux aller avec ce monsieur-là.",
+    "c": "Roswaal"
+  },
+  "91": {
+    "t": "Attends, Roswaal ! Si Subaru a le droit d'assister à un truc pareil, il va...",
+    "c": "Emilia"
+  },
+  "92": {
+    "t": "Lady Emilia, le conseil commence. Au centre, je vous prie.",
+    "c": "Roswaal"
+  },
+  "93": {
+    "t": "—! Subaru, absolument—on va avoir une vraie discussion plus tard, d'accord ?",
+    "c": "Emilia"
+  },
+  "94": {
+    "t": "Emilia, Priscilla, et deux autres—quatre filles au total—"
+  },
+  "95": {
+    "t": "s'avancent devant le trône vacant."
+  },
+  "96": {
+    "t": "Donc ces quatre là-bas sont les participantes à la Sélection royale—les candidates pour être le prochain roi.",
+    "c": "Subaru"
+  },
+  "97": {
+    "t": "Et comme pour encadrer les candidates des deux côtés,"
+  },
+  "98": {
+    "t": "les fonctionnaires et nobles formèrent une rangée à droite, tandis que les officiers militaires et chevaliers en formèrent une à gauche."
+  },
+  "99": {
+    "t": "—La rangée que rejoignit Subaru était celle de gauche."
+  },
+  "100": {
+    "t": "La rangée où les chevaliers étaient alignés."
+  },
+  "101": {
+    "t": "—Subaru.",
+    "c": "Reinhard"
+  },
+  "102": {
+    "t": "Je savais que tu viendrais. Quand j'ai su que Lady Emilia serait présente, je me suis dit que tu serais le premier à pointer le bout de ton nez.",
+    "c": "Reinhard"
+  },
+  "103": {
+    "t": "Reinhard ! Je te cherchais partout !",
+    "c": "Subaru"
+  },
+  "104": {
+    "t": "Yo-ho, Subaru-kyun.",
+    "c": "Fille aux oreilles de chat"
+  },
+  "105": {
+    "t": "Toi aussi !?",
+    "c": "Subaru"
+  },
+  "106": {
+    "t": "Qu'est-ce que c'est, Subaru ? Tu le connaissais ?",
+    "c": "Reinhard"
+  },
+  "107": {
+    "t": "L-lui... ? Tu ne veux pas dire... ?",
+    "c": "Subaru",
+    "b": [
+      [
+        "Les oreilles de chat ?",
+        "Tu ne vas pas me dire que tu as appelé cette mignonne aux oreilles de chat « lui », si ?"
+      ],
+      [
+        "Tu parles d'Al ?",
+        "Ah, tu parles d'Al, hein ? Hein ? Dis-moi que c'est bien ça !"
+      ]
+    ]
+  },
+  "108": {
+    "t": "Oui. Ferris — c'est-à-dire le chevalier Felix Argyle. Malgré les apparences, c'est un homme remarquable.",
+    "c": "Reinhard"
+  },
+  "109": {
+    "t": "Tu te fous de moi !? Avec cette apparence, ces oreilles de chat, et c'est en fait un mec — c'est pour qui, un truc pareil !?",
+    "c": "Subaru"
+  },
+  "110": {
+    "t": "Même si nya dis ça, Subaru-kyun, c'est toi qui t'es mépris tout seul, nya.",
+    "c": "Ferris"
+  },
+  "111": {
+    "t": "—Pardon.",
+    "c": "???"
+  },
+  "112": {
+    "t": "Lui, un mec — c'est pour qui, un truc pareil !?",
+    "c": "Subaru"
+  },
+  "113": {
+    "t": "Je ne sais pas ce que nya veux dire, mais je n'en sais rye~n. C'est celui qui se méprend tout seul qui a tort, nya.",
+    "c": "Ferris"
+  },
+  "114": {
+    "t": "—Pardon.",
+    "c": "???"
+  },
+  "115": {
+    "t": "Permettez-moi de passer.",
+    "c": "Julius"
+  },
+  "116": {
+    "t": "—! C-c'est toi, d'hier... !",
+    "c": "Subaru"
+  },
+  "117": {
+    "t": "Hum... c'est toi, donc.",
+    "c": "Julius"
+  },
+  "118": {
+    "t": "Grrr...",
+    "c": "Subaru"
+  },
+  "119": {
+    "t": "Subaru, tu viens de faire une drôle de tête. Qu'est-ce qui ne va pas ?",
+    "c": "Reinhard",
+    "b": [
+      [
+        "Je l'aime pas.",
+        "D'où je viens, quand on tombe sur un « rival en amour », on fait exactement cette tête-là."
+      ],
+      [
+        "Il m'énerve.",
+        "D'où je viens, c'est comme ça qu'on dévisage et qu'on fait fuir les beaux gosses prétentieux."
+      ]
+    ]
+  },
+  "120": {
+    "t": "Ne le prends pas mal, Julius. Subaru a l'habitude de se faire petit comme ça pour jauger les gens qu'il vient de rencontrer.",
+    "c": "Reinhard"
+  },
+  "121": {
+    "t": "Y'avait aucun sens profond derrière ma tête tout à l'heure. Tu pourrais arrêter de m'inventer des arrière-pensées tordues ?",
+    "c": "Subaru"
+  },
+  "122": {
+    "t": "Peu importe, Reinhard. Il incombe aussi au chevalier de faire montre d'un calibre à la hauteur de son rang et de sa conduite.",
+    "c": "Julius"
+  },
+  "123": {
+    "t": "—Permettez-moi de me présenter à nouveau.",
+    "c": "Julius"
+  },
+  "124": {
+    "t": "Je suis Julius Juukulius, de la Garde Royale. J'espère que nous ferons meilleure connaissance.",
+    "c": "Julius"
+  },
+  "125": {
+    "t": "Capitaine Marcos : Alors, si je puis me permettre —",
+    "c": "Capitaine chevalier Marcos"
+  },
+  "126": {
+    "t": "Capitaine Marcos : Moi, Marcos, capitaine de la Garde Royale, présiderai les débats.",
+    "c": "Capitaine chevalier Marcos"
+  },
+  "127": {
+    "t": "Capitaine Marcos : L'affaire a commencé il y a environ six mois, lorsque le roi défunt et le reste de la famille royale ont trouvé la mort les uns après les autres —",
+    "c": "Capitaine chevalier Marcos"
+  },
+  "128": {
+    "t": "—Hé, oh ?",
+    "c": "???"
+  },
+  "129": {
+    "t": "Je comprends que tu veuilles faire avancer la discussion tout proprement, Capitaine, mais moi aussi j'suis une femme occupée.",
+    "c": "???"
+  },
+  "130": {
+    "t": "Capitaine Marcos : Lady Anastasia...",
+    "c": "Capitaine chevalier Marcos"
+  },
+  "131": {
+    "t": "Au Kararagi, on dit que le temps et l'argent ont la même valeur, tu vois ?",
+    "c": "Anastasia"
+  },
+  "132": {
+    "t": "Whoa... Dialecte du Kansai ? Tu te fous de ma gueule ?",
+    "c": "Subaru"
+  },
+  "133": {
+    "t": "Apparemment, dans ce pays de l'ouest, le Kararagi, cet accent c'est la norme, frérot.",
+    "c": "Al"
+  },
+  "134": {
+    "t": "C'est pas faux.",
+    "c": "???"
+  },
+  "135": {
+    "t": "Capitaine Marcos : Lady Crusch. Que le chef de la maison Karsten dise une chose pareille...",
+    "c": "Capitaine chevalier Marcos"
+  },
+  "136": {
+    "t": "La formalité est importante, mais il est aussi vrai que le temps est compté.",
+    "c": "Crusch"
+  },
+  "137": {
+    "t": "Nous devrions aborder la raison de notre convocation sans tarder.",
+    "c": "Crusch"
+  },
+  "138": {
+    "t": "Bien que j'en devine déjà les grandes lignes.",
+    "c": "Crusch"
+  },
+  "139": {
+    "t": "Vieux à barbe blanche : Comme on s'y attend du chef de la famille ducale Karsten.",
+    "c": "old man with white beard"
+  },
+  "140": {
+    "t": "Vieux à barbe blanche : Comprenez-vous déjà le sens de cette convocation ?",
+    "c": "old man with white beard"
+  },
+  "141": {
+    "t": "Oui, Lord Miklotov.",
+    "c": "Crusch"
+  },
+  "142": {
+    "t": "Un banquet, n'est-ce pas ?",
+    "c": "Crusch"
+  },
+  "143": {
+    "t": "Nous serons peut-être rivaux plus tard, mais si nous partageons la table et trinquons ensemble, nous apprendrons naturellement à nous connaître, et donc...",
+    "c": "Crusch"
+  },
+  "144": {
+    "t": "...Non, ce n'est pas le cas.",
+    "c": "Le Sage Miklotov"
+  },
+  "145": {
+    "t": "Ferris, ce n'est pas ce qu'on m'avait dit.",
+    "c": "Crusch"
+  },
+  "146": {
+    "t": "Aaah, mince, miaou.",
+    "c": "Ferris"
+  },
+  "147": {
+    "t": "Tout ce qu'a dit Ferri-chan, c'était : « Peut-être qu'ils organisent un banquet ou un truc du genre, miaou », non ?",
+    "c": "Ferris"
+  },
+  "148": {
+    "t": "Je vois. J'ai été trop précipitée.",
+    "c": "Crusch"
+  },
+  "149": {
+    "t": "Mes excuses. Je retire ce que je viens de dire.",
+    "c": "Crusch"
+  },
+  "150": {
+    "t": "Allez, allez.",
+    "c": "Anastasia"
+  },
+  "151": {
+    "t": "Même si Crusch-san se rétracte, mon avis ne change pas.",
+    "c": "Anastasia"
+  },
+  "152": {
+    "t": "Y'a pas besoin de repasser en revue les généralités sur la Sélection royale — tout le monde les connaît déjà. J'ai raison, non ?",
+    "c": "Anastasia"
+  },
+  "153": {
+    "t": "J-je pense qu'on devrait quand même écouter correctement...",
+    "c": "Emilia"
+  },
+  "154": {
+    "t": "Désolée, mais je demandais pas ton avis, ma belle.",
+    "c": "Anastasia"
+  },
+  "155": {
+    "t": "Quoi — !!",
+    "c": "Subaru"
+  },
+  "156": {
+    "t": "Toi... c'est quoi cette attitude —",
+    "c": "Subaru"
+  },
+  "157": {
+    "t": "Ahaha !",
+    "c": "Al"
+  },
+  "158": {
+    "t": "J'y connais que dalle en Sélection royale, alors peut-être que j'ai envie d'entendre la suite, moi !",
+    "c": "Al"
+  },
+  "159": {
+    "t": "Lady Priscilla, j'ai ouï dire qu'il est votre chevalier... Lui avez-vous expliqué la Sélection royale ?",
+    "c": "Le Sage Miklotov"
+  },
+  "160": {
+    "t": "Vous adorez les longs discours, alors vous le feriez de toute façon, que je le fasse ou non, n'est-ce pas ? Continue, Marcos.",
+    "c": "Priscilla"
+  },
+  "161": {
+    "t": "Capitaine Marcos : ...Revenons donc au sujet qui nous occupe.",
+    "c": "Capitaine chevalier Marcos"
+  },
+  "162": {
+    "t": "Capitaine Marcos : La raison pour laquelle vous toutes, qui possédez les qualifications de Prêtresse du Dragon, avez été réunies ici, c'est une prophétie nouvellement gravée sur la Pierre de l'Histoire du Dragon.",
+    "c": "Capitaine chevalier Marcos"
+  },
+  "163": {
+    "t": "Capitaine Marcos : Elle dit : « Cinq qui peuvent devenir les guides d'une nouvelle nation — choisissez-en une prêtresse et faites face à l'alliance avec le dragon. »",
+    "c": "Capitaine chevalier Marcos"
+  },
+  "164": {
+    "t": "Cinq personnes... ?",
+    "c": "Subaru"
+  },
+  "165": {
+    "t": "Oui. Cinq.",
+    "c": "Reinhard"
+  },
+  "166": {
+    "t": "À l'heure actuelle, il n'y a que quatre candidates — la Sélection royale n'avait même pas encore commencé.",
+    "c": "Reinhard"
+  },
+  "167": {
+    "t": "Mais aujourd'hui, l'histoire va basculer —",
+    "c": "Reinhard"
+  },
+  "168": {
+    "t": "L'histoire... bascule... ?",
+    "c": "Subaru"
+  },
+  "169": {
+    "t": "Chevalier Reinhard van Astrea ! Présentez-vous !",
+    "c": "Capitaine chevalier Marcos"
+  },
+  "170": {
+    "t": "Oui, monsieur !",
+    "c": "Reinhard"
+  },
+  "171": {
+    "t": "Capitaine Marcos : Alors, Reinhard, faites votre rapport.",
+    "c": "Capitaine chevalier Marcos"
+  },
+  "172": {
+    "t": "Reinhard van Astrea de la Garde Royale rapporte l'accomplissement de sa mission.",
+    "c": "Reinhard"
+  },
+  "173": {
+    "t": "La cinquième et dernière Prêtresse du Dragon, candidate au trône, a été trouvée.",
+    "c": "Reinhard"
+  },
+  "174": {
+    "t": "Celle que je regarderai comme mon roi —",
+    "c": "Reinhard"
+  },
+  "175": {
+    "t": "Elle s'appelle Dame Felt.",
+    "c": "Reinhard"
+  },
+  "176": {
+    "t": "Ne le prends pas mal, Julius. C'est la façon de saluer de Subaru.",
+    "c": "Reinhard"
+  },
+  "177": {
+    "t": "C'est une sacrée supposition optimiste !",
+    "c": "Subaru"
+  },
+  "178": {
+    "t": "Nan, je trouve qu'm'embarquer dans cette conversation, c'est un peu trop.",
+    "c": "Al"
+  },
+  "179": {
+    "t": "Je le sais ! Laisse-moi fuir la réalité encore un peu !",
+    "c": "Subaru"
+  },
+  "180": {
+    "t": "Oui—Ferris, aussi connu sous le nom du chevalier Felix Argyle. Malgré les apparences, c'est un excellent homme.",
+    "c": "Reinhard"
+  }
+}

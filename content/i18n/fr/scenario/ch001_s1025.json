@@ -1,0 +1,687 @@
+{
+  "144": {
+    "t": "――――",
+    "c": "Subaru"
+  },
+  "154": {
+    "t": "………………",
+    "c": "Fille aux cheveux argentés"
+  },
+  "156": {
+    "t": "………………",
+    "c": "Fille aux cheveux argentés"
+  },
+  "51": {
+    "t": "Je ne m'attendais pas à pouvoir vous tromper. ...En effet, je suis un chevalier du royaume.",
+    "c": "Julius"
+  },
+  "52": {
+    "t": "Cependant, je ne crois pas que ce fait aura d'incidence négative sur cette négociation.",
+    "c": "Julius"
+  },
+  "53": {
+    "t": "D'un point de vue transactionnel, c'est vous qui êtes le plus gagnant. Il n'y a aucune raison de se rétracter.",
+    "c": "Julius"
+  },
+  "54": {
+    "t": "Il y a une raison. La raison, c'est que je ne t'aime pas.",
+    "c": "Felt"
+  },
+  "55": {
+    "t": "...Je ne comprends pas. Pourquoi éprouvez-vous une telle hostilité envers les chevaliers?",
+    "c": "Julius"
+  },
+  "56": {
+    "t": "Ha! Ne me fais pas rire! Tu te crois tout permis, pas vrai? Je te le dis, je vais t'effacer ce sourire de ta face!",
+    "c": "Felt"
+  },
+  "57": {
+    "t": "Dégagez. Il y a d'autres acheteurs pour cet insigne. Vous, vous n'êtes pas invités.",
+    "c": "Felt"
+  },
+  "58": {
+    "t": "Donc tu comptes poursuivre la vente d'une marchandise volée même en sachant que je suis un chevalier. Dans ce cas, je ne peux pas tolérer cela.",
+    "c": "Julius"
+  },
+  "59": {
+    "t": "Attendez, attendez, attendez! Calmez-vous, tous les deux! Pourquoi l'ambiance est si tendue? On est censés discuter, non?",
+    "c": "Subaru"
+  },
+  "60": {
+    "t": "T'as choisi une mauvaise compagnie, frère. C'est bon, j'ai fini de parler.",
+    "c": "Felt"
+  },
+  "61": {
+    "t": "Je, non. Si vous ne voulez pas négocier, je devrai changer de méthode.",
+    "c": "Julius"
+  },
+  "62": {
+    "t": "Assez! Tous les deux, écoutez-moi!",
+    "c": "Subaru",
+    "b": [
+      [
+        "Valider sa haine des chevaliers",
+        "Je comprends pourquoi tu détestes les chevaliers, Felt. C'était ma faute de ne pas l'avoir vu venir. Je m'en excuse!"
+      ],
+      [
+        "Contredire sa haine des chevaliers",
+        "La haine que Felt porte aux chevaliers et Yuri en tant qu'individu sont deux choses différentes. Separons ces deux questions."
+      ]
+    ]
+  },
+  "63": {
+    "t": "...Il est vrai qu'on ne peut pas dire que le Lugunica actuel fonctionne pleinement pour le bien de tous ses citoyens. C'est un fait indéniable si l'on regarde les bidonvilles.",
+    "c": "Julius"
+  },
+  "64": {
+    "t": "Cependant, ni moi, ni bon nombre de l'Ordre des Chevaliers ne considérons cette situation comme acceptable. Je veux que tu le croies.",
+    "c": "Julius"
+  },
+  "65": {
+    "t": "Les paroles, c'est facile. Bref, je n'écoute plus. Pas de négociation. Dégagez, tout de suite!",
+    "c": "Felt"
+  },
+  "66": {
+    "t": "Je remets l'insigne au client d'origine. Ils devraient arriver bientôt.",
+    "c": "Felt"
+  },
+  "67": {
+    "t": "Hé, attends! On n'a pas fini de parler...",
+    "c": "Subaru"
+  },
+  "68": {
+    "t": "...Baisse-toi!",
+    "c": "Julius"
+  },
+  "69": {
+    "t": "Whoa !?",
+    "c": "Subaru"
+  },
+  "70": {
+    "t": "Oh mon, tu as esquivé. Je me demande si la qualité des chevaliers de la capitale est différente après tout.",
+    "c": "Femme en noir"
+  },
+  "71": {
+    "t": "Ugh! Cette voix...!",
+    "c": "Subaru"
+  },
+  "72": {
+    "t": "Subaru! Passe derrière moi. Vieux, y a-t-il d'autres sorties dans ce bâtiment?",
+    "c": "Julius"
+  },
+  "73": {
+    "t": "Vieux Rom, est-ce que je ressemble à quelqu'un qui a ça ?",
+    "c": "Le vieux Rom"
+  },
+  "74": {
+    "t": "Hé ! Qu'est-ce que c'est que ce bordel, tout d'un coup !? Y'avait pas besoin d'aller jusqu'à tuer quelqu'un !",
+    "c": "Felt"
+  },
+  "75": {
+    "t": "S'il y a autant d'étrangers ici, on ne peut pas négocier calmement, si ?",
+    "c": "Femme en noir"
+  },
+  "76": {
+    "t": "Je récupérerai l'insigne plus tard, quand ce sera plus calme.",
+    "c": "Femme en noir"
+  },
+  "77": {
+    "t": "Yuri, c'est elle... ! La personne dangereuse dont je te parlais !",
+    "c": "Subaru"
+  },
+  "78": {
+    "t": "Je le sais sans que tu me le dises. Je m'en occupe. Vous deux, fuyez pendant que je la retiens.",
+    "c": "Julius"
+  },
+  "79": {
+    "t": "Vous deux ? J'ai pas besoin de ton aide !",
+    "c": "Felt"
+  },
+  "80": {
+    "t": "C'est un soulagement. Si je n'ai qu'à le protéger, ça me va.",
+    "c": "Julius"
+  },
+  "81": {
+    "t": "Qu'est-ce que t'as dit !?",
+    "c": "Felt"
+  },
+  "82": {
+    "t": "Comme c'est touchant. Comme c'est attendrissant. Bon, alors, amusez-moi, voulez-vous !",
+    "c": "Femme en noir"
+  },
+  "83": {
+    "t": "—La lame de l'assassin et l'épée de Julius s'entrechoquent, poursuivant un combat acharné. Subaru pensait qu'ils étaient à égalité, mais..."
+  },
+  "84": {
+    "t": "Héhéhé... !",
+    "c": "Femme en noir"
+  },
+  "85": {
+    "t": "C'est... un couteau kukri ! Julius ! Esquive !",
+    "c": "Subaru"
+  },
+  "86": {
+    "t": "Julius, —!?",
+    "c": "Julius"
+  },
+  "87": {
+    "t": "Malheureusement, je ne peux pas me permettre de perdre face à cette lame.",
+    "c": "Julius"
+  },
+  "88": {
+    "t": "Oh, vraiment ?",
+    "c": "Femme en noir"
+  },
+  "89": {
+    "t": "W-quoi que ce mouvement... ! Cette femme, et Julius aussi... !",
+    "c": "Subaru"
+  },
+  "90": {
+    "t": "Vieux Rom, tu dis fuis, mais dans cette situation, se déplacer sans réfléchir est plus dangereux.",
+    "c": "Le vieux Rom"
+  },
+  "91": {
+    "t": "Honestement, glisser entre ces deux pendant qu'ils se battent n'est pas réaliste.",
+    "c": "Felt"
+  },
+  "92": {
+    "t": "D-damn it, non. Je ne peux pas bouger...",
+    "c": "Subaru"
+  },
+  "93": {
+    "t": "Pas d'ouverture... ! Quelle technique brillante. C'est pourquoi c'est regrettable. Pourquoi faites-vous de telles choses !",
+    "c": "Julius"
+  },
+  "94": {
+    "t": "Pourquoi je le fais ? Vous posez des questions étranges. Je le fais parce que je le veux. C'est si étrange ?",
+    "c": "Femme en noir"
+  },
+  "95": {
+    "t": "Ce n'est pas étrange. C'est juste regrettable.",
+    "c": "Julius"
+  },
+  "96": {
+    "t": "Vous êtes vraiment un idéaliste naïf, n'est-ce pas ? Je suis sûr que vos intestins doivent être colorés et beaux.",
+    "c": "Femme en noir"
+  },
+  "97": {
+    "t": "Allez-vous ouvrir mon ventre aussi, Elsa la Chasseuse d'intestins !",
+    "c": "Julius"
+  },
+  "98": {
+    "t": "Ah, tu le savais. Et pourtant tu l'as caché... Tu es un mauvais garçon.",
+    "c": "Elsa"
+  },
+  "99": {
+    "t": "Autant ne rien retenir ! Voici ! Haa !!",
+    "c": "Julius"
+  },
+  "100": {
+    "t": "Merveilleux... Quelle merveille !",
+    "c": "Elsa"
+  },
+  "101": {
+    "t": "C'est un vrai combat... !!! Putain, mes jambes tremblent... !",
+    "c": "Subaru"
+  },
+  "102": {
+    "t": "Haaah !",
+    "c": "Julius"
+  },
+  "103": {
+    "t": "Ugh... !?",
+    "c": "Elsa"
+  },
+  "104": {
+    "t": "Allez, allez !",
+    "c": "Julius"
+  },
+  "105": {
+    "t": "Putain ! Vous ne penserez pas que je vous remercie !",
+    "c": "Felt"
+  },
+  "106": {
+    "t": "Vieux Rom, Désolé, mais je laisse le reste à vous !",
+    "c": "Le vieux Rom"
+  },
+  "107": {
+    "t": "Moi, je—Guh !!?",
+    "c": "Subaru"
+  },
+  "108": {
+    "t": "Julius !?",
+    "c": "Julius"
+  },
+  "109": {
+    "t": "Non, non. Je ne vous laisserai pas vous échapper aussi commodément.",
+    "c": "Elsa"
+  },
+  "110": {
+    "t": "Une deuxième lame !?",
+    "c": "Subaru"
+  },
+  "111": {
+    "t": "Non, c'est bon. Mes préparations sont terminées.",
+    "c": "Julius"
+  },
+  "112": {
+    "t": "Disparaissez en un clin d'œil arc-en-ciel !",
+    "c": "Julius"
+  },
+  "113": {
+    "t": "Al Clauseria !!",
+    "c": "Julius"
+  },
+  "114": {
+    "t": "Ugh—aaahhh !!?",
+    "c": "Elsa"
+  },
+  "115": {
+    "t": "Wow... C'est incroyable. Vous êtes incroyablement fort, n'est-ce pas ?",
+    "c": "Subaru"
+  },
+  "116": {
+    "t": "Malgré tout, je suis connu sous le nom du 'Meilleur Chevalier' de l'Ordre.",
+    "c": "Julius"
+  },
+  "117": {
+    "t": "Quoi qu'il en soit, je suis soulagé que vous alliez bien. Je n'aurais pas imaginé que notre adversaire soit la 'Chasseuse d'intestins'...",
+    "c": "Julius"
+  },
+  "118": {
+    "t": "O-oui, non, tu as raison ! Bref, c'est réglé. Je dois rappeler les deux qui se sont enfuis...",
+    "c": "Subaru"
+  },
+  "119": {
+    "t": "—!? Attends, Subaru !",
+    "c": "Julius"
+  },
+  "120": {
+    "t": "... Hein ?",
+    "c": "Subaru"
+  },
+  "121": {
+    "t": "—Gah !!?",
+    "c": "Subaru"
+  },
+  "122": {
+    "t": "Subaru !?",
+    "c": "Julius"
+  },
+  "124": {
+    "t": "Quel dommage. Vous pensiez que c'était une fin heureuse, n'est-ce pas ?",
+    "c": "Elsa"
+  },
+  "125": {
+    "t": "C-comment... ?",
+    "c": "Subaru"
+  },
+  "126": {
+    "t": "Fufu, surprise ? C'est un manteau spécial qui peut bloquer la magie une fois. J'ai bien fait de le porter.",
+    "c": "Elsa"
+  },
+  "127": {
+    "t": "Et pour toi, c'est la fin.",
+    "c": "Elsa"
+  },
+  "128": {
+    "t": "Agaaah !?",
+    "c": "Subaru"
+  },
+  "130": {
+    "t": "Subaru — ! Argh, je dois utiliser la magie de guérison tout de suite... Guh !",
+    "c": "Julius"
+  },
+  "131": {
+    "t": "Oh, non. Tu te bats encore contre moi, n'est-ce pas ? C'est cruel de dire que c'est fini.",
+    "c": "Elsa"
+  },
+  "132": {
+    "t": "(Mauvais, mauvais, mauvais, mauvais... ! Le sang, ça ne s'arrête pas... La douleur... Ça fait mal, ça fait mal, ça fait mal, ça fait mal, ça fait mal... !)",
+    "c": "Subaru"
+  },
+  "133": {
+    "t": "Elsa, éloigne-toi de lui ! Sinon... !",
+    "c": "Julius"
+  },
+  "134": {
+    "t": "Sinon, qu'est-ce qui arrivera ? Lentement, lentement, lentement, la flamme de la vie s'éteindra...",
+    "c": "Elsa"
+  },
+  "135": {
+    "t": "(Ça fait mal, ça fait mal, ça fait mal, est-ce que je meurs ? Est-ce que je vais mourir ? Quand vais-je mourir ? C'est quoi, mourir ? Qu'est-ce qui arrive quand on meurt ? Mourir, c'est... )",
+    "c": "Subaru"
+  },
+  "136": {
+    "t": "Subaru ! Tiens bon ! Tu ne dois pas mourir ici ! Apporte l'insigne à son propriétaire... !",
+    "c": "Julius"
+  },
+  "137": {
+    "t": "(Mourir, l'insigne, le propriétaire... )",
+    "c": "Subaru"
+  },
+  "138": {
+    "t": "Juste éteinte, et c'est fini.",
+    "c": "Elsa"
+  },
+  "140": {
+    "t": "Subaru — !!",
+    "c": "Julius"
+  },
+  "141": {
+    "t": "(—Ah, je suis mort.)",
+    "c": "Subaru"
+  },
+  "142": {
+    "t": "— Devant la boutique de fruits, en plein jour"
+  },
+  "143": {
+    "t": "Shopkeeper Appa, Qu'est-ce qui te prend, gamin ? Tu as un air vague.",
+    "c": "Marchand d'appas"
+  },
+  "145": {
+    "t": "Hé, gamin? Tu vas bien?",
+    "c": "Marchand d'appas"
+  },
+  "146": {
+    "t": "Je ne... je ne comprends plus rien...",
+    "c": "Subaru"
+  },
+  "147": {
+    "t": "Le marchand de fruits, inquiet de l'état de Subaru, lui verse de l'eau sur la tête et lui demande."
+  },
+  "148": {
+    "t": "Hii... !",
+    "c": "Subaru"
+  },
+  "149": {
+    "t": "Shopkeeper Appa, Ça va, gamin ? Je n'ai pas besoin d'argent. Tiens, prends ça. De l'eau et un appa.",
+    "c": "Marchand d'appas"
+  },
+  "150": {
+    "t": "A-ah, merci...",
+    "c": "Subaru"
+  },
+  "152": {
+    "t": "E—",
+    "c": "Subaru"
+  },
+  "153": {
+    "t": "A-attends, attends... S'il te plaît, attends...",
+    "c": "Subaru"
+  },
+  "155": {
+    "t": "Attends. — Satella !",
+    "c": "Subaru"
+  },
+  "157": {
+    "t": "Ne m'ignore pas. C'était de ma faute d'avoir disparu et ne pas t'avoir écouté.",
+    "c": "Subaru"
+  },
+  "158": {
+    "t": "Mais j'étais désespéré, moi aussi. Je suis même allé à la maison des butins après ça. Mais je n'ai pas pu te trouver...",
+    "c": "Subaru"
+  },
+  "159": {
+    "t": "Désolé de n'avoir pensé qu'à moi... Mais je suis juste content que tu ailles bien, Satella.",
+    "c": "Subaru"
+  },
+  "160": {
+    "t": "Toi... qu'est-ce que tu veux dire par là ?",
+    "c": "Fille aux cheveux argentés"
+  },
+  "161": {
+    "t": "...Hein ?",
+    "c": "Subaru"
+  },
+  "162": {
+    "t": "Je ne sais pas qui tu es, mais qu'est-ce que tu veux dire en appelant quelqu'un du nom de la « Sorcière de l'Envie » !?",
+    "c": "Fille aux cheveux argentés"
+  },
+  "163": {
+    "t": "Subaru !!",
+    "c": "Julius"
+  },
+  "164": {
+    "t": "Il a raison. Si tu détestes vraiment les chevaliers, alors c'est peut-être inévitable que je sois détesté aussi.",
+    "c": "Julius"
+  },
+  "165": {
+    "t": "Cependant, l'individu nommé Yuri qui se tient devant toi n'a aucune envie d'être ton ennemi. Je veux que tu comprennes ça.",
+    "c": "Julius"
+  },
+  "166": {
+    "t": "...Très bien. Je suis simplement ici parce que je l'ai suivi. Je vous laisse régler cette affaire, pour l'instant.",
+    "c": "Julius"
+  },
+  "167": {
+    "t": "Je ne te parle pas, grand frère. Je parle à ce type là-bas. Celui au fond, avec son air satisfait !",
+    "c": "Felt"
+  },
+  "168": {
+    "t": "« Hameçon »",
+    "c": "???"
+  },
+  "15032": {
+    "t": "――!!",
+    "c": "Julius"
+  },
+  "1": {
+    "t": "Subaru commence à négocier pour les objets volés, mais on le regarde avec suspicion. Cependant, comme Julius est présent, la conversation prend un tour inattendu..."
+  },
+  "2": {
+    "t": "Hmm... on dirait que tu es arrivée. Attends un instant—« Au rat géant »",
+    "c": "Vieillard géant"
+  },
+  "3": {
+    "t": "« Poison »",
+    "c": "???"
+  },
+  "4": {
+    "t": "« À la Baleine blanche »",
+    "c": "Vieillard géant"
+  },
+  "5": {
+    "t": "« À un hameçon »",
+    "c": "???"
+  },
+  "6": {
+    "t": "« À notre noble Dragon »",
+    "c": "Vieillard géant"
+  },
+  "7": {
+    "t": "« Merde alors »",
+    "c": "???"
+  },
+  "8": {
+    "t": "Yo, désolée du retard, vieux Rom. ...Attends, c'est qui, ces types ?",
+    "c": "Petite fille blonde"
+  },
+  "9": {
+    "t": "Ces gens disent qu'ils cherchent quelque chose. Il se peut que ce soit précisément ce que tu as piqué.",
+    "c": "Le vieux Rom"
+  },
+  "10": {
+    "t": "Ma prise... ? Et vous êtes qui, au fait ?",
+    "c": "Felt"
+  },
+  "11": {
+    "t": "Surtout ce type là. Vous dégagez une ambiance que je déteste.",
+    "c": "Felt",
+    "b": [
+      [
+        "Rester calme",
+        "Hé, hé, on se calme. Ce n'est pas qu'on est venus te dévorer ou quoi."
+      ],
+      [
+        "Je dégage une ambiance ?",
+        "J'essaie de rester propre, tu sais. Je sens vraiment si mauvais que ça ?"
+      ]
+    ]
+  },
+  "12": {
+    "t": "Ce n'est pas ça que je voulais dire, et de toute façon, je parlais du type derrière toi.",
+    "c": "Felt"
+  },
+  "13": {
+    "t": "Moi, peut-être ? J'avais l'intention de rester silencieux jusqu'à ce que je comprenne la situation.",
+    "c": "Julius"
+  },
+  "14": {
+    "t": "Merci pour votre attention distinguée. Comme tout le monde peut le voir, vous n'êtes pas d'ici. Ce n'est pas un endroit pour quelqu'un comme vous.",
+    "c": "Felt"
+  },
+  "15": {
+    "t": "Vous dites ça, mais vous achetez et vendez des objets volés ici. Je ne peux pas fermer les yeux là-dessus.",
+    "c": "Julius",
+    "b": [
+      [
+        "Parler à Julius",
+        "Attendez, attendez, Yuri. On est là pour négocier. Restez calme, d'accord ?"
+      ],
+      [
+        "Parler à Felt",
+        "Attendez, attendez, je sais que mon compagnon ne vous plaît pas, mais pourriez-vous nous écouter ? C'est une bonne affaire, je vous le promets !"
+      ]
+    ]
+  },
+  "16": {
+    "t": "Je n'ai rien à te dire, toi, mais tu parais plus facile à aborder que ce type. Bon, je t'écoute.",
+    "c": "Felt"
+  },
+  "17": {
+    "t": "Très bien, je vais droit au but. Je veux acheter l'insigne que tu as rapporté.",
+    "c": "Subaru"
+  },
+  "18": {
+    "t": "L'insigne ? D'accord, je l'ai bien piqué il y a un moment. Comment avez-vous su ça ?",
+    "c": "Felt"
+  },
+  "19": {
+    "t": "La raison importe, vraiment ? Ce qui compte, c'est combien je paie, non ?",
+    "c": "Subaru"
+  },
+  "20": {
+    "t": "...Eh bien, je suppose. Alors, combien offre le type en confiance ? Tu n'as pas l'air d'être né avec un billet en or.",
+    "c": "Felt"
+  },
+  "21": {
+    "t": "Bien vu ! Je suis fauché comme les blés ! Alors je vous propose un échange à la place !",
+    "c": "Subaru"
+  },
+  "22": {
+    "t": "Un échange ? Je n'accepte que de l'argent sonnant et trébuchant.",
+    "c": "Felt"
+  },
+  "23": {
+    "t": "Attendez, un instant, regardez donc ceci.",
+    "c": "Subaru"
+  },
+  "24": {
+    "t": "Behold ! Un outil magique qui fige le temps de toutes choses—un « Téléphone portable » !",
+    "c": "Subaru"
+  },
+  "25": {
+    "t": "C'est quoi... ?",
+    "c": "Felt"
+  },
+  "26": {
+    "t": "Le temps de toutes choses... Tu radotes encore.",
+    "c": "Le vieux Rom"
+  },
+  "27": {
+    "t": "Avale ça ! Mode rafale de neuf tirs !",
+    "c": "Subaru"
+  },
+  "28": {
+    "t": "Q-quoi!?",
+    "c": "Le vieux Rom"
+  },
+  "29": {
+    "t": "Waouh ! C'est quoi ce bruit ? Et c'est tellement bright !",
+    "c": "Felt"
+  },
+  "30": {
+    "t": "Désolé, désolé. Je ne voulais pas vous faire sursauter. C'est inoffensif, alors détends-toi, inspire profondément, fais un petit pas de danse, et regarde ça.",
+    "c": "Subaru"
+  },
+  "31": {
+    "t": "C'est... mon visage et le visage de Felt. C'est quel genre de tour de magie ?",
+    "c": "Le vieux Rom"
+  },
+  "32": {
+    "t": "Je vous l'ai bien dit, non ? J'ai utilisé cet outil pour capturer votre image et la piéger à l'intérieur.",
+    "c": "Subaru"
+  },
+  "33": {
+    "t": "...Cela pourrait être une « Météore » ?",
+    "c": "Julius"
+  },
+  "34": {
+    "t": "« Météore » ? Oui, c'est exact, c'est une « Météore ». Voyez ? Ça vaut de l'or, non ?",
+    "c": "Subaru"
+  },
+  "35": {
+    "t": "Ce n'est pas le genre de chose que l'on trouve sur le marché. Sa valeur... eh bien, il n'est pas facile de prédire ce qu'un collectionneur payerait pour.",
+    "c": "Julius"
+  },
+  "36": {
+    "t": "Merci pour le cours ! Alors, vieux Rom, c'est quoi une « Météore »...",
+    "c": "Felt"
+  },
+  "37": {
+    "t": "Ouais, c'est un outil qui permet même à ceux qui ne sont pas mages—ceux qui n'ont pas ouvert leur Porte—d'utiliser la magie.",
+    "c": "Le vieux Rom"
+  },
+  "38": {
+    "t": "En termes de valeur monétaire, elle dépasse largement l'insigne que tu as apporté. C'est un échange très avantageux.",
+    "c": "Julius"
+  },
+  "39": {
+    "t": "Alors, l'affaire est conclue ? On échange cet insigne contre ça !",
+    "c": "Subaru"
+  },
+  "40": {
+    "t": "Nul, pas d'affaire.",
+    "c": "Felt"
+  },
+  "41": {
+    "t": "Q-quoi tu dis!?",
+    "c": "Subaru"
+  },
+  "42": {
+    "t": "Au final, qui êtes-vous ? Un duo bizarre, et une « Météore » inidentifiable... c'est clairement suspect, non ?",
+    "c": "Felt"
+  },
+  "43": {
+    "t": "Hmph. On dirait que tu me détestes pas mal.",
+    "c": "Julius"
+  },
+  "44": {
+    "t": "Tu crois vraiment que tu caches bien ça ? Tu es chevalier, non ? Tu n'es pas exactement le bienvenu dans les bidonvilles.",
+    "c": "Felt"
+  },
+  "45": {
+    "t": "Oh non, l'ambiance se gâte...",
+    "c": "Subaru"
+  },
+  "46": {
+    "t": "Felt sent « l'odeur » que dégage Julius et reste stubborn. Subaru est parvenu à amener la négociation jusque-là, mais..."
+  },
+  "47": {
+    "t": "Eh bien, je suppose que c'est comme ça. Je regardais et j'attendais parce que je trouvais ça suspect...",
+    "c": "Le vieux Rom"
+  },
+  "48": {
+    "t": "Des visages que je ne vois jamais par ici et un déguisement bof. Et puis, l'épée à ta ceinture a l'air pas mal chère.",
+    "c": "Felt"
+  },
+  "49": {
+    "t": "Se promener dans les bidonvilles avec un truc pareil accroché à toi... c'est la signature de quelqu'un qui ne s'est jamais demandé comment se faire voler.",
+    "c": "Felt"
+  },
+  "50": {
+    "t": "Tu as quelque chose à répondre là-dessus, Monsieur le Chevalier ?",
+    "c": "Felt"
+  }
+}

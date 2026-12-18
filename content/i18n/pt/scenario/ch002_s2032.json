@@ -1,0 +1,657 @@
+{
+  "14": {
+    "t": "!?!",
+    "c": "Subaru"
+  },
+  "54462": {
+    "t": "――",
+    "c": "Ram"
+  },
+  "38041": {
+    "t": "Ram",
+    "c": "Ram"
+  },
+  "42620": {
+    "t": "Ram",
+    "c": "Ram"
+  },
+  "24420": {
+    "t": "Ram",
+    "c": "Ram"
+  },
+  "30323": {
+    "t": "Ram",
+    "c": "Ram"
+  },
+  "1": {
+    "t": "――Para descobrir a identidade do agressor, Subaru decidiu se tornar hóspede da mansão e reunir informações, mas..."
+  },
+  "2": {
+    "t": "――Mansão Roswaal, Corredor, Dia"
+  },
+  "3": {
+    "t": "Eu pensei que, como hóspede, sem as tarefas da mansão me prendendo, talvez eu conseguisse reunir informações sobre o agressor, mas...",
+    "c": "Subaru"
+  },
+  "4": {
+    "t": "O que eu faço pra reunir informações? Por enquanto, será que eu tento perguntar pra todo mundo por aqui, de boa...?",
+    "c": "Subaru"
+  },
+  "5": {
+    "t": "Hm?",
+    "c": "Subaru"
+  },
+  "6": {
+    "t": "Ah, o lugar onde eu caí!",
+    "c": "Subaru"
+  },
+  "7": {
+    "t": "――Mansão Roswaal, Jardim, Dia"
+  },
+  "8": {
+    "t": "Desculpa por ter causado tanta confusão...",
+    "c": "Subaru"
+  },
+  "9": {
+    "t": "Com licença, hóspede.",
+    "c": "Rem"
+  },
+  "10": {
+    "t": "Eh? Espera... eu nem tive chance de falar...",
+    "c": "Subaru"
+  },
+  "11": {
+    "t": "Ugh... por enquanto, vou dar uma volta pela mansão pra ver se acho algo estranho.",
+    "c": "Subaru"
+  },
+  "12": {
+    "t": "――Mansão Roswaal, Sala de Jantar, Dia"
+  },
+  "13": {
+    "t": "Hmm... nada de fora do comum por aqui...",
+    "c": "Subaru"
+  },
+  "15": {
+    "t": "Aiinn, o que será que você não tem?",
+    "c": "Roswaal"
+  },
+  "16": {
+    "t": "Nossa, Ros-chi, não me assusta assim! Isso me confunde!",
+    "c": "Subaru"
+  },
+  "17": {
+    "t": "Hm?",
+    "c": "Roswaal"
+  },
+  "18": {
+    "t": "――Mansão Roswaal, Quarto de Hóspede, Noite"
+  },
+  "19": {
+    "t": "Deixa eu organizar os pontos...",
+    "c": "Subaru"
+  },
+  "20": {
+    "t": "Magia que mata por exaustão enquanto a pessoa dorme... o som de correntes...",
+    "c": "Subaru"
+  },
+  "21": {
+    "t": "É confuso, mas o som das correntes do Ros-chi provavelmente é diferente...",
+    "c": "Subaru"
+  },
+  "22": {
+    "t": "Aqui está.",
+    "c": "Subaru"
+  },
+  "23": {
+    "t": "Hóspede, trouxe o seu chá.",
+    "c": "Ram"
+  },
+  "24": {
+    "t": "Ah, valeu. Quer tomar um comigo?",
+    "c": "Subaru"
+  },
+  "25": {
+    "t": "Não, obrigado, hóspede.",
+    "c": "Ram"
+  },
+  "26": {
+    "t": "Nossa, você sabe que pode ser um pouco mais descontraída comigo, né?",
+    "c": "Subaru"
+  },
+  "27": {
+    "t": "...Com licença.",
+    "c": "Ram"
+  },
+  "28": {
+    "t": "...Bom, é só o primeiro dia, acho que é assim mesmo.",
+    "c": "Subaru"
+  },
+  "29": {
+    "t": "――Mansão Roswaal, Biblioteca Proibida, Manhã"
+  },
+  "30": {
+    "t": "E aí.",
+    "c": "Subaru"
+  },
+  "31": {
+    "t": "Você entra aqui todo dia sem nem bater; você é uma pessoa muito mal-educada, eu acho.",
+    "c": "Beatrice"
+  },
+  "32": {
+    "t": "Antes que você seja jogado para longe, seria melhor para você desaparecer, eu acho.",
+    "c": "Beatrice",
+    "b": [
+      [
+        "Fazer uma pergunta",
+        "Espere, espere, espere! Tem algo que eu quero te perguntar!"
+      ],
+      [
+        "Prepare-se",
+        "Não, não, não! Por favor, me poupe de ser jogado para longe!"
+      ]
+    ]
+  },
+  "33": {
+    "t": "Algo que você quer perguntar?",
+    "c": "Beatrice"
+  },
+  "34": {
+    "t": "Existe... algum tipo de magia que drena alguém e a mata como se estivesse dormindo!?",
+    "c": "Subaru"
+  },
+  "35": {
+    "t": "...Se você está perguntando se existe, a resposta é sim, eu acho.",
+    "c": "Beatrice"
+  },
+  "36": {
+    "t": "Existe...",
+    "c": "Subaru"
+  },
+  "37": {
+    "t": "É mais parecido com uma maldição do que com magia, eu acho. Existem muitas técnicas desse tipo nas quais os usuários de maldição são especialistas.",
+    "c": "Beatrice"
+  },
+  "38": {
+    "t": "Usuários de maldição...?",
+    "c": "Subaru"
+  },
+  "39": {
+    "t": "Usuários de maldição, ou feiticeiros, são uma subespécie de magia e artes espirituais que se originaram no país do norte, Gusteko, eu acho.",
+    "c": "Beatrice"
+  },
+  "40": {
+    "t": "Embora a maioria deles sejam fracassados e não seja algo que possa ser controlado adequadamente, na verdade.",
+    "c": "Beatrice"
+  },
+  "41": {
+    "t": "Mas existe um método ainda mais simples do que uma maldição, eu acho.",
+    "c": "Beatrice"
+  },
+  "42": {
+    "t": "Mais simples?",
+    "c": "Subaru"
+  },
+  "43": {
+    "t": "Você deveria saber disso por experiência própria, na verdade.",
+    "c": "Beatrice"
+  },
+  "44": {
+    "t": "Não me diga...!",
+    "c": "Subaru"
+  },
+  "45": {
+    "t": "Existe a possibilidade de morrer por causa desse dreno forçado de mana!?",
+    "c": "Subaru"
+  },
+  "46": {
+    "t": "Mana é a própria força vital, eu acho. Se você continuar drenando-a à força, pode causar a morte por exaustão, na verdade.",
+    "c": "Beatrice"
+  },
+  "47": {
+    "t": "Você não acha... que foi você quem me matou, acha...!?",
+    "c": "Subaru"
+  },
+  "48": {
+    "t": "Infelizmente, a Betty está ocupada, então não tenho tempo para me dar ao trabalho de matar você, na verdade.",
+    "c": "Beatrice"
+  },
+  "49": {
+    "t": "Qualquer um pode fazer essa coisa de sugar mana?",
+    "c": "Subaru"
+  },
+  "50": {
+    "t": "Essa forma de falar é extremamente ofensiva, eu acho.",
+    "c": "Beatrice"
+  },
+  "51": {
+    "t": "...Nesta mansão, apenas a Betty e o Nii-cha conseguem fazer isso; nem mesmo o Roswaal consegue, na verdade.",
+    "c": "Beatrice"
+  },
+  "52": {
+    "t": "Hum. Então é uma habilidade surpreendentemente rara.",
+    "c": "Subaru"
+  },
+  "53": {
+    "t": "Não saia sugando por aí de qualquer jeito, tá?",
+    "c": "Subaru"
+  },
+  "54": {
+    "t": "Especialmente de mim, já que estou seriamente sem sangue agora, vou acabar morrendo de exaustão facilmente.",
+    "c": "Subaru"
+  },
+  "55": {
+    "t": "Ah, eu coloquei suas entranhas de volta, mas acho que não recoloquei o sangue, na verdade.",
+    "c": "Beatrice"
+  },
+  "56": {
+    "t": "Bem, a Betty não tem obrigação de fazer tanto por você, na verdade.",
+    "c": "Beatrice"
+  },
+  "57": {
+    "t": "Entranhas?",
+    "c": "Subaru"
+  },
+  "58": {
+    "t": "Do jeito que você disse isso, parece que foi você quem fechou meus ferimentos?",
+    "c": "Subaru"
+  },
+  "59": {
+    "t": "Roubar o crédito da Emilia é bem maldoso, sabia?",
+    "c": "Subaru"
+  },
+  "60": {
+    "t": "Aquela garota cabeça-oca ainda não tem poder para curar ferimentos fatais, eu acho.",
+    "c": "Beatrice"
+  },
+  "61": {
+    "t": "O Nii-cha e a garota estabilizaram os ferimentos, e então a Betty os curou, na verdade.",
+    "c": "Beatrice"
+  },
+  "62": {
+    "t": "Hã!? Sério!? Não pode ser? É mentira? É? Mentir é feio. Mentir é um não-não, absolutamente.",
+    "c": "Subaru"
+  },
+  "63": {
+    "t": "Você é barulhento, eu acho. Você está sendo resistente demais. Se você não vale a pena ser curado, então suma, na verdade.",
+    "c": "Beatrice"
+  },
+  "64": {
+    "t": "Waaaaah!?",
+    "c": "Subaru"
+  },
+  "65": {
+    "t": "――Mansão Roswaal, Jardim, Manhã"
+  },
+  "66": {
+    "t": "Hum, você está bem hoje?",
+    "c": "Emilia"
+  },
+  "67": {
+    "t": "...S-sim, estou bem... hahaha...",
+    "c": "Subaru"
+  },
+  "68": {
+    "t": "Subaru passa seu tempo em vão, incapaz de captar qualquer pista sobre o atacante..."
+  },
+  "69": {
+    "t": "Mansão Roswaal, Quarto de Hóspedes - Tarde"
+  },
+  "70": {
+    "t": "No fim das contas, as palavras-chave são 'maldição' e 'corrente'. Não sei de mais nada...",
+    "c": "Subaru"
+  },
+  "71": {
+    "t": "Se as condições para o 'Retorno pela Morte' forem as mesmas de antes, eu morri três vezes no ciclo da capital e consegui avançar na quarta.",
+    "c": "Subaru"
+  },
+  "72": {
+    "t": "Mas isso não significa que eu tenha qualquer intenção de jogar fora esta rodada atual como uma perda.",
+    "c": "Subaru"
+  },
+  "73": {
+    "t": "É por isso que eu disse ao Puck para ficar de olho na segurança da Emilia...",
+    "c": "Subaru"
+  },
+  "74": {
+    "t": "Hum, pode entrar?",
+    "c": "Subaru"
+  },
+  "75": {
+    "t": "Perdoe a intrusão, convidado.",
+    "c": "ram's voice"
+  },
+  "76": {
+    "t": "Você está estudando bastante, não está?",
+    "c": "Ram"
+  },
+  "77": {
+    "t": "Você é muito mal-educada, sabia? Eu sou um convidado nesta mansão, pelo amor de Deus.",
+    "c": "Subaru"
+  },
+  "78": {
+    "t": "Um aproveitador que se autodenomina 'convidado pagante'. É assim que eu reconheço você, convidado.",
+    "c": "Ram"
+  },
+  "79": {
+    "t": "Aqui está. Você deveria beber com gratidão.",
+    "c": "Ram"
+  },
+  "80": {
+    "t": "Obrigado.",
+    "c": "Subaru",
+    "b": [
+      [
+        "Impressão indireta",
+        "O sabor único se entrelaça de uma forma complexa na minha boca, criando um efeito sinérgico intenso."
+      ],
+      [
+        "Impressão honesta",
+        "É... continua ruim."
+      ]
+    ]
+  },
+  "81": {
+    "t": "Esse é um comentário que atrairia retribuição divina, considerando que este é o chá da mais alta qualidade servido na mansão.",
+    "c": "Ram"
+  },
+  "82": {
+    "t": "—*Suspiro*",
+    "c": "Ram"
+  },
+  "83": {
+    "t": "Isso é só porque seu paladar é sem graça, convidado.",
+    "c": "Ram"
+  },
+  "84": {
+    "t": "—*Suspiro*",
+    "c": "Ram"
+  },
+  "85": {
+    "t": "Uma empregada folgando ao beber o chá que acabou de servir bem na frente do convidado... Estou sem palavras com a sua audácia.",
+    "c": "Subaru"
+  },
+  "86": {
+    "t": "Foi você quem me disse para ser mais casual no começo, não foi, convidado?",
+    "c": "Ram"
+  },
+  "87": {
+    "t": "A Ram está simplesmente atendendo ao seu pedido.",
+    "c": "Ram"
+  },
+  "88": {
+    "t": "Então, seus estudos estão progredindo?",
+    "c": "Ram"
+  },
+  "89": {
+    "t": "Sim. Cheguei ao ponto em que consigo ler um conto de fadas como este.",
+    "c": "Subaru"
+  },
+  "90": {
+    "t": "Você terminou de ler?",
+    "c": "Ram"
+  },
+  "91": {
+    "t": "Sim. Foi interessante apreciar as diferenças sutis no senso comum. Pareceu um verdadeiro intercâmbio cultural, sabe?",
+    "c": "Subaru"
+  },
+  "92": {
+    "t": "Talvez eu devesse tentar importar alguns contos de fadas da minha terra natal também.",
+    "c": "Subaru"
+  },
+  "93": {
+    "t": "Como 'O Ogro Vermelho que Chorou'.",
+    "c": "Subaru"
+  },
+  "94": {
+    "t": "O Ogro Vermelho que Chorou...?",
+    "c": "Ram"
+  },
+  "95": {
+    "t": "Quer que eu te conte a história?",
+    "c": "Subaru"
+  },
+  "96": {
+    "t": "Muito bem então, eu vou ouvir.",
+    "c": "Subaru"
+  },
+  "97": {
+    "t": "Era uma vez, um ogro vermelho e um ogro azul. Os dois eram muito amigos.",
+    "c": "Subaru"
+  },
+  "98": {
+    "t": "O ogro vermelho queria ser amigo dos aldeões. No entanto, as pessoas tinham medo e não chegavam perto dele.",
+    "c": "Subaru"
+  },
+  "99": {
+    "t": "O ogro azul, vendo isso, bolou um plano para o bem do ogro vermelho.",
+    "c": "Subaru"
+  },
+  "100": {
+    "t": "Eu vou causar uma confusão na aldeia, e então você, Ogro Vermelho, pode me impedir.",
+    "c": "Subaru"
+  },
+  "101": {
+    "t": "Então os aldeões certamente confiarão em você.",
+    "c": "Subaru"
+  },
+  "102": {
+    "t": "O plano deu certo, e o ogro vermelho tornou-se amigo dos humanos. No entanto, com o passar dos dias, algo começou a incomodá-lo.",
+    "c": "Subaru"
+  },
+  "103": {
+    "t": "Era sobre o ogro azul, que não visitava o ogro vermelho desde aquele dia.",
+    "c": "Subaru"
+  },
+  "104": {
+    "t": "Um dia, o ogro vermelho tentou visitar a casa do ogro azul. Ele encontrou a porta bem fechada, com um bilhete deixado para trás.",
+    "c": "Subaru"
+  },
+  "105": {
+    "t": "Estava escrito assim:",
+    "c": "Subaru"
+  },
+  "106": {
+    "t": "Ogro Vermelho, por favor, viva feliz e se dê bem com os humanos.",
+    "c": "Subaru"
+  },
+  "107": {
+    "t": "Se eu continuar andando com você assim, as pessoas podem começar a achar que você também é um ogro mau.",
+    "c": "Subaru"
+  },
+  "108": {
+    "t": "Então, decidi sair em uma jornada. Mas nunca vou me esquecer de você. Adeus.",
+    "c": "Subaru"
+  },
+  "109": {
+    "t": "Cuide-se. Seu amigo para sempre, Ogro Azul.",
+    "c": "Subaru"
+  },
+  "110": {
+    "t": "O ogro vermelho leu aquilo várias vezes em silêncio. Ele chorou, derramando lágrimas...",
+    "c": "Subaru"
+  },
+  "111": {
+    "t": "Fim.",
+    "c": "Subaru"
+  },
+  "112": {
+    "t": "...Essa é uma história triste.",
+    "c": "Ram"
+  },
+  "113": {
+    "t": "É. Mas eu também acho que é uma história gentil.",
+    "c": "Subaru"
+  },
+  "114": {
+    "t": "A Ram acha que os personagens são todos idiotas. O ogro vermelho, o ogro azul e os aldeões também.",
+    "c": "Ram"
+  },
+  "115": {
+    "t": "Essa é uma avaliação dura. Bem, não posso negar, na verdade.",
+    "c": "Subaru"
+  },
+  "116": {
+    "t": "É por isso que eu amo e odeio essa história ao mesmo tempo.",
+    "c": "Subaru"
+  },
+  "117": {
+    "t": "O sacrifício do ogro azul é super legal, mas é super ingrato e estúpido.",
+    "c": "Subaru"
+  },
+  "118": {
+    "t": "Eu sou do tipo que quer ser recompensado pelo esforço que dedico.",
+    "c": "Subaru"
+  },
+  "119": {
+    "t": "Então é assim que você se sente sobre o ogro azul... mas a Ram acha que o ogro vermelho é o mais sem esperança.",
+    "c": "Ram"
+  },
+  "120": {
+    "t": "Ele arrastou o ogro azul para seus próprios desejos e, no final, não perdeu nada enquanto fez o ogro azul perder tudo.",
+    "c": "Ram"
+  },
+  "121": {
+    "t": "Então, o que você acha que os dois ogros deveriam ter feito?",
+    "c": "Subaru"
+  },
+  "122": {
+    "t": "Se o ogro vermelho realmente quisesse se dar bem com os humanos, ele deveria ter apenas arrancado seus chifres e descido até a aldeia.",
+    "c": "Ram"
+  },
+  "123": {
+    "t": "Ele deveria ter feito o sacrifício antes que o ogro azul não aguentasse mais assistir.",
+    "c": "Ram"
+  },
+  "124": {
+    "t": "Essa é uma opinião bem extrema, hein.",
+    "c": "Subaru"
+  },
+  "125": {
+    "t": "É...? Com qual dos dois ogros você gostaria de ser amigo, convidado?",
+    "c": "Ram"
+  },
+  "126": {
+    "t": "Com... os dois ogros?",
+    "c": "Subaru"
+  },
+  "127": {
+    "t": "O ogro vermelho que só deseja e deixa o trabalho sujo para os outros, e o estúpido ogro azul que se afunda no autossacrifício.",
+    "c": "Ram"
+  },
+  "128": {
+    "t": "...Uma resposta entediante. Querer ser amigo de ambos... você é volúvel e indeciso, convidado.",
+    "c": "Ram"
+  },
+  "129": {
+    "t": "Você vai se arrepender disso algum dia.",
+    "c": "Ram"
+  },
+  "130": {
+    "t": "Eu não me lembro de ser esse tipo de história!?",
+    "c": "Subaru"
+  },
+  "131": {
+    "t": "Deixando de lado os contos de fadas da sua terra natal... o que te impressionou neste livro?",
+    "c": "Ram"
+  },
+  "132": {
+    "t": "Bem... o que me chamou a atenção foi definitivamente a história do dragão no meio e a história da bruxa no final.",
+    "c": "Subaru"
+  },
+  "133": {
+    "t": "Finalmente entendi a origem do nome 'Lugunica, o Reino do Dragão'.",
+    "c": "Subaru"
+  },
+  "134": {
+    "t": "É mesmo?",
+    "c": "Ram"
+  },
+  "135": {
+    "t": "Estava escrito sobre um pacto entre a família real e um dragão, então isso é mais uma lenda antiga do que um conto de fadas, certo?",
+    "c": "Subaru"
+  },
+  "136": {
+    "t": "Exatamente. Porque é um fato.",
+    "c": "Ram"
+  },
+  "137": {
+    "t": "Até hoje, o dragão azul zela pela paz deste país de muito longe, além da Grande Cachoeira.",
+    "c": "Ram"
+  },
+  "138": {
+    "t": "Até que chegue o momento da promessa feita com a família real ser cumprida.",
+    "c": "Ram"
+  },
+  "139": {
+    "t": "Espera? O clã que fez a promessa com o dragão... eles não foram extintos recentemente?",
+    "c": "Subaru"
+  },
+  "140": {
+    "t": "É verdade. Bem facilmente, inclusive.",
+    "c": "Ram"
+  },
+  "141": {
+    "t": "O que o dragão está buscando, isso é desconhecido.",
+    "c": "Ram"
+  },
+  "142": {
+    "t": "Como o dragão agirá na situação atual é... só Deus sabe... ou melhor, só o dragão sabe, convidado.",
+    "c": "Ram"
+  },
+  "143": {
+    "t": "Hmm...",
+    "c": "Subaru"
+  },
+  "144": {
+    "t": "Ah, é verdade, Ram. Essa história sobre a bruxa...",
+    "c": "Subaru"
+  },
+  "145": {
+    "t": "Eu não quero falar sobre isso.",
+    "c": "Ram"
+  },
+  "146": {
+    "t": "Eh?",
+    "c": "Subaru"
+  },
+  "147": {
+    "t": "Fiquei tempo demais.",
+    "c": "Ram"
+  },
+  "148": {
+    "t": "Convidado, virei chamá-lo novamente na hora do jantar.",
+    "c": "Ram"
+  },
+  "149": {
+    "t": "Ah, sim...",
+    "c": "Subaru"
+  },
+  "150": {
+    "t": "Sobre aquela história de antes... a dos ogros. Por favor, não deixe a Rem ouvir. Aquela criança certamente não gostaria dessa história.",
+    "c": "Ram"
+  },
+  "151": {
+    "t": "Hmm... então a bruxa é um assunto proibido... o conteúdo é realmente tão ruim assim?",
+    "c": "Subaru"
+  },
+  "152": {
+    "t": "A bruxa assustadora, a bruxa aterrorizante. Era assustador até mesmo falar o nome dela.",
+    "c": "Subaru"
+  },
+  "153": {
+    "t": "Todos a chamavam assim. A 'Bruxa da Inveja'...",
+    "c": "Subaru"
+  },
+  "154": {
+    "t": "É ridículo demais, na verdade. Eu me pergunto por que você veio aqui, eu acho.",
+    "c": "Beatrice"
+  },
+  "155": {
+    "t": "Eu vim aqui porque tem algo que quero te perguntar.",
+    "c": "Subaru"
+  },
+  "35325": {
+    "t": "............Entendo.",
+    "c": "Ram"
+  }
+}

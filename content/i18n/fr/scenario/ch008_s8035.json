@@ -1,0 +1,891 @@
+{
+  "79353": {
+    "t": "――――",
+    "c": "Tarco"
+  },
+  "27738": {
+    "t": "――――",
+    "c": "Meleo"
+  },
+  "61509": {
+    "t": "――――",
+    "c": "Subaru"
+  },
+  "49777": {
+    "t": "――――",
+    "c": "Wilhelm"
+  },
+  "22218": {
+    "t": "――――",
+    "c": "Subaru"
+  },
+  "18032": {
+    "t": "――――",
+    "c": "Meleo"
+  },
+  "23459": {
+    "t": "――――",
+    "c": "Tarco"
+  },
+  "13121": {
+    "t": "――――",
+    "c": "Wilhelm"
+  },
+  "28672": {
+    "t": "――――",
+    "c": "Subaru"
+  },
+  "53864": {
+    "t": "――――",
+    "c": "Emilia"
+  },
+  "69736": {
+    "t": "――――",
+    "c": "Subaru"
+  },
+  "37704": {
+    "t": "――――",
+    "c": "Emilia"
+  },
+  "1": {
+    "t": "S'ils ont réussi à retrouver Rem, Subaru et les autres n'avaient pas le choix : ils durent renoncer à empêcher le combat de Tark et des autres. Évitant les flammes de la guerre, ils se réfugient au plus profond de la forêt..."
+  },
+  "2": {
+    "t": "――Hauts plateaux de Lobos, forêt est - soir"
+  },
+  "3": {
+    "t": "Par ici, Subaru-kun !",
+    "c": "Rem"
+  },
+  "4": {
+    "t": "Faute de pouvoir mettre fin au combat dans les hauts plateaux de Lobos, Subaru et son groupe décidèrent qu'il était préférable d'évacuer vers un endroit sûr, pour le moment."
+  },
+  "5": {
+    "t": "C'est donc ici la grotte où Rem s'est cachée pendant deux jours.",
+    "c": "Emilia"
+  },
+  "6": {
+    "t": "Franchement, comment as-tu pu trouver un endroit pareil ? Pas étonnant qu'on ne t'ait pas retrouvée tout de suite.",
+    "c": "Subaru"
+  },
+  "7": {
+    "t": "En grimpant dans la forêt de la montagne à l'est du champ de bataille, presque jusqu'au sommet même, une grotte silencieuse se dissimulait dans les fourrés les plus épais."
+  },
+  "8": {
+    "t": "Je suis désolée... Quand je me suis perdue dans la montagne, petite, Lady Ram m'a appris à toujours monter vers le haut...",
+    "c": "Rem"
+  },
+  "9": {
+    "t": "Ah, non. Les agissements de Rem étaient totalement logiques. Si j'avais gardé un peu plus mon sang-froid, je pense que j'aurais compris ça aussi.",
+    "c": "Subaru"
+  },
+  "10": {
+    "t": "Pas du tout... Le simple fait que Subaru-kun soit venu jusque-là pour Rem remplit déjà son cœur.",
+    "c": "Rem"
+  },
+  "11": {
+    "t": "C'est ça... Franchement, tu as dû être terrifiée. Allez, doucement, tu as fait de ton mieux en tenant bon.",
+    "c": "Subaru"
+  },
+  "12": {
+    "t": "Cela dit, c'est un emplacement idéal pour attendre que tout se calme. Non seulement il est à l'abri des combats, mais en grimpant à cet arbre là-bas, vous devriez pouvoir observer tout le champ de bataille.",
+    "c": "Wilhelm"
+  },
+  "13": {
+    "t": "Oui. Quand j'ai vu tout le champ de bataille recouvert de brume et les combats s'être arrêtés, j'ai su que Subaru-kun était venu me chercher...",
+    "c": "Rem"
+  },
+  "14": {
+    "t": "Et quand j'ai redescendu la montagne, j'ai vraiment senti l'odeur de Subaru-kun... !",
+    "c": "Rem"
+  },
+  "15": {
+    "t": "La stratégie de Subaru a été un succès total.",
+    "c": "Emilia"
+  },
+  "16": {
+    "t": "Oui ! Subaru-kun est formidable, quoi qu'il arrive !",
+    "c": "Rem"
+  },
+  "17": {
+    "t": "Non, j'ai juste bricolé ce plan dans un dernier désespoir. Je ne m'attendais pas du tout à ce que Rem le prenne comme ça.",
+    "c": "Subaru"
+  },
+  "18": {
+    "t": "Et surtout, tu étais toute seule, et tu es restée en sécurité, en surveillant pour ne rien manquer de notre côté — c'est bien plus impressionnant, ça, Rem.",
+    "c": "Subaru"
+  },
+  "19": {
+    "t": "Parce que j'étais certaine que Subaru-kun viendrait me chercher.",
+    "c": "Rem"
+  },
+  "20": {
+    "t": "Cela dit, tu pourrais me faire un peu plus de compliments, tu sais♪",
+    "c": "Rem"
+  },
+  "21": {
+    "t": "Quoi qu'il en soit, reposons-nous un peu dans la grotte. Nous avons atteint un objectif majeur, mais partir d'ici tout de suite semble difficile.",
+    "c": "Wilhelm"
+  },
+  "22": {
+    "t": "C'est vrai. Ce n'est pas fini tant que tu n'es pas rentré chez toi, Subaru.",
+    "c": "Emilia"
+  },
+  "23": {
+    "t": "Une sortie scolaire... C'est Puck qui t'a inspiré ça ?",
+    "c": "Subaru"
+  },
+  "24": {
+    "t": "Wilhelm et Emilia entrent dans la grotte. Au moment où Subaru s'apprête à les suivre――"
+  },
+  "25": {
+    "t": "Oui ? Est-ce que quelque chose ne va pas, Subaru-kun ?",
+    "c": "Rem"
+  },
+  "26": {
+    "t": "Quand tu t'accroches à mon bras comme ça, c'est franchement difficile de marcher, tu sais.",
+    "c": "Subaru"
+  },
+  "27": {
+    "t": "Veux-tu que Rem te porte, Subaru-kun ?",
+    "c": "Rem"
+  },
+  "28": {
+    "t": "Non, ça va. Continuons comme ça.",
+    "c": "Subaru"
+  },
+  "29": {
+    "t": "Traînant Rem, qui s'accrochait à lui sans relâche comme une cigale collée à un arbre, Subaru pénéra dans la grotte."
+  },
+  "30": {
+    "t": "――Grotte près du sommet des hauts plateaux de Lobos - soir"
+  },
+  "31": {
+    "t": "L'intérieur de la grotte était exigü et, avec les quatre d'eux à l'intérieur, c'était complètement bondé."
+  },
+  "32": {
+    "t": "Subaru et les autres expliquèrent d'abord à Rem les événements ayant mené à leur arrivée, le « Manuscrit illusionniste » et le « Protagoniste »,"
+  },
+  "33": {
+    "t": "ainsi que la manière dont cet endroit recrée les hauts plateaux de Lobos de l'époque de la guerre Demi-Humaine."
+  },
+  "34": {
+    "t": "Le « Manuscrit illusionniste » était censé réagir au contact d'un demi-humain ?",
+    "c": "Rem"
+  },
+  "35": {
+    "t": "Cela dit, je suis presque sûr qu'il n'y a quasi aucune chance que ce soit un piège.",
+    "c": "Subaru"
+  },
+  "36": {
+    "t": "Le « Protagoniste », c'est presque sûrement Tark ou Melio.",
+    "c": "Subaru"
+  },
+  "37": {
+    "t": "Je n'ai senti chez eux aucune intention de nous tendre un piège ni de faire quoi que ce soit de louche.",
+    "c": "Subaru"
+  },
+  "38": {
+    "t": "Je pense qu'on s'est simplement retrouvés embarqués là-dedans par hasard.",
+    "c": "Subaru"
+  },
+  "39": {
+    "t": "Je partage l'avis de Lord Subaru. Ils ne souhaitent simplement pas mettre fin à cette guerre, et ils n'avaient pas l'air de mentir.",
+    "c": "Wilhelm"
+  },
+  "40": {
+    "t": "Pendant que Subaru était aux toilettes, Tark-san a dit quelque chose. Que cette guerre avait été déclenchée par... lui.",
+    "c": "Emilia"
+  },
+  "41": {
+    "t": "C'est pratiquement l'avouer comme étant le « Protagoniste »―― ! Bien joué, Emilia-tan !",
+    "c": "Subaru"
+  },
+  "42": {
+    "t": "Si c'est le cas, la vraie question est de savoir comment le pousser à changer d'avis...",
+    "c": "Subaru"
+  },
+  "43": {
+    "t": "Ça a l'air... super difficile.",
+    "c": "Emilia"
+  },
+  "44": {
+    "t": "Wilhelm-san... euh, qu'en est-il de ce personnage, « Madara »... ?",
+    "c": "Subaru"
+  },
+  "45": {
+    "t": "Comme ils l'ont mentionné, c'était leur capitaine. J'ai entendu dire qu'il a perdu la vie lors de la 6e bataille de défense des hauts plateaux de Lobos, après quoi Tark a pris le commandement de l'unité.",
+    "c": "Wilhelm"
+  },
+  "46": {
+    "t": "La raison pour laquelle ces deux-là se rangent du côté de l'Alliance demi-humaine plutôt que de l'armée du Royaume... pourrait-ce être qu'ils nourrissaient une certaine rancune contre Madara... ?",
+    "c": "Subaru"
+  },
+  "47": {
+    "t": "Quant à cela... je vous prie de m'excuser. J'ai entendu parler de la mauvaise réputation de Madara, mais leur unité était déjà particulièrement dure en soi.",
+    "c": "Wilhelm"
+  },
+  "48": {
+    "t": "Euh, et puis ce gros insecte sur lequel ils chevauchaient ?",
+    "c": "Subaru"
+  },
+  "49": {
+    "t": "À y bien réfléchir, j'ai entendu dire que des soldats montaient diverses créatures, mais voir un homme contrôler une bête pareille est fort surprenant.",
+    "c": "Wilhelm"
+  },
+  "50": {
+    "t": "Quelle chance... Si tu m'avais dit que des choses comme ça sont normales, toute ma vision de la guerre Demi-Humaine se serait effondrée.",
+    "c": "Subaru"
+  },
+  "51": {
+    "t": "――Wilhelm-san ?",
+    "c": "Subaru"
+  },
+  "52": {
+    "t": "Ah... non. Les derniers mots de Melio-dono me soucieux aussi. D'importants changements pourraient-ils survenir sur le champ de bataille ?",
+    "c": "Wilhelm"
+  },
+  "53": {
+    "t": "Subaru se souvient que ce soir, Tark transformé en bête fera tomber la forteresse du sommet."
+  },
+  "54": {
+    "t": "Ce changement, qui va à l'encontre des attentes de Wilhelm, serait-il lié à ce que Melio a mentionné ?"
+  },
+  "55": {
+    "t": "Alors que Subaru et les autres restaient silencieux, plongés dans leurs pensées, le grondement lointain du champ de bataille résonna jusqu'à la grotte."
+  },
+  "56": {
+    "t": "Je suppose qu'on va devoir attendre de voir comment évolue le champ de bataille avant de soumettre à nouveau notre proposition à Tark et Melio... ?",
+    "c": "Subaru"
+  },
+  "57": {
+    "t": "Heureusement, le temps semble s'écouler bien plus vite ici que dans le monde extérieur, donc on n'a probablement pas à paniquer tout de suite.",
+    "c": "Subaru"
+  },
+  "58": {
+    "t": "Je suis tellement désolée... Si Rem n'avait pas été si négligente, Subaru-kun, Emilia-sama, et même Wilhelm-sama ne seraient pas dans un tel danger...",
+    "c": "Rem"
+  },
+  "59": {
+    "t": "Laisse ce genre de discours de côté. Rem m'a aidé une infinité de fois, et ni Emilia-tan ni Wilhelm-san ne te en veulent.",
+    "c": "Subaru"
+  },
+  "60": {
+    "t": "Subaru a raison. Si ce n'avait pas été Rem qui est entrée, les choses auraient pu tourner encore pire.",
+    "c": "Emilia"
+  },
+  "61": {
+    "t": "Moi aussi, je n'ai aucun regret de me trouver ici maintenant. Unissons nos forces pour surmonter cette crise.",
+    "c": "Wilhelm"
+  },
+  "62": {
+    "t": "—Champ de bataille des hauts plateaux de Robos, soir"
+  },
+  "63": {
+    "t": "Ils étaient bizarres, ces types...",
+    "c": "Meleo"
+  },
+  "64": {
+    "t": "Ouais...",
+    "c": "Tarco"
+  },
+  "65": {
+    "t": "On a perdu pas mal de temps, mais on continue comme prévu ?",
+    "c": "Meleo"
+  },
+  "66": {
+    "t": "Pas de problème. Si j'avais eu envie de le faire, j'aurais pu le faire dès hier.",
+    "c": "Tarco"
+  },
+  "67": {
+    "t": "Dis pas de grosses bêtises. Les autres ne peuvent pas suivre ton rythme.",
+    "c": "Meleo"
+  },
+  "68": {
+    "t": "—Ces types étaient forts.",
+    "c": "Meleo"
+  },
+  "69": {
+    "t": "Ouais, surtout le vieux...",
+    "c": "Tarco"
+  },
+  "70": {
+    "t": "—Grim Fauszen, hein ?",
+    "c": "Meleo"
+  },
+  "71": {
+    "t": "—Probablement pas.",
+    "c": "Tarco"
+  },
+  "72": {
+    "t": "—Hein ?",
+    "c": "Meleo"
+  },
+  "73": {
+    "t": "Quelque chose cloche... C'est juste une intuition, mais ce vieux a menti.",
+    "c": "Tarco"
+  },
+  "74": {
+    "t": "S'il a menti, quel est son jeu ?",
+    "c": "Meleo"
+  },
+  "75": {
+    "t": "—Je ne sais pas. C'est précisément pour ça que je veux croiser le fer avec lui une fois.",
+    "c": "Tarco"
+  },
+  "76": {
+    "t": "Tu crois qu'on se comprendra en croisant les épées ? C'est un truc que je ne comprendrai jamais de toute ma vie.",
+    "c": "Meleo"
+  },
+  "77": {
+    "t": "Cela dit, si on arrivait à faire équipe avec eux, on pourrait peut-être tuer cette chose.",
+    "c": "Meleo"
+  },
+  "78": {
+    "t": "—Vous ne voulez pas les entraîner dans cette affaire ?",
+    "c": "Meleo"
+  },
+  "79": {
+    "t": "Non... Cela dépend d'eux.",
+    "c": "Tarco"
+  },
+  "80": {
+    "t": "Nous pourrions même découvrir l'identité véritable du vieil homme d'ici là...",
+    "c": "Meleo"
+  },
+  "81": {
+    "t": "—La nuit tombe sur la grotte du sommet. Subaru et les autres décident de se reposer pour demain..."
+  },
+  "82": {
+    "t": "—Grotte près du sommet des hauts plateaux de Robos, nuit"
+  },
+  "83": {
+    "t": "Subaru et les autres entendirent des explosions résonner en direction du fort."
+  },
+  "84": {
+    "t": "C'était—",
+    "c": "Rem"
+  },
+  "85": {
+    "t": "Je vais vérifier la situation à l'extérieur un instant.",
+    "c": "Wilhelm"
+  },
+  "86": {
+    "t": "Wilhelm se lève et sort de la grotte."
+  },
+  "87": {
+    "t": "Il revient au bout de cinq minutes environ et rapporte que Tarco a pris le fort du sommet."
+  },
+  "88": {
+    "t": "Il a probablement infiltré seul et frappé le poste de commandement en un seul coup...",
+    "c": "Wilhelm"
+  },
+  "89": {
+    "t": "C'est audacieux, mais efficace. Ces deux-là ne se contentaient pas de reproduire par habitude un front stagnant.",
+    "c": "Wilhelm"
+  },
+  "90": {
+    "t": "Wilhelm-san... Vous pouvez imaginer ce que Meleo et les autres vont faire ensuite ?",
+    "c": "Subaru"
+  },
+  "91": {
+    "t": "Wilhelm réfléchit pendant environ une minute, mais ne dit rien d'autre sur la difficulté de défendre des points stratégiques, un peu comme la dernière fois."
+  },
+  "92": {
+    "t": "Défendre le fort des hauts plateaux de Robos est difficile... Dans ce cas, pour que ces deux-là lancent une attaque surprise aussi inhabituelle,",
+    "c": "Subaru"
+  },
+  "93": {
+    "t": "ça ne voudrait-il pas dire qu'ils visent le seul moment possible — c'est-à-dire qu'ils attendaient le bon instant ?",
+    "c": "Subaru"
+  },
+  "94": {
+    "t": "Dans le cas des hauts plateaux de Robos habituels, cela correspondrait à la période où les fournitures destinées à la capitale royale passent par la route de l'est.",
+    "c": "Wilhelm"
+  },
+  "95": {
+    "t": "Peuvent-ils espérer réussir cette fois une opération qui a échoué par le passé... ?",
+    "c": "Rem"
+  },
+  "96": {
+    "t": "Tu sais vraiment sentir ce genre d'obsession, hein ?",
+    "c": "Subaru"
+  },
+  "97": {
+    "t": "Mais si c'est le cas, je ne comprends toujours pas très bien pourquoi ils ont changé de camp, de l'armée du Royaume à l'Alliance demi-humaine...",
+    "c": "Subaru"
+  },
+  "98": {
+    "t": "Comme Meleo-san l'a dit, il vaut mieux voir par nous-mêmes que de nous en inquiéter ici.",
+    "c": "Emilia"
+  },
+  "99": {
+    "t": "Au final, on en est exactement là où on a commencé, hein...",
+    "c": "Subaru"
+  },
+  "100": {
+    "t": "Rien n'y peut faire... Ceci est un champ de bataille. Il est toujours préférable de rester sur ses gardes.",
+    "c": "Wilhelm"
+  },
+  "101": {
+    "t": "Nous sommes côte à côte, en danger de mort, et pourtant nous ne pouvons pas prédire ce qui se passera ensuite... On ne sera jamais trop préparé.",
+    "c": "Wilhelm"
+  },
+  "102": {
+    "t": "Entendu de votre bouche, Wilhelm-san, ça a complètement un autre niveau de persuasif...",
+    "c": "Subaru"
+  },
+  "103": {
+    "t": "Dans ma jeunesse, j'ai agi de manière irréfléchie et causé beaucoup d'ennuis à mes camarades,",
+    "c": "Wilhelm"
+  },
+  "104": {
+    "t": "mais ici, je suis le plus âgé et le seul à avoir une véritable expérience militaire.",
+    "c": "Wilhelm"
+  },
+  "105": {
+    "t": "Si je n'accomplis pas ce devoir, je ne pourrai pas regarder mes anciens compagnons en face.",
+    "c": "Wilhelm"
+  },
+  "106": {
+    "t": "Rem protégera Subaru-kun de toutes ses forces, alors vous pouvez vous reposer l'esprit tranquille, comme si vous étiez sur un grand navire.",
+    "c": "Rem"
+  },
+  "107": {
+    "t": "Hé, tu devrais vraiment écouter ce que dit Wilhelm-san...",
+    "c": "Subaru"
+  },
+  "108": {
+    "t": "Subaru agit de façon irréfléchie dès que tu détournes les yeux, alors, au contraire, ça me rassure un peu.",
+    "c": "Emilia"
+  },
+  "109": {
+    "t": "Même Emilia-tan !?",
+    "c": "Subaru"
+  },
+  "110": {
+    "t": "—Hehe.",
+    "c": "Rem"
+  },
+  "111": {
+    "t": "Tous les quatre portaient naturellement le sourire, et une atmosphère douce flottait dans la grotte."
+  },
+  "112": {
+    "t": "Comme on ne peut jamais savoir ce qui pourrait arriver, ils décident qu'il vaut mieux économiser leur endurance et se reposer."
+  },
+  "113": {
+    "t": "Je peux dormir les yeux ouverts, je ferai donc aussi bonne garde à l'extérieur. Reposez-vous l'esprit tranquille, tout le monde.",
+    "c": "Wilhelm"
+  },
+  "114": {
+    "t": "Je suis presque sûr que les humains ne sont pas faits pour dormir les yeux ouverts... !",
+    "c": "Subaru"
+  },
+  "115": {
+    "t": "Avec assez d'entraînement, on peut maîtriser la plupart des choses.",
+    "c": "Wilhelm"
+  },
+  "116": {
+    "t": "Je crois que ça, c'est vrai seulement pour vous, Wilhelm-san !",
+    "c": "Subaru"
+  },
+  "117": {
+    "t": "Cela dit, Subaru et les autres acceptent avec gratitude la bonne volonté de Wilhelm et décident de se reposer à trois."
+  },
+  "118": {
+    "t": "Presque pas de lueur de lune n'entrait dans la grotte, ce qui donnait l'impression qu'ils pouvaient s'endormir immédiatement s'ils le voulaient."
+  },
+  "119": {
+    "t": "On entendait vaglement la respiration d'Emilia et de Rem, de part et d'autre."
+  },
+  "120": {
+    "t": "C'est quand même la meilleure occasion de toute ma vie qu'Emilia-tan dorme juste à côté de moi, non ?!?",
+    "c": "Subaru"
+  },
+  "186": {
+    "t": "Je peux sentir Subaru-kun juste à côté de moi... Depuis ces deux derniers jours, j'étais toute seule.",
+    "c": "Rem"
+  },
+  "187": {
+    "t": "――Sérieusement, ça a dû être dur.",
+    "c": "Subaru"
+  },
+  "188": {
+    "t": "Pas du tout. Comme je l'ai dit pendant la journée, je croyais que Subaru-kun viendrait me chercher.",
+    "c": "Rem"
+  },
+  "189": {
+    "t": "Mais ?",
+    "c": "Subaru"
+  },
+  "190": {
+    "t": "Pourtant, avoir Subaru-kun juste ici, à mes côtés, c'est autre chose.",
+    "c": "Rem"
+  },
+  "191": {
+    "t": "Je vois... Tiens, en y pensant, tout était si chaotique que je ne t'ai jamais demandé ce que tu faisais ces deux derniers jours.",
+    "c": "Subaru"
+  },
+  "192": {
+    "t": "J'ai entendu dire que tu t'étais battue une fois contre Tarko. Tu vas bien, n'est-ce pas ?",
+    "c": "Subaru"
+  },
+  "193": {
+    "t": "Oui. Il a détourné mon attaque sans peine, alors j'ai jugé que l'affronter de front ne se terminerait pas bien, et j'ai fui immédiatement.",
+    "c": "Rem"
+  },
+  "194": {
+    "t": "Quand je suis arrivée dans ce monde, j'ai été jetée directement sur un champ de bataille, vêtue comme ça, donc j'étais terriblement confuse.",
+    "c": "Rem"
+  },
+  "196": {
+    "t": "En pensant que Subaru-kun ou Beatrice-sama s'étaient peut-être égareés dans ce monde aussi, je cherchais autour de moi quand ces personnes m'ont repérée...",
+    "c": "Rem"
+  },
+  "197": {
+    "t": "Avoir décidé de ne rien faire de téméraire en tombant sur Tarko, c'était une bonne idée.",
+    "c": "Subaru"
+  },
+  "198": {
+    "t": "――. J'ai senti que même en me battant, je ne pourrais pas gagner. Que je serais seulement vaincue et tuée, ou capturée.",
+    "c": "Rem"
+  },
+  "199": {
+    "t": "Un adversaire aussi dangereux, hein ?",
+    "c": "Subaru"
+  },
+  "200": {
+    "t": "Ce n'est pas seulement sa capacité de combat pure, mais autre chose... J'ai senti en lui une pression intense, comme un fantôme.",
+    "c": "Rem"
+  },
+  "201": {
+    "t": "Eh bien, ils ne l'appellent pas le « Démon Chien » pour rien... Ah, d'ailleurs, il y a un mignon démon juste ici aussi.",
+    "c": "Subaru"
+  },
+  "202": {
+    "t": "Oh, dire que je suis mignonne et qu'il veut être mon fiancé... Je rougis...",
+    "c": "Rem"
+  },
+  "203": {
+    "t": "Tu entends des phrases que je n'ai jamais dites !",
+    "c": "Subaru"
+  },
+  "204": {
+    "t": "...Rem, en tant qu'oni, est-ce que tu te fais une idée de la Guerre demi-humaine ?",
+    "c": "Subaru"
+  },
+  "205": {
+    "t": "――J'en ai aucune.",
+    "c": "Rem"
+  },
+  "206": {
+    "t": "A-Aucune du tout... ?",
+    "c": "Subaru"
+  },
+  "207": {
+    "t": "Vu l'époque, ça aurait du sens si ton grand-père ou ta grand-mère avait participé, non ?",
+    "c": "Subaru"
+  },
+  "208": {
+    "t": "Les oni n'ont pas participé à la Guerre demi-humaine.",
+    "c": "Rem"
+  },
+  "209": {
+    "t": "――Ah, ce genre de chose, c'est possible ?",
+    "c": "Subaru"
+  },
+  "210": {
+    "t": "Apparemment, on leur a demandé de rejoindre les rangs encore et encore, mais...",
+    "c": "Rem"
+  },
+  "212": {
+    "t": "Selon le Chef, la Guerre demi-humaine n'avait rien à voir avec la mission des oni...",
+    "c": "Rem"
+  },
+  "213": {
+    "t": "La mission des oni... ?",
+    "c": "Subaru"
+  },
+  "214": {
+    "t": "Rem n'a pas non plus réussi à en entendre les détails.",
+    "c": "Rem"
+  },
+  "215": {
+    "t": "Seulement que c'était une mission noble que seuls les oni pouvaient accomplir...",
+    "c": "Rem"
+  },
+  "216": {
+    "t": "Ça a l'air un peu abstrait... Ah, et puis, il y avait une dernière chose que je voulais demander à Rem.",
+    "c": "Subaru"
+  },
+  "218": {
+    "t": "Ne dites pas « une » seulement, demandez à Rem tout ce à quoi vous pouvez penser, Subaru-kun !",
+    "c": "Rem"
+  },
+  "219": {
+    "t": "Non, c'est rien de si grave. J'ai juste pensé que ce serait difficile de trouver un moment comme celui-ci, alors je vais demander――",
+    "c": "Subaru"
+  },
+  "220": {
+    "t": "――Qu'est-ce que ça veut dire, « Gundo » ?",
+    "c": "Subaru"
+  },
+  "221": {
+    "t": "――C'est bon ! Rem croit en Subaru-kun !",
+    "c": "Rem"
+  },
+  "222": {
+    "t": "Un encouragement doux né d'une mûre réflexion !?",
+    "c": "Subaru"
+  },
+  "223": {
+    "t": "Franchement, combien de temps comptez-vous rester réveillés tous les deux !? Allez, dormez !",
+    "c": "Emilia"
+  },
+  "224": {
+    "t": "O-Oui―― !?",
+    "c": "Subaru"
+  },
+  "66522": {
+    "t": "――!?",
+    "c": "Subaru"
+  },
+  "78104": {
+    "t": "――Mais",
+    "c": "Rem"
+  },
+  "121": {
+    "t": "Putain... je pensais m'endormir aussitôt, mais dès que j'ai commencé à trop réfléchir, me voilà réveillé.",
+    "c": "Subaru"
+  },
+  "122": {
+    "t": "Qu'est-ce que je fais...?!",
+    "c": "Subaru",
+    "b": [
+      [
+        "Lui parler",
+        "E-Emilia-tan... tu es réveillée ?"
+      ],
+      [
+        "Vider ma tête",
+        "N-Non, mauvaise idée ! Réfléchis à la situation, reste sur tes gardes ! Vide ta tête !"
+      ]
+    ]
+  },
+  "123": {
+    "t": "Qu'y a-t-il, Subaru ? Tu devrais vraiment essayer de dormir.",
+    "c": "Emilia"
+  },
+  "124": {
+    "t": "N-Non, c'est vrai, mais... dans une situation comme celle-ci, je me demandais si Emilia-tan était angoissée...",
+    "c": "Subaru"
+  },
+  "126": {
+    "t": "Je vais bien. Mais si tu n'arrives pas à dormir, Subaru, nous pourrions discuter un petit moment.",
+    "c": "Emilia"
+  },
+  "127": {
+    "t": "Sur ce, Emilia s'est rapprochée de Subaru, en silence."
+  },
+  "129": {
+    "t": "Mais fais attention à ta voix, nous ne voulons pas réveiller Rem.",
+    "c": "Emilia"
+  },
+  "130": {
+    "t": "O-Oui... !",
+    "c": "Subaru"
+  },
+  "131": {
+    "t": "Le visage d'Emilia était si proche qu'il en oubliait l'obscurité qui enveloppait la grotte. Si proche qu'il pouvait presque sentir la chaleur de son corps."
+  },
+  "132": {
+    "t": "J-Je suis tellement heureux d'être en vie... !",
+    "c": "Subaru"
+  },
+  "133": {
+    "t": "――Cela dit. J'en avais entendu parler et je croyais comprendre, mais penser que la réalité de la Guerre Demi-Humaine était ainsi...",
+    "c": "Emilia"
+  },
+  "134": {
+    "t": "Je suis simplement si heureuse d'être en vie à notre époque.",
+    "c": "Emilia"
+  },
+  "136": {
+    "t": "Hein ? Ah... ouais, t-t'as raison.",
+    "c": "Subaru"
+  },
+  "137": {
+    "t": "E-Emilia-tan... ?",
+    "c": "Subaru"
+  },
+  "138": {
+    "t": "Emilia s'est soudain tue, un air de tristesse voilant ses yeux d'un violet profond."
+  },
+  "139": {
+    "t": "Ce profil éphémère fit mal au cœur de Subaru."
+  },
+  "141": {
+    "t": "Q-Qui se passe-t-il... ?",
+    "c": "Subaru"
+  },
+  "142": {
+    "t": "――Mes paroles n'ont pas atteint Tarko-san ni Melio-san.",
+    "c": "Emilia"
+  },
+  "143": {
+    "t": "J'ai décidé de devenir la souveraine de ce pays précisément parce que je veux mettre fin à ces gens acculés ainsi...",
+    "c": "Emilia"
+  },
+  "144": {
+    "t": "Emilia...",
+    "c": "Subaru"
+  },
+  "145": {
+    "t": "Subaru eut honte de s'être laissé emporter. Même maintenant, Emilia pensait aux autres et se déchirait sur ce qu'elle pouvait faire pour eux."
+  },
+  "146": {
+    "t": "――Tu n'as pas à te culpabiliser comme ça. Ce type de Melio a parfaitement compris et respecté ta détermination, tu sais.",
+    "c": "Subaru"
+  },
+  "147": {
+    "t": "Ces deux-là ont juste commencé à courir et n'ont plus pu s'arrêter, mais ils ont sûrement compris ce que tu ressentais, Emilia-tan.",
+    "c": "Subaru"
+  },
+  "148": {
+    "t": "Même s'il a compris, s'ils ne peuvent pas s'arrêter... que puis-je faire, au juste ?",
+    "c": "Emilia"
+  },
+  "149": {
+    "t": "J'y réfléchis. Par exemple, même si le roi ne veut pas faire la guerre, si tout le pays la veut...",
+    "c": "Emilia"
+  },
+  "150": {
+    "t": "Le pays finira-t-il par faire la guerre quand même ?",
+    "c": "Emilia"
+  },
+  "151": {
+    "t": "Je ne pense pas que tout le pays réfléchirait aux sentiments du roi et déciderait d'arrêter la guerre,",
+    "c": "Emilia"
+  },
+  "152": {
+    "t": "parce que passer avant les sentiments du roi les siens propres n'aurait aucun sens.",
+    "c": "Emilia"
+  },
+  "153": {
+    "t": "――C'est vrai.",
+    "c": "Subaru"
+  },
+  "154": {
+    "t": "Sauf s'il s'agit d'un puissant État religieux, du moins, pensa Subaru, mais il garda cela pour lui."
+  },
+  "155": {
+    "t": "D'ailleurs, Lugunica n'est pas ce genre de pays, et je ne veux surtout pas qu'Emilia devienne une sorte de chef de culte."
+  },
+  "156": {
+    "t": "Le visage du vendeur de pommes de la capitale lui apparut dans l'esprit."
+  },
+  "157": {
+    "t": "Si la plupart des citoyens écoutent le monarque, c'est simplement parce qu'ils croient que cela permet au pays de fonctionner."
+  },
+  "158": {
+    "t": "C'était un sens civique commun à Subaru et, comme Emilia l'avait souligné, les sentiments personnels d'un monarque n'avaient aucune place à prendre."
+  },
+  "159": {
+    "t": "Dans ce cas, qu'est-ce qu'un roi, qu'un souverain, peut réellement faire... ?"
+  },
+  "160": {
+    "t": "Emilia cherchait sans doute à acquérir un point de vue très important afin de devenir reine."
+  },
+  "161": {
+    "t": "Je dois étudier beaucoup plus sérieusement, et je pense que cela veut dire que je devrais écouter ce qu'ont à dire des gens comme Talco et Melio.",
+    "c": "Emilia"
+  },
+  "162": {
+    "t": "Je pense pareil.",
+    "c": "Subaru"
+  },
+  "163": {
+    "t": "Pour un roi qui ne veut pas la guerre, face à des citoyens qui la veulent, il faut leur faire comprendre qu'il vaut mieux ne pas faire la guerre.",
+    "c": "Subaru"
+  },
+  "164": {
+    "t": "Les citoyens paient des impôts qu'ils ne veulent pas payer, probablement parce qu'il y a une punition s'ils ne le font pas, mais aussi parce qu'il y a un avantage pour eux, non ?",
+    "c": "Subaru"
+  },
+  "165": {
+    "t": "Comme être protégés des ennemis extérieurs, ou voir leurs biens garantis.",
+    "c": "Subaru"
+  },
+  "167": {
+    "t": "――――Si nous réfléchissons comme ça, tu crois que nous pourrons arrêter ces deux-là ?",
+    "c": "Emilia"
+  },
+  "168": {
+    "t": "Difficile à dire... Avec des choses aussi compliquées...",
+    "c": "Subaru"
+  },
+  "169": {
+    "t": "Subaru avait le sentiment qu'une telle logique détournée ne suffirait pas à arrêter ces deux-là."
+  },
+  "170": {
+    "t": "Malgré tout, je soutiens Emilia-tan.",
+    "c": "Subaru"
+  },
+  "171": {
+    "t": "Parce que je veux être à tes côtés dans tout ça, et être ta force.",
+    "c": "Subaru"
+  },
+  "172": {
+    "t": "Subaru... merci.",
+    "c": "Emilia"
+  },
+  "173": {
+    "t": "Emilia sourit doucement."
+  },
+  "174": {
+    "t": "Tu arrives déjà à dormir ?",
+    "c": "Emilia"
+  },
+  "175": {
+    "t": "Ouais, merci. Fais de bons rêves aussi, Emilia-tan.",
+    "c": "Subaru"
+  },
+  "176": {
+    "t": "――Ouais.",
+    "c": "Emilia"
+  },
+  "177": {
+    "t": "Sous le regard bienveillant de Subaru, le souffle d'Emilia se fit calme et elle s'endormit."
+  },
+  "178": {
+    "t": "*Zzz...*",
+    "c": "Emilia"
+  },
+  "179": {
+    "t": "Je ne renoncerai jamais, quoi qu'il arrive...",
+    "c": "Subaru"
+  },
+  "180": {
+    "t": "Subaru le jura devant ce visage bien-aimé, endormi."
+  },
+  "181": {
+    "t": "Subaru-kun, tu n'arrives pas à dormir ?",
+    "c": "Rem"
+  },
+  "182": {
+    "t": "Q-Q-Q-Qui là, Rem ! E-E-Eh bien, un peu ! Vu la situation et tout",
+    "c": "Subaru"
+  },
+  "183": {
+    "t": "En fait, Rem non plus. Euh... est-ce que ça te dérangerait si je venais un peu plus près ?",
+    "c": "Rem"
+  },
+  "184": {
+    "t": "O-OH... vas-y... !",
+    "c": "Subaru"
+  },
+  "185": {
+    "t": "Alors, permettez-moi.",
+    "c": "Rem"
+  }
+}

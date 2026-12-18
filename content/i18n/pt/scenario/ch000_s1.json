@@ -1,0 +1,357 @@
+{
+  "3": {
+    "t": "――――。",
+    "c": "???"
+  },
+  "4": {
+    "t": "――――。 ――――――――。",
+    "c": "???"
+  },
+  "9": {
+    "t": "――――。",
+    "c": "???"
+  },
+  "15": {
+    "t": "――――！",
+    "c": "???"
+  },
+  "18": {
+    "t": "――――！！",
+    "c": "???"
+  },
+  "21": {
+    "t": "――――！",
+    "c": "???"
+  },
+  "24": {
+    "t": "――――！",
+    "c": "???"
+  },
+  "60": {
+    "t": "――――。",
+    "c": "Subaru"
+  },
+  "1": {
+    "t": "――Dentro da floresta densa, Subaru acordou. Onde diabos é este lugar?"
+  },
+  "2": {
+    "t": "――Dentro da floresta"
+  },
+  "5": {
+    "t": "……Ugh, hmm? Hã? Ah, ah, ah~",
+    "c": "???"
+  },
+  "6": {
+    "t": "Ah~. ……O que é isso? Onde estou? O que eu estava fazendo em um lugar como este……――",
+    "c": "???"
+  },
+  "7": {
+    "t": "……Eu não consigo me lembrar.",
+    "c": "???"
+  },
+  "8": {
+    "t": "Hã? Espera um segundo, por quê? O que eu estava fazendo até chegar aqui? Não, quem diabos eu sou, para começo de conversa……",
+    "c": "???"
+  },
+  "10": {
+    "t": "……Meu nome é Subaru Natsuki. Um ninguém sem um centavo, firme contra os céus!",
+    "c": "???"
+  },
+  "11": {
+    "t": "Espera, que introdução é essa! Você está tirando uma com a minha cara?!",
+    "c": "Subaru"
+  },
+  "12": {
+    "t": "Não, calma lá…… Meu nome veio à mente. Se eu traçar minha criação, deveria naturalmente conseguir entender a situação.",
+    "c": "Subaru"
+  },
+  "13": {
+    "t": "Embora seja uma estratégia de longo prazo demais, então se eu puder pegar um atalho, eu aceitaria de braços abertos――,",
+    "c": "Subaru"
+  },
+  "14": {
+    "t": "――! Que barulho foi esse! Será que é o surgimento de uma garota linda, como uma salvadora, vindo ajudar este pobre coitado……",
+    "c": "Subaru"
+  },
+  "17": {
+    "t": "……Parece que a resposta é \"não\". Digo, está vindo para cá――!?",
+    "c": "Subaru",
+    "b": [
+      [
+        "Fugir",
+        "E-Espera, espera, espera! Sem brincadeira! Não venha para cá!"
+      ],
+      [
+        "Pedir ajuda",
+        "Ei, ei, ei, que diabos?! A-Alguém! Tem alguém aí?! Me ajudem――!!"
+      ]
+    ]
+  },
+  "19": {
+    "t": "――Abaixe-se! Subaru-san!",
+    "c": "???"
+  },
+  "20": {
+    "t": "Eh, ah, uau――!?",
+    "c": "Subaru"
+  },
+  "22": {
+    "t": "Você está bem, Subaru-san! Ahh! Isso é terrível! Seu rosto está uma bagunça completa!",
+    "c": "Garota de Cabelos Verdes"
+  },
+  "23": {
+    "t": "Não fizeram nada com ele! Esse é o meu rosto padrão! Não, mais importante, quem é você……",
+    "c": "Subaru"
+  },
+  "26": {
+    "t": "Podemos conversar depois! Primeiro, vamos derrotar aquela coisa com um BAM!",
+    "c": "Garota de Cabelos Verdes"
+  },
+  "27": {
+    "t": "Derrotar!? Derrotar, você diz, como você e eu vamos fazer isso!? Com amor e coragem!?",
+    "c": "Subaru"
+  },
+  "28": {
+    "t": "Com um método muito mais concreto! Por favor, me empreste sua força, Subaru-san!",
+    "c": "Garota de Cabelos Verdes"
+  },
+  "29": {
+    "t": "Como esperado! Mesmo sem suas memórias, sua adaptabilidade é perfeita!",
+    "c": "Garota de Cabelos Verdes"
+  },
+  "30": {
+    "t": "Agora, vamos acertar eles com um KABOOM!",
+    "c": "Garota de Cabelos Verdes"
+  },
+  "32": {
+    "t": "Hah, hah, ofegante, ofegante…… Será que, será que vencemos……?",
+    "c": "Subaru"
+  },
+  "33": {
+    "t": "Sim, como pode ver! Transformamos aquilo em poeira com um VUPT!",
+    "c": "Garota de Cabelos Verdes"
+  },
+  "34": {
+    "t": "Ainda assim, ficar aqui é perigoso. Venha, vamos nos apressar e ir para um lugar seguro!",
+    "c": "Garota de Cabelos Verdes"
+  },
+  "35": {
+    "t": "Eh, ah, espera……! Você não precisa me puxar assim, eu vou te seguir!",
+    "c": "Subaru"
+  },
+  "36": {
+    "t": "O que há com essa garota…… Não, o que diabos é este lugar……!",
+    "c": "Subaru"
+  },
+  "37": {
+    "t": "――Terra da Reminiscência"
+  },
+  "38": {
+    "t": "……A atmosfera por aqui mudou? Ei, onde é este lugar……",
+    "c": "Subaru"
+  },
+  "39": {
+    "t": "Assim que chegamos aqui, é totalmente seguro. Finalmente consegui encontrar o verdadeiro Subaru-san!",
+    "c": "Garota de Cabelos Verdes"
+  },
+  "40": {
+    "t": "Verdadeiro? Você conseguiu me encontrar……? Espera, espera, não continue acumulando confusão em cima de confusão.",
+    "c": "Subaru"
+  },
+  "41": {
+    "t": "Vamos organizar isso um por um. Primeiro, o que mais me deixa curioso é――",
+    "c": "Subaru"
+  },
+  "42": {
+    "t": "Ah, meu nome é Shion. Posso não ser grande coisa, mas estou ansiosa para trabalhar com você.",
+    "c": "Shion"
+  },
+  "43": {
+    "t": "Não foi isso que eu quis dizer! Bem, eu estava curioso sobre isso também, no entanto!",
+    "c": "Subaru"
+  },
+  "44": {
+    "t": "Gah……! Foi uma resposta indesejada……?",
+    "c": "Shion"
+  },
+  "47": {
+    "t": "Não, não, não! Me desculpe! É um nome legal! Shion! Eu me lembro agora!",
+    "c": "Subaru"
+  },
+  "48": {
+    "t": "――Obrigada. Fico feliz que tenha elogiado meu nome.",
+    "c": "Shion"
+  },
+  "49": {
+    "t": "――? Bem, se o mal-entendido foi esclarecido…… De qualquer forma, desculpe por interromper. Por favor, continue.",
+    "c": "Subaru"
+  },
+  "50": {
+    "t": "Sim, deixe comigo. Então, como primeiro passo, você se lembra do seu próprio nome, Subaru-san?",
+    "c": "Shion"
+  },
+  "51": {
+    "t": "Uma pergunta estranha…… Bem, provavelmente não. A julgar pela sensação vaga que tive até um momento atrás.",
+    "c": "Subaru"
+  },
+  "52": {
+    "t": "Entendo. E qual é a sua resposta? Será que até seu nome escapou da sua cabeça……",
+    "c": "Shion"
+  },
+  "53": {
+    "t": "Ufa, estou tão aliviada. Se você tivesse esquecido disso também, eu não saberia por onde começar a explicar!",
+    "c": "Shion"
+  },
+  "54": {
+    "t": "……Embora seja só isso que eu consiga me lembrar. Todo o resto, nada mais vem à mente……",
+    "c": "Subaru"
+  },
+  "55": {
+    "t": "――. Não tem como evitar, eu suponho.",
+    "c": "Shion"
+  },
+  "56": {
+    "t": "Não tem como evitar? Você pode mesmo dizer isso? Shion, o que você sabe? Onde é este lugar?",
+    "c": "Subaru"
+  },
+  "57": {
+    "t": "Sim, vou explicar em ordem. Mas, por favor, não se surpreenda.",
+    "c": "Shion"
+  },
+  "58": {
+    "t": "Gulp……",
+    "c": "Subaru"
+  },
+  "59": {
+    "t": "Primeiro, sobre este lugar…… Este lugar é um mundo dentro das memórias do Subaru-san.",
+    "c": "Shion"
+  },
+  "62": {
+    "t": "……Hã? Você não está surpreso. Será que você possui um coração de aço?",
+    "c": "Shion"
+  },
+  "63": {
+    "t": "Eu fiquei tão chocado que nem consegui falar! Além disso, eu tenho muito menos compostura do que pareço, sabe!",
+    "c": "Subaru"
+  },
+  "64": {
+    "t": "Desculpe, desculpe! Então, hum, vou continuar minha explicação, ok?",
+    "c": "Shion"
+  },
+  "65": {
+    "t": "Você provavelmente já percebeu, mas tente olhar em volta. Há muitos fragmentos de espelho flutuando por aí.",
+    "c": "Shion"
+  },
+  "66": {
+    "t": "Essas são as memórias do Subaru-san. Elas são uma representação visual delas para torná-las mais fáceis de entender.",
+    "c": "Shion"
+  },
+  "67": {
+    "t": "Entendi a ideia, mas elas estão terrivelmente estilhaçadas, não estão?",
+    "c": "Subaru"
+  },
+  "68": {
+    "t": "Não, originalmente elas não estão estilhaçadas. Em circunstâncias normais, este lugar deveria estar cheio de memórias e lembranças intactas.",
+    "c": "Shion"
+  },
+  "69": {
+    "t": "No entanto, agora apenas uma pequena fração das suas lembranças está flutuando em um estado estilhaçado……",
+    "c": "Shion"
+  },
+  "70": {
+    "t": "Desculpe, você poderia parar de dizer \"estilhaçado\"? Isso está matando a tensão……",
+    "c": "Subaru"
+  },
+  "71": {
+    "t": "De qualquer forma! Os espelhos, as lembranças, as memórias estão quebradas!",
+    "c": "Shion"
+  },
+  "72": {
+    "t": "O que significa que as memórias do Subaru-san, o mestre deste mundo, foram perdidas.",
+    "c": "Shion"
+  },
+  "73": {
+    "t": "Este estado vazio é a minha memória……",
+    "c": "Subaru"
+  },
+  "74": {
+    "t": "Sim. Subaru-san, suas memórias foram apagadas pelo poder de alguém.",
+    "c": "Shion"
+  },
+  "75": {
+    "t": "E, na verdade, elas ainda estão sendo levadas embora neste exato momento!",
+    "c": "Shion"
+  },
+  "76": {
+    "t": "Ainda sendo levadas embora agora mesmo!?",
+    "c": "Subaru"
+  },
+  "77": {
+    "t": "Sim! ……Você ficou surpreso? Sim!",
+    "c": "Shion"
+  },
+  "79": {
+    "t": "Eu estou surpreso! Esse é o meu choque máximo absoluto! Isso é sequer aceitável!?",
+    "c": "Subaru"
+  },
+  "80": {
+    "t": "Não, não é nada aceitável! Nesse ritmo, vai custar sua vida!",
+    "c": "Shion"
+  },
+  "81": {
+    "t": "Eu imaginei!?",
+    "c": "Subaru"
+  },
+  "82": {
+    "t": "É por isso que precisamos recuperar suas memórias perdidas o mais rápido possível!",
+    "c": "Shion"
+  },
+  "83": {
+    "t": "Certo, eu entendi! Vamos recuperá-las! ……Então, o que eu preciso fazer?",
+    "c": "Subaru"
+  },
+  "84": {
+    "t": "O que é importante aqui é a 'Reexperiência'…… Ao acessar as memórias perdidas com meu poder, devemos ser capazes de recuperá-las!",
+    "c": "Shion"
+  },
+  "85": {
+    "t": "Não se preocupe. Apesar da minha aparência, eu sou muito boa como uma Oniromante, sabe?",
+    "c": "Shion"
+  },
+  "86": {
+    "t": "O-Oh, é mesmo……",
+    "c": "Subaru"
+  },
+  "87": {
+    "t": "Eu sou muito boa como Onironte, sabia?",
+    "c": "Shion"
+  },
+  "88": {
+    "t": "Para de forçar! Foi mal! É uma profissão desconhecida, então foi difícil reagir!",
+    "c": "Subaru"
+  },
+  "89": {
+    "t": "Ah~, imagino que sim. Onirontes são bem irrelevantes, afinal……",
+    "c": "Shion"
+  },
+  "90": {
+    "t": "B-Bom, é isso. Antes que minhas memórias despedaçadas sejam levadas embora de vez, a gente usa o poder da Shion para recuperá-las, certo?",
+    "c": "Subaru"
+  },
+  "91": {
+    "t": "Sim! Exatamente!",
+    "c": "Shion"
+  },
+  "92": {
+    "t": "Sinceramente, tem coisa demais que não faz sentido…… Mas por favor, Shion. Você é a única em quem posso confiar.",
+    "c": "Subaru"
+  },
+  "93": {
+    "t": "Tenta usar esse tal de 'Reexperiência'!",
+    "c": "Subaru"
+  },
+  "94": {
+    "t": "――. Sim!",
+    "c": "Shion"
+  }
+}

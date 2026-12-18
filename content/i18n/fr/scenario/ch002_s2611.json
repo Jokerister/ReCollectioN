@@ -1,0 +1,442 @@
+{
+  "40": {
+    "t": "？？？",
+    "c": "Rem"
+  },
+  "65": {
+    "t": "――！?",
+    "c": "Subaru"
+  },
+  "41091": {
+    "t": "…………",
+    "c": "girl with pigtails"
+  },
+  "84271": {
+    "t": "………….",
+    "c": "Subaru"
+  },
+  "1": {
+    "t": "--Subaru se demande comment vaincre l'assaillant mystérieux. C'est alors qu'il se souvient de l'existence du Saint de l'Épée, Reinhard."
+  },
+  "2": {
+    "t": "--Grand Rue Principale - Jour"
+  },
+  "3": {
+    "t": "J'ai pu venir au capital sain et sauf, mais... Même ainsi, où dois-je aller pour le trouver ?",
+    "c": "Subaru"
+  },
+  "4": {
+    "t": "J'appelle constamment mon meilleur ami, et pourtant je ne sais même pas où il habite...",
+    "c": "Subaru"
+  },
+  "5": {
+    "t": "Qui sait, peut-être que si j'appelle à haute voix, il va juste apparaître...",
+    "c": "Subaru",
+    "b": [
+      [
+        "Appeler à haute voix",
+        "Essayons. Aide-moi, Rein !"
+      ],
+      [
+        "N'appelle pas",
+        "Non, quel que soit le fait qu'il soit ridiculement surpuissant, il ne va pas apparaître juste parce que j'ai appelé. Je dois faire les choses honnêtement et méthodiquement--"
+      ]
+    ]
+  },
+  "6": {
+    "t": "Hey là, Subaru. Tu m'as appelé ?",
+    "c": "Reinhard"
+  },
+  "7": {
+    "t": "Je n'en étais même pas encore à ce point !",
+    "c": "Subaru"
+  },
+  "8": {
+    "t": "C'est un peu tôt pour que tu appears, non ?!",
+    "c": "Subaru"
+  },
+  "9": {
+    "t": "Je n'aurais pas cru nous revoir si tôt, moi-même.",
+    "c": "Reinhard"
+  },
+  "10": {
+    "t": "...Bon, whatever. Ça m'évitera de te chercher.",
+    "c": "Subaru"
+  },
+  "11": {
+    "t": "En fait, Reinhard, j'ai une énorme faveur à te demander--",
+    "c": "Subaru"
+  },
+  "12": {
+    "t": "Compris. Je t'aiderai.",
+    "c": "Reinhard"
+  },
+  "13": {
+    "t": "J'ai même pas encore expliqué !",
+    "c": "Subaru"
+  },
+  "14": {
+    "t": "Savoir que tu es en difficulté suffit amplement pour moi. De plus, nous sommes pressés, n'est-ce pas ?",
+    "c": "Reinhard"
+  },
+  "15": {
+    "t": "C'est super utile que tu sois aussi perspicace, mais tu ne serais pas un peu psychique, par hasard ?",
+    "c": "Subaru"
+  },
+  "16": {
+    "t": "Je ne suis pas tout à fait sûr·e de ce qu'est un·e psychique, mais si un·e ami·e me demande de l'aide, je lui prêterai toute l'assistance possible.",
+    "c": "Reinhard"
+  },
+  "17": {
+    "t": "Toute l'assistance... attends non ! Si je m'arrête à pointer chaque petite chose, la journée sera finie !",
+    "c": "Subaru"
+  },
+  "18": {
+    "t": "J'expliquerai les détails en chemin, mais de toute façon, j'ai besoin que tu viennes avec moi au manoir de Roswaal.",
+    "c": "Subaru"
+  },
+  "19": {
+    "t": "Si nous nous rendons au manoir de la Margrave Mathers, cela prendra un certain temps d'y aller en carrosse dragon. Vous dérangerait de me tenir ?",
+    "c": "Reinhard"
+  },
+  "20": {
+    "t": "Huh ? Attends, une seconde. Pourquoi suis-je plaqué sous ton bras ?",
+    "c": "Subaru"
+  },
+  "21": {
+    "t": "J'ai vraiment mauvais pressentiment sur cette situation, tu sais ?",
+    "c": "Subaru"
+  },
+  "22": {
+    "t": "C'est parti.",
+    "c": "Reinhard"
+  },
+  "23": {
+    "t": "H-Hé, on y va, tu veux dire--",
+    "c": "Subaru"
+  },
+  "24": {
+    "t": "Waaaaaaaaah !!",
+    "c": "Subaru"
+  },
+  "25": {
+    "t": "--Tucké sous le bras de Reinhard, Subaru se dirige vers le domaine de Mathers. Celui qui l'attendait là était..."
+  },
+  "26": {
+    "t": "--Forêt - Jour"
+  },
+  "27": {
+    "t": "Subaru, nous entrerons bientôt dans le domaine de Mathers.",
+    "c": "Reinhard"
+  },
+  "28": {
+    "t": "R-Réellement ?!",
+    "c": "Subaru"
+  },
+  "29": {
+    "t": "Qu'est-ce qui ne va pas, Subaru ? Tu as l'air si troublé.",
+    "c": "Reinhard"
+  },
+  "30": {
+    "t": "Bien sûr que j'ai l'air troublé !",
+    "c": "Subaru"
+  },
+  "31": {
+    "t": "Pourquoi cours-tu à pied et arrives-tu quand même plus vite qu'un attelage de dragon ?!",
+    "c": "Subaru"
+  },
+  "32": {
+    "t": "Malgré tout, j'ai un peu freiné pour que toi, fraîchement sorti d'une convalescence, ne sois pas malade du transport.",
+    "c": "Reinhard"
+  },
+  "33": {
+    "t": "Tu considères ça comme freiner ?! Si tu donnes tout, tu vas probablement commencer à t'effondrer dans l'espace... !",
+    "c": "Subaru"
+  },
+  "34": {
+    "t": "Oh, cet endroit me semble familier. Si je me souviens bien, c'est près du village d'Arlam...",
+    "c": "Subaru"
+  },
+  "35": {
+    "t": "Quel est le sens de ceci, invité ?",
+    "c": "???"
+  },
+  "36": {
+    "t": "Cette voix— !",
+    "c": "Subaru"
+  },
+  "37": {
+    "t": "Tu es revenu tout de suite, même après ton départ... Que veux-tu donc dire――!",
+    "c": "Rem",
+    "b": [
+      [
+        "C'est un malentendu !",
+        "E-Attends, Rem ! Tu te trompes complete――"
+      ],
+      [
+        "C'est Reinhard !",
+        "Attends ! Moi non plus, je ne voulais pas revenir aussi vite, mais c'est parce que Reinhard est si rapide――"
+      ]
+    ]
+  },
+  "38": {
+    "t": "Pas d'excuses ! Je ne peux pas te laisser passer—",
+    "c": "Rem"
+  },
+  "39": {
+    "t": "Mes excuses. Nous sommes un peu pressés.",
+    "c": "Reinhard"
+  },
+  "41": {
+    "t": "Hé, tu vas bien ? Tu as été projeté en arrière avec une grande force !",
+    "c": "Subaru"
+  },
+  "42": {
+    "t": "Elle n'est pas si fragile que tu aies à t'inquiéter, Subaru.",
+    "c": "Reinhard"
+  },
+  "43": {
+    "t": "Cependant, je devrai lui expliquer la situation plus tard.",
+    "c": "Reinhard"
+  },
+  "44": {
+    "t": "—Subaru et Reinhard arrivent au village d'Arlam. Reinhard dépose Subaru, et ils atteignent la forêt adjacente au village..."
+  },
+  "45": {
+    "t": "—À l'intérieur de la forêt, journée"
+  },
+  "46": {
+    "t": "Oh, cet enfant est... du village ! Hé, qu'est-ce que tu fais dans un endroit comme celui-ci ?",
+    "c": "Subaru"
+  },
+  "47": {
+    "t": "Huh ?",
+    "c": "girl with pigtails"
+  },
+  "48": {
+    "t": "C'est un barrage pour éloigner les Mabêtes. Tu ne devrais pas jouer avec.",
+    "c": "Reinhard"
+  },
+  "49": {
+    "t": "—!? Eeek !",
+    "c": "girl with pigtails"
+  },
+  "50": {
+    "t": "Elle est partie en regardant absolument terrifiée...",
+    "c": "Subaru"
+  },
+  "51": {
+    "t": "...... Je semble l'avoir effrayée...",
+    "c": "Reinhard"
+  },
+  "52": {
+    "t": "Eh bien, c'est naturel d'être effrayé quand deux hommes adultes vous adressent la parole alors que vous essayez de jouer un tour.",
+    "c": "Subaru"
+  },
+  "53": {
+    "t": "Cela peut être vrai... Dis-moi, Subaru, pourrais-tu s'il te plaît te placer derrière moi ?",
+    "c": "Reinhard"
+  },
+  "54": {
+    "t": "Eh, pourquoi... ?",
+    "c": "Subaru"
+  },
+  "55": {
+    "t": "Grrrrrrr...",
+    "c": "dog monster"
+  },
+  "56": {
+    "t": "Ugh... c'est un chien qui clairement n'a pas de bonnes intentions... !",
+    "c": "Subaru"
+  },
+  "57": {
+    "t": "Un Mabête de type chien... un Ulgarm.",
+    "c": "Reinhard"
+  },
+  "58": {
+    "t": "Uuuuu...",
+    "c": "Ulgarm"
+  },
+  "59": {
+    "t": "Rrrrrrr... !",
+    "c": "Ulgarm"
+  },
+  "60": {
+    "t": "Il y en avait pas mal. Heureux que tu m'aies aidé à les remarquer, Subaru.",
+    "c": "Reinhard",
+    "b": [
+      [
+        "Panique",
+        "Est-ce le moment de remercier ?! Nous sommes complètement entourés ?"
+      ],
+      [
+        "Comptez sur lui",
+        "Alors, c'est mon boulot qui est fait ! Reinhard, je compte sur toi."
+      ]
+    ]
+  },
+  "61": {
+    "t": "Il n'y a pas lieu de s'inquiéter. Le contrôle des nuisibles fait partie de mes devoirs.",
+    "c": "Reinhard"
+  },
+  "62": {
+    "t": "Je m'en chargerai avec ça.",
+    "c": "Reinhard"
+  },
+  "63": {
+    "t": "Bien sûr. C'est pour ça que je suis venu, après tout.",
+    "c": "Reinhard"
+  },
+  "64": {
+    "t": "Je m'en chargerai avec ça.",
+    "c": "Reinhard"
+  },
+  "66": {
+    "t": "O-oh, je vois... ! Tu vas lancer ce branchage pour attirer leur attention canine et détourner leur attention, n'est-ce pas !",
+    "c": "Subaru"
+  },
+  "67": {
+    "t": "Tu as des idées intéressantes, Subaru.",
+    "c": "Reinhard"
+  },
+  "68": {
+    "t": "Je pensais m'en servir comme ça—",
+    "c": "Reinhard"
+  },
+  "69": {
+    "t": "Awoooooooo !",
+    "c": "Ulgarm and others"
+  },
+  "70": {
+    "t": "Le flash produit par le Saint de l'Épée a créé un vortex de lumière, éliminant les Mabêtes entourant Subaru et les autres sans laisser de trace."
+  },
+  "71": {
+    "t": "Non, je ne suis pas à ton niveau...",
+    "c": "Subaru"
+  },
+  "72": {
+    "t": "J'ai fini par l'utiliser d'une façon qui n'était pas prévue. Désolé...",
+    "c": "Reinhard"
+  },
+  "73": {
+    "t": "La branche d'arbre que Reinhard avait utilisée comme arme s'est brisée en morceaux et est retournée à la terre."
+  },
+  "74": {
+    "t": "Subaru avait l'illusion que les esprits mineurs habitant les arbres clignotaient, comme pour consoler le Saint de l'Épée qui se tenait là, l'air désolé."
+  },
+  "75": {
+    "t": "Putain, je ne sais même pas par où commencer à le pointer, je ne peux même pas le comprendre moi-même...",
+    "c": "Subaru"
+  },
+  "76": {
+    "t": "Subaru, pour l'instant, je pense que ça devrait aller.",
+    "c": "Reinhard"
+  },
+  "77": {
+    "t": "Si Reinhard le dit, je suppose que ça doit l'être...",
+    "c": "Subaru"
+  },
+  "78": {
+    "t": "Haa, haa, haa...",
+    "c": "Rem"
+  },
+  "79": {
+    "t": "W-quoi que ce soit... ? Qu'est-ce qui s'est passé exactement ici ?",
+    "c": "Rem"
+  },
+  "80": {
+    "t": "Ah, bien... comment expliquer ça...",
+    "c": "Subaru"
+  },
+  "81": {
+    "t": "J'ai cru qu'une masse massive de signatures de Mabêtes apparaissait, et puis elles disparaissaient... C'était vous, invités ?",
+    "c": "Rem"
+  },
+  "82": {
+    "t": "Subaru m'avait prévenu du danger pour le village, et je suis venu pour cette raison.",
+    "c": "Reinhard"
+  },
+  "83": {
+    "t": "Ah... cheveux rouges flamboyants et yeux ciel bleu... De plus, une épée de chevalier avec une griffe de dragon gravée sur le fourreau... !",
+    "c": "Rem"
+  },
+  "84": {
+    "t": "Pourrais-ce être... le Saint de l'Épée, Reinhard-sama ?",
+    "c": "Rem"
+  },
+  "85": {
+    "t": "I-I m'excuse de ma rudesse précédente, même si c'était une situation soudaine.",
+    "c": "Rem"
+  },
+  "86": {
+    "t": "Non, c'est moi qui devrais m'excuser d'avoir été aussi peu raffiné que de jeter une dame autour.",
+    "c": "Reinhard"
+  },
+  "87": {
+    "t": "De plus, comme tu peux le voir, je suis indemne, et je suis satisfait que le village soit protégé.",
+    "c": "Reinhard"
+  },
+  "88": {
+    "t": "Je suis reconnaissante que tu aies exterminé les Mabêtes.",
+    "c": "Rem"
+  },
+  "89": {
+    "t": "Mais... qu'est-ce exactement que ton affaire avec notre maisonnée ?",
+    "c": "Rem"
+  },
+  "90": {
+    "t": "Tu n'as pas besoin d'être aussi sur vos gardes ; je n'ai aucune intention de combattre.",
+    "c": "Reinhard"
+  },
+  "91": {
+    "t": "Ah, si je dois exprimer un souhait—pourrais-tu s'il te plaît écouter ce que mon cher ami Subaru a à dire ?",
+    "c": "Reinhard"
+  },
+  "92": {
+    "t": "Si Subaru ne m'avait pas prévenu, le village serait sûrement en danger.",
+    "c": "Reinhard"
+  },
+  "93": {
+    "t": "E-Est-ce le cas ?",
+    "c": "Rem"
+  },
+  "94": {
+    "t": "Hm... o-oui, je suppose...",
+    "c": "Subaru"
+  },
+  "95": {
+    "t": "Il semble que mes affaires ici soient terminées.",
+    "c": "Reinhard"
+  },
+  "96": {
+    "t": "Bien alors, Subaru. Je retourne au capital. Transmets mes salutations à Emilia-sama.",
+    "c": "Reinhard"
+  },
+  "97": {
+    "t": "Il est super rafraîchissant jusqu'au moment où il part...",
+    "c": "Subaru"
+  },
+  "98": {
+    "t": "Um, tu voudrais me donner des détails ?",
+    "c": "Rem"
+  },
+  "99": {
+    "t": "Ah, ouais, tu as raison. C-can je aller au manoir, alors ?",
+    "c": "Subaru"
+  },
+  "100": {
+    "t": "Y-yes. Je vais te guider...",
+    "c": "Rem"
+  },
+  "101": {
+    "t": "Et ainsi, l'incident de l'attaque du manoir de Roswaal a pris fin."
+  },
+  "102": {
+    "t": "Même si tu demandes des renforts, tu ne franchiras pas un pas de plus par ce point.",
+    "c": "Rem"
+  },
+  "103": {
+    "t": "J'ai pas appelé personne ! J'ai juste pensé dans ma tête !?",
+    "c": "Subaru"
+  }
+}

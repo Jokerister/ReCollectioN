@@ -1,0 +1,695 @@
+{
+  "54": {
+    "t": "――！？",
+    "c": "Subaru"
+  },
+  "65430": {
+    "t": "――――",
+    "c": "Patrasche"
+  },
+  "21168": {
+    "t": "――――",
+    "c": "???"
+  },
+  "51805": {
+    "t": "――――",
+    "c": "Ram"
+  },
+  "71641": {
+    "t": "…………",
+    "c": "villagers"
+  },
+  "89510": {
+    "t": "Subaru",
+    "c": "Subaru"
+  },
+  "1": {
+    "t": "—Après Wilhelm lui avoir dit de 'se battre', Subaru renouvelle sa résolution. Mais soudain, il se retrouve piégé dans un espace étrange. Le coupable est..."
+  },
+  "2": {
+    "t": "—Espace Mystérieux : Matin"
+  },
+  "3": {
+    "t": "Qu'est-ce qui se passe donc là !? C'est l'œuvre du Culte de la Sorcière, ça ?",
+    "c": "Subaru"
+  },
+  "4": {
+    "t": "Hé ! Quelqu'un ! Y a-t-il quelqu'un !? Répondez-moi ! Quelqu'un—!",
+    "c": "Subaru"
+  },
+  "5": {
+    "t": "...Qu'est-ce que c'est que cette odeur écrasante...",
+    "c": "Subaru"
+  },
+  "6": {
+    "t": "Des fleurs... dans un endroit comme celui-ci ?",
+    "c": "Subaru"
+  },
+  "7": {
+    "t": "Agh...!?",
+    "c": "Subaru"
+  },
+  "8": {
+    "t": "Au milieu d'une suffocation agonisante, Subaru remarque son dragon terrestre à côté de lui. Il appelle instinctivement le nom de son dragon bien-aimé, mais—"
+  },
+  "9": {
+    "t": "Ugh... ngh... Patrasche...",
+    "c": "Subaru"
+  },
+  "10": {
+    "t": "Le dragon terrestre qui était si attaché à lui ne réagit pas à l'appel de Subaru. Il ne fait que tourner la tête avec un huff."
+  },
+  "11": {
+    "t": "Ngh... aghhh...",
+    "c": "Subaru"
+  },
+  "12": {
+    "t": "...Non. Des fleurs comme celles-ci ne peuvent pas exister dans la réalité... Et Patrasche me laissant mourir...",
+    "c": "Subaru"
+  },
+  "13": {
+    "t": "En d'autres termes, c'est... une illusion... Tout ça... est faux... !",
+    "c": "Subaru"
+  },
+  "14": {
+    "t": "C'était cet esprit mineur rouge d'avant. Celui qui l'avait sauvé même lorsqu'il avait été attaqué par la femme du Culte de la Sorcière."
+  },
+  "15": {
+    "t": "Les fleurs bleues sont brûlées par les flammes de l'esprit mineur, et les vignes enroulées autour de Subaru disparaissent aussi."
+  },
+  "16": {
+    "t": "Vous m'avez encore sauvé...",
+    "c": "Subaru"
+  },
+  "17": {
+    "t": "Subaru ! Allez-vous bien ?",
+    "c": "Julius",
+    "b": [
+      [
+        "C'est toi, non ?",
+        "C'est toi..."
+      ],
+      [
+        "Une autre illusion ?",
+        "...Hey, hey, ne me dis pas que c'est une autre illusion."
+      ]
+    ]
+  },
+  "18": {
+    "t": "Je pensais avoir enfin échappé à cette illusion, et puis le visage que je le voulais le moins apparaît.",
+    "c": "Subaru"
+  },
+  "19": {
+    "t": "La personnalité méchante du lanceur est pratiquement à travers. Honnêtement, j'aurais préféré que ce soit une hallucination.",
+    "c": "Subaru"
+  },
+  "20": {
+    "t": "Vous êtes encore plus injurieux que je ne l'imaginais. Bien que pour ma part, cela m'a prouvé que vous étiez le vrai.",
+    "c": "Julius"
+  },
+  "21": {
+    "t": "Urgé par Julius, Subaru regarde autour de lui et est surpris par la vue de la force de subjugation debout figée dans un état de stupeur."
+  },
+  "22": {
+    "t": "Chaque dernier membre de la force de subjugation--personnes, montures, tout--avaient arrêté de bouger sur place. Ils étaient totalement immobiles, comme figés sur place."
+  },
+  "23": {
+    "t": "C'est un sort d'illusion. Votre conscience n'était absente que quelques secondes. Tout de suite, seulement vous et moi sommes revenus. Comment avez-vous brisé l'illusion ?",
+    "c": "Julius"
+  },
+  "24": {
+    "t": "Quelques secondes ? Ça faisait minutes de l'autre côté. C'est à cause de ça que c'était tout dans ma tête ?",
+    "c": "Subaru"
+  },
+  "25": {
+    "t": "Je n'aurais jamais pensé que vous auriez une résistance à ce genre de magie. Comment êtes-vous revenu ?",
+    "c": "Julius"
+  },
+  "26": {
+    "t": "Tout le monde d'autre a été pris dedans aussi ? Si quelques secondes font minutes, nous sommes des canards boiteux tandis que nous sommes coincés ici. Il faut qu'on fasse quelque chose !",
+    "c": "Subaru"
+  },
+  "27": {
+    "t": "C'est pourquoi je vous demande comment vous êtes revenu !",
+    "c": "Julius"
+  },
+  "28": {
+    "t": "C'était la première fois qu'il voyait cet homme lever la voix. Les yeux de Subaru s'élargissaient, mais il changeait de cap, décidant que ce n'était pas le moment de discuter."
+  },
+  "29": {
+    "t": "J'ai brûlé les fleurs à l'intérieur de l'illusion...",
+    "c": "Subaru"
+  },
+  "30": {
+    "t": "Je vois. Alors ils ont superposé une formule de suggestion sur l'odeur des fleurs...",
+    "c": "Julius"
+  },
+  "31": {
+    "t": "Plusieurs lumières étaient apparues au-dessus de la paume de Julius. Il y en avait six au total, chacune brillant d'une teinte différente. Parmi elles--"
+  },
+  "32": {
+    "t": "était la lumière rouge qui avait sauvé Subaru."
+  },
+  "33": {
+    "t": "Toi ! C'est... !",
+    "c": "Subaru"
+  },
+  "34": {
+    "t": "Ce sont la lueur de mes boutons. Je vais maintenant transmettre à tout le monde comment briser l'illusion.",
+    "c": "Julius"
+  },
+  "35": {
+    "t": "In! Nes!",
+    "c": "Julius"
+  },
+  "36": {
+    "t": "Au bout des doigts de Julius, deux lumières--blanche et noire--apparaissent. Les deux lumières deviennent plus brillantes comme si elles se mélangeaient, et--"
+  },
+  "37": {
+    "t": "W-quoi...",
+    "c": "Subaru"
+  },
+  "38": {
+    "t": "Avant même qu'il ne puisse demander ce qui se passait, le changement s'enfonçait dans le cerveau de Subaru. --Il entendait des voix à l'intérieur de sa tête."
+  },
+  "39": {
+    "t": "Heave-ho, heave-ho ! Personne n'est ici ! Où est-ce que c'est--!",
+    "c": "mimi's voice"
+  },
+  "40": {
+    "t": "Nous avons été séparés... Non, nous avons été séparés. C'est mauvais. À ce rythme--",
+    "c": "Wilhelm's voice"
+  },
+  "41": {
+    "t": "C'est mauvais--réellement mauvais. Peu importe combien nous déchirons la forêt, ça ne change rien.",
+    "c": "Ricardo's voice"
+  },
+  "42": {
+    "t": "Utiliser un truc comme ça à un moment comme celui-ci... Lady Crusch...!",
+    "c": "ferris voice"
+  },
+  "43": {
+    "t": "G-ah...!",
+    "c": "Subaru"
+  },
+  "44": {
+    "t": "Ça continue de couler. Couler. Les pensées surgissent sans pitié comme une marée boueuse, passant à travers les oreilles de Subaru et--"
+  },
+  "45": {
+    "t": "Dans son crâne--dans le cerveau à l'intérieur de son crâne--une quantité qu'il ne pouvait pas traiter est arrivée tout d'un coup."
+  },
+  "46": {
+    "t": "Il ne savait pas si ça faisait mal ou était agonisant. Ce n'était pas de la douleur. Ce n'était pas des souffrances. C'était lourd."
+  },
+  "47": {
+    "t": "--Votre affinité est trop élevée ? Je m'excuse. Prenez une grande respiration et endurez-le.",
+    "c": "Julius"
+  },
+  "48": {
+    "t": "T-tu es un baston... !",
+    "c": "Subaru"
+  },
+  "49": {
+    "t": "Je n'ai pas la latitude de le régler juste pour vous tout de suite. Donner tout le monde prend la priorité.",
+    "c": "Julius"
+  },
+  "50": {
+    "t": "Ce brassage de conscience est l'œuvre de Julius. Pour transmettre les moyens de briser l'illusion, il crée cette situation avec un certain type de magie."
+  },
+  "51": {
+    "t": "Même pendant que ça continue, ces fleurs bleues se dispersent dans l'illusion de quelqu'un, et ils sont libérés. Petit à petit, mais sûrement, leur nombre diminue."
+  },
+  "52": {
+    "t": "Si tout le monde se libère comme ça...",
+    "c": "Subaru"
+  },
+  "53": {
+    "t": "Subaru l'a enduré, transpirant froidement--et puis, juste à ce moment--"
+  },
+  "55": {
+    "t": "La figure blanche qui apparaît soudainement tente de transporter Subaru sans un mot. --Les instincts de Subaru lui disaient que c'était l'instigateur de l'illusion."
+  },
+  "56": {
+    "t": "Naturellement, c'était un membre du Culte de la Sorcière. Si Subaru était emmené ici, il n'y aurait plus aucun moyen de contrer la Main Invisible."
+  },
+  "57": {
+    "t": "Putain de merde...!",
+    "c": "Subaru"
+  },
+  "58": {
+    "t": "Il s'est planté les pieds et a résisté, mais il n'y avait aucun moyen que la force de Subaru puisse le matcher. La figure commençait à le traîner pour s'échapper--"
+  },
+  "59": {
+    "t": "--Je dois vous demander de m'arrêter là.",
+    "c": "Wilhelm"
+  },
+  "60": {
+    "t": "Peut-être que l'assaillant, ne voyant aucune issue favorable, a abandonné ; de ses propres mains, il a rabattu sa capuche pour révéler son visage."
+  },
+  "61": {
+    "t": "Tuez-moi. Je ne me laisserai pas humilier.",
+    "c": "Ram"
+  },
+  "62": {
+    "t": "Ram !",
+    "c": "Subaru"
+  },
+  "63": {
+    "t": "――L'attaque hallucinatoire était en réalité l'œuvre de Ram. Pourquoi avait-elle fait une chose pareille... ?"
+  },
+  "64": {
+    "t": "――Sur la route, de jour"
+  },
+  "65": {
+    "t": "Bien, j'espère que tu vas m'expliquer ce que tout cela signifie, Barusu.",
+    "c": "Ram",
+    "b": [
+      [
+        "C'est ma ligne.",
+        "C'est ma ligne. Toi tu as attaqué le premier. Qu'est-ce que ça voulait dire ?"
+      ],
+      [
+        "C'est évident, non ?",
+        "Qu'est-ce que tu veux dire par « qu'est-ce que ça signifiait » ? C'est évident, non ? Je suis venue protéger Emilia et tout le monde au village."
+      ]
+    ]
+  },
+  "66": {
+    "t": "Avec toute une armée de tes rivaux politiques à tes trousses ?",
+    "c": "Ram"
+  },
+  "67": {
+    "t": "Hein ? Pourquoi tu imagines des choses pareilles ?",
+    "c": "Subaru"
+  },
+  "68": {
+    "t": "Les environs du manoir sont en état d'alerte maximale en ce moment. Laisser des étrangers s'en approcher dans une telle situation est totalement hors de question. Espèce d'ingrat.",
+    "c": "Ram"
+  },
+  "69": {
+    "t": "Ingrat... ?",
+    "c": "Subaru"
+  },
+  "70": {
+    "t": "Ou peut-être n'était-ce qu'une comédie pour t'infiltrer chez nous dès le départ. Si c'est le cas, je dois admettre que nous sommes tombés dans le panneau.",
+    "c": "Ram"
+  },
+  "71": {
+    "t": "Attends. Il y a un truc cloche.",
+    "c": "Subaru"
+  },
+  "72": {
+    "t": "C'est bien le cas de le dire : tel est pris qui croyait prendre.",
+    "c": "Ram"
+  },
+  "73": {
+    "t": "Écoute-moi ! La lettre d'intention ! J'en ai rédigé une. Elle n'est pas arrivée au manoir ?",
+    "c": "Subaru"
+  },
+  "74": {
+    "t": "Une lettre est bien arrivée de la capitale. Mais une lettre d'intention blanche... voilà qui est d'un comique pour le moins singulier.",
+    "c": "Ram"
+  },
+  "75": {
+    "t": "Une lettre d'intention blanche !?",
+    "c": "Subaru"
+  },
+  "76": {
+    "t": "Et pour faire les choses bien, l'enveloppe scellée à la cire portait l'écusson de la famille Karsten : « le lion montrant ses crocs ».",
+    "c": "Ram"
+  },
+  "77": {
+    "t": "En d'autres termes, une déclaration de guerre de la candidate rivale, la duchesse Crusch Karsten... C'est ainsi que je l'ai interprétée.",
+    "c": "Ram"
+  },
+  "78": {
+    "t": "C-C'est absurde ! Pourquoi sauter à des conclusions aussi hâtives... ?",
+    "c": "Subaru"
+  },
+  "79": {
+    "t": "Envoyer un message vierge est utilisé pour signifier tacitement qu'on « n'a aucune intention de négocier ».",
+    "c": "Julius"
+  },
+  "80": {
+    "t": "Il n'y a donc rien d'étonnant à ce que cela ait été pris pour une déclaration de guerre.",
+    "c": "Julius"
+  },
+  "81": {
+    "t": "Même moi, je n'aurais pas conclu à l'hostilité sur la simple base d'une lettre. Mais avec les problèmes qui s'accumulent,",
+    "c": "Ram"
+  },
+  "82": {
+    "t": "Des problèmes qui s'accumulent... ? Il y avait autre chose !?",
+    "c": "Subaru"
+  },
+  "83": {
+    "t": "Depuis avant-hier, la forêt autour du manoir est anormalement calme. Si calme que même les yeux de Ram ne repèrent rien.",
+    "c": "Ram"
+  },
+  "84": {
+    "t": "Et par-dessus le marché, un groupe armé est apparu : les soldats de Karsten qui avaient déclaré la guerre avec cette lettre blanche...",
+    "c": "Ram"
+  },
+  "85": {
+    "t": "On peut difficilement blâmer le petit cœur de moineau de Ram d'avoir failli éclater, n'est-ce pas ?",
+    "c": "Ram"
+  },
+  "86": {
+    "t": "Tu fais fausse route ! Et puis, j'ai vraiment l'air d'un stratège machiavélique !?",
+    "c": "Subaru"
+  },
+  "87": {
+    "t": "Tu continues en plus !?",
+    "c": "Subaru"
+  },
+  "88": {
+    "t": "À vrai dire, je n'en ai pas dit assez. Mais je crois avoir compris l'essentiel.",
+    "c": "Ram"
+  },
+  "89": {
+    "t": "La lettre blanche était une sorte d'erreur, et Barusu est toujours le petit chien de Lady Emilia... C'est bien ça ?",
+    "c": "Ram",
+    "b": [
+      [
+        "Si tu le dis.",
+        "Ce n'est pas bon, mais passons."
+      ],
+      [
+        "C'est hors de question.",
+        "C'est hors de question."
+      ]
+    ]
+  },
+  "90": {
+    "t": "Il revient à Ram de redresser un chien errant, j'ai l'impression. Ça me démange.",
+    "c": "Ram"
+  },
+  "91": {
+    "t": "...Je t'en supplie, traite-moi comme un être humain.",
+    "c": "Subaru"
+  },
+  "92": {
+    "t": "Bref, ces gens sont des renforts, des alliés. Je les ai réunis pour réduire en miettes ces racailles du Culte de la Sorcière.",
+    "c": "Subaru"
+  },
+  "93": {
+    "t": "...Ainsi, ceux qui rôdent dans la forêt sont des vermines sans foi ni loi qui en veulent à Lady Emilia.",
+    "c": "Ram"
+  },
+  "94": {
+    "t": "J'avais d'ailleurs écrit tout ça dans la lettre d'intention aussi.",
+    "c": "Subaru"
+  },
+  "95": {
+    "t": "Cependant, le fait que la lettre soit arrivées vierge mettait en lumière un autre problème en soi."
+  },
+  "96": {
+    "t": "――À savoir l'existence de quelqu'un qui avait substitué la lettre dans le but de dresser Emilia et Crusch l'une contre l'autre."
+  },
+  "97": {
+    "t": "Aussi, ne t'inquiète pas pour les ennemis cachés dans la forêt. Pour ce que ça vaut, nous en avons déjà écrasé soixante pour cent.",
+    "c": "Subaru"
+  },
+  "98": {
+    "t": "...Écrasé soixante pour cent de l'ennemi ? Barusu, c'est ce qu'on appelle les anéantir.",
+    "c": "Ram"
+  },
+  "99": {
+    "t": "Mais avec ces types-là, on ne peut pas parler d'extermination tant que le dernier n'est pas hors d'état de nuire.",
+    "c": "Subaru"
+  },
+  "100": {
+    "t": "Et puis, plus il en reste peu, plus ils sont longs à trouver. Ce serait embêtant s'ils venaient à paniquer aussi.",
+    "c": "Subaru"
+  },
+  "101": {
+    "t": "C'est donc pour cela que tu as rassemblé des véhicules de transport... Est-ce une mauvaise idée de se barricader au manoir ?",
+    "c": "Ram"
+  },
+  "102": {
+    "t": "Ces types mettraient le feu sans la moindre hésitation. Mieux vaut décamper proprement, tu ne crois pas ?",
+    "c": "Subaru"
+  },
+  "103": {
+    "t": "Désolé d'avoir agi de mon propre chef, mais c'est ma décision. L'autorité décisionnelle... Roswaal n'est pas au manoir, n'est-ce pas ?",
+    "c": "Subaru"
+  },
+  "104": {
+    "t": "――Oui. En ce moment, Lord Roswaal est absent au domaine de Garf... le « Sanctuaire ».",
+    "c": "Ram"
+  },
+  "105": {
+    "t": "Il a été ordonné à Ram de suivre les instructions de Lady Emilia pour l'instant.",
+    "c": "Ram"
+  },
+  "106": {
+    "t": "Est-ce qu'Emilia t'a aussi ordonné d'ensorceler et de neutraliser quiconque s'approcherait du village ?",
+    "c": "Subaru"
+  },
+  "107": {
+    "t": "C'était la décision de Ram.",
+    "c": "Ram"
+  },
+  "108": {
+    "t": "Je me disais bien. Même si j'ai fini par vous rendre inutilement méfiantes――",
+    "c": "Subaru"
+  },
+  "109": {
+    "t": "Nous n'avons pas le temps. Je me porte garant de tout le monde ici. S'il te plaît, accepte-le, Ram.",
+    "c": "Subaru"
+  },
+  "110": {
+    "t": "...Je ne peux pas encore balayer totalement mes doutes et ma méfiance, mais il semble que je n'aie pas d'autre choix que de te faire confiance.",
+    "c": "Ram"
+  },
+  "111": {
+    "t": "Très bien, allons-y. D'abord, évacuons les villageois――",
+    "c": "Subaru"
+  },
+  "112": {
+    "t": "――Village d'Arlam, de jour"
+  },
+  "113": {
+    "t": "Subaru, ils ont l'air anxieux. N'oublie pas de faire preuve de tact.",
+    "c": "Julius",
+    "b": [
+      [
+        "Hoquet.",
+        "Julius"
+      ],
+      [
+        "Paniquer.",
+        "Je sais... C'est vraiment à moi de leur parler en premier, hein ?"
+      ]
+    ]
+  },
+  "114": {
+    "t": "Ram, qu'as-tu dit aux villageois ?",
+    "c": "Subaru"
+  },
+  "116": {
+    "t": "...Je les ai seulement mis en garde contre les sorties inutiles et je leur ai interdire de pénétrer dans la forêt. Je n'ai abordé aucun détail.",
+    "c": "Ram"
+  },
+  "117": {
+    "t": "Bien joué, c'est parfait.",
+    "c": "Subaru"
+  },
+  "118": {
+    "t": "Si le nom du Culte de la Sorcière avait été mentionné, même sous forme de simple supposition, le village aurait probablement basculé dans le chaos."
+  },
+  "119": {
+    "t": "――Très bien, attention s'il vous plaît ! Bonjour tout le monde, ça fait un bail, vous allez bien ?",
+    "c": "Subaru"
+  },
+  "120": {
+    "t": "Je sais que ça arrive de nulle part, mais j'ai un service à demander à tout le monde aujourd'hui.",
+    "c": "Subaru"
+  },
+  "121": {
+    "t": "En fait, il semblerait qu'une mabête sème à nouveau la pagaille dans la forêt par ici.",
+    "c": "Subaru"
+  },
+  "122": {
+    "t": "J'ai donc fait appel à des professionnels pour l'exterminer, mais... je voudrais que tout le monde s'éloigne du village pendant qu'ils travaillent.",
+    "c": "Subaru"
+  },
+  "123": {
+    "t": "N'essayez pas de balayer ça d'un revers de main !",
+    "c": "Youth leader"
+  },
+  "124": {
+    "t": "Vous le dites sur un ton joyeux, seigneur Subaru, mais... tout le village est terrifié ! Ils ont eu peur que le Culte de la Sorcière fasse quelque chose tout ce temps !",
+    "c": "Youth leader"
+  },
+  "125": {
+    "t": "Le Culte de la Sorcière ? Personne ne m'a rien dit !",
+    "c": "helper peddler"
+  },
+  "126": {
+    "t": "Donc vous ne comptez pas le démentir.",
+    "c": "Youth leader"
+  },
+  "127": {
+    "t": "C'était donc vrai...",
+    "c": "villagers"
+  },
+  "128": {
+    "t": "Pourquoi seraient-ils venus dans un village aussi isolé... !?",
+    "c": "villagers"
+  },
+  "129": {
+    "t": "Tu ne nies donc pas.",
+    "c": "villagers"
+  },
+  "130": {
+    "t": "Parce que le seigneur est allé recommander une demi-elfe au roi...",
+    "c": "villagers"
+  },
+  "131": {
+    "t": "Pourquoi diable soutenir une demi-elfe... ? Une semi-démone...",
+    "c": "villagers"
+  },
+  "132": {
+    "t": "Pourquoi on en arrive là... ?! Une demi-elfe... Emilia n'a rien à voir là-dedans, si ?",
+    "c": "Subaru"
+  },
+  "133": {
+    "t": "Bien sûr que si ! Si tu te mêles d'une demi-elfe, le Culte de la Sorcière entre en rage. Même les enfants du village le savent !",
+    "c": "Youth leader"
+  },
+  "134": {
+    "t": "Tout le monde, vous croyez vraiment ces balivernes ? Que c'est entièrement la faute de la demi-elfe du manoir ?",
+    "c": "Subaru"
+  },
+  "135": {
+    "t": "Il n'y eut aucune réponse à la question de Subaru. Ce silence valait plus que tous les mots du monde."
+  },
+  "136": {
+    "t": "Mais si je reste avec toi, je risque de t'attirer des ennuis, Subaru...",
+    "c": "Emilia"
+  },
+  "137": {
+    "t": "C'est donc encore un caprice de ma part... C'est ça que ça veut dire... ?",
+    "c": "Subaru"
+  },
+  "138": {
+    "t": "La terreur inspirée par le Culte de la Sorcière — ces cicatrices de l'histoire que même les gens que Subaru croyait foncièrement bons ne pouvaient affronter. Il avait sous-estimé l'ancrage de cette peur."
+  },
+  "139": {
+    "t": "Relève la tête. Dame Crusch dirait qu'il ne faut surtout pas baisser les yeux, alors.",
+    "c": "Ferris"
+  },
+  "140": {
+    "t": "Toi...",
+    "c": "Subaru"
+  },
+  "141": {
+    "t": "Tu penses avoir mal agi ? Si ce n'est pas le cas, tu n'as aucune raison de rougir.",
+    "c": "Ferris"
+  },
+  "142": {
+    "t": "Face à la ferme déclaration de Ferris à ses côtés, Subaru fut surpris. Il ne s'attendait pas à être encouragé par lui, ni à entendre de tels mots."
+  },
+  "143": {
+    "t": "C'étaient précisément les paroles que Crusch avait adressées à Subaru dans une autre boucle temporelle."
+  },
+  "144": {
+    "t": "Ou alors, c'est plus dur de garder la tête haute ici que de faire le malin au château royal ?",
+    "c": "Ferris"
+  },
+  "145": {
+    "t": "...Hé, écoute.",
+    "c": "Subaru"
+  },
+  "146": {
+    "t": "—Ouais. Comparé à avant, c'est du gâteau.",
+    "c": "Subaru"
+  },
+  "147": {
+    "t": "Je comprends ce que vous ressentez et ce que vous dites. Je ne vous demande pas de réagir tout de suite.",
+    "c": "Subaru"
+  },
+  "148": {
+    "t": "Seigneur Subaru...",
+    "c": "Youth leader"
+  },
+  "149": {
+    "t": "Mais pour l'instant, prenez sur vous. Suivez nos instructions. Rester dans ce village est dangereux, vraiment.",
+    "c": "Subaru"
+  },
+  "150": {
+    "t": "Subaru essaie de se faire comprendre avec un regard plein de ferveur, mais les villageois gardent le silence. Pourtant, la personne qui rompit cette atmosphère pesante fut—"
+  },
+  "151": {
+    "t": "Les paroles du serviteur de cette maison ne sont autres qu'un ordre de Lord Roswaal, le seigneur de ces terres.",
+    "c": "Ram"
+  },
+  "152": {
+    "t": "Ram... ?",
+    "c": "Subaru"
+  },
+  "153": {
+    "t": "Obéissez immédiatement.",
+    "c": "Ram"
+  },
+  "154": {
+    "t": "C'est bien normal que chacun ait ses propres convictions. Ça fait mal, mais je le comprends à présent.",
+    "c": "Subaru"
+  },
+  "155": {
+    "t": "Barusu...",
+    "c": "Ram"
+  },
+  "156": {
+    "t": "C'est moi qui vais leur parler. Attendez un peu.",
+    "c": "Subaru"
+  },
+  "157": {
+    "t": "Subaru prit une profonde inspiration et tapa bruyamment dans ses mains. À ce geste familier, les villageois écarquillèrent les yeux de surprise."
+  },
+  "158": {
+    "t": "Un chien fait partie de la famille. S'il le faut pour Emilia, même être un chien, ça me va.",
+    "c": "Subaru"
+  },
+  "159": {
+    "t": "Ne placez-vous pas la barre un peu bas, je me demande ?",
+    "c": "Wilhelm"
+  },
+  "160": {
+    "t": "Il n'y a aucune arrière-pensée là-dedans. Quel toupet de la part d'un Barusu ingrat.",
+    "c": "Ram"
+  },
+  "161": {
+    "t": "Ingrat... ?",
+    "c": "Subaru"
+  },
+  "162": {
+    "t": "Eh bien, n'est-ce pas la vérité ? Après avoir reçu tant de bienveillance de la part de Lord Roswaal,",
+    "c": "Ram"
+  },
+  "163": {
+    "t": "dès que vous n'êtes plus utile, vous allez remuer la queue devant un autre maître.",
+    "c": "Ram"
+  },
+  "164": {
+    "t": "Ce franc-parler prouve bien que c'est toi. Je n'aurais jamais cru que le toi de mon esprit reproduirait l'original avec autant de fidélité.",
+    "c": "Julius"
+  },
+  "165": {
+    "t": "C'est ce qu'on appelle se faire mordre par son propre chien.",
+    "c": "Ram"
+  },
+  "87091": {
+    "t": "Un esprit mineur...",
+    "c": "Subaru"
+  },
+  "47280": {
+    "t": "—!",
+    "c": "Subaru"
+  },
+  "31890": {
+    "t": "Beurk...",
+    "c": "Subaru"
+  }
+}

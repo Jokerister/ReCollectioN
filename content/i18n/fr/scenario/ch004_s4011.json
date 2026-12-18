@@ -1,0 +1,799 @@
+{
+  "84040": {
+    "t": "――――",
+    "c": "Subaru"
+  },
+  "72710": {
+    "t": "――？",
+    "c": "Subaru"
+  },
+  "63894": {
+    "t": "――――",
+    "c": "Cocher de char tiré par un dragon"
+  },
+  "1": {
+    "t": "—Le village d'Arlam avait retrouvé la paix. Pour remonter le moral des villageois, Subaru avait travaillé dur à diffuser des calisthenics. Et sur son retour..."
+  },
+  "2": {
+    "t": "—Place du village d'Arlam, Matin"
+  },
+  "3": {
+    "t": "Awright, dernier ! Bras en l'air et finissez le stretch !",
+    "c": "Subaru"
+  },
+  "4": {
+    "t": "Victoire !",
+    "c": "Subaru"
+  },
+  "5": {
+    "t": "VICTORY !!",
+    "c": "villagers"
+  },
+  "6": {
+    "t": "Les calisthenics avec les villageois — désormais une routine matinale quotidienne — étaient terminés, et Subaru essuyait la sueur perlant sur son front."
+  },
+  "7": {
+    "t": "Les calisthenics avaient été l'idée de Subaru, destinés à un village encore marqué par l'incident Mabeast, mais..."
+  },
+  "8": {
+    "t": "Cela s'était révélé inattendument populaire — c'était désormais un véritable mouvement dans le village."
+  },
+  "9": {
+    "t": "Allez, faites la queue, faites la queue ! C'est l'heure des tampons !",
+    "c": "Subaru"
+  },
+  "10": {
+    "t": "Le chaton est trop mignon !",
+    "c": "Petra"
+  },
+  "11": {
+    "t": "Le chaton est adorable !",
+    "c": "Lucas"
+  },
+  "12": {
+    "t": "Pauvre chaton, si pitoyable !",
+    "c": "Mild"
+  },
+  "13": {
+    "t": "Ouais, ouais — tout le monde a son tampon maintenant, hein ? Ah, je suis crevé... totalement crevé.",
+    "c": "Subaru"
+  },
+  "14": {
+    "t": "Bon alors, Emilia-tan — désolé de t'avoir fait attendre.",
+    "c": "Subaru"
+  },
+  "15": {
+    "t": "Non, c'est bon. Merci pour ton travail aussi, Subaru.",
+    "c": "Emilia"
+  },
+  "16": {
+    "t": "Les villageois ont tous l'air d'avoir retrouvé de l'énergie.",
+    "c": "Emilia"
+  },
+  "17": {
+    "t": "Et c'est tout grâce à toi, Subaru.",
+    "c": "Emilia",
+    "b": [
+      [
+        "Bombé le torse",
+        "Héhé, beh — je veux dire, j'ai mis mon corps en jeu pour tout le monde cette fois, c'est sûr."
+      ],
+      [
+        "Faire semblant d'être modeste",
+        "Non, non, arrête. Je n'ai rien fait d'exceptionnel."
+      ]
+    ]
+  },
+  "18": {
+    "t": "Je suis entré dans la forêt pour sauver les enfants, et je me suis fait mordre par un chien.",
+    "c": "Subaru"
+  },
+  "19": {
+    "t": "Ensuite, j'ai essayé de sauver Rem quand elle est entrée dans la forêt, et je me suis fait mordre par un chien encore.",
+    "c": "Subaru"
+  },
+  "20": {
+    "t": "Et à la toute fin, juste quand le gros chien était sur le point de me mordre à nouveau, Roswaal m'a sauvé...",
+    "c": "Subaru"
+  },
+  "21": {
+    "t": "...Hein ? J'en ai fait bien moins que ce que je croyais, en fait ?",
+    "c": "Subaru"
+  },
+  "22": {
+    "t": "Franchement. Ne te tourmente pas pour des sornettes comme ça.",
+    "c": "Emilia"
+  },
+  "23": {
+    "t": "Ceux qui te connaissent savent parfaitement combien tu as donné, Subaru.",
+    "c": "Emilia"
+  },
+  "24": {
+    "t": "Roswaal, Ram et Rem surtout — non, ce n'est pas pareil ? Et bien sûr...",
+    "c": "Emilia"
+  },
+  "25": {
+    "t": "...moi aussi, tu sais.",
+    "c": "Emilia"
+  },
+  "26": {
+    "t": "Quinze minutes à marcher côte à côte avec Emilia, du village jusqu'au manoir."
+  },
+  "27": {
+    "t": "Ce petit moment matinal fut, pour Subaru tel qu'il était maintenant, la plus belle des récompenses."
+  },
+  "28": {
+    "t": "Oh, un carrosse tiré par un dragon ?",
+    "c": "Subaru"
+  },
+  "29": {
+    "t": "Bon retour, monsieur.",
+    "c": "Cocher de char tiré par un dragon"
+  },
+  "30": {
+    "t": "Veuillez me pardonner de patienter devant le manoir à cette heure.",
+    "c": "Cocher de char tiré par un dragon"
+  },
+  "31": {
+    "t": "Vous êtes... ?",
+    "c": "Emilia"
+  },
+  "32": {
+    "t": "Je viens de la capitale royale. L'émissaire est déjà à l'intérieur.",
+    "c": "Cocher de char tiré par un dragon"
+  },
+  "33": {
+    "t": "Un émissaire de la capitale... Est-ce que cela signifie... ?",
+    "c": "Emilia"
+  },
+  "34": {
+    "t": "Il ne m'appartient pas de le dire. Veuillez entendre les détails directement de l'émissaire.",
+    "c": "Cocher de char tiré par un dragon"
+  },
+  "35": {
+    "t": "(Ce vieil homme ne ressemble en rien à un homme ordinaire. Mais un émissaire de la capitale veut dire... )",
+    "c": "Subaru"
+  },
+  "36": {
+    "t": "Alors cette période tranquille est enfin, officiellement terminée, hein.",
+    "c": "Subaru"
+  },
+  "37": {
+    "t": "—Un émissaire de la capitale royale au manoir Roswaal... La situation était sur le point de sérieusement changer."
+  },
+  "38": {
+    "t": "—Manoir Roswaal, hall d'entrée, matin"
+  },
+  "39": {
+    "t": "Bon retour, Lady Emilia.",
+    "c": "Ram"
+  },
+  "40": {
+    "t": "Un émissaire de la capitale royale est arrivé il y a un instant.",
+    "c": "Ram"
+  },
+  "41": {
+    "t": "Lord Roswaal le reçoit, mais il demande que vous vous joigniez à lui, Lady Emilia.",
+    "c": "Ram"
+  },
+  "42": {
+    "t": "Oui, j'ai entendu de l'extérieur. Un émissaire de la capitale signifie...",
+    "c": "Emilia"
+  },
+  "43": {
+    "t": "Oui.",
+    "c": "Ram"
+  },
+  "44": {
+    "t": "Cela doit concerner la Sélection royale.",
+    "c": "Ram"
+  },
+  "45": {
+    "t": "Alors c'est enfin arrivé, après tout... !",
+    "c": "Subaru"
+  },
+  "46": {
+    "t": "Bon ! Avec un tel enjeu, mon cœur bat la chamade, mais je dois faire attention à ne pas dire une bêtise.",
+    "c": "Subaru"
+  },
+  "47": {
+    "t": "Euh...",
+    "c": "Emilia"
+  },
+  "48": {
+    "t": "Désolée, Subaru, mais à partir de maintenant, c'est un lieu de discussions importantes, alors...",
+    "c": "Emilia"
+  },
+  "49": {
+    "t": "Lady Emilia, par ici.",
+    "c": "Ram"
+  },
+  "50": {
+    "t": "Désolée, Subaru.",
+    "c": "Emilia"
+  },
+  "51": {
+    "t": "Noouuun...",
+    "c": "Subaru"
+  },
+  "52": {
+    "t": "On me met de côté, c'est ça ?",
+    "c": "Subaru"
+  },
+  "53": {
+    "t": "Allons donc, Emilia-tan — c'est glacial.",
+    "c": "Subaru"
+  },
+  "54": {
+    "t": "Bon, d'accord — avec ma piètre connaissance du monde d'au-delà, je ne serais probablement pas utile là-dedans.",
+    "c": "Subaru"
+  },
+  "55": {
+    "t": "Mais accepter que je ne suis pas à la hauteur et abandonner, ce sont deux choses totalement différentes.",
+    "c": "Subaru"
+  },
+  "56": {
+    "t": "Alors, que faire ? Honnêtement, mes options sont assez limitées. Ce qui veut dire —",
+    "c": "Subaru"
+  },
+  "57": {
+    "t": "Ce vieux cocher de tout à l'heure, hein...",
+    "c": "Subaru"
+  },
+  "58": {
+    "t": "—J'ai un pressentiment.",
+    "c": "Subaru"
+  },
+  "59": {
+    "t": "Hé, excusez-moi. Vous avez une minute ?",
+    "c": "Subaru"
+  },
+  "60": {
+    "t": "Désirez-vous quelque chose ?",
+    "c": "Cocher de char tiré par un dragon"
+  },
+  "61": {
+    "t": "Vous ne vous ennuyez pas à attendre ici depuis tout ce temps ? Et si je vous offrais une tasse de thé pour passer le temps ?",
+    "c": "Subaru",
+    "b": [
+      [
+        "C'est un thé de première qualité",
+        "Alors ?"
+      ],
+      [
+        "Je l'ai préparé avec soin",
+        "Allez, servez-vous."
+      ]
+    ]
+  },
+  "62": {
+    "t": "Eh bien, j'accepte volontiers. J'avoue que j'avais un peu soif.",
+    "c": "Cocher de char tiré par un dragon"
+  },
+  "63": {
+    "t": "Je vous en prie, je vous en prie.",
+    "c": "Subaru"
+  },
+  "64": {
+    "t": "Hmm... une saveur remarquable. Vous n'avez pas lésiné sur la dépense, me semble-t-il.",
+    "c": "Cocher de char tiré par un dragon"
+  },
+  "65": {
+    "t": "C'est franchement le thé le plus cher de tout ce manoir.",
+    "c": "Subaru"
+  },
+  "144": {
+    "t": "—En même temps."
+  },
+  "145": {
+    "t": "Les envoyés, ayant accompli leur mission, regagnaient la capitale royale dans une carriage tirée par un dragon."
+  },
+  "146": {
+    "t": "Mais mais, j'ai été un peu surprise de voir le vieux Wil bavarder avec ce gamin, vous savez ?",
+    "c": "Fille aux oreilles de chat"
+  },
+  "147": {
+    "t": "Alors que lui, il préfère de loin trancher des choses plutôt que parler aux gens.",
+    "c": "Fille aux oreilles de chat"
+  },
+  "148": {
+    "t": "C'est un terrible malentendu.",
+    "c": "Cocher de char tiré par un dragon"
+  },
+  "149": {
+    "t": "J'ai simplement trouvé les yeux de ce garçon un peu... troublants.",
+    "c": "Cocher de char tiré par un dragon"
+  },
+  "150": {
+    "t": "—Eh ? Qu'est-ce qu'ils ont, ses yeux ?",
+    "c": "Fille aux oreilles de chat"
+  },
+  "151": {
+    "t": "Ce sont les yeux de quelqu'un qui a foulé le domaine de la mort plus d'une fois.",
+    "c": "Cocher de char tiré par un dragon"
+  },
+  "152": {
+    "t": "Il est rare de voir de tels yeux. Quelles épreuves pourraient donner à un regard cet aspect-là ?",
+    "c": "Cocher de char tiré par un dragon"
+  },
+  "153": {
+    "t": "Hmm, je ne comprends pas trop, nya. Mais—",
+    "c": "Fille aux oreilles de chat"
+  },
+  "154": {
+    "t": "Si le « Démon de l'Épée », Wilhelm van Astrea, dit un tel thing...",
+    "c": "Fille aux oreilles de chat"
+  },
+  "155": {
+    "t": "Alors ce gamin, il est sûr qu'il n'aura pas de chemin facile devant lui...",
+    "c": "Fille aux oreilles de chat"
+  },
+  "156": {
+    "t": "Oui. Veuillez continuer à confier tout à Rem, la fidèle et polyvalente servante de Subaru-kun.",
+    "c": "Rem"
+  },
+  "157": {
+    "t": "Oui. C'est une affaire très importante.",
+    "c": "Emilia"
+  },
+  "158": {
+    "t": "Je sais. C'est lié à la Sélection royale, non ? Je suis bien consciente que c'est un enjeu énorme, capable de secouer tout le pays.",
+    "c": "Subaru"
+  },
+  "159": {
+    "t": "Mais... malgré tout, je vous en supplie ! Embarquez-moi avec vous !",
+    "c": "Subaru"
+  },
+  "160": {
+    "t": "Mais...",
+    "c": "Emilia"
+  },
+  "161": {
+    "t": "Ah, ne me prêtez~ pas attention. Je pense toutefois qu'il serait préférable que vous choisissiez selon votre cœur.",
+    "c": "Roswaal"
+  },
+  "162": {
+    "t": "Mais quand même...",
+    "c": "Emilia"
+  },
+  "163": {
+    "t": "Voilà~ donc, vous voyez ?",
+    "c": "Roswaal"
+  },
+  "164": {
+    "t": "Je suppose bien...",
+    "c": "Emilia"
+  },
+  "165": {
+    "t": "Combien les épreuves seront sans fin pour devenir la reine de ce pays...",
+    "c": "Subaru"
+  },
+  "166": {
+    "t": "...Je ne sais pas trop ça, en fait.",
+    "c": "Subaru"
+  },
+  "167": {
+    "t": "Mais je soutiendrai Emilia. Quoi qu'il arrive, et quand ce sera.",
+    "c": "Subaru"
+  },
+  "168": {
+    "t": "Toi aussi, Monsieur le Cocher, il t'est sûrement arrivé des choses avant d'épouser ta femme, non ?",
+    "c": "Subaru"
+  },
+  "169": {
+    "t": "—Oui, il m'est arrivé bien des choses.",
+    "c": "Cocher de char tiré par un dragon"
+  },
+  "170": {
+    "t": "Je suis profondément reconnaissant de votre intérêt.",
+    "c": "Cocher de char tiré par un dragon"
+  },
+  "171": {
+    "t": "Cependant, je ne suis pas assez peu exercé pour me fatiguer de sitôt.",
+    "c": "Cocher de char tiré par un dragon"
+  },
+  "172": {
+    "t": "Allez, ne dis pas ça. Je l'ai préparé de mes propres mains maladroites. Goûte donc~",
+    "c": "Subaru"
+  },
+  "173": {
+    "t": "Je vois. Dans ce cas, je ne peux vraiment pas refuser.",
+    "c": "Cocher de char tiré par un dragon"
+  },
+  "174": {
+    "t": "Hmm... il a effectivement bon goût.",
+    "c": "Cocher de char tiré par un dragon"
+  },
+  "175": {
+    "t": "Whoa, vraiment ? Ma préparation était diaboliquement bonne ? Bon, je méritais bien de mettre du mien.",
+    "c": "Subaru"
+  },
+  "176": {
+    "t": "C'étaient juste de petits exercices de radio pour faire circuler un peu le sang de tout le monde.",
+    "c": "Subaru"
+  },
+  "177": {
+    "t": "Mais désolé d'obliger Emilia-tan à se joindre à moi chaque matin.",
+    "c": "Subaru"
+  },
+  "178": {
+    "t": "Ce n'est pas grave. Tu n'es pas complètement rétabli non plus, Subaru.",
+    "c": "Emilia"
+  },
+  "179": {
+    "t": "Et puis, ça ne me dérange pas non plus de le faire.",
+    "c": "Emilia"
+  },
+  "180": {
+    "t": "Ça ne te dérange pas ? Tu veux dire passer le matin avec moi ?",
+    "c": "Subaru"
+  },
+  "181": {
+    "t": "Boo. Ce n'est pas ça que je veux dire.",
+    "c": "Emilia"
+  },
+  "182": {
+    "t": "C'est plutôt... pouvoir échanger un peu avec les villageois avec qui je n'avais jamais eu de contact.",
+    "c": "Emilia"
+  },
+  "183": {
+    "t": "Parce que je crois que je mettais peut-être moi-même une petite distance.",
+    "c": "Emilia"
+  },
+  "184": {
+    "t": "Emilia-tan...",
+    "c": "Subaru"
+  },
+  "185": {
+    "t": "Écoute, Subaru. Nous n'y allons pas pour nous amuser. J'ai reçu une convocation importante, alors...",
+    "c": "Emilia"
+  },
+  "50471": {
+    "t": "Je vois...",
+    "c": "Emilia"
+  },
+  "48279": {
+    "t": "Hein ?",
+    "c": "Subaru"
+  },
+  "66": {
+    "t": "Tellement cher que si la servante aux cheveux roses apprenait que je l'ai bu sans sa permission, elle serait sérieusement furieuse.",
+    "c": "Subaru"
+  },
+  "67": {
+    "t": "Alors, en utilisant ce thé comme appât, que voulez-vous de ce vieux sac d'os ?",
+    "c": "Cocher de char tiré par un dragon"
+  },
+  "68": {
+    "t": "Je veux savoir pourquoi vous êtes venu aujourd'hui ! La version rapide me suffit...",
+    "c": "Subaru"
+  },
+  "69": {
+    "t": "Même si vous le dites...",
+    "c": "Cocher de char tiré par un dragon"
+  },
+  "70": {
+    "t": "Pour quelqu'un comme moi, qui ignore la place que vous occupez ici, je ne peux pas me permettre de dire n'importe quoi.",
+    "c": "Cocher de char tiré par un dragon"
+  },
+  "71": {
+    "t": "Je vous en prie, soyez indulgent.",
+    "c": "Cocher de char tiré par un dragon"
+  },
+  "72": {
+    "t": "Ugh, je vois...",
+    "c": "Subaru"
+  },
+  "73": {
+    "t": "Cependant... j'ai bien vu que vous et Lady Emilia étiez proches.",
+    "c": "Cocher de char tiré par un dragon"
+  },
+  "74": {
+    "t": "Oh, oh, vraiment ?",
+    "c": "Subaru"
+  },
+  "75": {
+    "t": "Est-ce que Emilia-tan et moi avions l'air d'être plus que des amis ?",
+    "c": "Subaru"
+  },
+  "76": {
+    "t": "Tan ?",
+    "c": "Cocher de char tiré par un dragon"
+  },
+  "77": {
+    "t": "Je vois, alors c'est comme ça... Cela dit, vous empruntez une route dangereuse.",
+    "c": "Cocher de char tiré par un dragon"
+  },
+  "78": {
+    "t": "Hein ?",
+    "c": "Subaru"
+  },
+  "79": {
+    "t": "Elle est bien susceptible de devenir la prochaine reine de Lugunica, vous savez ?",
+    "c": "Cocher de char tiré par un dragon",
+    "b": [
+      [
+        "Ça m'est égal",
+        "Non, non, ça m'est vraiment égal."
+      ],
+      [
+        "Au contraire, ça me motive",
+        "On dit que l'amour brûle d'autant plus fort qu'il y a d'obstacles, non ?"
+      ]
+    ]
+  },
+  "80": {
+    "t": "En ce moment, c'est juste une fille super mignonne et un serviteur pas terrible.",
+    "c": "Subaru"
+  },
+  "81": {
+    "t": "Tu n'as jamais pensé que ta femme serait la plus mignonne du monde, et que...",
+    "c": "Subaru"
+  },
+  "82": {
+    "t": "...tu pourrais lui demander de t'épouser ?",
+    "c": "Subaru"
+  },
+  "83": {
+    "t": "Ma femme était—",
+    "c": "Cocher de char tiré par un dragon"
+  },
+  "84": {
+    "t": "Je vois. Vous avez raison. Moi aussi, je croyais que mon épouse était la plus belle du monde.",
+    "c": "Cocher de char tiré par un dragon"
+  },
+  "85": {
+    "t": "N'est-ce pas ?",
+    "c": "Subaru"
+  },
+  "86": {
+    "t": "Vous êtes une personne intéressante. J'aurais aimé bavarder un peu plus longtemps avec vous, mais...",
+    "c": "Cocher de char tiré par un dragon"
+  },
+  "87": {
+    "t": "—il semble que notre temps soit écoulé.",
+    "c": "Cocher de char tiré par un dragon"
+  },
+  "88": {
+    "t": "Notre temps est écoulé ?",
+    "c": "Subaru"
+  },
+  "89": {
+    "t": "—Je suis de retour, Papi Wi~l !",
+    "c": "Fille aux oreilles de chat"
+  },
+  "90": {
+    "t": "Whoa !? Un nouveau personnage !?",
+    "c": "Subaru"
+  },
+  "91": {
+    "t": "U-une mystérieuse beauté aux oreilles de chat... C'est cette ambiance de fantasy nostalgique !",
+    "c": "Subaru"
+  },
+  "92": {
+    "t": "Désolée de t'avoir fait attendre dehors, Papi Wil. Tu t'ennuyais, hein ?",
+    "c": "Fille aux oreilles de chat"
+  },
+  "93": {
+    "t": "Non, non. Ce monsieur a eu l'amabilité de tenir le vieil homme compagnie.",
+    "c": "Cocher de char tiré par un dragon"
+  },
+  "94": {
+    "t": "Fumyu ?",
+    "c": "Fille aux oreilles de chat"
+  },
+  "95": {
+    "t": "Funyunya ? Fumyu ?",
+    "c": "Fille aux oreilles de chat"
+  },
+  "96": {
+    "t": "Q-quoi ? Une beauté aux oreilles de chat qui me fixe si intensément...",
+    "c": "Subaru"
+  },
+  "97": {
+    "t": "Ahh, nyah, je vois, c'est ça, c'est ça.",
+    "c": "Fille aux oreilles de chat"
+  },
+  "98": {
+    "t": "Tu es donc le garçon dont parlait Lady Emilia.",
+    "c": "Fille aux oreilles de chat"
+  },
+  "99": {
+    "t": "Emilia en parlait ?",
+    "c": "Subaru"
+  },
+  "100": {
+    "t": "On dirait qu'on ne t'a absolute~ment rien dit. Je vois, je vois~",
+    "c": "Fille aux oreilles de chat"
+  },
+  "101": {
+    "t": "Eh bien, si c'est le cas, c'est parfait. Alors, on y va, Papi Wil ?",
+    "c": "Fille aux oreilles de chat"
+  },
+  "102": {
+    "t": "Oui, bien sûr.",
+    "c": "Cocher de char tiré par un dragon"
+  },
+  "103": {
+    "t": "Ciaoo~, Subaru-kyun. On se retrouve dans la capitale royale.",
+    "c": "Fille aux oreilles de chat"
+  },
+  "104": {
+    "t": "Dans la capitale royale ? Hé, hé, tu racontez quoi ?",
+    "c": "Subaru"
+  },
+  "105": {
+    "t": "Pourquoi tu ne viens pas demander les détails toi-même ? Ciaoo~",
+    "c": "Fille aux oreilles de chat"
+  },
+  "106": {
+    "t": "Merci pour le thé. Restez en bonne santé.",
+    "c": "Cocher de char tiré par un dragon"
+  },
+  "107": {
+    "t": "T-th ils sont partis... Putain, pas de pistes... Non, à la fin ils ont dit quelque chose qui me gêne !",
+    "c": "Subaru"
+  },
+  "108": {
+    "t": "Allons demander à Emilia et aux autres ce que ça veut dire !",
+    "c": "Subaru"
+  },
+  "109": {
+    "t": "—Subaru est sur les dents après avoir appris le voyage vers la capitale royale. Cependant, pour lui, quelque chose d'inattendu est sur le point de..."
+  },
+  "110": {
+    "t": "—Manoir Roswaal, couloir, journée"
+  },
+  "111": {
+    "t": "Emilia-tan, Emilia-tan !",
+    "c": "Subaru"
+  },
+  "112": {
+    "t": "Emilia-tan !!",
+    "c": "Subaru"
+  },
+  "113": {
+    "t": "Q-quoi, Subaru ? Tu es dans une telle hâte...",
+    "c": "Emilia",
+    "b": [
+      [
+        "À propos de la capitale",
+        "Tu vas à la capitale royale, n'est-ce pas ? Je viens avec toi."
+      ],
+      [
+        "Je veux aller à la capitale",
+        "J'ai entendu ! Tu vas à la capitale royale, hein ! Alors je viens aussi ! S'il te plaît ! Emporte-moi avec toi !"
+      ]
+    ]
+  },
+  "114": {
+    "t": "Écoute, je n'y vais pas pour le plaisir. J'ai une convocation importante, alors...",
+    "c": "Emilia"
+  },
+  "115": {
+    "t": "Si c'est important, c'est encore une raison de plus. C'est lié à la Sélection royale, pas vrai ?",
+    "c": "Subaru"
+  },
+  "116": {
+    "t": "Je veux t'être utile, Emilia-tan. Je t'en prie !",
+    "c": "Subaru"
+  },
+  "117": {
+    "t": "Mais...",
+    "c": "Emilia"
+  },
+  "118": {
+    "t": "Je pense que ce serait une bonne idée.",
+    "c": "Rem"
+  },
+  "119": {
+    "t": "Il semble qu'il y ait aussi des gens dans la capitale royale qui ont pris soin de Subaru-kun.",
+    "c": "Rem"
+  },
+  "120": {
+    "t": "Je crois que ce serait bien de profiter de cette occasion pour aller les remercier, mais...",
+    "c": "Rem"
+  },
+  "121": {
+    "t": "Super, bien joué, Rem !",
+    "c": "Subaru",
+    "b": [
+      [
+        "Lui caresser la tête",
+        "Rem, Re~m, viens voir."
+      ],
+      [
+        "La féliciter",
+        "C'est bien ma Rem ! Tu es la plus fiable des servantes."
+      ]
+    ]
+  },
+  "122": {
+    "t": "Ehehe...",
+    "c": "Rem"
+  },
+  "123": {
+    "t": "C'est vrai. Il y a plein de gens dans la capitale royale qui ont pris soin de moi. Je dois aller me montrer pour les rassurer.",
+    "c": "Subaru"
+  },
+  "124": {
+    "t": "Mais, Subaru...",
+    "c": "Emilia"
+  },
+  "125": {
+    "t": "Ça ne serait pas suuuuper ? C'est une affaire totalement différente de la Sélection royale et tout le toutim.",
+    "c": "Roswaal"
+  },
+  "126": {
+    "t": "Disons donc que Subaru-kun se rend dans la capitale royale pour une visite de remerciement et pour se faire soigner, qu'en dis-tu ?",
+    "c": "Roswaal"
+  },
+  "127": {
+    "t": "Hein ? Des soins ? Pour quoi au juste ?",
+    "c": "Subaru"
+  },
+  "128": {
+    "t": "Parce que tu as trop sollicité ta Porte après l'avoir vidée lors du combat contre la Mabête. C'est pour soigner cette blessure.",
+    "c": "Roswaal"
+  },
+  "129": {
+    "t": "Est-ce que Subaru-kun a rencontré le messager de tout à l'heure ?",
+    "c": "Roswaal"
+  },
+  "130": {
+    "t": "Tu veux dire celui avec des oreilles de chat qui fait des manières ?",
+    "c": "Subaru"
+  },
+  "131": {
+    "t": "Malgré les apparences, c'est l'un des meilleurs utilisateurs de magie de l'eau — de soins — de toute la capitale royale.",
+    "c": "Roswaal"
+  },
+  "132": {
+    "t": "C'est un sacré personnage, alors ça a été très dur pour Lady Emilia de s'assurer sa coopératiooon !",
+    "c": "Roswaal"
+  },
+  "133": {
+    "t": "Roswaal, franchement ! C'est...",
+    "c": "Emilia"
+  },
+  "134": {
+    "t": "... Emilia-tan, c'sérieux ? Pour moi !?",
+    "c": "Subaru"
+  },
+  "135": {
+    "t": "J-Je veux dire, c'est aussi en partie ma faute si ton corps ne guérit pas, Subaru.",
+    "c": "Emilia"
+  },
+  "136": {
+    "t": "C'est donc, en quelque sorte, une façon de rendre la pareille — ou plutôt, une compensation bien méritée pour le préjudice !",
+    "c": "Emilia"
+  },
+  "137": {
+    "t": "D'une certaine manière, ta façon de cacher ta gêne fait tellement le tour qu'on a l'impression que tu t'en fous un peu ?",
+    "c": "Subaru"
+  },
+  "138": {
+    "t": "Biensooor, il semble que ce soit réglé.",
+    "c": "Roswaal"
+  },
+  "139": {
+    "t": "Subaru-kun va nous accompagner dans la capitale royale. Nous partons après-demain matin. Ça te va ?",
+    "c": "Roswaal"
+  },
+  "140": {
+    "t": "Aucune objection !!",
+    "c": "Subaru"
+  },
+  "141": {
+    "t": "Subaru. C'est strictement pour les soins, d'accord ? Tu as compris ?",
+    "c": "Emilia"
+  },
+  "142": {
+    "t": "Je sais, je sais ! Attends un peu de me voir à l'œuvre !",
+    "c": "Subaru"
+  },
+  "143": {
+    "t": "La vache... J'ai bien l'impression que tu n'as absolument rien compris.",
+    "c": "Emilia"
+  }
+}

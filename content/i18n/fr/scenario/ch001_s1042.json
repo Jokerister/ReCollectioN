@@ -1,0 +1,637 @@
+{
+  "37": {
+    "t": "――――.",
+    "c": "Subaru"
+  },
+  "74": {
+    "t": "――！！",
+    "c": "Tout le monde"
+  },
+  "90": {
+    "t": "――――！？",
+    "c": "Fille aux cheveux argentés"
+  },
+  "110": {
+    "t": "――――",
+    "c": "Felt"
+  },
+  "119": {
+    "t": "――！",
+    "c": "Elsa"
+  },
+  "1": {
+    "t": "—Terrassé à l'idée qu'Elsa se trouve peut-être déjà dans les bidonvilles, Subaru parvient à retrouver la planque de Felt."
+  },
+  "2": {
+    "t": "—Planque de Felt, le soir"
+  },
+  "3": {
+    "t": "C'est donc... un endroit où les gens vivent ? Si tu vis dans un endroit comme ça, je suppose que tu veux bien gagner ta vie en volant... Pauvre.",
+    "c": "Subaru"
+  },
+  "4": {
+    "t": "Hé, toi ! Ne va pas jeter un œil dans la maison de quelqu'un et en plaindre le sort tout seul !",
+    "c": "???"
+  },
+  "5": {
+    "t": "Tant pis pour toi, il n'y a rien à voler dans ma maison. Dégage, maintenant !",
+    "c": "Felt"
+  },
+  "6": {
+    "t": "Attends, attends, attends ! Non ! Ce n'est pas ça ! Écoute-moi, Felt !",
+    "c": "Subaru"
+  },
+  "7": {
+    "t": "Tais-toi ! Pas de questions ! Je t'ai bien dit de dégager, non ?!",
+    "c": "Felt"
+  },
+  "8": {
+    "t": "D'ailleurs, comment connais-tu mon nom ? Que viens-tu faire ici ?",
+    "c": "Felt",
+    "b": [
+      [
+        "Une affaire",
+        "En fait, j'ai une proposition d'affaires sérieuse à te faire."
+      ],
+      [
+        "Un achat",
+        "J'ai un seul but ! Je veux acheter l'insigne que tu as volé !"
+      ]
+    ]
+  },
+  "9": {
+    "t": "Hein ? Une affaire ? Elle a de quoi m'intéresser, non ?",
+    "c": "Felt"
+  },
+  "10": {
+    "t": "Écoute, je ne te laisserai pas perdre. Vends-moi l'insigne que tu as. Négocions l'achat, ici même.",
+    "c": "Subaru"
+  },
+  "11": {
+    "t": "Tu es différent de la dame qui m'a engagée, non ? Vous êtes rivaux d'affaires ou quelque chose ?",
+    "c": "Felt",
+    "b": [
+      [
+        "L'ennemi de tous",
+        "Des rivaux d'affaires ? Plutôt des ennemis jurés, ou en fait, j'ai l'impression qu'elle est ma rivale personnelle."
+      ],
+      [
+        "Un genre de fléau",
+        "Si c'est ça, je veux juste m'assurer de ne plus jamais la revoir. Je préfère ne pas m'impliquer."
+      ]
+    ]
+  },
+  "12": {
+    "t": "Je ne comprends pas trop, c'est une querelle personnelle ? Je n'ai pas envie d'ennuis, tu vois ?",
+    "c": "Felt"
+  },
+  "13": {
+    "t": "Moi non plus. Bref, je veux conclure cette transaction avant le coucher du soleil.",
+    "c": "Subaru"
+  },
+  "14": {
+    "t": "Tu es bien pressé... Bon, d'accord. Alors ? Combien proposes-tu, grand frère ?",
+    "c": "Felt",
+    "b": [
+      [
+        "Avec impact",
+        "Je ne propose pas d'argent. Écoute et sois émerveillé, regarde et sois excité — c'est la « Météore » qui fait le buzz !"
+      ],
+      [
+        "Par estimation",
+        "Je propose ceci ! Ça vaut plus de vingt pièces d'or sacrées !"
+      ]
+    ]
+  },
+  "15": {
+    "t": "La « Météore » ? Je n'en ai jamais vu, est-ce que c'est vraiment incroyable ?",
+    "c": "Felt"
+  },
+  "16": {
+    "t": "Il y a une maison d'achat au fond des bidonvilles. C'est juste que le vieux Rom, le vieil excentrique du coin, l'estime.",
+    "c": "Felt"
+  },
+  "17": {
+    "t": "N-non, la maison d'achat, c'est un peu...",
+    "c": "Subaru"
+  },
+  "18": {
+    "t": "Quoi ? Il y a une raison pour laquelle tu ne peux pas aller à la maison d'achat ?",
+    "c": "Felt"
+  },
+  "19": {
+    "t": "Ne me dis pas que tu ne veux pas que je la fasse estimer ?",
+    "c": "Felt"
+  },
+  "20": {
+    "t": "Q-quoi ! Ce n'est pas ça ! ...Bon, peu importe.",
+    "c": "Subaru"
+  },
+  "21": {
+    "t": "Très bien, j'ai compris. Allons-y. Allons-y tout de suite. Allons-y vite. Terminons ça !",
+    "c": "Subaru"
+  },
+  "22": {
+    "t": "Mais on va juste lui faire regarder, après ça, je boucle l'affaire et je décampe !",
+    "c": "Subaru"
+  },
+  "23": {
+    "t": "—Bidonvilles, le soir"
+  },
+  "24": {
+    "t": "Grand frère, pourquoi tu es dans une telle hâte ? Tu es en nage, tiens-toi un peu plus droit.",
+    "c": "Felt",
+    "b": [
+      [
+        "Réponds à la première partie",
+        "Laisse-moi tranquille. Juste, ne prends pas de détours ni de grands chemins pour aller chez le vieux Rom, d'accord ?"
+      ],
+      [
+        "Occupe-toi de la deuxième partie",
+        "Tout le monde dans les bidonvilles dit ça, c'est une sorte de slogan ?!"
+      ]
+    ]
+  },
+  "25": {
+    "t": "Bon, bon. —S'il arrive quelque chose, je m'en remets au vieux Rom.",
+    "c": "Felt"
+  },
+  "26": {
+    "t": "Quelle façon bien droite de s'en remettre aux autres... Enfin, au final, c'est la maison d'achat...",
+    "c": "Subaru"
+  },
+  "27": {
+    "t": "Ne marche pas en te penchant tout le temps, gros frère. Tu vas attraper l'esprit misérable de cet endroit.",
+    "c": "Felt"
+  },
+  "28": {
+    "t": "Misérable, tu dis...",
+    "c": "Subaru"
+  },
+  "29": {
+    "t": "C'est évident, non ? Je parle des perdants de la vie qui vivent ici.",
+    "c": "Felt"
+  },
+  "30": {
+    "t": "Ce n'est pas un peu trop dur ?",
+    "c": "Subaru"
+  },
+  "31": {
+    "t": "Je suis différente des gens d'ici. Je n'ai aucune intention de passer ma vie entière dans une ruelle comme celle-ci.",
+    "c": "Felt"
+  },
+  "32": {
+    "t": "...Et alors ? Ton rêve va-t-il se réaliser avec l'argent que tu tires de la vente de l'insigne ?",
+    "c": "Subaru"
+  },
+  "33": {
+    "t": "...Ça m'y rapprochera certainement. Si c'était juste moi, je pourrais peut-être m'en sortir si je me poussais, mais...",
+    "c": "Felt"
+  },
+  "34": {
+    "t": "Si tu étais... seul ?",
+    "c": "Subaru"
+  },
+  "35": {
+    "t": "...Tch. C'est rien.",
+    "c": "Felt"
+  },
+  "36": {
+    "t": "(Est-ce que c'est, le vieux Rom...)",
+    "c": "Subaru"
+  },
+  "38": {
+    "t": "Qu'est-ce que ça veut dire ce sourire ! C'est agaçant, hé !",
+    "c": "Felt"
+  },
+  "39": {
+    "t": "Ne t'en fais pas. Accélérons le pas.",
+    "c": "Subaru"
+  },
+  "40": {
+    "t": "Hé, ne caresse pas ma tête ! Qu'est-ce que tu fais, arrête !",
+    "c": "Felt"
+  },
+  "41": {
+    "t": "Je dois le faire correctement. C'est quelque chose que seul je peux faire...",
+    "c": "Subaru"
+  },
+  "42": {
+    "t": "Ne devient pas tout sentimental en disant des choses que je ne comprends pas ! Je te mordrai !",
+    "c": "Felt"
+  },
+  "43": {
+    "t": "Ce n'est pas juste pour elle. Je changerai le destin qui nous attend. Pour cela, je—",
+    "c": "Subaru"
+  },
+  "44": {
+    "t": "J'ai dit assez déjà !!",
+    "c": "Felt"
+  },
+  "45": {
+    "t": "Gyaaaah !!",
+    "c": "Subaru"
+  },
+  "46": {
+    "t": "—À cause de l'insistance de Felt, Subaru et les autres finissent par se diriger vers la maison du butin. Subaru est anxieux quant à l'approche de la limite de temps, mais..."
+  },
+  "47": {
+    "t": "Ne vous inquiétez pas pour ça, frère."
+  },
+  "48": {
+    "t": "Hmm... C'est un 'Météore'.",
+    "c": "Le vieux Rom"
+  },
+  "49": {
+    "t": "C'est une machine plutôt délicate, alors s'il te plaît, fais attention en la manipulant, d'accord ?",
+    "c": "Subaru"
+  },
+  "50": {
+    "t": "Je suis vraiment impressionné.",
+    "c": "Le vieux Rom"
+  },
+  "51": {
+    "t": "Si je devais le manipuler, je pourrais le vendre au minimum vingt pièces d'or sacré. Il en vaut au moins autant.",
+    "c": "Le vieux Rom"
+  },
+  "52": {
+    "t": "D'accord ! Avec ça, l'affaire est conclue !",
+    "c": "Subaru"
+  },
+  "53": {
+    "t": "Maintenant que la discussion est finie, allons tous boire un verre pour célébrer notre négociation réussie !",
+    "c": "Subaru"
+  },
+  "54": {
+    "t": "Attends une seconde. Pourquoi tu es si pressé ?",
+    "c": "Felt",
+    "b": [
+      [
+        "L'obtenir rapidement",
+        "Hein ? Évidemment, je veux m'en emparer rapidement et sûrement."
+      ],
+      [
+        "S'enfuir rapidement",
+        "Cet endroit est dangereux. Mieux vaut terminer ça et partir."
+      ]
+    ]
+  },
+  "55": {
+    "t": "Ça ne serait peut-être pas un mensonge non plus. Mais tu ne ressembles pas à quelqu'un qui n'est pressé que pour ça.",
+    "c": "Felt"
+  },
+  "56": {
+    "t": "En effet, tu es un jeune homme suspect, mais c'est naturel que quiconque ait un ou deux secrets.",
+    "c": "Le vieux Rom"
+  },
+  "57": {
+    "t": "Belle analyse, Rom !",
+    "c": "Subaru"
+  },
+  "58": {
+    "t": "De toute façon, pourquoi veux-tu cet insigne au juste ?",
+    "c": "Felt"
+  },
+  "59": {
+    "t": "Qu'est-ce que cet insigne ? Il doit valoir plus qu'il n'y paraît, non ?",
+    "c": "Felt",
+    "b": [
+      [
+        "Bluff",
+        "Je ne connais pas la valeur de cet insigne non plus. Je veux juste vraiment !"
+      ],
+      [
+        "Dire la vérité",
+        "Je... je veux le rendre à son propriétaire. C'est tout !"
+      ]
+    ]
+  },
+  "60": {
+    "t": "Tu m'attends à être satisfait de ce raisonnement ? Tu ne connais pas sa valeur, mais tu veux quand même ?",
+    "c": "Felt"
+  },
+  "61": {
+    "t": "Si je ne connais pas la vraie valeur de cet insigne, je ne peux pas décider tout de suite.",
+    "c": "Felt"
+  },
+  "62": {
+    "t": "Ugh... ! Je n'ai pas de temps ! S'il te plaît, Felt !",
+    "c": "Subaru"
+  },
+  "63": {
+    "t": "Tu parles de temps... J'ai un client, tu sais. Je dois lui parler aussi, sinon ce ne sera pas équitable.",
+    "c": "Felt",
+    "b": [
+      [
+        "Menacer fortement",
+        "D-donne pas ça ! Décide juste ici !"
+      ],
+      [
+        "Contre-attaquer avec des infos",
+        "Peu importe combien tu marchande, l'autre partie ne paiera que vingt pièces d'or sacré ! Termine l'affaire ici !"
+      ]
+    ]
+  },
+  "64": {
+    "t": "Je ne sais pas ce que tu as peur, mais tu ne décides pas ça. J'ai fini d'écouter tes mensonges.",
+    "c": "Felt"
+  },
+  "65": {
+    "t": "De toute façon, je ne mens pas ! S'il te plaît... crois-moi !",
+    "c": "Subaru"
+  },
+  "66": {
+    "t": "...Felt. Ce gamin ne semble pas mentir, pourtant.",
+    "c": "Le vieux Rom"
+  },
+  "67": {
+    "t": "Ne le laisse pas te sway, Rom. Je ne me laisserai pas avoir.",
+    "c": "Felt"
+  },
+  "68": {
+    "t": "—Alors que les négociations dans la maison du butin s'enlisent, quelqu'un arrive. Il est encore trop tôt pour Elsa, mais..."
+  },
+  "69": {
+    "t": "Ne vous inquiétez pas pour ça, frère."
+  },
+  "70": {
+    "t": "...Qui est-ce ?",
+    "c": "Le vieux Rom"
+  },
+  "71": {
+    "t": "Peut-être que c'est mon client. Ça me semble un peu tôt, pourtant.",
+    "c": "Felt"
+  },
+  "72": {
+    "t": "Ne l'ouvre pas ! Tu seras tué !!",
+    "c": "Subaru"
+  },
+  "75": {
+    "t": "Heureuse de te voir. —Je ne te laisserai pas t'échapper cette fois.",
+    "c": "Fille aux cheveux argentés"
+  },
+  "76": {
+    "t": "Wh- pourquoi est-elle ici ? Il fait encore jour...",
+    "c": "Subaru"
+  },
+  "77": {
+    "t": "Est-ce que si je n'étais pas là, elle serait arrivée aussi tôt ?",
+    "c": "Subaru"
+  },
+  "78": {
+    "t": "Comme tu savais que le propriétaire arrivait, tu... tu m'as piégé !",
+    "c": "Felt",
+    "b": [
+      [
+        "Inattendu",
+        "Hein ? C'est inattendu pour moi aussi ! Surtout le timing !"
+      ],
+      [
+        "Faux accusé",
+        "C'est une fausse accusation ! Je le disais depuis le début ! Je veux juste trader équitablement et carrément !"
+      ]
+    ]
+  },
+  "79": {
+    "t": "Tu continues à dire temps, temps... Ça veut dire que l'heure de rendez-vous a été gâchée, non ? !",
+    "c": "Felt"
+  },
+  "80": {
+    "t": "En plus, tu as dit des trucs bizarres comme le rendre au propriétaire, donc je t'ai trouvé suspect !",
+    "c": "Felt"
+  },
+  "81": {
+    "t": "Le rendre... ? Que veux-tu dire ? Vous ne travaillez pas ensemble, vous ?",
+    "c": "Fille aux cheveux argentés",
+    "b": [
+      [
+        "Très offensée",
+        "Comme tu peux le voir, nous ne sommes pas ensemble. Je suis actuellement soupçonnée d'être une insider."
+      ],
+      [
+        "Compréhensible",
+        "C'est compréhensible que tu soupçonnes ça, mais ce n'est pas vrai, crois-moi !"
+      ]
+    ]
+  },
+  "82": {
+    "t": "En t'écoutant, ça semble vrai, mais... alors, qu'est-ce que tu es ?",
+    "c": "Fille aux cheveux argentés"
+  },
+  "83": {
+    "t": "De toute façon, c'est l'heure, non ? Felt, rends l'insigne. Et Toi... tu, sors d'ici rapidement.",
+    "c": "Subaru"
+  },
+  "84": {
+    "t": "—La fille aux cheveux argentés est arrivée plus tôt qu'Elsa. Subaru est impatient de finir l'affaire tout en étant regardé avec suspicion par Felt, mais..."
+  },
+  "85": {
+    "t": "Ne vous inquiétez pas pour ça, frère."
+  },
+  "86": {
+    "t": "De toute façon, je ne suis toujours pas convaincue...",
+    "c": "Fille aux cheveux argentés"
+  },
+  "87": {
+    "t": "Non plus ! Quel est ton problème, de toute façon ? !",
+    "c": "Felt"
+  },
+  "88": {
+    "t": "C'est difficile à expliquer—",
+    "c": "Subaru"
+  },
+  "89": {
+    "t": "-- ! Puck ! Bloque ça !!",
+    "c": "Subaru"
+  },
+  "91": {
+    "t": "Bien maintenant, c'était à cheveux. Merci pour le sauvetage.",
+    "c": "Puck",
+    "b": [
+      [
+        "À propos de la défense",
+        "Sympa, Puck. Toujours avant la deadline, dans les heures de travail. Merci."
+      ],
+      [
+        "À propos de l'attaque",
+        "Elle a lancé une attaque surprise ! Et bien plus tôt que prévu !"
+      ]
+    ]
+  },
+  "92": {
+    "t": "De rien. Je suis juste content d'avoir pu protéger ma fille.",
+    "c": "Puck"
+  },
+  "93": {
+    "t": "Un esprit... un esprit, hein. Ravissant. Je n'ai jamais essayé de trancher un esprit.",
+    "c": "Elsa"
+  },
+  "94": {
+    "t": "Hé ! Qu'est-ce que ça veut dire !? Pourquoi nous attaquer d'un coup !?",
+    "c": "Felt"
+  },
+  "95": {
+    "t": "Puisque la propriétaire a été amenée ici, les négociations sont... tout à fait impossibles. J'ai donc décidé de changer mes plans.",
+    "c": "Elsa"
+  },
+  "96": {
+    "t": "Tous ceux qui sont impliqués dans cet endroit vont être tués, non ?",
+    "c": "Elsa",
+    "b": [
+      [
+        "Insulter",
+        "Je savais que tu prévoyais ça depuis le début ! Sadique qui adore les tripes !"
+      ],
+      [
+        "Se lamenter",
+        "C'est pour ça que je voulais conclure l'affaire avant qu'elle n'arrive..."
+      ]
+    ]
+  },
+  "97": {
+    "t": "Oh ? Tu es l'enfant qui avait peur tout à l'heure, non ? Comment sais-tu ça ?",
+    "c": "Elsa"
+  },
+  "98": {
+    "t": "...Argh, j'ai tout fait pour éviter exactement cette situation...",
+    "c": "Subaru"
+  },
+  "99": {
+    "t": "Ça ne devrait pas te concerner, non ? Pourquoi un étranger s'en mêle-t-il ?",
+    "c": "Elsa",
+    "b": [
+      [
+        "Pas un étranger",
+        "Même si je suis un étranger pour toi, je suis déjà bien au-delà de ce stade !"
+      ],
+      [
+        "Vouloir être un étranger",
+        "Moi aussi, j'aurais voulu rester un étranger, si c'était possible..."
+      ]
+    ]
+  },
+  "100": {
+    "t": "Je vois... oui, c'est ça. Tu es déjà impliquée, on n'y peut rien.",
+    "c": "Elsa"
+  },
+  "101": {
+    "t": "A-attends une seconde !",
+    "c": "Felt"
+  },
+  "102": {
+    "t": "Je vois... en d'autres termes, tu es une idiote.",
+    "c": "Elsa"
+  },
+  "103": {
+    "t": "A-attends une seconde !",
+    "c": "Felt"
+  },
+  "104": {
+    "t": "Tu as échoué dans ton travail. Que des paroles, et une piètre prestation.",
+    "c": "Elsa"
+  },
+  "105": {
+    "t": "Je vais juste t'achever avec les autres.",
+    "c": "Elsa"
+  },
+  "106": {
+    "t": "Quoi-!",
+    "c": "Felt"
+  },
+  "107": {
+    "t": "Urgh...!!",
+    "c": "Felt"
+  },
+  "108": {
+    "t": "Hé, ne te fiche pas de moi !!",
+    "c": "Subaru"
+  },
+  "109": {
+    "t": "Tu t'en prends à une gamine comme ça, t'es marrante ?!",
+    "c": "Subaru"
+  },
+  "111": {
+    "t": "Parce que les choses ne se passent pas comme tu veux, tu renverse la table et tu gâches tout ? T'es une gamine ?!",
+    "c": "Subaru"
+  },
+  "112": {
+    "t": "Respecte la vie ! Tu sais à quel point ça fait mal de se faire trancher le ventre ? Moi, je sais !",
+    "c": "Subaru"
+  },
+  "113": {
+    "t": "...De quoi parles-tu ?",
+    "c": "Elsa"
+  },
+  "114": {
+    "t": "Je dénonce les injustices de ce monde, portée par un sens de la justice et de la chevalerie inattendus !",
+    "c": "Subaru"
+  },
+  "115": {
+    "t": "L'injustice pour moi en ce moment, c'est toi et cette situation !",
+    "c": "Subaru"
+  },
+  "116": {
+    "t": "Les jeux, c'est une heure par jour !",
+    "c": "Subaru"
+  },
+  "117": {
+    "t": "D'accord ! J'ai assez gagné du temps. Vas-y, Puck—!",
+    "c": "Subaru"
+  },
+  "118": {
+    "t": "C'était un spectacle vraiment pathétique, digne d'être laissé à la postérité. Je suppose que je vais répondre à tes attentes.",
+    "c": "Puck"
+  },
+  "120": {
+    "t": "Tu ne t'es même pas présentée, jeune demoiselle. Je m'appelle Puck.",
+    "c": "Puck"
+  },
+  "121": {
+    "t": "—Essaie de retenir mon nom... avant de mourir !",
+    "c": "Puck"
+  },
+  "123": {
+    "t": "On dirait que tu es réticente, mais on s'est quand même revues, après tout.",
+    "c": "Elsa"
+  },
+  "124": {
+    "t": "Remarquer cette attaque surprise... tu es sacrément perspicace, hein ? Je suis impressionné, vraiment.",
+    "c": "Puck"
+  },
+  "125": {
+    "t": "Même si tu me dis de te faire confiance... tu connais l'insigne, tu es avec la fille qui l'a volé, et tu t'attends à ce que je te fasse confiance ? C'est impossible.",
+    "c": "Fille aux cheveux argentés"
+  },
+  "126": {
+    "t": "Ouais, c'est ça ! Si tu es si honnête, tu devrais être en concurrence avec la cliente, non ?",
+    "c": "Felt"
+  },
+  "127": {
+    "t": "Comment tu sais ça, frère ? Si tu es impliqué, la vraie valeur de l'insigne devient encore plus suspecte.",
+    "c": "Felt"
+  },
+  "128": {
+    "t": "Hein ? Le rendre à la propriétaire ? Trouve un meilleur mensonge si tu veux mentir.",
+    "c": "Felt"
+  },
+  "129": {
+    "t": "Hein ? Qu'est-ce que tu veux dire par dangereux ? ...Y a un truc qui cloche depuis le début. Vieux Rom, ce type n'est pas louche ?",
+    "c": "Felt"
+  },
+  "130": {
+    "t": "Ne me mets pas dans le même panier que des gens comme eux.",
+    "c": "Felt"
+  },
+  "131": {
+    "t": "Plus de vingt pièces d'or saintes ? Pour ça ? Honnêtement, j'peux pas croire cette histoire sur ta simple parole.",
+    "c": "Felt"
+  },
+  "132": {
+    "t": "On dirait que tu dis que ma cliente t'a fait un coup, frère. Moi non plus, je veux pas d'ennuis, tu sais ?",
+    "c": "Felt"
+  },
+  "133": {
+    "t": "Hé, comment tu connais l'insigne ?",
+    "c": "Felt"
+  }
+}

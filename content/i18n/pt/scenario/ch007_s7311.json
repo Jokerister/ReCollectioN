@@ -1,0 +1,921 @@
+{
+  "12539": {
+    "t": "――――",
+    "c": "Velho Cavalheiro"
+  },
+  "43529": {
+    "t": "―――。",
+    "c": "Subaru"
+  },
+  "88458": {
+    "t": "――――",
+    "c": "Wilhelm"
+  },
+  "65667": {
+    "t": "――？",
+    "c": "Emilia"
+  },
+  "80734": {
+    "t": "――――",
+    "c": "Anastasia"
+  },
+  "73252": {
+    "t": "――――",
+    "c": "Julius"
+  },
+  "63666": {
+    "t": "―――。",
+    "c": "Subaru"
+  },
+  "110": {
+    "t": "Ah, é ele quem eu vou enfrentar? Prazer em conhecê-lo~",
+    "c": "Puck"
+  },
+  "112": {
+    "t": "Hã? Espera, o Wilhelm-san vai lutar contra o Puck!?",
+    "c": "Subaru"
+  },
+  "113": {
+    "t": "Sinceramente, Subaru. Quem você achava que o Wilhelm-san era quando estava falando com ele?",
+    "c": "Emilia"
+  },
+  "114": {
+    "t": "Bem, eu só achei que ele fosse algum tipo de guarda-costas super forte.",
+    "c": "Subaru"
+  },
+  "115": {
+    "t": "\"Tipo forte\"? Não, ele *é* forte, sabe~ O velho Wilhelm. Será que você realmente não sabia?",
+    "c": "cat-eared servant"
+  },
+  "116": {
+    "t": "——O \"Demônio da Espada\", Wilhelm van Astrea.",
+    "c": "cat-eared servant"
+  },
+  "117": {
+    "t": "Ferris.",
+    "c": "Wilhelm"
+  },
+  "118": {
+    "t": "Ah, siiim. Desculpe~",
+    "c": "Ferris"
+  },
+  "119": {
+    "t": "Astrea? Soa familiar, mas... mais importante, \"Demônio da Espada\"...?",
+    "c": "Subaru"
+  },
+  "120": {
+    "t": "I-Isso é um apelido incrivelmente legal...! Epítetos me deixam muito empolgado!",
+    "c": "Subaru"
+  },
+  "121": {
+    "t": "Emilia-tan! Eu quero um apelido também! Você consegue pensar em algo legal?",
+    "c": "Subaru"
+  },
+  "122": {
+    "t": "Outro nome para o Subaru? Deixa ver... Que tal \"Trabalhador Árduo\"?",
+    "c": "Emilia"
+  },
+  "123": {
+    "t": "Eu sou Natsuki Subaru, também conhecido como o \"Trabalhador Árduo\"——!",
+    "c": "Subaru"
+  },
+  "124": {
+    "t": "Isso é estranhamente comovente.",
+    "c": "Puck"
+  },
+  "125": {
+    "t": "Pensei exatamente a mesma coisa. Digo, fico feliz, mas um apelido deveria mesmo passar essa sensação!?",
+    "c": "Subaru"
+  },
+  "126": {
+    "t": "Hum, desculpe. Quando voltarmos para a mansão, que tal fazermos um brainstorming juntos?",
+    "c": "Emilia"
+  },
+  "127": {
+    "t": "Oh, ohh! Eu adoraria!",
+    "c": "Subaru"
+  },
+  "128": {
+    "t": "Bem então, vamos partir logo? Obviamente não podemos fazer isso no pátio da mansão.",
+    "c": "Crusch"
+  },
+  "129": {
+    "t": "Espera, vocês até prepararam um lugar para a gente lutar?",
+    "c": "Subaru"
+  },
+  "130": {
+    "t": "Como a carta do Margrave Mathers sugeriu, prefiro evitar ter que redesenhar nossos mapas.",
+    "c": "Crusch"
+  },
+  "131": {
+    "t": "Não poderia ter dito melhor!",
+    "c": "Subaru"
+  },
+  "133": {
+    "t": "Um marido devoto... sim. Há quem me chame assim. É verdade, eu amo minha esposa.",
+    "c": "Velho Cavalheiro"
+  },
+  "134": {
+    "t": "No entanto, quando penso no quão pouco consegui retribuir por tudo que ela me deu——",
+    "c": "Velho Cavalheiro"
+  },
+  "137": {
+    "t": "É, pessoal de uma companhia comercial super gigante.",
+    "c": "Emilia"
+  },
+  "138": {
+    "t": "Um lugar desses tem alguém habilidoso o suficiente para enfrentar o Puck?",
+    "c": "Subaru"
+  },
+  "139": {
+    "t": "Uma companhia comercial... isso significa o quê, eles usam ábacos como armas ou algo assim?",
+    "c": "Subaru"
+  },
+  "140": {
+    "t": "Ábacos? Isso é muito estranho. Não tem como usar isso como arma. Para de me provocar.",
+    "c": "Emilia"
+  },
+  "141": {
+    "t": "Ah, então ábacos *existem* aqui. Fico pensando quantas outras ferramentas são comuns entre nossos mundos...",
+    "c": "Subaru"
+  },
+  "142": {
+    "t": "Contanto que eu possa liberar um pouco de mana, enfrentarei qualquer um, não importa a arma que usem.",
+    "c": "Puck"
+  },
+  "143": {
+    "t": "É por causa de todo esse excesso de mana? O Puck-san está ficando sedento por sangue...!",
+    "c": "Subaru"
+  },
+  "144": {
+    "t": "Por volta dessa época, na Companhia Comercial Hoshin"
+  },
+  "145": {
+    "t": "Anastasia-sama, você está aqui... ——Você não está se sentindo bem?",
+    "c": "Julius"
+  },
+  "146": {
+    "t": "Ah, Julius. Não é nada disso, sabe.",
+    "c": "Anastasia"
+  },
+  "147": {
+    "t": "Digo, embora eu soubesse que aconteceria, ter neve na Capital ainda é um incômodo.",
+    "c": "Anastasia"
+  },
+  "148": {
+    "t": "O que é essa cara? Tem algo que queira me dizer?",
+    "c": "Anastasia"
+  },
+  "149": {
+    "t": "Não, por favor, não se preocupe. É só que a primeira impressão que você teve ao ver a neve,",
+    "c": "Julius"
+  },
+  "150": {
+    "t": "correspondeu exatamente à imagem mental que eu tinha da Anastasia-sama, então fiquei apenas aliviado.",
+    "c": "Julius"
+  },
+  "151": {
+    "t": "Devo levar isso como um elogio direto? Parece que há um significado oculto aí~",
+    "c": "Anastasia"
+  },
+  "152": {
+    "t": "E agora, Anastasia-sama. Sobre esta neve...",
+    "c": "Julius"
+  },
+  "153": {
+    "t": "Ah, exatamente como o Margrave nos disse. É porque aquele Grande Espírito está nos honrando com sua presença, certo?",
+    "c": "Anastasia"
+  },
+  "154": {
+    "t": "Sim.",
+    "c": "Julius"
+  },
+  "155": {
+    "t": "Alterar o clima desse jeito... Ele realmente faz jus ao título de Grande Espírito.",
+    "c": "Anastasia"
+  },
+  "156": {
+    "t": "Seja o sol no céu ou um Grande Espírito, é uma dor de cabeça quando agem por capricho.",
+    "c": "Anastasia"
+  },
+  "157": {
+    "t": "Nossas necessidades de suprimentos também vão mudar, então espero muito que coisas assim não aconteçam por um tempo.",
+    "c": "Anastasia"
+  },
+  "158": {
+    "t": "Se as mudanças no clima estão ligadas ao poder de um espírito, como foi desta vez, podemos usar quase-espíritos para ler os sinais com antecedência, mas...",
+    "c": "Julius"
+  },
+  "159": {
+    "t": "É mesmo? Hmm, dependendo da situação, isso poderia se transformar em um novo empreendimento comercial, mas...",
+    "c": "Anastasia"
+  },
+  "160": {
+    "t": "Ah, não, não. Temos um convidado esperando agora. Vamos, Julius?",
+    "c": "Anastasia"
+  },
+  "161": {
+    "t": "Sim, como desejar, Anastasia-sama.",
+    "c": "Julius"
+  },
+  "162": {
+    "t": "Você está nervoso?",
+    "c": "Anastasia"
+  },
+  "163": {
+    "t": "Bem, para falar sem rodeios — só um pouco.",
+    "c": "Julius"
+  },
+  "164": {
+    "t": "Enfrentar um Grande Espírito e mostrar uma luta digna do cavaleiro da Anastasia-sama——",
+    "c": "Julius"
+  },
+  "165": {
+    "t": "——Eu sei muito bem que não será uma tarefa simples.",
+    "c": "Julius"
+  },
+  "166": {
+    "t": "Bem, você não precisa ficar tão tenso. Afinal, você nunca deixou de atender às minhas expectativas, Julius.",
+    "c": "Anastasia"
+  },
+  "167": {
+    "t": "Obrigado. ——Ainda assim, fiquei um pouco surpreso por você ter aceitado a oferta do Margrave desta vez.",
+    "c": "Julius"
+  },
+  "168": {
+    "t": "Eu teria pensado que você relutaria em mostrar suas cartas para um rival na Seleção Real.",
+    "c": "Julius"
+  },
+  "169": {
+    "t": "Bem, se eles apenas pedissem para ver, eu não mostraria. Mas os negócios não são feitos puramente de ganhos e perdas de curto prazo.",
+    "c": "Anastasia"
+  },
+  "170": {
+    "t": "Devemos um favor ao Margrave e isso tem muito peso, e além disso, não somos os únicos mostrando nossas cartas, certo?",
+    "c": "Anastasia"
+  },
+  "171": {
+    "t": "Além disso——",
+    "c": "Anastasia"
+  },
+  "172": {
+    "t": "Além disso?",
+    "c": "Julius"
+  },
+  "173": {
+    "t": "Ah, melhor não dizer isso em voz alta agora. Deixa pra lá, deixa pra lá, esqueça o que eu disse.",
+    "c": "Anastasia"
+  },
+  "1": {
+    "t": "――Subaru e os outros seguiram em direção à capital real, visando o destino mencionado na carta de Roswaal."
+  },
+  "2": {
+    "t": "――Rua Principal da Capital - Dia"
+  },
+  "3": {
+    "t": "Eu não fazia ideia de que simplesmente ir para a capital real seria tão difícil...",
+    "c": "Subaru"
+  },
+  "4": {
+    "t": "Bem~, desculpe, desculpe. Eu achei que estava me segurando o máximo que podia, no entanto.",
+    "c": "Puck"
+  },
+  "5": {
+    "t": "Estamos indo muito bem só por evitar uma nevasca completa. Com essa quantidade de neve, não deve ser o suficiente para prejudicar as plantações nos campos.",
+    "c": "Subaru"
+  },
+  "6": {
+    "t": "Não é nem o suficiente para termos que limpar a neve. No máximo, é só o suficiente para os cães brincarem alegremente pelo quintal.",
+    "c": "Subaru"
+  },
+  "7": {
+    "t": "Ainda assim, o cocheiro ficou bem surpreso com a queda repentina na temperatura, não ficou?",
+    "c": "Puck"
+  },
+  "8": {
+    "t": "Isso faz você apreciar todo o trabalho duro que a Beako teve para evitar que esse frio vazasse para fora.",
+    "c": "Subaru"
+  },
+  "9": {
+    "t": "É através dessas pequenas coisas que percebemos o quão preciosas as coisas comuns realmente são...",
+    "c": "Subaru"
+  },
+  "10": {
+    "t": "É, isso aí, uma lição de vida comum~",
+    "c": "Puck"
+  },
+  "11": {
+    "t": "Eu só espero que não estejamos causando problemas para ninguém...",
+    "c": "Emilia"
+  },
+  "12": {
+    "t": "Só um pouquinho de neve? Ninguém vai ter problema com isso.",
+    "c": "Subaru"
+  },
+  "13": {
+    "t": "Na pior das hipóteses, algum dorminhoco tremendo de frio só vai chegar um pouco atrasado no trabalho.",
+    "c": "Subaru"
+  },
+  "14": {
+    "t": "Então acho que preciso pedir desculpas a esse dorminhoco tremendo de frio...",
+    "c": "Emilia"
+  },
+  "15": {
+    "t": "Não, não, não, tá tudo bem! Quem se atrasa só porque esfriou um pouco, já chegaria atrasado mesmo se estivesse calor.",
+    "c": "Subaru"
+  },
+  "16": {
+    "t": "Emilia-tan, você é tão fofa por se preocupar genuinamente com as pessoas, mas precisamos resolver o problema do Puck primeiro, né?",
+    "c": "Subaru"
+  },
+  "17": {
+    "t": "É... sim, você tem razão. Então vamos nos apressar para o nosso local de encontro.",
+    "c": "Emilia"
+  },
+  "18": {
+    "t": "Esse é o espírito!",
+    "c": "Subaru"
+  },
+  "19": {
+    "t": "Então, onde eles estão mesmo? A pessoa que consegue lidar comigo lutando com força total?",
+    "c": "Puck"
+  },
+  "20": {
+    "t": "Tô sentindo um espírito de luta aterrorizante saindo das suas palavras, sabia? ――Enfim, o Ros-chi mandou uma carta para...",
+    "c": "Subaru",
+    "b": [
+      [
+        "A Casa Karsten",
+        "É, a família de um duque é super importante e prestigiosa."
+      ],
+      [
+        "A Companhia Comercial Hoshin",
+        "É, o pessoal de uma companhia comercial gigantesca."
+      ]
+    ]
+  },
+  "21": {
+    "t": "É, a família de um duque é super importante e prestigiosa.",
+    "c": "Emilia"
+  },
+  "22": {
+    "t": "Já que o Ros-chi é um marquês, será que eles estão em um nível ainda mais alto?",
+    "c": "Subaru"
+  },
+  "23": {
+    "t": "Se for lá, então com certeza, parece que eles teriam alguns lutadores habilidosos por perto.",
+    "c": "Subaru"
+  },
+  "24": {
+    "t": "De acordo com o Roswaal, eles deveriam ser um mestre espadachim, mas...",
+    "c": "Emilia"
+  },
+  "25": {
+    "t": "Contanto que magia não esteja envolvida, o dano colateral depende só do Puck... Cara, que confronto ideal.",
+    "c": "Subaru"
+  },
+  "26": {
+    "t": "Tô começando a ficar empolgado~ Quero ver que tipo de pessoa eles são. Espero que consigam ir tão bem quanto aquela garota de cabelos pretos!",
+    "c": "Puck"
+  },
+  "27": {
+    "t": "Toda vez que você menciona isso, desenterra meu trauma, mas concordo com você na maior parte.",
+    "c": "Subaru"
+  },
+  "28": {
+    "t": "Embora eu não faça ideia de quantos usuários desse calibre existem por aí.",
+    "c": "Subaru"
+  },
+  "29": {
+    "t": "Enquanto isso, na Propriedade Crusch"
+  },
+  "30": {
+    "t": "Está começando a nevar, Lady Crusch.",
+    "c": "Ferris"
+  },
+  "31": {
+    "t": "É verdade. O que significa que nossos convidados chegarão em breve.",
+    "c": "Crusch"
+  },
+  "32": {
+    "t": "Haa~h, neve fora de época e uma paisagem nevada na capital real. Se eu estivesse apenas olhando, diria que é bem poético, no entanto.",
+    "c": "Ferris"
+  },
+  "33": {
+    "t": "Hum, Lady Crusch, por que raios você aceitou tal oferta?",
+    "c": "Ferris"
+  },
+  "34": {
+    "t": "Certamente não fará mal ter essa facção nos devendo um favor.",
+    "c": "Crusch"
+  },
+  "35": {
+    "t": "Além disso, quando mencionei isso, Wilhelm insistiu que fizéssemos.",
+    "c": "Crusch"
+  },
+  "36": {
+    "t": "O velho Wil? E por que ele faria isso?",
+    "c": "Ferris"
+  },
+  "37": {
+    "t": "O outro lado propôs tratar essa batalha simulada com o Grande Espírito como uma sessão de treino para lutar contra a 'Baleia Branca'.",
+    "c": "Crusch"
+  },
+  "38": {
+    "t": "É de conhecimento geral que Wilhelm é obcecado em matar a 'Baleia Branca', mas poucos estão dispostos a dar uma mão a ele.",
+    "c": "Crusch"
+  },
+  "39": {
+    "t": "Dadas as circunstâncias, é improvável que tenhamos outra oportunidade de realizar uma batalha simulada contra um oponente desse calibre.",
+    "c": "Crusch"
+  },
+  "40": {
+    "t": "Uma oportunidade como essa é rara. Wilhelm deve ter percebido isso.",
+    "c": "Crusch"
+  },
+  "41": {
+    "t": "Bem, se a Lady Crusch permite, Ferris-chan não tem mais nada a dizer sobre isso...",
+    "c": "Ferris"
+  },
+  "42": {
+    "t": "――Hmph, não faça bico desse jeito, Ferris. Eu entendo como você se sente. E――bem,",
+    "c": "Crusch"
+  },
+  "43": {
+    "t": "Essa neve provavelmente não vai acumular muito, mas também não deve parar tão cedo. Nesse caso,",
+    "c": "Crusch"
+  },
+  "44": {
+    "t": "Assim que as coisas se resolverem, teremos bastante tempo para aproveitar a rara paisagem nevada da capital juntos. O que acha?",
+    "c": "Crusch"
+  },
+  "45": {
+    "t": "Ferris: L-Lady Crusch...",
+    "c": "Ferris"
+  },
+  "46": {
+    "t": "Oh, a Lady Crusch é tão maravilhosa, a Ferris-chan está derretendo~...",
+    "c": "Ferris"
+  },
+  "47": {
+    "t": "Agora, com esse tempo frio, não devemos deixar nossos convidados esperando muito.",
+    "c": "Crusch"
+  },
+  "48": {
+    "t": "Vamos, Ferris.",
+    "c": "Crusch"
+  },
+  "49": {
+    "t": "Oka~y!",
+    "c": "Ferris"
+  },
+  "174": {
+    "t": "――? Sim.",
+    "c": "Julius"
+  },
+  "175": {
+    "t": "――Tendo visitado a Companhia Comercial Hoshin, Subaru e os outros se encontraram com sua líder, Anastasia, e seu cavaleiro, Julius..."
+  },
+  "176": {
+    "t": "――Companhia Comercial Hoshin - Dia"
+  },
+  "177": {
+    "t": "Emilia-san, muito obrigada por vir de tão longe.",
+    "c": "Anastasia"
+  },
+  "178": {
+    "t": "Sim, Anastasia-san. Muito obrigada por ouvir meu pedido irracional hoje.",
+    "c": "Emilia"
+  },
+  "179": {
+    "t": "Bem, eu não diria tanto assim... Não é como se eu tivesse aceitado isso puramente pela bondade do meu coração, sabe?",
+    "c": "Anastasia"
+  },
+  "180": {
+    "t": "Sou Anastasia Hoshin. Não aceito favores se não houver algo para mim. Então, estamos quites.",
+    "c": "Anastasia"
+  },
+  "181": {
+    "t": "É mesmo? Bem, entendido. Mesmo assim, eu queria expressar minha gratidão adequadamente.",
+    "c": "Emilia"
+  },
+  "182": {
+    "t": "Bem, se você vai se sentir em dívida comigo, certamente não vou te impedir.",
+    "c": "Anastasia"
+  },
+  "183": {
+    "t": "Agora então... Aquele deve ser o Grande Espírito flutuando ali, certo?",
+    "c": "Anastasia"
+  },
+  "184": {
+    "t": "Yep, prazer em conhecer você~",
+    "c": "Puck"
+  },
+  "185": {
+    "t": "E quanto ao jovem ali? Não vi esse rosto antes.",
+    "c": "Anastasia"
+  },
+  "186": {
+    "t": "Ah, este rapaz é—",
+    "c": "Emilia"
+  },
+  "187": {
+    "t": "Eu mesmo posso me apresentar, Emilia-tan!",
+    "c": "Subaru"
+  },
+  "188": {
+    "t": "Ahem! Eu sou Natsuki Subaru! Um humilde servo da família Mathers!",
+    "c": "Subaru"
+  },
+  "189": {
+    "t": "E desta vez, fui encarregado de acompanhar todos como o mentor por trás deste plano!",
+    "c": "Subaru"
+  },
+  "190": {
+    "t": "Ora, é mesmo? Você certamente teve uma ideia fascinante.",
+    "c": "Anastasia"
+  },
+  "191": {
+    "t": "Hehe, não é nada demais...",
+    "c": "Subaru"
+  },
+  "192": {
+    "t": "Sabe, ficamos super ocupados na Capital Real por causa daquela neve fora de época, o que gerou muito mais despesas que o normal.",
+    "c": "Anastasia"
+  },
+  "193": {
+    "t": "Sinto muito, profundamente mesmo!!",
+    "c": "Subaru"
+  },
+  "194": {
+    "t": "Bem, aceitamos os termos sabendo muito bem o que esperar. Não estou guardando rancor de você.",
+    "c": "Anastasia"
+  },
+  "195": {
+    "t": "Já que estamos aqui, por que não apresento meu cavaleiro também? — Julius?",
+    "c": "Anastasia"
+  },
+  "196": {
+    "t": "Sim. Faz tempo, Emilia-sama, Grande Espírito-sama.",
+    "c": "Julius"
+  },
+  "197": {
+    "t": "E Subaru-dono, é um prazer conhecê-lo.",
+    "c": "Julius"
+  },
+  "198": {
+    "t": "Sou o cavaleiro principal da Anastasia-sama, Julius Juukulius.",
+    "c": "Julius"
+  },
+  "199": {
+    "t": "Que reverência suave e elegante... Para completar, ele ainda é lindo de morrer.",
+    "c": "Subaru"
+  },
+  "200": {
+    "t": "Não pode ser... Será que acabei de ser intimidado por um sorriso...?!",
+    "c": "Subaru"
+  },
+  "201": {
+    "t": "Vamos, mantenha a calma, eu... Tá tudo bem, depois das minhas experiências em outro mundo, devo ter me tornado pelo menos um pouco mais másculo...!",
+    "c": "Subaru"
+  },
+  "202": {
+    "t": "Algum problema?",
+    "c": "Julius"
+  },
+  "203": {
+    "t": "――Não, é que fiquei um pouco surpreso com a sua elegância.",
+    "c": "Subaru"
+  },
+  "204": {
+    "t": "Entendo. A elegância é uma virtude de um cavaleiro, algo que me esforço para manter em mente todos os dias. Sinto-me honrado pelo seu elogio.",
+    "c": "Julius"
+  },
+  "205": {
+    "t": "Droga, essa vibe— eu sou tão ruim em lidar com esse tipo de coisa!",
+    "c": "Subaru"
+  },
+  "206": {
+    "t": "Subaru, Julius é conhecido como o 'Cavaleiro Mais Fino'.",
+    "c": "Emilia"
+  },
+  "207": {
+    "t": "Mais fino...? Você quer dizer o mais capaz? Ou 'elegante' é mais um traço da personalidade dele...?",
+    "c": "Subaru"
+  },
+  "208": {
+    "t": "Deixarei isso para a sua imaginação. Embora eu certamente me esforce para me aprimorar para que eu possa fazer jus a esse título.",
+    "c": "Julius"
+  },
+  "209": {
+    "t": "Ora, ora, conversa fiada anda de mãos dadas com conversas de negócios, e acho que também é importante, sabe?",
+    "c": "Anastasia"
+  },
+  "210": {
+    "t": "Em Kararagi dizem: 'Tempo e dinheiro têm o mesmo valor.' Vamos mudar de local por enquanto.",
+    "c": "Anastasia"
+  },
+  "211": {
+    "t": "De fato. Acredito que devêssemos seguir para os campos de treinamento preparados.",
+    "c": "Julius"
+  },
+  "212": {
+    "t": "Vocês até prepararam um lugar para lutar?",
+    "c": "Subaru"
+  },
+  "213": {
+    "t": "Natsuki-kun, não é?",
+    "c": "Anastasia"
+  },
+  "214": {
+    "t": "É, Natsuki Subaru.",
+    "c": "Subaru"
+  },
+  "215": {
+    "t": "Você se autodenominou o mentor por trás do plano, então achei que tivesse tudo sob controle... Acho que não, né?",
+    "c": "Anastasia"
+  },
+  "216": {
+    "t": "Que garoto curioso... Fico me perguntando por que o Marquês Mathers o enviou aqui.",
+    "c": "Anastasia"
+  },
+  "217": {
+    "t": "Bem, você verá por que preparamos um campo de treinamento assim que nos seguir. Vamos, vamos nessa.",
+    "c": "Anastasia"
+  },
+  "218": {
+    "t": "Hmm, ela parece toda fofinha e gentil, mas na verdade é bem severa~",
+    "c": "Puck"
+  },
+  "219": {
+    "t": "Bem, ela é a chefe de uma grande empresa comercial. Ainda assim, essa Anastasia-san...",
+    "c": "Subaru"
+  },
+  "220": {
+    "t": "Subaru, tem algo de errado com a Anastasia-san?",
+    "c": "Emilia"
+  },
+  "221": {
+    "t": "Nada, só pensei... adicionar uma personagem com sotaque de Kansai do nada? Esse outro mundo realmente não está para brincadeira.",
+    "c": "Subaru"
+  },
+  "222": {
+    "t": "Desculpe, não faço ideia do que você está falando.",
+    "c": "Emilia"
+  },
+  "33944": {
+    "t": "Mu~...",
+    "c": "Ferris"
+  },
+  "50369": {
+    "t": "――Hmph.",
+    "c": "Velho Cavalheiro"
+  },
+  "50": {
+    "t": "――Subaru e os outros visitam a mansão de Crusch para pedir cooperação com a dispersão de mana de Puck..."
+  },
+  "51": {
+    "t": "――Mansão de Crusch - Sala de Recepção / Dia"
+  },
+  "52": {
+    "t": "Vocês vieram de muito longe. Emilia, e o Grande Espírito também... é bom ver que ambos estão bem.",
+    "c": "Duque Karsten"
+  },
+  "53": {
+    "t": "Tão imponente como sempre. Embora, meu pequeno deslize tenha causado essa forte nevasca, então talvez 'estar bem' não seja a expressão certa?",
+    "c": "Puck"
+  },
+  "54": {
+    "t": "P-Puck! Não diga coisas desnecessárias!",
+    "c": "Emilia"
+  },
+  "55": {
+    "t": "Olá, Crusch-san. Muito obrigada por concordar em ouvir nosso pedido imprudente desta vez.",
+    "c": "Emilia"
+  },
+  "56": {
+    "t": "Ora, eu apenas julguei que a proposta do Marquês Mathers seria mutuamente benéfica para nós também.",
+    "c": "Duque Karsten"
+  },
+  "57": {
+    "t": "Entendi, então essa é a Duquesa Karsten...",
+    "c": "Subaru"
+  },
+  "58": {
+    "t": "Uma mulher clássica vestida com roupas masculinas. E aquele garoto de orelhas de gato...",
+    "c": "Subaru"
+  },
+  "59": {
+    "t": "Aquele garoto é o atendente da duquesa? Bem, agindo como um retentor capaz aqui, não devo me intrometer na conversa deles.",
+    "c": "Subaru"
+  },
+  "60": {
+    "t": "――Mansão de Crusch - Corredor / Dia"
+  },
+  "61": {
+    "t": "Olá, olá. Desculpe por invadir de repente neste tempo nevado.",
+    "c": "Subaru"
+  },
+  "62": {
+    "t": "Você é... o atendente da Srta. Emilia, não é?",
+    "c": "Velho Cavalheiro"
+  },
+  "63": {
+    "t": "Isso mesmo. Como o mentor por trás deste plano, recebi ordens para acompanhar.",
+    "c": "Subaru"
+  },
+  "64": {
+    "t": "Ho, entendo.",
+    "c": "Velho Cavalheiro"
+  },
+  "65": {
+    "t": "Devo agradecê-lo por me dar uma oportunidade tão preciosa.",
+    "c": "Velho Cavalheiro"
+  },
+  "66": {
+    "t": "Eh? Huh? Ah, não, não há de quê.",
+    "c": "Subaru"
+  },
+  "67": {
+    "t": "Você me ofereceu palavras de gratidão mais cedo, mas nunca me senti incomodado pelo frio.",
+    "c": "Velho Cavalheiro"
+  },
+  "68": {
+    "t": "Olhando para a neve leve no chão, lembrei-me de uma conversa que tive uma vez com minha esposa.",
+    "c": "Velho Cavalheiro",
+    "b": [
+      [
+        "Sobre sua esposa",
+        "Entendo, que marido dedicado."
+      ],
+      [
+        "Sobre a neve",
+        "Uma conversa sobre a neve... Parece uma lembrança carinhosa."
+      ]
+    ]
+  },
+  "69": {
+    "t": "Ah, desculpe se entendi errado. Pelo tom da sua voz, imaginei que fosse assim. Que sua esposa deve ser muito amada. As pessoas não o chamam de marido apaixonado?",
+    "c": "Subaru"
+  },
+  "70": {
+    "t": "――Eu ainda me pergunto, até hoje, se a descrição de 'marido dedicado' realmente me cabe.",
+    "c": "Velho Cavalheiro"
+  },
+  "71": {
+    "t": "Eu entendo!!",
+    "c": "Subaru"
+  },
+  "72": {
+    "t": "Hm...?",
+    "c": "Velho Cavalheiro"
+  },
+  "73": {
+    "t": "Eu entendo, eu entendo perfeitamente!",
+    "c": "Subaru"
+  },
+  "74": {
+    "t": "Eu também tenho alguém que amo profundamente, e queria ser útil para ela, e me esforcei ao limite, e mesmo que eu seja agradecido por isso--",
+    "c": "Subaru"
+  },
+  "75": {
+    "t": "――Mesmo assim, sinto que ainda não retribuí o que ela me deu primeiro...",
+    "c": "Subaru"
+  },
+  "76": {
+    "t": "Como se o que recebi ainda não fosse nem de longe o suficiente...",
+    "c": "Subaru"
+  },
+  "77": {
+    "t": "Enfim, eu entendo muito bem!",
+    "c": "Subaru"
+  },
+  "78": {
+    "t": "Para alguém tão jovem, você pensa de forma admirável. Quando eu tinha a sua idade, eu só estava desesperado para provar meu valor para minha esposa.",
+    "c": "Velho Cavalheiro"
+  },
+  "79": {
+    "t": "Não, mas é exatamente assim. Até eu quero que a Emilia-tan me reconheça mais... não é assim que funciona?",
+    "c": "Subaru"
+  },
+  "80": {
+    "t": "---tan?",
+    "c": "Velho Cavalheiro"
+  },
+  "81": {
+    "t": "Eh?",
+    "c": "Subaru"
+  },
+  "82": {
+    "t": "Não... mas você trilha um caminho difícil. A pessoa por quem você sente afeição pode muito bem se tornar a próxima Rainha de Lugunica.",
+    "c": "Velho Cavalheiro"
+  },
+  "83": {
+    "t": "Agora, ela é apenas uma garota super fofa, e eu sou apenas um servo patético.",
+    "c": "Subaru"
+  },
+  "84": {
+    "t": "Se ficarmos falando apenas de possibilidades porque o futuro é infinito, não conseguiremos mover um músculo, sabe?",
+    "c": "Subaru"
+  },
+  "85": {
+    "t": "Você também não se casou com sua esposa porque achava que ela era a garota mais fofa do mundo?",
+    "c": "Subaru"
+  },
+  "86": {
+    "t": "Entendo, como você diz.",
+    "c": "Velho Cavalheiro"
+  },
+  "87": {
+    "t": "Pensar que somos incompatíveis é algo patético de se dizer.",
+    "c": "Velho Cavalheiro"
+  },
+  "88": {
+    "t": "――Minhas desculpas, eu ainda não havia perguntado seu nome.",
+    "c": "Velho Cavalheiro"
+  },
+  "89": {
+    "t": "Ah, desculpe. Sou Natsuki Subaru. E o senhor?",
+    "c": "Subaru"
+  },
+  "90": {
+    "t": "Wilhelm, é meu nome. Subaru-dono, obrigado por uma companhia inesperadamente agradável.",
+    "c": "Velho Cavalheiro"
+  },
+  "91": {
+    "t": "Não, não, o prazer é meu. Eu também queria ouvir sua opinião sobre as coisas, Wilhelm-san, como um veterano que conquistou o coração da pessoa que ama.",
+    "c": "Subaru"
+  },
+  "92": {
+    "t": "Subaru!",
+    "c": "Emilia"
+  },
+  "93": {
+    "t": "Oh, Emilia-tan. Terminou de conversar?",
+    "c": "Subaru"
+  },
+  "94": {
+    "t": "Sim, desculpe por fazê-lo esperar.",
+    "c": "Emilia"
+  },
+  "95": {
+    "t": "Que nada, imagina. Tivemos uma conversa divertida por aqui também.",
+    "c": "Subaru"
+  },
+  "96": {
+    "t": "É mesmo...? Ah, obrigada por cuidar do Subaru.",
+    "c": "Emilia"
+  },
+  "97": {
+    "t": "Essa aura de guardiã!",
+    "c": "Subaru"
+  },
+  "98": {
+    "t": "Não, fico feliz por ter podido conversar com o Subaru-dono também.",
+    "c": "Wilhelm"
+  },
+  "99": {
+    "t": "――Wilhelm, fiz você esperar. Deve ter sido bem tedioso para você.",
+    "c": "Duque Karsten"
+  },
+  "100": {
+    "t": "De forma alguma, Crusch-sama. Este jovem gentilmente fez companhia a este velho conjunto de ossos.",
+    "c": "Wilhelm"
+  },
+  "101": {
+    "t": "Entendo, você é... Ah, entendi, você é o atendente da Emilia.",
+    "c": "Duque Karsten"
+  },
+  "102": {
+    "t": "Sim. Meu nome é Natsuki Subaru! Uma estrela em ascensão tardia do acampamento da Emilia!",
+    "c": "Subaru"
+  },
+  "103": {
+    "t": "Crusch Karsten. Natsuki Subaru, ouvi dizer que esta proposta foi ideia sua.",
+    "c": "Duque Karsten"
+  },
+  "104": {
+    "t": "Da nossa parte, foi uma oferta que também não pudemos recusar. Como mestre de Wilhelm, deixe-me agradecê-lo.",
+    "c": "Crusch"
+  },
+  "105": {
+    "t": "Cara, ficamos muito gratos por você ter aceitado nossa conversa tão facilmente—",
+    "c": "Subaru"
+  },
+  "106": {
+    "t": "Espere um segundo, como mestre do Wilhelm-san, o que você quer dizer com—",
+    "c": "Subaru"
+  },
+  "107": {
+    "t": "O Grande Espírito está pronto quando você estiver. ――Wilhelm, você está preparado?",
+    "c": "Crusch"
+  },
+  "108": {
+    "t": "――Sim, estou pronto a qualquer momento.",
+    "c": "Wilhelm"
+  },
+  "109": {
+    "t": "Eh!?",
+    "c": "Subaru"
+  }
+}
