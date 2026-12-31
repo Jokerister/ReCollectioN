@@ -1,80 +1,80 @@
 {
-  "generated_at": "2026-12-31T14:10:36Z",
-  "tag_name": "v0.7.1",
-  "name": "ReCollectioN v0.7.1 \u2014 Home Dialogue Box Layout Fix",
-  "published_at": "2026-12-31T14:10:36Z",
-  "html_url": "https://github.com/Jokerister/ReCollectioN/releases/tag/v0.7.1",
-  "body": "## Home Screen Character Dialogue Box Fix (`v0.7.1`)\n\nQuick hotfix addressing the Home screen character speech balloon overlapping the Modern Home menu (thanks to our Vietnamese localization contributor for catching and reporting this!).\n\n### What's Fixed in `v0.7.1`\n\n- **Fixed Modern Home speech balloon overlap & z-order:** Moved the speech balloon above menu chrome (while keeping it below dialogs and Hide-UI controls) and set `interactiveChildren = false` so it never intercepts clicks.\n- **Centered placement across layouts:**\n  - Standard `3:4` Modern Home: centered cleanly between the left menu and right icon column regardless of autosave state (`x = 653`, ~54 px clearance on both sides).\n  - Wide `1:1` Modern Home: positioned cleanly clear of both columns (`x = 520`).\n  - Narrow Android `9:16` Modern Home: placed in the clear lower-center area (`x = FW/2`, `y = FH-386`) with comfortable text width (`900\u00d7270`, `580\u00d7195` for `JA`).\n  - Narrow Android `9:16` Classic Home: clamped inside the visible stage so it no longer clips past the left edge.\n- **Unified `v0.7.1` versioning:** Windows, Android (`versionCode 28`), macOS Universal, Linux / Steam Deck, Browser edition, and Add-On all report `0.7.1`. Includes everything from `v0.7.0` (base `v1.3.0` support, complete Vietnamese localization / 7 languages, 424-glyph font atlases, and 6-language QA fixes).\n\n### Download & Update\n\n- **[Download Portal](https://jokerister.github.io/ReCollectioN/)** \u2014 auto-detects your platform with direct links and SHA-256 checksums.\n- **Windows / Linux / macOS:** Open your launcher and click **Update** (or download the archive below).\n- **Android (`v0.7.0` / `v0.2.23` \u2192 `v0.7.1`):** Signed with the same key \u2014 install `ReCollectioN-Android-0.7.1.apk` **directly over** your existing app (do **not** uninstall) to keep all game files and saves intact.\n\n*Unofficial offline viewer built on Kumiko7's `rezelos-port`. No copyrighted game assets are included \u2014 users supply their own local game data (`viewer/public`).*\n",
+  "generated_at": "2026-12-31T15:48:19Z",
+  "tag_name": "v0.7.2",
+  "name": "ReCollectioN v0.7.2 \u2014 Lettering, Font & 6-Language QA Fixes",
+  "published_at": "2026-12-31T15:48:19Z",
+  "html_url": "https://github.com/Jokerister/ReCollectioN/releases/tag/v0.7.2",
+  "body": "## Lettering, Font, Wrap & 6-Language QA Polish (`v0.7.2`)\n\nUnified cross-platform release improving typography, word wrapping, gallery accuracy, and localization quality across all 6 translated languages alongside Japanese.\n\n### What's Fixed in `v0.7.2`\n\n- **Lettering, font fallback & word-wrap fixes (`unityui.js`):**\n  - **Proportional curly quotes on `SEGA_MatisseN_v2-B`:** Overrode full-width Japanese curly quotes (`\u2018\u2019\u201c\u201d`, `xAdvance=37`) with `LatinCyr-M`'s proportional serif glyphs (`xAdvance=11..19`) to fix wide gaps like `Let\u2019 s` in Home balloons and serif text.\n  - **Missing UI symbols in base Japanese fonts:** Copied `\u2630\u21b6\u2192\u2190\u25b6\u25bc\u25b2\u26f6\u203a\u2661\u2665\u266a\u266b\u2605\u2606\u2022\u2013\u2014\u2015\u2026\u00ab\u00bb` from `LatinCyr-*` into `FOT-NewRodinProN-DB`, `FOT-NewRodinProN-B`, and `SEGA_MatisseN_v2-B` so `\u2630 Menu` and `\u21b6 Back` never drop glyphs in `EN / ES / FR / PT`.\n  - **French non-breaking space (`\\u202f`) preservation:** Fixed `TMPText.wrap()` silently dropping narrow no-break spaces (`\\u202f`, 171 uses in French) and desyncing `<color>` indices. Kept `\\u00a0` / `\\u202f` glued inside tokens so French punctuation stays attached across line breaks.\n- **6-language localization QA polish (`EN \u00b7 RU \u00b7 ES \u00b7 FR \u00b7 PT \u00b7 VI`):**\n  - **Spanish gallery alignment:** Realigned **50 shifted gallery card titles** in `es/data.json` (plus `Demonio`/`Barriendo`/`Subaru`/`Hmm, supongo` fixes).\n  - **Exact `data.json` parity:** Removed a stray scraped JS comment key from `en/ru/es/fr/pt` so all 6 languages share exact **`588` speakers / `6,472` strings** parity.\n  - **French unlock conditions:** Fixed **75** mistranslated `Effacer` \u2192 `Terminer` (for `\u30af\u30ea\u30a2`), localized **58** English `Part 1/2` / `IF Route` leaks, restored missing `Mimi` in `IF\u30eb\u30fc\u30c8\uff1a\u30df\u30df \u7b2c6\u8a71`, and fixed `' ?'` in `ui.json`.\n  - **Scenario & typo cleanup:** Cleaned Portuguese (`Gacha`, `Aftermath`, `Birthday`, `Hot springs`, `espera, h\u00e3?`), Russian (`ch006_s6042:337`, `\u043e\u0431\u0441\u0442\u0430\u0432\u0438\u0432`), Spanish (`ch006_s6021:42`, `ch911_s911151:9`, `ch915_s915016:112`), English (`Wait, whoaaa!?`, `Gah, waaaaah\u2014!?`), French (`\u00ab Sorci\u00e8re \u00bb`, `\u00ab Reconstructor \u00bb`), and Vietnamese (`\u00ab\u0111\u1ed3 kh\u1ed1n ki\u1ebfp\u00bb`), normalized **194** full-width parentheses `\uff08\uff09` \u2192 `()`, and trimmed **42** stray spaces.\n- **Unified `v0.7.2` versioning:** Windows, Android (`versionCode 29`), macOS Universal, Linux / Steam Deck, Browser edition, and Add-On all report `0.7.2`. Includes everything from `v0.7.1` / `v0.7.0` (Home speech balloon fix, base `v1.3.0` support, complete Vietnamese localization / 7 languages, and 424-glyph font atlases).\n\n### Download & Update\n\n- **[Download Portal](https://jokerister.github.io/ReCollectioN/)** \u2014 auto-detects your platform with direct links and SHA-256 checksums.\n- **Windows / Linux / macOS:** Open your launcher and click **Update** (or download the archive below).\n- **Android (`v0.7.1` / `v0.7.0` / `v0.2.23` \u2192 `v0.7.2`):** Signed with the same key \u2014 install `ReCollectioN-Android-0.7.2.apk` **directly over** your existing app (do **not** uninstall) to keep all game files and saves intact.\n\n*Unofficial offline viewer built on Kumiko7's `rezelos-port`. No copyrighted game assets are included \u2014 users supply their own local game data (`viewer/public`).*\n",
   "assets": [
     {
       "name": "feed.json",
-      "size": 3528,
-      "browser_download_url": "https://github.com/Jokerister/ReCollectioN/releases/download/v0.7.1/feed.json"
+      "size": 3756,
+      "browser_download_url": "https://github.com/Jokerister/ReCollectioN/releases/download/v0.7.2/feed.json"
     },
     {
-      "name": "ReCollectioN-0.7.1-macOS-Linux-Browser.zip",
-      "size": 19903261,
-      "browser_download_url": "https://github.com/Jokerister/ReCollectioN/releases/download/v0.7.1/ReCollectioN-0.7.1-macOS-Linux-Browser.zip",
-      "sha256": "8df2e490ebd9d0ba645b6c5b090c427ad7c9788f83c69068ff7401595ac35111"
+      "name": "ReCollectioN-0.7.2-macOS-Linux-Browser.zip",
+      "size": 19903249,
+      "browser_download_url": "https://github.com/Jokerister/ReCollectioN/releases/download/v0.7.2/ReCollectioN-0.7.2-macOS-Linux-Browser.zip",
+      "sha256": "33b55941b196f2a6a18fb0c05c27abeba8de5ec1913de4792d5c5f374d8aa055"
     },
     {
-      "name": "ReCollectioN-0.7.1-macOS-Linux-Browser.zip.sha256",
+      "name": "ReCollectioN-0.7.2-macOS-Linux-Browser.zip.sha256",
       "size": 110,
-      "browser_download_url": "https://github.com/Jokerister/ReCollectioN/releases/download/v0.7.1/ReCollectioN-0.7.1-macOS-Linux-Browser.zip.sha256"
+      "browser_download_url": "https://github.com/Jokerister/ReCollectioN/releases/download/v0.7.2/ReCollectioN-0.7.2-macOS-Linux-Browser.zip.sha256"
     },
     {
-      "name": "ReCollectioN-0.7.1-win-x64.zip",
-      "size": 99493557,
-      "browser_download_url": "https://github.com/Jokerister/ReCollectioN/releases/download/v0.7.1/ReCollectioN-0.7.1-win-x64.zip",
-      "sha256": "f702af93506edb5cd52897eef745eb55337ec6853b1742ea8e6c29110a9776d0"
+      "name": "ReCollectioN-0.7.2-win-x64.zip",
+      "size": 99493571,
+      "browser_download_url": "https://github.com/Jokerister/ReCollectioN/releases/download/v0.7.2/ReCollectioN-0.7.2-win-x64.zip",
+      "sha256": "9d0402af7f3485853a6e12acc64c9b516bcc36e5d04f059720853fc62331279f"
     },
     {
-      "name": "ReCollectioN-0.7.1-win-x64.zip.sha256",
+      "name": "ReCollectioN-0.7.2-win-x64.zip.sha256",
       "size": 98,
-      "browser_download_url": "https://github.com/Jokerister/ReCollectioN/releases/download/v0.7.1/ReCollectioN-0.7.1-win-x64.zip.sha256"
+      "browser_download_url": "https://github.com/Jokerister/ReCollectioN/releases/download/v0.7.2/ReCollectioN-0.7.2-win-x64.zip.sha256"
     },
     {
-      "name": "ReCollectioN-AddOn-0.7.1.zip",
-      "size": 19745328,
-      "browser_download_url": "https://github.com/Jokerister/ReCollectioN/releases/download/v0.7.1/ReCollectioN-AddOn-0.7.1.zip"
+      "name": "ReCollectioN-AddOn-0.7.2.zip",
+      "size": 19745128,
+      "browser_download_url": "https://github.com/Jokerister/ReCollectioN/releases/download/v0.7.2/ReCollectioN-AddOn-0.7.2.zip"
     },
     {
-      "name": "ReCollectioN-Android-0.7.1.apk",
-      "size": 1558722,
-      "browser_download_url": "https://github.com/Jokerister/ReCollectioN/releases/download/v0.7.1/ReCollectioN-Android-0.7.1.apk",
-      "sha256": "9841584de5cb44e3d65a39537b97c7fa34e15f45833df014ee5620ac12e70a74"
+      "name": "ReCollectioN-Android-0.7.2.apk",
+      "size": 1558720,
+      "browser_download_url": "https://github.com/Jokerister/ReCollectioN/releases/download/v0.7.2/ReCollectioN-Android-0.7.2.apk",
+      "sha256": "d54ee1d12c92a0b6403152a31d5721ac76f55fa9fd910f43d042811f999af08b"
     },
     {
-      "name": "ReCollectioN-Android-0.7.1.apk.sha256",
+      "name": "ReCollectioN-Android-0.7.2.apk.sha256",
       "size": 98,
-      "browser_download_url": "https://github.com/Jokerister/ReCollectioN/releases/download/v0.7.1/ReCollectioN-Android-0.7.1.apk.sha256"
+      "browser_download_url": "https://github.com/Jokerister/ReCollectioN/releases/download/v0.7.2/ReCollectioN-Android-0.7.2.apk.sha256"
     },
     {
-      "name": "ReCollectioN-Launcher-0.7.1.zip",
-      "size": 77410959,
-      "browser_download_url": "https://github.com/Jokerister/ReCollectioN/releases/download/v0.7.1/ReCollectioN-Launcher-0.7.1.zip"
+      "name": "ReCollectioN-Launcher-0.7.2.zip",
+      "size": 77410984,
+      "browser_download_url": "https://github.com/Jokerister/ReCollectioN/releases/download/v0.7.2/ReCollectioN-Launcher-0.7.2.zip"
     },
     {
       "name": "ReCollectioN-linux-x64.AppImage",
       "size": 3295736,
-      "browser_download_url": "https://github.com/Jokerister/ReCollectioN/releases/download/v0.7.1/ReCollectioN-linux-x64.AppImage",
-      "sha256": "357b587ce3de82a0565d877462ffea6196bdc0f58b6ba4f27a69279641330692"
+      "browser_download_url": "https://github.com/Jokerister/ReCollectioN/releases/download/v0.7.2/ReCollectioN-linux-x64.AppImage",
+      "sha256": "745b1fd2e633ee6f84f2eb069abe3fe83564a17428f14097ce933133c2065c26"
     },
     {
       "name": "ReCollectioN-linux-x64.AppImage.sha256",
       "size": 98,
-      "browser_download_url": "https://github.com/Jokerister/ReCollectioN/releases/download/v0.7.1/ReCollectioN-linux-x64.AppImage.sha256"
+      "browser_download_url": "https://github.com/Jokerister/ReCollectioN/releases/download/v0.7.2/ReCollectioN-linux-x64.AppImage.sha256"
     },
     {
       "name": "ReCollectioN-macos-universal.dmg",
-      "size": 5680621,
-      "browser_download_url": "https://github.com/Jokerister/ReCollectioN/releases/download/v0.7.1/ReCollectioN-macos-universal.dmg",
-      "sha256": "6fc4e284acdd42ac9b442a7d0cfac78fe99cdc315ce506b094ffbe4d772e037f"
+      "size": 5680745,
+      "browser_download_url": "https://github.com/Jokerister/ReCollectioN/releases/download/v0.7.2/ReCollectioN-macos-universal.dmg",
+      "sha256": "f47c7afde137cc075462b437189b5c50aace21c7ca3f5cb782f7427e3b60a8ed"
     },
     {
       "name": "ReCollectioN-macos-universal.dmg.sha256",
       "size": 99,
-      "browser_download_url": "https://github.com/Jokerister/ReCollectioN/releases/download/v0.7.1/ReCollectioN-macos-universal.dmg.sha256"
+      "browser_download_url": "https://github.com/Jokerister/ReCollectioN/releases/download/v0.7.2/ReCollectioN-macos-universal.dmg.sha256"
     }
   ]
 }
