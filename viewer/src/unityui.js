@@ -51,9 +51,14 @@ export async function loadUI() {
     const font = PIXI.BitmapFont.available[face];
     const latin = PIXI.BitmapFont.available[fallback];
     if (!font || !latin || font.size !== latin.size) continue;
-    for (const ch of 'œŒŸōū') {
+    for (const ch of 'œŒŸōū☰↶→←▶▼▲⛶›♡♥♪♫★☆•–—―…«»') {
       const cp = ch.codePointAt(0);
       if (latin.chars[cp]) font.chars[cp] ??= latin.chars[cp];
+    }
+    if (face === 'SEGA_MatisseN_v2-B') {
+      for (const cp of [0x2018, 0x2019, 0x201C, 0x201D]) {
+        if (latin.chars[cp]) font.chars[cp] = latin.chars[cp];
+      }
     }
     for (const cp of [0x0102, 0x0103, 0x0110, 0x0111, 0x0128, 0x0129, 0x0168, 0x0169, 0x01A0, 0x01A1, 0x01AF, 0x01B0, 0x20AB]) {
       if (latin.chars[cp]) font.chars[cp] ??= latin.chars[cp];
@@ -272,7 +277,7 @@ export class TMPText {
         paraStart += paraChars.length;
         continue;
       }
-      if (!/[ \u00a0]/.test(para) && !/[A-Za-z0-9\u0400-\u04FF]{2}/.test(para)) {
+      if (!/[ \t\u00a0\u202f]/.test(para) && !/[A-Za-z0-9\u00C0-\u024F\u0400-\u04FF\u1EA0-\u1EF9]{2}/.test(para)) {
         let line = '', w = 0, lineStart = paraStart;
         paraChars.forEach((ch, idx) => {
           const adv = advOf(ch);
@@ -287,11 +292,11 @@ export class TMPText {
         paraStart += paraChars.length;
         continue;
       }
-      const tokens = para.match(/([ \u00a0]+|[^\s\u3000-\u9FFF]+|[\u3000-\u9FFF])/g) || [];
+      const tokens = para.match(/([ \t]+|(?:[^\s\u3000-\u9FFF]|[\u00a0\u202f])+|[\u3000-\u9FFF]|[\s])/g) || [];
       let line = '', lineStart = paraStart, pos = paraStart;
       for (const tok of tokens) {
         const tokLen = [...tok].length;
-        const isSpace = /^[ \u00a0]+$/.test(tok);
+        const isSpace = /^[ \t]+$/.test(tok);
         if (isSpace) {
           if (!line) { pos += tokLen; lineStart = pos; continue; }
           if (widthOf(line + tok) <= this.w + 0.5) { line += tok; pos += tokLen; continue; }
@@ -301,7 +306,7 @@ export class TMPText {
         }
         const cand = line + tok;
         if (line && widthOf(cand) > this.w + 0.5) {
-          const trimmed = line.replace(/[ \u00a0]+$/, '');
+          const trimmed = line.replace(/[ \t]+$/, '');
           lines.push(trimmed); starts.push(lineStart);
           line = ''; lineStart = pos;
         }
@@ -320,7 +325,7 @@ export class TMPText {
         }
         pos += tokLen;
       }
-      lines.push(line.replace(/[ \u00a0]+$/, ''));
+      lines.push(line.replace(/[ \t]+$/, ''));
       starts.push(lineStart);
       paraStart += paraChars.length;
     }

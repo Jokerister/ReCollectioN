@@ -410,6 +410,7 @@ class TestCheckViFallbacksAndScenarios(unittest.TestCase):
             self.assertTrue(any("Không tìm thấy thư mục kịch bản Nhật gốc" in w for w in warnings2), warnings2)
 
 
+@unittest.skipUnless(vi_common.GLOSSARY.exists(), "Requires optional content/i18n/vi/GLOSSARY.md")
 class TestViCommonGlossaryAndTerms(unittest.TestCase):
     def test_longest_first_term_masking(self) -> None:
         hits_half_elf = vi_common.scan_scene_terms(["ハーフエルフの少女だ"])

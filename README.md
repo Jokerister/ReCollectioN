@@ -12,14 +12,15 @@ Download the latest build for your platform from the **[Download Page](https://j
 
 ---
 
-## What’s new in v0.7.1
+## What’s new in v0.7.2
 
-- **Home screen dialogue box fix:** Fixed the Modern Home menu covering the character speech balloon, centered the balloon cleanly between the left menu and right buttons regardless of autosave state (`std` and `wide`), moved the narrow Android `9:16` Modern Home balloon to the clear lower-center area, clamped the narrow Classic Home balloon inside the stage edge, and raised balloon z-order above the menu chrome.
-- **Unified `v0.7.1` versioning:** Windows, Android (`versionCode 28`), macOS, Linux / Steam Deck, and Browser releases now all share `0.7.1`.
+- **Lettering, font & word-wrap fixes:** Fixed full-width curly quote spacing (`‘’“”`) on `SEGA_MatisseN_v2-B`, added missing `☰`/`↶` and symbol glyph fallbacks across base Japanese fonts, and fixed French narrow no-break space (`\u202f`) preservation & non-breaking word wrapping in `unityui.js`.
+- **6-language localization QA polish:** Realigned **50 shifted Spanish gallery card titles** in `es/data.json`, removed a stray JS comment key for exact 6-language `data.json` parity (`6,472` strings), fixed **75** French `Effacer` → `Terminer` unlock conditions and English leaks, cleaned Portuguese/Russian/Spanish/English/Vietnamese typos and unbalanced quotes, and normalized 194 full-width parentheses.
+- **Unified `v0.7.2` versioning:** Windows, Android (`versionCode 29`), macOS, Linux / Steam Deck, and Browser releases now all share `0.7.2`.
+- **Home screen dialogue box fix (from `v0.7.1`):** Fixed the Modern Home menu covering the character speech balloon, centered the balloon cleanly across `std`/`wide`, moved the narrow Android `9:16` Modern Home balloon to the clear lower-center area, clamped narrow Classic Home inside the stage edge, and raised balloon z-order above menu chrome.
 - **Game base `v1.3.0` support:** Upgraded support to Kumiko7 `rezelos-port` **v1.3.0** with ported CLUT reverse-lighting, black-fog prewarm, and Live2D `partDefaults` fixes, plus automatic launcher base upgrades and cleanup of superseded base folders.
 - **Vietnamese (`VI`) localization (7 languages total):** Added a community-contributed Vietnamese translation covering all **724 playable sections**, menus, gallery, and subtitles (translated directly from Japanese), rebuilt `LatinCyr` bitmap font atlases (`424` glyphs including Vietnamese diacritics and vector `♪`/`♫`), and responsive 7-language UI sizing across desktop and mobile.
-- **6-language QA pass (`EN · RU · ES · FR · PT`):** Fixed Latin-in-Cyrillic typos, foreign-script leaks (Hangul, Bengali, Georgian), NFD/combining marks, missing punctuation fallbacks, 6,072 untranslated speaker names, 547 speaker echoes, chapter title lookups, and overly long choice buttons.
-- **In-launcher changelog:** Windows, Android, macOS, and Linux launchers now display an expandable `v0.7.1` changelog card in all 7 languages.
+- **In-launcher changelog:** Windows, Android, macOS, and Linux launchers now display an expandable `v0.7.2` changelog card in all 7 languages.
 
 [Report a translation or viewer issue](https://github.com/Jokerister/ReCollectioN/issues) with the language, chapter, and a screenshot or line number.
 
@@ -57,12 +58,12 @@ Download the latest build for your platform from the **[Download Page](https://j
 > Your installed game, settings, and save profile live in the `Local/` folder next to `ReCollectioN.exe`. Keep `Local/` with the executable if you move the folder.
 
 > [!NOTE]
-> The v0.7.1 Windows launcher is unsigned. Windows SmartScreen may report an unknown publisher. Download from this repository's Releases page and compare the ZIP with its `.zip.sha256` file to verify that it matches the published archive. You can also use the cross-platform browser edition below with your security settings in place.
+> The v0.7.2 Windows launcher is unsigned. Windows SmartScreen may report an unknown publisher. Download from this repository's Releases page and compare the ZIP with its `.zip.sha256` file to verify that it matches the published archive. You can also use the cross-platform browser edition below with your security settings in place.
 
 ### Cross-Platform Browser Edition (Windows)
 
 1. Install [Node.js](https://nodejs.org/) if needed.
-2. Download [`ReCollectioN-0.7.1-macOS-Linux-Browser.zip`](https://github.com/Jokerister/ReCollectioN/releases/download/v0.7.1/ReCollectioN-0.7.1-macOS-Linux-Browser.zip) and extract the entire ZIP.
+2. Download [`ReCollectioN-0.7.2-macOS-Linux-Browser.zip`](https://github.com/Jokerister/ReCollectioN/releases/download/v0.7.2/ReCollectioN-0.7.2-macOS-Linux-Browser.zip) and extract the entire ZIP.
 3. Run `Play-in-browser.bat`. On first launch, enter the path to your local extracted game data folder (`viewer/public`). The path is remembered automatically for future launches.
 4. Keep the terminal window open while playing.
 
@@ -83,7 +84,7 @@ The cross-platform bundle includes the viewer and translation. Saves are stored 
 ### Cross-Platform Browser Edition (macOS — Node.js)
 
 1. Install [Node.js](https://nodejs.org/) *(or `brew install node`)* and **Google Chrome** or **Firefox**.
-2. Download [`ReCollectioN-0.7.1-macOS-Linux-Browser.zip`](https://github.com/Jokerister/ReCollectioN/releases/download/v0.7.1/ReCollectioN-0.7.1-macOS-Linux-Browser.zip) and extract it to any folder.
+2. Download [`ReCollectioN-0.7.2-macOS-Linux-Browser.zip`](https://github.com/Jokerister/ReCollectioN/releases/download/v0.7.2/ReCollectioN-0.7.2-macOS-Linux-Browser.zip) and extract it to any folder.
 3. Double-click **`Play-on-macOS.command`**.
    - *macOS 12–14*: if blocked on first launch, **Right-click → Open** once.
    - *macOS 15 Sequoia+*: click **Done** on the warning, open **System Settings → Privacy & Security → Open Anyway**, or run `xattr -d com.apple.quarantine Play-on-macOS.command` once in Terminal.
@@ -92,7 +93,7 @@ The cross-platform bundle includes the viewer and translation. Saves are stored 
 ### Cross-Platform Browser Edition (Linux & Steam Deck — Node.js)
 
 1. Install **Node.js** and a browser (`google-chrome`, `chromium`, `brave`, `microsoft-edge`, or `firefox`; Flatpak browsers are auto-detected too).
-2. Download and extract [`ReCollectioN-0.7.1-macOS-Linux-Browser.zip`](https://github.com/Jokerister/ReCollectioN/releases/download/v0.7.1/ReCollectioN-0.7.1-macOS-Linux-Browser.zip).
+2. Download and extract [`ReCollectioN-0.7.2-macOS-Linux-Browser.zip`](https://github.com/Jokerister/ReCollectioN/releases/download/v0.7.2/ReCollectioN-0.7.2-macOS-Linux-Browser.zip).
 3. Run **`./Play-on-Linux-SteamDeck.sh`** from a terminal *(or pass `--base /path/to/viewer/public`)* and provide the path to your local extracted `viewer/public` folder on first run.
 4. **Steam Deck Gaming Mode:** Add `Play-on-Linux-SteamDeck.sh` to Steam as a Non-Steam Game *(from Desktop Mode → Steam → Add a Non-Steam Game)*. When launched from Gaming Mode, it automatically opens a fullscreen Chromium `--app` window (close or exit cleanly via Steam's Stop/Exit button).
 
@@ -100,7 +101,7 @@ The cross-platform bundle includes the viewer and translation. Saves are stored 
 
 ## Quick Start (Android)
 
-1. Download **`ReCollectioN-Android-0.7.1.apk`** from **[Releases](https://github.com/Jokerister/ReCollectioN/releases)** *(requires **Android 8.0+** and an up-to-date **Android System WebView**; optionally verify the APK against `.apk.sha256`)*.
+1. Download **`ReCollectioN-Android-0.7.2.apk`** from **[Releases](https://github.com/Jokerister/ReCollectioN/releases)** *(requires **Android 8.0+** and an up-to-date **Android System WebView**; optionally verify the APK against `.apk.sha256`)*.
 2. Install the APK on your device. Installing a newer APK over an older ReCollectioN release keeps your installed game files and saves intact *(keep the same signing key across upgrades)*.
 3. Open **ReCollectioN**, import your local `viewer/public` folder via **More ▾ → Choose game folder**, and tap **Install** to apply the localization add-on. Setup runs in a foreground notification service with **Cancel** support.
 4. Tap **Play** once setup finishes — the game runs completely offline in Android WebView.
@@ -154,7 +155,7 @@ Requires Windows x64, **.NET 8 SDK**, **Node.js + npm**, **Python 3.10+** (`tool
 
 ```powershell
 python -m pip install -r tools/requirements.txt
-.\Build-Release.ps1 -Version 0.7.1
+.\Build-Release.ps1 -Version 0.7.2
 ```
 
 The build writes the Windows and browser ZIPs and their `.sha256` files into `out/`. The Windows ZIP bundles the launcher, translated add-on, release catalog, third-party notices, and standalone `7za.exe` with its source archive. The browser ZIP bundles the viewer, translated add-on, and the two readable launch scripts. No copyrighted game media or raw game data is stored in this repository.
@@ -164,7 +165,7 @@ The build writes the Windows and browser ZIPs and their `.sha256` files into `ou
 Requires **JDK 11+**, **Android SDK Platform & Build Tools 31**, and **Node.js + npm** *(see [android/README.md](android/README.md) for signing options)*:
 
 ```powershell
-.\android\Build-Debug.ps1 -ViewerVersion 0.7.1
+.\android\Build-Debug.ps1 -ViewerVersion 0.7.2
 ```
 
 Outputs `out\ReCollectioN-Android-<version>.apk` and its `.sha256` checksum.
