@@ -737,15 +737,18 @@ export class Shell {
     // centre, wrapped; the client cut longer text off (ellipsis), here it shrinks to its 20 minimum first (the lines are
     // transcripts of the voices, most 20-60 characters: the cell was laid out for 20).
     const nonJa = getLang() !== 'ja';
-    const BW = nonJa ? (wide ? 800 : narrow ? 580 : 680) : 457;
-    const BH = nonJa ? (wide ? 290 : 270) : 181;
-    const bx = nonJa ? (wide ? 140 : narrow ? 240 : 200) : (wide ? 235 : 253);
+    const menuCol = narrow ? 365 : 410;
+    const mainRight = x0 + 28 + menuCol;
+    const rightLeft = x0 + w - 213;
+    const BW = !classic && narrow ? (nonJa ? 900 : 580) : nonJa ? (wide ? 800 : narrow ? 580 : 680) : 457;
+    const BH = !classic && narrow ? (nonJa ? 270 : 195) : nonJa ? (wide ? 290 : 270) : 181;
+    let bx = nonJa ? (wide ? 140 : narrow ? 240 : 200) : (wide ? 235 : 253);
+    bx = Math.max(bx, x0 + BW / 2 + 16);
     const by = nonJa ? (wide ? 500 : 510) : 555;
     const balloon = new PIXI.Container();
-    const balloonX = this.saves.auto && (nonJa || !wide)
-      ? (wide ? 520 : narrow ? 560 : nonJa ? 680 : 570)
-      : (narrow ? FW / 2 : FW / 2 - 80);
-    balloon.position.set(classic ? bx : balloonX, classic ? by : by - 70);
+    const balloonX = narrow ? FW / 2 : wide ? 520 : Math.round((mainRight + rightLeft) / 2);
+    const balloonY = narrow ? FH - 386 : by - 70;
+    balloon.position.set(classic ? bx : balloonX, classic ? by : balloonY);
     balloon.addChild(imgAt('base_balloon_01', 0, 0, BW, BH));
     const tw = nonJa ? BW - 132 : 380;
     const th = nonJa ? Math.round(BH * 0.72 - 32) : 112;
@@ -759,8 +762,8 @@ export class Shell {
       wrap: true,
       lineSpacing: nonJa ? 4 : 10,
     });
+    balloon.interactiveChildren = false;
     balloon.visible = false;
-    f.addChild(balloon);
     // root_balloon_l, the zoomed home's balloon (home_balloon_l): home_big_balloon sliced to 1050 wide and 237 high (its
     // minimum: padding 40 around txt_tell), its centre 386 above the bottom, the sprite twice (img_base and its inner
     // copy), the blur behind it 600 x 300 larger; txt_tell Matisse 40 (auto 18-40) in 880, left-aligned, line spacing 9;
@@ -782,8 +785,8 @@ export class Shell {
     });
     large.text = labelAt(large, '', 0, 0, { size: 40, min: nonJa ? 20 : 18, color: '#51505a', w: wide ? 1200 : narrow ? 800 : 880, h: LH - 80, align: 'left', wrap: true, lineSpacing: 9 });
     large.side = who => { tails[0].visible = who !== 1; tails[1].visible = who === 1; };
+    large.interactiveChildren = false;
     large.visible = false;
-    f.addChild(large);
     balloon.large = large;
     balloon.zoomed = () => !!screen.zoomed;
 
@@ -1137,6 +1140,8 @@ export class Shell {
       const right = x0 + w - 130;
       [opt, gal, zoomBtn, langBtn].forEach((v, i) => { v.scale.set(0.83); v.position.set(right, 180 + 159 * i); });
     }
+    // Keep speech balloons above menu chrome and below dialogs/zoom HUD
+    f.addChild(balloon, large);
 
     // Floating Hide-UI controls (always above character & tap colliders)
     const zoomHud = new PIXI.Container();
