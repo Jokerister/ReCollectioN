@@ -104,7 +104,7 @@ jobs:
 
   build-macos-dmg:
     needs: test-unix-launcher
-    runs-on: macos-15
+    runs-on: macos-15-intel
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-go@v5
