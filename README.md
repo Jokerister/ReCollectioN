@@ -19,7 +19,7 @@ Download the latest build for your platform from the **[Download Page](https://j
 - **Unified `v0.7.2` versioning:** Windows, Android (`versionCode 29`), macOS, Linux / Steam Deck, and Browser releases now all share `0.7.2`.
 - **Home screen dialogue box fix (from `v0.7.1`):** Fixed the Modern Home menu covering the character speech balloon, centered the balloon cleanly across `std`/`wide`, moved the narrow Android `9:16` Modern Home balloon to the clear lower-center area, clamped narrow Classic Home inside the stage edge, and raised balloon z-order above menu chrome.
 - **Game base `v1.3.0` support:** Upgraded support to Kumiko7 `rezelos-port` **v1.3.0** with ported CLUT reverse-lighting, black-fog prewarm, and Live2D `partDefaults` fixes, plus automatic launcher base upgrades and cleanup of superseded base folders.
-- **Vietnamese (`VI`) localization (7 languages total):** Added a community-contributed Vietnamese translation covering all **724 playable sections**, menus, gallery, and subtitles (translated directly from Japanese), rebuilt `LatinCyr` bitmap font atlases (`424` glyphs including Vietnamese diacritics and vector `♪`/`♫`), and responsive 7-language UI sizing across desktop and mobile.
+- **Vietnamese (`VI`) localization (7 languages total):** Added a Vietnamese translation contributed by [lethanhson69420-alt](https://github.com/lethanhson69420-alt) (QA-reviewed, font-built, and UI-fitted for ReCollectioN) covering all **724 playable sections**, menus, gallery, and subtitles (translated directly from Japanese), rebuilt `LatinCyr` bitmap font atlases (`424` glyphs including Vietnamese diacritics and vector `♪`/`♫`), and responsive 7-language UI sizing across desktop and mobile.
 - **In-launcher changelog:** Windows, Android, macOS, and Linux launchers now display an expandable `v0.7.2` changelog card in all 7 languages.
 
 [Report a translation or viewer issue](https://github.com/Jokerister/ReCollectioN/issues) with the language, chapter, and a screenshot or line number.
@@ -175,5 +175,7 @@ Outputs `out\ReCollectioN-Android-<version>.apk` and its `.sha256` checksum.
 ## Credits & Legal
 
 - Upstream story viewer and Live2D/asset pipeline by **[Kumiko7](https://github.com/Kumiko7)** ([rezelos-port](https://github.com/Kumiko7/rezelos-port)).
+- English anime clip subtitle references & optional HD video pack by **[fpqc](https://github.com/fpqc/rezero-lim-en)** (CC0-1.0).
+- Vietnamese localization contributed by **[lethanhson69420-alt](https://github.com/lethanhson69420-alt)**, with QA review, Vietnamese bitmap font atlas builds, UI layout sizing, and integration work done for ReCollectioN.
 - See [THIRD-PARTY.md](THIRD-PARTY.md) for bundled dependencies, font sources, and redistribution notices.
 - *Re:Zero − Starting Life in Another World: Lost in Memories* and its assets belong to their respective rights holders. **ReCollectioN** is an unofficial, non-commercial fan project; no copyrighted game assets are included in this repository, and the viewer runs exclusively using local game data supplied by the user.

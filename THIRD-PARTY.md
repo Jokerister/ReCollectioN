@@ -2,6 +2,7 @@
 
 - **rezelos-port** by **Kumiko7** provides the upstream story viewer and asset pipeline. [Upstream repository](https://github.com/Kumiko7/rezelos-port)
 - English anime clip subtitle references by **fpqc** ([rezero-lim-en](https://github.com/fpqc/rezero-lim-en), CC0-1.0).
+- Vietnamese localization base contributed by **[lethanhson69420-alt](https://github.com/lethanhson69420-alt)**; reviewed, QA-tested, and integrated into ReCollectioN with custom Vietnamese bitmap font atlases, UI layout sizing, and in-app fixes.
 - **Re:Zero Lost in Memories** and its original game content belong to their respective rights holders. No copyrighted game assets are stored in this repository; users provide their own local game files.
 - The viewer uses **PixiJS** and **pixi-live2d-display**. The base game supplies **Live2D Cubism Core** under its own terms. JavaScript dependency notices from the build are included in the Windows ZIP.
 - **7-Zip 26.06** by Igor Pavlov is included as its standalone command-line executable. It is licensed under the GNU LGPL and the terms in its included license file. The corresponding source archive is included beside the executable. [7-Zip project and source](https://www.7-zip.org/) · [7-Zip 26.06 release](https://github.com/ip7z/7zip/releases/tag/26.06)
