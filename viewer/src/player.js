@@ -88,7 +88,13 @@ export class Player extends EventTarget {
     this.heldPanel = null;                   // the bubble kept up through the next line's wipe-out
     this.arrowStop = null;                   // stops the bouncing next-page arrow loop
     this.pendingRoute = null;                // route-change toast text after a route choice
+    this.uiMode = 0;                         // 0: full UI, 1: dialogue bubble only, 2: art only (all UI & bubble hidden)
+    this._pointsAllowed = false;
+    this._movieActive = false;
   }
+
+  get uiHidden() { return this.uiMode === 2; }
+  set uiHidden(v) { this.setUiMode(v ? 2 : 0); }
 
   async init() {
     this.B = await (await fetch('/ui/behaviour.json')).json();
@@ -141,6 +147,9 @@ export class Player extends EventTarget {
         return {face,n,i};
       });
       this.updateKeys();
+      this.uiModeBtn = new PIXI.Container();
+      this.gui.view.addChild(this.uiModeBtn);
+      this.updateUiModeBtn();
     }
     this.choose = this.gui.find('root_choose');
     this.applyWideLayout();
@@ -176,7 +185,7 @@ export class Player extends EventTarget {
         this.openLog();
       } else if (dy > 130) {
         this.swallowTap = true;
-        this.toggleHideUi(true);
+        this.cycleUiMode();
       }
     });
     this.app.stage.on('pointerupoutside', clearSwipe);
@@ -295,7 +304,8 @@ export class Player extends EventTarget {
     }
     if(this.readKeys){
       this.readKeys.forEach(({n,i})=>{n.view.x=540+[-1.5,-.5,.5,1.5][i]*(wide?310:245);n.view.y=22});
-      this.updateLineTools()
+      this.updateLineTools();
+      this.updateUiModeBtn();
     }
     const band = this.choose?.find('slider_base')?.find('img_base');
     if (band?.image && band._origBandX != null) {
@@ -305,12 +315,97 @@ export class Player extends EventTarget {
     if (this.subtitle?.layout) this.subtitle.layout(narrow);
   }
 
+  setUiMode(mode) {
+    const next = ((Number(mode) || 0) % 3 + 3) % 3;
+    this.uiMode = next;
+    this.applyUiMode();
+    return next;
+  }
+
+  cycleUiMode() {
+    return this.setUiMode((this.uiMode + 1) % 3);
+  }
+
+  applyUiMode() {
+    if (!this.gui) return;
+    this.gui.view.visible = this.uiMode !== 2;
+    this.pointRoot?.show(this._pointsAllowed && this.uiMode === 0);
+    this.menu?.show(!this._movieActive && this.uiMode === 0);
+    if (this.lineToolBtns) this.lineToolBtns.visible = this.uiMode === 0;
+    this.updateUiModeBtn();
+  }
+
   toggleHideUi(force = null) {
     if (!this.gui) return false;
-    const next = force === null ? !this.uiHidden : !!force;
-    this.uiHidden = next;
-    this.gui.view.visible = !next;
-    return next;
+    if (force === null) {
+      this.cycleUiMode();
+    } else {
+      this.setUiMode(force ? 2 : 0);
+    }
+    return this.uiMode !== 0;
+  }
+
+  updateUiModeBtn() {
+    const btn = this.uiModeBtn;
+    if (!btn) return;
+    btn.visible = !this._movieActive && !this.pendingChoice && this.uiMode !== 2;
+    if (!btn.visible) return;
+    const { wide, narrow, x0, w } = getVis();
+    const clean = this.uiMode === 1;
+    const bw = clean ? 186 : (narrow ? 168 : 168);
+    const bh = clean ? 66 : (narrow ? 74 : 112);
+    btn.removeChildren().forEach(c => c.destroy({ children: true }));
+    btn._hit = { w: bw / 2 + 10, h: bh / 2 + 10 };
+    if (clean) {
+      const rightEdge = wide ? Math.min(x0 + w, 1260) : (x0 + w);
+      btn.position.set(rightEdge - bw / 2 - 22, 1846);
+      btn.alpha = 0.54;
+    } else if (narrow) {
+      btn.position.set(x0 + w - bw / 2 - 22, 1678);
+      btn.alpha = 0.92;
+    } else {
+      btn.position.set(wide ? 1246 : 1144, 1812);
+      btn.alpha = 0.96;
+    }
+    btn.addChild(facet(bw, bh, clean));
+    const col = clean ? 0xffe69c : 0xf4eaff;
+    const g = new PIXI.Graphics().lineStyle(3.6, col);
+    if (clean) {
+      // Slashed eye icon: next tap hides text & bubble too (pure art)
+      g.moveTo(-16, 0).quadraticCurveTo(0, -13, 16, 0).quadraticCurveTo(0, 13, -16, 0);
+      g.beginFill(col).drawCircle(0, 0, 4.2).endFill();
+      g.lineStyle(4, col).moveTo(-15, 13).lineTo(15, -13);
+    } else {
+      // Open eye icon: next tap enters dialogue-only mode (hides UI chrome)
+      g.moveTo(-18, 0).quadraticCurveTo(0, -14, 18, 0).quadraticCurveTo(0, 14, -18, 0);
+      g.beginFill(col).drawCircle(0, 0, 5.2).endFill();
+    }
+    // Three tiny state indicator dots along the top edge (● ○ ○ in mode 0, ○ ● ○ in mode 1)
+    const dots = new PIXI.Graphics();
+    for (let idx = 0; idx < 3; idx++) {
+      const active = idx === this.uiMode;
+      dots.beginFill(active ? 0xffe69c : 0xdcccf7, active ? 0.96 : 0.35)
+        .drawCircle((idx - 1) * 14, -bh / 2 + 11, active ? 3.5 : 2.6).endFill();
+    }
+    btn.addChild(dots);
+    if (clean || narrow) {
+      g.position.set(-bw / 2 + 34, 4);
+      g.scale.set(0.82);
+      btn.addChild(g);
+      const txt = label(t(clean ? 'shell_ui_hide_all' : 'shell_ui_hide'), {
+        font: 'DB', size: 25, min: 15, w: bw - 64, h: 38, align: 'center', color: clean ? '#fff1bc' : '#faf7ff',
+      });
+      txt.view.position.set(-bw / 2 + 54, -15);
+      btn.addChild(txt.view);
+    } else {
+      g.position.set(0, -14);
+      btn.addChild(g);
+      const txt = label(t('shell_ui_hide'), {
+        font: 'DB', size: 30, min: 16, w: bw - 22, h: 42, color: '#faf7ff',
+      });
+      txt.view.position.set(-(bw - 22) / 2, 4);
+      btn.addChild(txt.view);
+    }
   }
 
   replayVoice() {
@@ -340,18 +435,22 @@ export class Player extends EventTarget {
     if(!this.readKeys)return
     if(this.lineTools)this.lineTools.destroy({children:true})
     this.lineTools=null
+    this.lineToolBtns=null
     const panel=this.activePanel, tell=panel?.find('txt_tell')
     if(!this.currentLine||!tell?.text||!panel.find('txt_name')?.text)return
     const tools=this.lineTools=new PIXI.Container()
     tell.view.addChild(tools)
     tools.position.set(tell.text.w-300,-81)
+    const btns=this.lineToolBtns=new PIXI.Container()
+    btns.visible=this.uiMode===0
+    tools.addChild(btns)
     const ja=getLang()==='ja'
     if(!ja){
       const jp=crystal(new PIXI.Container(),124,52,this.dualLine?'JP  ON':'JP  OFF',25,this.dualLine)
-      jp.position.set(62,26); tools.addChild(jp)
+      jp.position.set(62,26); btns.addChild(jp)
     }
     const voice=crystal(new PIXI.Container(),148,52,localLabel('Повтор','Replay','再生','Repetir','Rejouer','Repetir','Nghe lại'),26)
-    voice.position.set(210,26);tools.addChild(voice)
+    voice.position.set(210,26);btns.addChild(voice)
     if(!ja && this.dualLine && !this.peeking && this.currentLine.msg_text){
       const w=tell.text.w
       const sub=label(this.currentLine.msg_text,{font:'M',w:w-32,h:100,size:26,min:14,wrap:true,color:'#faf3ff'})
@@ -378,7 +477,7 @@ export class Player extends EventTarget {
   }
 
   refreshLocale() {
-    this.updateKeys(); this.updateLineTools();
+    this.updateKeys(); this.updateLineTools(); this.updateUiModeBtn();
     const pointKeys = ['adv_knowledge_txt', 'adv_bravery_txt', 'adv_easy_going_txt', 'adv_charm_txt'];
     this.pointNodes?.forEach((n, i) => n.find('txt_title')?.text?.set(t(pointKeys[i])));
     this.btnMenu?.find('txt_title')?.text?.set(t('adv_menu_btn_txt'));
@@ -513,7 +612,13 @@ export class Player extends EventTarget {
     if (this.backlog?.isOpen) return;                // the backlog takes its own input (backlog.js)
     if (this.blockInput?.()) return;                 // play mode: a shell screen or dialog is up (shell/shell.js)
     if (e.data.button === 2 || e.data.button === 1) return;
-    if (this.uiHidden) { this.toggleHideUi(false); return; }
+    if (this.uiHidden) { this.setUiMode(0); return; }
+    if (this.uiModeBtn?.visible && !this.pendingChoice && !this._movieActive && this.uiModeBtn._hit) {
+      if (Math.abs(p.x - this.uiModeBtn.x) <= this.uiModeBtn._hit.w && Math.abs(p.y - this.uiModeBtn.y) <= this.uiModeBtn._hit.h) {
+        this.cycleUiMode();
+        return;
+      }
+    }
     const isMobile = document.body.classList.contains('android');
     if(this.readKeys && this.menu.view.visible && p.y>1734 && !this.pendingChoice){
       for(const {n,i} of this.readKeys)if(n.view.visible && Math.abs(p.x-n.view.x)<116){
@@ -522,7 +627,7 @@ export class Player extends EventTarget {
       return;
     }
     const tools=this.lineTools;
-    if(tools?.visible && this.activePanel?.view.visible && !this.pendingChoice){
+    if(tools?.visible && this.lineToolBtns?.visible && this.activePanel?.view.visible && !this.pendingChoice){
       const q=e.data.getLocalPosition(tools);
       if(q.x>=0 && q.x<288 && q.y>=-10 && q.y<65){
         if(q.x>=135)return this.replayVoice();
@@ -613,7 +718,8 @@ export class Player extends EventTarget {
     this.activePanel = null;this.updateLineTools();
     this.lastVoice = null;
     this._replayingVoice = null;
-    if (this.uiHidden) this.toggleHideUi(false);
+    this._movieActive = false;
+    if (this.uiMode !== 0) this.setUiMode(0);
     setSkipping(false);
     this.syncWakeLock();
     this.lineUp = this.skipLine = false;
@@ -697,7 +803,8 @@ export class Player extends EventTarget {
     if (opts.resume) this.scene = line._src?.scene ?? null;
     let last = null;
     this.btnMenu?.show(section.id >= 1000 || this.menuAlways);      // MENU: chapters, not the prologue (play mode: always)
-    this.pointRoot.show(section.id >= 1000);                         // points: chapters only
+    this._pointsAllowed = section.id >= 1000;                        // points: chapters only
+    this.applyUiMode();
     // the values carried into the section, as read from the recording when known
     // (own points: opts.points carried in from the previous section or a choice; else the recording's value at the start line,
     // the latest reading at or before it in file order)
@@ -1395,6 +1502,7 @@ export class Player extends EventTarget {
   // still pick by key while nothing is held. Resolves with { pick, stopGlow } (stopGlow null when picked by key: the caller
   // then plays the whole press and drag).
   holdChoice({ token, press, select, getSelected, anim, slider, handle, moveHandle, startBanner, isLocked = () => false }) {
+    if (this.uiHidden) this.setUiMode(0);
     return new Promise(resolve => {
       const stage = this.app.stage;
       const at = e => e.data.getLocalPosition(this.gui.view);
@@ -1403,6 +1511,7 @@ export class Player extends EventTarget {
         stage.off('pointerdown', down); stage.off('pointermove', move);
         stage.off('pointerup', up); stage.off('pointerupoutside', up); stage.off('pointercancel', cancel);
         this.pendingChoice = null;
+        this.updateUiModeBtn();
       };
       const done = (pick, glow) => { off(); resolve({ pick, stopGlow: glow }); };
       // keys (main.js), and stop() (a new token: the scene, the pressed card with it, is being cleared)
@@ -1412,6 +1521,7 @@ export class Player extends EventTarget {
         if (isLocked(side)) { this.stage.playSe?.('key_try01'); return; }      // a key: a locked option is not picked
         done(side, null);
       };
+      this.updateUiModeBtn();
       const down = e => {
         if (hold || busy || e.data.button === 2 || this.backlog?.isOpen || this.blockInput?.()) return;
         const p = at(e);
@@ -1813,7 +1923,8 @@ export class Player extends EventTarget {
     const subText = this.subtitle ||= this.makeSubtitle();
     subText.set('');
     this.cmds.coverAll(false);
-    this.menu.show(false);                       // the game hides LOG/AUTO/SPEED during clips
+    this._movieActive = true;
+    this.applyUiMode();                          // the game hides LOG/AUTO/SPEED during clips
     try {
       await this.cmds.run(line, 1, token);         // Movie_Init: card in, command[1], then the clip
       if (token !== this.token) return null;
@@ -1870,7 +1981,8 @@ export class Player extends EventTarget {
       return this.nextOf(line, 0);
     } finally {
       subText.set('');
-      this.menu.show(true);
+      this._movieActive = false;
+      this.applyUiMode();
     }
   }
 

@@ -45,10 +45,10 @@
     inset: -24px;
     z-index: 0;
     background:
-      radial-gradient(ellipse 68% 54% at 24% 26%, rgba(168, 92, 198, 0.36) 0%, transparent 66%),
-      radial-gradient(ellipse 62% 52% at 78% 30%, rgba(245, 186, 219, 0.24) 0%, transparent 64%),
-      radial-gradient(ellipse 56% 48% at 50% 62%, rgba(246, 207, 126, 0.14) 0%, transparent 68%),
-      radial-gradient(ellipse 88% 72% at 50% 42%, rgba(74, 41, 112, 0.65) 0%, rgba(21, 13, 36, 0.94) 72%, #0c0916 100%);
+      radial-gradient(ellipse 68% 54% at 24% 26%, rgba(168, 92, 198, 0.34) 0%, transparent 66%),
+      radial-gradient(ellipse 62% 52% at 78% 28%, rgba(124, 188, 238, 0.24) 0%, transparent 64%),
+      radial-gradient(ellipse 56% 48% at 50% 62%, rgba(246, 207, 126, 0.19) 0%, transparent 68%),
+      radial-gradient(ellipse 88% 72% at 50% 42%, rgba(56, 38, 108, 0.68) 0%, rgba(18, 14, 38, 0.94) 72%, #0c0916 100%);
     filter: blur(28px) saturate(1.15);
     transform: scale(1.08);
     animation: bg-drift 28s ease-in-out infinite alternate;
@@ -102,6 +102,43 @@
   .glints span:nth-child(4) { left: 85%; top: 36%; animation-delay: 3.7s; width: 5px; height: 5px; }
   .glints span:nth-child(5) { left: 50%; top: 12%; animation-delay: 4.8s; width: 4px; height: 4px; }
 
+  #snow-canvas {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+    pointer-events: none;
+    transition: opacity 0.35s ease;
+  }
+  #snow-canvas.snow-off { opacity: 0; }
+
+  .holiday-garland {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 34px;
+    z-index: 2;
+    pointer-events: none;
+    overflow: hidden;
+  }
+  .holiday-garland svg {
+    width: 100%;
+    height: 100%;
+    display: block;
+  }
+  .holiday-garland .bulb {
+    animation: holiday-twinkle 3.8s ease-in-out infinite;
+  }
+  .holiday-garland .b2 { animation-delay: 0.9s; animation-duration: 4.4s; }
+  .holiday-garland .b3 { animation-delay: 1.8s; animation-duration: 3.5s; }
+  .holiday-garland .b4 { animation-delay: 2.6s; animation-duration: 4.8s; }
+
+  @keyframes holiday-twinkle {
+    0%, 100% { opacity: 0.55; }
+    50% { opacity: 1; }
+  }
   @keyframes bg-drift {
     from { transform: scale(1.04) translate3d(0, 0, 0); }
     to { transform: scale(1.09) translate3d(0, -10px, 0); }
@@ -112,15 +149,15 @@
   }
   @media (prefers-reduced-motion: reduce) {
     body { opacity: 1; transition: none; }
-    .backdrop-fallback, .backdrop, .glints span { animation: none; }
-    .backdrop { transition: none; }
+    .backdrop-fallback, .backdrop, .glints span, .holiday-garland .bulb { animation: none; }
+    .backdrop, #snow-canvas { transition: none; }
   }
 
   /* Header bar */
   header {
     position: relative;
-    z-index: 2;
-    padding: calc(18px + env(safe-area-inset-top, 0px)) max(clamp(18px, 4vw, 38px), env(safe-area-inset-right, 0px)) 0 max(clamp(18px, 4vw, 38px), env(safe-area-inset-left, 0px));
+    z-index: 3;
+    padding: calc(22px + env(safe-area-inset-top, 0px)) max(clamp(18px, 4vw, 38px), env(safe-area-inset-right, 0px)) 0 max(clamp(18px, 4vw, 38px), env(safe-area-inset-left, 0px));
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -181,6 +218,21 @@
   .music-btn .icon-off { display: none; }
   .music-btn.muted .icon-on { display: none; }
   .music-btn.muted .icon-off { display: block; }
+  .snow-btn {
+    color: #bfe6ff;
+    border-color: rgba(168, 224, 255, 0.34);
+    box-shadow: 0 0 12px rgba(168, 224, 255, 0.14);
+  }
+  .snow-btn:hover {
+    color: #fff;
+    background: rgba(54, 84, 128, 0.65);
+    border-color: rgba(205, 238, 255, 0.6);
+  }
+  .snow-btn.muted {
+    color: rgba(211, 194, 230, 0.48);
+    border-color: rgba(226, 198, 245, 0.22);
+    box-shadow: none;
+  }
 
   .lang-pills {
     display: inline-flex;
@@ -263,12 +315,12 @@
     height: 1px;
     background: linear-gradient(90deg, transparent, rgba(246, 207, 126, 0.65), transparent);
   }
-  .divider span {
-    width: 7px;
-    height: 7px;
-    transform: rotate(45deg);
-    background: var(--gold);
-    box-shadow: 0 0 12px rgba(246, 207, 126, 0.8);
+  .divider .snowflake-gem {
+    width: 16px;
+    height: 16px;
+    color: var(--gold);
+    filter: drop-shadow(0 0 8px rgba(246, 207, 126, 0.75));
+    flex-shrink: 0;
   }
   .edition {
     margin: 0;
@@ -276,6 +328,23 @@
     letter-spacing: 0.18em;
     color: var(--gold);
     text-shadow: 0 0 22px rgba(246, 207, 126, 0.5), 0 4px 18px rgba(8, 4, 18, 0.95);
+  }
+  .holiday-tag {
+    margin: 8px auto 0;
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 4px 12px;
+    border-radius: 999px;
+    font: 600 11px/1.2 "Segoe UI", sans-serif;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: #f4ecff;
+    background: linear-gradient(135deg, rgba(168, 224, 255, 0.14), rgba(246, 207, 126, 0.14));
+    border: 1px solid rgba(215, 238, 255, 0.30);
+    box-shadow: 0 0 18px rgba(168, 224, 255, 0.14);
+    max-width: 100%;
+    text-align: center;
   }
 
   /* Frosted control card */
@@ -285,9 +354,11 @@
     border-radius: 18px;
     background: var(--card-bg);
     border: 1px solid var(--card-border);
+    border-top-color: rgba(215, 238, 255, 0.36);
     box-shadow:
       0 24px 60px rgba(5, 3, 12, 0.72),
-      inset 0 1px 0 rgba(255, 242, 255, 0.14);
+      inset 0 1px 0 rgba(220, 242, 255, 0.24),
+      inset 0 16px 32px -24px rgba(180, 226, 255, 0.16);
     backdrop-filter: blur(18px) saturate(1.18);
   }
 
@@ -299,6 +370,8 @@
   @media (max-width: 560px) {
     .chips { grid-template-columns: 1fr; }
     .brand-tag span { display: none; }
+    .holiday-garland { height: 24px; }
+    .holiday-tag { font-size: 10px; letter-spacing: 0.06em; padding: 4px 10px; }
     .actions button { min-height: 44px; flex: 1 1 auto; text-align: center; }
     .lang-pills button { padding: 6px 8px; font-size: 11px; letter-spacing: 0.03em; }
   }
@@ -667,10 +740,38 @@
 <div class="backdrop" aria-hidden="true"></div>
 <div class="vignette" aria-hidden="true"></div>
 <div class="glints" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+<canvas id="snow-canvas" aria-hidden="true"></canvas>
+<div class="holiday-garland" aria-hidden="true">
+  <svg viewBox="0 0 1200 34" preserveAspectRatio="none">
+    <path d="M0,4 Q300,26 600,6 Q900,26 1200,4" fill="none" stroke="rgba(210,185,120,0.42)" stroke-width="1.3"/>
+    <path d="M0,10 Q200,28 400,8 Q600,28 800,8 Q1000,28 1200,10" fill="none" stroke="rgba(130,196,170,0.34)" stroke-width="1"/>
+    <circle class="bulb b1" cx="68" cy="13" r="3.4" fill="#ffd98a"/>
+    <circle class="bulb b2" cx="174" cy="19" r="3.0" fill="#ff7b9c"/>
+    <circle class="bulb b3" cx="272" cy="17" r="3.2" fill="#a8e6ff"/>
+    <circle class="bulb b4" cx="372" cy="12" r="3.0" fill="#6de3a6"/>
+    <circle class="bulb b2" cx="468" cy="18" r="3.4" fill="#ffd98a"/>
+    <circle class="bulb b1" cx="556" cy="19" r="2.9" fill="#ff7b9c"/>
+    <circle class="bulb b3" cx="648" cy="18" r="3.2" fill="#a8e6ff"/>
+    <circle class="bulb b4" cx="748" cy="13" r="3.0" fill="#6de3a6"/>
+    <circle class="bulb b1" cx="848" cy="18" r="3.4" fill="#ffd98a"/>
+    <circle class="bulb b2" cx="946" cy="19" r="3.0" fill="#ff7b9c"/>
+    <circle class="bulb b3" cx="1044" cy="16" r="3.2" fill="#a8e6ff"/>
+    <circle class="bulb b4" cx="1136" cy="11" r="3.0" fill="#6de3a6"/>
+  </svg>
+</div>
 
 <header>
   <div class="brand-tag"><i class="gem"></i><span>Re:Zero Lost in Memories</span></div>
   <div class="header-controls">
+    <button type="button" id="snow-toggle" class="music-btn snow-btn" aria-label="Hide snowfall" aria-pressed="true" title="Hide snowfall">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <line x1="12" y1="2.5" x2="12" y2="21.5"></line>
+        <line x1="3.8" y1="7.2" x2="20.2" y2="16.8"></line>
+        <line x1="20.2" y1="7.2" x2="3.8" y2="16.8"></line>
+        <polyline points="9.5 4.8 12 7.2 14.5 4.8"></polyline>
+        <polyline points="9.5 19.2 12 16.8 14.5 19.2"></polyline>
+      </svg>
+    </button>
     <button type="button" id="music-toggle" class="music-btn" aria-label="Mute music" aria-pressed="true" title="Mute music" hidden>
       <svg class="icon-on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
         <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
@@ -699,8 +800,16 @@
 <main>
   <div class="hero">
     <h1><b>Re:</b>Zero <small>Lost in Memories</small></h1>
-    <div class="divider" aria-hidden="true"><span></span></div>
+    <div class="divider" aria-hidden="true">
+      <svg class="snowflake-gem" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <line x1="12" y1="2" x2="12" y2="22"></line>
+        <line x1="3.3" y1="7" x2="20.7" y2="17"></line>
+        <line x1="20.7" y1="7" x2="3.3" y2="17"></line>
+        <circle cx="12" cy="12" r="2.2" fill="currentColor" stroke="none"></circle>
+      </svg>
+    </div>
     <p class="edition">ReCollectioN</p>
+    <p class="holiday-tag" id="holiday-tag"><span aria-hidden="true">❄</span><span id="holiday-text">Happy Holidays &amp; New Year</span><span aria-hidden="true">✦</span></p>
   </div>
 
   <article>
@@ -788,16 +897,17 @@ const labels = {
     extractBase: 'Extracting game assets…', extractAddOn: 'Extracting the add-on…', extractLauncher: 'Updating the launcher…', extractHd: 'Unpacking HD videos…', verify: 'Verifying', download: 'Downloading',
     hdMovies: 'HD Videos',
     musicOn: 'Mute music', musicOff: 'Unmute music',
+    snowOn: 'Hide snowfall', snowOff: 'Show snowfall', holidayTag: 'Happy Holidays & New Year',
     more: 'More', resume: 'Resume after interruption', browser: 'Open in browser', storage: 'Storage', diagnostics: 'Diagnostics',
-    promoNew: 'NEW', noticeBadge: 'NOTICE', promoAndroid: 'Android version available (v0.7.2)', promoPc: 'Windows PC version is also available',
+    promoNew: 'NEW', noticeBadge: 'NOTICE', promoAndroid: 'Android version available (v0.7.3)', promoPc: 'Windows PC version is also available',
     promoAction: 'Download ↗', promoDismiss: 'Dismiss',
-    changelogSummary: 'What’s new in v0.7.2 — Lettering, font wrap & 6-language QA fixes',
+    changelogSummary: 'What’s new in v0.7.3 — 3-State Hide UI & Holiday Winter Theme',
     changelogToggle: 'Details ▾',
     changelogItems: [
-      'Fixed serif curly-quote kerning, missing ☰/↶ icons, and French narrow no-break space (\\u202f) wrapping.',
-      '6-language QA polish: realigned 50 Spanish gallery cards, fixed 75 French Effacer → Terminer & PT/RU/EN/VI typos.',
-      'Unified v0.7.2 version across Windows, Android, macOS, Linux/Steam Deck & Browser.',
-      'Includes v0.7.1/v0.7.0 updates: Home speech balloon fix, base v1.3.0, and complete Vietnamese (7 languages).',
+      '3-state in-game Hide UI button (plus H / swipe-down / Menu): Full UI → Dialogue Only (art + text bubble) → Art Only (no text/bubble).',
+      'Festive Christmas & New Year launcher with fairy lights and togglable snowfall, plus gentle parallax snow on the Home screen.',
+      'Unified v0.7.3 version across Windows, Android, macOS, Linux/Steam Deck & Browser.',
+      'Includes v0.7.2/v0.7.1/v0.7.0 updates: font & 6-language QA fixes, base v1.3.0, and complete Vietnamese (7 languages).',
     ],
   },
   ru: {
@@ -812,16 +922,17 @@ const labels = {
     extractBase: 'Распаковываем ресурсы игры…', extractAddOn: 'Распаковываем дополнение…', extractLauncher: 'Обновляем лаунчер…', extractHd: 'Распаковываем HD-видео…', verify: 'Проверяем', download: 'Загружаем',
     hdMovies: 'HD-видео',
     musicOn: 'Выключить музыку', musicOff: 'Включить музыку',
+    snowOn: 'Выключить снег', snowOff: 'Включить снег', holidayTag: 'С Новым годом и Рождеством',
     more: 'Дополнительно', resume: 'Продолжить после сбоя', browser: 'Открыть в браузере', storage: 'Хранилище', diagnostics: 'Диагностика',
-    promoNew: 'NEW', noticeBadge: 'ВАЖНО', promoAndroid: 'Доступна версия для Android (v0.7.2)', promoPc: 'Также доступна версия для ПК (Windows)',
+    promoNew: 'NEW', noticeBadge: 'ВАЖНО', promoAndroid: 'Доступна версия для Android (v0.7.3)', promoPc: 'Также доступна версия для ПК (Windows)',
     promoAction: 'Скачать ↗', promoDismiss: 'Скрыть',
-    changelogSummary: 'Что нового в v0.7.2 — Типографика, переносы и QA 6 языков',
+    changelogSummary: 'Что нового в v0.7.3 — 3 режима скрытия UI и новогодняя тема',
     changelogToggle: 'Подробнее ▾',
     changelogItems: [
-      'Исправлены кернинг кавычек, недостающие иконки ☰/↶ и неразрывные переносы во французском (\\u202f).',
-      'QA 6 языков: выровнены 50 карточек галереи (ES), 75 Effacer → Terminer (FR), опечатки в PT/RU/EN/VI.',
-      'Единая версия v0.7.2 для Windows, Android, macOS, Linux/Steam Deck и браузера.',
-      'Включает v0.7.1/v0.7.0: фикс облачка реплик, база v1.3.0 и полный вьетнамский (7 языков).',
+      '3-режимная кнопка скрытия UI в сценах (и H / свайп вниз / Меню): Весь UI → Только текст (арт + облачко) → Скрыть всё (чистый арт).',
+      'Праздничный новогодний лаунчер с гирляндой и отключаемым снегопадом, а также мягкий снег на главном экране игры.',
+      'Единая версия v0.7.3 для Windows, Android, macOS, Linux/Steam Deck и браузера.',
+      'Включает v0.7.2/v0.7.1/v0.7.0: фиксы шрифтов и QA 6 языков, базу v1.3.0 и полный вьетнамский (7 языков).',
     ],
   },
   ja: {
@@ -836,16 +947,17 @@ const labels = {
     extractBase: 'ゲームデータを展開中…', extractAddOn: '追加パックを展開中…', extractLauncher: 'ランチャーを更新中…', extractHd: 'HD動画を展開中…', verify: '確認中', download: 'ダウンロード中',
     hdMovies: 'HD動画',
     musicOn: 'BGMをオフ', musicOff: 'BGMをオン',
+    snowOn: '雪をオフ', snowOff: '雪をオン', holidayTag: 'メリークリスマス & ハッピーニューイヤー',
     more: 'その他', resume: '中断した場面から再開', browser: 'ブラウザーで開く', storage: 'ストレージ', diagnostics: '診断',
-    promoNew: 'NEW', noticeBadge: 'お知らせ', promoAndroid: 'Android版が利用可能（v0.7.2）', promoPc: 'Windows PC版も利用できます',
+    promoNew: 'NEW', noticeBadge: 'お知らせ', promoAndroid: 'Android版が利用可能（v0.7.3）', promoPc: 'Windows PC版も利用できます',
     promoAction: 'ダウンロード ↗', promoDismiss: '閉じる',
-    changelogSummary: 'v0.7.2 の更新内容 — 文字組み・フォント・6言語QA修正',
+    changelogSummary: 'v0.7.3 の更新内容 — 3段階UI非表示＆ホリデー冬テーマ',
     changelogToggle: '詳細 ▾',
     changelogItems: [
-      'セリフ引用符の間隔、不足アイコン（☰/↶）、フランス語の狭い改行なし空白（\\u202f）折り返しを修正。',
-      '6言語QA：スペイン語ギャラリー50枚のズレ修正、フランス語 Effacer → Terminer（75件）、誤字修正。',
-      'Windows・Android・macOS・Linux/Steam Deck・ブラウザー版の全プラットフォームを v0.7.2 に統一。',
-      'v0.7.1/v0.7.0 の全更新（ホーム吹き出し修正・ベース v1.3.0・ベトナム語対応の全7言語）を収録。',
+      'ストーリー中の3段階UI非表示ボタン（Hキー・下スワイプ・メニュー対応）：全UI → 会話のみ（イラスト＋吹き出し）→ 全非表示。',
+      'クリスマス＆新年仕様のランチャー（イルミネーション＋切替可能な降雪）とホーム画面の穏やかな雪エフェクトを追加。',
+      'Windows・Android・macOS・Linux/Steam Deck・ブラウザー版の全プラットフォームを v0.7.3 に統一。',
+      'v0.7.2/v0.7.1/v0.7.0 の全更新（フォント＆6言語QA修正・ベース v1.3.0・ベトナム語対応の全7言語）を収録。',
     ],
   },
   es: {
@@ -860,16 +972,17 @@ const labels = {
     extractBase: 'Extrayendo recursos del juego…', extractAddOn: 'Extrayendo el complemento…', extractLauncher: 'Actualizando el lanzador…', extractHd: 'Descomprimiendo videos HD…', verify: 'Verificando', download: 'Descargando',
     hdMovies: 'Videos HD',
     musicOn: 'Silenciar música', musicOff: 'Activar música',
+    snowOn: 'Ocultar nieve', snowOff: 'Mostrar nieve', holidayTag: '¡Felices Fiestas y Año Nuevo!',
     more: 'Más', resume: 'Reanudar tras interrupción', browser: 'Abrir en navegador', storage: 'Almacenamiento', diagnostics: 'Diagnóstico',
-    promoNew: 'NUEVO', noticeBadge: 'AVISO', promoAndroid: 'Versión Android disponible (v0.7.2)', promoPc: 'Versión para Windows PC también disponible',
+    promoNew: 'NUEVO', noticeBadge: 'AVISO', promoAndroid: 'Versión Android disponible (v0.7.3)', promoPc: 'Versión para Windows PC también disponible',
     promoAction: 'Descargar ↗', promoDismiss: 'Cerrar',
-    changelogSummary: 'Novedades de v0.7.2 — Tipografía, ajuste de texto y QA en 6 idiomas',
+    changelogSummary: 'Novedades de v0.7.3 — Ocultar UI en 3 modos y tema navideño',
     changelogToggle: 'Detalles ▾',
     changelogItems: [
-      'Corregido el espaciado de comillas serif, iconos ☰/↶ faltantes y saltos con espacio fino francés (\\u202f).',
-      'QA en 6 idiomas: 50 títulos de galería corregidos en español, 75 Effacer → Terminer en francés y erratas.',
-      'Versión unificada v0.7.2 en Windows, Android, macOS, Linux/Steam Deck y navegador.',
-      'Incluye v0.7.1/v0.7.0: globo de diálogo del inicio, base v1.3.0 y vietnamita completo (7 idiomas).',
+      'Botón en escena para ocultar la UI en 3 estados (también H / deslizar abajo / Menú): Toda la UI → Solo diálogo → Solo arte (sin texto/globo).',
+      'Lanzador festivo de Navidad y Año Nuevo con luces y nieve desactivable, además de suave nieve en la pantalla de inicio.',
+      'Versión unificada v0.7.3 en Windows, Android, macOS, Linux/Steam Deck y navegador.',
+      'Incluye v0.7.2/v0.7.1/v0.7.0: correcciones de fuentes y QA en 6 idiomas, base v1.3.0 y vietnamita completo (7 idiomas).',
     ],
   },
   fr: {
@@ -884,16 +997,17 @@ const labels = {
     extractBase: 'Extraction des ressources du jeu…', extractAddOn: 'Extraction du module…', extractLauncher: 'Mise à jour du lanceur…', extractHd: 'Décompression des vidéos HD…', verify: 'Vérification', download: 'Téléchargement',
     hdMovies: 'Vidéos HD',
     musicOn: 'Couper la musique', musicOff: 'Activer la musique',
+    snowOn: 'Masquer la neige', snowOff: 'Afficher la neige', holidayTag: 'Joyeuses Fêtes et Bonne Année',
     more: 'Plus', resume: 'Reprendre après interruption', browser: 'Ouvrir dans le navigateur', storage: 'Stockage', diagnostics: 'Diagnostics',
-    promoNew: 'NOUVEAU', noticeBadge: 'AVIS', promoAndroid: 'Version Android disponible (v0.7.2)', promoPc: 'Version Windows PC également disponible',
+    promoNew: 'NOUVEAU', noticeBadge: 'AVIS', promoAndroid: 'Version Android disponible (v0.7.3)', promoPc: 'Version Windows PC également disponible',
     promoAction: 'Télécharger ↗', promoDismiss: 'Fermer',
-    changelogSummary: 'Nouveautés v0.7.2 — Typographie, espaces insécables et QA 6 langues',
+    changelogSummary: 'Nouveautés v0.7.3 — Masquage UI à 3 états et thème des fêtes',
     changelogToggle: 'Détails ▾',
     changelogItems: [
-      'Correction des guillemets serif, icônes ☰/↶ manquantes et espaces fines insécables françaises (\\u202f).',
-      'QA 6 langues : 75 « Effacer » → « Terminer » (FR), 50 cartes réalignées (ES) et coquilles PT/RU/EN/VI.',
-      'Version unifiée v0.7.2 sur Windows, Android, macOS, Linux/Steam Deck et navigateur.',
-      'Inclut v0.7.1/v0.7.0 : correctif bulle d’accueil, base v1.3.0 et vietnamien complet (7 langues).',
+      'Bouton en jeu pour masquer l’UI en 3 états (H / glisser bas / Menu) : Toute l’UI → Dialogue seul → Art seul (sans texte ni bulle).',
+      'Lanceur festif de Noël & Nouvel An avec guirlande et neige désactivable, plus une douce neige sur l’écran d’accueil.',
+      'Version unifiée v0.7.3 sur Windows, Android, macOS, Linux/Steam Deck et navigateur.',
+      'Inclut v0.7.2/v0.7.1/v0.7.0 : correctifs polices & QA 6 langues, base v1.3.0 et vietnamien complet (7 langues).',
     ],
   },
   pt: {
@@ -908,16 +1022,17 @@ const labels = {
     extractBase: 'Extraindo recursos do jogo…', extractAddOn: 'Extraindo o complemento…', extractLauncher: 'Atualizando o launcher…', extractHd: 'Descompactando vídeos HD…', verify: 'Verificando', download: 'Baixando',
     hdMovies: 'Vídeos HD',
     musicOn: 'Silenciar música', musicOff: 'Ativar música',
+    snowOn: 'Ocultar neve', snowOff: 'Mostrar neve', holidayTag: 'Boas Festas e Feliz Ano Novo',
     more: 'Mais', resume: 'Retomar após interrupção', browser: 'Abrir no navegador', storage: 'Armazenamento', diagnostics: 'Diagnóstico',
-    promoNew: 'NOVO', noticeBadge: 'AVISO', promoAndroid: 'Versão Android disponível (v0.7.2)', promoPc: 'Versão para Windows PC também disponível',
+    promoNew: 'NOVO', noticeBadge: 'AVISO', promoAndroid: 'Versão Android disponível (v0.7.3)', promoPc: 'Versão para Windows PC também disponível',
     promoAction: 'Baixar ↗', promoDismiss: 'Fechar',
-    changelogSummary: 'Novidades v0.7.2 — Fontes, quebra de linha e revisão QA em 6 idiomas',
+    changelogSummary: 'Novidades v0.7.3 — Ocultar UI em 3 modos e tema de Natal/Ano Novo',
     changelogToggle: 'Detalhes ▾',
     changelogItems: [
-      'Corrigido espaçamento de aspas serif, ícones ☰/↶ ausentes e quebra de espaço fino francês (\\u202f).',
-      'Revisão QA em 6 idiomas: 50 cards alinhados (ES), 75 Effacer → Terminer (FR) e erros em PT/RU/EN/VI.',
-      'Versão unificada v0.7.2 para Windows, Android, macOS, Linux/Steam Deck e navegador.',
-      'Inclui v0.7.1/v0.7.0: balão da tela inicial, base v1.3.0 e vietnamita completo (7 idiomas).',
+      'Botão em cena para ocultar a UI em 3 estados (H / deslizar / Menu): Toda a UI → Só diálogo (arte + balão) → Só arte (sem texto/balão).',
+      'Launcher festivo de Natal e Ano Novo com luzes e neve opcional, além de neve suave na tela inicial do jogo.',
+      'Versão unificada v0.7.3 para Windows, Android, macOS, Linux/Steam Deck e navegador.',
+      'Inclui v0.7.2/v0.7.1/v0.7.0: ajustes de fontes e QA em 6 idiomas, base v1.3.0 e vietnamita completo (7 idiomas).',
     ],
   },
   vi: {
@@ -932,16 +1047,17 @@ const labels = {
     extractBase: 'Đang giải nén tài nguyên game…', extractAddOn: 'Đang giải nén gói mở rộng…', extractLauncher: 'Đang cập nhật launcher…', extractHd: 'Đang giải nén video HD…', verify: 'Đang xác minh', download: 'Đang tải xuống',
     hdMovies: 'Video HD',
     musicOn: 'Tắt nhạc', musicOff: 'Bật nhạc',
+    snowOn: 'Tắt tuyết rơi', snowOff: 'Bật tuyết rơi', holidayTag: 'Giáng Sinh & Năm Mới An Lành',
     more: 'Thêm', resume: 'Tiếp tục sau khi gián đoạn', browser: 'Mở bằng trình duyệt', storage: 'Bộ nhớ', diagnostics: 'Chẩn đoán',
-    promoNew: 'MỚI', noticeBadge: 'THÔNG BÁO', promoAndroid: 'Đã có phiên bản Android (v0.7.2)', promoPc: 'Cũng đã có phiên bản Windows PC',
+    promoNew: 'MỚI', noticeBadge: 'THÔNG BÁO', promoAndroid: 'Đã có phiên bản Android (v0.7.3)', promoPc: 'Cũng đã có phiên bản Windows PC',
     promoAction: 'Tải về ↗', promoDismiss: 'Đóng',
-    changelogSummary: 'Có gì mới ở v0.7.2 — Phông chữ, ngắt dòng & rà soát QA 6 ngôn ngữ',
+    changelogSummary: 'Có gì mới ở v0.7.3 — Ẩn UI 3 chế độ & Giao diện Giáng Sinh/Năm Mới',
     changelogToggle: 'Chi tiết ▾',
     changelogItems: [
-      'Sửa giãn cách dấu ngoặc kép serif, biểu tượng ☰/↶ bị thiếu và lỗi ngắt dòng tiếng Pháp (\\u202f).',
-      'QA 6 ngôn ngữ: căn lại 50 thẻ thư viện (ES), 75 Effacer → Terminer (FR) và lỗi chính tả PT/RU/EN/VI.',
-      'Đồng bộ phiên bản v0.7.2 trên Windows, Android, macOS, Linux/Steam Deck và trình duyệt.',
-      'Gồm các bản cập nhật v0.7.1/v0.7.0: sửa khung thoại chính, nền v1.3.0 và Tiếng Việt (7 ngôn ngữ).',
+      'Nút ẩn UI 3 chế độ ngay trong cảnh truyện (H / vuốt xuống / Menu): Hiện đủ UI → Chỉ hội thoại (tranh + khung thoại) → Ẩn hết (chỉ xem tranh).',
+      'Launcher chủ đề Giáng Sinh & Năm Mới với dây đèn và tuyết rơi bật/tắt được, cùng hiệu ứng tuyết nhẹ trên màn hình chính.',
+      'Đồng bộ phiên bản v0.7.3 trên Windows, Android, macOS, Linux/Steam Deck và trình duyệt.',
+      'Gồm v0.7.2/v0.7.1/v0.7.0: sửa phông chữ & QA 6 ngôn ngữ, nền v1.3.0 và Tiếng Việt đầy đủ (7 ngôn ngữ).',
     ],
   },
 };
@@ -978,7 +1094,7 @@ byId('promo-close').onclick = () => {
   try { localStorage.setItem(PROMO_KEY, '1'); } catch {}
   byId('promo').hidden = true;
 };
-const PATCH_NOTE_KEY = 'recollection.changelog.0.7.2';
+const PATCH_NOTE_KEY = 'recollection.changelog.0.7.3';
 let patchDismissed = false;
 try { patchDismissed = localStorage.getItem(PATCH_NOTE_KEY) === '1'; } catch {}
 byId('patch-note-close').onclick = () => {
@@ -991,6 +1107,120 @@ const langButtons = Array.from(document.querySelectorAll('.lang-pills button'));
 for (const btn of langButtons) {
   btn.onclick = () => host.postMessage('lang:' + btn.dataset.lang);
 }
+
+const SNOW_KEY = 'recollection.launcherSnow';
+const snowBtn = byId('snow-toggle');
+const snowCanvas = byId('snow-canvas');
+const snowCtx = snowCanvas.getContext('2d');
+const reducedMotion = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+let snowEnabled = true;
+try { snowEnabled = localStorage.getItem(SNOW_KEY) !== '0'; } catch {}
+let snowFlakes = [];
+let snowRaf = 0;
+let snowLast = 0;
+let currentLang = 'en';
+
+function initSnowFlakes() {
+  const w = window.innerWidth;
+  const h = window.innerHeight;
+  const count = w < 560 ? 24 : 44;
+  snowFlakes = Array.from({ length: count }, (_, i) => ({
+    x: Math.random() * w,
+    y: Math.random() * h,
+    r: 1.2 + Math.random() * 2.6,
+    vy: 16 + Math.random() * 28,
+    amp: 8 + Math.random() * 18,
+    freq: 0.45 + Math.random() * 0.75,
+    phase: Math.random() * Math.PI * 2,
+    alpha: 0.32 + Math.random() * 0.5,
+    gold: i % 7 === 0,
+  }));
+}
+
+function resizeSnowCanvas() {
+  const dpr = Math.min(2, window.devicePixelRatio || 1);
+  const w = window.innerWidth;
+  const h = window.innerHeight;
+  snowCanvas.width = Math.max(1, Math.round(w * dpr));
+  snowCanvas.height = Math.max(1, Math.round(h * dpr));
+  snowCtx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  if (!snowFlakes.length) initSnowFlakes();
+  else if ((w < 560 && snowFlakes.length > 26) || (w >= 560 && snowFlakes.length < 36)) initSnowFlakes();
+}
+
+function drawSnowFrame(dt, nowSec) {
+  const w = window.innerWidth;
+  const h = window.innerHeight;
+  snowCtx.clearRect(0, 0, w, h);
+  for (let i = 0; i < snowFlakes.length; i++) {
+    const f = snowFlakes[i];
+    if (dt > 0) {
+      f.y += f.vy * dt;
+      f.x += Math.sin(nowSec * f.freq + f.phase) * f.amp * dt;
+      if (f.y > h + 8) { f.y = -8; f.x = Math.random() * w; }
+      if (f.x < -8) f.x = w + 8;
+      else if (f.x > w + 8) f.x = -8;
+    }
+    const grd = snowCtx.createRadialGradient(f.x, f.y, 0, f.x, f.y, f.r * 2);
+    if (f.gold) {
+      grd.addColorStop(0, 'rgba(246, 207, 126, ' + (f.alpha * 0.95).toFixed(2) + ')');
+      grd.addColorStop(0.5, 'rgba(246, 207, 126, ' + (f.alpha * 0.32).toFixed(2) + ')');
+      grd.addColorStop(1, 'rgba(246, 207, 126, 0)');
+    } else {
+      grd.addColorStop(0, 'rgba(238, 247, 255, ' + f.alpha.toFixed(2) + ')');
+      grd.addColorStop(0.5, 'rgba(216, 236, 255, ' + (f.alpha * 0.34).toFixed(2) + ')');
+      grd.addColorStop(1, 'rgba(216, 236, 255, 0)');
+    }
+    snowCtx.fillStyle = grd;
+    snowCtx.beginPath();
+    snowCtx.arc(f.x, f.y, f.r * 2, 0, Math.PI * 2);
+    snowCtx.fill();
+  }
+}
+
+function stepSnow(now) {
+  if (!snowEnabled || document.hidden) { snowRaf = 0; return; }
+  const dt = snowLast ? Math.min(0.05, (now - snowLast) / 1000) : 0.016;
+  snowLast = now;
+  drawSnowFrame(dt, now / 1000);
+  snowRaf = requestAnimationFrame(stepSnow);
+}
+
+function syncSnowButton() {
+  const l = labels[currentLang] || labels.en;
+  const label = snowEnabled ? l.snowOn : l.snowOff;
+  snowBtn.classList.toggle('muted', !snowEnabled);
+  snowBtn.setAttribute('aria-pressed', snowEnabled ? 'true' : 'false');
+  snowBtn.setAttribute('aria-label', label);
+  snowBtn.title = label;
+}
+
+function updateSnowState() {
+  snowCanvas.classList.toggle('snow-off', !snowEnabled);
+  syncSnowButton();
+  cancelAnimationFrame(snowRaf);
+  snowRaf = 0;
+  snowLast = 0;
+  if (!snowEnabled) {
+    snowCtx.clearRect(0, 0, window.innerWidth, window.innerHeight);
+    return;
+  }
+  resizeSnowCanvas();
+  if (reducedMotion) {
+    drawSnowFrame(0, 0);
+  } else if (!document.hidden) {
+    snowRaf = requestAnimationFrame(stepSnow);
+  }
+}
+
+snowBtn.onclick = () => {
+  snowEnabled = !snowEnabled;
+  try { localStorage.setItem(SNOW_KEY, snowEnabled ? '1' : '0'); } catch {}
+  updateSnowState();
+};
+window.addEventListener('resize', () => { if (snowEnabled) resizeSnowCanvas(); });
+document.addEventListener('visibilitychange', () => { if (snowEnabled && !reducedMotion) updateSnowState(); });
+updateSnowState();
 
 const bgm = byId('bgm');
 const musicBtn = byId('music-toggle');
@@ -1140,7 +1370,11 @@ function setDot(id, state) {
 
 function render(s) {
   const l = labels[s.language] || labels.en;
+  currentLang = s.language;
   document.documentElement.lang = s.language;
+  const holidayEl = byId('holiday-text');
+  if (holidayEl) holidayEl.textContent = l.holidayTag || labels.en.holidayTag;
+  syncSnowButton();
   document.querySelector('.lang-pills').setAttribute('aria-label', l.language);
   for (const btn of langButtons) {
     const active = btn.dataset.lang === s.language;
@@ -1271,7 +1505,7 @@ function render(s) {
 
   const sn = s.serverNotice;
   const snEl = byId('server-notice');
-  const isSelfNotice = sn && sn.id === 'v0.7.2-release';
+  const isSelfNotice = sn && sn.id === 'v0.7.3-release';
   const snPlatform = sn && typeof sn.platform === 'string' ? sn.platform.toLowerCase() : 'all';
   const snMatches = !sn || isSelfNotice ? false : (snPlatform === 'all' || !snPlatform || (snPlatform === 'android' ? Boolean(s.mobile) : snPlatform === 'windows' ? !s.mobile : false));
   const snText = sn && snMatches ? String(sn[s.language] || sn.en || sn.ru || sn.ja || '').trim() : '';

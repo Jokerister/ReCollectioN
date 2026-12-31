@@ -45,6 +45,158 @@ function frame() {
   return f;
 }
 
+// Cached snow textures shared across Home screen instances (never destroyed on screen leave).
+let snowPuffTex = null;
+let snowCrystalTex = null;
+function getSnowTextures() {
+  if (!snowPuffTex || snowPuffTex.destroyed || !snowPuffTex.baseTexture || snowPuffTex.baseTexture.destroyed) {
+    const c = document.createElement('canvas');
+    c.width = c.height = 64;
+    const ctx = c.getContext('2d');
+    const g = ctx.createRadialGradient(32, 32, 0, 32, 32, 31);
+    g.addColorStop(0, 'rgba(255, 255, 255, 1)');
+    g.addColorStop(0.38, 'rgba(242, 250, 255, 0.92)');
+    g.addColorStop(0.66, 'rgba(206, 234, 255, 0.45)');
+    g.addColorStop(1, 'rgba(206, 234, 255, 0)');
+    ctx.fillStyle = g;
+    ctx.fillRect(0, 0, 64, 64);
+    snowPuffTex = PIXI.Texture.from(c);
+  }
+  if (!snowCrystalTex || snowCrystalTex.destroyed || !snowCrystalTex.baseTexture || snowCrystalTex.baseTexture.destroyed) {
+    const c = document.createElement('canvas');
+    c.width = c.height = 64;
+    const ctx = c.getContext('2d');
+    const g = ctx.createRadialGradient(32, 32, 0, 32, 32, 30);
+    g.addColorStop(0, 'rgba(255, 255, 255, 0.55)');
+    g.addColorStop(0.55, 'rgba(215, 238, 255, 0.18)');
+    g.addColorStop(1, 'rgba(215, 238, 255, 0)');
+    ctx.fillStyle = g;
+    ctx.fillRect(0, 0, 64, 64);
+    ctx.save();
+    ctx.translate(32, 32);
+    ctx.strokeStyle = 'rgba(255, 255, 255, 0.95)';
+    ctx.lineCap = 'round';
+    ctx.lineWidth = 2.6;
+    for (let k = 0; k < 6; k++) {
+      ctx.save();
+      ctx.rotate((k * Math.PI) / 3);
+      ctx.beginPath();
+      ctx.moveTo(0, 0);
+      ctx.lineTo(0, -24);
+      ctx.moveTo(0, -14);
+      ctx.lineTo(-6, -20);
+      ctx.moveTo(0, -14);
+      ctx.lineTo(6, -20);
+      ctx.stroke();
+      ctx.restore();
+    }
+    ctx.restore();
+    snowCrystalTex = PIXI.Texture.from(c);
+  }
+  return { puff: snowPuffTex, crystal: snowCrystalTex };
+}
+
+function createHomeSnow({ x0, w, narrow, enabled }) {
+  const { puff, crystal } = getSnowTextures();
+  const back = new PIXI.Container();
+  back.name = 'homeSnowBack';
+  back.interactive = false;
+  back.interactiveChildren = false;
+  const front = new PIXI.Container();
+  front.name = 'homeSnowFront';
+  front.interactive = false;
+  front.interactiveChildren = false;
+
+  const spanX = w + 120;
+  const minX = x0 - 60;
+  const minY = -60;
+  const maxY = FH + 60;
+  const flakes = [];
+  const spawn = (container, count, cfg) => {
+    for (let i = 0; i < count; i++) {
+      const isCrystal = cfg.crystalEvery && (i % cfg.crystalEvery === 0);
+      const sp = new PIXI.Sprite(isCrystal ? crystal : puff);
+      sp.anchor.set(0.5);
+      sp.interactive = false;
+      const sc = (isCrystal ? cfg.crystalScaleMin : cfg.scaleMin)
+        + Math.random() * ((isCrystal ? cfg.crystalScaleMax : cfg.scaleMax) - (isCrystal ? cfg.crystalScaleMin : cfg.scaleMin));
+      sp.scale.set(sc);
+      sp.alpha = cfg.alphaMin + Math.random() * (cfg.alphaMax - cfg.alphaMin);
+      sp.tint = cfg.goldCount && i < cfg.goldCount ? 0xffe9b5 : (i % 3 === 0 ? 0xddf2ff : 0xffffff);
+      const bx = minX + Math.random() * spanX;
+      const y = minY + Math.random() * (maxY - minY);
+      sp.position.set(bx, y);
+      if (isCrystal) sp.rotation = Math.random() * Math.PI * 2;
+      container.addChild(sp);
+      flakes.push({
+        sp,
+        baseX: bx,
+        y,
+        vy: cfg.vyMin + Math.random() * (cfg.vyMax - cfg.vyMin),
+        vx: cfg.vxMin + Math.random() * (cfg.vxMax - cfg.vxMin),
+        amp: cfg.ampMin + Math.random() * (cfg.ampMax - cfg.ampMin),
+        freq: 0.45 + Math.random() * 0.75,
+        phase: Math.random() * Math.PI * 2,
+        rotSpeed: isCrystal ? (Math.random() < 0.5 ? -1 : 1) * (0.25 + Math.random() * 0.45) : 0,
+      });
+    }
+  };
+
+  spawn(back, narrow ? 30 : 48, {
+    scaleMin: 0.24, scaleMax: 0.48, crystalEvery: 6, crystalScaleMin: 0.36, crystalScaleMax: 0.54,
+    alphaMin: 0.48, alphaMax: 0.86,
+    vyMin: 55, vyMax: 118, vxMin: -14, vxMax: 14, ampMin: 16, ampMax: 38, goldCount: 0,
+  });
+  spawn(front, narrow ? 14 : 22, {
+    scaleMin: 0.34, scaleMax: 0.64, crystalEvery: 3, crystalScaleMin: 0.46, crystalScaleMax: 0.74,
+    alphaMin: 0.42, alphaMax: 0.74,
+    vyMin: 82, vyMax: 152, vxMin: -20, vxMax: 20, ampMin: 22, ampMax: 50, goldCount: 3,
+  });
+
+  let elapsed = 0;
+  let ticking = false;
+  const snowTick = () => {
+    const dt = Math.min(0.05, (PIXI.Ticker.shared.deltaMS || 16.67) / 1000);
+    elapsed += dt;
+    for (let i = 0; i < flakes.length; i++) {
+      const fl = flakes[i];
+      fl.y += fl.vy * dt;
+      fl.baseX += fl.vx * dt;
+      if (fl.y > maxY) {
+        fl.y = minY - Math.random() * 32;
+        fl.baseX = minX + Math.random() * spanX;
+      }
+      if (fl.baseX < minX) fl.baseX += spanX;
+      else if (fl.baseX > minX + spanX) fl.baseX -= spanX;
+      fl.sp.position.set(fl.baseX + Math.sin(elapsed * fl.freq + fl.phase) * fl.amp, fl.y);
+      if (fl.rotSpeed) fl.sp.rotation += fl.rotSpeed * dt;
+    }
+  };
+
+  const setEnabled = on => {
+    const active = Boolean(on);
+    back.visible = active;
+    front.visible = active;
+    if (active && !ticking) {
+      PIXI.Ticker.shared.add(snowTick);
+      ticking = true;
+    } else if (!active && ticking) {
+      PIXI.Ticker.shared.remove(snowTick);
+      ticking = false;
+    }
+  };
+
+  const destroy = () => {
+    if (ticking) {
+      PIXI.Ticker.shared.remove(snowTick);
+      ticking = false;
+    }
+  };
+
+  setEnabled(enabled);
+  return { back, front, setEnabled, destroy };
+}
+
 // a picture covering the whole stage (works in both 3:4 and expanded 1:1 stage modes)
 function cover(url, { dim = 0 } = {}) {
   setAmbientBg(url);
@@ -455,7 +607,7 @@ export class Shell {
     this.remember(section);
     await this.gameReady;                        // the story's GUI, log and clip list load behind the home screen
     this.hide();
-    this.player.gui.view.visible = true;
+    this.player.setUiMode(0);
     this.player.setAuto(settings.auto);
     this.player.setSpeed(settings.speed);
     this.player.textOption = settings.textSpeed;
@@ -674,7 +826,12 @@ export class Shell {
       charaStage.addChild(x.m);
       x.m.animator?.idle();
     }
+    const snow = createHomeSnow({ x0, w, narrow, enabled: settings.winterSnow !== false });
+    f.addChild(snow.back);
     f.addChild(charaStage);
+    f.addChild(snow.front);
+    screen.snow = snow;
+    screen.setSnowVisible = on => snow.setEnabled(on);
     const m = models[0]?.m || null;
     screen.charaModel = m;
     screen.charaModel2 = models[1]?.m || null;
@@ -1011,6 +1168,7 @@ export class Shell {
       window.removeEventListener('pointerdown', onInput, true);
       window.removeEventListener('keydown', onInput, true);
       PIXI.Ticker.shared.remove(idleTick);
+      snow.destroy();
       clearTimeout(balloon.timer);
       this.stopHomeVoice();
       for (const x of models) if (x.m.animator) x.m.animator.override = null;
@@ -3332,6 +3490,12 @@ export class Shell {
       if (this.screen === 'home') this.rebuildScreen();
     }, y + 36, 72));
     y += rowStep;
+    dispInner.addChild(this.check(t('shell_opt_winter_snow'), settings.winterSnow !== false, v => {
+      settings.winterSnow = v;
+      saveSettings();
+      if (this.screen === 'home') this.current?.setSnowVisible?.(v);
+    }, y + 36, 72));
+    y += rowStep;
     if (hasHdPack) {
       dispInner.addChild(this.check(t('shell_opt_hd_movies'), settings.hdMovies !== false, v => { settings.hdMovies = v; saveSettings(); }, y + 36, 72));
       y += rowStep;
@@ -3586,11 +3750,13 @@ export class Shell {
       [t('shell_load'), () => this.openSaves('load')],
       [t('adv_menu_setting'), () => this.openSettings()],
       [t('shell_log'), () => this.player.openLog?.()],
+      [this.player.uiMode === 1 ? t('shell_ui_show_all') : t('shell_ui_dialogue_only'), () => this.player.setUiMode(this.player.uiMode === 1 ? 0 : 1)],
+      [t('shell_ui_hide_all'), () => this.player.setUiMode(2)],
       [t('shell_to_sections'), () => this.goHome({ to: 'sections' })],
       [t('adv_menu_resume'), () => this.goHome()],
     ];
-    const leaves = new Set([3, 4, 5]);                       // these close the menu first
-    const d=this.dialog(t('adv_menu_title'),{height:1370})
+    const leaves = new Set([3, 4, 5, 6, 7]);                 // these close the menu first
+    const d=this.dialog(t('adv_menu_title'),{height:1480})
     d.isInGameMenu=true
     this.slotPanel(d.body,this.saves.quick?'quick':this.saves.auto?'auto':'quick',139,238)
     const add=(txt,fn,x,y,w=376,purple=false,disabled=false)=>{
@@ -3599,8 +3765,8 @@ export class Shell {
     }
     add(t('shell_quicksave')+(isAndroid?'':'  F5'),()=>{this.closeDialog(d);this.quickSave()},-198,333,376,true)
     add(t('shell_quickload')+(isAndroid?'':'  F9'),()=>this.quickLoad(),198,333,376,true,!this.saves.quick&&!this.saves.auto)
-    entries.forEach(([txt,fn],i)=>add(txt,()=>{if(leaves.has(i))this.closeDialog(d);fn()},i<4?(i%2?198:-198):0,i<4?474+116*Math.floor(i/2):734+(i-4)*117,i<4?376:772,i>=4))
-    add(t('gallery_bg_select_close'),()=>this.closeDialog(d),0,1010,462)
+    entries.forEach(([txt,fn],i)=>add(txt,()=>{if(leaves.has(i))this.closeDialog(d);fn()},i<6?(i%2?198:-198):0,i<6?474+116*Math.floor(i/2):848+(i-6)*117,i<6?376:772,i>=6))
+    add(t('gallery_bg_select_close'),()=>this.closeDialog(d),0,1116,462)
     d.onClose = () => { if (wasAuto && this.screen === 'game') this.player.setAuto(true); };
   }
 

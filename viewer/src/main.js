@@ -846,7 +846,7 @@ async function main() {
       if (player.skipActiveHdMovie?.()) return true;
       if (app.renderer.gl?.isContextLost()) return false;
       if (backlog.isOpen) { backlog.close(); return true; }
-      if (player.uiHidden) { player.toggleHideUi(false); return true; }
+      if (player.uiMode !== 0) { player.setUiMode(0); return true; }
       if (shell.active || shell.screen !== 'game') {
         if (shell.screen === 'home' && !shell.dialogs.length && !shell.current?.zoomed) return false;
         shell.back();
@@ -933,7 +933,12 @@ async function main() {
     if (e.ctrlKey || e.altKey || e.metaKey) return;
     if (!dev && player.uiHidden && (e.key === 'Escape' || e.key === ' ' || e.key === 'Enter' || e.key === 'h' || e.key === 'H')) {
       e.preventDefault();
-      player.toggleHideUi(false);
+      player.setUiMode(0);
+      return;
+    }
+    if (!dev && player.uiMode === 1 && e.key === 'Escape' && storyHasKeys()) {
+      e.preventDefault();
+      player.setUiMode(0);
       return;
     }
     // play mode: the shell's screens and dialogs take the keys; in the story, Esc opens the in-game menu
@@ -948,7 +953,7 @@ async function main() {
       return;
     }
     if (!dev && storyHasKeys()) {
-      if (e.key === 'h' || e.key === 'H') { e.preventDefault(); player.toggleHideUi(); return; }
+      if (e.key === 'h' || e.key === 'H') { e.preventDefault(); player.cycleUiMode(); return; }
       if (e.key === 'v' || e.key === 'V') { e.preventDefault(); player.replayVoice(); return; }
       if ((e.key === 'j' || e.key === 'J') && !e.repeat) { e.preventDefault(); player.setPeekJa(true); return; }
     }
@@ -991,63 +996,63 @@ function showLegacyAndroidUpdateNotice() {
   const copyText = {
     ru: {
       badge: 'ВАЖНО',
-      title: 'Скачайте и установите новый APK (v0.7.2)',
+      title: 'Скачайте и установите новый APK (v0.7.3)',
       callout: 'СКАЧАЙТЕ И УСТАНОВИТЕ НОВЫЙ APK ПОВЕРХ ТЕКУЩЕГО (НЕ УДАЛЯЙТЕ ПРИЛОЖЕНИЕ)',
-      body: 'Чтобы в игру пришли все исправления (а не только перевод), установите ReCollectioN-Android-0.7.2.apk поверх старого — все сохранения и файлы игры останутся на месте. Следующие обновления будут приходить уже внутри приложения.',
+      body: 'Чтобы в игру пришли все исправления (а не только перевод), установите ReCollectioN-Android-0.7.3.apk поверх старого — все сохранения и файлы игры останутся на месте. Следующие обновления будут приходить уже внутри приложения.',
       copy: 'Скопировать ссылку',
       copied: 'Скопировано!',
       close: 'Понятно',
     },
     ja: {
       badge: '重要',
-      title: '新しいAPKをダウンロードして上書きインストール（v0.7.2）',
+      title: '新しいAPKをダウンロードして上書きインストール（v0.7.3）',
       callout: '現在のアプリを削除せず、新しいAPKを上書きインストールしてください',
-      body: '翻訳だけでなくゲーム本体の修正をすべて反映するため、ReCollectioN-Android-0.7.2.apk をそのまま上書きインストールしてください（セーブデータとゲームファイルは保持されます）。次回からはアプリ内で直接アップデートが届きます。',
+      body: '翻訳だけでなくゲーム本体の修正をすべて反映するため、ReCollectioN-Android-0.7.3.apk をそのまま上書きインストールしてください（セーブデータとゲームファイルは保持されます）。次回からはアプリ内で直接アップデートが届きます。',
       copy: 'リンクをコピー',
       copied: 'コピーしました',
       close: '閉じる',
     },
     es: {
       badge: 'IMPORTANTE',
-      title: 'Descarga e instala el nuevo APK (v0.7.2)',
+      title: 'Descarga e instala el nuevo APK (v0.7.3)',
       callout: 'DESCARGA E INSTALA EL NUEVO APK ENCIMA DEL ACTUAL (NO DESINSTALES LA APP)',
-      body: 'Para recibir todas las correcciones del juego (y no solo la traducción), instala ReCollectioN-Android-0.7.2.apk encima de tu versión actual — tus partidas y archivos se mantendrán intactos. Las próximas actualizaciones llegarán dentro de la aplicación.',
+      body: 'Para recibir todas las correcciones del juego (y no solo la traducción), instala ReCollectioN-Android-0.7.3.apk encima de tu versión actual — tus partidas y archivos se mantendrán intactos. Las próximas actualizaciones llegarán dentro de la aplicación.',
       copy: 'Copiar enlace',
       copied: '¡Copiado!',
       close: 'Entendido',
     },
     fr: {
       badge: 'AVIS IMPORTANT',
-      title: 'Télécharge et installe le nouvel APK (v0.7.2)',
+      title: 'Télécharge et installe le nouvel APK (v0.7.3)',
       callout: 'TÉLÉCHARGE ET INSTALLE LE NOUVEL APK PAR-DESSUS L\'ACTUEL (NE DÉSINSTALLE PAS L\'APPLI)',
-      body: 'Pour recevoir toutes les corrections du jeu (et pas seulement la traduction), installe ReCollectioN-Android-0.7.2.apk par-dessus ta version actuelle — tes sauvegardes et fichiers resteront intacts. Les prochaines mises à jour arriveront directement dans l\'application.',
+      body: 'Pour recevoir toutes les corrections du jeu (et pas seulement la traduction), installe ReCollectioN-Android-0.7.3.apk par-dessus ta version actuelle — tes sauvegardes et fichiers resteront intacts. Les prochaines mises à jour arriveront directement dans l\'application.',
       copy: 'Copier le lien',
       copied: 'Copié !',
       close: 'Compris',
     },
     pt: {
       badge: 'IMPORTANTE',
-      title: 'Baixe e instale o novo APK (v0.7.2)',
+      title: 'Baixe e instale o novo APK (v0.7.3)',
       callout: 'BAIXE E INSTALE O NOVO APK SOBRE O ATUAL (NÃO DESINSTALE O APP)',
-      body: 'Para receber todas as correções do jogo (e não apenas a tradução), instale o ReCollectioN-Android-0.7.2.apk sobre a sua versão atual — seus saves e arquivos permanecerão intactos. As próximas atualizações chegarão dentro do aplicativo.',
+      body: 'Para receber todas as correções do jogo (e não apenas a tradução), instale o ReCollectioN-Android-0.7.3.apk sobre a sua versão atual — seus saves e arquivos permanecerão intactos. As próximas atualizações chegarão dentro do aplicativo.',
       copy: 'Copiar link',
       copied: 'Copiado!',
       close: 'Entendido',
     },
     vi: {
       badge: 'QUAN TRỌNG',
-      title: 'Tải và cài đặt APK mới (v0.7.2)',
+      title: 'Tải và cài đặt APK mới (v0.7.3)',
       callout: 'TẢI VÀ CÀI ĐẶT APK MỚI ĐÈ LÊN BẢN HIỆN TẠI (KHÔNG GỠ ỨNG DỤNG)',
-      body: 'Để cập nhật toàn bộ bản sửa lỗi của game (không chỉ phần dịch), hãy cài ReCollectioN-Android-0.7.2.apk đè lên bản đang có — dữ liệu lưu và tệp game đều được giữ nguyên. Các bản cập nhật sau sẽ tự động có ngay trong ứng dụng.',
+      body: 'Để cập nhật toàn bộ bản sửa lỗi của game (không chỉ phần dịch), hãy cài ReCollectioN-Android-0.7.3.apk đè lên bản đang có — dữ liệu lưu và tệp game đều được giữ nguyên. Các bản cập nhật sau sẽ tự động có ngay trong ứng dụng.',
       copy: 'Sao chép liên kết',
       copied: 'Đã sao chép!',
       close: 'Đã hiểu',
     },
     en: {
       badge: 'IMPORTANT',
-      title: 'Download & Install the New APK (v0.7.2)',
+      title: 'Download & Install the New APK (v0.7.3)',
       callout: 'DOWNLOAD & INSTALL THE NEW APK OVER YOUR CURRENT APP (DO NOT UNINSTALL)',
-      body: 'To apply all game & engine fixes (not just translations), install ReCollectioN-Android-0.7.2.apk directly over your current version — your saves and game files will stay intact. Future updates will arrive automatically inside the app.',
+      body: 'To apply all game & engine fixes (not just translations), install ReCollectioN-Android-0.7.3.apk directly over your current version — your saves and game files will stay intact. Future updates will arrive automatically inside the app.',
       copy: 'Copy Releases Link',
       copied: 'Copied!',
       close: 'Got it',
