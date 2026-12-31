@@ -1,0 +1,641 @@
+{
+  "1": {
+    "t": "Lên đường thảo phạt Petelgeuse, ngồi trong xe rồng, Subaru phổ biến kế hoạch cho cả nhóm."
+  },
+  "2": {
+    "t": "Đường lớn dẫn tới làng Arlam cũ · Buổi sáng"
+  },
+  "3": {
+    "c": "Mimi",
+    "t": "Ngoan nào ngoan nào, đi thôi! Lên đường nào!"
+  },
+  "4": {
+    "c": "Ferris",
+    "t": "Con Địa Long đó chẳng chịu gần gũi ai ngoài Subaru-kyun, vậy mà lại để Mimi-chan cầm cương đấy."
+  },
+  "5": {
+    "c": "Subaru",
+    "t": "Lúc đầu nó cũng lưỡng lự phết đấy chứ."
+  },
+  "6": {
+    "c": "Subaru",
+    "t": "Nhờ vậy mới bàn bạc kế hoạch dọc đường được. Tận dụng khoảng thời gian này đi."
+  },
+  "7": {
+    "c": "Elsa",
+    "t": "Chà, cô bé đó có họp chiến thuật chắc cũng chẳng nghe mấy đâu, thế này vừa hay nhỉ?",
+    "b": [
+      [
+        "Nói Elsa",
+        "Cô cũng đâu phải người đủ tư cách chê bai ai…"
+      ],
+      [
+        "Về Mimi",
+        "Cũng phải. Trực giác nhạy bén nên chẳng cần nghe cũng tự xoay xở được, thế mới đáng sợ."
+      ]
+    ]
+  },
+  "8": {
+    "c": "Elsa",
+    "t": "Tôi vẫn làm trọn việc cần làm mà. Chỉ là thích khiêu vũ cùng đối thủ thú vị thôi."
+  },
+  "9": {
+    "c": "Subaru",
+    "t": "Chính chỗ đó mới làm tôi lo đấy."
+  },
+  "10": {
+    "c": "Subaru",
+    "t": "Việc tôi nhờ Elsa là cùng Mimi quét sạch đám tín đồ Giáo Phái Phù Thủy quanh Petelgeuse."
+  },
+  "11": {
+    "c": "Subaru",
+    "t": "Tóm lại hãy bào mòn lực lượng của chúng tới mức Petelgeuse không nhịn nổi mà phải lao ra."
+  },
+  "12": {
+    "c": "Ferris",
+    "t": "Thế tôi phải làm gì nào?"
+  },
+  "13": {
+    "c": "Subaru",
+    "t": "Ferris lo yểm trợ cho hai người đó. Có Elsa với Mimi chắc chẳng có chuyện gì đâu, nhưng trong Giáo Phái Phù Thủy cũng có vài tên cừ khôi đấy."
+  },
+  "14": {
+    "c": "Beatrice",
+    "t": "…Còn ngươi định làm gì?"
+  },
+  "15": {
+    "c": "Subaru",
+    "t": "Tôi sẽ xử Petelgeuse lúc hắn lao ra."
+  },
+  "16": {
+    "c": "Ferris",
+    "t": "Nghĩ bình thường thì tôi quay sang yểm trợ Subaru-kyun chẳng tốt hơn sao?"
+  },
+  "17": {
+    "c": "Subaru",
+    "t": "Ý kiến đó đúng đấy. Nhưng lần này xin hãy chiều theo sự ích kỷ của tôi."
+  },
+  "18": {
+    "c": "Subaru",
+    "t": "Tôi đã tính toán kỹ rồi. Có phần thắng."
+  },
+  "19": {
+    "c": "Subaru",
+    "t": "Tôi muốn một chọi một giải quyết dứt điểm với gã đó."
+  },
+  "20": {
+    "c": "Subaru",
+    "t": "Chỉ riêng Beatrice đi cùng anh thôi."
+  },
+  "21": {
+    "c": "Subaru",
+    "t": "Lúc anh giết thân xác hắn đang nhập hiện tại, nhờ em giăng kết giới nhốt hắn lại."
+  },
+  "22": {
+    "c": "Beatrice",
+    "t": "Betty đâu có nhớ mình từng bảo giăng được kết giới đó."
+  },
+  "23": {
+    "c": "Subaru",
+    "t": "Em làm được mà, đúng không?"
+  },
+  "24": {
+    "c": "Beatrice",
+    "t": "…Đành chịu vậy, Betty nhận lời giúp ngươi."
+  },
+  "25": {
+    "c": "Ferris",
+    "t": "…Hồ?"
+  },
+  "26": {
+    "c": "Subaru",
+    "t": "Gì thế."
+  },
+  "27": {
+    "c": "Ferris",
+    "t": "Không, có gì đâu. Chỉ thấy bất ngờ vì cậu chịu thật lòng nhờ Beatrice-chan giúp thôi."
+  },
+  "28": {
+    "c": "Subaru",
+    "t": "Chậc."
+  },
+  "29": {
+    "c": "Ferris",
+    "t": "Tóm lại Beatrice-chan giăng kết giới nhốt bản thể hắn lại, rồi dùng Mệnh Kiếm kết liễu đúng không."
+  },
+  "30": {
+    "c": "Elsa",
+    "t": "Xem ra khó khăn nhất vẫn là việc cậu phải một chọi một thắng nổi Petelgeuse nhỉ."
+  },
+  "31": {
+    "c": "Subaru",
+    "t": "Tôi bảo đã tính kỹ rồi mà. Tôi sẽ làm được cho xem…!"
+  },
+  "32": {
+    "c": "Subaru",
+    "t": "Vì chuyện này mà tôi đã sống suốt hai mươi năm nay."
+  },
+  "33": {
+    "t": "Khu rừng gần làng Arlam cũ · Ban trưa"
+  },
+  "35": {
+    "c": "Mimi",
+    "t": "Ở đây có dấu chân! Rất nhiều luôn! Mùi tà ác nồng nặc ngột ngạt!"
+  },
+  "36": {
+    "c": "Subaru",
+    "t": "Cảm ơn em, Mimi. Xem ra tin tức của Lão Rom chuẩn xác rồi."
+  },
+  "37": {
+    "c": "Subaru",
+    "t": "Thứ tự y như đã bàn ban nãy. Nhóm Elsa đi trước nhé."
+  },
+  "38": {
+    "c": "Mimi",
+    "t": "Anh trai ơi, Mimi chẳng nghe gì hết."
+  },
+  "39": {
+    "c": "Subaru",
+    "t": "Em cứ đi theo chị gái đáng sợ đó, hễ thấy kẻ xấu thì đánh bay sạch!"
+  },
+  "40": {
+    "c": "Mimi",
+    "t": "Ồồ! Ngắn gọn dễ hiểu! Mimi hiểu rõ rồi!"
+  },
+  "41": {
+    "t": "Subaru nhìn lướt qua bốn người đồng hành lần nữa."
+  },
+  "42": {
+    "c": "Subaru",
+    "t": "Khi tác chiến bắt đầu, trừ Beatrice ra mọi người cứ tùy tình hình mà hành động."
+  },
+  "43": {
+    "c": "Subaru",
+    "t": "Biết đâu đây là lần cuối còn gặp mặt nhau, nên cho tôi nói trước."
+  },
+  "44": {
+    "c": "Subaru",
+    "t": "Cảm ơn mọi người đã đi cùng tôi tới tận đây."
+  },
+  "45": {
+    "c": "Mimi",
+    "t": "Hử?"
+  },
+  "46": {
+    "c": "Ferris",
+    "t": "Khoan đã. Subaru-kyun có muốn chết thì tùy, nhưng trước đó phải giữ lời hứa đàng hoàng đấy."
+  },
+  "47": {
+    "c": "Subaru",
+    "t": "Tôi sẽ giữ lời. Tôi đâu có cố tình đi tìm chỗ chết."
+  },
+  "48": {
+    "c": "Subaru",
+    "t": "Với lại lỡ nói ra trước khi đánh thì cậu lại chuồn mất tiêu chứ gì?"
+  },
+  "49": {
+    "c": "Ferris",
+    "t": "…Cậu hiểu tôi rõ quá nhỉ."
+  },
+  "50": {
+    "c": "Ferris",
+    "t": "Được rồi, đi tới tận đây rồi thì tôi theo tới cùng vậy."
+  },
+  "51": {
+    "c": "Elsa",
+    "t": "Tôi không cần cậu phải cảm ơn đâu. Tôi chỉ làm việc rồi nhận tiền công thôi."
+  },
+  "52": {
+    "c": "Subaru",
+    "t": "Tôi nói cho yên lòng mình thôi, đừng để ý. Chỉ là không muốn còn điều gì hối tiếc."
+  },
+  "53": {
+    "c": "Mimi",
+    "t": "Anh trai ơi, cố gắng đừng chết nhé!"
+  },
+  "54": {
+    "c": "Mimi",
+    "t": "À! Vẫn chưa được bao ăn bánh kẹp thịt mà! Không được chết đâu đấy!"
+  },
+  "55": {
+    "c": "Subaru",
+    "t": "À đúng rồi, có hứa vụ đó nhỉ. Quên béng mất."
+  },
+  "56": {
+    "c": "Subaru",
+    "t": "Được thôi. Khi nào bình an về lại Vương đô nhé."
+  },
+  "57": {
+    "c": "Mimi",
+    "t": "Ồồ!"
+  },
+  "58": {
+    "c": "Subaru",
+    "t": "Beatrice."
+  },
+  "59": {
+    "c": "Subaru",
+    "t": "Bước quyết định cuối cùng trông cậy cả vào em đấy. Nhờ em nhé."
+  },
+  "60": {
+    "c": "Beatrice",
+    "t": "Chính ngươi mới đừng có quên lời hứa với Betty đấy."
+  },
+  "61": {
+    "c": "Subaru",
+    "t": "Ừ, dĩ nhiên rồi."
+  },
+  "62": {
+    "c": "Elsa",
+    "t": "Vậy thì chúng tôi đi trước nhé."
+  },
+  "63": {
+    "t": "Ba người Elsa, Mimi và Ferris lãnh nhiệm vụ nghi binh tiến sâu vào rừng."
+  },
+  "64": {
+    "t": "Ở lại chỉ còn Subaru, Beatrice cùng Patrasche—hai người và một con Địa Long."
+  },
+  "65": {
+    "c": "Subaru",
+    "t": "Patrasche này, khi trận đánh bắt đầu thì mày rời khỏi đây nhé."
+  },
+  "66": {
+    "c": "Subaru",
+    "t": "Để lỡ có biến thì mày không bị vạ lây."
+  },
+  "67": {
+    "c": "Subaru",
+    "t": "Đi đâu à—ừ, tới chỗ Lão Rom chắc ông ấy sẽ chăm sóc cho mày đấy."
+  },
+  "68": {
+    "c": "Subaru",
+    "t": "Mày đi một mình chắc không lạc đâu nhỉ? Mày còn khôn hơn tao nhiều mà."
+  },
+  "69": {
+    "c": "Subaru",
+    "t": "Đừng làm vẻ mặt đó chứ. Dù thế nào mày vẫn luôn là bạn đồng hành số một của tao."
+  },
+  "70": {
+    "c": "Subaru",
+    "t": "Cảm ơn mày suốt chặng đường qua."
+  },
+  "71": {
+    "t": "Trước lời nói gợi cảm giác như lời vĩnh biệt của chủ nhân, con Địa Long hướng ánh mắt đầy phản đối."
+  },
+  "72": {
+    "c": "Subaru",
+    "t": "…Không phải. Tao không bảo chỉ mày chạy trốn đâu. Tao cần nhờ mày một việc rất quan trọng."
+  },
+  "73": {
+    "c": "Subaru",
+    "t": "Giờ tao giải thích đây. Nghe kỹ nhé. Là nhiệm vụ tối quan trọng đấy."
+  },
+  "74": {
+    "c": "Subaru",
+    "t": "…Tóm lại là thế đó. Một việc quan trọng chỉ mình mày làm được thôi."
+  },
+  "75": {
+    "c": "Subaru",
+    "t": "Mày nhận lời giúp tao nhé?"
+  },
+  "76": {
+    "t": "Nghe lời nhờ vả của Subaru, con Địa Long trung thành khẽ gật đầu."
+  },
+  "77": {
+    "c": "Subaru",
+    "t": "…Tốt lắm. Giao hết cho mày đấy, bạn đồng hành."
+  },
+  "78": {
+    "t": "Subaru khẽ vuốt Patrasche đúng một lần rồi bước về phía Beatrice đang đợi."
+  },
+  "79": {
+    "t": "—Hãy đợi ở đây nhé."
+  },
+  "80": {
+    "t": "Patrasche hiểu rất rõ ý nghĩa việc hôm nay chủ nhân không nói câu quen thuộc mỗi khi lâm trận."
+  },
+  "81": {
+    "t": "Nhìn theo bóng lưng xa dần của Subaru, Patrasche khẽ hí lên. Giọng nhỏ nén lại để địch không phát hiện."
+  },
+  "82": {
+    "t": "—Tôi sẽ chờ."
+  },
+  "83": {
+    "t": "—Tôi sẽ làm tròn nhiệm vụ, rồi tiếp tục chờ ngày Subaru trở về."
+  },
+  "84": {
+    "t": "Trận quyết chiến cuối cùng giữa nhóm Subaru và Petelgeuse chính thức mở màn."
+  },
+  "85": {
+    "t": "Khu rừng gần làng Arlam cũ · Ban trưa"
+  },
+  "86": {
+    "c": "Elsa",
+    "t": "…Khúc khích."
+  },
+  "87": {
+    "c": "Tín đồ Giáo Phái Phù Thủy",
+    "t": "—!?"
+  },
+  "88": {
+    "c": "Mimi",
+    "t": "—Thấy địch là diệt! Bùmmm!!"
+  },
+  "89": {
+    "c": "Tín đồ Giáo Phái Phù Thủy",
+    "t": "—Gah!?"
+  },
+  "90": {
+    "t": "Lưỡi dao của Elsa và Ma Pháp của Mimi. Hai tên tín đồ tắt thở ngay trước khi kịp nhận ra chuyện gì xảy ra."
+  },
+  "91": {
+    "t": "Nhưng tiếng nổ và tiếng thét hấp hối vang vọng trong rừng đã báo cho đám tín đồ khác biết họ."
+  },
+  "92": {
+    "c": "Petelgeuse",
+    "t": "…Ồ? Vừa rồi là âm thanh gì thế desu?"
+  },
+  "93": {
+    "c": "Petelgeuse",
+    "t": "Âm thanh đó do Ma Pháp gây ra. Hơn nữa tiếng gào hấp hối vọng lại là của bàn tay trái cần mẫn…"
+  },
+  "94": {
+    "c": "Petelgeuse",
+    "t": "Ôi…! Nghĩa là chúng ta đang bị tập kích! Đúng không desu!?"
+  },
+  "95": {
+    "t": "Petelgeuse mở sách Phúc Âm, cúi sát đầu vào trong kiểm tra nội dung ghi chép."
+  },
+  "96": {
+    "c": "Petelgeuse",
+    "t": "A… a…! Quả nhiên, quả nhiên không có viết!"
+  },
+  "97": {
+    "c": "Petelgeuse",
+    "t": "Kẻ tập kích bí ẩn xuất hiện giữa lúc thực hiện thử thách…! Đây đúng là thử thách! Chắc chắn là thử thách desu!"
+  },
+  "98": {
+    "c": "Petelgeuse",
+    "t": "Người đang thử thách tình yêu của ta, của chúng ta! Phải báo đáp sủng ái! Để đáp lại tình yêu, phải cần mẫn yêu yêu yêuuuu!"
+  },
+  "99": {
+    "c": "Petelgeuse",
+    "t": "Nào, hãy đi đi desu! Hỡi các tín đồ cần mẫn của tình yêu!"
+  },
+  "100": {
+    "c": "Petelgeuse",
+    "t": "Hãy căm ghét lười biếng, phỉ nhổ lười biếng, nghiền nát lười biếng, rồi cần mẫn đối mặt với thử thách desu!"
+  },
+  "101": {
+    "t": "Tuân lệnh Petelgeuse, đám tín đồ lao tới tiêu diệt kẻ tập kích."
+  },
+  "102": {
+    "t": "Nhìn kỷ luật tuyệt đối không chút rối loạn ấy, Đại Tội Giám Mục phụ trách ‘Lười Biếng’ tuôn rơi nước mắt."
+  },
+  "103": {
+    "c": "Petelgeuse",
+    "t": "Ôi… dáng vẻ cần mẫn nhường nào…!"
+  },
+  "104": {
+    "c": "Elsa",
+    "t": "…Khúc khích."
+  },
+  "105": {
+    "t": "Thanh kiếm của tên tín đồ đan chéo thành chữ thập với lưỡi dao của Elsa."
+  },
+  "106": {
+    "t": "Tiếng thép va chạm dội vang khu rừng, qua lại vài đường kiếm—"
+  },
+  "107": {
+    "c": "Elsa",
+    "t": "Suỵt!"
+  },
+  "108": {
+    "t": "Kiếm của tên tín đồ gãy lìa tận chuôi, lưỡi dao Elsa lách thẳng vào trong bụng gã."
+  },
+  "109": {
+    "t": "Cùng máu tươi phun trào, đoạn ruột mắc vào mũi dao bị kéo tuột ra khỏi vết thương."
+  },
+  "111": {
+    "c": "Elsa",
+    "t": "Tuyệt lắm. Ngươi cũng không tệ đâu."
+  },
+  "112": {
+    "t": "Giọng nói phấn khích của Elsa chẳng còn lọt vào tai kẻ địch nữa."
+  },
+  "113": {
+    "c": "Elsa",
+    "t": "Xem ra còn được vui vẻ thêm dài."
+  },
+  "115": {
+    "c": "Mimi",
+    "t": "Uồ! Cả đống thứ đen sì! Ghê quá đi mất!"
+  },
+  "116": {
+    "t": "Ma Pháp đồng loạt bắn ra từ tay đám tín đồ. Mimi nhẹ nhàng né gọn rồi lẩn sâu vào bụi rậm."
+  },
+  "117": {
+    "c": "Mimi",
+    "t": "Bắt thử xem nào!"
+  },
+  "118": {
+    "t": "Bị Mimi khiêu khích, đám tín đồ lao thẳng vào bụi rậm. Thế nhưng—"
+  },
+  "119": {
+    "t": "Bóng dáng nhỏ bé của Mimi bỗng dưng biến mất."
+  },
+  "120": {
+    "t": "Đang ngơ ngác tìm cô bé Thú Nhân, đám tín đồ chợt nghe giọng cô bé vang từ trên cao."
+  },
+  "121": {
+    "c": "Mimi",
+    "t": "Tuyệt chiêu đây! Đùmmmmmm!"
+  },
+  "122": {
+    "t": "Lao xuống từ trên cành cây, Mimi tung Ma Pháp lửa khổng lồ thiêu rụi cả đám tín đồ."
+  },
+  "123": {
+    "c": "Mimi",
+    "t": "Chính nghĩa luôn chiến thắng!"
+  },
+  "124": {
+    "t": "Nhưng một tên tín đồ bất chợt vùng dậy, vung dao chém thẳng vào Mimi."
+  },
+  "125": {
+    "c": "Mimi",
+    "t": "—Đau quá! Chết này!"
+  },
+  "126": {
+    "c": "Tín đồ Giáo Phái Phù Thủy",
+    "t": "—!?"
+  },
+  "127": {
+    "t": "Mimi phản công chớp nhoáng hạ gục địch, nhưng chợt nhận ra vết thương sau lưng sâu hơn mình tưởng."
+  },
+  "128": {
+    "c": "Mimi",
+    "t": "Á, hơi nguy to rồi…?"
+  },
+  "129": {
+    "c": "Ferris",
+    "t": "Mimi-chan!"
+  },
+  "130": {
+    "c": "Mimi",
+    "t": "Ồ?"
+  },
+  "131": {
+    "c": "Mimi",
+    "t": "Ồồ! Hết đau rồi! Đánh tiếp được luôn! Lành nhanh quá trời!"
+  },
+  "132": {
+    "c": "Ferris",
+    "t": "Thiệt tình… đừng có chủ quan quá thế chứ."
+  },
+  "133": {
+    "c": "Mimi",
+    "t": "Ồồ! Thế này thì bị thương bao nhiêu cũng được!"
+  },
+  "134": {
+    "c": "Ferris",
+    "t": "Có thèm nghe đâu chứ…"
+  },
+  "135": {
+    "c": "Mimi",
+    "t": "Lại ra thêm nữa rồi! Quét sạch hết nào!"
+  },
+  "136": {
+    "t": "Mimi lao vút về phía đám tín đồ vừa xuất hiện."
+  },
+  "137": {
+    "t": "Nhìn theo bóng lưng cô bé, người Ferris thực sự lo lắng lại không phải Mimi."
+  },
+  "138": {
+    "c": "Ferris",
+    "t": "…Subaru-kyun."
+  },
+  "139": {
+    "c": "Ferris",
+    "t": "Nếu cậu không giữ lời hứa, tôi sẽ không tha đâu đấy."
+  },
+  "140": {
+    "c": "Ferris",
+    "t": "Cơ thể tự hành động trước cả khi kịp suy nghĩ mà lại còn đúng nữa, ghen tị thật."
+  },
+  "141": {
+    "c": "Subaru",
+    "t": "Ừ… à mà lạc đề mất rồi. Tiếp tục bàn kế hoạch nào."
+  },
+  "72679": {
+    "c": "Beatrice",
+    "t": "…"
+  },
+  "50028": {
+    "c": "Ferris",
+    "t": "…"
+  },
+  "83620": {
+    "c": "Elsa",
+    "t": "…"
+  },
+  "62405": {
+    "c": "Patrasche",
+    "t": "…"
+  },
+  "14198": {
+    "c": "Beatrice",
+    "t": "…"
+  },
+  "34714": {
+    "c": "Beatrice",
+    "t": "…"
+  },
+  "19705": {
+    "c": "Subaru",
+    "t": "…"
+  },
+  "64080": {
+    "c": "Beatrice",
+    "t": "…"
+  },
+  "76721": {
+    "c": "Beatrice",
+    "t": "…"
+  },
+  "58797": {
+    "c": "Patrasche",
+    "t": "…"
+  },
+  "51521": {
+    "c": "Patrasche",
+    "t": "…"
+  },
+  "88170": {
+    "c": "Patrasche",
+    "t": "…"
+  },
+  "85979": {
+    "c": "Patrasche",
+    "t": "…"
+  },
+  "87747": {
+    "c": "Patrasche",
+    "t": "…"
+  },
+  "34387": {
+    "c": "Patrasche",
+    "t": "…"
+  },
+  "28914": {
+    "c": "Tín đồ Giáo Phái Phù Thủy",
+    "t": "…"
+  },
+  "45209": {
+    "c": "Tín đồ Giáo Phái Phù Thủy",
+    "t": "—!!"
+  },
+  "51836": {
+    "c": "Tín đồ Giáo Phái Phù Thủy",
+    "t": "…"
+  },
+  "48803": {
+    "c": "Tín đồ Giáo Phái Phù Thủy",
+    "t": "—Gah!"
+  },
+  "70536": {
+    "c": "Tín đồ Giáo Phái Phù Thủy",
+    "t": "—!?"
+  },
+  "59010": {
+    "c": "Tín đồ Giáo Phái Phù Thủy",
+    "t": "…"
+  },
+  "77275": {
+    "c": "Tín đồ Giáo Phái Phù Thủy",
+    "t": "…"
+  },
+  "16788": {
+    "c": "Tín đồ Giáo Phái Phù Thủy",
+    "t": "…"
+  },
+  "69053": {
+    "c": "Tín đồ Giáo Phái Phù Thủy",
+    "t": "…"
+  },
+  "77899": {
+    "c": "Tín đồ Giáo Phái Phù Thủy",
+    "t": "—?"
+  },
+  "25199": {
+    "c": "Tín đồ Giáo Phái Phù Thủy",
+    "t": "—!"
+  },
+  "65044": {
+    "c": "Tín đồ Giáo Phái Phù Thủy",
+    "t": "…"
+  },
+  "48932": {
+    "c": "Tín đồ Giáo Phái Phù Thủy",
+    "t": "…"
+  }
+}

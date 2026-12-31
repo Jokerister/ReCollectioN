@@ -59,7 +59,7 @@ public final class MainActivity extends Activity {
     private String pendingExportJson;
     private static final String SETUP_HOST = "recollection.invalid";
     private static final String SETUP_URL = "https://" + SETUP_HOST + "/startup.html";
-    private static final String VERSION = "0.2.23";
+    private static final String VERSION = "0.7.0";
     private String installedVersion = VERSION;
     private int installedVersionCode;
     private File pendingInstallApk;
@@ -270,7 +270,7 @@ public final class MainActivity extends Activity {
 
     private String language() {
         String device = java.util.Locale.getDefault().getLanguage();
-        String fallback = (device.equals("ru") || device.equals("ja") || device.equals("es") || device.equals("fr") || device.equals("pt")) ? device : "en";
+        String fallback = (device.equals("ru") || device.equals("ja") || device.equals("es") || device.equals("fr") || device.equals("pt") || device.equals("vi")) ? device : "en";
         return prefs.getString("language", fallback);
     }
 
@@ -308,7 +308,7 @@ public final class MainActivity extends Activity {
                         break;
                     case "open-releases": openReleasesPage(); break;
                     case "toggle-music": prefs.edit().putBoolean("muted", !prefs.getBoolean("muted", false)).apply(); refresh(); break;
-                    case "lang:en": case "lang:ru": case "lang:es": case "lang:fr": case "lang:pt": case "lang:ja":
+                    case "lang:en": case "lang:ru": case "lang:es": case "lang:fr": case "lang:pt": case "lang:vi": case "lang:ja":
                         prefs.edit().putString("language", action.substring(5)).apply(); refresh(); break;
                     default: break;
                 }
@@ -579,6 +579,10 @@ public final class MainActivity extends Activity {
                 title = "Permitir actualizaciones";
                 msg = "Android requiere activar \"Permitir desde esta fuente\" una sola vez para que ReCollectioN pueda instalar actualizaciones directamente.";
                 btn = "Abrir ajustes";
+            } else if ("vi".equals(lang)) {
+                title = "Cho phép cập nhật ứng dụng";
+                msg = "Android yêu cầu bật \"Cho phép từ nguồn này\" một lần để ReCollectioN có thể cài đặt bản cập nhật trực tiếp.";
+                btn = "Mở cài đặt";
             } else {
                 title = "Allow app updates";
                 msg = "Android requires enabling \"Allow from this source\" once so ReCollectioN can install updates directly.";

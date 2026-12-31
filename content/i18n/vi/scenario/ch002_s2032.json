@@ -1,0 +1,657 @@
+{
+  "1": {
+    "t": "Để vạch trần chân tướng kẻ đột kích, Subaru chọn thân phận khách ăn ở nhờ nhằm tiện dò la thông tin, nhưng…"
+  },
+  "2": {
+    "t": "Hành lang Dinh thự Roswaal — Ban trưa"
+  },
+  "3": {
+    "c": "Subaru",
+    "t": "Tôi cứ tưởng làm khách trọ không bị việc vặt đè đầu thì sẽ dễ dò tin kẻ đột kích hơn, ai ngờ…"
+  },
+  "4": {
+    "c": "Subaru",
+    "t": "Dò la thông tin là phải làm gì đây? Trước mắt cứ khéo léo hỏi thăm mọi người xem sao…?"
+  },
+  "5": {
+    "c": "Subaru",
+    "t": "Hửm?"
+  },
+  "6": {
+    "c": "Subaru",
+    "t": "À, chỗ mình rơi xuống lúc sáng!"
+  },
+  "7": {
+    "t": "Sân vườn Dinh thự Roswaal — Ban trưa"
+  },
+  "8": {
+    "c": "Subaru",
+    "t": "Xin lỗi nhé, làm phiền rồi…"
+  },
+  "9": {
+    "c": "Rem",
+    "t": "Xin phép quý khách."
+  },
+  "10": {
+    "c": "Subaru",
+    "t": "Hả? Khoan… chẳng có kẽ hở nào để bắt chuyện cả…"
+  },
+  "11": {
+    "c": "Subaru",
+    "t": "Ừm… trước hết thử đi quanh dinh thự xem có chỗ nào bất thường không vậy."
+  },
+  "12": {
+    "t": "Phòng ăn Dinh thự Roswaal — Ban trưa"
+  },
+  "13": {
+    "c": "Subaru",
+    "t": "Ừm… chẳng thấy gì khác thường cả…"
+  },
+  "14": {
+    "c": "Subaru",
+    "t": "!?"
+  },
+  "15": {
+    "c": "Roswaal",
+    "t": "C~ái gì không khác thường thế?"
+  },
+  "16": {
+    "c": "Subaru",
+    "t": "Này Ros-chi, đừng có hù thế chứ! Dễ hiểu lầm lắm!"
+  },
+  "17": {
+    "c": "Roswaal",
+    "t": "Hửm?"
+  },
+  "18": {
+    "t": "Phòng khách Dinh thự Roswaal — Chiều tối"
+  },
+  "19": {
+    "c": "Subaru",
+    "t": "Thử xâu chuỗi lại các ý chính xem…"
+  },
+  "20": {
+    "c": "Subaru",
+    "t": "Ma Pháp gây suy kiệt chết trong lúc ngủ… tiếng xích…"
+  },
+  "21": {
+    "c": "Subaru",
+    "t": "Tuy hơi dễ nhầm, nhưng tiếng xích của Ros-chi chắc không phải đâu…"
+  },
+  "22": {
+    "c": "Subaru",
+    "t": "Ừ, mời vào."
+  },
+  "23": {
+    "c": "Ram",
+    "t": "Quý khách, tôi mang trà tới rồi đây."
+  },
+  "24": {
+    "c": "Subaru",
+    "t": "À, cảm ơn. Ngồi uống cùng không?"
+  },
+  "25": {
+    "c": "Ram",
+    "t": "Tôi xin phép không dùng, quý khách."
+  },
+  "26": {
+    "c": "Subaru",
+    "t": "Này, cô thoải mái với tôi hơn chút cũng được mà?"
+  },
+  "27": {
+    "c": "Ram",
+    "t": "…Tôi xin phép."
+  },
+  "28": {
+    "c": "Subaru",
+    "t": "…Thôi, ngày đầu thế này cũng tạm ổn rồi."
+  },
+  "29": {
+    "t": "Thư Viện Cấm Dinh thự Roswaal — Buổi sáng"
+  },
+  "30": {
+    "c": "Subaru",
+    "t": "Chào."
+  },
+  "31": {
+    "c": "Beatrice",
+    "t": "Ngày nào cũng không gõ cửa đã xông vào, đúng là kẻ vô lễ hết chỗ nói."
+  },
+  "32": {
+    "c": "Beatrice",
+    "t": "Khôn hồn thì mau biến đi trước khi bị thổi bay.",
+    "b": [
+      [
+        "Đặt câu hỏi",
+        "Khoan, tạm dừng, tạm dừng! Tôi có chuyện muốn hỏi em!"
+      ],
+      [
+        "Thủ thế",
+        "Không không không! Xin tha khoản thổi bay đi!"
+      ]
+    ]
+  },
+  "33": {
+    "c": "Beatrice",
+    "t": "Chuyện muốn hỏi?"
+  },
+  "34": {
+    "c": "Subaru",
+    "t": "Có thứ Ma Pháp nào khiến người ta suy kiệt rồi chết như đang ngủ không!?"
+  },
+  "35": {
+    "c": "Beatrice",
+    "t": "…Nếu hỏi có hay không thì là có."
+  },
+  "36": {
+    "c": "Subaru",
+    "t": "Có thật à…"
+  },
+  "37": {
+    "c": "Beatrice",
+    "t": "Thay vì Ma Pháp thì gần với Lời Nguyền hơn. Thuật pháp sở trường của chú thuật sư thường có nhiều thứ kiểu đó."
+  },
+  "38": {
+    "c": "Subaru",
+    "t": "Chú thuật sư…?"
+  },
+  "39": {
+    "c": "Beatrice",
+    "t": "Người yểm nguyền, gọi là chú thuật sư, là nhánh rẽ của Ma Pháp và Thuật Tinh Linh bắt nguồn từ Gusteko ở phương Bắc."
+  },
+  "40": {
+    "c": "Beatrice",
+    "t": "Mà toàn hạng phế phẩm cả thôi, chẳng đáng để coi ra gì."
+  },
+  "41": {
+    "c": "Beatrice",
+    "t": "Nhưng mà, còn có cách đơn giản hơn cả Lời Nguyền đấy."
+  },
+  "42": {
+    "c": "Subaru",
+    "t": "Đơn giản hơn?"
+  },
+  "43": {
+    "c": "Beatrice",
+    "t": "Chính ngươi phải biết rõ điều đó hơn ai hết chứ."
+  },
+  "44": {
+    "c": "Subaru",
+    "t": "Chẳng lẽ em…!"
+  },
+  "45": {
+    "c": "Subaru",
+    "t": "Cái trò hút cạn mana thô bạo đó có thể làm người ta chết thật sao!?"
+  },
+  "46": {
+    "c": "Beatrice",
+    "t": "Năng lượng ma pháp cũng chính là sinh lực. Cứ cưỡng ép hút mãi thì tất nhiên sẽ suy kiệt mà chết."
+  },
+  "47": {
+    "c": "Subaru",
+    "t": "Đừng nói kẻ giết tôi lại là em đấy nhé…!?"
+  },
+  "48": {
+    "c": "Beatrice",
+    "t": "Tiếc quá, Betty bận lắm, còn chẳng rảnh bỏ công giết ngươi đâu."
+  },
+  "49": {
+    "c": "Subaru",
+    "t": "Cái chiêu hút chụt chụt mana đó, ai cũng làm được à?"
+  },
+  "50": {
+    "c": "Beatrice",
+    "t": "Cách diễn đạt đó thật xúc phạm hết sức."
+  },
+  "51": {
+    "c": "Beatrice",
+    "t": "…Trong dinh thự này chỉ có Betty với anh hai làm được thôi, đến Roswaal cũng không."
+  },
+  "52": {
+    "c": "Subaru",
+    "t": "Ồ. Hóa ra là kỹ năng hiếm ra phết."
+  },
+  "53": {
+    "c": "Subaru",
+    "t": "Đừng có tùy tiện hút chụt chụt lung tung nữa nhé."
+  },
+  "54": {
+    "c": "Subaru",
+    "t": "Nhất là tôi, giờ tôi đang thiếu máu nghiêm trọng, lỡ bị hút là chết tươi thật đấy."
+  },
+  "55": {
+    "c": "Beatrice",
+    "t": "À, ruột gan thì Betty trả lại đủ rồi, chỉ có máu là không bù kịp."
+  },
+  "56": {
+    "c": "Beatrice",
+    "t": "Mà Betty cũng chẳng có nghĩa vụ phải làm tới mức đó cho ngươi."
+  },
+  "57": {
+    "c": "Subaru",
+    "t": "Ruột gan?"
+  },
+  "58": {
+    "c": "Subaru",
+    "t": "Nghe em nói vậy cứ như chính em là người khâu bụng cho tôi ấy?"
+  },
+  "59": {
+    "c": "Subaru",
+    "t": "Cướp công của Emilia thế là xấu tính lắm nhé?"
+  },
+  "60": {
+    "c": "Beatrice",
+    "t": "Con bé nửa vời đó làm gì đủ sức chữa tới vết thương chí mạng."
+  },
+  "61": {
+    "c": "Beatrice",
+    "t": "Vết thương anh hai và con bé kia cầm cự được tạm thời, là do Betty chữa lành cho đấy."
+  },
+  "62": {
+    "c": "Subaru",
+    "t": "Hả~!? Thật á!? Đùa thôi đúng không? Đùa mà. Đùa thôi nhỉ. Nói dối không tốt đâu. Tuyệt đối cấm nói dối."
+  },
+  "63": {
+    "c": "Beatrice",
+    "t": "Ồn ào quá đấy. Ngươi ghét tới thế cơ à. Cái hạng cứu chẳng đáng công thì cút đi—"
+  },
+  "64": {
+    "c": "Subaru",
+    "t": "Áaaaa!?"
+  },
+  "65": {
+    "t": "Sân vườn Dinh thự Roswaal — Buổi sáng"
+  },
+  "66": {
+    "c": "Emilia",
+    "t": "Ờm… hôm nay cậu vẫn ổn chứ?"
+  },
+  "67": {
+    "c": "Subaru",
+    "t": "…Ổ-ổn mà… ha ha ha…"
+  },
+  "68": {
+    "t": "Không tìm được manh mối nào về kẻ đột kích, Subaru cứ thế để thời gian trôi qua vô ích…"
+  },
+  "69": {
+    "t": "Phòng khách Dinh thự Roswaal — Chiều tối"
+  },
+  "70": {
+    "c": "Subaru",
+    "t": "Cuối cùng từ khóa vẫn chỉ là Lời Nguyền với dây xích. Ngoài ra chẳng biết gì thêm…"
+  },
+  "71": {
+    "c": "Subaru",
+    "t": "Nếu điều kiện của “Cải Tử Hoàn Sinh” vẫn giống trước thì ở Vương đô mình chết ba lần, tới lần thứ tư mới qua được."
+  },
+  "72": {
+    "c": "Subaru",
+    "t": "Nhưng cũng vì thế mà tôi tuyệt đối không định bỏ cuộc coi lượt này là lượt bỏ đi đâu."
+  },
+  "73": {
+    "c": "Subaru",
+    "t": "Tôi đã nhờ Puck để mắt bảo vệ quanh Emilia rồi mà…"
+  },
+  "74": {
+    "c": "Subaru",
+    "t": "Ừ, mời vào?"
+  },
+  "75": {
+    "c": "Giọng Ram",
+    "t": "Tôi xin phép, quý khách."
+  },
+  "76": {
+    "c": "Ram",
+    "t": "Hóa ra cậu học thật à."
+  },
+  "77": {
+    "c": "Subaru",
+    "t": "Cô vô lễ quá rồi đấy. Dù gì tôi cũng là khách của dinh thự này mà."
+  },
+  "78": {
+    "c": "Ram",
+    "t": "Khách trọ mang danh ăn bám. Ram vẫn hiểu vậy thôi, quý khách."
+  },
+  "79": {
+    "c": "Ram",
+    "t": "Nào, mời dùng. Hãy biết ơn mà uống đi."
+  },
+  "80": {
+    "c": "Subaru",
+    "t": "Cảm ơn nhé.",
+    "b": [
+      [
+        "Nhận xét vòng vo",
+        "Hương vị độc đáo quyện lại phức tạp trong miệng, tạo nên chuỗi cộng hưởng dữ dội."
+      ],
+      [
+        "Nhận xét thẳng",
+        "Ừm… đúng là vẫn dở tệ."
+      ]
+    ]
+  },
+  "81": {
+    "c": "Ram",
+    "t": "Lá trà thượng hạng nhất dinh thự mà lại buông lời nhận xét dễ bị trời phạt thế à."
+  },
+  "82": {
+    "c": "Ram",
+    "t": "—Phù."
+  },
+  "83": {
+    "c": "Ram",
+    "t": "Đó là tại cái lưỡi của quý khách ngu ngốc thôi."
+  },
+  "84": {
+    "c": "Ram",
+    "t": "—Phù."
+  },
+  "85": {
+    "c": "Subaru",
+    "t": "Người hầu mà dám ngồi trước mặt khách tự uống trà mình bưng tới rồi trốn việc, gan cô lớn tới mức tôi cạn lời luôn."
+  },
+  "86": {
+    "c": "Ram",
+    "t": "Chẳng phải quý khách bảo muốn thoải mái hơn trước sao?"
+  },
+  "87": {
+    "c": "Ram",
+    "t": "Ram chỉ chiều theo yêu cầu thôi."
+  },
+  "88": {
+    "c": "Ram",
+    "t": "Thế việc học tiến triển sao rồi?"
+  },
+  "89": {
+    "c": "Subaru",
+    "t": "Cũng tạm. Cỡ mấy truyện cổ tích này tôi đọc thông rồi."
+  },
+  "90": {
+    "c": "Ram",
+    "t": "Đọc xong rồi à?"
+  },
+  "91": {
+    "c": "Subaru",
+    "t": "Ừ. Thú vị vì thấy được chút khác biệt trong quan niệm thường thức. Giống như giao lưu văn hóa vậy?"
+  },
+  "92": {
+    "c": "Subaru",
+    "t": "Hay tôi thử du nhập vài truyện cổ tích quê mình sang đây nhỉ."
+  },
+  "93": {
+    "c": "Subaru",
+    "t": "Như truyện “Quỷ Đỏ Khóc Nhè” chẳng hạn."
+  },
+  "94": {
+    "c": "Ram",
+    "t": "Quỷ Đỏ Khóc Nhè…?"
+  },
+  "95": {
+    "c": "Subaru",
+    "t": "Cô muốn nghe tôi kể không?"
+  },
+  "96": {
+    "c": "Subaru",
+    "t": "Vậy xin mời lắng nghe."
+  },
+  "97": {
+    "c": "Subaru",
+    "t": "Ngày xửa ngày xưa, ở một nơi nọ có hai con quỷ Đỏ và quỷ Xanh. Cả hai là đôi bạn cực kỳ thân thiết."
+  },
+  "98": {
+    "c": "Subaru",
+    "t": "Quỷ Đỏ rất muốn kết bạn với con người trong làng. Nhưng ai cũng sợ hãi, không chịu lại gần nó."
+  },
+  "99": {
+    "c": "Subaru",
+    "t": "Thấy vậy không đành, quỷ Xanh bèn nghĩ ra một kế hoạch vì bạn mình."
+  },
+  "100": {
+    "c": "Subaru",
+    "t": "“Tôi sẽ xuống làng quậy phá, còn cậu, quỷ Đỏ ơi, hãy đứng ra ngăn tôi lại nhé.”"
+  },
+  "101": {
+    "c": "Subaru",
+    "t": "“Làm vậy thì dân làng nhất định sẽ tin tưởng cậu.”"
+  },
+  "102": {
+    "c": "Subaru",
+    "t": "Kế hoạch thành công, quỷ Đỏ kết bạn được với con người. Nhưng ngày tháng trôi qua, nó bắt đầu bận lòng một chuyện."
+  },
+  "103": {
+    "c": "Subaru",
+    "t": "Đó là về quỷ Xanh — từ hôm đó không còn tới thăm nữa."
+  },
+  "104": {
+    "c": "Subaru",
+    "t": "Một hôm, quỷ Đỏ tìm đến nhà quỷ Xanh. Cửa đóng kín mít, trên cửa chỉ dán lại một mẩu giấy."
+  },
+  "105": {
+    "c": "Subaru",
+    "t": "Trên đó viết rằng:"
+  },
+  "106": {
+    "c": "Subaru",
+    "t": "“Quỷ Đỏ ơi, hãy sống vui vẻ và hòa thuận bên con người nhé.”"
+  },
+  "107": {
+    "c": "Subaru",
+    "t": "“Nếu tôi vẫn tiếp tục qua lại, khéo người ta sẽ nghĩ cậu cũng là quỷ xấu mất.”"
+  },
+  "108": {
+    "c": "Subaru",
+    "t": "“Thế nên tôi quyết định lên đường đi xa. Nhưng tôi sẽ chẳng bao giờ quên cậu đâu. Tạm biệt.”"
+  },
+  "109": {
+    "c": "Subaru",
+    "t": "“Nhớ giữ gìn sức khỏe. Mãi là bạn của cậu, quỷ Xanh.”"
+  },
+  "110": {
+    "c": "Subaru",
+    "t": "Quỷ Đỏ lặng lẽ đọc đi đọc lại nhiều lần. Nó sụt sùi rồi bật khóc nức nở…"
+  },
+  "111": {
+    "c": "Subaru",
+    "t": "Hết rồi."
+  },
+  "112": {
+    "c": "Ram",
+    "t": "…Một câu chuyện buồn."
+  },
+  "113": {
+    "c": "Subaru",
+    "t": "Ừ. Nhưng tôi cũng thấy đó là một câu chuyện dịu dàng."
+  },
+  "114": {
+    "c": "Ram",
+    "t": "Ram lại thấy trong truyện toàn những kẻ ngốc. Cả quỷ Đỏ, quỷ Xanh lẫn dân làng."
+  },
+  "115": {
+    "c": "Subaru",
+    "t": "Nhận xét khắt khe ghê. Thì tôi cũng chẳng phủ nhận nổi."
+  },
+  "116": {
+    "c": "Subaru",
+    "t": "Vì vậy tôi vừa rất thích lại vừa rất ghét truyện này."
+  },
+  "117": {
+    "c": "Subaru",
+    "t": "Sự hy sinh của quỷ Xanh rất ngầu, nhưng lại quá thiệt thòi và ngốc nghếch."
+  },
+  "118": {
+    "c": "Subaru",
+    "t": "Tôi là kiểu cố gắng bao nhiêu cũng muốn được đền đáp bấy nhiêu mà."
+  },
+  "119": {
+    "c": "Ram",
+    "t": "Quý khách nghĩ vậy về quỷ Xanh… nhưng Ram thấy quỷ Đỏ còn khó chấp nhận hơn."
+  },
+  "120": {
+    "c": "Ram",
+    "t": "Lôi quỷ Xanh vào mong muốn của mình, kết quả bản thân chẳng mất gì mà lại đẩy hết mất mát cho bạn."
+  },
+  "121": {
+    "c": "Subaru",
+    "t": "Thế cô nghĩ hai con quỷ đó đáng lẽ nên làm gì?"
+  },
+  "122": {
+    "c": "Ram",
+    "t": "Nếu thật lòng muốn thân với con người, quỷ Đỏ chỉ cần tự bẻ sừng rồi xuống làng là được."
+  },
+  "123": {
+    "c": "Ram",
+    "t": "Trước khi quỷ Xanh phải đau lòng nhìn cảnh đó, nó nên tự chịu thiệt trước."
+  },
+  "124": {
+    "c": "Subaru",
+    "t": "Ý kiến cực đoan quá rồi đấy."
+  },
+  "125": {
+    "c": "Ram",
+    "t": "Vậy sao… Quý khách muốn kết bạn với con quỷ nào trong hai con?"
+  },
+  "126": {
+    "c": "Subaru",
+    "t": "Trong hai con quỷ à?"
+  },
+  "127": {
+    "c": "Ram",
+    "t": "Quỷ Đỏ chỉ biết ước rồi đẩy phần dọn dẹp cho người khác, hay quỷ Xanh ngốc nghếch chìm trong tự hy sinh."
+  },
+  "128": {
+    "c": "Ram",
+    "t": "…Câu trả lời nhạt nhẽo. Đòi thân với cả hai, quý khách đúng là lăng nhăng và do dự."
+  },
+  "129": {
+    "c": "Ram",
+    "t": "Rồi có ngày cậu sẽ hối hận."
+  },
+  "130": {
+    "c": "Subaru",
+    "t": "Tôi nhớ câu chuyện đâu có mang ý nghĩa kiểu đó đâu!?"
+  },
+  "131": {
+    "c": "Ram",
+    "t": "Gác truyện cổ tích quê quý khách sang một bên… ở đây cậu ấn tượng với truyện nào nhất?"
+  },
+  "132": {
+    "c": "Subaru",
+    "t": "Xem nào… tôi để ý nhất là truyện về rồng ở giữa sách, với truyện về phù thủy ở cuối sách."
+  },
+  "133": {
+    "c": "Subaru",
+    "t": "Cuối cùng tôi cũng hiểu nguồn gốc cái tên “Vương quốc Thân Long Lugunica” rồi."
+  },
+  "134": {
+    "c": "Ram",
+    "t": "Vậy à."
+  },
+  "135": {
+    "c": "Subaru",
+    "t": "Có viết cả minh ước giữa hoàng tộc và rồng nữa, nghe giống chuyện xưa có thật hơn là cổ tích."
+  },
+  "136": {
+    "c": "Ram",
+    "t": "Đúng thế. Vì đó là sự thật."
+  },
+  "137": {
+    "c": "Ram",
+    "t": "Tới tận bây giờ con rồng xanh vẫn dõi theo sự yên bình của đất nước này từ phía bên kia Đại Bộc Bố xa xôi."
+  },
+  "138": {
+    "c": "Ram",
+    "t": "Cho đến ngày lời hứa với hoàng gia được hoàn thành."
+  },
+  "139": {
+    "c": "Subaru",
+    "t": "Ủa? Nhưng chẳng phải hoàng tộc lập ước với rồng mới tuyệt tự gần đây sao?"
+  },
+  "140": {
+    "c": "Ram",
+    "t": "Phải. Và sụp đổ cũng khá nhanh."
+  },
+  "141": {
+    "c": "Ram",
+    "t": "Không ai biết con rồng muốn điều gì."
+  },
+  "142": {
+    "c": "Ram",
+    "t": "Trong tình hình này rồng sẽ hành động ra sao, chỉ có thần… không, chỉ có rồng mới biết thôi, quý khách."
+  },
+  "143": {
+    "c": "Subaru",
+    "t": "Hừm…"
+  },
+  "144": {
+    "c": "Subaru",
+    "t": "Phải rồi, Ram. Còn câu chuyện về phù thủy này…"
+  },
+  "145": {
+    "c": "Ram",
+    "t": "Tôi không muốn nói về chuyện đó."
+  },
+  "146": {
+    "c": "Subaru",
+    "t": "Hả?"
+  },
+  "147": {
+    "c": "Ram",
+    "t": "Tôi ở lại lâu quá rồi."
+  },
+  "148": {
+    "c": "Ram",
+    "t": "Quý khách, tới bữa tối tôi sẽ lên gọi."
+  },
+  "149": {
+    "c": "Subaru",
+    "t": "À, ừ…"
+  },
+  "150": {
+    "c": "Ram",
+    "t": "Câu chuyện lúc nãy… về quỷ ấy. Đừng kể cho Rem nghe. Con bé chắc chắn sẽ không thích chuyện đó đâu."
+  },
+  "151": {
+    "c": "Subaru",
+    "t": "Ừm… phù thủy là chuyện cấm kỵ à… Nội dung tệ tới mức đó sao?"
+  },
+  "152": {
+    "c": "Subaru",
+    "t": "“Phù thủy đáng sợ, phù thủy kinh hoàng. Đến gọi tên nàng ta thôi cũng đáng sợ.”"
+  },
+  "153": {
+    "c": "Subaru",
+    "t": "“Ai ai cũng gọi nàng ta là… Phù Thủy Ghen Tị.”"
+  },
+  "154": {
+    "c": "Beatrice",
+    "t": "Quá sức nực cười rồi. Rốt cuộc ngươi tới đây làm gì vậy?"
+  },
+  "155": {
+    "c": "Subaru",
+    "t": "Tôi có chuyện muốn hỏi em nên mới tới."
+  },
+  "54462": {
+    "c": "Ram",
+    "t": "—"
+  },
+  "35325": {
+    "c": "Ram",
+    "t": "…Vậy à."
+  },
+  "38041": {
+    "c": "Ram",
+    "t": "…"
+  },
+  "42620": {
+    "c": "Ram",
+    "t": "…"
+  },
+  "24420": {
+    "c": "Ram",
+    "t": "…"
+  },
+  "30323": {
+    "c": "Ram",
+    "t": "…"
+  }
+}

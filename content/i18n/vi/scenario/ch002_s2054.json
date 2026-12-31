@@ -1,0 +1,660 @@
+{
+  "1": {
+    "t": "Hoàn tất việc mua đồ và truy tìm chú thuật sư ở làng Arlam, Subaru quay về dinh thự. Xuất hiện những diễn biến chưa từng có khiến cậu thấy có tín hiệu tốt…"
+  },
+  "2": {
+    "t": "Trước Dinh thự Roswaal — Chiều tối"
+  },
+  "3": {
+    "c": "Subaru",
+    "t": "Cuối cùng cũng về tới dinh thự… ôi trời, cái thùng này nặng kinh khủng~!"
+  },
+  "4": {
+    "t": "Cuối cùng cũng đặt được đống đồ mua về xuống, Subaru vừa thở dốc vừa tự tán thưởng mình."
+  },
+  "5": {
+    "c": "Subaru",
+    "t": "Nhưng mình làm tốt lắm, quá đỉnh! Quá đỉnh luôn!!"
+  },
+  "6": {
+    "c": "Rem",
+    "t": "Vâng vâng, anh vất vả rồi."
+  },
+  "7": {
+    "c": "Ram",
+    "t": "Ừ ừ, cậu vất vả rồi."
+  },
+  "8": {
+    "c": "Roswaal",
+    "t": "Ồ, cả ba đứa đều đi cùng nhau à. Đỡ mất công tìm thật đ~ấy."
+  },
+  "9": {
+    "c": "Ram",
+    "t": "Roswaal-sama."
+  },
+  "10": {
+    "c": "Subaru",
+    "t": "Ông ăn diện để ra ngoài à?"
+  },
+  "11": {
+    "c": "Roswaal",
+    "t": "Đoán chuẩn lắm."
+  },
+  "12": {
+    "c": "Roswaal",
+    "t": "Gặp mấy kẻ phiền phức mà mặc đồ thường thì khó nói chuyện, nên đành miễn cưỡng mặc lễ phục đ~ấy."
+  },
+  "13": {
+    "c": "Rem",
+    "t": "Có khách tới sao ạ?"
+  },
+  "14": {
+    "c": "Ram",
+    "t": "Ngài định ra ngoài ạ?"
+  },
+  "15": {
+    "c": "Roswaal",
+    "t": "Ram đoán đúng rồi, ta ra ngoài đây."
+  },
+  "16": {
+    "c": "Roswaal",
+    "t": "Có chút tin báo phiền phức gửi tới. Ta đi xử lý một vòng."
+  },
+  "17": {
+    "c": "Roswaal",
+    "t": "Thế nên tối nay chắc ta không về đâu — Ram, Rem, nhờ hai đứa nhé."
+  },
+  "18": {
+    "c": "Ram",
+    "t": "Vâng, xin tuân mệnh ngài."
+  },
+  "19": {
+    "c": "Rem",
+    "t": "Vâng, dù có phải đánh đổi tính mạng."
+  },
+  "20": {
+    "c": "Subaru",
+    "t": "(Roswaal ra ngoài là diễn biến chưa từng có trước đây.)"
+  },
+  "21": {
+    "c": "Roswaal",
+    "t": "Cả cậu nữa đấy, Subaru-kun."
+  },
+  "22": {
+    "c": "Roswaal",
+    "t": "Riêng Emilia-sama thì ta nhờ cậu trông nom kỹ c~àng nhé?"
+  },
+  "23": {
+    "c": "Subaru",
+    "t": "—Ừ, chuyện đó thì ông cứ giao hết cho tôi."
+  },
+  "24": {
+    "c": "Roswaal",
+    "t": "Vậy nhờ các người ở nhà nhé—"
+  },
+  "25": {
+    "c": "Subaru",
+    "t": "! Ông… biết bay à…"
+  },
+  "26": {
+    "c": "Subaru",
+    "t": "Ma Pháp đỉnh thật đấy."
+  },
+  "27": {
+    "c": "Subaru",
+    "t": "(…Tình hình thay đổi chắc chắn bắt nguồn từ chuyến xuống làng hôm nay.)"
+  },
+  "28": {
+    "c": "Subaru",
+    "t": "(Nghĩa là kế hoạch làm mồi nhử của mình đã thành công đúng như tính toán.)"
+  },
+  "29": {
+    "t": "Thư Viện Cấm Dinh thự Roswaal — Ban đêm"
+  },
+  "30": {
+    "c": "Subaru",
+    "t": "Thế là đến giờ Beako hằng mong đợi rồi."
+  },
+  "31": {
+    "c": "Beatrice",
+    "t": "…Vẻ mặt khác hẳn nửa ngày trước rồi. Đúng là kẻ bận rộn."
+  },
+  "32": {
+    "c": "Subaru",
+    "t": "Tôi cũng muốn nghỉ ngơi thong thả lắm chứ. Nhưng có chuyện cần nhờ em kiểm tra giúp.",
+    "b": [
+      [
+        "Nói nhẹ nhàng",
+        "Tôi nghĩ mình đang bị nguyền rủa, em kiểm tra giùm chút được không?"
+      ],
+      [
+        "Nói nghiêm túc",
+        "Chắc chắn tôi đang dính Lời Nguyền rồi, kiểm tra giúp tôi đi."
+      ]
+    ]
+  },
+  "33": {
+    "c": "Beatrice",
+    "t": "…Ngươi đang nói nhảm gì thế."
+  },
+  "34": {
+    "c": "Subaru",
+    "t": "Tôi nghĩ mình đang bị nguyền rủa, em kiểm tra giùm chút được không?"
+  },
+  "35": {
+    "c": "Beatrice",
+    "t": "Ai mượn ngươi lặp lại hai lần chứ!"
+  },
+  "36": {
+    "c": "Beatrice",
+    "t": "Ta mới kể chi tiết về chú thuật sư cách đây nửa ngày thôi! Dễ bị ám ảnh cũng vừa phải thôi…"
+  },
+  "37": {
+    "c": "Beatrice",
+    "t": "—!!"
+  },
+  "38": {
+    "c": "Beatrice",
+    "t": "Khí tức thuật thức… Ngươi thật sự bị nguyền rồi."
+  },
+  "39": {
+    "c": "Subaru",
+    "t": "Quả nhiên tên chú thuật sư ở lẫn trong dân làng…"
+  },
+  "40": {
+    "c": "Subaru",
+    "t": "Em có biết đây là loại Lời Nguyền nào không?"
+  },
+  "41": {
+    "c": "Beatrice",
+    "t": "Chỉ nhìn thuật thức thì khó nói. Nhưng đúng như ta bảo, một khi kích hoạt thì mười phần chắc tám chín là mất mạng."
+  },
+  "42": {
+    "c": "Beatrice",
+    "t": "—Trông ngươi cứ như chẳng hề sợ chết vậy."
+  },
+  "43": {
+    "c": "Subaru",
+    "t": "Hả? Ngốc à? Tôi sợ chết muốn điên lên ấy chứ? Trên đời này làm gì có thứ gì đáng sợ hơn cái chết."
+  },
+  "44": {
+    "c": "Subaru",
+    "t": "Mấy câu kiểu thà chết còn hơn, xin mời chết xong rồi hãy nói."
+  },
+  "45": {
+    "c": "Subaru",
+    "t": "Thế nên lần này tôi sẽ vượt qua luôn… định mệnh ạ."
+  },
+  "46": {
+    "c": "Subaru",
+    "t": "Nào, giải trừ Lời Nguyền nhanh giúp tôi đi. Không còn thời gian đâu."
+  },
+  "47": {
+    "c": "Beatrice",
+    "t": "…Sao Betty lại phải cứu mạng ngươi chứ."
+  },
+  "48": {
+    "c": "Subaru",
+    "t": "Biết ngay em sẽ nói mấy câu khó ưa đó nên tôi chuẩn bị sẵn bài thuyết phục rồi. Tôi mà chết thì chắc chắn Puck sẽ buồn đấy."
+  },
+  "49": {
+    "c": "Beatrice",
+    "t": "…Ngươi có chết thì anh hai cũng chẳng bối rối tới mức đó đâu."
+  },
+  "50": {
+    "c": "Subaru",
+    "t": "Không đâu, tôi chết thì Emilia kiểu gì cũng sốc."
+  },
+  "51": {
+    "c": "Subaru",
+    "t": "Emilia sốc thì Puck cũng bị ảnh hưởng theo."
+  },
+  "52": {
+    "c": "Subaru",
+    "t": "Rồi tới lúc đó, vị trí của người lẽ ra ngăn được từ đầu như em tính sao!"
+  },
+  "53": {
+    "c": "Beatrice",
+    "t": "Hừm… lần này Betty đành chiều theo lời dụ dỗ của ngươi vậy."
+  },
+  "54": {
+    "c": "Beatrice",
+    "t": "Nhưng sau vụ này thì đừng hòng Betty dính dáng gì tới ngươi nữa!"
+  },
+  "55": {
+    "c": "Subaru",
+    "t": "Ồ! Nhưng lúc gặp khó khăn, nhất định tôi sẽ lại tới nhờ em."
+  },
+  "56": {
+    "c": "Beatrice",
+    "t": "Giờ ta sẽ phá hủy thuật thức chú thuật. Nơi chú thuật sư trực tiếp chạm vào là chỗ thuật thức khắc lên, cứ dựa vào đó mà lần ra."
+  },
+  "57": {
+    "c": "Subaru",
+    "t": "Tôi chuẩn bị sẵn nước cờ đó rồi, yên tâm đi."
+  },
+  "58": {
+    "c": "Subaru",
+    "t": "(Gã đoàn trưởng thanh niên đầu đinh và bà lão hồi xuân hay sờ mông người ta.)"
+  },
+  "59": {
+    "c": "Subaru",
+    "t": "(Trưởng làng thì vỗ vai mình…)"
+  },
+  "60": {
+    "c": "Subaru",
+    "t": "(Mình đã cố ý để những người khả nghi chạm vào các chỗ khác nhau rồi…)"
+  },
+  "61": {
+    "c": "Subaru",
+    "t": "Sương mù… đen à?"
+  },
+  "62": {
+    "c": "Beatrice",
+    "t": "Thật ghê tởm hết chỗ nói."
+  },
+  "63": {
+    "c": "Beatrice",
+    "t": "Xong rồi đấy. Giờ ngươi ổn rồi."
+  },
+  "64": {
+    "c": "Subaru",
+    "t": "…Chỗ sương mù vừa thoát ra chính là nơi chú thuật sư chạm vào đúng không?"
+  },
+  "65": {
+    "c": "Beatrice",
+    "t": "Đúng thế đấy."
+  },
+  "66": {
+    "c": "Subaru",
+    "t": "Chẳng lẽ con chó con đó—"
+  },
+  "67": {
+    "c": "Subaru",
+    "t": "Phải xuống làng ngay—! Làm tới tận mức đó… khốn kiếp thật!"
+  },
+  "68": {
+    "t": "Nhờ sức Beatrice tìm ra chân tướng chú thuật sư, Subaru cảnh báo nhóm Ram về mối nguy đang ập xuống làng Arlam."
+  },
+  "69": {
+    "t": "Đại sảnh Dinh thự Roswaal — Ban đêm"
+  },
+  "70": {
+    "c": "Ram",
+    "t": "Xuống làng…? Làm gì chứ…"
+  },
+  "71": {
+    "c": "Subaru",
+    "t": "Beatrice bảo thứ gây ra vết thương này chính là kẻ yểm Lời Nguyền lên tôi."
+  },
+  "72": {
+    "c": "Subaru",
+    "t": "Chính là con chó đám nhóc cưng chiều ấy."
+  },
+  "73": {
+    "c": "Subaru",
+    "t": "Con vật trông giống chó đó đi cắn rồi nguyền rủa sạch mọi người. Cứ mặc kệ thì lũ trẻ gặp nguy mất."
+  },
+  "74": {
+    "c": "Subaru",
+    "t": "Nếu nghi ngờ tôi thì cứ đi cùng cũng được. Nhưng không thể để Emilia lại một mình. Đi thì chỉ một người đi thôi."
+  },
+  "75": {
+    "c": "Rem",
+    "t": "Đừng có tự tiện sắp đặt…"
+  },
+  "76": {
+    "c": "Rem",
+    "t": "Vốn dĩ để tuân mệnh Roswaal-sama, Rem và chị hai chẳng có lý do gì phải theo anh cả…"
+  },
+  "77": {
+    "c": "Subaru",
+    "t": "Ừ, không có. Nhưng mệnh lệnh Roswaal giao cho tôi chỉ có mỗi thế thôi sao?"
+  },
+  "78": {
+    "c": "Ram",
+    "t": "Chị hiểu rồi, Barusu. Chị chấp nhận hành động tự quyết của cậu."
+  },
+  "79": {
+    "c": "Rem",
+    "t": "Chị hai!?"
+  },
+  "80": {
+    "c": "Ram",
+    "t": "Nhưng mà, để Rem đi cùng cậu."
+  },
+  "81": {
+    "c": "Subaru",
+    "t": "Đúng thứ tôi mong đợi luôn."
+  },
+  "82": {
+    "c": "Ram",
+    "t": "Rem, vậy nhờ em nhé. Chuyện xác nhận với Beatrice-sama và bảo vệ Emilia-sama để Ram lo."
+  },
+  "83": {
+    "c": "Ram",
+    "t": "—Chị sẽ dõi theo cẩn thận cả bên đó nữa."
+  },
+  "84": {
+    "c": "Rem",
+    "t": "Chị hai, đừng nhìn kiểu đó mà—"
+  },
+  "85": {
+    "c": "Emilia",
+    "t": "—Subaru, cậu đi đâu à?"
+  },
+  "86": {
+    "c": "Emilia",
+    "t": "Nghe tiếng lớn nên mình xuống xem thử… có chuyện gì thế?"
+  },
+  "87": {
+    "c": "Subaru",
+    "t": "Có khi sắp có chuyện thôi. Mà cậu đừng lo."
+  },
+  "88": {
+    "c": "Emilia",
+    "t": "Cậu lại làm cái mặt sắp làm chuyện nguy hiểm rồi.",
+    "b": [
+      [
+        "Xong rồi",
+        "Màn tranh cãi đó vừa mới kết thúc xong đây mà…"
+      ],
+      [
+        "Thật ra…",
+        "Thật ra là…"
+      ]
+    ]
+  },
+  "89": {
+    "c": "Emilia",
+    "t": "Mình có cản cũng vô ích đúng không?"
+  },
+  "90": {
+    "c": "Subaru",
+    "t": "À thì chắc thế. Thậm chí bị cản lại còn gây rắc rối cho đủ thứ chuyện…"
+  },
+  "91": {
+    "c": "Emilia",
+    "t": "Rồi rồi, mình hiểu. Không cản cậu đâu."
+  },
+  "92": {
+    "c": "Emilia",
+    "t": "Có dặn đừng liều lĩnh hay gắng sức thì cũng vô ích thôi nhỉ."
+  },
+  "93": {
+    "c": "Subaru",
+    "t": "Cũng tùy lúc… Không, thật lòng tôi cũng chẳng muốn làm mấy chuyện đó đâu."
+  },
+  "94": {
+    "c": "Emilia",
+    "t": "—Chúc cậu nhận được phúc lành của Tinh Linh."
+  },
+  "95": {
+    "c": "Subaru",
+    "t": "Gì thế?"
+  },
+  "96": {
+    "c": "Emilia",
+    "t": "Lời tiễn đưa đấy."
+  },
+  "97": {
+    "c": "Emilia",
+    "t": "Nghĩa là nhớ bình an trở về nhé."
+  },
+  "98": {
+    "c": "Subaru",
+    "t": "…Tôi hiểu rồi, Emilia-tan."
+  },
+  "99": {
+    "c": "Emilia",
+    "t": "Hả…! Dân làng đang gặp nguy hiểm sao!?"
+  },
+  "100": {
+    "c": "Subaru",
+    "t": "Ừ, nên Emilia-tan cứ chờ ở dinh thự—"
+  },
+  "101": {
+    "c": "Emilia",
+    "t": "Vậy thì mình cũng—"
+  },
+  "102": {
+    "c": "Emilia",
+    "t": "Không, xin lỗi. Không có gì đâu."
+  },
+  "103": {
+    "c": "Subaru",
+    "t": "Emilia cũng muốn đi cùng à?"
+  },
+  "104": {
+    "t": "Trước mối nguy ập tới ngôi làng, hiểu rõ tâm ý của Emilia, Subaru giải thích tình hình đang diễn ra cho cậu ấy…"
+  },
+  "105": {
+    "t": "Đại sảnh Dinh thự Roswaal — Ban đêm"
+  },
+  "106": {
+    "c": "Emilia",
+    "t": "Hả?"
+  },
+  "107": {
+    "c": "Subaru",
+    "t": "Cậu lo lắm đúng không? Cho người dân trong làng."
+  },
+  "108": {
+    "c": "Subaru",
+    "t": "Thật lòng tôi chẳng muốn cậu gặp nguy hiểm đâu. Nhưng ngồi đây chờ chắc cũng khổ sở lắm. Thế nên—"
+  },
+  "109": {
+    "c": "Emilia",
+    "t": "—Ừ! Cho mình đi cùng với."
+  },
+  "110": {
+    "c": "Ram",
+    "t": "Xin người nghĩ lại, Emilia-sama. Nếu đây là cái bẫy nhằm hại Emilia-sama thì chúng ta sẽ mắc mưu địch đấy ạ."
+  },
+  "111": {
+    "c": "Rem",
+    "t": "Chị hai nói đúng đấy ạ. Chỗ này xin giao cho Rem lo."
+  },
+  "112": {
+    "c": "Emilia",
+    "t": "Nhưng ngôi làng đang gặp nguy mà? Giờ Roswaal không có nhà, mình nghĩ mọi người càng nên hợp sức."
+  },
+  "113": {
+    "c": "Ram",
+    "t": "Chính vì Roswaal-sama đi vắng đấy ạ. Nhỡ có chuyện gì, bọn Ram e rằng không bảo vệ nổi Emilia-sama…"
+  },
+  "114": {
+    "c": "Emilia",
+    "t": "Ram, Rem, làm ơn đi!",
+    "b": [
+      [
+        "Nói chung chung",
+        "Tôi cũng xin hai người đấy! Tùy tình huống mà có Emilia đi cùng sẽ tốt hơn mà?"
+      ],
+      [
+        "Nói cụ thể",
+        "Ví dụ nhé… à đúng rồi, Lời Nguyền! Để giải Lời Nguyền thì có Emilia đi cùng chẳng phải tốt hơn sao?"
+      ]
+    ]
+  },
+  "115": {
+    "c": "Rem",
+    "t": "Tình huống có Emilia-sama sẽ tốt hơn… ạ?"
+  },
+  "116": {
+    "c": "Subaru",
+    "t": "Đúng thế, ví dụ như… phải rồi, nhỡ cần giải Lời Nguyền thì sao."
+  },
+  "117": {
+    "c": "Emilia",
+    "t": "Lời Nguyền?"
+  },
+  "118": {
+    "c": "Subaru",
+    "t": "Phải, Lời Nguyền! Nó đang hoành hành ở làng…"
+  },
+  "119": {
+    "c": "Emilia",
+    "t": "Ra thế, nên dân làng mới gặp nguy hiểm à?"
+  },
+  "120": {
+    "c": "Subaru",
+    "t": "Ừ, nên có Emilia đi cùng sẽ yên tâm hơn!"
+  },
+  "121": {
+    "c": "Subaru",
+    "t": "Thế nào, hai người! Lý do này thì…"
+  },
+  "122": {
+    "c": "Ram",
+    "t": "Tự dưng hào hứng lên thế, nhưng vì lý do đó thì chẳng có nghĩa lý gì đâu."
+  },
+  "123": {
+    "c": "Subaru",
+    "t": "Hả?"
+  },
+  "124": {
+    "c": "Emilia",
+    "t": "Xin lỗi Subaru nhé. Cậu kỳ vọng nhiều lắm nhưng mình không biết giải Lời Nguyền đâu."
+  },
+  "125": {
+    "c": "Subaru",
+    "t": "Hả!!"
+  },
+  "126": {
+    "c": "Subaru",
+    "t": "Vậy nhỡ gặp tình huống cần giải Lời Nguyền thì làm thế nào?"
+  },
+  "127": {
+    "c": "Emilia",
+    "t": "Chuyện đó thì…"
+  },
+  "128": {
+    "c": "Puck",
+    "t": "Chỗ đó để ta giúp sức thì chẳng thành vấn đề đâu nhỉ?"
+  },
+  "129": {
+    "c": "Emilia",
+    "t": "Puck, được không?"
+  },
+  "130": {
+    "c": "Puck",
+    "t": "Đương nhiên. Chỉ cần Lia muốn thế là được."
+  },
+  "131": {
+    "c": "Emilia",
+    "t": "Ừ, nhờ cậu nhé, Puck!"
+  },
+  "132": {
+    "c": "Subaru",
+    "t": "Ồ! Có Puck giúp sức thì đúng là mạnh bằng trăm người rồi!"
+  },
+  "133": {
+    "c": "Subaru",
+    "t": "Nhỉ? Thế này thì Emilia-tan cũng chẳng cần lo rồi?"
+  },
+  "134": {
+    "c": "Rem",
+    "t": "Chị hai, tính sao đây ạ?"
+  },
+  "135": {
+    "c": "Ram",
+    "t": "Ram hiểu rồi. Thưa Đại Tinh Linh, chuyện an nguy của Emilia-sama xin nhờ ngài hết đấy ạ."
+  },
+  "136": {
+    "c": "Puck",
+    "t": "Khỏi cần dặn đâu. Khi nào cần thì gọi ta nhé."
+  },
+  "137": {
+    "c": "Emilia",
+    "t": "Cảm ơn cậu, Puck."
+  },
+  "138": {
+    "c": "Ram",
+    "t": "Nhưng thưa Emilia-sama, xin người hứa một điều."
+  },
+  "139": {
+    "c": "Ram",
+    "t": "Tuyệt đối đừng gắng sức quá mức."
+  },
+  "140": {
+    "c": "Emilia",
+    "t": "Ừ, mình hiểu rồi. Mình hứa. Sẽ không làm quá sức đâu."
+  },
+  "141": {
+    "c": "Ram",
+    "t": "Rem, em cũng đi cùng luôn đi."
+  },
+  "142": {
+    "c": "Rem",
+    "t": "Chị hai! Có thật sự ổn không ạ?"
+  },
+  "143": {
+    "c": "Ram",
+    "t": "Chính vì muốn gạt bỏ nỗi bất an đó nên mới để Rem đi cùng mà."
+  },
+  "144": {
+    "c": "Rem",
+    "t": "Chuyện đó… vâng, đúng vậy ạ."
+  },
+  "151": {
+    "c": "Beatrice",
+    "t": "…Nói nhảm cũng vừa phải thôi."
+  },
+  "145": {
+    "c": "Subaru",
+    "t": "À ừm, vậy là chốt xong rồi nhỉ?"
+  },
+  "146": {
+    "c": "Ram",
+    "t": "Ừ, tuy không muốn lắm. Dù sao Ram sẽ báo tình hình này lại cho Roswaal-sama."
+  },
+  "147": {
+    "c": "Ram",
+    "t": "Rồi sẽ xác nhận với Beatrice-sama để ứng phó tình hình."
+  },
+  "148": {
+    "c": "Emilia",
+    "t": "Nhờ em nhé."
+  },
+  "149": {
+    "c": "Subaru",
+    "t": "Được rồi, mau đi thôi!"
+  },
+  "150": {
+    "c": "Emilia",
+    "t": "Ừ!"
+  },
+  "152": {
+    "c": "Subaru",
+    "t": "Nếu tôi đoán trúng thì giờ chắc chắn tôi đang dính Lời Nguyền. Làm ơn đấy, Beako."
+  },
+  "61264": {
+    "c": "Subaru",
+    "t": "…"
+  },
+  "83979": {
+    "c": "Subaru",
+    "t": "—Hửm?"
+  },
+  "54389": {
+    "c": "Ram & Rem",
+    "t": "…"
+  },
+  "63820": {
+    "c": "Ram & Rem",
+    "t": "…"
+  },
+  "59665": {
+    "c": "Rem",
+    "t": "—"
+  },
+  "50332": {
+    "c": "Subaru",
+    "t": "…"
+  },
+  "25400": {
+    "c": "Ram",
+    "t": "—"
+  }
+}

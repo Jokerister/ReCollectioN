@@ -91,7 +91,7 @@
   },
   "64": {
     "t": "J'ai perdu. Deux paires.",
-    "c": "casino customer"
+    "c": "Client du casino"
   },
   "65": {
     "t": "Oui !",
@@ -103,7 +103,7 @@
   },
   "67": {
     "t": "Zut, rien du tout.",
-    "c": "casino customer"
+    "c": "Client du casino"
   },
   "68": {
     "t": "Belle carte. Au moins une couleur. Cette main a l'air gagnante aussi.",
@@ -115,7 +115,7 @@
   },
   "70": {
     "t": "Oups, désolée, jeune homme. Full.",
-    "c": "casino customer"
+    "c": "Client du casino"
   },
   "71": {
     "t": "Attends. Tu n'es pas en train de sortir cette carte d'un endroit louche ?",
@@ -123,7 +123,7 @@
   },
   "72": {
     "t": "Q-quoi ! Comment oseriez-vous ! Vous savez bien ce qui arrive à ceux qui trichent ici, n'est-ce pas ?",
-    "c": "casino customer"
+    "c": "Client du casino"
   },
   "73": {
     "t": "Je ne sais pas, mais si mes yeux ne me trompent pas, c'est bien ce que tu as fait. Vous avez vu ça, le croupier ?",
@@ -131,7 +131,7 @@
   },
   "74": {
     "t": "Oui, j'ai remarqué quelque chose d'anormal—",
-    "c": "dealer"
+    "c": "Croupier"
   },
   "75": {
     "t": "Alors la vraie question, c'est d'où sortaient les cartes—",
@@ -149,15 +149,15 @@
   },
   "76": {
     "t": "—de votre manche, monsieur. Puis-je vous fouiller un instant ?",
-    "c": "dealer"
+    "c": "Croupier"
   },
   "77": {
     "t": "Hé, arrêtez ! On ne peut pas soupçonner les clients rien que parce qu'ils gagnent une série !",
-    "c": "casino customer"
+    "c": "Client du casino"
   },
   "78": {
     "t": "C'est... il y a un appareil dans votre manche !",
-    "c": "dealer"
+    "c": "Croupier"
   },
   "80": {
     "t": "Il avait même un gadget— c'est un vrai tricheur de cartes !",
@@ -165,7 +165,7 @@
   },
   "81": {
     "t": "Taisez-vous ! C'est vous qui l'avez cherché à vous faire avoir !",
-    "c": "casino customer"
+    "c": "Client du casino"
   },
   "41": {
     "t": "Je n'ai jamais entendu une histoire pareille, mais est-ce vrai ?",
@@ -249,11 +249,11 @@
   },
   "82": {
     "t": "Homme en noir ! Il y a un tricheur parmi nous. Emmenez-le !",
-    "c": "dealer"
+    "c": "Croupier"
   },
   "83": {
     "t": "Vous voulez dire... là-bas ?! Hé, j'ai eu tort, je vous en prie, pardonnez-moi. Non, non, je ne peux pas aller dans une pièce séparée, aaaaah !",
-    "c": "casino customer"
+    "c": "Client du casino"
   },
   "84": {
     "t": "C'est quoi, diable, cette histoire de « pièce séparée » ?!",
@@ -428,11 +428,11 @@
   },
   "100076": {
     "t": "Votre poche ! Excusez-moi, monsieur, un instant !",
-    "c": "dealer"
+    "c": "Croupier"
   },
   "100077": {
     "t": "Hah, je ne cache pas de cartes dans un endroit pareil. Sur quels fondations vous vous basez pour soupçonner quelqu'un ?",
-    "c": "casino customer"
+    "c": "Client du casino"
   },
   "100078": {
     "t": "...Est-ce que j'ai imaginé ça ? Non, c'est impossible――",
@@ -440,23 +440,23 @@
   },
   "100079": {
     "t": "――Hé, attendez ! Ne vérifiez pas même la doublure de mes vêtements !",
-    "c": "casino customer"
+    "c": "Client du casino"
   },
   "100080": {
     "t": "Hm ? Qu'est-ce que c'est ! N'est-ce pas la clé de la table de jeu !",
-    "c": "dealer"
+    "c": "Croupier"
   },
   "100081": {
     "t": "N-non, je l'ai trouvée par terre, alors je l'ai gardée. Je pensais la rendre plus tard.",
-    "c": "casino customer"
+    "c": "Client du casino"
   },
   "100082": {
     "t": "Pas d'excuses ! C'est donc vous qui avez volé les jetons des machines à sous récemment !",
-    "c": "dealer"
+    "c": "Croupier"
   },
   "100083": {
     "t": "Tch, taisez-vous ! La maison qui mène des affaires louches ne devrait pas discourir sur quelques jetons !",
-    "c": "casino customer"
+    "c": "Client du casino"
   },
   "100084": {
     "t": "J'ai trouvé quelque chose qui dépasse largement la simple triche......",

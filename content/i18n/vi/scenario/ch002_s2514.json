@@ -1,0 +1,811 @@
+{
+  "1": {
+    "t": "Giữ lời hứa với Ram, cứu lấy tất cả. Ôm theo quyết tâm ấy, Subaru trở về ngày đầu tiên của vòng lặp thứ tư."
+  },
+  "2": {
+    "t": "Phòng khách Dinh thự Roswaal — Buổi sáng"
+  },
+  "3": {
+    "c": "Subaru",
+    "t": "Quay… về rồi đây…"
+  },
+  "4": {
+    "c": "Rem",
+    "t": "Chị hai, chị hai. Hình như vị khách quý vẫn còn đang ngái ngủ ạ."
+  },
+  "5": {
+    "c": "Ram",
+    "t": "Rem, Rem. Hình như vị khách quý mới tuổi này mà tội nghiệp thay đã lú lẫn rồi."
+  },
+  "6": {
+    "t": "Lần thứ tư gặp mặt đầu tiên, trái tim Subaru run lên. Niềm vui vì Ram còn sống. Nỗi sợ hãi lẫn bối rối trước Rem…"
+  },
+  "7": {
+    "c": "Rem",
+    "t": "Khách quý ơi. Ngài sao vậy ạ? Ngài thấy trong người không khỏe sao?"
+  },
+  "8": {
+    "c": "Ram",
+    "t": "Khách quý ơi. Có chuyện gì thế? Lên cơn bệnh kinh niên à?"
+  },
+  "9": {
+    "c": "Subaru",
+    "t": "…Không, tôi ổn."
+  },
+  "10": {
+    "c": "Subaru",
+    "t": "Tôi tin tưởng hai người nên mong chúng ta hòa thuận nhé."
+  },
+  "11": {
+    "c": "Rem",
+    "t": "Chị hai, chị hai. Nguy rồi. Rem chẳng hiểu vị khách quý đang nói gì cả."
+  },
+  "12": {
+    "c": "Ram",
+    "t": "Rem, Rem. Nguy rồi. Vị khách quý không phân biệt nổi mơ với thực nữa rồi."
+  },
+  "13": {
+    "c": "Subaru",
+    "t": "Vừa mới bảo tin tưởng xong đã bị chê không phân biệt nổi mơ với thực thì hơi thấm đấy…"
+  },
+  "14": {
+    "c": "Subaru",
+    "t": "Nhưng chuyện này đâu làm tôi nản nổi! Tôi đã quyết đáp lại kỳ vọng mà ai kia gửi gắm rồi!"
+  },
+  "15": {
+    "c": "Rem",
+    "t": "Thật tội nghiệp cho ai kia phải đi kỳ vọng vào vị khách quý này."
+  },
+  "16": {
+    "c": "Ram",
+    "t": "Người đã kỳ vọng vào vị khách quý chắc chắn là ảo giác rồi."
+  },
+  "17": {
+    "c": "Subaru",
+    "t": "…Có thể tội nghiệp thật, nhưng không phải ảo giác đâu."
+  },
+  "18": {
+    "c": "Subaru",
+    "t": "Tôi có mặt ở đây là vì điều đó. Thế nên, nhờ hai người nhé.",
+    "b": [
+      [
+        "Lại làm phiền…",
+        "Có khi tôi lại gây thêm đủ thứ phiền phức nữa đấy."
+      ],
+      [
+        "Nương tay nhé",
+        "Được thì mong hai người nương tay chút cho tôi đỡ khổ."
+      ]
+    ]
+  },
+  "19": {
+    "c": "Ram",
+    "t": "Vốn dĩ đã chịu phiền phức ngập đầu rồi nên ngài khỏi cần bận tâm đâu, khách quý ạ."
+  },
+  "20": {
+    "c": "Rem",
+    "t": "Không, ngài không biết bận tâm mà tự kiểm điểm thì phiền lắm đấy ạ."
+  },
+  "21": {
+    "c": "Subaru",
+    "t": "Ha ha, vẫn sắc bén như mọi khi thật…"
+  },
+  "22": {
+    "t": "Đúng lúc đó, có tiếng gõ cửa, Emilia bước vào phòng."
+  },
+  "23": {
+    "c": "Emilia",
+    "t": "Sáng sớm đã ồn ào thế… cơ mà thấy Subaru khỏe vậy là tốt rồi.",
+    "b": [
+      [
+        "Khoe sức khỏe",
+        "Dĩ nhiên rồi! Hễ thấy mặt Emilia-tan là lúc nào tôi cũng khỏe phơi phới!"
+      ],
+      [
+        "Cảm ơn",
+        "Ừ, cũng nhờ Emilia-tan nhiều lắm."
+      ]
+    ]
+  },
+  "24": {
+    "c": "Emilia",
+    "t": "Th-thế à? Chẳng hiểu lắm nhưng vậy là tốt rồi."
+  },
+  "25": {
+    "c": "Emilia",
+    "t": "Dù sao cũng chào buổi sáng."
+  },
+  "26": {
+    "c": "Emilia",
+    "t": "Người phải cảm ơn là mình mới đúng. Mình phải trả ơn cậu đàng hoàng chứ."
+  },
+  "27": {
+    "c": "Ram",
+    "t": "Emilia-sama, chuyện đó để trên bàn ăn sáng nhé…"
+  },
+  "28": {
+    "c": "Emilia",
+    "t": "Phải rồi."
+  },
+  "29": {
+    "c": "Emilia",
+    "t": "Dù sao cũng chào buổi sáng."
+  },
+  "30": {
+    "c": "Subaru",
+    "t": "Ừ, chào buổi sáng. —Thôi, bắt đầu nào!"
+  },
+  "31": {
+    "t": "Phòng ăn Dinh thự Roswaal — Buổi sáng"
+  },
+  "32": {
+    "c": "Roswaal",
+    "t": "Nào, cứ nói bất cứ điều gì cậu muốn đi!"
+  },
+  "33": {
+    "c": "Subaru",
+    "t": "Hãy thuê tôi làm việc ở dinh thự này đi!"
+  },
+  "34": {
+    "c": "Subaru",
+    "t": "Để vượt qua một tuần ở Dinh thự Roswaal có hai điều kiện lớn."
+  },
+  "35": {
+    "c": "Subaru",
+    "t": "Một là giành được lòng tin từ mọi người trong dinh thự."
+  },
+  "36": {
+    "c": "Subaru",
+    "t": "Một kẻ ngoại lai như mình, hễ có chuyện gì xảy ra là bị nghi đầu tiên."
+  },
+  "37": {
+    "c": "Subaru",
+    "t": "Lần trước Ram có đứng về phía mình, nhưng qua từng lời cô ấy nói cũng rõ là chưa tin tưởng hoàn toàn."
+  },
+  "38": {
+    "c": "Subaru",
+    "t": "Tới giờ tuy chưa va chạm gì, nhưng chắc Roswaal cũng không ngoại lệ."
+  },
+  "39": {
+    "c": "Subaru",
+    "t": "Muốn có lòng tin thì… chỉ còn cách chứng minh mình vô hại và làm việc thật chăm chỉ thôi."
+  },
+  "40": {
+    "c": "Subaru",
+    "t": "Và điều thứ hai là đánh bại tên chú thuật sư tấn công Dinh thự Roswaal."
+  },
+  "41": {
+    "c": "Subaru",
+    "t": "Khoản này vẫn chưa tìm được đầu mối nào… nhưng riêng chuyện Rem là thủ phạm thì mình bác bỏ."
+  },
+  "42": {
+    "c": "Subaru",
+    "t": "Mình quay lại đây là vì điều đó."
+  },
+  "43": {
+    "c": "Subaru",
+    "t": "Mình nhất định sẽ cùng mọi người mỉm cười đón sáng ngày thứ năm…!"
+  },
+  "44": {
+    "c": "Subaru",
+    "t": "Vì thế—!"
+  },
+  "45": {
+    "c": "Ram",
+    "t": "Barusu, bậu cửa sổ còn sót bụi kìa."
+  },
+  "46": {
+    "c": "Subaru",
+    "t": "Vâng, tôi xin lỗi! Tôi lau sạch ngay đây ạ!"
+  },
+  "47": {
+    "c": "Subaru",
+    "t": "(Trước mắt cứ dốc hết sức mình đi đã…!)"
+  },
+  "48": {
+    "t": "Nỗ lực thoát khỏi vòng lặp tử thần, Subaru được Puck chỉ dẫn sơ lược về ma pháp."
+  },
+  "49": {
+    "t": "Sân vườn Dinh thự Roswaal — Ban ngày"
+  },
+  "50": {
+    "c": "Subaru",
+    "t": "Mệt quá đi mất~"
+  },
+  "51": {
+    "c": "Puck",
+    "t": "Cậu chăm chỉ ghê nhỉ."
+  },
+  "52": {
+    "c": "Subaru",
+    "t": "Đã xong đâu. Còn chuẩn bị bữa tối với cọ phòng tắm nữa. Nghỉ chút rồi phải quay lại làm tiếp thôi."
+  },
+  "53": {
+    "c": "Puck",
+    "t": "Ngày đầu mà đã hăng hái thế rồi à."
+  },
+  "54": {
+    "c": "Subaru",
+    "t": "Thì có nhiều thứ quan trọng đang đặt cược vào đây lắm mà…"
+  },
+  "55": {
+    "c": "Subaru",
+    "t": "…Mà nhắc mới nhớ, Emilia-tan là pháp sư dùng loại ma pháp gì thế?"
+  },
+  "56": {
+    "c": "Puck",
+    "t": "Nói chính xác thì Lia không phải pháp sư đâu. Vì con bé lập khế ước với tôi, nên là Tinh Linh Sư đấy."
+  },
+  "57": {
+    "c": "Subaru",
+    "t": "Pháp sư với Tinh Linh Sư khác nhau à…"
+  },
+  "58": {
+    "c": "Puck",
+    "t": "Pháp sư dùng năng lượng ma pháp bên trong cơ thể để thi triển ma pháp."
+  },
+  "59": {
+    "c": "Puck",
+    "t": "Còn Tinh Linh Sư thì dùng năng lượng ma pháp trong không khí để thi triển thuật."
+  },
+  "60": {
+    "c": "Subaru",
+    "t": "Thế điều đó tạo ra khác biệt gì ạ, thầy!"
+  },
+  "61": {
+    "c": "Puck",
+    "t": "Điểm mấu chốt là có dùng Cổng Ma Pháp hay không đấy."
+  },
+  "62": {
+    "c": "Subaru",
+    "t": "Cổng Ma Pháp?"
+  },
+  "63": {
+    "c": "Puck",
+    "t": "Là cánh cổng trong cơ thể dùng để dẫn truyền năng lượng ma pháp. Hấp thu qua đó, và giải phóng cũng qua đó."
+  },
+  "64": {
+    "c": "Subaru",
+    "t": "Hiểu rồi. Kiểu như cái vòi điều tiết MP ấy nhỉ…"
+  },
+  "65": {
+    "c": "Puck",
+    "t": "Subaru cũng có đấy.",
+    "b": [
+      [
+        "Xúc động",
+        "Thật à!? Nghĩa là tôi cũng dùng được ma pháp sao!?"
+      ],
+      [
+        "Phấn khích",
+        "Cuối cùng cũng tới! Tôi đợi diễn biến này mãi rồi!"
+      ]
+    ]
+  },
+  "66": {
+    "c": "Puck",
+    "t": "Đại khái là vậy."
+  },
+  "67": {
+    "c": "Puck",
+    "t": "Trước mắt kiểm tra thử thuộc tính của Subaru nhé? Ma pháp có bốn thuộc tính cơ bản là lửa, nước, gió, đất…"
+  },
+  "68": {
+    "c": "Puck",
+    "t": "Biu biu biu biu."
+  },
+  "69": {
+    "c": "Subaru",
+    "t": "Ồ! Âm thanh nghe đậm chất ma pháp ghê!"
+  },
+  "70": {
+    "c": "Puck",
+    "t": "…Tôi biết thuộc tính của Subaru rồi."
+  },
+  "71": {
+    "c": "Subaru",
+    "t": "Tới rồi, đợi nãy giờ. Đúng là lửa nhiệt huyết à? Hay nước lạnh lùng điềm tĩnh?"
+  },
+  "72": {
+    "c": "Subaru",
+    "t": "Hay gió mát thổi qua đồng cỏ? Hay đất vững chãi đáng tin cậy?"
+  },
+  "73": {
+    "c": "Puck",
+    "t": "Là “Âm” nhé."
+  },
+  "74": {
+    "c": "Subaru",
+    "t": "Loại sạch luôn à!?"
+  },
+  "75": {
+    "c": "Emilia",
+    "t": "Ồ, hiếm ghê. Thuộc tính “Âm” đấy."
+  },
+  "76": {
+    "c": "Subaru",
+    "t": "Khoan đã, Âm là cái gì chứ! Chẳng phải có bốn loại thôi sao? Lỗi phân loại rồi kìa!"
+  },
+  "77": {
+    "c": "Puck",
+    "t": "Ngoài bốn thuộc tính cơ bản còn có thêm “Âm” và “Dương” nữa."
+  },
+  "78": {
+    "c": "Subaru",
+    "t": "Chẳng lẽ là thuộc tính xịn sò ẩn à? Kiểu nhân tài năm nghìn năm có một ấy!?"
+  },
+  "79": {
+    "c": "Emilia",
+    "t": "Ma pháp thuộc tính “Âm” nổi tiếng với mấy chiêu chặn tầm nhìn, cắt âm thanh hay làm chậm đối thủ…"
+  },
+  "80": {
+    "c": "Subaru",
+    "t": "Chuyên debuff à!?"
+  },
+  "81": {
+    "c": "Puck",
+    "t": "Chiêu đơn giản nhất thì chắc là Ma pháp Bóng Tối đấy."
+  },
+  "82": {
+    "c": "Emilia",
+    "t": "Hình như là phép che mắt đối thủ…",
+    "b": [
+      [
+        "Tiêu cực",
+        "Che mắt à… nghe bình thường quá…"
+      ],
+      [
+        "Tích cực",
+        "Che mắt à… chắc tùy cách dùng thôi nhỉ."
+      ]
+    ]
+  },
+  "83": {
+    "c": "Puck",
+    "t": "Nghĩ thế cũng phải, nhưng quan trọng là cách dùng thôi?"
+  },
+  "84": {
+    "c": "Puck",
+    "t": "Thử một chút không?"
+  },
+  "85": {
+    "c": "Emilia",
+    "t": "Hả, khoan đã Puck…"
+  },
+  "86": {
+    "c": "Subaru",
+    "t": "Thật à!? Cho tôi xem thử đi!"
+  },
+  "87": {
+    "c": "Puck",
+    "t": "Ma pháp Bóng Tối…"
+  },
+  "89": {
+    "c": "Puck",
+    "t": "Sao nào? Vừa rồi là Ma pháp Bóng Tối đấy."
+  },
+  "90": {
+    "c": "Emilia",
+    "t": "Ổn không thế…?"
+  },
+  "91": {
+    "c": "Subaru",
+    "t": "Ổ-ổn… Nhìn giản dị chứ hiệu quả mạnh phết nhỉ?"
+  },
+  "92": {
+    "c": "Subaru",
+    "t": "Vậy tức là tôi cũng dùng được Ma pháp Bóng Tối đúng không?"
+  },
+  "93": {
+    "c": "Puck",
+    "t": "À thì tùy quá trình tập luyện thôi. Muốn học thử không?"
+  },
+  "94": {
+    "c": "Subaru",
+    "t": "Xin chỉ giáo! Thưa sư phụ!"
+  },
+  "95": {
+    "c": "Puck",
+    "t": "Tôi sẽ hỗ trợ, nhưng dùng năng lượng ma pháp trong người Subaru nên phép sẽ phát ra từ Cổng Ma Pháp của cậu nhé?"
+  },
+  "96": {
+    "c": "Puck",
+    "t": "Lia đứng xa ra chút đi, nhỡ năng lượng mất kiểm soát làm Subaru nổ tung lại bẩn hết váy con đấy."
+  },
+  "97": {
+    "c": "Emilia",
+    "t": "À ừm… cỡ này được chưa?"
+  },
+  "98": {
+    "c": "Subaru",
+    "t": "Chỉ là trường hợp thất bại cực hiếm mới thế thôi đúng không!"
+  },
+  "99": {
+    "c": "Puck",
+    "t": "Còn sức nói đùa thế là không sao đâu."
+  },
+  "100": {
+    "c": "Puck",
+    "t": "Nào, hãy hình dung dòng chảy năng lượng ma pháp trong người cậu. Rồi đẩy một phần qua Cổng Ma Pháp ra ngoài."
+  },
+  "101": {
+    "c": "Subaru",
+    "t": "Hình dung thì cứ giao cho tôi. Tưởng tượng là sở trường đấy. Biu biu biu biu…"
+  },
+  "102": {
+    "c": "Puck",
+    "t": "…Ủa, gay rồi. Tự dưng Cổng Ma Pháp lại—"
+  },
+  "103": {
+    "c": "Subaru",
+    "t": "Phụt!"
+  },
+  "104": {
+    "c": "Puck",
+    "t": "Kết luận ngắn gọn thì Cổng Ma Pháp của Subaru kiểm soát kém quá, đừng cố sức thì hơn."
+  },
+  "105": {
+    "c": "Subaru",
+    "t": "Người bảo không sao là cậu đấy!"
+  },
+  "106": {
+    "c": "Puck",
+    "t": "Hì hì."
+  },
+  "107": {
+    "c": "Subaru",
+    "t": "Không dễ thương tí nào đâu nhé!?"
+  },
+  "108": {
+    "c": "Puck",
+    "t": "Khen hay chê thì cũng tại Cổng Ma Pháp của Subaru chưa được dùng quen bao giờ."
+  },
+  "109": {
+    "c": "Puck",
+    "t": "Nên nó mặc kệ ý muốn người dùng mà xả ồng ộc hết ra ngoài rồi."
+  },
+  "110": {
+    "c": "Subaru",
+    "t": "Tôi là chai nước tương chưa vặn kỹ nắp à… Ủa? Người mình…"
+  },
+  "111": {
+    "c": "Emilia",
+    "t": "Đừng cử động. Cậu xả cạn sạch năng lượng ma pháp rồi, khéo hôm nay khỏi làm việc luôn đấy."
+  },
+  "112": {
+    "c": "Subaru",
+    "t": "Thế thì kẹt lắm!"
+  },
+  "113": {
+    "c": "Subaru",
+    "t": "Hự…!"
+  },
+  "114": {
+    "c": "Emilia",
+    "t": "Đã bảo đừng cố sức rồi mà."
+  },
+  "115": {
+    "c": "Subaru",
+    "t": "Bây giờ mới là lúc cần cố! Không được lãng phí dù chỉ một ngày."
+  },
+  "116": {
+    "c": "Emilia",
+    "t": "Thật hết cách với cậu luôn."
+  },
+  "117": {
+    "c": "Subaru",
+    "t": "…? Emilia-tan định nhét gì vào mồm—"
+  },
+  "118": {
+    "c": "Emilia",
+    "t": "Nhai đi."
+  },
+  "119": {
+    "c": "Emilia",
+    "t": "Nhai rồi nuốt xuống. Ba, hai, một."
+  },
+  "120": {
+    "c": "Subaru",
+    "t": "Ực…"
+  },
+  "121": {
+    "c": "Subaru",
+    "t": "Ối giời ơiii—!?"
+  },
+  "122": {
+    "c": "Subaru",
+    "t": "…V-vừa nãy là thứ gì thế…?"
+  },
+  "123": {
+    "c": "Emilia",
+    "t": "Là loại trái cây tên quả Bocco."
+  },
+  "124": {
+    "c": "Emilia",
+    "t": "Ăn vào sẽ kích thích năng lượng ma pháp trong cơ thể, tuy chỉ tạm bợ nhưng giúp Cổng Ma Pháp hồi lại chút sức."
+  },
+  "125": {
+    "c": "Subaru",
+    "t": "Xin lỗi nhé… lại làm phiền cậu rồi."
+  },
+  "126": {
+    "c": "Emilia",
+    "t": "Subaru chẳng hiểu gì cả."
+  },
+  "127": {
+    "c": "Subaru",
+    "t": "Hả?"
+  },
+  "128": {
+    "c": "Emilia",
+    "t": "Thay vì nói xin lỗi bao nhiêu lần, chỉ cần cảm ơn một câu thôi là đối phương vui lắm rồi."
+  },
+  "129": {
+    "c": "Emilia",
+    "t": "Mình đâu muốn cậu xin lỗi, mình làm vì muốn giúp cậu mà."
+  },
+  "130": {
+    "t": "Cảnh giác trước vị khách đột ngột Subaru, Roswaal liền hỏi đánh giá từ Ram."
+  },
+  "131": {
+    "t": "Phòng làm việc của Roswaal — Ban đêm"
+  },
+  "132": {
+    "c": "Roswaal",
+    "t": "Vậy thì, Ram này, theo con mắt của em thì đánh giá cậu ta thế nào?"
+  },
+  "133": {
+    "c": "Ram",
+    "t": "Về năng lực thì vô dụng hết chỗ nói, nhưng vào lúc then chốt lại rất nhanh nhạy."
+  },
+  "134": {
+    "c": "Ram",
+    "t": "Tôi thấy cần phải theo dõi thêm một thời gian nữa…"
+  },
+  "135": {
+    "c": "Roswaal",
+    "t": "Chuyện này quả thực phải xử lý hết sức thận trọng đấy."
+  },
+  "136": {
+    "c": "Roswaal",
+    "t": "Làm chị thì nhớ để mắt đừng để Rem hành động hấp tấp nhé."
+  },
+  "137": {
+    "c": "Ram",
+    "t": "…Vâng, thưa Roswaal-sama."
+  },
+  "138": {
+    "t": "Phòng tắm Dinh thự Roswaal — Ban đêm"
+  },
+  "139": {
+    "c": "Subaru",
+    "t": "Xong… cọ rửa phòng tắm hoàn tất…!"
+  },
+  "140": {
+    "c": "Subaru",
+    "t": "Sạch bóng cỡ này chắc chẳng ai phàn nàn nổi đâu…"
+  },
+  "141": {
+    "t": "Kết thúc ngày đầu tiên, Subaru bắt đầu thu thập thông tin để đối phó với chú thuật sư."
+  },
+  "142": {
+    "t": "Phòng của Subaru — Ban đêm"
+  },
+  "143": {
+    "c": "Subaru",
+    "t": "Ngày đầu tạm ổn rồi. Chắc đã lấy được khá nhiều lòng tin từ Rem với Ram! …Chắc thế."
+  },
+  "144": {
+    "c": "Subaru",
+    "t": "…Nhưng vấn đề là cuộc tập kích của chú thuật sư. Phải chiến đấu kiểu gì đây…?"
+  },
+  "145": {
+    "c": "Subaru",
+    "t": "Vốn dĩ không hiểu về chú thuật thì chẳng bắt đầu được từ đâu cả.",
+    "b": [
+      [
+        "Tự tìm hiểu",
+        "Tự tra cứu xem sao? Hình như trong Thư Viện Cấm có đủ loại sách."
+      ],
+      [
+        "Hỏi người khác",
+        "Chắc chỉ còn cách hỏi ai đó thôi nhỉ? Vấn đề là hỏi ai bây giờ?"
+      ]
+    ]
+  },
+  "146": {
+    "c": "Subaru",
+    "t": "Không, không được. Mình mới đọc được chữ đơn giản thôi mà."
+  },
+  "147": {
+    "c": "Subaru",
+    "t": "Ưm, chỗ này đúng là phải—"
+  },
+  "148": {
+    "c": "Subaru",
+    "t": "Nhưng hỏi Emilia thì cậu ấy lại thắc mắc sao mình muốn biết, làm cậu ấy lo lắng mất."
+  },
+  "149": {
+    "c": "Subaru",
+    "t": "Ưm, chỗ này đúng là phải—"
+  },
+  "150": {
+    "t": "Thư Viện Cấm Dinh thự Roswaal — Ban đêm"
+  },
+  "151": {
+    "c": "Beatrice",
+    "t": "Ngươi muốn biết kỹ về chú thuật sư?"
+  },
+  "152": {
+    "c": "Subaru",
+    "t": "Ừ, làm cách nào để phòng tránh Lời Nguyền thế?"
+  },
+  "153": {
+    "c": "Beatrice",
+    "t": "Không có cách đó đâu."
+  },
+  "154": {
+    "c": "Beatrice",
+    "t": "Một khi chú thuật đã kích hoạt thì chẳng có cách nào chặn được. Kích hoạt là hết. Chú thuật là vậy đấy."
+  },
+  "155": {
+    "c": "Subaru",
+    "t": "Chơi hệ xuyên kháng chết tức thì luôn à…"
+  },
+  "156": {
+    "c": "Beatrice",
+    "t": "Nhưng trước khi kích hoạt thì chỉ là thuật thức bình thường thôi, Betty gỡ dễ ợt."
+  },
+  "157": {
+    "c": "Beatrice",
+    "t": "Hử… hít hít… Mùi Hương Phù Thủy…"
+  },
+  "158": {
+    "c": "Subaru",
+    "t": "Nhắc mới nhớ, Rem cũng từng nói thế."
+  },
+  "159": {
+    "c": "Subaru",
+    "t": "Phù Thủy là ai thế? Chẳng lẽ là đồng bọn của chú thuật sư?"
+  },
+  "160": {
+    "c": "Beatrice",
+    "t": "Trên thế giới này, hai chữ “Phù Thủy” chỉ ám chỉ duy nhất một tồn tại."
+  },
+  "161": {
+    "c": "Subaru",
+    "t": "Phù Thủy Ghen Tị à…"
+  },
+  "162": {
+    "c": "Beatrice",
+    "t": "Đúng vậy. Phù Thủy Ghen Tị “Satella”."
+  },
+  "163": {
+    "c": "Beatrice",
+    "t": "Kẻ đã nuốt chửng cả sáu Phù Thủy mang tên đại tội từng tồn tại, nuốt gọn nửa thế giới — tai họa tồi tệ nhất."
+  },
+  "164": {
+    "c": "Beatrice",
+    "t": "Người ta nói ả khao khát tình yêu. Người ta nói ả không hiểu tiếng người."
+  },
+  "165": {
+    "c": "Beatrice",
+    "t": "Người ta nói thân thể ả vĩnh viễn không mục nát, không suy yếu, không bao giờ chấm dứt."
+  },
+  "166": {
+    "c": "Beatrice",
+    "t": "Người ta nói dù Long, Anh Hùng và Hiền Giả hợp sức phong ấn, cũng chẳng thể tiêu diệt được ả…"
+  },
+  "167": {
+    "c": "Beatrice",
+    "t": "…Người ta nói, thân hình ấy là một bán yêu tóc bạc."
+  },
+  "168": {
+    "c": "Emilia",
+    "t": "Tôi là—"
+  },
+  "169": {
+    "c": "Emilia",
+    "t": "—Satella."
+  },
+  "170": {
+    "c": "Subaru",
+    "t": "…Này, khi nào thì người ta lại mạo danh Phù Thủy Ghen Tị nhỉ?"
+  },
+  "171": {
+    "c": "Subaru",
+    "t": "Không, nói mạo danh nghe khó nghe quá. Khi nào thì mượn tên Phù Thủy Ghen Tị ấy?"
+  },
+  "172": {
+    "c": "Beatrice",
+    "t": "Kiểu gì cũng là chuyện điếc không sợ súng thôi. Dám lấy tên Phù Thủy ra dùng thì chỉ có thể là đầu óc có vấn đề."
+  },
+  "173": {
+    "c": "Subaru",
+    "t": "A…"
+  },
+  "174": {
+    "c": "Puck",
+    "t": "Sở thích tệ ghê…"
+  },
+  "175": {
+    "c": "Subaru",
+    "t": "Thế à. Vậy ra…"
+  },
+  "176": {
+    "c": "Beatrice",
+    "t": "Hử?"
+  },
+  "177": {
+    "c": "Subaru",
+    "t": "Làm người ta ghê sợ tưởng mình lập dị thì sẽ đỡ bị kéo vào rắc rối của Cuộc Tuyển Chọn Vương Vị…"
+  },
+  "178": {
+    "c": "Beatrice",
+    "t": "Ngươi nói chuyện gì thế?"
+  },
+  "179": {
+    "c": "Subaru",
+    "t": "…Không có gì đâu."
+  },
+  "180": {
+    "c": "Subaru",
+    "t": "Chắc sẽ hiệu quả khi địch đông đấy. Khéo lại hợp với người hệ trí tuệ như mình?"
+  },
+  "181": {
+    "c": "Puck",
+    "t": "Phấn khích quá trời nhỉ."
+  },
+  "182": {
+    "c": "Rem",
+    "t": "Chị hai, chị hai. Xem ra vị khách quý không hài lòng với cách chăm bệnh của bọn em."
+  },
+  "183": {
+    "c": "Ram",
+    "t": "Rem, Rem. Xem ra vị khách quý muốn bọn mình chăm bệnh kiểu khiếm nhã cơ."
+  },
+  "184": {
+    "c": "Subaru",
+    "t": "Suy diễn xa quá rồi đấy… Thôi, lệch sóng thế này cũng chịu."
+  },
+  "53623": {
+    "c": "Subaru",
+    "t": "…"
+  },
+  "84430": {
+    "c": "Subaru",
+    "t": "…"
+  },
+  "37590": {
+    "c": "Rem",
+    "t": "…"
+  },
+  "32118": {
+    "c": "Subaru",
+    "t": "…"
+  },
+  "15599": {
+    "c": "Subaru",
+    "t": "…?"
+  },
+  "38868": {
+    "c": "Subaru",
+    "t": "…"
+  },
+  "82785": {
+    "c": "Rem",
+    "t": "…"
+  },
+  "61143": {
+    "c": "Subaru",
+    "t": "…Hử?"
+  },
+  "86764": {
+    "c": "Subaru",
+    "t": "…"
+  },
+  "76570": {
+    "c": "Subaru",
+    "t": "…"
+  }
+}

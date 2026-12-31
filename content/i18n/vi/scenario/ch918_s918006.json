@@ -1,0 +1,507 @@
+{
+  "1": {
+    "t": "Đuổi kịp điểm hòa, Giant Killings hừng hực khí thế hướng tới mục tiêu đánh bại Reinhard. Số phận điểm số vượt lên đầy khao khát sẽ ra sao…"
+  },
+  "2": {
+    "t": "Sân bóng chày · Trưa"
+  },
+  "3": {
+    "c": "Emilia",
+    "t": "Thế là hòa điểm rồi nhỉ! Tuy nãy bị ghi nhiều điểm lắm, nhưng bên mình cũng gỡ lại được rồi, mừng quá."
+  },
+  "4": {
+    "c": "Rem",
+    "t": "Vâng, thế này đã có cơ hội lội ngược dòng rồi ạ!"
+  },
+  "5": {
+    "c": "Beatrice",
+    "t": "Nói thật là nãy cách biệt tuyệt vọng lắm đấy. Nhưng giờ thì có vẻ vượt điểm bên kia được rồi."
+  },
+  "6": {
+    "c": "Ram",
+    "t": "Tất cả đều là nhờ cú homerun của Roswaal-sama đấy ạ."
+  },
+  "7": {
+    "c": "Roswaal",
+    "t": "Cũng nhờ mọi người nối tiếp nhau c—ả thôi. Hơn nữa Ram cũng ghi tận 2 điểm còn gì."
+  },
+  "8": {
+    "c": "Roswaal",
+    "t": "Đương nhiên, ta cũng khâm phục cú homerun chạy chốt của Felt-sama lắm đ—ấy."
+  },
+  "9": {
+    "c": "Felt",
+    "t": "Em chỉ ghi có 1 điểm thôi mà. Cơ mà điểm của mọi người góp lại, thế là đuổi kịp anh ta thật rồi."
+  },
+  "10": {
+    "c": "Subaru",
+    "t": "Nghĩ lại hồi đầu bị dẫn trước áp đảo, đây là cú bứt phá khó tin thật. Nhưng mà—"
+  },
+  "11": {
+    "c": "Reinhard",
+    "t": "Bóng chày chưa tới cuối hiệp 9 thì chưa biết thế nào, đúng không?"
+  },
+  "12": {
+    "c": "Subaru",
+    "t": "Ừ. Lượt công tới của Reinhard có nguy cơ bị lật ngược ngay lập tức. Chí ít cũng phải kiếm thêm 1 điểm."
+  },
+  "13": {
+    "c": "Felt",
+    "t": "Cơ mà người đánh tiếp theo là…"
+  },
+  "14": {
+    "c": "Lão Rom",
+    "t": "…Ta nhỉ. Để ta chuẩn bị ngay—khực…"
+  },
+  "15": {
+    "c": "Felt",
+    "t": "Này lão Rom. Ông ổn thật không đấy? Vết thương sắp không đùa được nữa rồi đâu."
+  },
+  "16": {
+    "c": "Emilia",
+    "t": "Ông ơi, trông ông đau lắm đấy. Đừng gắng sức quá—"
+  },
+  "17": {
+    "c": "Lão Rom",
+    "t": "Chẳng phải ta đã nói rồi sao. Mới bấy nhiêu có nhằm nhò gì… khực, ư."
+  },
+  "18": {
+    "c": "Felt",
+    "t": "Lão Rom! Ông cố quá sức rồi đấy!"
+  },
+  "19": {
+    "c": "Subaru",
+    "t": "Vết thương từ đầu trận, cộng thêm mấy lượt đỡ chấn động cho Felt, cơ thể lão tới giới hạn rồi."
+  },
+  "20": {
+    "c": "Roswaal",
+    "t": "Đúng như người chữa trị chẩn đoán, vết thương này khó lòng tiếp tục thi đấu đư—ợc rồi."
+  },
+  "21": {
+    "c": "Lão Rom",
+    "t": "Khực… Mới bấy nhiêu, nghỉ một chút là ổn thôi mà."
+  },
+  "22": {
+    "c": "Subaru",
+    "t": "Này, lão Rom—",
+    "b": [
+      [
+        "Tôi đánh thay",
+        "Để tôi đánh thay cho. Lão Rom cứ nghỉ ngơi chuẩn bị cho đầu hiệp 9 đi."
+      ],
+      [
+        "Nhờ lão Rom",
+        "Tôi biết nhờ thế là vô lý nhưng… vẫn mong lão cố giúp được không?"
+      ]
+    ]
+  },
+  "23": {
+    "c": "Lão Rom",
+    "t": "…Đến cả nhóc cũng phải lo cho ta, lão già này yếu thế thật rồi."
+  },
+  "24": {
+    "c": "Lão Rom",
+    "t": "Được rồi, ta giao lại cho chú mày. Có điều đã ra sân thì phải làm nên chuyện đấy."
+  },
+  "25": {
+    "c": "Subaru",
+    "t": "Ừ, cứ giao cho tôi!"
+  },
+  "26": {
+    "c": "Lão Rom",
+    "t": "Bóng của hắn mạnh lắm. Ít nhất cũng phải đứng cho vững vàng vào."
+  },
+  "27": {
+    "c": "Subaru",
+    "t": "Rõ rồi. Dù đứng vững chắc vẫn bị thổi bay như tờ giấy thôi."
+  },
+  "28": {
+    "c": "Emilia",
+    "t": "Subaru, cậu ổn không?"
+  },
+  "29": {
+    "c": "Subaru",
+    "t": "Cũng muốn bảo ổn lắm, nhưng nói thật là khó đấy."
+  },
+  "30": {
+    "c": "Emilia",
+    "t": "Ra vậy nhỉ."
+  },
+  "31": {
+    "c": "Subaru",
+    "t": "Nhưng tôi không bỏ cuộc đâu. Mạch thế trận mọi người vất vả nối tới đây, tôi đời nào để đứt đoạn."
+  },
+  "32": {
+    "c": "Subaru",
+    "t": "Tiếc là hết sạch chiến thuật rồi. Có ai nghĩ ra cách hay nào để đánh trúng bóng Reinhard không?"
+  },
+  "33": {
+    "c": "Emilia",
+    "t": "Mình không chắc có phải cách hay không nhưng…"
+  },
+  "34": {
+    "c": "Subaru",
+    "t": "Ồ! Nói nghe xem nào, Emilia-tan!"
+  },
+  "35": {
+    "c": "Emilia",
+    "t": "Subaru này, lúc đánh bóng cậu hơi nhắm mắt lại đúng không?"
+  },
+  "36": {
+    "c": "Subaru",
+    "t": "Hả!? Tôi làm thế à!? Nhìn kỹ bóng là điều cơ bản nhất mà."
+  },
+  "37": {
+    "c": "Emilia",
+    "t": "Ừ. Nên mình nghĩ mở mắt nhìn kỹ bóng thì sẽ dễ đánh trúng hơn đấy."
+  },
+  "38": {
+    "c": "Subaru",
+    "t": "Thật à… phản xạ vô thức mất rồi. Tôi sẽ chú ý. Còn gì nữa không…?"
+  },
+  "39": {
+    "c": "Rem",
+    "t": "Nói mới nhớ, lúc Subaru-kun vào thế cầm gậy, lưng hơi gù đấy ạ."
+  },
+  "40": {
+    "c": "Rem",
+    "t": "Subaru-kun hơi gù lưng cũng đáng yêu lắm, nhưng thẳng lưng lên có lẽ dễ đánh hơn ạ."
+  },
+  "41": {
+    "c": "Subaru",
+    "t": "Bị góp ý dồn dập luôn! Đúng kiểu chỉ biết lý thuyết mà chưa thực hành tử tế có khác!"
+  },
+  "42": {
+    "c": "Subaru",
+    "t": "Cảm ơn nhé, anh sẽ thử ngay, Rem!"
+  },
+  "43": {
+    "c": "Ram",
+    "t": "Barusu."
+  },
+  "44": {
+    "c": "Subaru",
+    "t": "…Nee-sama cũng muốn góp ý tư thế của tôi à?"
+  },
+  "45": {
+    "c": "Ram",
+    "t": "Không. Dù sao cậu cũng đâu đánh trúng nổi, lo nghĩ chuyện phòng thủ lượt sau đi."
+  },
+  "46": {
+    "c": "Subaru",
+    "t": "Ít nhất cũng hy vọng giùm chút đi chứ! Tuy biết cửa thắng mỏng thật!"
+  },
+  "47": {
+    "c": "Subaru",
+    "t": "…Nói thì mạnh miệng vậy nhưng khó thật. Với sức tôi, dù chạm gậy cũng chẳng đánh bóng của anh ta bay xa được."
+  },
+  "48": {
+    "c": "Roswaal",
+    "t": "Thế thì dùng cú bunt mà Subaru-kun định làm lúc nãy thì sao nh—ỉ?"
+  },
+  "49": {
+    "c": "Subaru",
+    "t": "Cú bunt à."
+  },
+  "50": {
+    "c": "Roswaal",
+    "t": "Chỉ cần gậy chạm trúng bóng là Subaru-kun vẫn còn hy vọng đ—ấy."
+  },
+  "51": {
+    "c": "Subaru",
+    "t": "Thì cũng đúng, nhưng nếu bóng chẳng bay xa được thì Reinhard bắt gọn là xong rồi—"
+  },
+  "52": {
+    "c": "Beatrice",
+    "t": "Chỗ đó để Betty lo cho chứ."
+  },
+  "53": {
+    "c": "Subaru",
+    "t": "Beatrice, em định…?"
+  },
+  "54": {
+    "c": "Beatrice",
+    "t": "Ngươi chỉ cần tập trung đánh bunt thành công thôi. Phần sau bên này tự xoay xở được."
+  },
+  "55": {
+    "c": "Subaru",
+    "t": "…Tôi tin tưởng em được chứ."
+  },
+  "56": {
+    "c": "Beatrice",
+    "t": "Ngươi đang nói chuyện với ai thế hả."
+  },
+  "57": {
+    "c": "Subaru",
+    "t": "Hiểu rồi. Tôi tin em đấy, Beatrice."
+  },
+  "58": {
+    "c": "Beatrice",
+    "t": "…Hừ."
+  },
+  "59": {
+    "c": "Puck",
+    "t": "Subaru."
+  },
+  "60": {
+    "c": "Subaru",
+    "t": "Ồ. Puck cũng có ý gì hay à?"
+  },
+  "61": {
+    "c": "Puck",
+    "t": "Hì hì, thật ra là…"
+  },
+  "62": {
+    "c": "Subaru",
+    "t": "Ừ, gì thế? Lúc này đến tay mèo tôi cũng muốn mượn luôn đây."
+  },
+  "63": {
+    "c": "Puck",
+    "t": "Tôi cũng muốn cho mượn tay mèo lắm, nhưng chẳng nghĩ ra gì cả, xin lỗi nhé."
+  },
+  "64": {
+    "c": "Subaru",
+    "t": "Ngay phút chót lại giở trò đấy à!?"
+  },
+  "65": {
+    "c": "Puck",
+    "t": "Hì hì, lỡ lời~"
+  },
+  "66": {
+    "c": "Subaru",
+    "t": "…Thôi, nhờ vậy cũng đỡ căng thẳng hơn chút."
+  },
+  "67": {
+    "c": "Felt",
+    "t": "Anh trai."
+  },
+  "68": {
+    "c": "Felt",
+    "t": "Xin lỗi nhé. Em chẳng nghĩ ra gì cả. Chính em là người khơi mào mà giờ lại phải dựa dẫm vào anh trai, nhục thật."
+  },
+  "69": {
+    "c": "Subaru",
+    "t": "…Này Felt. Cứ nói thật lòng đi."
+  },
+  "70": {
+    "c": "Subaru",
+    "t": "Em có muốn thắng không?"
+  },
+  "71": {
+    "c": "Felt",
+    "t": "Có chứ, em muốn thắng. Mọi người đã cố tới tận đây rồi. Em muốn thắng Reinhard ở môn “bóng chày”."
+  },
+  "72": {
+    "c": "Subaru",
+    "t": "Anh chỉ cần nghe câu đó thôi. Thắng nào, Felt! Tất cả chúng ta cùng hạ Reinhard!"
+  },
+  "73": {
+    "c": "Reinhard",
+    "t": "Tới rồi à, Subaru."
+  },
+  "74": {
+    "c": "Subaru",
+    "t": "Ừ, tôi tới rồi đây."
+  },
+  "75": {
+    "c": "Subaru",
+    "t": "Này Reinhard. Tôi từng bảo bóng chày chưa đến cuối hiệp 9 thì chưa biết thế nào, nhớ không?"
+  },
+  "76": {
+    "c": "Reinhard",
+    "t": "Có. Không bỏ cuộc tới phút cuối, chiến đấu hết mình. Câu nói hay lắm."
+  },
+  "77": {
+    "c": "Subaru",
+    "t": "Nhưng mà bóng chày cũng có ngoại lệ, có thể kết thúc ngay từ đầu hiệp 9 đấy."
+  },
+  "78": {
+    "t": "Subaru giơ cao cây gậy, chỉ thẳng ra phía ngoài sân."
+  },
+  "79": {
+    "c": "Subaru",
+    "t": "Ghi điểm ngay đây rồi trụ vững lượt công tới. Thế là hết trận."
+  },
+  "80": {
+    "c": "Subaru",
+    "t": "Tới đi, Reinhard. Chúng tôi sẽ đánh bại toàn lực của anh!"
+  },
+  "81": {
+    "c": "Reinhard",
+    "t": "Ừ! Giống như nãy giờ—không, còn mạnh hơn nãy giờ nữa, tôi sẽ ném hết sức."
+  },
+  "82": {
+    "c": "Subaru",
+    "t": "Vẫn nhanh như mọi khi…!"
+  },
+  "83": {
+    "t": "Cú ném thẳng đầy uy lực bay chuẩn xác vào góc khó đánh hoàn hảo."
+  },
+  "84": {
+    "c": "Subaru",
+    "t": "Bình tĩnh nào. Mình cũng đã xem bóng của Reinhard nãy giờ rồi."
+  },
+  "85": {
+    "c": "Subaru",
+    "t": "Lại còn cùng mọi người tập luyện nữa…!"
+  },
+  "86": {
+    "t": "Cú ném thẳng dốc toàn lực lại càng tăng tốc. Cây gậy vung trượt hoàn toàn."
+  },
+  "87": {
+    "c": "Subaru",
+    "t": "Anh đỉnh thật đấy. Đến phút chót này mà bóng vẫn sắc bén hơn hẳn."
+  },
+  "88": {
+    "c": "Subaru",
+    "t": "Nhưng tôi cũng không thể chịu thua được."
+  },
+  "89": {
+    "c": "Reinhard",
+    "t": "Hự!"
+  },
+  "90": {
+    "t": "Quả bóng thứ ba. Subaru vốn giữ tư thế đánh thường, nhưng đến đúng khoảnh khắc này lại đặt ngang gậy xuống."
+  },
+  "91": {
+    "c": "Subaru",
+    "t": "Đứng vững vàng, mở to mắt, thẳng lưng lên, thả lỏng vai!"
+  },
+  "92": {
+    "c": "Subaru",
+    "t": "Cú bunt dốc hết sức lực—!"
+  },
+  "93": {
+    "t": "Bước lên một nhịp, quả bóng siêu tốc đập thẳng vào cây gậy đưa ra trước."
+  },
+  "94": {
+    "t": "Bóng nảy lên thật cao, lảo đảo bay qua trên đầu Reinhard."
+  },
+  "95": {
+    "c": "Rem",
+    "t": "Trúng rồi…! Nhưng cú đánh này thành bóng bổng về phía người ném mất—"
+  },
+  "96": {
+    "c": "Ram",
+    "t": "Phải, đúng vậy. —Nếu cứ để nguyên thế."
+  },
+  "97": {
+    "c": "Subaru",
+    "t": "Phần còn lại nhờ em đấy, Beatrice—!"
+  },
+  "98": {
+    "c": "Beatrice",
+    "t": "Không cần ngươi nhắc!"
+  },
+  "99": {
+    "t": "Quả bóng nhẹ bẫng nhờ Ma Pháp khẽ chao đảo, dần dần bay xa thêm."
+  },
+  "100": {
+    "t": "Chầm chậm, lảo đảo, hướng thẳng về hàng rào ngoài sân—"
+  },
+  "101": {
+    "c": "Reinhard",
+    "t": "…! Hỏng rồi!"
+  },
+  "102": {
+    "t": "Reinhard điên cuồng đuổi theo bóng. Tới sát hàng rào ngoài sân, anh bật nhảy lao thẳng lên."
+  },
+  "103": {
+    "c": "Beatrice",
+    "t": "…Khực, nhanh quá! Sắp bị bắt mất rồi!"
+  },
+  "104": {
+    "c": "Puck",
+    "t": "Nhưng bóng cũng bay cao lắm mà. Mong sao cứ thế thoát được."
+  },
+  "105": {
+    "c": "Roswaal",
+    "t": "Khó đoán bên nào nhanh hơn, nhưng việc ta có thể làm lúc này chỉ là tin tưởng dõi theo thôi nh—ỉ."
+  },
+  "106": {
+    "t": "Đạp lên mép hàng rào ngoài sân, Reinhard vọt lên không trung, vươn dài găng tay."
+  },
+  "107": {
+    "c": "Reinhard",
+    "t": "Kia rồi!"
+  },
+  "108": {
+    "t": "Phía trước đầu ngón tay anh là quả bóng trắng đang chuẩn bị vượt qua hàng rào—"
+  },
+  "109": {
+    "c": "Felt",
+    "t": "Đi đi! Vào trong đi!"
+  },
+  "110": {
+    "c": "Emilia",
+    "t": "Bay đi! Bay đi! Cố lên, cố lên nhé quả bóng ơi!"
+  },
+  "111": {
+    "c": "Rem",
+    "t": "Cố lên! Cố lên! Quả bóng của Subaru-kun!"
+  },
+  "112": {
+    "c": "Lão Rom",
+    "t": "Uoooooo! Cố lên! Cố lên bóng ơiiiii!"
+  },
+  "113": {
+    "t": "Quả bóng sượt qua găng tay Reinhard. Cầu thủ lẫn khán giả đều dõi mắt theo quỹ đạo của nó."
+  },
+  "114": {
+    "c": "Ram",
+    "t": "Với Barusu thì thế cũng coi như cố gắng rồi."
+  },
+  "115": {
+    "t": "Như được tiếng reo hò của mọi người đẩy đi, quả bóng vượt ra khỏi găng tay—"
+  },
+  "116": {
+    "t": "Bay thẳng qua bên kia hàng rào."
+  },
+  "117": {
+    "c": "Subaru",
+    "t": "Thấy chưa, Reinhard!"
+  },
+  "118": {
+    "c": "Subaru",
+    "t": "Đây chính là cú bunt homerun hợp sức từ tất cả chúng tôi!"
+  },
+  "119": {
+    "t": "Tiếng hò reo vỡ òa khắp khán đài. Cả sân dành tràng pháo tay nồng nhiệt cho pha bóng hết mình."
+  },
+  "120": {
+    "c": "Reinhard",
+    "t": "Tôi thua cậu rồi, Subaru."
+  },
+  "11094": {
+    "c": "Subaru",
+    "t": "…"
+  },
+  "85166": {
+    "c": "Felt",
+    "t": "…"
+  },
+  "61689": {
+    "c": "Reinhard",
+    "t": "…"
+  },
+  "79996": {
+    "c": "Reinhard",
+    "t": "…"
+  },
+  "61065": {
+    "c": "Subaru",
+    "t": "…!"
+  },
+  "79044": {
+    "c": "Reinhard",
+    "t": "…!"
+  },
+  "46518": {
+    "c": "Reinhard",
+    "t": "…!"
+  },
+  "100023": {
+    "c": "Lão Rom",
+    "t": "Ngay từ đầu ta đã định thế rồi. Mới bấy nhiêu đã không đánh nổi thì ta đâu có lẩm cẩm tới vậy."
+  }
+}

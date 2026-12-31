@@ -1,0 +1,1151 @@
+{
+  "1": {
+    "t": "Giới thiệu xong, Subaru và Satella tiếp tục đi tìm. Giữa lúc mãi chưa có kết quả, Satella để mắt tới một cô bé…"
+  },
+  "2": {
+    "t": "Phố thương mại Vương đô · Ban ngày"
+  },
+  "3": {
+    "c": "Satella",
+    "t": "Này, Subaru. Cậu có thấy con bé kia hình như bị lạc không?"
+  },
+  "4": {
+    "c": "Subaru",
+    "t": "Đi lạc à… Ờ, đúng thật. Cơ mà bọn mình cũng đang bận túi bụi đi tìm đồ đây…"
+  },
+  "5": {
+    "c": "Satella",
+    "t": "Đứng nói thế lỡ con bé chạy đi mất thì sao. Phải mau lại hỏi thăm chứ…",
+    "b": [
+      [
+        "Xác nhận tình hình",
+        "Lòng tốt đó tuyệt lắm, người từng được cứu như tôi nói ra thì hơi kỳ, cơ mà cậu có hiểu tình cảnh hiện giờ không đấy?"
+      ],
+      [
+        "Giải thích tình hình",
+        "Tôi hiểu, nhưng giờ thủ phạm càng lúc càng chạy xa đấy. Tốn thêm thời gian ở đây khéo không lấy lại được huy hiệu mất."
+      ]
+    ]
+  },
+  "6": {
+    "c": "Satella",
+    "t": "Ừ… tôi biết. Biết chứ, nhưng mà…"
+  },
+  "7": {
+    "c": "Subaru",
+    "t": "Vậy thì—"
+  },
+  "8": {
+    "c": "Satella",
+    "t": "Nhưng con bé đang khóc ngay trước mắt đấy thôi. Phải không, Subaru?"
+  },
+  "9": {
+    "c": "Satella",
+    "t": "Nếu cậu thấy không đi cùng nổi nữa thì thôi cũng được.",
+    "b": [
+      [
+        "Thuyết phục",
+        "Ý tôi đâu phải vậy…"
+      ],
+      [
+        "Đồng ý",
+        "Biết rồi, biết rồi! Tôi đi cùng."
+      ]
+    ]
+  },
+  "10": {
+    "c": "Satella",
+    "t": "Cảm ơn cậu đã đi cùng tới đây, Subaru… Ủa, khoan? Cậu bảo đi cùng á…"
+  },
+  "11": {
+    "c": "Subaru",
+    "t": "Đúng nghĩa đen đấy. …Tôi nói rồi mà? Tôi giúp vì tôi muốn giúp thôi."
+  },
+  "12": {
+    "c": "Cô bé tóc xanh lục",
+    "t": "—!"
+  },
+  "13": {
+    "c": "Satella",
+    "t": "Xin lỗi nhé, không phải người em đang tìm à?"
+  },
+  "14": {
+    "c": "Satella",
+    "t": "Em sao thế? Bố mẹ đâu rồi? Không đi chung với em à?"
+  },
+  "15": {
+    "c": "Cô bé tóc xanh lục",
+    "t": "Hức… ức… oa… hức…"
+  },
+  "16": {
+    "c": "Satella",
+    "t": "À thì, đừng khóc nữa nhé? Chị không làm gì em đâu mà.",
+    "b": [
+      [
+        "Lấy đồng xu ra",
+        "Tèn ten, thứ tôi rút ra đây chính là một đồng 10 yên răng cưa!"
+      ],
+      [
+        "Lấy bánh ra",
+        "Trước mắt phải dỗ em ấy nín đã. Lúc này thì phải nhờ… thứ này đây!"
+      ]
+    ]
+  },
+  "17": {
+    "c": "Satella",
+    "t": "Hả? Khoan, Subaru, cậu làm gì…"
+  },
+  "18": {
+    "c": "Subaru",
+    "t": "Nào, có thấy đồng xu trên tay phải anh không? Giờ anh nắm chặt nó lại nhé…"
+  },
+  "19": {
+    "c": "Subaru",
+    "t": "…Ôi kỳ diệu chưa! Đồng xu biến mất tiêu rồi! Đố biết nó chạy đi đâu đấy?"
+  },
+  "20": {
+    "c": "Cô bé tóc xanh lục",
+    "t": "!? …"
+  },
+  "21": {
+    "c": "Subaru",
+    "t": "…Đây, đồng xu biến mất lại trốn ngay chỗ này rồi."
+  },
+  "22": {
+    "c": "Cô bé tóc xanh lục",
+    "t": "Oa…"
+  },
+  "23": {
+    "c": "Satella",
+    "t": "Con bé nín khóc rồi…"
+  },
+  "24": {
+    "c": "Subaru",
+    "t": "Anh tặng em đấy. Đồ quý nên giữ kỹ nhé."
+  },
+  "25": {
+    "c": "Cô bé tóc xanh lục",
+    "t": "Cảm ơn anh!"
+  },
+  "26": {
+    "c": "Satella",
+    "t": "Khoan đã, Subaru… Vừa rồi cậu làm thế nào thế?"
+  },
+  "27": {
+    "c": "Subaru",
+    "t": "Ồ, tò mò rồi à? Vậy khi nào lấy lại được huy hiệu bình an, tôi sẽ bật mí mánh cho cậu."
+  },
+  "28": {
+    "c": "Cô bé tóc xanh lục",
+    "t": "A! Mẹ ơi!"
+  },
+  "29": {
+    "c": "Subaru",
+    "t": "…Xem ra tìm thấy mẹ rồi."
+  },
+  "30": {
+    "c": "Satella",
+    "t": "Ừ. May quá…"
+  },
+  "31": {
+    "c": "Subaru",
+    "t": "Giờ mình tiếp tục đi hỏi thăm thôi nhỉ."
+  },
+  "32": {
+    "c": "Satella",
+    "t": "Phải rồi, đi thôi."
+  },
+  "33": {
+    "c": "Satella",
+    "t": "Này, Subaru."
+  },
+  "34": {
+    "c": "Subaru",
+    "t": "Ừ?"
+  },
+  "35": {
+    "c": "Satella",
+    "t": "Chuyện cô bé lúc nãy, cảm ơn cậu nhé."
+  },
+  "36": {
+    "c": "Subaru",
+    "t": "K-không có gì đâu, tôi có làm gì to tát lắm…"
+  },
+  "37": {
+    "c": "Satella",
+    "t": "Không hề nhé. Đâu phải ai cũng làm được như vậy đâu."
+  },
+  "38": {
+    "c": "Subaru",
+    "t": "V-vậy à? Thế thì, ừm."
+  },
+  "39": {
+    "c": "Satella",
+    "t": "Phải đấy. Cho nên cảm ơn cậu."
+  },
+  "40": {
+    "c": "Subaru",
+    "t": "Ờ, ừ! Thôi mau đi tiếp đi!"
+  },
+  "41": {
+    "c": "Satella",
+    "t": "Hi hi. Ừ, đi nào."
+  },
+  "42": {
+    "t": "Cô bé đi lạc"
+  },
+  "43": {
+    "c": "Satella",
+    "t": "À thì, đừng khóc nữa nhé? Chị không làm gì em đâu mà."
+  },
+  "44": {
+    "c": "Cô bé tóc xanh lục",
+    "t": "Cái này là gì vậy…? Trông kỳ kỳ, em chưa thấy bao giờ…"
+  },
+  "45": {
+    "c": "Subaru",
+    "t": "Món hiếm không phải đâu cũng bán đâu! Ngon lắm đấy?"
+  },
+  "46": {
+    "c": "Cô bé tóc xanh lục",
+    "t": "…Vị lạ lạ ghê… nhưng mà ngon lắm!"
+  },
+  "47": {
+    "c": "Satella",
+    "t": "Con bé nín khóc rồi…!"
+  },
+  "48": {
+    "c": "Subaru",
+    "t": "Quá chuẩn, đồ ăn vặt lúc nào cũng dỗ trẻ con hiệu quả."
+  },
+  "49": {
+    "c": "Cô bé tóc xanh lục",
+    "t": "A! Mẹ ơi!"
+  },
+  "50": {
+    "c": "Subaru",
+    "t": "…Xem ra tìm thấy mẹ rồi."
+  },
+  "51": {
+    "c": "Satella",
+    "t": "Ừ. May quá…"
+  },
+  "52": {
+    "c": "Subaru",
+    "t": "Vậy tiếp tục đi hỏi thăm thôi. Tôi rẽ sang đằng kia, cậu coi quanh khu này nhé."
+  },
+  "53": {
+    "c": "Satella",
+    "t": "Tôi hiểu rồi. Này, Subaru…"
+  },
+  "54": {
+    "c": "Subaru",
+    "t": "Hử?"
+  },
+  "55": {
+    "c": "Satella",
+    "t": "Cảm ơn cậu chuyện cô bé lúc nãy. Nhờ cậu mà đỡ được bao nhiêu."
+  },
+  "56": {
+    "c": "Subaru",
+    "t": "T-tôi có làm gì ghê gớm đâu…"
+  },
+  "57": {
+    "c": "Satella",
+    "t": "Dù vậy vẫn cảm ơn nhé. Vậy cẩn thận nha, Subaru."
+  },
+  "58": {
+    "t": "Sau khi cho cô bé đi lạc gói bánh súp bắp, Subaru tách khỏi Satella đi hỏi thăm dọc đại lộ. Người xuất hiện trước mặt cậu là…"
+  },
+  "59": {
+    "t": "Đại lộ Vương đô · Ban ngày"
+  },
+  "60": {
+    "c": "Cô bé giống mèo con",
+    "t": "Khịt khịt, khịt khịt. Mùi gì thơm nức mũi thế! Anh zai ơi, cái gì thế, cái gì thế?"
+  },
+  "61": {
+    "c": "Subaru",
+    "t": "Ồ? Lại gặp thêm một cô bé tai mèo chuẩn chất fantasy luôn này."
+  },
+  "62": {
+    "c": "Subaru",
+    "t": "Cái này là súp bắp… mà nói ra em cũng đâu biết."
+  },
+  "63": {
+    "c": "Cô bé giống mèo con",
+    "t": "Búp… sắp…?"
+  },
+  "64": {
+    "c": "Subaru",
+    "t": "Suýt đúng! Là súp bắp, S-Ú-P B-Ắ-P."
+  },
+  "65": {
+    "c": "Cô bé giống mèo con",
+    "t": "Búp sắp! Búp sắp!"
+  },
+  "66": {
+    "c": "Subaru",
+    "t": "Thôi kệ, gọi thế cũng được."
+  },
+  "67": {
+    "c": "Cô bé giống mèo con",
+    "t": "Anh zai ơi, Mimi muốn ăn cái đó! Cho Mimi nhé?",
+    "b": [
+      [
+        "Được thôi",
+        "Biết rồi, biết rồi. Nhưng chỉ một chút thôi đấy? Bên này nó là hàng hiếm lắm."
+      ],
+      [
+        "Từ chối",
+        "Xin lỗi nhé, không được đâu. Đó là lương thực khẩn cấp quý giá của anh đấy."
+      ]
+    ]
+  },
+  "68": {
+    "c": "Mimi",
+    "t": "Ồ! Anh zai tốt bụng ghê! Mimi nể anh luôn đó!"
+  },
+  "69": {
+    "c": "Subaru",
+    "t": "Nịnh thế cũng chỉ có súp bắp thôi nha."
+  },
+  "70": {
+    "c": "Mimi",
+    "t": "Hoan hô! Nhồm nhoàm nhồm nhoàm!"
+  },
+  "71": {
+    "c": "Mimi",
+    "t": "Ngon quá! Ngon quá trời! Ngon tuyệt vời luôn! Vị thật sự ấn tượng ghê!"
+  },
+  "72": {
+    "c": "Subaru",
+    "t": "Ha ha ha, thấy em thích vậy anh cũng vui lây."
+  },
+  "73": {
+    "c": "Mimi",
+    "t": "Mimi muốn ăn thêm búp sắp nữa. Cho Mimi đi?"
+  },
+  "74": {
+    "c": "Subaru",
+    "t": "Khoan đã, anh bảo chỉ một chút thôi mà. Em ăn thêm nữa là hết nhẵn mất."
+  },
+  "75": {
+    "c": "Mimi",
+    "t": "Ư… năn nỉ mà! Tiền thì tiểu thư sẽ…"
+  },
+  "76": {
+    "c": "Mimi",
+    "t": "Ơ! Tiểu thư đâu mất tiêu rồi!"
+  },
+  "77": {
+    "c": "Subaru",
+    "t": "Khổ quá, đâu phải chuyện tiền nong. Mà thôi, đổi lấy tiền thì có khi cũng được đấy?"
+  },
+  "79": {
+    "c": "Subaru",
+    "t": "Mà tiểu thư gì em vừa nhắc là người giám hộ của em à? Chẳng thấy đi cùng gì cả."
+  },
+  "80": {
+    "c": "Mimi",
+    "t": "Giám hộ? Tiểu thư là tiểu thư thôi?"
+  },
+  "81": {
+    "c": "Subaru",
+    "t": "Không, ý anh là… tiểu thư đó sao rồi? Em đi lạc khỏi cô ấy à?"
+  },
+  "82": {
+    "c": "Mimi",
+    "t": "Hửm?"
+  },
+  "83": {
+    "c": "Subaru",
+    "t": "Này này, bé mèo con đi lạc à? Anh không phải chú cảnh sát chó đâu nhé?"
+  },
+  "84": {
+    "c": "???",
+    "t": "Ô? Ồ! Đây rồi, đây rồi! Cuối cùng cũng tìm thấy!"
+  },
+  "85": {
+    "c": "Thú Nhân chó to con",
+    "t": "Làm ta tìm muốn rụng cả chân! Cuối cùng cũng thấy em rồi, Mimi!"
+  },
+  "86": {
+    "c": "Subaru",
+    "t": "Gì thế, gì thế!? Giọng to kinh khủng!"
+  },
+  "87": {
+    "c": "Subaru",
+    "t": "À thì, ông là người quen của Mimi hả?"
+  },
+  "88": {
+    "c": "Subaru",
+    "t": "Hỏi hơi vô duyên chút… nhưng ông không phải “tiểu thư” đó đâu nhỉ?"
+  },
+  "90": {
+    "c": "Thú Nhân chó to con",
+    "t": "Đời nào có chuyện đó! Tôi trông giống tiểu thư chỗ nào hả? Mặt tôi nhìn đáng yêu lắm sao?"
+  },
+  "91": {
+    "c": "Subaru",
+    "t": "Phải rồi nhỉ. Tại nhóc này bảo người đi cùng là tiểu thư nên tôi nuôi chút hy vọng mong manh…"
+  },
+  "92": {
+    "c": "Thú Nhân chó to con",
+    "t": "Mắt nhìn người kém thế thì anh bạn đừng có dính tới cờ bạc nhé. Cơ mà tiểu thư quả thật là người nhà chúng tôi đấy!"
+  },
+  "93": {
+    "c": "Subaru",
+    "t": "Hiểu rồi hiểu rồi… Hỏi lại cho chắc, thế ông là người giám hộ của nhóc này đúng không?"
+  },
+  "94": {
+    "c": "Thú Nhân chó to con",
+    "t": "Ừ, cứ hiểu thế đi, hiểu thế đi! Không vấn đề gì hết."
+  },
+  "95": {
+    "c": "Thú Nhân chó to con",
+    "t": "Cơ mà hỏi thật, anh bạn không làm bậy gì với Mimi đấy chứ?",
+    "b": [
+      [
+        "Đáng yêu thật",
+        "Đúng là nhóc này giống mèo con dễ thương thật, nhưng tôi chỉ cho ăn chút đồ thôi."
+      ],
+      [
+        "Đúng là cực phẩm",
+        "Với dân nghiện lông xù thì đúng là cực phẩm thật, nhưng chưa xin phép thì đời nào tôi dám sờ."
+      ]
+    ]
+  },
+  "96": {
+    "c": "Thú Nhân chó to con",
+    "t": "Lý lẽ nghe chả hiểu gì hết, nhưng xem ra anh bạn không có ý xấu khi lại gần nhóc ấy."
+  },
+  "97": {
+    "c": "Thú Nhân chó to con",
+    "t": "Thôi, lỡ có định làm gì Mimi thì cỡ anh bạn cũng bị đánh bật lại thôi. Con bé giỏi lắm đấy!"
+  },
+  "98": {
+    "c": "Subaru",
+    "t": "Ha ha ha, nói đùa ác quá. Một bé gái mèo con bé xíu đáng yêu thế này mà."
+  },
+  "99": {
+    "c": "Thú Nhân chó to con",
+    "t": "Khà khà!"
+  },
+  "100": {
+    "c": "Subaru",
+    "t": "A ha ha ha!"
+  },
+  "101": {
+    "c": "Subaru",
+    "t": "Hả, thật á?"
+  },
+  "102": {
+    "c": "Thú Nhân chó to con",
+    "t": "Tôi đùa làm gì. Cỡ anh bạn chắc trụ được hai giây là lên đường."
+  },
+  "103": {
+    "c": "Mimi",
+    "t": "Ồ, hai giây, hai giây! Anh zai cố gắng lắm rồi đó!"
+  },
+  "104": {
+    "c": "Subaru",
+    "t": "Thế giới fantasy này đáng sợ vãi chưởng!"
+  },
+  "105": {
+    "c": "Thú Nhân chó to con",
+    "t": "Cơ mà Mimi này! Tiểu thư chả dặn không được tự ý chạy lung tung rồi còn gì!"
+  },
+  "106": {
+    "c": "Mimi",
+    "t": "Hử? Mimi đâu có tự ý chạy! Tại Đoàn trưởng cứ tự đi đâu mất ấy chứ! Phải kiểm điểm đi!"
+  },
+  "107": {
+    "c": "Mimi",
+    "t": "Mà anh zai này tốt bụng lắm! Anh zai cho Mimi búp sắp đấy!"
+  },
+  "108": {
+    "c": "Thú Nhân chó to con",
+    "t": "Sao lại để người mới gặp lần đầu cho ăn thế hả, Mimi. Hết nói nổi với nhóc này mà."
+  },
+  "109": {
+    "c": "Thú Nhân chó to con",
+    "t": "Xin lỗi nhé, anh bạn. Mimi nhà tôi làm phiền cậu rồi."
+  },
+  "110": {
+    "c": "Ricardo",
+    "t": "Tôi tên Ricardo. Sao nào, anh bạn sắp tới có việc gì không? Để tạ ơn cậu trông Mimi, đi ăn bữa với tôi nhé?",
+    "b": [
+      [
+        "Đang vội",
+        "Thôi, xin lỗi nhưng tôi xin kiếu. Giờ tôi đang vội chút việc."
+      ],
+      [
+        "Đang bận tìm người",
+        "Tôi cảm ơn, nhưng đang bận tìm người gấp lắm. Xin lỗi ông nhé."
+      ]
+    ]
+  },
+  "111": {
+    "c": "Ricardo",
+    "t": "Thế thì đành chịu vậy. Nhận ơn mà chưa trả được cũng hơi ngại."
+  },
+  "112": {
+    "c": "Ricardo",
+    "t": "Vậy chào nhé, anh bạn. Này Mimi, cảm ơn anh ấy đi."
+  },
+  "113": {
+    "c": "Mimi",
+    "t": "Anh zai ơi, cảm ơn vụ búp sắp nha. Ngon ơi là ngon luôn!"
+  },
+  "114": {
+    "t": "Mất thời gian giúp cô bé đi lạc nên cuộc hỏi thăm càng trắc trở. Mỏi chân, Subaru và Satella ghé vào công viên nghỉ tạm một lát…"
+  },
+  "115": {
+    "t": "Công viên Vương đô · Ban ngày"
+  },
+  "116": {
+    "c": "Subaru",
+    "t": "Rồi, vụ bé đi lạc thì xong đẹp rồi đấy, thế bà chị định giải thích sao về chuyện đi vòng xa tít mù khơi này?"
+  },
+  "117": {
+    "c": "Satella",
+    "t": "Đơn giản thôi. Giờ chúng ta có thể thoải mái đi tìm tiếp rồi, phải không?"
+  },
+  "118": {
+    "c": "Subaru",
+    "t": "……"
+  },
+  "119": {
+    "c": "Satella",
+    "t": "Dù có lấy lại được huy hiệu mà bỏ mặc con bé thì tôi chắc chắn sẽ hối hận lắm."
+  },
+  "120": {
+    "c": "Satella",
+    "t": "Vừa giúp được con bé, vừa lấy lại được đồ bị mất… phải không? Như thế chẳng tốt nhất sao?",
+    "b": [
+      [
+        "Hiểu ra",
+        "Chịu thua luôn, phải nhìn lại cậu thôi. Không ngờ cậu tham lam cỡ đó đấy."
+      ],
+      [
+        "Tự giễu",
+        "Phải rồi, đỡ cảnh “Bỏ mặc bé đi lạc nhưng lấy lại được huy hiệu nên đại thắng!”."
+      ]
+    ]
+  },
+  "121": {
+    "c": "Satella",
+    "t": "Mà hơn nữa… sao cậu lại chịu giúp tôi thế? Rõ ràng Subaru phản đối cơ mà."
+  },
+  "122": {
+    "c": "Subaru",
+    "t": "Có lý do gì sâu xa đâu. Tôi bảo rồi còn gì? Mỗi ngày một việc tốt."
+  },
+  "123": {
+    "c": "Satella",
+    "t": "Vậy giúp xong cô bé là hôm nay đủ chỉ tiêu một việc tốt rồi, phải không?",
+    "b": [
+      [
+        "Đọc thấu ý ngầm",
+        "Phản đòn quá chuẩn! Khoan đã, đừng bảo cậu lại tính từ chối không cho tôi giúp tìm huy hiệu đấy nhé?"
+      ],
+      [
+        "Cãi cùn",
+        "Không, ý là làm việc tốt ngày mấy lần chả được. Vụ này tính là làm trước cho ngày mai!"
+      ]
+    ]
+  },
+  "124": {
+    "c": "Satella",
+    "t": "Thế chẳng phải càng ngày càng lệch xa mục tiêu ban đầu rồi sao…"
+  },
+  "125": {
+    "c": "Subaru",
+    "t": "Khớp logic là được rồi!"
+  },
+  "126": {
+    "c": "Satella",
+    "t": "Tôi hiểu rồi. Tính Subaru… dễ chịu lắm."
+  },
+  "127": {
+    "c": "Subaru",
+    "t": "Tôi chịu nghe ai nói câu đó chứ riêng cậu thì không muốn nghe đâu!"
+  },
+  "128": {
+    "c": "Satella",
+    "t": "Cậu không phải đứa trẻ hư đâu mà…"
+  },
+  "129": {
+    "c": "Subaru",
+    "t": "Đã bảo sao cứ xem tôi như nhóc con thế? Tôi với cậu có chênh nhau mấy tuổi đâu?"
+  },
+  "130": {
+    "c": "Satella",
+    "t": "Dự đoán đó không chuẩn đâu. …Vì tôi là bán yêu."
+  },
+  "131": {
+    "c": "Subaru",
+    "t": "—!"
+  },
+  "132": {
+    "c": "Satella",
+    "t": "……"
+  },
+  "133": {
+    "c": "Subaru",
+    "t": "…Ra thế. Thảo nào thấy dễ thương đến vậy. Tộc Tiên xinh đẹp vốn là chân lý rồi mà."
+  },
+  "134": {
+    "c": "Satella",
+    "t": "Hả…"
+  },
+  "135": {
+    "c": "Subaru",
+    "t": "…Ủa? Sao thế?"
+  },
+  "136": {
+    "c": "Satella",
+    "t": "Sao thế cái gì mà… này, tôi là bán yêu đấy…"
+  },
+  "137": {
+    "c": "Subaru",
+    "t": "Thì tôi nghe rồi mà?"
+  },
+  "138": {
+    "c": "Satella",
+    "t": "—A."
+  },
+  "140": {
+    "c": "Subaru",
+    "t": "Ái… không đau lắm nhưng tự dưng đánh người ta làm gì thế!?"
+  },
+  "141": {
+    "c": "Puck",
+    "t": "Tự dưng thấy ngứa ngáy khó tả nên muốn diễn tả bằng hành động thôi."
+  },
+  "142": {
+    "c": "Subaru",
+    "t": "Lý do kiểu đó ai mà phục nổi chứ. Tại đệm thịt mềm nên tạm tha đấy."
+  },
+  "143": {
+    "c": "Puck",
+    "t": "Tôi có giận gì đâu mà đánh. Nói đúng ra là ngược lại ấy chứ."
+  },
+  "144": {
+    "c": "Satella",
+    "t": "…Thật là! Subaru đồ đầu đất!"
+  },
+  "145": {
+    "c": "Subaru",
+    "t": "Thời nay còn ai mắng “đồ đầu đất” nữa đâu. Mà sao tự dưng tôi lại bị mắng thế?"
+  },
+  "146": {
+    "c": "Satella",
+    "t": "Hứ, không thèm biết. Mau quay lại tìm đồ đi thôi."
+  },
+  "147": {
+    "c": "Subaru",
+    "t": "À khoan đã. Cứ lao đi không có kế hoạch gì cũng chẳng ra kết quả đâu."
+  },
+  "148": {
+    "c": "Satella",
+    "t": "Hiện trường là chỗ bị mất huy hiệu à? Mình đâu có thời gian quay lại đó cả trăm lần đâu…"
+  },
+  "149": {
+    "c": "Subaru",
+    "t": "Trăm lần là nói thế để nhấn mạnh quan trọng cỡ nào thôi. Cần thì quay lại bao nhiêu lần cũng được… nói chung giờ cần thêm chút thông tin chứ gì?"
+  },
+  "150": {
+    "c": "Satella",
+    "t": "Tôi hiểu rồi, nhưng… quay lại hiện trường rồi làm gì?",
+    "b": [
+      [
+        "Hỏi thăm xung quanh",
+        "Mãi chưa tìm thấy nhân chứng là vì chưa rõ đường chạy của thủ phạm. Nhưng nếu hỏi ngay tại nơi bị trộm thì…"
+      ],
+      [
+        "Tìm dấu vết",
+        "Phải tới tận hiện trường mới nói được. Mong là thủ phạm có để lại manh mối gì."
+      ]
+    ]
+  },
+  "151": {
+    "c": "Satella",
+    "t": "Chưa chắc đã là manh mối đâu… nhưng cứ thế này thì cũng bế tắc như nhau thôi. Ừ, mình thử quay lại hiện trường một lần xem."
+  },
+  "152": {
+    "c": "Subaru",
+    "t": "À khoan đã. Cứ lao đi không có kế hoạch gì cũng chẳng ra kết quả đâu."
+  },
+  "153": {
+    "c": "Satella",
+    "t": "Không được đâu, xin lỗi cậu. …Vốn dĩ tôi có chuyện không thể nhờ vệ binh được. Dù không nói rõ lý do được…"
+  },
+  "154": {
+    "c": "Subaru",
+    "t": "Ra vậy… À, nhưng mà tôi không nhắc đến cậu, chỉ đi một mình hỏi thử thông tin thủ phạm thôi thì chắc ổn nhỉ?"
+  },
+  "155": {
+    "c": "Subaru",
+    "t": "Được rồi, để tôi ghé qua chỗ giống đồn vệ binh chút, cậu ở đây chờ nhé."
+  },
+  "156": {
+    "c": "Satella",
+    "t": "Hả!? K-khoan đã nào, Subaru!"
+  },
+  "157": {
+    "t": "Nhắc đến trình báo vụ việc là nghĩ ngay tới đồn cảnh sát. Mang tư duy thời hiện đại, Subaru tìm tới đồn vệ binh hỏi thăm, nhưng…"
+  },
+  "158": {
+    "c": "Subaru",
+    "t": "À, xin lỗi anh. Có người bị ăn trộm, không biết bên này có nhận được đồ thất lạc gì không?"
+  },
+  "159": {
+    "c": "Vệ binh",
+    "t": "Tự dưng hỏi chung chung quá đấy… Đồ bị trộm đó bị mất ở đâu cơ?",
+    "b": [
+      [
+        "Kể chi tiết hết mức",
+        "Thì… nói sao nhỉ, là món đồ quan trọng, kiểu làm mất là tắc luôn cốt truyện ấy, bị trộm hình như ngoài đại lộ…"
+      ],
+      [
+        "Tả theo cảm tính",
+        "Thì cái đó đó! Thứ lấp lánh trông quan trọng lắm ấy!"
+      ]
+    ]
+  },
+  "160": {
+    "c": "Vệ binh",
+    "t": "Ừm, tôi chẳng hiểu cậu đang nói gì cả… Nói cụ thể hơn chút đi."
+  },
+  "161": {
+    "c": "Kỵ sĩ tóc tím",
+    "t": "Sao thế, có chuyện gì à?"
+  },
+  "162": {
+    "c": "Subaru",
+    "t": "Hử? Ai thế?"
+  },
+  "163": {
+    "c": "Vệ binh",
+    "t": "Ồ, ngài Julius! Không, chuyện này đâu dám phiền tới ngài Kỵ sĩ…"
+  },
+  "164": {
+    "c": "Julius",
+    "t": "Giúp đỡ người dân gặp nạn thì thân phận nào cũng như nhau thôi."
+  },
+  "165": {
+    "c": "Subaru",
+    "t": "Úi, một anh đẹp trai vừa xuất hiện…!"
+  },
+  "166": {
+    "c": "Julius",
+    "t": "Nghe thoáng qua thì hình như cậu đang tìm món gì đó phải không?",
+    "b": [
+      [
+        "Xin xem thử",
+        "Vâng, đồ quan trọng bị trộm mất. Nghe nói đây là đồn nên nếu có tang vật thu giữ thì cho tôi xem thử được không?"
+      ],
+      [
+        "Xin giúp đỡ",
+        "Vệ binh là bạn của dân mà nhỉ? Thật ra tôi muốn tìm lại món đồ quan trọng. Anh giúp tôi được không?"
+      ]
+    ]
+  },
+  "167": {
+    "c": "Julius",
+    "t": "Ra vậy. Nhưng khi bản thân món đồ đó là gì còn chưa rõ ràng thì…"
+  },
+  "168": {
+    "c": "Julius",
+    "t": "Nói chung, tên hay đặc điểm món đồ còn không nêu được thì có muốn giúp cũng khó."
+  },
+  "169": {
+    "c": "Subaru",
+    "t": "Anh nói vậy thì tôi bí thật, nhưng đúng là đang kẹt lắm. Anh linh động giúp chút không được à?"
+  },
+  "170": {
+    "c": "Julius",
+    "t": "Xem ra lời cậu không dối, nhưng xử lý chính thức phải qua thủ tục đàng hoàng. Quả thật không giúp cậu được.",
+    "b": [
+      [
+        "Thôi vậy",
+        "Ờ, bình thường cũng phải thế thôi… Xin lỗi làm mất thời gian của anh."
+      ],
+      [
+        "Rút lui",
+        "Thật lòng cũng muốn năn nỉ thêm, nhưng tôi hiểu nguyên tắc của bên anh. Xin lỗi đã làm phiền."
+      ]
+    ]
+  },
+  "171": {
+    "c": "Julius",
+    "t": "Xin lỗi nhé, mong cậu thông cảm giúp. Nếu có chuyện nào trong khả năng, chúng tôi không ngại giúp đâu."
+  },
+  "172": {
+    "c": "Subaru",
+    "t": "Thôi, vốn dĩ cũng thử vận may thôi mà, mau quay lại chỗ Satella vậy."
+  },
+  "173": {
+    "t": "Nhận được chìa khóa Chương 1 “Cuộc gặp gỡ trong con hẻm”"
+  },
+  "174": {
+    "t": "Khi Subaru và Satella quay lại hiện trường vụ trộm, hóa ra lại nằm ngay gần sạp trái cây ban nãy."
+  },
+  "175": {
+    "t": "Trước sạp đáo · Ban ngày"
+  },
+  "176": {
+    "c": "Subaru",
+    "t": "Không ngờ hiện trường lại là chỗ này… Duyên nợ ghê thật."
+  },
+  "177": {
+    "c": "Chủ sạp đáo",
+    "t": "Gì thế? Tưởng khách nào, hóa ra lại là nhóc à, đồ rách túi."
+  },
+  "178": {
+    "c": "Subaru",
+    "t": "Ăn nói thế được à chú? Lần này tôi dẫn tới cho chú một khách sộp tiềm năng đấy nhé?"
+  },
+  "179": {
+    "c": "Satella",
+    "t": "À, Subaru ơi? Trông chú ấy mong chờ ghê mà…"
+  },
+  "180": {
+    "c": "Satella",
+    "t": "Tôi cũng có mang tiền đâu?"
+  },
+  "181": {
+    "c": "Subaru",
+    "t": "Hả! Ủa? Thật á?"
+  },
+  "182": {
+    "c": "Chủ sạp đáo",
+    "t": "Thế sao? Rốt lại chỉ từ một thằng không xu dính túi thành hai đứa, cậu nhóc định nói gì hả?"
+  },
+  "183": {
+    "c": "Subaru",
+    "t": "Thật ra chúng tôi đang tìm người, chú cho hỏi thăm chút chuyện được không?"
+  },
+  "184": {
+    "c": "Chủ sạp đáo",
+    "t": "Ta đang mỉa mai là không rảnh tiếp mấy đứa không xu dính túi đấy! Biến đi! Biến đi!"
+  },
+  "185": {
+    "c": "Cô bé tóc xanh lục",
+    "t": "A! Anh ơi…!"
+  },
+  "186": {
+    "c": "Mẹ cô bé",
+    "t": "Cảm ơn hai người lúc nãy nhé…"
+  },
+  "187": {
+    "c": "Subaru",
+    "t": "Ồ? Cô bé đi lạc với mẹ lúc nãy! Sao lại tới đây? Ở đây chỉ có mỗi ông chú mặt dữ bụng hẹp thôi."
+  },
+  "188": {
+    "c": "Mẹ cô bé",
+    "t": "Hi hi, đây là sạp của nhà tôi nên hai mẹ con ghé qua chút đấy."
+  },
+  "189": {
+    "c": "Subaru",
+    "t": "Nhà chị á?"
+  },
+  "190": {
+    "c": "Cô bé tóc xanh lục",
+    "t": "He he."
+  },
+  "191": {
+    "c": "Chủ sạp đáo",
+    "t": "Ồ, ngoan lắm ngoan lắm."
+  },
+  "192": {
+    "c": "Chủ sạp đáo",
+    "t": "Em quen hai đứa không xu dính túi này à?"
+  },
+  "193": {
+    "c": "Mẹ cô bé",
+    "t": "Này anh. Đừng ăn nói thất lễ thế chứ. Hai người này vừa tìm thấy con gái mình lúc nó đi lạc đấy."
+  },
+  "194": {
+    "c": "Cô bé tóc xanh lục",
+    "t": "Chị ơi, em tặng chị…"
+  },
+  "195": {
+    "c": "Mẹ cô bé",
+    "t": "Cô cứ nhận đi nhé. Chắc con bé muốn cảm ơn cô theo cách của nó đấy."
+  },
+  "196": {
+    "c": "Satella",
+    "t": "…Cảm ơn em. Chị vui lắm."
+  },
+  "197": {
+    "c": "Chủ sạp đáo",
+    "t": "…Xin lỗi hai đứa nhé. Ân nhân của con gái ta mà. Để ta cảm ơn, cần gì cứ hỏi.",
+    "b": [
+      [
+        "Lên mặt",
+        "Hừm. Thái độ khác hẳn lúc nãy rồi đấy nhé."
+      ],
+      [
+        "Khiêm tốn",
+        "Ông chú… mặt mũi thế thôi chứ sống trọng nghĩa phết nhỉ!"
+      ]
+    ]
+  },
+  "198": {
+    "c": "Chủ sạp đáo",
+    "t": "Kẻ rách túi với ân nhân thì thái độ phải khác chứ! Có mình nhóc là vẫn vênh như cũ thôi!"
+  },
+  "199": {
+    "c": "Satella",
+    "t": "Hi hi. Thấy chưa? Cuối cùng việc tốt cũng quay lại giúp ích cho chúng ta đấy thôi."
+  },
+  "200": {
+    "c": "Subaru",
+    "t": "Ừ nhỉ. Coi như kết thúc có hậu. Này chú, như vừa nãy tôi nói, bọn tôi đang đi tìm người."
+  },
+  "201": {
+    "c": "Chủ sạp đáo",
+    "t": "Tìm người à… Cơ mà Vương đô rộng thế này, tìm người khó lắm đấy nhé?"
+  },
+  "202": {
+    "c": "Subaru",
+    "t": "Ờ, tôi thấm thía rồi."
+  },
+  "203": {
+    "c": "Chủ sạp đáo",
+    "t": "Thế là đứa nào? Có đặc điểm gì không?",
+    "b": [
+      [
+        "Tóm gọn lại",
+        "Tóc vàng ngắn, chắc nhỏ tuổi hơn cô gái này, người khá nhỏ con. Lại còn nhanh nhẹn lắm!"
+      ],
+      [
+        "Đưa tranh vẽ",
+        "Đặc điểm thì tôi có vẽ tạm bức chân dung này. À, tóc màu vàng nhé. Với lại là con gái."
+      ]
+    ]
+  },
+  "204": {
+    "c": "Chủ sạp đáo",
+    "t": "…Vẽ xấu tệ. Nhìn thế này ai mà biết tóc vàng chứ! Còn đặc điểm nào khác không?"
+  },
+  "205": {
+    "c": "Subaru",
+    "t": "Tôi vẽ có tâm thế mà… À thì, cao tầm ngang cằm tôi thôi, lại còn lanh lợi lắm!"
+  },
+  "206": {
+    "c": "Chủ sạp đáo",
+    "t": "…Biết đâu lại là con bé Felt đấy. Trong khu ổ chuột nó nổi tiếng nhanh như cắt mà.",
+    "b": [
+      [
+        "Tên là quan trọng",
+        "Felt. Đứa nhỏ đó tên vậy à!"
+      ],
+      [
+        "Muốn biết chỗ ở",
+        "Chú biết cô bé đó à! Có khi nào chú biết cả chỗ ở không?"
+      ]
+    ]
+  },
+  "207": {
+    "c": "Chủ sạp đáo",
+    "t": "Ờ. Mà tìm con bé đó chắc hẳn là bị nó cuỗm mất thứ gì rồi nhỉ?"
+  },
+  "208": {
+    "c": "Satella",
+    "t": "Vâng, đúng là vậy ạ. Thế chú có biết con bé sống ở đâu không ạ?"
+  },
+  "209": {
+    "c": "Chủ sạp đáo",
+    "t": "Hóa ra cô nương đây bị trộm à. Xin lỗi, ta cũng chẳng rõ tới mức đó đâu."
+  },
+  "210": {
+    "c": "Satella",
+    "t": "Không sao, cảm ơn chú nhiều. Tới khu ổ chuột có khi tìm được manh mối. Mình đi thử xem."
+  },
+  "211": {
+    "c": "Chủ sạp đáo",
+    "t": "…Cô nương ơi, không rõ mất thứ gì nhưng nghe ta khuyên, bỏ cuộc cho lành."
+  },
+  "212": {
+    "c": "Satella",
+    "t": "Ý chú là nơi đó nguy hiểm lắm ạ? Cảm ơn chú đã nhắc. Nhưng món đồ đó tôi không bỏ được."
+  },
+  "213": {
+    "c": "Chủ sạp đáo",
+    "t": "Không… tới chỗ ở cụ thể thì ta chịu. Xin lỗi chẳng giúp được gì nhiều."
+  },
+  "214": {
+    "c": "Chủ sạp đáo",
+    "t": "Ừ, đặc điểm thế đủ rồi. À khoan, con trai hay con gái?"
+  },
+  "215": {
+    "c": "Subaru",
+    "t": "Quên mất, chi tiết đó quan trọng thật. Là con gái."
+  },
+  "216": {
+    "c": "Chủ sạp đáo",
+    "t": "Thôi đi, làm ta ngượng đấy. Cơ mà câu “mặt mũi thế thôi” thì khỏi cần đâu nhé!"
+  },
+  "217": {
+    "c": "Julius",
+    "t": "Lần này tiếc thật, nhưng mong cậu đừng ngại mà nhờ đến chúng tôi. Lần sau nhất định tôi sẽ giúp cậu."
+  },
+  "218": {
+    "c": "Julius",
+    "t": "Xin lỗi nhé, tôi không thể tùy tiện cho người ngoài xem tang vật thu giữ được."
+  },
+  "219": {
+    "c": "Subaru",
+    "t": "Hử? Ai thế?"
+  },
+  "220": {
+    "c": "Vệ binh",
+    "t": "Chỉ có thế thôi thì… Cậu không biết nó hình dáng ra sao à?"
+  },
+  "221": {
+    "c": "Satella",
+    "t": "Khả năng tìm được nhân chứng cao lắm. Phải rồi, mình quay lại hiện trường thôi."
+  },
+  "222": {
+    "c": "Satella",
+    "t": "Tại lỡ lôi cậu vào chuyện này thì…"
+  },
+  "223": {
+    "c": "Subaru",
+    "t": "Ơ, tôi tưởng vụ đó nói xong rồi chứ!? À thì, vụ giúp tìm huy hiệu tính là làm trước cho ngày mai!"
+  },
+  "224": {
+    "c": "Satella",
+    "t": "Ý cậu là đang khen tôi à?"
+  },
+  "225": {
+    "c": "Satella",
+    "t": "Sao câu đó nghe khó chịu quá vậy."
+  },
+  "226": {
+    "c": "Ricardo",
+    "t": "Ồ, ra là vậy. Thế thì đành chịu thôi!"
+  },
+  "227": {
+    "c": "Thú Nhân chó to con",
+    "t": "Nói là cho ăn nghe ghê thật! Cơ mà cách đó hiệu quả nhất với Mimi thật đấy!"
+  },
+  "228": {
+    "c": "Mimi",
+    "t": "Ơ, Mimi muốn mà, muốn lắm luôn! Không được à?"
+  },
+  "229": {
+    "c": "Subaru",
+    "t": "Khổ quá, hết cách… Một chút thôi đấy nhé?"
+  },
+  "230": {
+    "t": "Cô bé giống mèo con"
+  },
+  "231": {
+    "t": "Cô bé giống mèo con"
+  },
+  "232": {
+    "c": "Cô bé tóc xanh lục",
+    "t": "Cái này là gì vậy…? Trông kỳ kỳ, em chưa thấy bao giờ…"
+  },
+  "233": {
+    "c": "Subaru",
+    "t": "Món hiếm không phải đâu cũng bán đâu! Ngon lắm đấy?"
+  },
+  "234": {
+    "c": "Cô bé tóc xanh lục",
+    "t": "…Vị lạ lạ ghê… nhưng mà ngon lắm!"
+  },
+  "235": {
+    "c": "Satella",
+    "t": "Con bé nín khóc rồi…!"
+  },
+  "236": {
+    "c": "Subaru",
+    "t": "Quá chuẩn, đồ ăn vặt lúc nào cũng dỗ trẻ con hiệu quả."
+  },
+  "237": {
+    "c": "Cô bé tóc xanh lục",
+    "t": "A! Mẹ ơi!"
+  },
+  "238": {
+    "c": "Subaru",
+    "t": "…Xem ra tìm thấy mẹ rồi."
+  },
+  "239": {
+    "c": "Satella",
+    "t": "Ừ. May quá…"
+  },
+  "240": {
+    "c": "Subaru",
+    "t": "Vậy tiếp tục đi hỏi thăm thôi. Tôi rẽ sang đằng kia, cậu coi quanh khu này nhé."
+  },
+  "241": {
+    "c": "Satella",
+    "t": "Tôi hiểu rồi. Này, Subaru…"
+  },
+  "242": {
+    "c": "Subaru",
+    "t": "Hử?"
+  },
+  "243": {
+    "c": "Satella",
+    "t": "Cảm ơn cậu chuyện cô bé lúc nãy. Nhờ cậu mà đỡ được bao nhiêu."
+  },
+  "244": {
+    "c": "Subaru",
+    "t": "T-tôi có làm gì ghê gớm đâu…"
+  },
+  "245": {
+    "c": "Satella",
+    "t": "Dù vậy vẫn cảm ơn nhé. Vậy cẩn thận nha, Subaru."
+  },
+  "246": {
+    "c": "Satella",
+    "t": "Ừ, tôi biết rồi. Cảm ơn cậu tới tận đây nhé, Subaru."
+  },
+  "247": {
+    "c": "Satella",
+    "t": "Phần còn lại để tôi tự xoay xở. …Tôi phải giúp cô bé đó trước đã."
+  },
+  "248": {
+    "c": "Satella",
+    "t": "Chuyện đó thì có lẽ đúng… Nhưng mà…"
+  },
+  "249": {
+    "c": "Subaru",
+    "t": "À khoan đã. Cứ lao đi không có kế hoạch gì cũng chẳng ra kết quả đâu."
+  },
+  "250": {
+    "c": "Satella",
+    "t": "Không được đâu, xin lỗi cậu. …Vốn dĩ tôi có chuyện không thể nhờ vệ binh được. Dù không nói rõ lý do được…"
+  },
+  "251": {
+    "c": "Subaru",
+    "t": "Ra vậy… À, nhưng mà tôi không nhắc đến cậu, chỉ đi một mình hỏi thử thông tin thủ phạm thôi thì chắc ổn nhỉ?"
+  },
+  "252": {
+    "c": "Subaru",
+    "t": "Được rồi, để tôi ghé qua chỗ giống đồn vệ binh chút, cậu ở đây chờ nhé."
+  },
+  "253": {
+    "c": "Satella",
+    "t": "Hả!? K-khoan đã nào, Subaru!"
+  },
+  "26063": {
+    "c": "Subaru",
+    "t": "…"
+  },
+  "70042": {
+    "c": "Subaru",
+    "t": "—?"
+  },
+  "34756": {
+    "c": "Satella",
+    "t": "—?"
+  }
+}

@@ -1,0 +1,830 @@
+{
+  "1": {
+    "t": "Được gọi xuống phòng ăn, Subaru chạm mặt những cư dân sinh sống trong tòa dinh thự rộng lớn này."
+  },
+  "2": {
+    "t": "Phòng ăn Dinh thự Roswaal — Buổi sáng"
+  },
+  "3": {
+    "c": "Bé gái tóc vàng",
+    "t": "Nhìn từ trên xuống là biết rồi. Ngươi đúng là có cái đầu tệ hại thật."
+  },
+  "4": {
+    "c": "Subaru",
+    "t": "Tự dưng nói gì thế hả, đồ nhóc loli này!"
+  },
+  "5": {
+    "c": "Bé gái tóc vàng",
+    "t": "Từ gì lạ thế không biết. Chưa nghe bao giờ, mà sao nghe khó chịu thật."
+  },
+  "6": {
+    "c": "Puck",
+    "t": "Chào Betty, bốn ngày rồi nhỉ. Ở nhà có ngoan ngoãn, dịu dàng không đấy?"
+  },
+  "7": {
+    "c": "Bé gái tóc vàng",
+    "t": "Anh hai!"
+  },
+  "8": {
+    "c": "Bé gái tóc vàng",
+    "t": "Betty cứ mong mãi anh hai về. Hôm nay anh ở lại với Betty chứ?"
+  },
+  "9": {
+    "c": "Puck",
+    "t": "Ừ, được chứ. Lâu rồi hai anh em mình cùng nghỉ ngơi thong thả nhé."
+  },
+  "10": {
+    "c": "Bé gái tóc vàng",
+    "t": "Thích quá đi thôi!"
+  },
+  "11": {
+    "c": "Emilia",
+    "t": "Hì hì, bất ngờ đúng không. Tại Beatrice cứ quấn quýt lấy Puck suốt mà."
+  },
+  "12": {
+    "c": "Subaru",
+    "t": "Cả cách nói “bất ngờ quá chừng” cũng lâu rồi tôi mới nghe lại…"
+  },
+  "13": {
+    "c": "Người đàn ông hóa trang hề",
+    "t": "Ồ~? Hiếm khi thấy Beatrice chịu ra đây lắm đấy."
+  },
+  "14": {
+    "c": "Người đàn ông hóa trang hề",
+    "t": "Lâu rồi mới chịu ngồi ăn cùng t~a thế này, thật là vui quá đi m~à."
+  },
+  "15": {
+    "c": "Beatrice",
+    "t": "Mỗi cái tên đằng kia có đầu óc hớn hở là đủ lắm rồi. Betty chỉ chờ anh hai thôi."
+  },
+  "16": {
+    "c": "Subaru",
+    "t": "Bộ nhà này trước bữa ăn còn thuê cả chú hề diễn mua vui à. Chịu, chả hiểu nổi đầu óc người giàu."
+  },
+  "17": {
+    "c": "Emilia",
+    "t": "Ờm, à, Subaru, vị đó là…"
+  },
+  "18": {
+    "c": "Người đàn ông hóa trang hề",
+    "t": "K~hông sao đâu, không sao đâu, Emilia-sama."
+  },
+  "19": {
+    "c": "Subaru",
+    "t": "Hả? Là sao cơ…?"
+  },
+  "20": {
+    "c": "Người đàn ông hóa trang hề",
+    "t": "Ta chính là chủ nhân tòa dinh thự này, Roswaal L. Mathers đ~ây."
+  },
+  "21": {
+    "c": "Roswaal",
+    "t": "Thấy cậu nghỉ ngơi thoải mái trong nhà ta thế này thì tốt quá r~ồi. Natsuki Subaru-kun."
+  },
+  "22": {
+    "c": "Subaru",
+    "t": "Cái… hả…?"
+  },
+  "23": {
+    "c": "Subaru",
+    "t": "Ừm… ngon hơn mức bình thường nhiều."
+  },
+  "24": {
+    "c": "Roswaal",
+    "t": "Hừ hừ, phải không nào. Nhìn vậy chứ tay nghề nấu nướng của Rem không tầm thường đâu nhé."
+  },
+  "25": {
+    "c": "Subaru",
+    "t": "Bữa này là do cô gái tóc xanh… à, Rem-chan nhỉ? Là em nấu à?"
+  },
+  "26": {
+    "c": "Rem",
+    "t": "Vâng, thưa quý khách. Chuyện bếp núc trong dinh thự do Rem đảm nhiệm."
+  },
+  "27": {
+    "c": "Rem",
+    "t": "Tại chị hai không giỏi nấu ăn cho lắm."
+  },
+  "28": {
+    "c": "Subaru",
+    "t": "À há, đúng kiểu chị em song sinh mỗi người giỏi một mảng đây mà.",
+    "b": [
+      [
+        "Hỏi thăm Ram",
+        "Thế là chị hai giỏi khoản dọn dẹp à?"
+      ],
+      [
+        "Khen Rem",
+        "Không đùa đâu, ngon thật sự đấy!"
+      ]
+    ]
+  },
+  "29": {
+    "c": "Rem",
+    "t": "Vâng, đúng vậy."
+  },
+  "30": {
+    "c": "Rem",
+    "t": "Trong việc nhà, chị hai giỏi dọn dẹp và giặt giũ."
+  },
+  "31": {
+    "c": "Subaru",
+    "t": "Vậy Rem-rin thì giỏi bếp núc, còn dọn dẹp với giặt giũ lại kém hơn à?"
+  },
+  "32": {
+    "c": "Rem",
+    "t": "Không, nói chung việc nhà gì Rem cũng giỏi cả. Dọn dẹp, giặt giũ đều giỏi. Hơn cả chị hai."
+  },
+  "33": {
+    "c": "Subaru",
+    "t": "Thế ý nghĩa tồn tại của chị hai bay màu luôn à!?"
+  },
+  "34": {
+    "c": "Emilia",
+    "t": "Này Subaru, lúc ăn không được nói chuyện riêng đâu. Chỉ có hai đứa mà phải chuẩn bị cả bữa thế này, ngại với Rem và Ram lắm."
+  },
+  "35": {
+    "c": "Subaru",
+    "t": "Phép tắc bàn ăn à. Nhưng từ lúc tôi tự dời chỗ để ngồi gần Emilia-tan mà Ros-chi cũng làm ngơ thì nhắc giờ cũng muộn rồi?"
+  },
+  "36": {
+    "c": "Subaru",
+    "t": "Có món rau nào cậu không thích cứ ném hết sang đĩa tôi cũng được."
+  },
+  "37": {
+    "c": "Emilia",
+    "t": "Thế thì ớt chuông… ấy, không phải chuyện đó chứ. Thật là."
+  },
+  "38": {
+    "c": "Subaru",
+    "t": "À đúng rồi, Ros-chi. Vừa nãy tôi nghe Emilia-tan nói kiểu cả dinh thự chỉ có hai người hầu thôi à?"
+  },
+  "39": {
+    "c": "Roswaal",
+    "t": "Kỳ lạ thật đ~ấy, cậu bạn. Đã tới tận dinh thự của Bá tước biên cảnh Mathers thuộc Vương quốc Lugunica rồi,"
+  },
+  "40": {
+    "c": "Roswaal",
+    "t": "vậy mà cậu lại ch~ẳng biết chút gì về tình hình xung quanh cả."
+  },
+  "41": {
+    "c": "Subaru",
+    "t": "Tình hình đất nước là sao… đang có chuyện gì không ổn à?"
+  },
+  "42": {
+    "c": "Roswaal",
+    "t": "Cũng không yên ả gì đâu. Bởi lẽ, hiện giờ Lugunica đang không có vua…"
+  },
+  "43": {
+    "c": "Roswaal",
+    "t": "Kh~ông cần cảnh giác vậy đâu. Đó là sự thật rành rành mà cả dân thường ngoài phố đều biết h~ết rồi."
+  },
+  "44": {
+    "c": "Subaru",
+    "t": "Vậy à. Tôi cứ tưởng biết bí mật rồi là sẽ không được sống mà bước ra ngoài chứ…"
+  },
+  "45": {
+    "c": "Roswaal",
+    "t": "Cùng lúc quốc vương băng hà, trong thành lại bùng phát dịch bệnh, khiến hoàng tộc cùng toàn bộ con cháu đều tuyệt tự…"
+  },
+  "46": {
+    "c": "Roswaal",
+    "t": "Hiện giờ việc điều hành đất nước do Hội Hiền Nhân nắm giữ, đồng thời chuẩn bị cho cuộc tuyển chọn quốc vương mới đ~ấy."
+  },
+  "47": {
+    "c": "Subaru",
+    "t": "Ra thế, bắt đầu hiểu rồi. Vương quốc đang vắng vua lại rối ren vì chuyện tuyển chọn, đúng lúc đó một gã ngoại quốc bí ẩn là tôi xuất hiện—"
+  },
+  "48": {
+    "c": "Subaru",
+    "t": "Tôi trông khả nghi quá trời luôn!"
+  },
+  "49": {
+    "c": "Roswaal",
+    "t": "Ch~ưa kể, cậu lại tiếp xúc với Emilia-sama và dính líu tới cả nhà Mathers này nữa chứ."
+  },
+  "50": {
+    "c": "Subaru",
+    "t": "Ủa? Sao chủ nhà lại gọi Emilia-tan là “sama” thế?"
+  },
+  "51": {
+    "c": "Roswaal",
+    "t": "Chuyện đ~ương nhiên thôi mà? Dùng kính ngữ với người địa vị cao hơn mình là lẽ thường tình nh~ỉ."
+  },
+  "52": {
+    "c": "Subaru",
+    "t": "…Khoan đã, vậy Emilia-tan tức là…"
+  },
+  "53": {
+    "c": "Emilia",
+    "t": "Danh phận hiện giờ của mình là một trong các “ứng viên vương vị” đời thứ bốn mươi hai của Vương quốc Lugunica. Dưới sự hậu thuẫn của Bá tước biên cảnh Roswaal đây."
+  },
+  "54": {
+    "c": "Subaru",
+    "t": "Hả…!?"
+  },
+  "55": {
+    "c": "Emilia",
+    "t": "Xin lỗi vì làm cậu bất ngờ nhé. Mình không định giấu lâu tới thế đâu."
+  },
+  "56": {
+    "c": "Emilia",
+    "t": "Đây là tư cách tham gia Cuộc Tuyển Chọn Vương Vị. Là hòn đá thử vàng để xem ai xứng đáng ngồi lên ngai vàng Vương quốc Lugunica."
+  },
+  "57": {
+    "c": "Subaru",
+    "t": "Nói vậy nghĩa là… Emilia-tan đã làm mất huy hiệu tư cách dự Vương tuyển à!?"
+  },
+  "58": {
+    "c": "Emilia",
+    "t": "Nói là làm mất nghe khó nghe quá đấy. Là bị một đứa tay chân táy máy trộm mất chứ bộ!"
+  },
+  "59": {
+    "c": "Subaru",
+    "t": "Cũng thế cả mà!"
+  },
+  "60": {
+    "c": "Subaru",
+    "t": "Mà nói nghiêm túc nhé, lỡ mất cái đó thì sao!? Lên ủy ban xin cấp lại được không!?"
+  },
+  "61": {
+    "c": "Roswaal",
+    "t": "Ch~à, chắc chắn không thể xí xóa bằng một câu “lỡ làm mất rồi” đâu."
+  },
+  "62": {
+    "c": "Roswaal",
+    "t": "Một người đến cái huy hiệu nhỏ cũng không giữ nổi thì sao giao cả đất nước được — nếu bị nghĩ vậy là coi như x~ong phim."
+  },
+  "63": {
+    "c": "Subaru",
+    "t": "Nghĩ lại thì tôi quá đỉnh luôn! Đã thế thì phải kỳ vọng vào phần thưởng rồi đây!"
+  },
+  "64": {
+    "c": "Emilia",
+    "t": "Ừ, đúng là vậy. Subaru là ân nhân lớn của mình mà. Cậu muốn gì cứ nói đi."
+  },
+  "65": {
+    "c": "Roswaal",
+    "t": "Phần thưởng tùy cậu chọn. Nào, cứ nói ra mọi mong muốn của cậu đ~i.",
+    "b": [
+      [
+        "Ưu tiên việc làm",
+        "Vậy tôi chỉ có một nguyện vọng thôi! Hãy thuê tôi làm việc trong dinh thự này!"
+      ],
+      [
+        "Ưu tiên dục vọng",
+        "Tùy tôi chọn à… nghe vậy dễ khiến người ta nảy ra đủ thứ ảo tưởng bậy bạ lắm đấy…"
+      ]
+    ]
+  },
+  "66": {
+    "c": "Roswaal",
+    "t": "Hiện giờ ta không thể từ chối mong muốn của cậu được. Để che giấu chuyện mất huy hiệu, cái giá nào ta cũng trả. Nào, cậu muốn gì?"
+  },
+  "67": {
+    "t": "Subaru chính thức trở thành người hầu của Dinh thự Roswaal. Những ngày tháng mới của cậu bắt đầu."
+  },
+  "68": {
+    "t": "Phòng thay đồ Dinh thự Roswaal — Buổi sáng"
+  },
+  "69": {
+    "c": "Emilia",
+    "t": "Trông hơi quá rồi đấy… Không có bộ nào vừa hơn à, Subaru?"
+  },
+  "70": {
+    "c": "Subaru",
+    "t": "Đồ nữ thì chẳng hiểu sao lại có sẵn đấy."
+  },
+  "71": {
+    "c": "Rem",
+    "t": "Thật xin lỗi quý khách… à không, Subaru-kun."
+  },
+  "72": {
+    "c": "Ram",
+    "t": "Trông thật thảm hại, quý khách… à không, Barusu."
+  },
+  "73": {
+    "c": "Subaru",
+    "t": "Này chị hai, tên tôi biến thành câu thần chú nổ mắt luôn rồi đấy."
+  },
+  "74": {
+    "c": "Ram",
+    "t": "Rem, nhìn bộ dạng thảm hại của Barusu xem, em nhận ra điều gì?"
+  },
+  "75": {
+    "c": "Rem",
+    "t": "Vai áo kỳ quặc, chân ngắn, với ánh mắt dữ tợn ạ?"
+  },
+  "76": {
+    "c": "Subaru",
+    "t": "Có hai chỗ muốn sửa cũng bó tay lọt vào rồi đấy!"
+  },
+  "77": {
+    "c": "Ram",
+    "t": "Không thể để cậu làm việc trong bộ dạng nhếch nhác thế này được."
+  },
+  "78": {
+    "c": "Ram",
+    "t": "Sẽ làm người ta nghi ngờ phẩm giá của dinh thự, mà trên hết là của Roswaal-sama."
+  },
+  "79": {
+    "c": "Ram",
+    "t": "Ít nhất cũng phải sửa lại cái áo khoác. Rem, nhờ em nhé."
+  },
+  "80": {
+    "c": "Emilia",
+    "t": "Thế mình đi học chuẩn bị cho Vương tuyển đây. Subaru làm việc cố gắng nhé."
+  },
+  "81": {
+    "c": "Subaru",
+    "t": "Trời ơi sướng rơn luôn. Động lực dâng trào ngùn ngụt rồi đây!"
+  },
+  "82": {
+    "c": "Rem",
+    "t": "Tôi sẽ đo số đo. Mời anh đứng thẳng lưng ở đó."
+  },
+  "83": {
+    "c": "Rem",
+    "t": "Vui lòng dang hai tay ngang vai…",
+    "b": [
+      [
+        "Buột miệng kêu",
+        "Ư hì"
+      ],
+      [
+        "Nín tiếng",
+        "…………"
+      ]
+    ]
+  },
+  "84": {
+    "c": "Rem",
+    "t": "Làm ơn đừng phát ra tiếng kỳ lạ. Khó chịu lắm."
+  },
+  "85": {
+    "c": "Subaru",
+    "t": "Vừa nãy là bất khả kháng mà! Nhột muốn chết, làm con trai khổ lắm chứ bộ!"
+  },
+  "86": {
+    "c": "Ram",
+    "t": "Xong xuôi tôi sẽ dẫn cậu đi tham quan dinh thự. Đi theo tôi, Barusu."
+  },
+  "87": {
+    "c": "Ram",
+    "t": "Đây là phòng tiếp khách quý—"
+  },
+  "88": {
+    "c": "Ram",
+    "t": "Đây là phòng tắm—"
+  },
+  "89": {
+    "c": "Ram",
+    "t": "Đây là nhà bếp—"
+  },
+  "90": {
+    "t": "Hành lang Dinh thự Roswaal — Buổi sáng"
+  },
+  "91": {
+    "c": "Ram",
+    "t": "—Và đây là nhà vệ sinh."
+  },
+  "92": {
+    "c": "Subaru",
+    "t": "Dinh thự hoành tráng cỡ này, chắc nhà vệ sinh cũng to dữ lắm đây…"
+  },
+  "93": {
+    "c": "Subaru",
+    "t": "Nào xem thử, xin phép vào nhé."
+  },
+  "94": {
+    "t": "Subaru mở cửa ra. Nhưng phía sau nào có nhà vệ sinh — đó lại là căn thư viện cậu đi lạc vào lúc sáng."
+  },
+  "95": {
+    "t": "Thư Viện Cấm Dinh thự Roswaal — Buổi sáng"
+  },
+  "96": {
+    "c": "Beatrice",
+    "t": "Anh hai tuyệt quá. Bộ lông mượt nhất trên đời luôn!"
+  },
+  "97": {
+    "c": "Puck",
+    "t": "Hì hì ha ha…"
+  },
+  "98": {
+    "t": "Đang nô đùa cùng Puck trong Thư Viện Cấm như một cô bé đúng tuổi, Beatrice chợt nhận ra ánh nhìn của Subaru liền khựng cứng lại."
+  },
+  "99": {
+    "c": "Beatrice",
+    "t": "Hả!?"
+  },
+  "100": {
+    "c": "Subaru",
+    "t": "Yên tâm, tôi không kể với ai đâu. Trước cảm giác mềm mượt đó, ai rồi cũng…"
+  },
+  "101": {
+    "c": "Subaru",
+    "t": "Hự—!"
+  },
+  "102": {
+    "c": "Subaru",
+    "t": "Đau… Này, nghe tôi nói hết đã chứ!"
+  },
+  "103": {
+    "t": "Subaru bị ma pháp của Beatrice thổi bay. Cánh cửa tự đóng lại, và khi cậu mở ra lần nữa, bên trong là một nhà vệ sinh sạch sẽ."
+  },
+  "104": {
+    "c": "Subaru",
+    "t": "Ủa, biến thành nhà vệ sinh rồi…?"
+  },
+  "105": {
+    "c": "Ram",
+    "t": "Đó là “Xuyên Cửa” của Beatrice-sama."
+  },
+  "106": {
+    "c": "Subaru",
+    "t": "Nghĩa là ma pháp nối mọi cánh cửa trong dinh thự về phòng riêng của cô bé à?"
+  },
+  "107": {
+    "c": "Ram",
+    "t": "Đúng. Một khi Beatrice-sama đã ẩn khí tức đi thì trừ khi dò từng cánh cửa trong dinh thự, bằng không đừng hòng tìm thấy."
+  },
+  "108": {
+    "c": "Subaru",
+    "t": "Càng nghe nói thế, máu đàn ông lại càng nổi lên muốn tìm cho bằng được."
+  },
+  "109": {
+    "c": "Subaru",
+    "t": "—Chính là đây!"
+  },
+  "110": {
+    "c": "Beatrice",
+    "t": "—Á!?"
+  },
+  "111": {
+    "c": "Puck",
+    "t": "Hay lắm đấy, Subaru."
+  },
+  "112": {
+    "c": "Beatrice",
+    "t": "Ngươi lại bốc trúng đáp án rồi!"
+  },
+  "113": {
+    "c": "Subaru",
+    "t": "Tôi đã nói rồi, tôi là kẻ đập nát cờ khiến cả game master cũng phải khóc thét!"
+  },
+  "114": {
+    "c": "Beatrice",
+    "t": "Betty chẳng hiểu ngươi đang nói cái gì cả!"
+  },
+  "115": {
+    "c": "Subaru",
+    "t": "Tôi cũng chẳng biết em là ai đâu. Em gái của Ros-chi à?"
+  },
+  "116": {
+    "c": "Beatrice",
+    "t": "Xin miễn chuyện bị coi là họ hàng của tên đó. Ngươi cố tình muốn chọc giận Betty phải không?"
+  },
+  "117": {
+    "c": "Puck",
+    "t": "Betty là thủ thư giữ Thư Viện Cấm trong dinh thự của Roswaal đấy."
+  },
+  "118": {
+    "c": "Ram",
+    "t": "Roswaal-sama là ma thuật sư tài giỏi nhất vương quốc. Có rất nhiều cuốn sách không thể để người ngoài chạm vào."
+  },
+  "119": {
+    "c": "Ram",
+    "t": "Beatrice-sama đang giữ gìn nơi đó theo Khế Ước."
+  },
+  "120": {
+    "c": "Beatrice",
+    "t": "Hiểu rồi thì mau cút đi cho ta!"
+  },
+  "121": {
+    "t": "Sân vườn Dinh thự Roswaal — Buổi trưa"
+  },
+  "122": {
+    "c": "Ram",
+    "t": "Phần dẫn tham quan cả dinh thự tới đây là hết. Có thắc mắc gì không?"
+  },
+  "123": {
+    "c": "Subaru",
+    "t": "Xong rồi mới nói thì hơi kỳ, nhưng bình thường sự kiện dẫn đi tham quan phải do Emilia-tan làm mới đúng chứ nhỉ?"
+  },
+  "124": {
+    "c": "Ram",
+    "t": "Không có thì chuyển sang việc thật nhé. Barusu sẽ phụ Ram làm việc."
+  },
+  "125": {
+    "c": "Subaru",
+    "t": "Cuối cùng kỹ năng quản gia tiềm ẩn của tôi cũng thức tỉnh rồi đây!"
+  },
+  "126": {
+    "c": "Ram",
+    "t": "Việc hôm nay của Ram là chăm sóc sân trước và vườn. Phụ chuẩn bị bữa trưa, sau đó đánh bóng bộ đồ bạc, phơi nệm giường."
+  },
+  "127": {
+    "c": "Ram",
+    "t": "Giặt giũ và cọ rửa phòng tắm. Quét dọn bụi bặm định kỳ hàng tháng toàn dinh thự…"
+  },
+  "128": {
+    "c": "Subaru",
+    "t": "…À, ừm…"
+  },
+  "129": {
+    "c": "Roswaal",
+    "t": "Nào, nói ra mong muốn của cậu đi.",
+    "b": [
+      [
+        "Emilia-tan",
+        "Thế thì… phần thưởng cho tôi là Emilia-tan… đùa thôi."
+      ],
+      [
+        "Ram và Rem",
+        "Ví dụ tôi nói muốn cặp song sinh đằng kia thì có được không?"
+      ]
+    ]
+  },
+  "130": {
+    "c": "Roswaal",
+    "t": "Đương nhiên, chỉ cần ta ra lệnh thì cái gì cũng nghe theo h~ết."
+  },
+  "131": {
+    "t": "Trước lời gợi mở của Roswaal, Subaru thử sống thật với dục vọng của mình. Phần thưởng cậu chọn sẽ là…"
+  },
+  "132": {
+    "t": "Phòng ăn Dinh thự Roswaal — Buổi sáng"
+  },
+  "133": {
+    "c": "Puck",
+    "t": "Tôi không thích kiểu đùa đó đâu nhé."
+  },
+  "134": {
+    "c": "Subaru",
+    "t": "T-tôi xin lỗi! Xin hãy cho tôi làm việc ở đây!"
+  },
+  "135": {
+    "t": "Được hỏi muốn phần thưởng gì vì vụ huy hiệu, Subaru lỡ đùa là muốn Ram và Rem, thế là…"
+  },
+  "136": {
+    "t": "Phòng ăn Dinh thự Roswaal — Buổi sáng"
+  },
+  "137": {
+    "c": "Roswaal",
+    "t": "Đương nhiên, chỉ cần ta ra lệnh thì cái gì cũng nghe theo h~ết."
+  },
+  "138": {
+    "c": "Subaru",
+    "t": "C-cái gì cũng nghe theo…!?"
+  },
+  "139": {
+    "c": "Rem",
+    "t": "Chị hai lại bị quý khách lôi ra ảo tưởng bậy bạ nữa rồi kìa."
+  },
+  "140": {
+    "c": "Ram",
+    "t": "Rem lại thành mồi cho ảo tưởng của quý khách nữa rồi."
+  },
+  "141": {
+    "c": "Subaru",
+    "t": "Không, đùa thôi mà. Tôi chẳng có sở thích lợi dụng quyền thế để ép buộc ai đâu."
+  },
+  "142": {
+    "c": "Subaru",
+    "t": "Phải rồi, nụ cười của hai người thì sao?"
+  },
+  "143": {
+    "c": "Emilia",
+    "t": "Cún sọc à?"
+  },
+  "144": {
+    "c": "Subaru",
+    "t": "Cún có vằn sọc à… dễ thương ghê."
+  },
+  "145": {
+    "c": "Subaru",
+    "t": "Khoan, không phải thế!"
+  },
+  "146": {
+    "c": "Subaru",
+    "t": "Là “smile”, nụ cười ấy! Ý tôi là xin hai người cười một cái thôi."
+  },
+  "147": {
+    "c": "Emilia",
+    "t": "Hả, chỉ cần thế thôi à?",
+    "b": [
+      [
+        "Hài lòng",
+        "Quà thế là dư dả quá rồi!"
+      ],
+      [
+        "Khiêm tốn",
+        "Với tôi, bản thân cũng chẳng làm gì ghê gớm tới mức đó."
+      ]
+    ]
+  },
+  "148": {
+    "c": "Ram",
+    "t": "Dựa hơi quyền thế để ép người khác cười, quý khách cũng có sở thích bạo ngược ra phết nhỉ."
+  },
+  "149": {
+    "c": "Subaru",
+    "t": "Nghe cậu nói thế tự nhiên tôi giống siêu ác nhân ghê!"
+  },
+  "150": {
+    "c": "Ram",
+    "t": "Thôi được rồi… khắc ghi nụ cười của Ram vào mắt đi."
+  },
+  "151": {
+    "c": "Subaru",
+    "t": "Ồ ồ ồ!"
+  },
+  "152": {
+    "c": "Ram",
+    "t": "—Hừ!"
+  },
+  "153": {
+    "c": "Subaru",
+    "t": "Kéo lên rồi thả rơi tự do luôn à!?"
+  },
+  "154": {
+    "c": "Emilia",
+    "t": "Hì hì… còn Rem thì sao?"
+  },
+  "155": {
+    "c": "Rem",
+    "t": "Thành thật xin lỗi quý khách."
+  },
+  "156": {
+    "c": "Subaru",
+    "t": "Bị xin lỗi thẳng mặt luôn!?"
+  },
+  "157": {
+    "c": "Ram",
+    "t": "Vậy là hài lòng rồi nhé. Nào quý khách, mời rời đi cho."
+  },
+  "158": {
+    "c": "Subaru",
+    "t": "Và màn tiễn khách mượt mà không tì vết!"
+  },
+  "159": {
+    "c": "Emilia",
+    "t": "Thôi nào, hai đứa trêu quá rồi đấy."
+  },
+  "160": {
+    "c": "Ram & Rem",
+    "t": "Vâng, bọn em biết lỗi rồi, Emilia-sama."
+  },
+  "161": {
+    "c": "Emilia",
+    "t": "Subaru đã gặp bao chuyện nguy hiểm vì một người thậm chí còn không biết tên…"
+  },
+  "162": {
+    "c": "Subaru",
+    "t": "Không có đâu, tôi không định kể công đâu. Cậu đừng bận tâm."
+  },
+  "163": {
+    "c": "Subaru",
+    "t": "Emilia-tan cũng là nạn nhân mà, cả hai đều trải qua chuyện mệt mỏi như nhau thôi."
+  },
+  "164": {
+    "c": "Emilia",
+    "t": "Mình chỉ làm việc của mình thôi. Nhưng còn Subaru thì—"
+  },
+  "165": {
+    "c": "Subaru",
+    "t": "Không, không đâu. Nhờ cùng bị sát thủ tấn công, rồi giúp cô bé đi lạc tìm bố mẹ,"
+  },
+  "166": {
+    "c": "Subaru",
+    "t": "mối liên kết giữa tôi với Emilia-tan đã bền chặt như thép rồi. Với tôi thế là lời chán, OK?"
+  },
+  "167": {
+    "c": "Emilia",
+    "t": "Thật là, cậu lại nói mấy câu khó hiểu rồi… ủa, khoan?"
+  },
+  "168": {
+    "c": "Emilia",
+    "t": "Cô bé đi lạc… lúc đó Subaru có đi cùng mình đâu, sao cậu lại biết?"
+  },
+  "169": {
+    "c": "Subaru",
+    "t": "À thì, chuyện đó… vì Emilia-tan dịu dàng nên tôi đoán chắc cậu cũng sẽ làm vậy thôi!"
+  },
+  "170": {
+    "c": "Subaru",
+    "t": "Nghĩa là trái tim tôi luôn đồng điệu cùng Emilia-tan, bằng chứng rõ rành rành—"
+  },
+  "171": {
+    "c": "Roswaal",
+    "t": "—Hừm."
+  },
+  "172": {
+    "c": "Roswaal",
+    "t": "Cậu cũng hơi… à không, rất thú vị đ~ấy."
+  },
+  "173": {
+    "c": "Subaru",
+    "t": "Hả? Th-thật sao…? Đúng là tài năng diễn hài không giấu nổi mà."
+  },
+  "174": {
+    "c": "Roswaal",
+    "t": "Tên cậu là Subaru-kun nhỉ. Sau này cậu định tính thế nào đ~ây?"
+  },
+  "175": {
+    "c": "Subaru",
+    "t": "À thì nói thật, tôi chưa quyết định gì cả, kiểu kẻ lang bạt nay đây mai đó thôi."
+  },
+  "176": {
+    "c": "Roswaal",
+    "t": "Ra là thế, ra là thế. Vậy nếu Subaru-kun có nhã hứng…"
+  },
+  "177": {
+    "c": "Roswaal",
+    "t": "cậu có muốn làm người hầu trong dinh thự của ta không?"
+  },
+  "178": {
+    "c": "Subaru",
+    "t": "Hả!?"
+  },
+  "179": {
+    "c": "Roswaal",
+    "t": "Sắp tới Cuộc Tuyển Chọn Vương Vị bắt đầu rồi, ta cũng phải chạy ngược chạy xuôi chào hỏi khắp nơi."
+  },
+  "180": {
+    "c": "Roswaal",
+    "t": "Đúng lúc ta đang muốn tìm một người xách đồ phụ việc."
+  },
+  "181": {
+    "c": "Subaru",
+    "t": "Người xách đồ! Đúng thứ tôi mong ước luôn. Xin cho tôi làm ngay!"
+  },
+  "182": {
+    "c": "Roswaal",
+    "t": "Nhận lời dứt khoát nghe thích tai thật. Tốt, quyết định vậy đi."
+  },
+  "183": {
+    "c": "Ram",
+    "t": "Roswaal-sama… chuyện này chẳng phải nên cân nhắc kỹ hơn một chút sao?"
+  },
+  "184": {
+    "c": "Rem",
+    "t": "Rem cũng đồng ý với chị hai."
+  },
+  "185": {
+    "c": "Subaru",
+    "t": "Khoan khoan, đừng coi thường tôi chứ hai tiền bối! Tôi là chiến sĩ bảo vệ nhà cửa đầy nhiệt huyết! Việc quản lý dinh thự hay hầu cận, tôi làm ngon ơ!"
+  },
+  "186": {
+    "c": "Emilia",
+    "t": "Bảo vệ nhà cửa…? Hóa ra trước giờ Subaru làm công việc đó à."
+  },
+  "187": {
+    "c": "Roswaal",
+    "t": "Thế thì làm người hầu đúng là hợp như in rồi."
+  },
+  "188": {
+    "c": "Subaru",
+    "t": "Nghe kỳ vọng kiểu hơi nhói lòng, nhưng tôi sẽ cho mọi người thấy thực lực!"
+  },
+  "189": {
+    "c": "Rem",
+    "t": "Ý quý khách là nụ cười của đám người bọn tôi chẳng đáng giá gì đúng không?"
+  },
+  "190": {
+    "c": "Rem",
+    "t": "Xin đừng run lẩy bẩy thế. Nhìn ghê lắm."
+  },
+  "191": {
+    "c": "Rem",
+    "t": "Được khen thế, Rem thấy rất vinh hạnh."
+  },
+  "192": {
+    "c": "Subaru",
+    "t": "Thế còn chị hai?"
+  },
+  "82129": {
+    "c": "Ram",
+    "t": "…………"
+  },
+  "39083": {
+    "c": "Subaru",
+    "t": "—"
+  },
+  "47278": {
+    "c": "Subaru",
+    "t": "—"
+  },
+  "87391": {
+    "c": "Ram",
+    "t": "—"
+  },
+  "24626": {
+    "c": "Subaru",
+    "t": "A—"
+  },
+  "20722": {
+    "c": "Emilia",
+    "t": "—?"
+  }
+}

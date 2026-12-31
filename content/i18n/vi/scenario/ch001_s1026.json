@@ -1,0 +1,709 @@
+{
+  "1": {
+    "t": "Cuộc nói chuyện với chủ kho đồ trộm mãi chẳng tiến triển khiến Subaru bắt đầu sốt ruột. Đúng lúc ấy, người bước tới là…"
+  },
+  "2": {
+    "t": "Trước kho đồ trộm — Chiều tà"
+  },
+  "3": {
+    "c": "Subaru",
+    "t": "Nếu cô bé đó chưa về thì mục đích của tôi chỉ có một món đồ cần tìm thôi. Ông lão, cho tôi hỏi chút…"
+  },
+  "4": {
+    "c": "Felt",
+    "t": "…Cứ đứng trước cửa ồn ào làm gì thế, lão Rom."
+  },
+  "5": {
+    "c": "Lão Rom",
+    "t": "Ồ, Felt về rồi à. Ta đang đợi cháu đấy."
+  },
+  "6": {
+    "c": "Felt",
+    "t": "Cháu đã dặn đuổi hết người lạ đi rồi mà? Thế mà còn đứng tán gẫu với ai thế này…"
+  },
+  "7": {
+    "c": "Felt",
+    "t": "…Á! S-sao ông lão đáng gờm kia lại ở đây hả!?",
+    "b": [
+      [
+        "Vào việc nhanh",
+        "Cô về đúng lúc lắm! Tôi có chuyện nghiêm túc cần bàn với cô."
+      ],
+      [
+        "Bắt bẻ",
+        "Bảo Wilhelm-san là ông lão đáng gờm à… thôi bỏ qua, giờ tôi có chuyện quan trọng hơn."
+      ]
+    ]
+  },
+  "8": {
+    "c": "Felt",
+    "t": "Bàn với tôi á? …Trông anh trai cứ khả nghi kiểu gì ấy."
+  },
+  "9": {
+    "c": "Felt",
+    "t": "Lại còn dắt theo ông lão đáng gờm thế kia, chắc chẳng phải chuyện lành gì rồi."
+  },
+  "10": {
+    "c": "Subaru",
+    "t": "Cứ nghe đã nào. Cô mới chôm thứ gì của một cô gái tóc bạc xinh đẹp đúng không?"
+  },
+  "11": {
+    "c": "Wilhelm",
+    "t": "Ăn trộm, sao…"
+  },
+  "12": {
+    "c": "Felt",
+    "t": "N-này anh… suỵt! …S-sao anh biết chuyện đó? Định tống tiền tôi à?",
+    "b": [
+      [
+        "Nói chuyện êm đẹp",
+        "Không phải đâu. Tôi chỉ muốn nói chuyện êm đẹp thôi."
+      ],
+      [
+        "Tống tiền cũng được",
+        "Tùy tình hình thì có khi thế thật đấy."
+      ]
+    ]
+  },
+  "13": {
+    "c": "Felt",
+    "t": "Êm đẹp, à… tôi chẳng thấy cuộc nói chuyện này sẽ hiền lành chút nào đâu…"
+  },
+  "14": {
+    "c": "Lão Rom",
+    "t": "Sao nào chú mày, có việc với Felt à."
+  },
+  "15": {
+    "c": "Subaru",
+    "t": "Kết quả lại thành ra thế này rồi đấy."
+  },
+  "16": {
+    "c": "Subaru",
+    "t": "Nói chính xác thì thứ tôi nhắm tới là món nằm trong túi cô kia. Nhường lại cho tôi là phương án tốt nhất."
+  },
+  "17": {
+    "c": "Felt",
+    "t": "Ừ thì tôi nghe cũng được. Cơ mà muốn thứ này thì phải trả tiền tương xứng đấy nhé?",
+    "b": [
+      [
+        "Ví của mình",
+        "…Chết rồi, quên béng mất mình không một xu dính túi."
+      ],
+      [
+        "Ví người đi cùng",
+        "Tiêu rồi, mình trắng tay mà. Wilhelm-san… ông có mang tiền không ạ?"
+      ]
+    ]
+  },
+  "18": {
+    "c": "Felt",
+    "t": "Gì thế! Thế thì hết chuyện để bàn rồi!"
+  },
+  "19": {
+    "c": "Felt",
+    "t": "Hủy kèo nhé. Biến mau đi."
+  },
+  "20": {
+    "c": "Subaru",
+    "t": "Kh-khoan chờ chút đã! Đúng là tôi không có tiền, nhưng mà—"
+  },
+  "21": {
+    "t": "Chuyển vào bên trong kho đồ trộm, Subaru tiếp tục thương lượng. Thứ cậu đưa ra để thay tiền là…"
+  },
+  "22": {
+    "t": "Bên trong kho đồ trộm — Chiều tà"
+  },
+  "23": {
+    "c": "Felt",
+    "t": "Rồi sao? Chuyện tiền nong tính thế nào. Tôi nói rồi đấy, bảo trắng tay thì hết chuyện bàn nhé.",
+    "b": [
+      [
+        "Không có tiền",
+        "Đúng là tôi không có tiền. Nhưng tôi có thứ quy đổi ra tiền được."
+      ],
+      [
+        "Có đồ trao đổi",
+        "Mình đổi hàng lấy hàng đi! Bảo đảm cô không thiệt đâu!"
+      ]
+    ]
+  },
+  "24": {
+    "c": "Felt",
+    "t": "Hả? Thế là sao?"
+  },
+  "25": {
+    "c": "Felt",
+    "t": "Đổi hàng á? Không phải tiền thì tôi không nhận đâu."
+  },
+  "26": {
+    "c": "Subaru",
+    "t": "Bình tĩnh chờ chút nào."
+  },
+  "27": {
+    "c": "Wilhelm",
+    "t": "Cậu có kế sách gì sao?"
+  },
+  "28": {
+    "c": "Subaru",
+    "t": "Vâng! Thứ tôi lấy ra đây có lẽ là độc nhất vô nhị trên thế giới! Ma cụ đóng băng thời gian của vạn vật: điện thoại!"
+  },
+  "29": {
+    "c": "Felt",
+    "t": "C-cái quái gì thế này…?"
+  },
+  "30": {
+    "c": "Wilhelm",
+    "t": "Ồ…"
+  },
+  "31": {
+    "c": "Lão Rom",
+    "t": "Thứ này ta thấy lần đầu đấy…",
+    "b": [
+      [
+        "Đánh úp bất ngờ",
+        "Xem đây! Chụp liên thanh 9 tấm một giây!"
+      ],
+      [
+        "Giải thích trước",
+        "Chờ chút nhé, tôi sẽ cắt lấy khoảnh khắc của hai người cho xem."
+      ]
+    ]
+  },
+  "32": {
+    "c": "Felt",
+    "t": "A-anh làm cái trò gì thế! Định giở thủ đoạn khả nghi à!"
+  },
+  "33": {
+    "c": "Lão Rom",
+    "t": "Rốt cuộc định làm trò gì thế hả!"
+  },
+  "34": {
+    "c": "Subaru",
+    "t": "Thôi nào, bình tĩnh hít thở sâu đi. Được chưa? Nhìn vào bên trong cái này xem."
+  },
+  "35": {
+    "c": "Lão Rom",
+    "t": "Đây là… mặt ta với Felt nhỉ. Làm cách nào thế này?"
+  },
+  "36": {
+    "c": "Wilhelm",
+    "t": "…Thật đáng kinh ngạc."
+  },
+  "37": {
+    "c": "Subaru",
+    "t": "Đã bảo rồi mà? Tôi dùng món này cắt khoảnh khắc của hai người rồi nhốt vào bên trong đấy."
+  },
+  "38": {
+    "c": "Lão Rom",
+    "t": "Lần đầu ta thấy… đây có phải thứ gọi là “Metia” trong lời đồn không?",
+    "b": [
+      [
+        "Xác nhận lại",
+        "…“Metia”? Thứ này được gọi thế à?"
+      ],
+      [
+        "Nương theo luôn",
+        "Lời đồn ấy hả! Đúng, chính nó! Sao nào, bán được giá lắm đúng không?"
+      ]
+    ]
+  },
+  "39": {
+    "c": "Lão Rom",
+    "t": "Ta cũng không rõ lắm, nhưng đây là món quý không phải lúc nào cũng được thấy đâu."
+  },
+  "40": {
+    "c": "Felt",
+    "t": "Lão Rom, “Metia” là thứ đó sao?"
+  },
+  "41": {
+    "c": "Lão Rom",
+    "t": "Ừm, là đạo cụ giúp người không phải pháp sư cũng thi triển được hiệu quả như Ma Pháp."
+  },
+  "42": {
+    "c": "Wilhelm",
+    "t": "Với Subaru-dono, đó là thứ quý giá đến mức cậu sẵn sàng từ bỏ cả “Metia” để đổi lấy sao."
+  },
+  "43": {
+    "c": "Subaru",
+    "t": "Đương nhiên rồi! Dù sao đó cũng là món đồ cô ấy rất trân trọng mà."
+  },
+  "44": {
+    "t": "Subaru mang điện thoại ra làm vật trao đổi và tiếp tục giải thích. Lão Rom đánh giá giá trị món đồ rất cao, ngay khi cuộc thương lượng đang tiến triển tốt…"
+  },
+  "45": {
+    "t": "Bên trong kho đồ trộm — Chiều tà"
+  },
+  "46": {
+    "c": "Felt",
+    "t": "…Ồ? Đã giờ này rồi à. Chắc khách của tôi tới đấy, để tôi ra xem."
+  },
+  "47": {
+    "c": "Subaru",
+    "t": "Sao cơ, có ai hẹn tới nữa à?"
+  },
+  "48": {
+    "c": "Lão Rom",
+    "t": "Không, ta cũng không rõ lắm, nhưng chắc là vị khách đặt hàng của Felt."
+  },
+  "49": {
+    "c": "Subaru",
+    "t": "Ư… khách đặt hàng của Felt… nghĩa là kẻ thuê cô ấy đi trộm đồ chứ gì…"
+  },
+  "50": {
+    "c": "Felt",
+    "t": "Đúng là khách của tôi thật rồi."
+  },
+  "51": {
+    "c": "Người phụ nữ mặc đồ đen",
+    "t": "Hình như ở đây hơi nhiều người ngoài thì phải.",
+    "b": [
+      [
+        "Ngẩn ngơ vì sắc đẹp",
+        "Mỹ nhân cực phẩm xuất hiện! Đúng kiểu hạc giữa bầy gà rồi!"
+      ],
+      [
+        "Lên tiếng trước",
+        "Tuy là khách ngoài dự kiến, nhưng xin phép cho tôi làm phiền chút nhé."
+      ]
+    ]
+  },
+  "52": {
+    "c": "Người phụ nữ mặc đồ đen",
+    "t": "Ồ, anh đang khen tôi sao? Nhưng sắp tới chúng ta có một cuộc giao dịch quan trọng mà."
+  },
+  "53": {
+    "c": "Lão Rom",
+    "t": "Thằng nhóc này đang thương lượng sẵn với Felt rồi. Tức là đối thủ cạnh tranh của cô đấy.",
+    "b": [
+      [
+        "Xin công bằng",
+        "Lão Rom, nhớ xử công bằng đấy nhé!"
+      ],
+      [
+        "Xin thiên vị",
+        "Lão Rom, ông sẽ đứng về phe tôi chứ?"
+      ]
+    ]
+  },
+  "54": {
+    "c": "Lão Rom",
+    "t": "Tất nhiên rồi. Nghề này uy tín là trên hết mà."
+  },
+  "55": {
+    "c": "Felt",
+    "t": "Nào, hàng như đã hứa ở đây. Thứ này chứ gì?",
+    "b": [
+      [
+        "Trầm trồ",
+        "Ồ… đây là cái huy hiệu mà tôi hằng mong muốn à."
+      ],
+      [
+        "Nghi ngờ",
+        "Hỏi cho chắc thôi, nhưng cô với người này có quan hệ gì?"
+      ]
+    ]
+  },
+  "56": {
+    "c": "Felt",
+    "t": "Hả? Anh trai còn chưa thấy mặt mũi nó bao giờ à? Thế mà đòi mua bằng được, khó hiểu thật."
+  },
+  "57": {
+    "c": "Wilhelm",
+    "t": "…!? Huy hiệu này là… Subaru-dono, chuyện này là sao?"
+  },
+  "58": {
+    "c": "Subaru",
+    "t": "Hả? À vâng, đúng là nó đấy ạ. Người tôi đang tìm làm mất nó nên khổ sở lắm…"
+  },
+  "59": {
+    "c": "Wilhelm",
+    "t": "…Người Subaru-dono tìm kiếm là một cô gái tóc bạc sao?"
+  },
+  "60": {
+    "c": "Subaru",
+    "t": "Hả? Vâng, đúng rồi ạ. Nói cho chuẩn hơn thì là mỹ nữ tóc bạc mới đúng…"
+  },
+  "61": {
+    "c": "Wilhelm",
+    "t": "……"
+  },
+  "62": {
+    "c": "Wilhelm",
+    "t": "Xin thứ lỗi, nhưng cuộc giao dịch này tôi không thể làm ngơ được nữa. Huy hiệu này phải được trả về đúng nơi thuộc về nó."
+  },
+  "64": {
+    "c": "Subaru",
+    "t": "Đúng nơi thuộc về nó? Wilhelm-san, ý ông là…"
+  },
+  "65": {
+    "c": "Người phụ nữ mặc đồ đen",
+    "t": "…Ra vậy. Các người là bên liên quan nhỉ."
+  },
+  "66": {
+    "c": "Wilhelm",
+    "t": "…!! Subaru-dono, nguy hiểm!"
+  },
+  "67": {
+    "c": "Subaru",
+    "t": "Hả, khoan! Oái!"
+  },
+  "68": {
+    "c": "Người phụ nữ mặc đồ đen",
+    "t": "Đúng như tôi nghĩ, ông có thực lực thật đấy. Xem ra sắp vui rồi đây."
+  },
+  "69": {
+    "t": "Bất ngờ bị chém tới, Subaru thoát chết nhờ sự nhanh trí của Wilhelm. Cả hai dốc sức đối phó với mối đe dọa trước mắt…"
+  },
+  "70": {
+    "t": "Bên trong kho đồ trộm — Chiều tà"
+  },
+  "71": {
+    "c": "Subaru",
+    "t": "T-tự dưng làm cái gì thế! Cô định giở trò gì hả!?"
+  },
+  "72": {
+    "c": "Người phụ nữ mặc đồ đen",
+    "t": "Thật ngại với hai người quá. Nhưng tình hình thay đổi rồi. Cho nên phiền hai người chết đi nhé?"
+  },
+  "73": {
+    "c": "Subaru",
+    "t": "“Chết đi nhé”… bộ đó là lời nhờ mà nghe được à! Đừng có đùa!"
+  },
+  "74": {
+    "c": "Felt",
+    "t": "Đừng có đùa là câu của tôi đấy! Chuyện quái gì đang xảy ra vậy!"
+  },
+  "75": {
+    "c": "Lão Rom",
+    "t": "Tình cảnh này…"
+  },
+  "76": {
+    "c": "Lão Rom",
+    "t": "Felt, chạy thôi!"
+  },
+  "77": {
+    "c": "Felt",
+    "t": "Nhưng lão Rom…!"
+  },
+  "78": {
+    "c": "Lão Rom",
+    "t": "Còn mạng là còn tất cả. Với lại con đàn bà kia cứ để ông ta xử lý. Bọn ta ở đây chỉ vướng chân!"
+  },
+  "79": {
+    "c": "Felt",
+    "t": "Chết tiệt! Nhớ mặt tao đấy, con nhỏ áo đen! Tao tuyệt đối không tha đâu!"
+  },
+  "80": {
+    "c": "Subaru",
+    "t": "Haha, chạy trốn phũ phàng mà an toàn rồi nhỉ."
+  },
+  "81": {
+    "c": "Subaru",
+    "t": "Chỉ có tụi mình là có vẻ không được thả đi rồi!"
+  },
+  "82": {
+    "c": "Wilhelm",
+    "t": "Subaru-dono, xin cậu hãy lùi lại đi."
+  },
+  "83": {
+    "c": "Subaru",
+    "t": "…Hả? Đang lợi thế 2 chọi 1 cơ mà. Ông nói gì thế, Wilhelm-san."
+  },
+  "84": {
+    "c": "Wilhelm",
+    "t": "Kẻ này có vẻ là cao thủ lão luyện. Cậu tiến lên thì tôi không chắc có bảo vệ trọn vẹn cho cậu được không."
+  },
+  "85": {
+    "c": "Subaru",
+    "t": "Đ-đối thủ đáng gờm tới mức đó sao ạ…?"
+  },
+  "86": {
+    "c": "Wilhelm",
+    "t": "Nói là đối thủ khiến lão già này không thể lơ là dù chỉ một tích tắc thì cậu hiểu chứ."
+  },
+  "87": {
+    "c": "Người phụ nữ mặc đồ đen",
+    "t": "Tôi rất mong chờ đấy, nhớ làm tôi thấy vui nhé."
+  },
+  "88": {
+    "c": "Subaru",
+    "t": "Ả ta…! Wilhelm-san cũng ghê thật, mà tay nghề gì khủng khiếp thế!?"
+  },
+  "89": {
+    "c": "Wilhelm",
+    "t": "Tóc đen, áo đen, và thanh đoản kiếm đó. Ra vậy, nếu là “Thợ Săn Moi Ruột” trong lời đồn thì kiếm lực này cũng dễ hiểu thôi."
+  },
+  "90": {
+    "c": "Elsa",
+    "t": "Ồ, ông biết tới tôi à? Được người như ông biết đến, tôi cũng thấy vui."
+  },
+  "91": {
+    "c": "Subaru",
+    "t": "Cái biệt danh rợn người gì thế kia…!"
+  },
+  "92": {
+    "c": "Elsa",
+    "t": "Nhưng tôi còn muốn vui hơn nữa. Ông vẫn sẽ làm tôi hài lòng chứ?"
+  },
+  "93": {
+    "c": "Wilhelm",
+    "t": "Chẳng biết có đáp ứng được kỳ vọng của cô không nữa."
+  },
+  "94": {
+    "c": "Elsa",
+    "t": "…!"
+  },
+  "95": {
+    "c": "Wilhelm",
+    "t": "…Hừ. Hàaaa!"
+  },
+  "96": {
+    "c": "Elsa",
+    "t": "Tuyệt, tuyệt lắm! …Nhưng đòn này thì sao nhỉ?"
+  },
+  "97": {
+    "c": "Wilhelm",
+    "t": "Hự!"
+  },
+  "98": {
+    "c": "Elsa",
+    "t": "Khự…"
+  },
+  "99": {
+    "c": "Wilhelm",
+    "t": "Mất vũ khí thì cô cũng chẳng còn cửa thắng nữa đâu. Sao không ngoan ngoãn đầu hàng đi?"
+  },
+  "100": {
+    "c": "Elsa",
+    "t": "…Chuyện đó không được rồi. Không phải sở thích của tôi."
+  },
+  "101": {
+    "c": "Wilhelm",
+    "t": "Vậy thì đành chịu thôi. Hãy chuẩn bị tinh thần đi."
+  },
+  "102": {
+    "c": "Elsa",
+    "t": "Khự!"
+  },
+  "103": {
+    "c": "Elsa",
+    "t": "…Hihi."
+  },
+  "104": {
+    "c": "Wilhelm",
+    "t": "Nụ cười đó… khự! Vẫn còn giấu thêm một thanh sao!"
+  },
+  "105": {
+    "c": "Elsa",
+    "t": "Tưởng tôi để ông thoát à? Khó khăn lắm mới lại gần được nhau thế này."
+  },
+  "106": {
+    "c": "Wilhelm",
+    "t": "Áp sát cự ly này chỉ trong một hơi thở sao… không tránh kịp… sơ suất rồi."
+  },
+  "107": {
+    "c": "Elsa",
+    "t": "Thế là ngang cơ… không, chắc tôi vẫn nhỉnh hơn chút nhỉ? Dù sao thì kết thúc thôi."
+  },
+  "108": {
+    "c": "Subaru",
+    "t": "Wilhelm-san! Con nhỏ này, dám…!"
+  },
+  "109": {
+    "c": "Wilhelm",
+    "t": "Subaru-dono… không được… lại gần đây…!"
+  },
+  "110": {
+    "c": "Elsa",
+    "t": "Đang tới khúc hay, đừng có phá đám."
+  },
+  "111": {
+    "c": "Subaru",
+    "t": "Á, aaaaa!"
+  },
+  "112": {
+    "c": "Wilhelm",
+    "t": "…!!"
+  },
+  "113": {
+    "c": "Subaru",
+    "t": "Hự, gaaaa! Nóng, nóng quá… nóng? Bụng mình, máu chảy… a."
+  },
+  "114": {
+    "c": "Wilhelm",
+    "t": "Subaru-dono!"
+  },
+  "115": {
+    "c": "Subaru",
+    "t": "Á… ư…"
+  },
+  "116": {
+    "c": "Elsa",
+    "t": "Lỗi tại cậu cả…? Khoảnh khắc tuyệt đẹp thế này mà cậu dám xen vào."
+  },
+  "117": {
+    "c": "Wilhelm",
+    "t": "Khốn kiếp, Thợ Săn Moi Ruột…"
+  },
+  "118": {
+    "c": "Subaru",
+    "t": "(Đau, đau, đau quá… đau, đau quá!)"
+  },
+  "119": {
+    "c": "Elsa",
+    "t": "Màu đỏ tuyệt đẹp thật… Nào, đánh tiếp thôi. Cho tôi xem màu của ông nữa đi…"
+  },
+  "120": {
+    "c": "Subaru",
+    "t": "(Bụng, máu chảy nhiều quá, chết sao? Cứ thế này là chết à? Bao giờ? Bao giờ chết?)"
+  },
+  "121": {
+    "t": "Tiếng kiếm giao nhau giữa Elsa và Wilhelm vang vọng khắp kho đồ trộm."
+  },
+  "122": {
+    "t": "Âm thanh đó chậm rãi xa dần. Cậu cảm nhận rõ nó đang rời xa—"
+  },
+  "123": {
+    "c": "Subaru",
+    "t": "(Bao giờ chết không biết nữa sợ quá cái chết đang tới sợ quá giờ chết sao chưa chết nếu chết thì chết luôn đi)"
+  },
+  "124": {
+    "c": "Wilhelm",
+    "t": "Khự… Subaru-dono, tỉnh táo lại đi! Cậu còn phải trả huy hiệu cho người thương mà!?"
+  },
+  "125": {
+    "c": "Subaru",
+    "t": "(Người thương… huy hiệu…? Không muốn, sợ quá không muốn chết… mình—)"
+  },
+  "126": {
+    "c": "Elsa",
+    "t": "Từ từ… chậm rãi thôi… hơi ấm cứ thế rút khỏi cơ thể…"
+  },
+  "127": {
+    "c": "Wilhelm",
+    "t": "Subaru-dono!!"
+  },
+  "128": {
+    "c": "Elsa",
+    "t": "Khẽ tan biến đi là kết thúc."
+  },
+  "129": {
+    "c": "Subaru",
+    "t": "(…A, chết rồi.)"
+  },
+  "130": {
+    "t": "Trước sạp trái cây — Trưa"
+  },
+  "131": {
+    "c": "Chủ sạp đáo",
+    "t": "Sao thế, anh bạn. Tự dưng ngẩn mặt ra thế."
+  },
+  "132": {
+    "c": "Subaru",
+    "t": "……"
+  },
+  "133": {
+    "c": "Chủ sạp đáo",
+    "t": "Này, anh bạn? Ổn không đấy?"
+  },
+  "134": {
+    "c": "Subaru",
+    "t": "Chẳng hiểu cái quái gì nữa…"
+  },
+  "135": {
+    "c": "Subaru",
+    "t": "Hí…!"
+  },
+  "136": {
+    "c": "Chủ sạp đáo",
+    "t": "Ổn không thế, anh bạn. Chú không lấy tiền đâu. Trước hết cầm đi. Nước với quả đáo."
+  },
+  "137": {
+    "c": "Subaru",
+    "t": "À-à, cảm ơn chú…"
+  },
+  "139": {
+    "c": "Subaru",
+    "t": "Khoan—"
+  },
+  "140": {
+    "c": "Subaru",
+    "t": "Ch-chờ đã… chờ tôi với… làm ơn, chờ chút…"
+  },
+  "141": {
+    "c": "Satella",
+    "t": "……"
+  },
+  "142": {
+    "c": "Subaru",
+    "t": "Chờ tôi với. Satella!"
+  },
+  "143": {
+    "c": "Satella",
+    "t": "……"
+  },
+  "144": {
+    "c": "Subaru",
+    "t": "Đừng có lờ tôi đi mà. Tôi sai rồi, lỗi do tôi bỏ đi rồi không nghe lời cô."
+  },
+  "145": {
+    "c": "Subaru",
+    "t": "Nhưng tôi cũng cố hết sức rồi. Sau đó tôi còn tới cả kho đồ trộm. Mà không gặp được…"
+  },
+  "146": {
+    "c": "Subaru",
+    "t": "Xin lỗi vì toàn nói chuyện của mình. …Nhưng thấy cô bình an là tốt rồi, Satella."
+  },
+  "147": {
+    "c": "Satella",
+    "t": "Cậu… có ý gì đấy?"
+  },
+  "148": {
+    "c": "Subaru",
+    "t": "…Hả?"
+  },
+  "149": {
+    "c": "Cô gái tóc bạc",
+    "t": "Chẳng biết cậu là ai, nhưng gọi người ta bằng tên “Phù Thủy Ghen Tị” là có ý gì hả!?"
+  },
+  "150": {
+    "c": "Subaru",
+    "t": "…Rốt cuộc chuyện gì thế này."
+  },
+  "151": {
+    "c": "Felt",
+    "t": "Lão Rom cũng bảo rồi đấy. Đối tác thương lượng, người đặt hàng. Kẻ thuê tôi đi chôm thứ này về đấy."
+  },
+  "152": {
+    "c": "Lão Rom",
+    "t": "Đừng có non nớt như thế. Thôi, cứ tin mắt nhìn của ta mà đường hoàng thương lượng đi."
+  },
+  "153": {
+    "c": "Người phụ nữ mặc đồ đen",
+    "t": "Xin lỗi nhé, nhưng người không liên quan thì… nhỉ?"
+  },
+  "154": {
+    "c": "Lão Rom",
+    "t": "Hừm, đúng là món hiếm thấy thật. Chắc chắn bán được giá cao lắm."
+  },
+  "155": {
+    "c": "Lão Rom",
+    "t": "Ô-ối… ư!?"
+  },
+  "156": {
+    "c": "Felt",
+    "t": "Oái! Tiếng gì thế, chói mắt quá đi!"
+  },
+  "157": {
+    "c": "Wilhelm",
+    "t": "Tôi có mang theo ít tiền nhưng không đủ để mua món đồ đắt giá đâu."
+  },
+  "158": {
+    "c": "Wilhelm",
+    "t": "Tôi chỉ là người đi cùng tới khu ổ chuột thôi. Không có ý định dính vào chuyện ẩu đả đâu nhé."
+  },
+  "159": {
+    "c": "Wilhelm",
+    "t": "Bị gọi là ông lão đáng gờm… nghe cũng hơi oan ức."
+  }
+}

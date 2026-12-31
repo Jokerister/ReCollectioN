@@ -1,0 +1,946 @@
+{
+  "1": {
+    "t": "Hôm sau đêm chất vấn Zelga, Subaru lại ngồi đối diện Emilia và Rem đến thăm nuôi…"
+  },
+  "2": {
+    "t": "Phòng thăm nuôi Ngục Gilmore — Ban ngày"
+  },
+  "3": {
+    "c": "Emilia",
+    "t": "Subaru, mặt cậu làm sao thế!?"
+  },
+  "4": {
+    "c": "Subaru",
+    "t": "Hả? Mặt tôi…?"
+  },
+  "5": {
+    "c": "Rem",
+    "t": "N-Nguy rồi! Mặt Subaru-kun bầm dập tơi tả luôn rồi!"
+  },
+  "6": {
+    "c": "Subaru",
+    "t": "Nói tơi tả thì hơi quá đấy! Mặt thì… à, tôi bị ngã chút thôi. Không sao đâu, trông nặng vậy chứ chẳng đau lắm đâu."
+  },
+  "7": {
+    "c": "Emilia",
+    "t": "Ngã thôi mà sao lại bầm dập đến mức đó được?"
+  },
+  "8": {
+    "c": "Subaru",
+    "t": "Đã bảo là đừng nói tơi tả nữa mà!"
+  },
+  "9": {
+    "c": "Rem",
+    "t": "Subaru-kun… Quả nhiên Rem phải làm gì đó thôi…"
+  },
+  "10": {
+    "c": "Subaru",
+    "t": "Thấy khí thế của Rem thế này anh sợ em đục thủng tường mất, bình tĩnh lại đi."
+  },
+  "11": {
+    "c": "Emilia",
+    "t": "…Cậu ổn thật chứ?"
+  },
+  "12": {
+    "c": "Subaru",
+    "t": "Ừ, thật trăm phần trăm. Tôi mà nói dối Emilia-tan là nổ tung ngay."
+  },
+  "13": {
+    "c": "Emilia",
+    "t": "Thật tình, cứ bướng bỉnh hoài… Hôm qua cậu ngất lịm như thế làm mình với Rem lo lắm biết không?"
+  },
+  "14": {
+    "c": "Subaru",
+    "t": "Emilia-tan…"
+  },
+  "15": {
+    "c": "Emilia",
+    "t": "Để cậu sớm được ra khỏi đây, Roswaal với Ram cũng đang cố hết sức rồi."
+  },
+  "16": {
+    "c": "Emilia",
+    "t": "Mình cũng sẽ làm mọi thứ trong khả năng… nên đừng bỏ cuộc nhé."
+  },
+  "17": {
+    "c": "Emilia",
+    "t": "Có thể cậu thấy mình vô trách nhiệm, nhưng mình muốn cùng Subaru quay về dinh thự."
+  },
+  "18": {
+    "c": "Emilia",
+    "t": "Vì mình muốn lại cùng cậu đi chơi, cùng lũ trẻ trong làng tập thể dục radio, rồi ngày nghỉ đi xem kịch chung nữa."
+  },
+  "19": {
+    "c": "Rem",
+    "t": "Rem cũng nghĩ giống tiểu thư! Rem mong từng ngày được sớm quay về dinh thự sống cùng Subaru-kun như trước."
+  },
+  "20": {
+    "c": "Rem",
+    "t": "Dù có xa cách, lòng Rem vẫn luôn ở bên cạnh Subaru-kun."
+  },
+  "21": {
+    "c": "Rem",
+    "t": "Có chuyện gì khó khăn anh cứ nói hết, cứ dựa vào Rem bất cứ lúc nào."
+  },
+  "22": {
+    "c": "Rem",
+    "t": "Xin Subaru-kun đấy, Subaru-kun hãy giữ gìn sức khỏe nhé."
+  },
+  "23": {
+    "c": "Subaru",
+    "t": "Cả Rem nữa…"
+  },
+  "24": {
+    "c": "Subaru",
+    "t": "Phải rồi nhỉ… Làm hai mỹ nữ phải lo lắng thế này, đúng là tôi bị tống vào tù cũng đáng."
+  },
+  "25": {
+    "c": "Subaru",
+    "t": "Nhưng tôi không dễ gục ngã vậy đâu. Xin lỗi đã để hai người lo lắng nhé."
+  },
+  "26": {
+    "c": "Emilia",
+    "t": "Không có gì đâu. À mà, Subaru có muốn nhờ tụi mình việc gì không?"
+  },
+  "27": {
+    "c": "Subaru",
+    "t": "Có chứ, vài việc lận. Trước tiên, tôi muốn nhờ mọi người điều tra về tên quý tộc Rudal Iglesia."
+  },
+  "28": {
+    "c": "Rem",
+    "t": "Rudal Iglesia… Công tước Iglesia phải không ạ. Em hiểu rồi."
+  },
+  "29": {
+    "c": "Subaru",
+    "t": "Còn một việc nữa… Khi tôi bình an ra tù, cả nhà mình cùng đi nghỉ mát nhé?"
+  },
+  "30": {
+    "c": "Emilia",
+    "t": "Đi… nghỉ mát?"
+  },
+  "31": {
+    "c": "Subaru",
+    "t": "Nói ngắn gọn là kiểu du lịch ngắn ngày ấy… Đúng rồi! Chuyến đi mừng ra tù!"
+  },
+  "32": {
+    "c": "Subaru",
+    "t": "Tới nơi nào thoáng đãng, cả đám cùng thư giãn thoải mái… Đó là đi nghỉ mát!"
+  },
+  "33": {
+    "c": "Rem",
+    "t": "Nghe hay quá ạ. Chắc Subaru-kun chịu cực nhiều rồi, nên Rem cũng sẽ chăm sóc Subaru-kun thật kỹ!"
+  },
+  "34": {
+    "c": "Emilia",
+    "t": "…Ừ, mình hiểu rồi. Vậy khi nào cậu được thả, cả đám cùng đi nhé. Đi nghỉ mát!"
+  },
+  "35": {
+    "c": "Subaru",
+    "t": "Tuyệt, hứa rồi đấy! Thế thì ôm lời hứa đó mà chiến đấu thôi."
+  },
+  "36": {
+    "c": "Subaru",
+    "t": "—Số phận kia, tới luôn đi!"
+  },
+  "37": {
+    "t": "Nhà ăn Ngục Gilmore — Ban ngày"
+  },
+  "38": {
+    "c": "Subaru",
+    "t": "Đó là toàn bộ mưu đồ của kẻ địch. Mọi người hiểu cả rồi chứ?"
+  },
+  "39": {
+    "t": "Nghe Subaru kể, Otto, Ricardo cùng Hetaro và Tivey ngồi chung bàn đều lộ vẻ căng thẳng."
+  },
+  "40": {
+    "t": "Cậu vừa tiết lộ kế hoạch thảm sát sắp diễn ra trong ngục giống lần trước."
+  },
+  "41": {
+    "c": "Otto",
+    "t": "Kế hoạch thảm sát tù nhân sao… Chuyện lớn quá, nhất thời khó tin thật nhưng…"
+  },
+  "42": {
+    "c": "Ricardo",
+    "t": "Xét hoàn cảnh mấy cậu em bị bắt rồi địa vị lão đại quý tộc bị giết, tôi thấy không phải không có khả năng đâu."
+  },
+  "43": {
+    "c": "Hetaro",
+    "t": "Em cũng thấy vậy. Trùng khớp với những gì tiểu thư kể khi vào thăm luôn ạ."
+  },
+  "44": {
+    "c": "Tivey",
+    "t": "Xem ra thủ tục thả người đình trệ là vì có kẻ không muốn cho tù nhân rời khỏi Ngục Gilmore ạ."
+  },
+  "45": {
+    "c": "Otto",
+    "t": "Là đám cai ngục, giám ngục trưởng, và kẻ đứng sau ra lệnh cho bọn chúng…"
+  },
+  "46": {
+    "c": "Subaru",
+    "t": "—Rudal Iglesia."
+  },
+  "47": {
+    "c": "Otto",
+    "t": "Quý tộc bảo thủ phe cứng rắn sao… Dính phải đối thủ phiền phức thế này… sao tụi mình lại gặp chuyện này chứ?"
+  },
+  "48": {
+    "c": "Subaru",
+    "t": "Hắn phản đối tổ chức Vương tuyển. Chắc từ đầu đã tính gài bẫy người bên phe Emilia như tôi rồi. Còn…"
+  },
+  "49": {
+    "c": "Otto",
+    "t": "Còn?"
+  },
+  "50": {
+    "c": "Subaru",
+    "t": "Không, tôi nghĩ cậu đúng chuẩn bị vạ lây thật đấy? Kiểu xui xẻo đi ngang qua đúng lúc ấy."
+  },
+  "51": {
+    "c": "Otto",
+    "t": "Tôi cũng ngờ ngợ thế rồi, chết tiệt!!"
+  },
+  "52": {
+    "t": "Otto ôm đầu than thở, nhưng có lẽ với kẻ địch cậu ta thật sự chỉ là một biến số ngoài dự tính."
+  },
+  "53": {
+    "t": "Vô tình có mặt tại hiện trường âm mưu, đúng là cái vận xui đặc trưng của Otto — thế nhưng,"
+  },
+  "54": {
+    "c": "Subaru",
+    "t": "Nhưng biến số đó lại thành quân bài tẩy cho kẻ bị dồn vào chân tường như tôi. Với tụi nó thì quả là tự bắn vào chân rồi."
+  },
+  "55": {
+    "c": "Otto",
+    "t": "Nãy giờ cậu đang đánh giá tôi kiểu gì thế?"
+  },
+  "56": {
+    "c": "Subaru",
+    "t": "Là lá Joker tùy trận mà mạnh yếu, hơi khó xài ấy mà."
+  },
+  "57": {
+    "c": "Ricardo",
+    "t": "Dù sao tôi cũng hiểu ý cậu em rồi. Tức là cậu muốn tụi tôi góp sức vào kế hoạch vượt ngục chứ gì."
+  },
+  "58": {
+    "c": "Subaru",
+    "t": "Ừ. Người gặp nguy trước mắt là tất cả những ai ở trong cái ngục này. Thế nên—"
+  },
+  "59": {
+    "c": "Ricardo",
+    "t": "Biết rồi, khỏi nói thêm. Yên tâm đi, tụi tôi tham gia! Hai đứa cũng ổn chứ?"
+  },
+  "60": {
+    "c": "Tivey",
+    "t": "Vâng ạ. Em không phản đối."
+  },
+  "61": {
+    "c": "Hetaro",
+    "t": "Em cũng thấy để yên Công tước Iglesia thì có khi nguy tới tiểu thư và chị hai, nên cho em giúp với!"
+  },
+  "62": {
+    "c": "Subaru",
+    "t": "Thế à! May quá! Còn Otto, cậu…"
+  },
+  "63": {
+    "c": "Otto",
+    "t": "…Đằng nào dù tôi nói gì thì Natsuki-san cũng đã tính cả phần tôi rồi đúng không?"
+  },
+  "64": {
+    "c": "Subaru",
+    "t": "Ừ, cậu không có quyền từ chối đâu. Có trách thì trách đêm đó mình lại chọn đi qua con đường ấy đi."
+  },
+  "65": {
+    "c": "Otto",
+    "t": "Cưỡng ép tỉnh bơ tới mức đáng sợ luôn! Hiểu rồi, tôi hiểu rồi! Tôi cũng chẳng muốn chết ở đây đâu!"
+  },
+  "66": {
+    "c": "Subaru",
+    "t": "Tôi biết cậu sẽ nói thế mà!"
+  },
+  "67": {
+    "c": "Otto",
+    "t": "Ép người ta nói xong còn nói được câu đó à!"
+  },
+  "68": {
+    "c": "Ricardo",
+    "t": "Thế vượt ngục cụ thể định làm sao? Phải bàn rõ ràng chứ?"
+  },
+  "69": {
+    "c": "Subaru",
+    "t": "Ừ, tôi tính dùng chiêu kinh điển là đào hầm. Từ sân tập đào thông sang đường cống ngầm rồi chuồn."
+  },
+  "70": {
+    "c": "Subaru",
+    "t": "Chìa khóa từng buồng giam tôi sẽ lấy từ phòng trực cai ngục rồi đánh chìa giả. Nên nhờ mọi người gom giúp xà phòng nhé."
+  },
+  "71": {
+    "c": "Otto",
+    "t": "Thoát bằng đường cống à… Nghe đơn giản thật, nhưng liệu có trót lọt không?"
+  },
+  "72": {
+    "c": "Subaru",
+    "t": "Yên tâm. Vị trí đường ống thì lúc thăm nuôi người nhà tôi đã chỉ rồi."
+  },
+  "73": {
+    "c": "Tivey",
+    "t": "C-Chuẩn bị kỹ ghê ạ. Người quen của Natsuki-san định cho cậu vượt ngục thật luôn đấy à…"
+  },
+  "74": {
+    "c": "Hetaro",
+    "t": "Nhưng nếu chị hai có chuyện gì thì em cũng làm thế thôi…"
+  },
+  "75": {
+    "c": "Subaru",
+    "t": "Trông hiền lành thế thôi chứ hóa ra cậu cũng lì ngầm gớm."
+  },
+  "76": {
+    "c": "Otto",
+    "t": "Vị trí đường ống, chuẩn bị làm chìa khóa giả… Chắc còn phải chỉnh vài chi tiết nhỏ, nhưng đại khái ổn rồi."
+  },
+  "77": {
+    "c": "Ricardo",
+    "t": "Vấn đề còn lại chỉ là cái vòng cổ với nhân lực thôi nhỉ."
+  },
+  "78": {
+    "c": "Subaru",
+    "t": "—Không, thật ra còn một rắc rối khác. Nói thẳng ra đó mới là cửa ải khó nhất."
+  },
+  "79": {
+    "c": "Hetaro",
+    "t": "Khó nhất… Là thứ gì đang chờ sẵn sao ạ?"
+  },
+  "80": {
+    "c": "Subaru",
+    "t": "Đào hầm chui ra ngoài tường rào. Chuyện đó làm được, nhưng vấn đề nằm ở phía bên ngoài."
+  },
+  "81": {
+    "c": "Subaru",
+    "t": "Nghe bảo nhà ngục này bị một cái hồ lớn bao bọc kín mít xung quanh đấy."
+  },
+  "82": {
+    "c": "Otto",
+    "t": "B-Bị hồ bao quanh sao—!?"
+  },
+  "83": {
+    "c": "Hetaro",
+    "t": "Em cũng nghe tiếng Ngục Gilmore bất khả vượt ngục, nhưng không ngờ…"
+  },
+  "84": {
+    "c": "Ricardo",
+    "t": "Quanh ngục toàn là hồ… Hèn gì lúc chở tụi tôi tới, xe rồng chẳng có lấy cái cửa sổ nào."
+  },
+  "85": {
+    "c": "Tivey",
+    "t": "Là để giấu chuyện đó đi ạ."
+  },
+  "86": {
+    "c": "Otto",
+    "t": "Dù bị hồ bao quanh thì vẫn phải có cây cầu ra vào chứ? Chiếm được cầu là thoát được mà…"
+  },
+  "87": {
+    "c": "Subaru",
+    "t": "Nếu dưới hồ còn thả rông một con Thủy Long khổng lồ để canh tù nhân thì sao?"
+  },
+  "88": {
+    "c": "Hetaro",
+    "t": "Thủy Long khổng lồ…!"
+  },
+  "89": {
+    "c": "Ricardo",
+    "t": "Ra đó là kẻ phá bĩnh vụ vượt ngục à."
+  },
+  "90": {
+    "c": "Tivey",
+    "t": "Canh phòng nghiêm ngặt thật đấy ạ."
+  },
+  "91": {
+    "c": "Subaru",
+    "t": "Con Thủy Long đói bụng ấy mới là đại họa. Không qua nổi nó thì cả nhóm chẳng thoát nổi đâu. Thế nên—"
+  },
+  "92": {
+    "c": "Subaru",
+    "t": "Tôi muốn giao nhiệm vụ lớn là xử lý con Thủy Long cho một người."
+  },
+  "93": {
+    "c": "Tivey",
+    "t": "Một người…"
+  },
+  "94": {
+    "c": "Hetaro",
+    "t": "Ai ạ…?"
+  },
+  "95": {
+    "t": "Trước đám bạn đang nghiêng đầu khó hiểu, Subaru gật đầu. Rồi ánh mắt cậu hướng về một người—"
+  },
+  "96": {
+    "c": "Subaru",
+    "t": "Cậu biết rồi đấy, Otto. Tới lúc Gia Hộ Ngôn Linh của cậu ra sân rồi!"
+  },
+  "97": {
+    "c": "Otto",
+    "t": "Khoan khoan khoan! Đừng có giao trọng trách lớn vậy dễ như ăn kẹo thế chứ!"
+  },
+  "98": {
+    "c": "Otto",
+    "t": "Đó là loài Thủy Long nổi tiếng hung dữ đấy!? Nói chuyện được chưa chắc đã thương lượng được đâu!",
+    "b": [
+      [
+        "Nhún nhường",
+        "Quả nhiên… khó quá à?"
+      ],
+      [
+        "Cứng rắn",
+        "Không sao đâu, Otto thì làm được mà!"
+      ]
+    ]
+  },
+  "99": {
+    "c": "Subaru",
+    "t": "Thật lòng là tôi chỉ biết trông cậy vào cậu thôi. Tất nhiên hỏng thì lại tính kế khác, nhưng…"
+  },
+  "100": {
+    "c": "Otto",
+    "t": "Ý cậu là không còn nhiều thời gian chứ gì. …Chuyện này cần thiết thật đúng không?"
+  },
+  "101": {
+    "c": "Otto",
+    "t": "Cậu toàn đòi hỏi vô lý không thôi… Hiểu rồi. Tôi sẽ cố hết sức tìm cách xem sao."
+  },
+  "102": {
+    "c": "Subaru",
+    "t": "Tôi biết cậu sẽ đồng ý mà! Thế là coi như xử xong vụ Thủy Long rồi!"
+  },
+  "103": {
+    "c": "Otto",
+    "t": "Kỳ vọng nặng quá sắp đè bẹp tôi rồi!"
+  },
+  "104": {
+    "c": "Ricardo",
+    "t": "Vậy phải tính sẵn vài nước khác trước khi cậu ta gục ngã mất."
+  },
+  "105": {
+    "c": "Subaru",
+    "t": "Ừ, tệ nhất Otto có gục thì cũng phải giải quyết xong vụ Thủy Long trước đã."
+  },
+  "106": {
+    "c": "Otto",
+    "t": "Lo cho cái mạng tôi đàng hoàng đi chứ!"
+  },
+  "107": {
+    "c": "Subaru",
+    "t": "Đùa thôi, đùa thôi. Phần còn lại thì—"
+  },
+  "108": {
+    "t": "Dừng lời, Subaru đưa mắt nhìn sang một góc nhà ăn, nơi có nhóm người khác tách biệt."
+  },
+  "109": {
+    "t": "Zelga ngồi giữa nhóm đó hẳn đã nhận ra cái nhìn ấy, nhưng lại lờ đi."
+  },
+  "110": {
+    "c": "Subaru",
+    "t": "…Vẫn cần thêm thời gian à. Nhưng tụi mình chẳng còn dư dả bao nhiêu đâu, ông chú."
+  },
+  "111": {
+    "c": "Subaru",
+    "t": "…Chúng tôi cần dũng khí của ông đấy."
+  },
+  "112": {
+    "t": "Kế hoạch vượt ngục mới bắt đầu chuyển động. Subaru được Ram kể về âm mưu phản loạn của Công tước Iglesia."
+  },
+  "113": {
+    "t": "Phòng thăm nuôi Ngục Gilmore — Ban ngày"
+  },
+  "114": {
+    "c": "Ram",
+    "t": "Rudal Iglesia… Hiếm khi Barusu đoán trúng phóc thế nhỉ."
+  },
+  "115": {
+    "c": "Subaru",
+    "t": "Chữ “hiếm khi” thừa rồi đấy. Mà trúng phóc nghĩa là…"
+  },
+  "116": {
+    "c": "Ram",
+    "t": "Phe bảo thủ phản đối Vương tuyển… do Công tước Iglesia cầm đầu, mấy ngày nay đang có những động thái rất đáng ngờ."
+  },
+  "117": {
+    "c": "Subaru",
+    "t": "Có dính dáng tới vụ giết Bá tước Keor sao?"
+  },
+  "118": {
+    "c": "Ram",
+    "t": "Cách thẩm vấn khi Barusu bị bắt lẫn việc cậu bị tống giam nhanh chóng đều có dấu hiệu nhúng tay từ phía đó."
+  },
+  "119": {
+    "c": "Ram",
+    "t": "Nhờ vậy bức tranh lớn đã dần lộ rõ. …Mỗi tội vấn đề là Barusu moi đâu ra thông tin."
+  },
+  "120": {
+    "c": "Subaru",
+    "t": "Thì là chuyện đó đấy. Lúc hấp hối Bá tước Keor có lẩm bẩm. Tôi chợt nhớ lại thôi."
+  },
+  "121": {
+    "c": "Ram",
+    "t": "…Ra là vậy. Nhân vật lớn bên phe ôn hòa đã đoán trước âm mưu phản loạn của Công tước Iglesia, nên mới bị giết."
+  },
+  "122": {
+    "c": "Subaru",
+    "t": "Ừ, đúng… khoan, âm mưu phản loạn? S-Sao chị suy diễn xa tới thế…"
+  },
+  "123": {
+    "c": "Ram",
+    "t": "Suy diễn? Suy luận tự nhiên thôi. Hắn vừa ám sát chính địch, vừa bôi nhọ phe phái tham gia Vương tuyển trong cùng một nước cờ."
+  },
+  "124": {
+    "c": "Ram",
+    "t": "Nhân đà đó hủy bỏ Vương tuyển rồi dựng một vị vua bù nhìn lên là phe bảo thủ toại nguyện. …Cuộc chính biến sẽ hoàn tất trong máu."
+  },
+  "125": {
+    "c": "Subaru",
+    "t": "…Nghĩ lại thì tôi chẳng bao giờ muốn thành kẻ thù của chị hai đâu. Cảm giác gì cũng nằm gọn trong lòng bàn tay chị hết."
+  },
+  "126": {
+    "c": "Ram",
+    "t": "Cậu tưởng giờ không nằm trong lòng bàn tay Ram sao?"
+  },
+  "127": {
+    "c": "Subaru",
+    "t": "Đừng nói mấy câu rợn người thế chứ!"
+  },
+  "128": {
+    "c": "Subaru",
+    "t": "Nhưng đại khái tôi hiểu rồi. Nhờ mọi người để mắt kỹ hành tung phe Công tước Iglesia nhé."
+  },
+  "129": {
+    "c": "Ram",
+    "t": "Khỏi cần Barusu nhắc. …Cơ mà lần này cậu lập công lớn đấy, Barusu."
+  },
+  "130": {
+    "c": "Ram",
+    "t": "Nếu bên này phát hiện trễ, có khi Emilia-sama và các ứng viên Vương tuyển khác cũng gặp nguy hiểm rồi.",
+    "b": [
+      [
+        "Nói đùa",
+        "Ha ha, thế à. Nếu có ích cho Emilia-tan thì tôi bị bắt cũng bõ công."
+      ],
+      [
+        "Thở phào",
+        "Vậy là kịp trong gang tấc nhỉ. Muộn chút nhưng kịp là tốt rồi."
+      ]
+    ]
+  },
+  "131": {
+    "c": "Ram",
+    "t": "Phải. Xuất sắc lắm. Giờ cứ yên tâm tận hưởng quãng đời còn lại sau song sắt đi."
+  },
+  "132": {
+    "c": "Subaru",
+    "t": "Khoan khoan khoan! Cứu tôi với chứ! Tôi còn hứa đi nghỉ mát cùng mọi người rồi, chẳng chịu mục rũa ở đây đâu!"
+  },
+  "133": {
+    "c": "Ram",
+    "t": "Có điều Công tước Iglesia đang lặn mất tăm, chưa lần ra tung tích."
+  },
+  "134": {
+    "c": "Subaru",
+    "t": "Kín kẽ ghê nhỉ. Giới nhà giàu có quyền mà trốn thì quả nhiên là tìm mỏi mắt chẳng ra."
+  },
+  "135": {
+    "c": "Ram",
+    "t": "Vì thế trận quyết định là bốn ngày nữa… Nghe nói hắn sẽ dự nghị hội tại hoàng thành. Roswaal-sama cũng có mặt."
+  },
+  "136": {
+    "c": "Subaru",
+    "t": "Vậy nhân dịp đó chất vấn hắn…"
+  },
+  "137": {
+    "c": "Ram",
+    "t": "Nhưng không có bằng chứng xác thực. Hiện giờ chưa đủ cơ sở để dồn hắn vào chân tường."
+  },
+  "138": {
+    "c": "Subaru",
+    "t": "…Bằng chứng xác thực à."
+  },
+  "139": {
+    "c": "Ram",
+    "t": "Barusu có manh mối gì rồi sao?"
+  },
+  "140": {
+    "c": "Subaru",
+    "t": "Chưa chắc chắn đâu. Phần đó để tôi tự xoay xở xem."
+  },
+  "141": {
+    "c": "Ram",
+    "t": "Vậy à. Thế thì cố mà vùng vẫy đi. Cậu chỉ giỏi mỗi trò đó thôi mà."
+  },
+  "142": {
+    "c": "Subaru",
+    "t": "Ừ, tôi biết. Với lại, tôi có chuyện muốn nhờ chị nhắn lại cho Emilia-tan."
+  },
+  "143": {
+    "c": "Ram",
+    "t": "Tỏ tình thì tự đi mà nói. Còn di chúc thì Ram sẽ chuyển tận tay cho."
+  },
+  "144": {
+    "c": "Subaru",
+    "t": "Đừng có nói gở thế chứ!! Không phải, tôi muốn nhờ—"
+  },
+  "145": {
+    "t": "Hành lang Ngục Gilmore — Ban ngày"
+  },
+  "146": {
+    "t": "Nhìn theo bóng lưng Subaru rời phòng thăm nuôi, Zelga thở ra một hơi dài nặng nề."
+  },
+  "147": {
+    "t": "Từ sau đêm hôm đó, ông vẫn cứ suy nghĩ mãi không thôi."
+  },
+  "148": {
+    "t": "Rudal Iglesia — suy nghĩ và hành động của đứa em trai ruột, cùng lẽ tồn tại của kẻ bại trận là chính mình."
+  },
+  "149": {
+    "c": "Zelga",
+    "t": "Chậc, kẻ bại trận thì đòi gì… Làm gì có thứ cao siêu gọi là lẽ tồn tại chứ."
+  },
+  "150": {
+    "c": "Zelga",
+    "t": "Ta đã thua rồi. Nên phải tuân theo kẻ thắng. Đáng lẽ đó mới là đúng…"
+  },
+  "151": {
+    "t": "Nếu vậy, thứ đang dày vò trong lồng ngực này là gì? Tại sao mình cứ phải đau khổ mãi thế này—"
+  },
+  "152": {
+    "c": "Tù nhân đầu trọc",
+    "t": "…Ơ? Đại ca, sao anh lại đứng ở đây?"
+  },
+  "153": {
+    "c": "Zelga",
+    "t": "…Cậu à."
+  },
+  "154": {
+    "c": "Tù nhân đầu trọc",
+    "t": "Đại ca bảo không có người nhà tới thăm mà. Hiếm khi thấy anh lượn qua phía này đấy."
+  },
+  "155": {
+    "c": "Zelga",
+    "t": "Không có gì. Tự dưng muốn đi dạo thôi. Mải nghĩ chuyện nên lạc bước qua đây."
+  },
+  "156": {
+    "c": "Tù nhân đầu trọc",
+    "t": "Hừm, chẳng giống đại ca chút nào. Vẫn vụ thằng nhóc mới cùng buồng à? Để em dằn mặt nó một trận nhé?"
+  },
+  "157": {
+    "c": "Zelga",
+    "t": "Đừng làm chuyện thừa. Mặc kệ cậu ta đi. Mà này…"
+  },
+  "158": {
+    "c": "Tù nhân đầu trọc",
+    "t": "Hả? Chuyện gì thế?"
+  },
+  "159": {
+    "c": "Zelga",
+    "t": "Người nhà cậu tới thăm à?"
+  },
+  "160": {
+    "c": "Tù nhân đầu trọc",
+    "t": "À? Vâng, đúng rồi. Vợ với thằng nhỏ mới vào thăm em nên… hì hì."
+  },
+  "161": {
+    "c": "Tù nhân đầu trọc",
+    "t": "Mới không gặp một thời gian mà thằng bé lớn nhanh quá… Chẳng mấy chốc mà thành người lớn mất."
+  },
+  "162": {
+    "c": "Zelga",
+    "t": "…Mà ngày trước vì sao cậu bị tống vào đây?"
+  },
+  "163": {
+    "c": "Tù nhân đầu trọc",
+    "t": "À, xô xát với quan lại ấy mà. Mất mùa không nộp nổi thuế, lão quan hống hách làm em nóng máu đấm nhau luôn…"
+  },
+  "164": {
+    "c": "Tù nhân đầu trọc",
+    "t": "Tại tính em nóng nảy nên vợ con cứ phải khổ lây suốt."
+  },
+  "165": {
+    "c": "Tù nhân đầu trọc",
+    "t": "May là chỉ mình em chạy chậm bị bắt, đám anh em trốn thoát vẫn lo cho vợ con em nên cũng ổn."
+  },
+  "166": {
+    "c": "Zelga",
+    "t": "Chuyện chạy chậm đó… đằng nào cũng là cậu tự làm mồi nhử cho họ chứ gì."
+  },
+  "167": {
+    "c": "Tù nhân đầu trọc",
+    "t": "Ấy chết, thật sự là chẳng giấu nổi đại ca. Anh giữ bí mật nhé, nghe quê lắm."
+  },
+  "168": {
+    "c": "Zelga",
+    "t": "…Án tù còn bao lâu?"
+  },
+  "169": {
+    "c": "Tù nhân đầu trọc",
+    "t": "Chịu thôi, một hay hai năm nữa gì đấy… Bọn họ thích kéo dài lúc nào chả được, chẳng biết đường nào mà lần. Ha ha."
+  },
+  "170": {
+    "c": "Tù nhân đầu trọc",
+    "t": "Yên tâm đi đại ca. Dù em hay ai đó có ra trước, vẫn còn khối người đứng về phía đại ca mà."
+  },
+  "171": {
+    "c": "Tù nhân đầu trọc",
+    "t": "Mà khéo đại ca còn ra khỏi đây trước tụi em ấy chứ?"
+  },
+  "172": {
+    "t": "Gã đàn ông bật cười khành khạch. Hắn là một trong những người đầu tiên đi theo Zelga khi ông bắt đầu lập lại trật tự trong ngục."
+  },
+  "173": {
+    "t": "Đem kỷ cương vào nhà ngục vô pháp. Hắn không hề cười nhạo chút chuộc tội nhỏ nhoi ấy mà đã hết lòng hợp tác."
+  },
+  "174": {
+    "c": "Tù nhân đầu trọc",
+    "t": "Ra khỏi đây rồi thì làm lại từ đầu. Em để thằng nhỏ thấy cảnh tệ hại mãi rồi, phải gỡ gạc lại thôi."
+  },
+  "175": {
+    "c": "Tù nhân đầu trọc",
+    "t": "—Cứ làm kẻ thua cuộc mãi thì mất mặt lắm."
+  },
+  "176": {
+    "c": "Tù nhân đầu trọc",
+    "t": "Đại ca?"
+  },
+  "177": {
+    "c": "Zelga",
+    "t": "—Ha. Ha ha ha, ha ha ha ha!"
+  },
+  "178": {
+    "t": "Zelga đột ngột bật cười làm gã giật mình. Đám tù nhân xung quanh cũng tròn mắt ngạc nhiên."
+  },
+  "179": {
+    "t": "Cũng phải thôi. Bởi Zelga, đại ca của đám tù nhân, trước giờ chưa từng nở lấy một nụ cười."
+  },
+  "180": {
+    "c": "Zelga",
+    "t": "Không thể mãi làm kẻ thua cuộc à… Phải rồi, đúng thế thật."
+  },
+  "181": {
+    "c": "Zelga",
+    "t": "Dù mang tiếng kẻ bại trận, tự coi mình đã chết, ta vẫn tự gánh lấy những thứ không thể bỏ."
+  },
+  "182": {
+    "c": "Zelga",
+    "t": "Không thể vứt bỏ được sao…"
+  },
+  "183": {
+    "c": "Zelga",
+    "t": "Xem ra ta công nhận là một tên đại ngốc rồi. Anh hai à, cứ cười em đi—"
+  },
+  "184": {
+    "t": "Vừa lần ra mưu đồ của kẻ chủ mưu, nhóm Subaru vừa dốc sức chuẩn bị vượt ngục. Đúng lúc đó…"
+  },
+  "185": {
+    "t": "Sân tập Ngục Gilmore — Ban ngày"
+  },
+  "186": {
+    "c": "Subaru",
+    "t": "—Otto, sao rồi?"
+  },
+  "187": {
+    "c": "Otto",
+    "t": "Vị trí đường cống ngầm đúng như thông tin Natsuki-san kiếm về. Lũ chuột cũng xác nhận cả rồi."
+  },
+  "188": {
+    "c": "Otto",
+    "t": "Chỉ có điều nếu có vấn đề thì…"
+  },
+  "189": {
+    "c": "Ricardo",
+    "t": "Là nhân lực với thời gian chứ gì. Hai thứ đó có bao nhiêu cũng thiếu thôi."
+  },
+  "190": {
+    "c": "Ricardo",
+    "t": "Muốn thay phiên nhau đào hầm thì vẫn phải qua mắt cai ngục. Người chẳng dư dả gì. Tính sao đây?"
+  },
+  "191": {
+    "c": "Otto",
+    "t": "Natsuki-san nói như thể cậu có tính toán sẵn rồi ấy…"
+  },
+  "192": {
+    "c": "Subaru",
+    "t": "Ừ, tôi biết rồi. Giờ chẳng phải lúc ngại ngùng hay chờ đợi nữa."
+  },
+  "193": {
+    "c": "Subaru",
+    "t": "Chưa nói chuyện thuyết phục ông ấy, ít nhất cũng phải mượn được nhân lực đã…"
+  },
+  "194": {
+    "c": "Zelga",
+    "t": "—Này này, giờ mới nói không phải hơi muộn à, số 459."
+  },
+  "195": {
+    "c": "Zelga",
+    "t": "Mắng ta té tát như thế xong lại định bỏ rơi giữa chừng là không được đâu."
+  },
+  "196": {
+    "c": "Subaru",
+    "t": "Ông chú! Với lại… cả mấy người nữa!"
+  },
+  "197": {
+    "c": "Tù nhân đầu trọc",
+    "t": "Hì hì, tụi này nghe chuyện cả rồi."
+  },
+  "198": {
+    "c": "Tù nhân gầy gò",
+    "t": "Mấy tên mới vào dám làm mưa làm gió trong Ngục Gilmore này à."
+  },
+  "199": {
+    "c": "Otto",
+    "t": "B-Bị bao vây rồi kìa!?"
+  },
+  "200": {
+    "c": "Ricardo",
+    "t": "Ồ ồ, tính lấy đông hiếp yếu tụi tôi đấy à? Nếu thế thì…"
+  },
+  "201": {
+    "c": "Subaru",
+    "t": "Khoan đã, Ricardo! Ông chú không có ý đó đâu. Đúng không?"
+  },
+  "202": {
+    "c": "Zelga",
+    "t": "Hừ…"
+  },
+  "203": {
+    "c": "Subaru",
+    "t": "Cuối cùng thì màn thuyết phục liều mạng của tôi cũng chạm tới ông rồi à?"
+  },
+  "204": {
+    "c": "Zelga",
+    "t": "Cái bản mặt cậu làm gì có giá trị tới thế. Ta chỉ là…"
+  },
+  "205": {
+    "c": "Subaru",
+    "t": "Chỉ là?"
+  },
+  "206": {
+    "c": "Zelga",
+    "t": "Bánh tart mà người nhà cậu mang tới. Ta muốn được chia phần thôi."
+  },
+  "207": {
+    "c": "Subaru",
+    "t": "…À, thế à. Phải rồi, bánh tart của Rem ngon tuyệt đỉnh mà!"
+  },
+  "208": {
+    "t": "Bật cười, Subaru bước lên trước rồi đưa tay ra trước mặt Zelga."
+  },
+  "209": {
+    "c": "Subaru",
+    "t": "Tôi không phải số 459. Tôi là Natsuki Subaru."
+  },
+  "210": {
+    "c": "Zelga",
+    "t": "…Đồ ngốc. Bắt tay làm cái quái gì. Cai ngục để ý là hỏng hết kế hoạch. Cho nên—"
+  },
+  "211": {
+    "t": "Nói rồi, Zelga vung tay đập mạnh vào bàn tay Subaru đang chìa ra."
+  },
+  "212": {
+    "c": "Zelga",
+    "t": "Coi như chốt giao kèo bằng cái này."
+  },
+  "213": {
+    "c": "Subaru",
+    "t": "Ừ, vậy đi. Thế thì bắt đầu thôi mọi người!"
+  },
+  "214": {
+    "c": "Tù nhân đầu trọc",
+    "t": "Rõ! Hiểu rồi!"
+  },
+  "215": {
+    "c": "Tù nhân gầy gò",
+    "t": "Nào, làm gì trước đây?"
+  },
+  "216": {
+    "c": "Subaru",
+    "t": "Còn hỏi nữa à! Tất cả làm theo tôi!"
+  },
+  "217": {
+    "c": "Subaru",
+    "t": "Tất cả giơ hai tay lên, vươn vai giãn cơ hết cỡ nào!!"
+  },
+  "218": {
+    "c": "Tù nhân đầu trọc",
+    "t": "Một, hai, ba bốn!"
+  },
+  "219": {
+    "c": "Tù nhân gầy gò",
+    "t": "Năm, sáu, bảy tám!!"
+  },
+  "220": {
+    "c": "Godorov",
+    "t": "Lũ kia đang bày trò gì thế…"
+  },
+  "221": {
+    "c": "Cai ngục béo",
+    "t": "D-Dạ, ai biết…"
+  },
+  "222": {
+    "t": "Có thêm Zelga và mọi người chung tay, kế hoạch vượt ngục của đám tù nhân đoàn kết cứ thế thuận lợi tiến triển!"
+  },
+  "223": {
+    "t": "Lúc né tránh tai mắt cai ngục, lúc giấu đi nỗi yếu lòng, lúc cùng vẽ ra tương lai sau khi thoát ngục—"
+  },
+  "224": {
+    "t": "Và rồi, ngày thứ sáu kể từ khi Subaru và Otto bị giam… đêm thực hiện vượt ngục đã tới."
+  },
+  "225": {
+    "c": "Subaru",
+    "t": "Đêm đẹp, thời điểm đẹp, tâm trạng đẹp… Hôm nay quả là ngày đẹp để vượt ngục!"
+  },
+  "226": {
+    "c": "Ram",
+    "t": "Dù vậy, lạc quan lúc này còn sớm lắm đấy."
+  },
+  "227": {
+    "c": "Otto",
+    "t": "Cái sự tự tin đó cậu lấy đâu ra thế hả!?"
+  },
+  "228": {
+    "c": "Subaru",
+    "t": "Từ quãng thời gian đồng hành tới giờ và khả năng của cậu. Thêm chút kỳ vọng với hy vọng làm gia vị bí mật nữa?"
+  },
+  "51540": {
+    "c": "Otto",
+    "t": "…"
+  },
+  "30852": {
+    "c": "Ricardo",
+    "t": "…"
+  },
+  "13035": {
+    "c": "Subaru",
+    "t": "…"
+  },
+  "84970": {
+    "c": "Subaru",
+    "t": "…"
+  },
+  "28184": {
+    "c": "Zelga",
+    "t": "…"
+  },
+  "35144": {
+    "c": "Subaru",
+    "t": "Ơ…"
+  },
+  "16040": {
+    "c": "Zelga",
+    "t": "…"
+  },
+  "63669": {
+    "c": "Zelga",
+    "t": "…"
+  },
+  "47809": {
+    "c": "Zelga",
+    "t": "…"
+  },
+  "69375": {
+    "c": "Zelga",
+    "t": "…"
+  }
+}

@@ -300,6 +300,7 @@
     .chips { grid-template-columns: 1fr; }
     .brand-tag span { display: none; }
     .actions button { min-height: 44px; flex: 1 1 auto; text-align: center; }
+    .lang-pills button { padding: 6px 8px; font-size: 11px; letter-spacing: 0.03em; }
   }
   .chip {
     padding: 9px 12px;
@@ -557,21 +558,58 @@
     background: rgba(255, 255, 255, 0.1);
   }
   @media (max-width: 420px) {
+    header { flex-wrap: wrap; gap: 8px; }
+    .header-controls { max-width: 100%; }
+    .lang-pills { flex-wrap: wrap; justify-content: center; border-radius: 16px; gap: 1px; }
+    .lang-pills button { padding: 6px 7px; font-size: 10.5px; }
     .promo { flex-wrap: wrap; }
     .promo-text { flex-basis: calc(100% - 76px); }
   }
   .patch-note {
     margin-top: 9px;
-    padding: 8px 11px;
+    padding: 9px 12px;
     border-radius: 10px;
     display: flex;
-    align-items: center;
+    align-items: flex-start;
     gap: 8px;
     background: rgba(109, 227, 166, 0.10);
     border: 1px solid rgba(109, 227, 166, 0.30);
     font-size: 0.81rem;
-    line-height: 1.32;
+    line-height: 1.34;
     color: #d9f9e8;
+  }
+  .patch-details {
+    flex: 1;
+    min-width: 0;
+  }
+  .patch-summary {
+    display: flex;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 6px;
+    cursor: pointer;
+    list-style: none;
+  }
+  .patch-summary::-webkit-details-marker { display: none; }
+  .patch-more {
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #8af0bd;
+    text-decoration: underline;
+    text-underline-offset: 2px;
+    margin-left: auto;
+    white-space: nowrap;
+  }
+  .patch-details[open] .patch-more { opacity: 0.85; }
+  .patch-list {
+    margin: 7px 0 2px;
+    padding-left: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    font-size: 0.78rem;
+    line-height: 1.38;
+    color: #cef7e1;
   }
   .server-notice {
     margin-top: 10px;
@@ -651,6 +689,7 @@
       <button type="button" data-lang="es">ES</button>
       <button type="button" data-lang="fr">FR</button>
       <button type="button" data-lang="pt">PT</button>
+      <button type="button" data-lang="vi">VI</button>
       <button type="button" data-lang="ja">日本語</button>
     </div>
   </div>
@@ -722,8 +761,14 @@
       <button type="button" class="promo-close" id="promo-close" aria-label="Dismiss">×</button>
     </div>
     <div class="patch-note" id="patch-note" hidden>
-      <span class="patch-note-icon" aria-hidden="true">✨</span>
-      <span class="patch-note-text" id="patch-note-text"></span>
+      <details class="patch-details" id="patch-details">
+        <summary class="patch-summary">
+          <span class="patch-note-icon" aria-hidden="true">✨</span>
+          <span class="patch-note-text" id="patch-note-text"></span>
+          <span class="patch-more" id="patch-note-more"></span>
+        </summary>
+        <ul class="patch-list" id="patch-note-list"></ul>
+      </details>
       <button type="button" class="promo-close" id="patch-note-close" aria-label="Dismiss">×</button>
     </div>
   </article>
@@ -744,9 +789,16 @@ const labels = {
     hdMovies: 'HD Videos',
     musicOn: 'Mute music', musicOff: 'Unmute music',
     more: 'More', resume: 'Resume after interruption', browser: 'Open in browser', storage: 'Storage', diagnostics: 'Diagnostics',
-    promoNew: 'NEW', noticeBadge: 'NOTICE', promoAndroid: 'Android version available (v0.2.23)', promoPc: 'Windows PC version is also available',
+    promoNew: 'NEW', noticeBadge: 'NOTICE', promoAndroid: 'Android version available (v0.7.0)', promoPc: 'Windows PC version is also available',
     promoAction: 'Download ↗', promoDismiss: 'Dismiss',
-    audioFixNote: 'v0.2.23 — French and Brazilian Portuguese added.',
+    changelogSummary: 'What’s new in v0.7.0 — Base v1.3.0, Vietnamese (7 languages), QA fixes & unified versioning',
+    changelogToggle: 'Details ▾',
+    changelogItems: [
+      'Unified v0.7.0 version across Windows, Android, macOS, Linux/Steam Deck & Browser.',
+      'Upgraded base game support to v1.3.0 (CLUT lighting, fog prewarm & Live2D motion fixes + automatic upgrade cleanup).',
+      'Added complete Vietnamese (VI) localization across all 724 sections, UI, gallery & subtitles with rebuilt Vietnamese font atlases.',
+      'Full 6-language QA pass fixing corrupted glyphs, foreign-script leaks, speaker echoes, untranslated speakers & UI sizing.',
+    ],
   },
   ru: {
     language: 'Язык', launcher: 'Лаунчер', base: 'База игры', addOn: 'Дополнение', missing: 'Не установлено', local: 'Локальная папка',
@@ -761,9 +813,16 @@ const labels = {
     hdMovies: 'HD-видео',
     musicOn: 'Выключить музыку', musicOff: 'Включить музыку',
     more: 'Дополнительно', resume: 'Продолжить после сбоя', browser: 'Открыть в браузере', storage: 'Хранилище', diagnostics: 'Диагностика',
-    promoNew: 'NEW', noticeBadge: 'ВАЖНО', promoAndroid: 'Доступна версия для Android (v0.2.23)', promoPc: 'Также доступна версия для ПК (Windows)',
+    promoNew: 'NEW', noticeBadge: 'ВАЖНО', promoAndroid: 'Доступна версия для Android (v0.7.0)', promoPc: 'Также доступна версия для ПК (Windows)',
     promoAction: 'Скачать ↗', promoDismiss: 'Скрыть',
-    audioFixNote: 'v0.2.23 — Добавлены французский и бразильский португальский.',
+    changelogSummary: 'Что нового в v0.7.0 — База v1.3.0, вьетнамский (7 языков), QA-исправления и единая версия',
+    changelogToggle: 'Подробнее ▾',
+    changelogItems: [
+      'Единая версия v0.7.0 для всех платформ: Windows, Android, macOS, Linux/Steam Deck и браузера.',
+      'Обновлена поддержка базы игры до v1.3.0 (исправления освещения CLUT, тумана, Live2D-анимаций и автообновление базы).',
+      'Добавлен полный вьетнамский (VI) перевод всех 724 секций, интерфейса, галереи и субтитров с пересобранными шрифтами.',
+      'Полный QA 6 языков: исправлены латиница в кириллице, утечки чужих алфавитов, дубли имён, заголовки глав и кнопки выбора.',
+    ],
   },
   ja: {
     language: '言語', launcher: 'ランチャー', base: 'ゲーム本体', addOn: '追加パック', missing: '未インストール', local: 'ローカルフォルダー',
@@ -778,9 +837,16 @@ const labels = {
     hdMovies: 'HD動画',
     musicOn: 'BGMをオフ', musicOff: 'BGMをオン',
     more: 'その他', resume: '中断した場面から再開', browser: 'ブラウザーで開く', storage: 'ストレージ', diagnostics: '診断',
-    promoNew: 'NEW', noticeBadge: 'お知らせ', promoAndroid: 'Android版が利用可能（v0.2.23）', promoPc: 'Windows PC版も利用できます',
+    promoNew: 'NEW', noticeBadge: 'お知らせ', promoAndroid: 'Android版が利用可能（v0.7.0）', promoPc: 'Windows PC版も利用できます',
     promoAction: 'ダウンロード ↗', promoDismiss: '閉じる',
-    audioFixNote: 'v0.2.23 — フランス語とポルトガル語（ブラジル）に対応。',
+    changelogSummary: 'v0.7.0 の更新内容 — ベース v1.3.0・ベトナム語対応（全7言語）・翻訳QA・バージョン統一',
+    changelogToggle: '詳細 ▾',
+    changelogItems: [
+      'Windows・Android・macOS・Linux/Steam Deck・ブラウザー版の全プラットフォームを v0.7.0 に統一。',
+      'ゲームベース v1.3.0 に対応（CLUT照明・霧エフェクト・Live2Dモーション修正および自動更新）。',
+      '全724セクション・UI・ギャラリー・字幕のベトナム語（VI）翻訳と専用フォントアトラスを追加。',
+      '全6言語の翻訳QAを実施し、文字化け・他言語混入・話者重複・UIレイアウトを修正。',
+    ],
   },
   es: {
     language: 'Idioma', launcher: 'Lanzador', base: 'Base del juego', addOn: 'Complemento', missing: 'No instalado', local: 'Carpeta local',
@@ -795,9 +861,16 @@ const labels = {
     hdMovies: 'Videos HD',
     musicOn: 'Silenciar música', musicOff: 'Activar música',
     more: 'Más', resume: 'Reanudar tras interrupción', browser: 'Abrir en navegador', storage: 'Almacenamiento', diagnostics: 'Diagnóstico',
-    promoNew: 'NUEVO', noticeBadge: 'AVISO', promoAndroid: 'Versión Android disponible (v0.2.23)', promoPc: 'Versión para Windows PC también disponible',
+    promoNew: 'NUEVO', noticeBadge: 'AVISO', promoAndroid: 'Versión Android disponible (v0.7.0)', promoPc: 'Versión para Windows PC también disponible',
     promoAction: 'Descargar ↗', promoDismiss: 'Cerrar',
-    audioFixNote: 'v0.2.23 — Se añadieron francés y portugués de Brasil.',
+    changelogSummary: 'Novedades de v0.7.0 — Base v1.3.0, vietnamita (7 idiomas), QA y versión unificada',
+    changelogToggle: 'Detalles ▾',
+    changelogItems: [
+      'Versión unificada v0.7.0 en Windows, Android, macOS, Linux/Steam Deck y navegador.',
+      'Soporte actualizado a la base v1.3.0 (mejoras de iluminación CLUT, niebla, Live2D y actualización automática).',
+      'Traducción completa al vietnamita (VI) en las 724 secciones, menús, galería y subtítulos con fuentes reconstruidas.',
+      'Revisión QA de los 6 idiomas previos: corrección de caracteres, fugas de idioma, nombres de hablantes y botones.',
+    ],
   },
   fr: {
     language: 'Langue', launcher: 'Lanceur', base: 'Jeu de base', addOn: 'Module', missing: 'Non installé', local: 'Dossier local',
@@ -812,9 +885,16 @@ const labels = {
     hdMovies: 'Vidéos HD',
     musicOn: 'Couper la musique', musicOff: 'Activer la musique',
     more: 'Plus', resume: 'Reprendre après interruption', browser: 'Ouvrir dans le navigateur', storage: 'Stockage', diagnostics: 'Diagnostics',
-    promoNew: 'NOUVEAU', noticeBadge: 'AVIS', promoAndroid: 'Version Android disponible (v0.2.23)', promoPc: 'Version Windows PC également disponible',
+    promoNew: 'NOUVEAU', noticeBadge: 'AVIS', promoAndroid: 'Version Android disponible (v0.7.0)', promoPc: 'Version Windows PC également disponible',
     promoAction: 'Télécharger ↗', promoDismiss: 'Fermer',
-    audioFixNote: 'v0.2.23 — Ajout du français et du portugais du Brésil.',
+    changelogSummary: 'Nouveautés v0.7.0 — Base v1.3.0, vietnamien (7 langues), QA et version unifiée',
+    changelogToggle: 'Détails ▾',
+    changelogItems: [
+      'Version unifiée v0.7.0 sur Windows, Android, macOS, Linux/Steam Deck et navigateur.',
+      'Prise en charge de la base v1.3.0 (correctifs éclairage CLUT, brouillard, Live2D et mise à jour automatique).',
+      'Traduction vietnamienne (VI) complète des 724 sections, menus, galerie et sous-titres avec polices reconstruites.',
+      'Passe QA complète sur 6 langues : correction de caractères, fuites d’anglais, noms de personnages et titres.',
+    ],
   },
   pt: {
     language: 'Idioma', launcher: 'Launcher', base: 'Base do jogo', addOn: 'Complemento', missing: 'Não instalado', local: 'Pasta local',
@@ -829,9 +909,40 @@ const labels = {
     hdMovies: 'Vídeos HD',
     musicOn: 'Silenciar música', musicOff: 'Ativar música',
     more: 'Mais', resume: 'Retomar após interrupção', browser: 'Abrir no navegador', storage: 'Armazenamento', diagnostics: 'Diagnóstico',
-    promoNew: 'NOVO', noticeBadge: 'AVISO', promoAndroid: 'Versão Android disponível (v0.2.23)', promoPc: 'Versão para Windows PC também disponível',
+    promoNew: 'NOVO', noticeBadge: 'AVISO', promoAndroid: 'Versão Android disponível (v0.7.0)', promoPc: 'Versão para Windows PC também disponível',
     promoAction: 'Baixar ↗', promoDismiss: 'Fechar',
-    audioFixNote: 'v0.2.23 — Agora em francês e português do Brasil.',
+    changelogSummary: 'Novidades v0.7.0 — Base v1.3.0, vietnamita (7 idiomas), QA e versão unificada',
+    changelogToggle: 'Detalhes ▾',
+    changelogItems: [
+      'Versão unificada v0.7.0 para Windows, Android, macOS, Linux/Steam Deck e navegador.',
+      'Suporte atualizado para a base v1.3.0 (correções de iluminação CLUT, névoa, Live2D e atualização automática).',
+      'Tradução vietnamita (VI) completa das 724 seções, interface, galeria e legendas com fontes reconstruídas.',
+      'Revisão QA completa em 6 idiomas: correção de caracteres, falas duplicadas, nomes não traduzidos e botões.',
+    ],
+  },
+  vi: {
+    language: 'Ngôn ngữ', launcher: 'Launcher', base: 'Dữ liệu game', addOn: 'Gói mở rộng', missing: 'Chưa cài đặt', local: 'Thư mục cục bộ',
+    play: 'Chơi', install: 'Cài đặt', update: 'Cập nhật', choose: 'Chọn thư mục game', check: 'Kiểm tra cập nhật', cancel: 'Hủy',
+    checking: 'Đang kiểm tra phiên bản…', preparing: 'Đang chuẩn bị cài đặt…', opening: 'Đang mở game…', restarting: 'Đang khởi động lại launcher…',
+    ready: 'Sẵn sàng chơi.', apkReady: 'Bản cập nhật ứng dụng đã sẵn sàng. Hãy xác nhận cài đặt trên Android.', start: 'Cài đặt game hoặc chọn thư mục dữ liệu có sẵn.', available: 'Có bản cập nhật mới',
+    size: 'Dung lượng tải', offline: 'Không kết nối được máy chủ cập nhật. Đang dùng danh sách phiên bản đi kèm.',
+    cancelled: 'Đã dừng. Nhấn Cài đặt hoặc Cập nhật để tiếp tục.',
+    checkError: 'Không kiểm tra được bản cập nhật.', folderError: 'Không tìm thấy tệp game tương thích trong thư mục đó.',
+    installError: 'Cài đặt không thành công. Bạn có thể thử lại.', playError: 'Không thể mở game.',
+    extractBase: 'Đang giải nén tài nguyên game…', extractAddOn: 'Đang giải nén gói mở rộng…', extractLauncher: 'Đang cập nhật launcher…', extractHd: 'Đang giải nén video HD…', verify: 'Đang xác minh', download: 'Đang tải xuống',
+    hdMovies: 'Video HD',
+    musicOn: 'Tắt nhạc', musicOff: 'Bật nhạc',
+    more: 'Thêm', resume: 'Tiếp tục sau khi gián đoạn', browser: 'Mở bằng trình duyệt', storage: 'Bộ nhớ', diagnostics: 'Chẩn đoán',
+    promoNew: 'MỚI', noticeBadge: 'THÔNG BÁO', promoAndroid: 'Đã có phiên bản Android (v0.7.0)', promoPc: 'Cũng đã có phiên bản Windows PC',
+    promoAction: 'Tải về ↗', promoDismiss: 'Đóng',
+    changelogSummary: 'Có gì mới ở v0.7.0 — Nền game v1.3.0, Tiếng Việt (7 ngôn ngữ), QA & đồng bộ phiên bản',
+    changelogToggle: 'Chi tiết ▾',
+    changelogItems: [
+      'Đồng bộ phiên bản v0.7.0 trên tất cả nền tảng: Windows, Android, macOS, Linux/Steam Deck và trình duyệt.',
+      'Hỗ trợ dữ liệu gốc v1.3.0 (sửa ánh sáng CLUT, hiệu ứng sương mù, Live2D và tự động cập nhật dữ liệu gốc).',
+      'Thêm bản dịch Tiếng Việt (VI) hoàn chỉnh cho toàn bộ 724 phân đoạn, giao diện, thư viện và phụ đề với bộ phông chữ mới.',
+      'Rà soát QA 6 ngôn ngữ còn lại: sửa lỗi ký tự, sót tiếng Anh, lặp tên nhân vật, tiêu đề chương và bố cục UI.',
+    ],
   },
 };
 
@@ -867,7 +978,7 @@ byId('promo-close').onclick = () => {
   try { localStorage.setItem(PROMO_KEY, '1'); } catch {}
   byId('promo').hidden = true;
 };
-const PATCH_NOTE_KEY = 'recollection.notice.0221';
+const PATCH_NOTE_KEY = 'recollection.changelog.0.7.0';
 let patchDismissed = false;
 try { patchDismissed = localStorage.getItem(PATCH_NOTE_KEY) === '1'; } catch {}
 byId('patch-note-close').onclick = () => {
@@ -1062,7 +1173,8 @@ function render(s) {
 
   const hasBase = s.hasLocalBase || Boolean(s.baseVersion);
   const baseNeedUpdate = Boolean(!s.hasLocalBase && s.baseVersion && s.baseAvailable && compareVersions(s.baseAvailable, s.baseVersion) > 0);
-  byId('val-base').textContent = (s.hasLocalBase ? l.local : (s.baseVersion || l.missing)) + (s.hasHdMovies ? ' · HD' : '');
+  byId('val-base').textContent = (s.hasLocalBase ? l.local : (s.baseVersion || l.missing)) +
+    (baseNeedUpdate ? ' → ' + s.baseAvailable : '') + (s.hasHdMovies ? ' · HD' : '');
   setDot('dot-base', baseNeedUpdate ? 'warn' : hasBase ? 'ok' : '');
 
   const addOnNeedUpdate = Boolean(s.addOnVersion && s.addOnAvailable && compareVersions(s.addOnAvailable, s.addOnVersion) > 0);
@@ -1146,15 +1258,22 @@ function render(s) {
   byId('promo-close').title = l.promoDismiss;
   byId('promo').hidden = promoDismissed || Boolean(s.busy) || Boolean(s.opening);
 
-  byId('patch-note-text').textContent = l.audioFixNote;
+  byId('patch-note-text').textContent = l.changelogSummary || '';
+  byId('patch-note-more').textContent = l.changelogToggle || '';
+  byId('patch-note-list').replaceChildren(...(l.changelogItems || []).map(item => {
+    const li = document.createElement('li');
+    li.textContent = item;
+    return li;
+  }));
   byId('patch-note-close').setAttribute('aria-label', l.promoDismiss);
   byId('patch-note-close').title = l.promoDismiss;
-  byId('patch-note').hidden = !s.mobile || patchDismissed || Boolean(s.busy) || Boolean(s.opening);
+  byId('patch-note').hidden = patchDismissed || Boolean(s.busy) || Boolean(s.opening);
 
   const sn = s.serverNotice;
   const snEl = byId('server-notice');
+  const isSelfNotice = sn && sn.id === 'v0.7.0-release';
   const snPlatform = sn && typeof sn.platform === 'string' ? sn.platform.toLowerCase() : 'all';
-  const snMatches = !sn ? false : (snPlatform === 'all' || !snPlatform || (snPlatform === 'android' ? Boolean(s.mobile) : snPlatform === 'windows' ? !s.mobile : false));
+  const snMatches = !sn || isSelfNotice ? false : (snPlatform === 'all' || !snPlatform || (snPlatform === 'android' ? Boolean(s.mobile) : snPlatform === 'windows' ? !s.mobile : false));
   const snText = sn && snMatches ? String(sn[s.language] || sn.en || sn.ru || sn.ja || '').trim() : '';
   const snKey = snText ? 'recollection.feed-notice.' + String(sn.id || snText.slice(0, 48)) : '';
   let snDismissed = false;

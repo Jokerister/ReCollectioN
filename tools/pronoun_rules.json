@@ -1,0 +1,761 @@
+{
+  "version": 1,
+  "description": "Data-driven pronoun & register rules synced with content/i18n/vi/GLOSSARY.md (supports main story, Lost in Memories originals, events, and IF-route overrides).",
+  "global_masks": {
+    "vi_self": [
+      "\\bngười\\s+ta\\b",
+      "“[^”]+”",
+      "\\bchúng\\s+ta\\b",
+      "\\bđôi\\s+ta\\b",
+      "\\bhắn\\s+ta\\b",
+      "\\bông\\s+ta\\b",
+      "\\bbà\\s+ta\\b",
+      "\\bcô\\s+ta\\b",
+      "\\bả\\s+ta\\b",
+      "\\bcậu\\s+ta\\b",
+      "\\banh\\s+ta\\b",
+      "\\btên\\s+mình\\b",
+      "\\bbản\\s+thân\\s+mình\\b",
+      "\\bchính\\s+mình\\b",
+      "\\bmột\\s+mình\\b",
+      "\\bmình\\s+mẩy\\b",
+      "\\btự\\s+mình\\b",
+      "\\btrở\\s+mình\\b",
+      "\\bgiật\\s+mình\\b",
+      "\\blàm\\s+mình\\b",
+      "\\bnước\\s+ta\\b",
+      "\\bbên\\s+ta\\b",
+      "\\bquân\\s+ta\\b",
+      "\\blão\\s+ta\\b",
+      "\\bmẹ\\s+em\\b",
+      "\\bbố\\s+em\\b",
+      "\\banh\\s+em\\b",
+      "\\bchị\\s+em\\b",
+      "\\bem\\s+trai\\b",
+      "\\bem\\s+gái\\b",
+      "\\bchị\\s+gái\\b"
+    ],
+    "vi_addr": [
+      "\\bcô\\s+ấy\\b",
+      "\\bcô\\s+ta\\b",
+      "\\bcô\\s+bé\\b",
+      "\\bcô\\s+gái\\b",
+      "\\bcô\\s+nàng\\b",
+      "\\bcô\\s+chủ\\b",
+      "\\banh\\s+ấy\\b",
+      "\\banh\\s+ta\\b",
+      "\\banh\\s+trai\\b",
+      "\\banh\\s+em\\b",
+      "\\banh\\s+bạn\\b",
+      "\\banh\\s+hùng\\b",
+      "\\bông\\s+ấy\\b",
+      "\\bông\\s+ta\\b",
+      "\\bông\\s+lão\\b",
+      "\\bông\\s+già\\b",
+      "\\bbà\\s+ấy\\b",
+      "\\bbà\\s+ta\\b",
+      "\\bbà\\s+chị\\b",
+      "\\bcậu\\s+ấy\\b",
+      "\\bcậu\\s+ta\\b",
+      "\\bcậu\\s+bé\\b",
+      "\\bcậu\\s+nhóc\\b",
+      "\\bem\\s+gái\\b",
+      "\\bem\\s+trai\\b",
+      "\\bhắn\\s+ta\\b",
+      "\\bchúng\\s+mày\\b",
+      "\\btụi\\s+mày\\b",
+      "\\bkim\\s+cô\\b"
+    ]
+  },
+  "aliases": {
+    "スバル": "subaru",
+    "ナツキ・スバル": "subaru",
+    "エミリア": "emilia",
+    "銀髪の少女": "emilia",
+    "ベアトリス": "beatrice",
+    "幼い金髪の少女": "beatrice",
+    "パック": "puck",
+    "喋る小猫": "puck",
+    "ロズワール": "roswaal",
+    "ラム": "ram",
+    "桃色髪の少女": "ram",
+    "レム": "rem",
+    "青い髪の少女": "rem",
+    "オットー": "otto",
+    "灰色の髪の青年": "otto",
+    "ガーフィール": "garfiel",
+    "フレデリカ": "frederica",
+    "ペトラ": "petra",
+    "メィリィ": "meili",
+    "クルシュ": "crusch",
+    "フェリス": "felix",
+    "フェリックス": "felix",
+    "フェリちゃん": "felix",
+    "猫耳の少女": "felix",
+    "ヴィルヘルム": "wilhelm",
+    "ヴィル爺": "wilhelm",
+    "老紳士": "wilhelm",
+    "アナスタシア": "anastasia",
+    "紫髪の少女": "anastasia",
+    "エリキア": "scarfdona",
+    "襟ドナ": "scarfdona",
+    "ユリウス": "julius",
+    "紫髪の騎士": "julius",
+    "リカード": "ricardo",
+    "ミミ": "mimi",
+    "ヘータロー": "hetaro",
+    "ティビー": "tivey",
+    "プリシラ": "priscilla",
+    "赤いドレスの少女": "priscilla",
+    "アル": "al",
+    "フェルト": "felt",
+    "金髪の小柄な少女": "felt",
+    "金髪の少女": "felt",
+    "ラインハルト": "reinhard",
+    "赤髪の騎士": "reinhard",
+    "ロム爺": "rom",
+    "巨大な体躯の老人": "rom",
+    "エルザ": "elsa",
+    "黒衣の女性": "elsa",
+    "ペテルギウス": "petelgeuse",
+    "レグルス": "regulus",
+    "シリウス": "sirius",
+    "カペラ": "capella",
+    "ライ": "lye",
+    "ロイ": "roy",
+    "ルイ": "louis",
+    "エキドナ": "echidna",
+    "シャウラ": "shaula",
+    "レイド": "reid",
+    "リリアナ": "liliana",
+    "シオン": "shion",
+    "緑髪の少女": "shion",
+    "ライラ": "lyra",
+    "アルコル": "alcor",
+    "仮面の男": "alcor",
+    "ティセラ": "tissera",
+    "メリオ": "melio",
+    "クラーラ": "clara",
+    "タルコ": "tarco",
+    "チュロ": "churro",
+    "ゴドロフ": "godorov",
+    "ビター": "bitter",
+    "ゼルガ": "zelga",
+    "エドワウ": "edouard",
+    "マダラ": "madara",
+    "サテラ": "satella",
+    "ダフネ": "daphne",
+    "ミネルヴァ": "minerva",
+    "テュフォン": "typhon",
+    "カーミラ": "carmilla",
+    "セクメト": "sekhmet",
+    "パンドラ": "pandora",
+    "テレシア": "theresia",
+    "リューズ": "ryuzu",
+    "シュルト": "schult",
+    "パトラッシュ": "patrasche",
+    "カドモン": "kadomon",
+    "果物屋の店主": "kadomon",
+    "ラッセル": "russell",
+    "マルコス": "marcos",
+    "ミクロトフ": "miklotov",
+    "ボルドー": "bordeaux",
+    "トン": "ton",
+    "ガストン": "ton",
+    "大柄なチンピラ": "ton",
+    "チン": "chin",
+    "ラチンス": "chin",
+    "痩せぎすなチンピラ": "chin",
+    "カン": "kan",
+    "カンバリー": "kan",
+    "小柄なチンピラ": "kan",
+    "リュカ": "lucas",
+    "ミルド": "mild",
+    "ケティ": "ketty",
+    "牢名主": "cellboss",
+    "ボッシュ": "bosch",
+    "ポーア": "poer",
+    "ナモン": "namon",
+    "バルバロス": "barbaros",
+    "シラー": "syrah",
+    "サワーズ": "sours",
+    "ブロン伯爵": "bron",
+    "ルダール": "rudal",
+    "瀑布賊のお頭": "waterfall_boss",
+    "ラヴンキル": "ravenkill"
+  },
+  "characters": {
+    "subaru": {
+      "label": "Subaru",
+      "faction": "emilia",
+      "self": "tôi / anh (Petra, Meili, Felt) / ta (đùa)",
+      "note": "Ngôi kể trần thuật luôn gọi là 'cậu'."
+    },
+    "emilia": {
+      "label": "Emilia",
+      "faction": "emilia",
+      "self": "mình / tôi / chị (Petra, Felt) / con (Puck, Fortuna)"
+    },
+    "beatrice": {
+      "label": "Beatrice",
+      "faction": "emilia",
+      "self": "Betty / ta / em (sau Choose Me)",
+      "avoid_self": [
+        {
+          "pattern": "\\b(?:em|mình)\\b",
+          "severity": "hint",
+          "prefixes": ["ch001", "ch002", "ch003", "ch004", "ch005", "ch007"],
+          "msg": "Beatrice trước 'Choose Me' có 'em'/'mình' (chuẩn Betty/ta–ngươi)"
+        }
+      ]
+    },
+    "puck": {
+      "label": "Puck",
+      "faction": "emilia",
+      "self": "tôi / ta (dạng thú) / bố (Lia)"
+    },
+    "roswaal": {
+      "label": "Roswaal",
+      "faction": "emilia",
+      "self": "ta / tôi"
+    },
+    "ram": {
+      "label": "Ram",
+      "faction": "emilia",
+      "self": "Ram / tôi / chị (Rem)"
+    },
+    "rem": {
+      "label": "Rem",
+      "faction": "emilia",
+      "self": "Rem / em (Subaru, Ram) / tôi"
+    },
+    "otto": {
+      "label": "Otto",
+      "faction": "emilia",
+      "self": "tôi",
+      "avoid_self": [
+        {
+          "pattern": "\\bta\\b",
+          "severity": "hint",
+          "msg": "Otto tự xưng 'ta' (chuẩn GLOSSARY §5.1: 'tôi')"
+        }
+      ]
+    },
+    "garfiel": {
+      "label": "Garfiel",
+      "faction": "emilia",
+      "self": "ta / tôi (sau theo phe) / em (Frederica)"
+    },
+    "frederica": {
+      "label": "Frederica",
+      "faction": "emilia",
+      "self": "tôi / chị (Garfiel, Petra)"
+    },
+    "petra": {
+      "label": "Petra",
+      "faction": "emilia",
+      "self": "em / cháu (người già)"
+    },
+    "meili": {
+      "label": "Meili",
+      "faction": "emilia",
+      "self": "Meili / tôi / em"
+    },
+    "crusch": {
+      "label": "Crusch",
+      "faction": "crusch",
+      "self": "ta (bình thường) / tôi (ngượng, mất trí nhớ)",
+      "avoid_self": [
+        {
+          "pattern": "\\btôi\\b",
+          "severity": "hint",
+          "msg": "Crusch tự xưng 'tôi' (bình thường dùng 'ta'; ngoại lệ 'tôi' khi xấu hổ/ngượng ngùng hoặc mất trí nhớ)"
+        }
+      ]
+    },
+    "felix": {
+      "label": "Ferris",
+      "faction": "crusch",
+      "self": "Ferri-chan (đùa) / tôi (nghiêm túc)"
+    },
+    "wilhelm": {
+      "label": "Wilhelm",
+      "faction": "crusch",
+      "self": "tôi / ta (hồi tưởng, chiến đấu) / lão già này"
+    },
+    "anastasia": {
+      "label": "Anastasia",
+      "faction": "anastasia",
+      "self": "tôi / tui / tiểu thư này / chị"
+    },
+    "scarfdona": {
+      "label": "Scarfdona",
+      "faction": "anastasia",
+      "self": "tôi"
+    },
+    "julius": {
+      "label": "Julius",
+      "faction": "anastasia",
+      "self": "tôi",
+      "avoid_self": [
+        {
+          "pattern": "\\bta\\b",
+          "severity": "warning",
+          "msg": "Julius tự xưng 'ta' (chuẩn GLOSSARY §5.3: luôn dùng 'tôi')"
+        }
+      ]
+    },
+    "ricardo": {
+      "label": "Ricardo",
+      "faction": "anastasia",
+      "self": "tôi / ta / chú"
+    },
+    "mimi": {
+      "label": "Mimi",
+      "faction": "anastasia",
+      "self": "Mimi / mình (Garfiel) / em"
+    },
+    "hetaro": {
+      "label": "Hetaro",
+      "faction": "anastasia",
+      "self": "tôi / em / cháu"
+    },
+    "tivey": {
+      "label": "Tivey",
+      "faction": "anastasia",
+      "self": "tôi / em / cháu"
+    },
+    "priscilla": {
+      "label": "Priscilla",
+      "faction": "priscilla",
+      "self": "ta",
+      "avoid_self": [
+        {
+          "pattern": "\\btôi\\b",
+          "severity": "hint",
+          "msg": "Priscilla tự xưng 'tôi' (chuẩn GLOSSARY §5.4: 'ta')"
+        }
+      ]
+    },
+    "al": {
+      "label": "Al",
+      "faction": "priscilla",
+      "self": "tôi"
+    },
+    "felt": {
+      "label": "Felt",
+      "faction": "felt",
+      "self": "tôi / ta / em (Subaru, Emilia) / cháu (Rom)"
+    },
+    "reinhard": {
+      "label": "Reinhard",
+      "faction": "felt",
+      "self": "tôi / cháu (Wilhelm)",
+      "avoid_self": [
+        {
+          "pattern": "\\bta\\b",
+          "severity": "warning",
+          "msg": "Reinhard tự xưng 'ta' (chuẩn GLOSSARY §5.5: luôn dùng 'tôi')"
+        }
+      ]
+    },
+    "rom": {
+      "label": "Rom",
+      "faction": "felt",
+      "self": "ta / ông già này / lão già này"
+    },
+    "elsa": {
+      "label": "Elsa",
+      "faction": "villain",
+      "self": "tôi / chị cả (Meili)"
+    },
+    "petelgeuse": {
+      "label": "Petelgeuse",
+      "faction": "villain",
+      "self": "ta"
+    },
+    "regulus": {
+      "label": "Regulus",
+      "faction": "villain",
+      "self": "ta"
+    },
+    "sirius": {
+      "label": "Sirius",
+      "faction": "villain",
+      "self": "tôi / ta"
+    },
+    "capella": {
+      "label": "Capella",
+      "faction": "villain",
+      "self": "ta"
+    },
+    "lye": {
+      "label": "Lye",
+      "faction": "villain",
+      "self": "bọn ta / bọn em"
+    },
+    "roy": {
+      "label": "Roy",
+      "faction": "villain",
+      "self": "bọn ta / bọn em"
+    },
+    "louis": {
+      "label": "Louis",
+      "faction": "villain",
+      "self": "bọn ta / bọn em"
+    },
+    "echidna": {
+      "label": "Echidna",
+      "faction": "witch",
+      "self": "ta"
+    },
+    "shaula": {
+      "label": "Shaula",
+      "faction": "pleiades",
+      "self": "con / em / Shaula"
+    },
+    "reid": {
+      "label": "Reid",
+      "faction": "pleiades",
+      "self": "ta"
+    },
+    "liliana": {
+      "label": "Liliana",
+      "faction": "support",
+      "self": "em / Liliana"
+    },
+    "shion": {
+      "label": "Shion",
+      "faction": "lim",
+      "self": "tôi / Shion",
+      "avoid_self": [
+        {
+          "pattern": "\\bmình\\b",
+          "severity": "warning",
+          "msg": "Shion tự xưng 'mình' (GLOSSARY §5.7: giữ 'tôi'/'Shion')"
+        }
+      ]
+    },
+    "lyra": {
+      "label": "Lyra",
+      "faction": "lim",
+      "self": "tôi"
+    },
+    "alcor": {
+      "label": "Alcor",
+      "faction": "lim",
+      "self": "ta (đối đầu) / tôi (bình tĩnh)"
+    },
+    "tissera": {
+      "label": "Tissera",
+      "faction": "lim",
+      "self": "tôi / Tissera (đùa)"
+    },
+    "melio": {
+      "label": "Melio",
+      "faction": "new_ch",
+      "self": "tôi / ta"
+    },
+    "clara": {
+      "label": "Clara",
+      "faction": "event",
+      "self": "tiểu thư đây / tôi"
+    },
+    "tarco": {
+      "label": "Tarco",
+      "faction": "new_ch",
+      "self": "ta / tôi"
+    },
+    "churro": {
+      "label": "Churro",
+      "faction": "event",
+      "self": "tôi"
+    },
+    "godorov": {
+      "label": "Godorov",
+      "faction": "new_ch",
+      "self": "ta"
+    },
+    "bitter": {
+      "label": "Bitter",
+      "faction": "event",
+      "self": "ta / lão"
+    },
+    "zelga": {
+      "label": "Zelga",
+      "faction": "new_ch",
+      "self": "ta / tôi"
+    },
+    "edouard": {
+      "label": "Edouard",
+      "faction": "event",
+      "self": "tôi"
+    },
+    "madara": {
+      "label": "Madara",
+      "faction": "new_ch",
+      "self": "ta / tôi"
+    },
+    "satella": {
+      "label": "Satella",
+      "faction": "witch",
+      "self": "tôi / em (chân thân)"
+    },
+    "daphne": {
+      "label": "Daphne",
+      "faction": "witch",
+      "self": "Daphne"
+    },
+    "minerva": {
+      "label": "Minerva",
+      "faction": "witch",
+      "self": "tôi / ta"
+    },
+    "typhon": {
+      "label": "Typhon",
+      "faction": "witch",
+      "self": "Typhon"
+    },
+    "carmilla": {
+      "label": "Carmilla",
+      "faction": "witch",
+      "self": "tôi / Carmilla"
+    },
+    "sekhmet": {
+      "label": "Sekhmet",
+      "faction": "witch",
+      "self": "tôi / ta"
+    },
+    "pandora": {
+      "label": "Pandora",
+      "faction": "witch",
+      "self": "tôi / ta"
+    },
+    "theresia": {
+      "label": "Theresia",
+      "faction": "support",
+      "self": "tôi / em (Wilhelm trẻ)"
+    },
+    "ryuzu": {
+      "label": "Ryuzu",
+      "faction": "support",
+      "self": "bà / ta"
+    },
+    "schult": {
+      "label": "Schult",
+      "faction": "support",
+      "self": "em / cháu"
+    },
+    "patrasche": {
+      "label": "Patrasche",
+      "faction": "support",
+      "self": "(không thoại)"
+    },
+    "kadomon": {
+      "label": "Kadomon",
+      "faction": "support",
+      "self": "chú / tôi"
+    },
+    "russell": {
+      "label": "Russell",
+      "faction": "support",
+      "self": "tôi"
+    },
+    "marcos": {
+      "label": "Marcos",
+      "faction": "support",
+      "self": "tôi"
+    },
+    "miklotov": {
+      "label": "Miklotov",
+      "faction": "support",
+      "self": "ta / tôi"
+    },
+    "bordeaux": {
+      "label": "Bordeaux",
+      "faction": "support",
+      "self": "ta / tôi"
+    },
+    "ton": {
+      "label": "Ton",
+      "faction": "minor",
+      "self": "tao / bọn tao"
+    },
+    "chin": {
+      "label": "Chin",
+      "faction": "minor",
+      "self": "tao / bọn tao / tôi"
+    },
+    "kan": {
+      "label": "Kan",
+      "faction": "minor",
+      "self": "tao / bọn tao / tôi"
+    },
+    "lucas": {
+      "label": "Lucas",
+      "faction": "minor",
+      "self": "em / tụi em"
+    },
+    "mild": {
+      "label": "Mild",
+      "faction": "minor",
+      "self": "em / tụi em"
+    },
+    "ketty": {
+      "label": "Ketty",
+      "faction": "minor",
+      "self": "tôi"
+    },
+    "cellboss": {
+      "label": "Đại ca buồng giam",
+      "faction": "minor",
+      "self": "ta / tao"
+    },
+    "bosch": {
+      "label": "Bosch",
+      "faction": "minor",
+      "self": "ta / tao"
+    },
+    "poer": {
+      "label": "Poer",
+      "faction": "minor",
+      "self": "tôi / ta"
+    },
+    "namon": {
+      "label": "Namon",
+      "faction": "minor",
+      "self": "tôi / ta"
+    },
+    "barbaros": {
+      "label": "Barbaros",
+      "faction": "minor",
+      "self": "ta"
+    },
+    "syrah": {
+      "label": "Syrah",
+      "faction": "minor",
+      "self": "tôi"
+    },
+    "sours": {
+      "label": "Sours",
+      "faction": "minor",
+      "self": "tôi"
+    },
+    "bron": {
+      "label": "Bá tước Bron",
+      "faction": "minor",
+      "self": "ta"
+    },
+    "rudal": {
+      "label": "Rudal",
+      "faction": "minor",
+      "self": "tôi / chúng tôi"
+    },
+    "waterfall_boss": {
+      "label": "Thủ lĩnh cướp Thác Nước",
+      "faction": "minor",
+      "self": "tao / bọn tao"
+    },
+    "ravenkill": {
+      "label": "Ravenkill",
+      "faction": "event",
+      "self": "chị / tôi"
+    }
+  },
+  "pairs": [
+    {
+      "speaker": "subaru",
+      "addressee": "felt",
+      "mode": "window_or_direct",
+      "avoid_addr": "\\bcô\\b",
+      "severity": "hint",
+      "msg": "Subaru gọi Felt là 'cô' (GLOSSARY §5.1 & RZ_Subs-v3.txt: ưu tiên 'em' — 'tôi/anh–em')"
+    },
+    {
+      "speaker": "puck",
+      "addressee": "emilia",
+      "mode": "direct",
+      "direct_jp_or_vi": "リア|\\bLia\\b",
+      "require_self_and_addr": ["\\btôi\\b", "\\bem\\b"],
+      "severity": "warning",
+      "msg": "Puck nói với Lia nhưng dùng 'tôi'–'em' (GLOSSARY §5.1: 'bố/ta'–'con')"
+    },
+    {
+      "speaker": "ram",
+      "addressee": "*",
+      "mode": "always",
+      "require_self_and_addr": ["\\b(?:tôi|Ram)\\b", "\\bngươi\\b"],
+      "severity": "warning",
+      "msg": "Ram trộn 'ngươi' với 'tôi'/'Ram' trong cùng câu (GLOSSARY §5.1)"
+    },
+    {
+      "speaker": "emilia",
+      "addressee": "roswaal",
+      "mode": "always",
+      "avoid_vi_literal": "(?:Roswaal-sama|ngài\\s+Roswaal|Bá\\s+tước\\s+Roswaal)",
+      "severity": "warning",
+      "msg": "Emilia dùng kính ngữ cho Roswaal (GLOSSARY §5.1: gọi thẳng tên 'Roswaal')"
+    },
+    {
+      "speaker": "shion",
+      "addressee": "subaru",
+      "mode": "direct",
+      "direct_jp": "スバルさん",
+      "missing_vi_literal": "Subaru-san",
+      "avoid_addr": "\\b(?:anh|cậu)\\b",
+      "severity": "warning",
+      "msg": "Shion lệch 'Subaru-san' (gọi anh/cậu; GLOSSARY §5.7)"
+    },
+    {
+      "speaker": "al",
+      "addressee": "subaru",
+      "mode": "direct",
+      "direct_jp": "スバル",
+      "require_vi_literal": "Subaru",
+      "missing_vi_literal": "\\b(?:bro|người anh em)\\b",
+      "severity": "hint",
+      "msg": "Al gọi thẳng 'Subaru' (GLOSSARY §5.4: ưu tiên 'bro'/'người anh em')"
+    }
+  ],
+  "if_routes": {
+    "description": "Overrides for IF routes & scenario-specific masks (add file IDs or prefixes here when a branch intentionally changes a character's register).",
+    "overrides": [
+      {
+        "id": "arc1_fake_satella",
+        "files": ["ch001_s1003.json", "ch001_s1019.json", "ch001_s1026.json"],
+        "speaker_alias_override": { "サテラ": "emilia" },
+        "note": "Arc 1 fake name: tag Satella is Emilia pretending."
+      },
+      {
+        "id": "if_ayamatsu_pride",
+        "files": [],
+        "disable_rules": [],
+        "note": "Hook for Pride IF (Ayamatsu) where Subaru turns ruthless."
+      },
+      {
+        "id": "if_oboreru_wrath",
+        "files": [],
+        "disable_rules": [],
+        "note": "Hook for Wrath IF (Oboreru)."
+      },
+      {
+        "id": "if_kasaneru_greed",
+        "files": [],
+        "disable_rules": [],
+        "note": "Hook for Greed IF (Kasaneru)."
+      },
+      {
+        "id": "if_aganau_sloth_new2",
+        "files": [],
+        "disable_rules": [],
+        "note": "Hook for New Chapter 2 Aganau IF (ゼロカラアガナウイセカイセイカツ)."
+      },
+      {
+        "id": "if_tsugihagu_gluttony",
+        "files": [],
+        "disable_rules": [],
+        "note": "Hook for Gluttony IF (Tsugihagu)."
+      }
+    ]
+  }
+}

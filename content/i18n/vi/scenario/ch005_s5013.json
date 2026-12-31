@@ -1,0 +1,985 @@
+{
+  "1": {
+    "t": "Kế hoạch tự làm mồi dụ Giáo Phái Phù Thủy của Subaru thành công, cả nhóm hạ gục được Petelgeuse. Vây quanh xác gã…"
+  },
+  "2": {
+    "t": "Trước hang động của Giáo Phái Phù Thủy — Ban trưa"
+  },
+  "3": {
+    "c": "Subaru",
+    "t": "X… xong rồi… nhỉ?"
+  },
+  "4": {
+    "c": "Ferris",
+    "t": "Chết hẳn rồi đấy. Trị liệu sư giỏi nhất vương đô đóng dấu bảo chứng luôn."
+  },
+  "5": {
+    "c": "Subaru",
+    "t": "Thế à…"
+  },
+  "6": {
+    "t": "Đúng là kẻ địch tàn độc, không thể đấu quang minh chính đại được. Thế nhưng—"
+  },
+  "7": {
+    "c": "Subaru",
+    "t": "(Đâu chỉ là tập kích bất ngờ, mà còn là đánh lén…)",
+    "b": [
+      [
+        "Nói với Wilhelm",
+        "Ông Wilhelm, xin lỗi vì đã ép ông làm vậy."
+      ],
+      [
+        "Nói với Mimi",
+        "Xin lỗi em nhé. Lại bắt em làm chuyện như thế."
+      ]
+    ]
+  },
+  "8": {
+    "c": "Mimi",
+    "t": "Hử? Chuyện gì cơ?"
+  },
+  "9": {
+    "c": "Subaru",
+    "t": "Không, đám bị chôn sống chắc cũng chẳng sống nổi đâu…"
+  },
+  "10": {
+    "c": "Mimi",
+    "t": "Tụi Mimi là đồng minh của chính nghĩa! Đã tiêu diệt kẻ xấu rồi đó!"
+  },
+  "11": {
+    "c": "Subaru",
+    "t": "Ừ, ừm… nếu em không bận tâm thì… cũng tốt nhỉ?"
+  },
+  "12": {
+    "c": "Ferris",
+    "t": "Ferri-chan thì chẳng bận tâm đâu. Hơi hèn một chút mà đồng đội bình yên còn hơn là chết vì giữ đạo kỵ sĩ chứ nya."
+  },
+  "13": {
+    "c": "Subaru",
+    "t": "Cậu này, tôi nói ra cũng hơi kỳ nhưng kiểu suy nghĩ đó—"
+  },
+  "14": {
+    "c": "Ferris",
+    "t": "Trong trận Bạch Kình cũng có bao nhiêu người chết rồi. Đã chết thì Ferri-chan… tôi cũng không cứu được nữa."
+  },
+  "15": {
+    "c": "Ferris",
+    "t": "Đừng có tự cao nghĩ rằng chỉ mỗi cậu là không muốn ai chết trong trận này."
+  },
+  "16": {
+    "c": "Subaru",
+    "t": "…Tôi biết rồi."
+  },
+  "17": {
+    "c": "Tivey",
+    "t": "Ừm, hình như chẳng mang theo thứ gì đáng giá đâu ạ."
+  },
+  "18": {
+    "c": "Subaru",
+    "t": "Cứ tỉnh bơ lục lọi ngực áo người chết thế hả, nhóc con…"
+  },
+  "19": {
+    "c": "Tivey",
+    "t": "Không phải nhóc con, em là Tivey. Lục chiến lợi phẩm là quyền lợi đương nhiên mà ạ."
+  },
+  "20": {
+    "c": "Tivey",
+    "t": "…Hử? Cái này là gì vậy?"
+  },
+  "21": {
+    "c": "Subaru",
+    "t": "Đó chắc là quyển sách Petelgeuse gọi là ‘Phúc Âm’ đấy."
+  },
+  "22": {
+    "c": "Tivey",
+    "t": "Miu!"
+  },
+  "23": {
+    "c": "Tivey",
+    "t": "Đây là Phúc Âm sao ạ!? Ái chà, em lỡ chạm vào rồi!"
+  },
+  "24": {
+    "t": "Subaru cười khổ, nhặt quyển sách Tivey vừa ném đi rồi lật trang."
+  },
+  "25": {
+    "c": "Subaru",
+    "t": "Không đọc được… có ai đọc được không?",
+    "b": [
+      [
+        "Ferris",
+        "Ferris, cậu đọc được cái này không?"
+      ],
+      [
+        "Wilhelm",
+        "Ông Wilhelm, ông có đọc được không?"
+      ]
+    ]
+  },
+  "26": {
+    "c": "Wilhelm",
+    "t": "Subaru-dono, lão nghĩ tốt nhất nên đốt ngay đi."
+  },
+  "27": {
+    "c": "Subaru",
+    "t": "Ngay cả ông Wilhelm cũng cảnh giác đến thế cơ à."
+  },
+  "28": {
+    "c": "Wilhelm",
+    "t": "‘Phúc Âm’ là tín vật của tín đồ Giáo Phái Phù Thủy. Nó giống như kinh thánh của bọn chúng vậy."
+  },
+  "29": {
+    "c": "Subaru",
+    "t": "Kinh thánh…?"
+  },
+  "30": {
+    "c": "Ferris",
+    "t": "Nghe đồn nó được gửi tới cho những ai có tiềm năng gia nhập Giáo Phái Phù Thủy. Và một khi đã nhận được—"
+  },
+  "31": {
+    "c": "Ferris",
+    "t": "Ôi chao kỳ diệu thay, một tín đồ ngoan đạo ra đời luôn đấy nya."
+  },
+  "32": {
+    "c": "Subaru",
+    "t": "Câu chuyện sặc mùi đáng ngờ kiểu gì thế…"
+  },
+  "33": {
+    "c": "Subaru",
+    "t": "…Thôi cứ giữ lại phòng thân đã. Biết đâu giải mã được lại rõ chân tướng Giáo Phái Phù Thủy thì sao."
+  },
+  "34": {
+    "t": "Cậu giữ lại với chút kỳ vọng như thế—"
+  },
+  "35": {
+    "t": "nhưng ba người kia nhìn cậu nhét sách vào ngực áo bằng ánh mắt đầy nghi hoặc, như đang nhìn kẻ không biết sợ là gì."
+  },
+  "36": {
+    "c": "Mimi",
+    "t": "Này này."
+  },
+  "37": {
+    "c": "Mimi",
+    "t": "Địch bên này diệt sạch rồi, chẳng phải nên đi xem mọi người bên kia diệt xong chưa à?"
+  },
+  "38": {
+    "c": "Subaru",
+    "t": "Trái ngược hẳn vẻ ngoài đáng yêu, lời em nói bạo lực thật đấy…"
+  },
+  "39": {
+    "c": "Mimi",
+    "t": "Hì hì, khen đáng yêu làm em ngại ghê!"
+  },
+  "40": {
+    "c": "Wilhelm",
+    "t": "Nhóm thuộc hạ Petelgeuse gọi là ‘Đầu Ngón Tay’ tổng cộng có 10 nhóm nhỉ…"
+  },
+  "41": {
+    "c": "Tivey",
+    "t": "Một nhóm chắc bị chôn vùi dưới kia rồi ạ."
+  },
+  "42": {
+    "c": "Mimi",
+    "t": "10 trừ 1 còn 9! Còn lại 9 nhóm đó!"
+  },
+  "43": {
+    "c": "Wilhelm",
+    "t": "Vậy thì đi thôi."
+  },
+  "44": {
+    "c": "Subaru",
+    "t": "…Nhưng mà, gã chết thật rồi chứ?",
+    "b": [
+      [
+        "Hồi sinh được à?",
+        "Chỉ sợ vừa rời mắt là gã lại sống dậy…"
+      ],
+      [
+        "Chết rồi",
+        "Chết rồi… hẳn là chết rồi. Chắc chắn chết rồi… nhỉ?"
+      ]
+    ]
+  },
+  "45": {
+    "c": "Ferris",
+    "t": "Gì mà đa nghi thế nya! Đi nhanh nào. Vẫn còn nhiều việc phải làm mà."
+  },
+  "46": {
+    "c": "Subaru",
+    "t": "Ừ, ừm, phải nhỉ. …Đúng rồi đấy."
+  },
+  "47": {
+    "c": "Subaru",
+    "t": "Chỉ sợ nhỡ vừa quay đi gã lại sống dậy!?"
+  },
+  "48": {
+    "c": "Mimi",
+    "t": "Trời ạ! Nếu anh lo thế thì để chắc ăn nha!"
+  },
+  "49": {
+    "t": "Bằng Ma Pháp của Mimi, thi thể Petelgeuse nổ tung cùng cả tấm bia mộ. Giờ thì ‘Lười Biếng’ Petelgeuse thực sự đã tan thành từng mảnh."
+  },
+  "50": {
+    "t": "Trong rừng — Ban trưa"
+  },
+  "51": {
+    "c": "Julius",
+    "t": "Bên tôi đã hạ được 2 ‘Đầu Ngón Tay’. Có vài tên tín đồ khá tay nghề nhưng không sao. Đều giải quyết êm đẹp cả."
+  },
+  "52": {
+    "t": "Julius đón nhóm Subaru vừa hạ xong Petelgeuse quay lại bằng nụ cười điềm đạm."
+  },
+  "53": {
+    "c": "Subaru",
+    "t": "Bên anh suôn sẻ là tốt rồi."
+  },
+  "54": {
+    "c": "Julius",
+    "t": "Nhìn vẻ mặt đó thì bên cậu cũng mang tin vui về rồi."
+  },
+  "55": {
+    "c": "Subaru",
+    "t": "Ừ, Petelgeuse bị hạ gục rồi."
+  },
+  "56": {
+    "c": "Mimi",
+    "t": "Anh trai lo xa lắm nên giết xong còn cho nổ bùm thêm phát nữa, tan xác luôn! Tan xác luôn!"
+  },
+  "57": {
+    "c": "Ricardo",
+    "t": "Thế thì phần còn lại chỉ việc quét sạch tàn dư thôi."
+  },
+  "58": {
+    "c": "Ricardo",
+    "t": "Không xong sớm là tiểu thư thành bà lão mất, phải nhanh tay mới được…"
+  },
+  "59": {
+    "c": "Ricardo",
+    "t": "À, đó là câu đùa tủ của tôi đấy."
+  },
+  "60": {
+    "c": "Julius",
+    "t": "Sắp tới còn phải hội quân với đoàn xe rồng cậu sắp xếp nữa. Đừng quên chuyện đó."
+  },
+  "61": {
+    "t": "Đó là đoàn xe rồng của các thương nhân quanh đây được gom lại để sơ tán nhóm Emilia."
+  },
+  "62": {
+    "c": "Julius",
+    "t": "Chắc khó mà cho đám thương nhân đó đi cùng đội chinh phạt. Cứ theo thỏa thuận đưa họ vào làng chuẩn bị sơ tán cũng được."
+  },
+  "63": {
+    "c": "Julius",
+    "t": "Trong trường hợp đó, nên tính toán để tránh ồ ạt kéo vào gây hỗn loạn. Cậu thấy sao?"
+  },
+  "64": {
+    "c": "Subaru",
+    "t": "Thấy sao… là chuyện gì cơ?"
+  },
+  "65": {
+    "c": "Julius",
+    "t": "Tôi nghĩ nếu có người quen mặt ở cả làng lẫn dinh thự đi cùng thì sẽ đỡ rối loạn vô ích."
+  },
+  "66": {
+    "t": "Trước lời gợi ý vòng vo của Julius, Subaru cắn môi nén lại cảm xúc."
+  },
+  "67": {
+    "t": "Lý lẽ của Julius rất rõ ràng và đơn giản. Lúc này Subaru đã có đủ lý do chính đáng để quay về dinh thự."
+  },
+  "68": {
+    "t": "Xét về trách nhiệm giải thích thì cậu đúng là người nên về dinh thự làm sứ giả nhất. Thế nhưng—"
+  },
+  "69": {
+    "c": "Subaru",
+    "t": "Đừng có nhập nhằng công tư. Tôi vẫn còn việc phải làm ở đây."
+  },
+  "70": {
+    "c": "Subaru",
+    "t": "Dù làm gì đi nữa, quá khứ cũng chẳng thay đổi. Những chuyện mình đã gây ra không tự biến mất được."
+  },
+  "71": {
+    "c": "Subaru",
+    "t": "Đó là điều cô Anastasia từng nói với tôi. Nghe hơi phũ nhưng… tôi thấy đúng thật."
+  },
+  "72": {
+    "c": "Subaru",
+    "t": "Trong đống ‘những gì tôi đã tích lũy’, chứa cả mấy trò ngu ngốc tôi từng làm."
+  },
+  "73": {
+    "c": "Subaru",
+    "t": "Nên chuyện tôi gây ra không thể cứ nửa chừng mà bỏ qua dễ dàng được."
+  },
+  "74": {
+    "t": "Thực ra câu nói đó cậu nghe ở vòng lặp trước. Nhưng dù chẳng ai nhớ, Subaru vẫn nhớ và không được phép quên."
+  },
+  "75": {
+    "c": "Subaru",
+    "t": "Vì thế dù có quay về cũng phải dọn sạch vấn đề… diệt hết đám Giáo Phái Phù Thủy trong rừng đã."
+  },
+  "76": {
+    "c": "Julius",
+    "t": "Nếu cậu nói thế thì cứ làm vậy đi. Vốn dĩ có thêm sức của cậu vẫn lợi hơn."
+  },
+  "77": {
+    "c": "Julius",
+    "t": "Cùng tiêu diệt nốt đám ‘Đầu Ngón Tay’ còn lại rồi đón chiến thắng nhé."
+  },
+  "78": {
+    "c": "Ferris",
+    "t": "Vậy thì Subaru-kyun làm mồi đi nào! Tỏa mùi ra đi! Hít vào—thở ra—"
+  },
+  "79": {
+    "c": "Mimi",
+    "t": "Thở ra—thở ra—thở ra!"
+  },
+  "80": {
+    "c": "Subaru",
+    "t": "Khoan đã! Đừng có bắt người ta làm trò vô lý thế!"
+  },
+  "81": {
+    "c": "Subaru",
+    "t": "Cơ mà… nghĩ đến chuyện giải quyết xong là lại thành đối thủ với đám này…"
+  },
+  "82": {
+    "c": "Julius",
+    "t": "Lo xa tới tận lúc đó cơ à, cậu rảnh quá nhỉ."
+  },
+  "83": {
+    "c": "Subaru",
+    "t": "Tôi sai rồi. Tại mọi thứ suôn sẻ quá mức nên hơi mất cảnh giác—"
+  },
+  "84": {
+    "t": "Subaru chợt nhận ra—một luồng khí đen kịt."
+  },
+  "85": {
+    "t": "Sự tồn tại của những bàn tay đen tuyền lặng lẽ len qua kẽ lá đang rình rập tiến lại gần."
+  },
+  "86": {
+    "c": "Subaru",
+    "t": "CÚI XUỐNG!!"
+  },
+  "87": {
+    "t": "Nhóm chủ lực của Wilhelm phản ứng ngay tức khắc, né được đòn đánh vô hình. Nhưng những người khác thì—"
+  },
+  "88": {
+    "t": "Tất cả đều chết. Bị lực bóp của ‘bàn tay’ nghiền nát, nhiều sinh mạng tắt lịm ngay trước mắt Subaru không chút thương xót."
+  },
+  "89": {
+    "c": "Ricardo",
+    "t": "Cái gì thế!? Chuyện gì đang xảy ra vậy!"
+  },
+  "90": {
+    "c": "Subaru",
+    "t": "‘Bàn tay Vô hình’! Petelgeuse chết rồi mà ai đang…!?"
+  },
+  "91": {
+    "t": "Ngay sau đó. Cậu đã bất cẩn. Mải để ý xung quanh mà lơ là bản thân."
+  },
+  "92": {
+    "t": "Cậu không nhận ra một cánh tay đang lén bò tới từ phía sau. Nó tóm chặt lấy cổ chân cậu, rồi—"
+  },
+  "93": {
+    "c": "???",
+    "t": "Ôi—não ta run… rẩy."
+  },
+  "94": {
+    "c": "Nữ tín đồ Giáo Phái Phù Thủy",
+    "t": "Não ta—"
+  },
+  "95": {
+    "c": "Nữ tín đồ Giáo Phái Phù Thủy",
+    "t": "run… rẩy!"
+  },
+  "96": {
+    "c": "Subaru",
+    "t": "…Cái quái gì thế này, ngươi là ai…?"
+  },
+  "97": {
+    "c": "Subaru",
+    "t": "…C… cái gì thế… ngươi là… của Petelgeuse…"
+  },
+  "98": {
+    "c": "Nữ tín đồ Giáo Phái Phù Thủy",
+    "t": "Ta là ‘Đầu Ngón Tay’ desu!"
+  },
+  "99": {
+    "t": "‘Bàn tay Vô hình’ quấn chặt quanh người Subaru như rắn, siết chặt đến ken két…"
+  },
+  "100": {
+    "c": "Subaru",
+    "t": "Hự… thả… ra…!"
+  },
+  "101": {
+    "c": "Nữ tín đồ Giáo Phái Phù Thủy",
+    "t": "Ta là ‘Đầu Ngón Tay’! Ta là kẻ báo đáp sự sủng ái! Là sứ đồ trung thành và cần mẫn thực thi thử thách theo dẫn dắt của tình yêu!"
+  },
+  "102": {
+    "t": "Vẻ hung tợn và điên cuồng đó. Hành vi như kẻ lên cơn cùng những lời chửi rủa lặp đi lặp lại—"
+  },
+  "103": {
+    "t": "Không chỉ điều khiển cùng một Quyền Năng. Giữa ả phụ nữ và Petelgeuse có quá nhiều điểm chung không thể làm ngơ."
+  },
+  "104": {
+    "c": "Subaru",
+    "t": "Hự… bản sao à…? Bản sao của Petelgeuse…?"
+  },
+  "105": {
+    "c": "Subaru",
+    "t": "Nếu đúng thế thì… đâu còn dừng ở mức tồi tệ nữa…!"
+  },
+  "106": {
+    "c": "Nữ tín đồ Giáo Phái Phù Thủy",
+    "t": "Sự sủng ái ngươi khoác trên mình không thể sánh với tín đồ tầm thường, nó ngang hàng Đại Tội Giám Mục desu! Ta vô cùng bất mãn, bất phục, khó chịu, phi lý nhưng—"
+  },
+  "107": {
+    "c": "Nữ tín đồ Giáo Phái Phù Thủy",
+    "t": "chính điều đó là bằng chứng cho thấy ngươi là ‘Ngạo Mạn’!"
+  },
+  "108": {
+    "c": "Subaru",
+    "t": "Đừng bắt tôi… nói lại nữa… tôi đâu phải ‘Ngạo Mạn’… đến quyển sách quà gia nhập còn chưa nhận được đây này…!"
+  },
+  "109": {
+    "c": "Nữ tín đồ Giáo Phái Phù Thủy",
+    "t": "Thật ngoan cố desu! Nhưng ngươi cũng sẽ sớm ngoan ngoãn thôi…"
+  },
+  "110": {
+    "t": "Gương mặt hung ác của ả đang cong lên thích thú—nhưng vừa theo phản xạ thò tay vào ngực áo, lời ả đột ngột tắt bặt, nét mặt cũng cứng đờ."
+  },
+  "111": {
+    "c": "Nữ tín đồ Giáo Phái Phù Thủy",
+    "t": "…Phúc Âm!"
+  },
+  "112": {
+    "c": "Nữ tín đồ Giáo Phái Phù Thủy",
+    "t": "Dẫn dắt tình yêu của ta! Phúc Âm giúp kẻ thấp kém này báo đáp sự sủng ái! Thế mà giờ nó không có trong tay ta!!"
+  },
+  "113": {
+    "c": "Nữ tín đồ Giáo Phái Phù Thủy",
+    "t": "Là ngươi sao! Ngươi, ngươi, ngươi—ngươi đã cướp mất nó sao!!"
+  },
+  "114": {
+    "t": "‘Bàn tay Vô hình’ đang siết lấy Subaru bỗng tăng thêm lực. Lâu rồi cậu mới cảm nhận cái chết gần đến thế."
+  },
+  "115": {
+    "c": "Subaru",
+    "t": "Hự… ư…!!"
+  },
+  "116": {
+    "t": "Ngay trước khoảnh khắc cơ thể Subaru bị xé nát—"
+  },
+  "117": {
+    "t": "Cậu nhìn thấy. Trước mắt hiện ra một khối ánh sáng đỏ đang lập lòe."
+  },
+  "118": {
+    "c": "Subaru",
+    "t": "Cái gì…"
+  },
+  "119": {
+    "c": "Nữ tín đồ Giáo Phái Phù Thủy",
+    "t": "Tinh Linh—!!"
+  },
+  "120": {
+    "t": "Ánh sáng bùng nổ làm lòa trắng cả mắt Subaru lẫn ả đàn bà kia."
+  },
+  "121": {
+    "t": "Cơn đau như kim châm vào võng mạc khiến nước mắt trào ra. Ngay lúc cậu đưa tay che mặt—vòng siết lỏng ra, cậu bị hất văng."
+  },
+  "122": {
+    "c": "Subaru",
+    "t": "Khặc…!"
+  },
+  "123": {
+    "t": "Một bàn tay đen lao vun vút ngang qua đầu cậu lúc cậu còn đang cố xem tình hình. Cậu rùng mình trước đòn đánh có thể thổi bay cả đầu nếu trúng."
+  },
+  "124": {
+    "t": "Ả cuồng tín ôm mặt nhưng vẫn vung loạn xạ vô số ma thủ, bất chấp xung quanh."
+  },
+  "125": {
+    "c": "Nữ tín đồ Giáo Phái Phù Thủy",
+    "t": "Tinh Linh…! Đồ Tinh Linh!!"
+  },
+  "126": {
+    "t": "Có vẻ ả cay cú lắm vì bị chơi khăm nên trút hết căm thù lên Tinh Linh. Nhưng—"
+  },
+  "127": {
+    "t": "cơn thịnh nộ ấy chỉ phá nát cây rừng chứ chẳng làm xước nổi Tinh Linh dù chỉ một vết."
+  },
+  "128": {
+    "t": "Thế nhưng cơn điên và ‘Bàn tay Vô hình’ của ả cuối cùng cũng hướng về phía Subaru."
+  },
+  "129": {
+    "c": "Mimi",
+    "t": "Oa—!"
+  },
+  "130": {
+    "c": "Tivey",
+    "t": "Hya—!!"
+  },
+  "131": {
+    "t": "Hai tiếng gầm thổi bay cả ‘bàn tay’ đang lao tới Subaru lẫn đám cây bên cạnh."
+  },
+  "132": {
+    "t": "Hai người họ không nhìn thấy ‘bàn tay’ đó, có lẽ chỉ đoán tình hình qua ánh mắt và nét mặt của Subaru."
+  },
+  "133": {
+    "t": "Mặt khác, ả đàn bà tránh được đòn đánh úp đã kịp lấy lại tinh thần."
+  },
+  "134": {
+    "c": "Nữ tín đồ Giáo Phái Phù Thủy",
+    "t": "Chỉ có bấy nhiêu thôi sao! Vậy thì thất vọng! Chán nản! Tuyệt vọng! Các ngươi lười biếng quá desu!"
+  },
+  "135": {
+    "t": "Không. Cơn mưa đất đá bị tiếng gầm thổi tung chỉ là bước đệm để làm lộ hình dáng của ‘Bàn tay Vô hình’."
+  },
+  "136": {
+    "t": "Đòn đánh thật sự không đến từ Mimi hay Tivey, mà từ người đàn ông này—"
+  },
+  "137": {
+    "c": "Nữ tín đồ Giáo Phái Phù Thủy",
+    "t": "Sự sống đang trào ra, máu cạn rồi… nhịp đập cần mẫn nâng đỡ mạng sống ta đang ngừng lại, tan biến… ôi, não ta… run…"
+  },
+  "138": {
+    "t": "Chỉ kịp trăn trối bấy nhiêu, hơi thở ả tắt hẳn."
+  },
+  "139": {
+    "t": "Cứ ngỡ đã hạ được Petelgeuse, nhóm Subaru lại phải chịu tổn thất nặng nề. Cậu không thể ngừng tự trách bản thân…"
+  },
+  "140": {
+    "t": "Sâu trong rừng — Ban trưa"
+  },
+  "141": {
+    "c": "Ferris",
+    "t": "…Vậy là tên ‘Lười Biếng’ tụi mình hạ lúc đầu chỉ là kẻ thế thân, còn ả này mới là bản gốc à…?"
+  },
+  "142": {
+    "c": "Julius",
+    "t": "Không… có khi đây chẳng phải chuyện ai là thật ai là giả đâu…"
+  },
+  "143": {
+    "c": "Wilhelm",
+    "t": "Ý cậu là có nhiều Đại Giám Mục ‘Lười Biếng’ cùng tồn tại?"
+  },
+  "144": {
+    "c": "Julius",
+    "t": "Hoặc cả trăm kẻ gồm cả ‘Đầu Ngón Tay’ cộng lại mới là Đại Tội Giám Mục ‘Lười Biếng’…"
+  },
+  "145": {
+    "t": "Subaru chỉ nghe lời nhóm Julius như người mất hồn. Điều cậu bận tâm lúc này là—"
+  },
+  "146": {
+    "c": "Subaru",
+    "t": "Tôi đã lôi họ vào…"
+  },
+  "147": {
+    "c": "Subaru",
+    "t": "…Nếu tôi nhận ra sớm hơn thì đã ngăn được rồi. Chính tôi là người biết rõ năng lực đó thế nào mà—"
+  },
+  "148": {
+    "t": "Nỗi hối hận lấp đầy tâm trí. Cơn dằn vặt như thiêu đốt ruột gan."
+  },
+  "149": {
+    "c": "Wilhelm",
+    "t": "Subaru-dono."
+  },
+  "150": {
+    "c": "Wilhelm",
+    "t": "Có lẽ trong đầu cậu lúc này đang ngổn ngang đủ thứ suy nghĩ. Chắc hẳn không có cảm xúc nào là dễ chịu cả."
+  },
+  "152": {
+    "c": "Wilhelm",
+    "t": "…Nhưng dù có vô duyên đến mấy, lão vẫn xin phép được nói."
+  },
+  "153": {
+    "c": "Wilhelm",
+    "t": "Hãy chiến đấu đi."
+  },
+  "154": {
+    "c": "Wilhelm",
+    "t": "Dù có hối hận, dù có bị dằn vặt vùi dập, hãy chiến đấu đi. Nếu đã tự định rằng mình sẽ chiến đấu, sẽ phản kháng, thì hãy dốc toàn tâm toàn lực mà chiến đấu."
+  },
+  "155": {
+    "c": "Wilhelm",
+    "t": "Đừng bỏ cuộc dù chỉ một giây, một khoảnh khắc, một sát na; hãy điên cuồng bám lấy chiến thắng trước mắt. Nếu còn đứng dậy được, nếu ngón tay còn cử động được,"
+  },
+  "156": {
+    "c": "Wilhelm",
+    "t": "nếu răng nanh chưa gãy, hãy đứng lên mà chiến đấu."
+  },
+  "157": {
+    "c": "Wilhelm",
+    "t": "Hãy chiến đấu đi—"
+  },
+  "158": {
+    "t": "Lời ấy giống hệt những gì Wilhelm từng nói với Subaru trước kia."
+  },
+  "159": {
+    "t": "Trong sân vườn dinh thự Crusch, trước Subaru vừa bị đánh ngã bằng kiếm gỗ, Wilhelm đã nói về tâm thế chiến đấu."
+  },
+  "160": {
+    "t": "Lúc đó Wilhelm gọi Subaru là ‘kẻ không có ý định trở nên mạnh mẽ’."
+  },
+  "161": {
+    "t": "Sự thật là cậu đã không đối diện nghiêm túc với ông."
+  },
+  "162": {
+    "t": "Nhưng lúc đó và bây giờ đã khác. Cậu cảm thấy ông nói ra vì một tâm tình hoàn toàn khác."
+  },
+  "163": {
+    "c": "Subaru",
+    "t": "Ông bảo tôi hãy mạnh lên sao?"
+  },
+  "164": {
+    "c": "Wilhelm",
+    "t": "Không. Hãy giữ mình mạnh mẽ."
+  },
+  "165": {
+    "t": "Wilhelm nói xong liền hất cằm về phía Subaru đang choáng ngợp. Đưa mắt nhìn theo—"
+  },
+  "166": {
+    "t": "ánh nhìn của mọi người ở đây đều đang hướng về phía cậu."
+  },
+  "167": {
+    "t": "Cảm giác như họ đang bảo rằng đừng tự cho là mình phải chiến đấu một mình."
+  },
+  "168": {
+    "t": "Đám mây u ám trong đầu Subaru tan biến nhanh chóng."
+  },
+  "169": {
+    "t": "Cậu đã lầm tưởng mình phải tự lo liệu, tự đối phó, tự chiến đấu tất cả một mình."
+  },
+  "170": {
+    "t": "Giờ đây nhờ có mọi người, tay chân cậu đã ngừng run."
+  },
+  "171": {
+    "t": "Cậu đã có thể nghĩ rằng mình sẽ chiến đấu."
+  },
+  "172": {
+    "c": "Wilhelm",
+    "t": "Ta lên đường chứ?"
+  },
+  "173": {
+    "c": "Subaru",
+    "t": "Ừ, đi thôi."
+  },
+  "174": {
+    "c": "Subaru",
+    "t": "Hãy cho tôi mượn trí tuệ và sức mạnh của mọi người."
+  },
+  "175": {
+    "t": "‘Cái chết’ không hề nhẹ nhõm hơn. Nó vẫn nặng nề như cũ. Miễn còn hiểu được điều đó, hãy ngẩng cao đầu mà chống trả."
+  },
+  "176": {
+    "t": "Lại cất bước lên đường, trận chiến của Natsuki Subaru bắt đầu."
+  },
+  "177": {
+    "t": "Cuộc chiến của nhóm Natsuki Subaru vẫn còn tiếp diễn."
+  },
+  "178": {
+    "t": "Con đường dẫn tới lãnh địa Mathers — Ban trưa"
+  },
+  "179": {
+    "t": "Hội quân cùng đồng đội còn ở lại trận địa, cả nhóm bắt đầu bàn phương hướng tiếp theo."
+  },
+  "180": {
+    "t": "Sự tồn tại của Đại Tội Giám Mục ‘Lười Biếng’ vẫn là bức tường cao chắn ngang trước mặt đoàn chinh phạt."
+  },
+  "181": {
+    "c": "Ferris",
+    "t": "Trước hết là báo cáo kết quả khám nghiệm xác tên ‘Lười Biếng’ thứ hai."
+  },
+  "182": {
+    "c": "Ferris",
+    "t": "Tín đồ Giáo Phái Phù Thủy tên nào cũng cài sẵn ma thạch tự sát trong người, nhưng ngoài thứ đó ra—"
+  },
+  "183": {
+    "c": "Ferris",
+    "t": "xác tên ‘Lười Biếng’ thứ hai có điểm hơi khác những xác còn lại. Có dấu vết của một thuật thức kỳ lạ khác."
+  },
+  "184": {
+    "c": "Subaru",
+    "t": "Thứ được cấy vào đó là cơ chế của Quyền Năng à?"
+  },
+  "185": {
+    "c": "Ferris",
+    "t": "Tới đó thì Ferri-chan chịu nya."
+  },
+  "186": {
+    "c": "Ferris",
+    "t": "Nhưng nghĩ tới chuyện có kẻ được xử lý đặc biệt thì khó mà không nghi nó dính tới sức mạnh quái dị của Đại Tội Giám Mục."
+  },
+  "187": {
+    "c": "Subaru",
+    "t": "Vậy thì vấn đề là ngoài hai tên ‘Lười Biếng’ đó ra, còn bao nhiêu tên nữa."
+  },
+  "188": {
+    "c": "Julius",
+    "t": "Hiện tại là hai, nhưng nghĩ thế là hết thì cực kỳ nguy hiểm."
+  },
+  "189": {
+    "c": "Julius",
+    "t": "Tệ nhất thì phải coi tất cả những kẻ gọi là ‘Đầu Ngón Tay’ đều có khả năng là ‘Lười Biếng’."
+  },
+  "190": {
+    "c": "Subaru",
+    "t": "Có bao nhiêu ngón thì có bấy nhiêu ‘Lười Biếng’, và Petelgeuse cũng chỉ là một trong số đó à."
+  },
+  "191": {
+    "c": "Julius",
+    "t": "Nếu tối đa có mười tên, mỗi cứ điểm bố trí một ‘Lười Biếng’ thì…"
+  },
+  "192": {
+    "c": "Julius",
+    "t": "có lẽ trước giờ cả đội may mắn xử lý kịp trước khi chúng có cơ hội phản công. Nghe hơi lạc quan thật."
+  },
+  "193": {
+    "c": "Ferris",
+    "t": "Còn lại ba cứ điểm, tức ba ‘ngón tay’… chắc nên nghĩ là còn tới ba tên nữa nha."
+  },
+  "194": {
+    "t": "Và khả năng tệ nhất phải tính đến lúc này là—"
+  },
+  "195": {
+    "c": "Subaru",
+    "t": "Mục tiêu bị tấn công tiếp theo là—",
+    "b": [
+      [
+        "Nhóm Emilia",
+        "Là Emilia và dân làng. Bắt đầu sơ tán dinh thự và làng ngay. Càng sớm càng tốt—"
+      ],
+      [
+        "Chúng ta",
+        "Là chúng ta. Rời khỏi đây ngay thôi. Lúc nào bị nhắm tới cũng chẳng lạ."
+      ]
+    ]
+  },
+  "196": {
+    "c": "Subaru",
+    "t": "Tên ‘Lười Biếng’ thứ hai đã phục kích sẵn chúng ta. Chúng đã phát hiện ta ở đâu đó rồi."
+  },
+  "197": {
+    "c": "Ricardo",
+    "t": "Nghĩa là tên thứ ba làm y hệt cũng chẳng lạ gì. Về quân số ta áp đảo nên vẫn đánh trả được thôi, cơ mà…"
+  },
+  "198": {
+    "c": "Subaru",
+    "t": "Nếu lại bị tập kích bất ngờ thì không tránh khỏi thương vong, mà lúc ta bị cầm chân mà Emilia với dân làng bị nhắm tới thì công cốc hết."
+  },
+  "199": {
+    "c": "Subaru",
+    "t": "Hiện giờ Giáo Phái Phù Thủy vẫn chưa biết đồng bằng đang trống trơn."
+  },
+  "200": {
+    "c": "Subaru",
+    "t": "Ta có thể cho nhóm Emilia lên xe rồng, đường đường chính chính rút theo đường lớn."
+  },
+  "201": {
+    "c": "Ferris",
+    "t": "Đưa Emilia-sama đi rồi, không còn vướng bận hậu phương thì sẽ tập trung diệt Giáo Phái Phù Thủy được. Đánh trận mà cứ mang điểm yếu mệt lắm nya."
+  },
+  "202": {
+    "c": "Subaru",
+    "t": "Nghe chói tai ghê. Nhưng đúng là thế."
+  },
+  "203": {
+    "c": "Subaru",
+    "t": "Xin lỗi. Cứ để cậu phải lo lắng đủ chuyện cho tôi."
+  },
+  "204": {
+    "c": "Ferris",
+    "t": "…Tự dưng bị gì thế? Ăn nhầm thứ gì lạ à? Có cần trị không?"
+  },
+  "205": {
+    "c": "Subaru",
+    "t": "Đừng đánh trống lảng nữa. Cậu từng nói rồi còn gì, không muốn ai chết đâu chỉ có mỗi mình tôi."
+  },
+  "206": {
+    "c": "Subaru",
+    "t": "Có khi tôi nói cũng chẳng ích gì, nhưng nhờ cậu mà tôi được giúp nhiều lắm. Nói thật đấy."
+  },
+  "207": {
+    "c": "Ferris",
+    "t": "Thôi đi nya. Chính tôi là người rõ nhất mình vô dụng cỡ nào."
+  },
+  "208": {
+    "c": "Ferris",
+    "t": "Để chết mất 11 người, còn chẳng ngăn nổi địch tự sát. …Chỉ được cái miệng."
+  },
+  "209": {
+    "c": "Subaru",
+    "t": "Nhưng cậu cứu được một người. Nhờ cậu mà người đó không phải chết."
+  },
+  "210": {
+    "c": "Subaru",
+    "t": "Sự tồn tại của cậu lớn hơn cậu nghĩ nhiều đấy. Nghiêm túc luôn."
+  },
+  "211": {
+    "c": "Ferris",
+    "t": "…Gì thế. Thấy Ferri-chan đáng yêu nên định tán tỉnh à? Cậu chuyển hệ sang thích con trai rồi sao?"
+  },
+  "212": {
+    "c": "Subaru",
+    "t": "Chuyển hệ gì, tán tỉnh gì chứ!? Tôi đang nói nghiêm túc mà!?"
+  },
+  "213": {
+    "t": "Nhưng rồi Ferris cũng khẽ mỉm cười, thở hắt ra một hơi dài."
+  },
+  "214": {
+    "c": "Ferris",
+    "t": "Subaru-kyun nên sớm làm hòa với Julius đi. Thật đấy."
+  },
+  "215": {
+    "c": "Subaru",
+    "t": "Sớm gì nữa… chuyện cãi vã tôi cho qua rồi. Cậu cũng thấy đấy thôi?"
+  },
+  "216": {
+    "c": "Ferris",
+    "t": "Chỉ là tạm thời thôi đúng không. Trong thâm tâm cậu vẫn còn phản kháng vô thức."
+  },
+  "217": {
+    "c": "Ferris",
+    "t": "Julius đáng tin lắm đấy. Dù công nhận là hơi khó gần với khó hiểu thật."
+  },
+  "218": {
+    "c": "Subaru",
+    "t": "Phản kháng vô thức với anh ta… à."
+  },
+  "219": {
+    "c": "Ferris",
+    "t": "Nào, nhanh lên."
+  },
+  "220": {
+    "c": "Subaru",
+    "t": "…Biết rồi mà!"
+  },
+  "221": {
+    "t": "Cách đó một quãng thấy bóng lưng người đàn ông kia. Ferris nói đúng. Điều đó Subaru cũng hiểu."
+  },
+  "222": {
+    "t": "Subaru gọi với theo bóng lưng Julius…"
+  },
+  "223": {
+    "c": "Subaru",
+    "t": "À… thì, này. Có chuyện tôi vẫn phải nói lại với anh…"
+  },
+  "224": {
+    "t": "Vì ngượng nên cậu chẳng dám nhìn Julius, lắp bắp mở lời thật cẩn trọng—"
+  },
+  "225": {
+    "t": "Đúng lúc đó, một cơn gió nhẹ thổi qua. Một cánh hoa chao lượn giữa không trung cùng mùi hương thoang thoảng. Subaru chợt phân tâm trong giây lát—"
+  },
+  "226": {
+    "t": "Khi định thần lại, xung quanh chẳng còn một ai. Hàng dài Địa Long biến mất, chỉ còn mình cậu trơ trọi."
+  },
+  "227": {
+    "c": "Subaru",
+    "t": "Cái—!?"
+  },
+  "228": {
+    "c": "Julius",
+    "t": "…Thật lòng thì nếu cậu không nói trước, tôi cũng định đề xuất."
+  },
+  "229": {
+    "c": "Julius",
+    "t": "Giờ việc loại bỏ mối đe dọa lớn nhất là ‘Lười Biếng’ đã trở nên bất định, điều đáng lo nhất là mục đích thực sự của chúng—"
+  },
+  "230": {
+    "c": "Julius",
+    "t": "làm hại Emilia-sama và dân làng."
+  },
+  "234": {
+    "c": "Subaru",
+    "t": "Sao mà suôn sẻ thế được… là tôi đấy nhé? Anh nghĩ trước giờ tôi cố gắng đến đâu rồi bị phản bội hết lần này đến lần khác hả."
+  },
+  "235": {
+    "c": "Subaru",
+    "t": "Suôn sẻ đến thế này… kiểu gì chẳng có cái bẫy nào đó…"
+  },
+  "236": {
+    "c": "Ferris",
+    "t": "Này! Đừng có chìa sang đây bừa bãi nya! Subaru-kyun cũng đừng làm chuyện ngu ngốc như đọc thử ‘Phúc Âm’ đấy!"
+  },
+  "237": {
+    "c": "Subaru",
+    "t": "Quyển sách này nguy hiểm tới mức đó à…"
+  },
+  "238": {
+    "c": "Wilhelm",
+    "t": "Khó làm vậy sao?"
+  },
+  "239": {
+    "c": "Subaru",
+    "t": "Đánh lén chém từ sau lưng, với kỵ sĩ thì tệ nhất còn gì?"
+  },
+  "240": {
+    "c": "Wilhelm",
+    "t": "Đó là thứ đạo kỵ sĩ vốn đã mai một rồi. Cậu không cần bận tâm đâu."
+  },
+  "241": {
+    "c": "Subaru",
+    "t": "Nhưng người dựa vào ông để kéo ông vào vụ đánh lén là tôi mà."
+  },
+  "45625": {
+    "c": "Subaru",
+    "t": "—"
+  },
+  "21128": {
+    "c": "Subaru",
+    "t": "Hự!?"
+  },
+  "19415": {
+    "c": "Subaru",
+    "t": "—!"
+  },
+  "45825": {
+    "c": "Subaru",
+    "t": "Hự…!"
+  },
+  "15388": {
+    "c": "Subaru",
+    "t": "…Chết… tiệt…!"
+  },
+  "64481": {
+    "c": "Subaru",
+    "t": "Hự—"
+  },
+  "89548": {
+    "c": "Subaru",
+    "t": "—"
+  },
+  "36544": {
+    "c": "Subaru",
+    "t": "—!"
+  },
+  "70166": {
+    "c": "Subaru",
+    "t": "—"
+  },
+  "55890": {
+    "c": "Subaru",
+    "t": "—"
+  },
+  "48302": {
+    "c": "Subaru",
+    "t": "—"
+  },
+  "36888": {
+    "c": "Ferris",
+    "t": "—"
+  },
+  "56429": {
+    "c": "Subaru",
+    "t": "—"
+  },
+  "55507": {
+    "c": "Julius",
+    "t": "—"
+  },
+  "46143": {
+    "c": "Subaru",
+    "t": "—?"
+  },
+  "21589": {
+    "c": "Subaru",
+    "t": "—!"
+  }
+}

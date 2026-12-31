@@ -1,0 +1,663 @@
+{
+  "1": {
+    "t": "Giữa khu rừng rậm rạp, Subaru tỉnh lại. Đây rốt cuộc là đâu?"
+  },
+  "2": {
+    "t": "Giữa rừng"
+  },
+  "3": {
+    "c": "???",
+    "t": "…Ư, ừm? Hả? A, a, a…"
+  },
+  "4": {
+    "c": "???",
+    "t": "À… Gì vậy? Đây là đâu? Mình đang làm gì ở chỗ này…"
+  },
+  "5": {
+    "c": "???",
+    "t": "…Không nhớ ra được."
+  },
+  "6": {
+    "c": "???",
+    "t": "Ơ? Khoan đã, sao lại thế? Trước khi tới đây mình đã làm gì? Không, mà rốt cuộc mình là ai mới được…"
+  },
+  "7": {
+    "c": "???",
+    "t": "…Tên tôi là Natsuki Subaru. Kẻ tay trắng đứng vững trước trời đất."
+  },
+  "8": {
+    "c": "Subaru",
+    "t": "Mà khoan, cái lời giới thiệu gì vậy trời! Đang coi thường tôi đấy à!?"
+  },
+  "9": {
+    "c": "Subaru",
+    "t": "Không, trước hết phải bình tĩnh đã… Ít nhất tôi đã nhớ ra tên mình. Cứ lần ngược từ quá khứ, rồi tự khắc sẽ nắm được tình hình thôi."
+  },
+  "10": {
+    "c": "Subaru",
+    "t": "Kế hoạch này hơi mất thời gian quá, nên nếu có đường tắt thì tôi hoan nghênh hết —"
+  },
+  "11": {
+    "c": "Subaru",
+    "t": "—! Tiếng gì vậy! Chẳng lẽ một mỹ thiếu nữ như vị cứu tinh tới giúp tôi đang gặp nạn…"
+  },
+  "12": {
+    "c": "Subaru",
+    "t": "…Có vẻ không phải rồi. Mà khoan, nó đang tới đây —!?",
+    "b": [
+      [
+        "Bỏ chạy",
+        "Này, khoan khoan khoan! Đùa vừa thôi! Đừng tới đây!"
+      ],
+      [
+        "Kêu cứu",
+        "Này này này, cái quái gì vậy!? Có ai không! Có ai ở đó không!? Cứu tôi với —!!"
+      ]
+    ]
+  },
+  "13": {
+    "c": "???",
+    "t": "Nằm xuống đi! Subaru-san!"
+  },
+  "14": {
+    "c": "Subaru",
+    "t": "Ơ, à, u oa —!?"
+  },
+  "15": {
+    "c": "Cô gái tóc xanh lục",
+    "t": "Subaru-san, anh không sao chứ! Á! Tệ quá! Mặt anh nát bét rồi!"
+  },
+  "16": {
+    "c": "Subaru",
+    "t": "Có ai làm gì đâu! Mặt mặc định của tôi đấy! Mà thôi, chuyện đó để sau, cô là…"
+  },
+  "17": {
+    "c": "Cô gái tóc xanh lục",
+    "t": "Chuyện đó nói sau! Trước hết cứ hạ gục tên kia, cho nó một cú bùm phát là xong!"
+  },
+  "18": {
+    "c": "Subaru",
+    "t": "Hạ gục á!? Nói thì dễ, nhưng hai đứa mình hạ kiểu gì!? Bằng tình yêu và lòng dũng cảm chắc!?"
+  },
+  "19": {
+    "c": "Cô gái tóc xanh lục",
+    "t": "Bằng cách cụ thể hơn nhiều cơ! Hãy cho tôi mượn sức mạnh của anh, Subaru-san!",
+    "b": [
+      [
+        "Được thôi",
+        "Thôi đành lao theo! Đã lên thuyền thì đi tới bến luôn! Tôi phải làm gì đây!"
+      ],
+      [
+        "Chịu thôi",
+        "Mơ hồ thế sao làm nổi! Chịu chịu chịu, bỏ chạy thì hơn đấy!?"
+      ]
+    ]
+  },
+  "20": {
+    "c": "Cô gái tóc xanh lục",
+    "t": "Đúng là anh mà! Mất trí nhớ rồi mà khả năng thích nghi vẫn giỏi ghê ạ!"
+  },
+  "21": {
+    "c": "Cô gái tóc xanh lục",
+    "t": "Vậy thì làm một cú thật vang nào!"
+  },
+  "22": {
+    "c": "Subaru",
+    "t": "Hộc… hộc… Hạ được nó rồi à…?"
+  },
+  "23": {
+    "c": "Cô gái tóc xanh lục",
+    "t": "Vâng, như anh thấy đấy! Tôi đã biến nó thành bụi bằng một cú vùuu rồi!"
+  },
+  "24": {
+    "c": "Cô gái tóc xanh lục",
+    "t": "Nhưng ở lại đây nguy hiểm lắm. Nào nào, mau mau di chuyển tới chỗ an toàn thôi!"
+  },
+  "25": {
+    "c": "Subaru",
+    "t": "Ơ, à, khoan…! Không cần kéo đâu, tôi tự đi theo mà!"
+  },
+  "26": {
+    "c": "Subaru",
+    "t": "Cô gái này là sao vậy… Không, mà nơi này rốt cuộc là đâu…!"
+  },
+  "27": {
+    "t": "Cõi Truy Ức"
+  },
+  "28": {
+    "c": "Subaru",
+    "t": "…Không khí xung quanh thay đổi rồi à? Này, nơi này là…"
+  },
+  "29": {
+    "c": "Cô gái tóc xanh lục",
+    "t": "Tới đây là an toàn tuyệt đối rồi. Cuối cùng tôi cũng được gặp Subaru-san thật sự!"
+  },
+  "30": {
+    "c": "Subaru",
+    "t": "Thật sự? Gặp được tôi…? Khoan khoan, đừng chồng thêm rối ren lên mớ rối ren nữa."
+  },
+  "31": {
+    "c": "Subaru",
+    "t": "Cứ sắp xếp từng chuyện một đã. Đầu tiên, điều tôi muốn biết nhất là —"
+  },
+  "32": {
+    "c": "Shion",
+    "t": "À, tên tôi là Shion. Tôi còn nhiều thiếu sót, mong anh giúp đỡ nhé."
+  },
+  "33": {
+    "c": "Subaru",
+    "t": "Không phải chuyện đó! Mà đúng là tôi cũng đang thắc mắc chuyện đó thật!"
+  },
+  "34": {
+    "c": "Shion",
+    "t": "Hẫng…! Câu trả lời đó không quan trọng lắm ạ…?"
+  },
+  "35": {
+    "c": "Subaru",
+    "t": "Không không không! Xin lỗi nhé! Tên hay đấy! Shion! Tôi nhớ rồi!"
+  },
+  "36": {
+    "c": "Shion",
+    "t": "Cảm ơn anh. Được anh khen tên, tôi vui lắm ạ."
+  },
+  "37": {
+    "c": "Subaru",
+    "t": "—? Ừm, hiểu lầm được giải quyết là tốt rồi… À, xin lỗi vì cắt ngang. Nói tiếp đi."
+  },
+  "38": {
+    "c": "Shion",
+    "t": "Vâng, cứ để tôi lo. Vậy bước đầu tiên là… Subaru-san có nhớ tên mình không ạ?"
+  },
+  "39": {
+    "c": "Subaru",
+    "t": "Một câu hỏi kỳ quặc… chắc không phải đâu nhỉ. Dựa vào cái cảm giác mơ hồ ban nãy của tôi thì vậy."
+  },
+  "40": {
+    "c": "Shion",
+    "t": "Vâng. Vậy câu trả lời là…? Chẳng lẽ đến cả tên anh cũng quên sạch rồi sao…",
+    "b": [
+      [
+        "Nhớ rõ",
+        "Là Natsuki Subaru."
+      ],
+      [
+        "Có nhớ… nhỉ?",
+        "Là Francisco Xavier."
+      ]
+    ]
+  },
+  "41": {
+    "c": "Shion",
+    "t": "Phù, may quá. Nếu đến chuyện đó anh cũng quên thì tôi chẳng biết phải bắt đầu giải thích từ đâu nữa!"
+  },
+  "42": {
+    "c": "Subaru",
+    "t": "…Nhưng đó là tất cả những gì tôi nhớ được. Còn mọi chuyện khác thì chẳng hiện ra chút nào…"
+  },
+  "43": {
+    "c": "Shion",
+    "t": "Đành chịu thôi, tôi nghĩ vậy."
+  },
+  "44": {
+    "c": "Subaru",
+    "t": "Đành chịu? Sao lại có chuyện đó được? Shion, cô biết những gì? Nơi này là đâu?"
+  },
+  "45": {
+    "c": "Shion",
+    "t": "Vâng, tôi sẽ giải thích lần lượt. Nhưng anh đừng hoảng nhé."
+  },
+  "46": {
+    "c": "Subaru",
+    "t": "Ực… ực."
+  },
+  "47": {
+    "c": "Shion",
+    "t": "Trước hết, về nơi này… Đây là thế giới nằm trong ký ức của Subaru-san ạ."
+  },
+  "48": {
+    "c": "Shion",
+    "t": "…Ơ? Anh không ngạc nhiên à? Chẳng lẽ anh có trái tim sắt đá sao?"
+  },
+  "49": {
+    "c": "Subaru",
+    "t": "Tôi sốc đến mức không thốt nên lời đấy! Với lại nhìn tôi vậy thôi chứ thật ra chẳng dư dả tinh thần đâu!"
+  },
+  "50": {
+    "c": "Shion",
+    "t": "Xin lỗi, xin lỗi ạ! Vậy thì… ừm, tôi tiếp tục giải thích nhé?"
+  },
+  "51": {
+    "c": "Shion",
+    "t": "Chắc anh cũng nhận ra rồi, nhưng thử nhìn xung quanh đi ạ. Có rất nhiều mảnh gương đang lơ lửng."
+  },
+  "52": {
+    "c": "Shion",
+    "t": "Đó là ký ức của Subaru-san. Chúng hiện thành hình thế này cho dễ hình dung hơn đấy ạ."
+  },
+  "53": {
+    "c": "Subaru",
+    "t": "Tôi hình dung được rồi, nhưng chúng vỡ vụn ghê nhỉ?"
+  },
+  "54": {
+    "c": "Shion",
+    "t": "Không ạ, vốn dĩ chúng không vỡ vụn như vậy. Bình thường nơi này đáng lẽ phải đầy những ký ức và hồi ức còn nguyên vẹn."
+  },
+  "55": {
+    "c": "Shion",
+    "t": "Nhưng hiện giờ chỉ có một phần hồi ức nhỏ xíu đang lơ lửng trong tình trạng vỡ vụn…"
+  },
+  "56": {
+    "c": "Subaru",
+    "t": "Xin lỗi, cô đừng nhắc đi nhắc lại chữ vỡ vụn được không? Mất hết không khí căng thẳng rồi…"
+  },
+  "57": {
+    "c": "Shion",
+    "t": "Tóm lại! Gương vỡ, hồi ức vỡ, ký ức cũng vỡ hết rồi!"
+  },
+  "58": {
+    "c": "Shion",
+    "t": "Điều đó có nghĩa là ký ức của Subaru-san, chủ nhân thế giới này, đã bị mất."
+  },
+  "59": {
+    "c": "Subaru",
+    "t": "Tình trạng rỗng tuếch này là ký ức của tôi à…"
+  },
+  "60": {
+    "c": "Shion",
+    "t": "Vâng. Ký ức của Subaru-san đã bị một người nào đó dùng sức mạnh xóa mất."
+  },
+  "61": {
+    "c": "Shion",
+    "t": "Hơn nữa, thật ra ngay lúc này chúng vẫn đang bị xóa mất vùn vụt từng chút một đấy ạ!"
+  },
+  "62": {
+    "c": "Subaru",
+    "t": "Ngay lúc này vẫn đang mất vùn vụt á!?"
+  },
+  "63": {
+    "c": "Shion",
+    "t": "Vâng! Vâng! …Anh ngạc nhiên chưa ạ?"
+  },
+  "64": {
+    "c": "Subaru",
+    "t": "Tôi đang ngạc nhiên đây! Ngạc nhiên hết mức luôn! Thế có ổn không vậy!?"
+  },
+  "65": {
+    "c": "Shion",
+    "t": "Không ạ, hoàn toàn không ổn! Cứ thế này thì nguy hiểm đến tính mạng mất!"
+  },
+  "66": {
+    "c": "Subaru",
+    "t": "Biết ngay mà!?"
+  },
+  "67": {
+    "c": "Shion",
+    "t": "Vì vậy chúng ta phải lấy lại ký ức đã mất càng sớm càng tốt!"
+  },
+  "68": {
+    "c": "Subaru",
+    "t": "Được, hiểu rồi! Lấy lại thôi! …Nhưng phải làm thế nào?"
+  },
+  "69": {
+    "c": "Shion",
+    "t": "Điều quan trọng ở đây là “trải nghiệm lại”… Tôi sẽ dùng sức mạnh của tôi để truy cập vào ký ức đã mất, như vậy chắc có thể lấy lại chúng!"
+  },
+  "70": {
+    "c": "Shion",
+    "t": "Anh cứ yên tâm. Trông tôi thế này thôi, chứ tôi cũng khá cừ với tư cách Mộng Huyễn Thuật Sư đấy ạ?"
+  },
+  "71": {
+    "c": "Subaru",
+    "t": "Ơ, ờ… ra là vậy à…"
+  },
+  "72": {
+    "c": "Shion",
+    "t": "Tôi khá cừ với tư cách Mộng Huyễn Thuật Sư đấy ạ?"
+  },
+  "73": {
+    "c": "Subaru",
+    "t": "Đừng có ép tôi phản ứng chứ! Xin lỗi mà! Tại tôi chưa từng nghe nghề đó nên chẳng biết phải đáp thế nào!"
+  },
+  "74": {
+    "c": "Shion",
+    "t": "À… đúng ha. Mộng Huyễn Thuật Sư là nghề ít người biết đến mà…"
+  },
+  "75": {
+    "c": "Subaru",
+    "t": "Tóm lại là vậy. Trước khi đống ký ức vỡ vụn của tôi biến mất vùn vụt, ta sẽ dùng sức mạnh của Shion để lấy lại chúng, đúng không?"
+  },
+  "76": {
+    "c": "Shion",
+    "t": "Vâng! Đúng vậy ạ!"
+  },
+  "77": {
+    "c": "Subaru",
+    "t": "Thật lòng mà nói, còn cả đống chuyện tôi chưa thông… Nhưng nhờ cô nhé, Shion. Tôi chẳng còn ai để trông cậy ngoài cô."
+  },
+  "78": {
+    "c": "Subaru",
+    "t": "Thử cái gọi là “trải nghiệm lại” đó đi!"
+  },
+  "79": {
+    "t": "Đột ngột bị triệu hồi tới dị giới, Subaru vừa đối chiếu với kiến thức truyện dị giới vừa dạo xem phố xá nhưng…"
+  },
+  "80": {
+    "t": "Đại lộ Vương đô — Buổi trưa"
+  },
+  "81": {
+    "c": "Subaru",
+    "t": "Nền văn minh kiểu Trung Cổ kinh điển, chắc có cả kiếm, Ma Pháp lẫn phiêu lưu… Giờ tính sao đây nhỉ."
+  },
+  "82": {
+    "c": "Subaru",
+    "t": "Xem ra đây là thế giới có cả Á Nhân, chắc cũng có chiến tranh với phiêu lưu."
+  },
+  "83": {
+    "c": "Subaru",
+    "t": "Và ở thế giới này tôi sẽ —"
+  },
+  "84": {
+    "c": "Đứa trẻ bị ngã",
+    "t": "Áaaaaaa!!"
+  },
+  "85": {
+    "c": "Subaru",
+    "t": "Tới rồi! Đây hẳn là sự kiện kích hoạt Ma Pháp lần đầu!! Cứu đứa trẻ rồi thành anh hùng đường phố thôi!",
+    "b": [
+      [
+        "Kéo đứa trẻ ra",
+        "Haaaaaa!"
+      ],
+      [
+        "Chặn Long xa",
+        "Dừng lại!"
+      ]
+    ]
+  },
+  "86": {
+    "c": "Người đàn ông mặc giáp đi ngang",
+    "t": "Nguy hiểm!"
+  },
+  "87": {
+    "c": "Người qua đường",
+    "t": "Ồ, khá lắm!"
+  },
+  "88": {
+    "c": "Subaru",
+    "t": "À, ờ… ra thế nhỉ, ừm. Ma Pháp chắc vẫn hơi quá sức rồi?"
+  },
+  "89": {
+    "t": "Trước sạp trái cây — Buổi trưa"
+  },
+  "90": {
+    "c": "Chủ sạp đáo",
+    "t": "Ồ, cậu nhóc, ăn mặc lạ mắt thế. Đang đi du hành à? Sao nào, ghé xem thử không?",
+    "b": [
+      [
+        "Nhìn trái cây",
+        "Màu sắc và hình dáng này đúng y quả táo mà! Bên này cũng có vị chua ngọt như mối tình đầu à?"
+      ],
+      [
+        "Nhìn biển hiệu",
+        "Ngôn ngữ thì nghe hiểu, nhưng chữ viết trên đó chẳng đọc nổi chút nào."
+      ]
+    ]
+  },
+  "92": {
+    "c": "Chủ sạp đáo",
+    "t": "Mối tình đầu à? Cậu nhóc ăn nói ngộ ghê. Đó là đáo, đáo đấy."
+  },
+  "93": {
+    "c": "Chủ sạp đáo",
+    "t": "Thế nào, có mua đáo không?",
+    "b": [
+      [
+        "Chắc mua được",
+        "Ừ, mua luôn! Tiền thì… trong túi chỉ có 230 yên tiền lẻ, chắc đủ chứ nhỉ?"
+      ],
+      [
+        "Tiền yên chắc không xong",
+        "Xin lỗi chú nhé. Như chú thấy đấy, cháu là người ngoại quốc. Giờ đúng chuẩn vô địch thiên hạ về khoản rách túi."
+      ]
+    ]
+  },
+  "94": {
+    "c": "Chủ sạp đáo",
+    "t": "Đây là tiền nước nào thế? Thứ này ở Vương quốc Lugunica không dùng được đâu."
+  },
+  "95": {
+    "c": "Subaru",
+    "t": "Cơn gió lạnh lẽo của thế giới xa lạ thấm vào tận xương… Không dịu dàng với tôi thêm chút được sao."
+  },
+  "96": {
+    "t": "Đây là một màn kịch có thể đã từng xảy ra. Một mảnh ghép của khả năng ấy."
+  },
+  "97": {
+    "c": "Subaru",
+    "t": "…Sao người đó lại ở đây?"
+  },
+  "98": {
+    "c": "Anastasia",
+    "t": "Gì thế, Natsuki-kun, nhìn mặt bất ngờ ghê. Trên mặt tôi dính gì à?"
+  },
+  "99": {
+    "c": "Subaru",
+    "t": "Anastasia-san, việc tôi sắp làm tiếp theo…"
+  },
+  "100": {
+    "c": "Anastasia",
+    "t": "Tôi biết chứ. Tiêu diệt Giáo Phái Phù Thủy đúng không?"
+  },
+  "101": {
+    "c": "Subaru",
+    "t": "Hự…! Chẳng chừa kẽ hở nào cả…"
+  },
+  "102": {
+    "c": "Anastasia",
+    "t": "Ôi chao, đáng sợ ghê. Đừng lườm tôi bằng ánh mắt đó chứ."
+  },
+  "103": {
+    "c": "Anastasia",
+    "t": "Tôi tới định giúp cậu một tay đấy. Đã chuẩn bị sẵn kế hoạch cả rồi mà."
+  },
+  "104": {
+    "c": "Petelgeuse",
+    "t": "Ôi, ôi, ôi! Cuối cùng, cuối cùng cũng bắt đầu rồi desu! Thử thách tuyệt vời không thể xâm phạm!"
+  },
+  "105": {
+    "c": "Petelgeuse",
+    "t": "Phải desu! Đây chính là nghi lễ cao quý của chúng ta, hiến thân cho sủng ái của Phù Thủy và sống trong tình yêu tối thượng vĩnh hằng desu!"
+  },
+  "106": {
+    "c": "Petelgeuse",
+    "t": "Liệu con ả bán yêu lần này có đủ tư cách làm vật chứa giáng lâm Phù Thủy không! Bằng tình yêu cần mẫn của chúng ta! Bằng lòng thành của các ngươi! Hãy thử nghiệm nó desu!!"
+  },
+  "107": {
+    "c": "Julius",
+    "t": "Subaru — cậu thật sự định đi sao?"
+  },
+  "108": {
+    "c": "Subaru",
+    "t": "Ừ. Anastasia-san đã bày sẵn màn hai hoàn hảo rồi."
+  },
+  "109": {
+    "c": "Subaru",
+    "t": "Lần này hãy dẹp Giáo Phái Phù Thủy theo kiểu Natsuki Subaru để chốt một cái kết có hậu thật ngầu nào!!"
+  },
+  "110": {
+    "c": "Emilia",
+    "t": "Sao nào, Rem? Mình mặc thế này ổn chưa?"
+  },
+  "111": {
+    "c": "Rem",
+    "t": "Vâng! Hợp với tiểu thư Emilia lắm ạ."
+  },
+  "112": {
+    "c": "Emilia",
+    "t": "Cảm ơn nhé. Rem mặc cũng hợp và dễ thương lắm luôn."
+  },
+  "113": {
+    "c": "Rem",
+    "t": "Em cảm ơn tiểu thư. Em vui lắm ạ."
+  },
+  "114": {
+    "c": "Rem",
+    "t": "Nhưng thật sự đến cả Rem cũng được phép mặc bộ đồ xinh xắn thế này sao ạ?"
+  },
+  "115": {
+    "c": "Emilia",
+    "t": "Ừ. Nghe bảo đây là trang phục lễ hội “Hinamatsuri” ở quê Subaru, cầu chúc cho các cô gái lớn lên khỏe mạnh đấy."
+  },
+  "116": {
+    "c": "Emilia",
+    "t": "Vậy nên Rem cũng là cô gái đáng yêu mà, mặc hoàn toàn ổn thôi!"
+  },
+  "117": {
+    "c": "Rem",
+    "t": "Nghe tiểu thư Emilia nói thế, Rem cũng yên tâm hơn rồi ạ."
+  },
+  "118": {
+    "c": "Rem",
+    "t": "Nhưng nếu vậy, Rem cũng rất muốn chị hai được mặc nữa."
+  },
+  "119": {
+    "c": "Emilia",
+    "t": "Đúng nhỉ."
+  },
+  "120": {
+    "c": "Emilia",
+    "t": "Cần có người đi theo công việc của Roswaal, còn Subaru lại phải ở lại lo lễ “Hinamatsuri” nữa."
+  },
+  "121": {
+    "c": "Emilia",
+    "t": "Đợi hai người đó về, mình xin phép cho tất cả cùng mặc chung một lần nữa nhé."
+  },
+  "122": {
+    "c": "Rem",
+    "t": "Vâng ạ."
+  },
+  "123": {
+    "c": "Rem",
+    "t": "Vậy Rem sẽ tập mặc quen bộ này trước để sau còn giúp chị hai mặc đồ!"
+  },
+  "124": {
+    "c": "Emilia",
+    "t": "Ừ, thế hay đấy."
+  },
+  "125": {
+    "c": "Emilia",
+    "t": "Mà hôm nay nắng gắt quá, ấm áp tới mức hơi nóng luôn ấy nhỉ…"
+  },
+  "126": {
+    "c": "Rem",
+    "t": "Vậy mời tiểu thư dùng chiếc ô này ạ. Sẽ mát hơn chút đấy."
+  },
+  "127": {
+    "c": "Emilia",
+    "t": "Ơ, không được đâu! Như thế thì Rem lại bị nóng mất."
+  },
+  "128": {
+    "c": "Rem",
+    "t": "Không sao đâu ạ, tiểu thư đừng lo. Rem ổn mà!"
+  },
+  "129": {
+    "c": "Emilia",
+    "t": "Vậy mình làm thế này nhé."
+  },
+  "130": {
+    "c": "Emilia",
+    "t": "Hây!"
+  },
+  "131": {
+    "c": "Emilia",
+    "t": "Đứng sát lại thế này thì cả hai cùng nép dưới bóng ô được rồi."
+  },
+  "132": {
+    "c": "Emilia",
+    "t": "Sao nào? Ý hay đúng không?"
+  },
+  "133": {
+    "c": "Rem",
+    "t": "Mát mẻ dễ chịu lắm ạ! Em cảm ơn tiểu thư Emilia."
+  },
+  "134": {
+    "c": "Emilia",
+    "t": "Hì hì, không có chi."
+  },
+  "135": {
+    "c": "Crusch",
+    "t": "Hừm. Lúc rời dây cung, tư thế hơi lệch một chút sao. Dù có người nhìn, ta cũng chẳng định gồng mình —"
+  },
+  "136": {
+    "c": "Anastasia",
+    "t": "Bộ đồ hôm nay của tôi thế nào? Ăn mừng à?"
+  },
+  "138": {
+    "c": "Silver Lily",
+    "t": "Khụ, luồng tà khí mạnh quá —"
+  },
+  "139": {
+    "c": "Rem",
+    "t": "Gậy Chanh Xanh!"
+  },
+  "140": {
+    "c": "Red Lime",
+    "t": "Đã làm phản diện thì cho ra dáng phản diện, chủ nhân —"
+  },
+  "141": {
+    "c": "White Gloxinia",
+    "t": "Nào mọi người, sắp tới rồi —"
+  },
+  "62761": {
+    "c": "???",
+    "t": "……"
+  },
+  "57600": {
+    "c": "???",
+    "t": "—!"
+  },
+  "32674": {
+    "c": "???",
+    "t": "—!"
+  },
+  "65733": {
+    "c": "???",
+    "t": "—!"
+  },
+  "70160": {
+    "c": "Subaru",
+    "t": "……"
+  },
+  "86299": {
+    "c": "Shion",
+    "t": "Vâng ạ!"
+  },
+  "45778": {
+    "c": "Subaru",
+    "t": "……"
+  },
+  "100021": {
+    "c": "Cô gái tóc xanh lục",
+    "t": "Chẳng phải lúc nói chuyện đó đâu ạ! Không có quyền từ chối đâu!"
+  },
+  "200042": {
+    "c": "Shion",
+    "t": "Tôi hiểu rồi, Xavier-san! Sau này cứ gọi thế nhé!"
+  },
+  "200043": {
+    "c": "Subaru",
+    "t": "Không phải đâu! Tôi xin lỗi rồi mà! Mà nãy giờ cô toàn gọi tôi là Subaru-san còn gì! Tôi là Natsuki Subaru!"
+  },
+  "300088": {
+    "c": "Người đánh xe rồng",
+    "t": "Đồ ngốc!!"
+  },
+  "400093": {
+    "c": "Chủ sạp đáo",
+    "t": "Đáo hai đồng xu một quả. Chữ thế này còn không đọc nổi thì sao được?"
+  },
+  "500095": {
+    "c": "Chủ sạp đáo",
+    "t": "Hả? Không một xu dính túi à? Xin lỗi chứ chú còn phải buôn bán. Không mua thì đi chỗ khác giùm đi, xùy xùy!"
+  }
+}

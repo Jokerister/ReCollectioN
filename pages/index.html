@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="dark">
-  <title>ReCollectioN — Re:Zero Lost in Memories (JP · EN · RU · ES · FR · PT)</title>
-  <meta name="description" content="Fan-made Windows, Android, macOS, and Linux/Steam Deck story viewer for Re:Zero Lost in Memories with Japanese, English, Russian, Spanish (LatAm), French, and Brazilian Portuguese localization. No copyrighted game assets are hosted here or in the GitHub repository.">
+  <title>ReCollectioN — Re:Zero Lost in Memories (JP · EN · RU · ES · FR · PT · VI)</title>
+  <meta name="description" content="Fan-made Windows, Android, macOS, and Linux/Steam Deck story viewer for Re:Zero Lost in Memories with Japanese, English, Russian, Spanish (LatAm), French, Brazilian Portuguese, and Vietnamese localization. No copyrighted game assets are hosted here or in the GitHub repository.">
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 108 108'%3E%3Cpath fill='%23191126' d='M12,0H96Q108,0 108,12V96Q108,108 96,108H12Q0,108 0,96V12Q0,0 12,0Z'/%3E%3Cpath fill='none' stroke='%23886390' stroke-width='2.5' d='M54,7L101,54L54,101L7,54Z'/%3E%3Cpath fill='%23F5BADB' d='M32,29H56C69,29 77,36 77,48C77,57 72,63 65,66L78,82H65L51,65H43V82H32ZM43,39V55H56C63,55 66,53 66,47C66,42 63,39 56,39Z'/%3E%3Cpath fill='%23F6CF7E' d='M54,13L59,20L54,27L49,20Z'/%3E%3C/svg%3E">
   <style>
     :root {
@@ -403,6 +403,10 @@
     @media (max-width: 640px) {
       .grid { grid-template-columns: 1fr; }
       .card { padding: 17px; }
+      .gh-pill { white-space: nowrap; }
+      .top-actions { flex-wrap: wrap; gap: 8px; }
+      .lang-pills { flex-wrap: wrap; justify-content: center; border-radius: 16px; gap: 1px; }
+      .lang-pills button { padding: 6px 6px; font-size: 10.5px; letter-spacing: 0.02em; }
     }
   </style>
 </head>
@@ -429,6 +433,7 @@
         <button type="button" data-lang="es">ES</button>
         <button type="button" data-lang="fr">FR</button>
         <button type="button" data-lang="pt">PT</button>
+        <button type="button" data-lang="vi">VI</button>
         <button type="button" data-lang="ja">日本語</button>
       </div>
     </div>
@@ -501,7 +506,7 @@ const ONE_DAY_MS = 24 * 60 * 60 * 1000;
 const COPY = {
   en: {
     brandSub: 'Re:Zero Lost in Memories · Offline Story Viewer',
-    heroSub: 'A fan-made Windows, Android, macOS, and Linux / Steam Deck story viewer featuring full Japanese, English, Russian, Spanish (LatAm), French, and Brazilian Portuguese localization, a redesigned crystal UI, 1080p HD cutscenes, and native launchers.',
+    heroSub: 'A fan-made Windows, Android, macOS, and Linux / Steam Deck story viewer featuring full Japanese, English, Russian, Spanish (LatAm), French, Brazilian Portuguese, and Vietnamese localization on base v1.3.0, a redesigned crystal UI, 1080p HD cutscenes, and unified v0.7.0 native launchers.',
     recommendedFor: 'Recommended for ',
     detected: 'Detected ',
     chooseBelow: 'Choose your platform below',
@@ -514,8 +519,8 @@ const COPY = {
     thisDevice: 'This device',
     download: 'Download',
     releasePage: 'Releases ↗',
-    f1t: '6 Languages: JP · EN · RU · ES · FR · PT',
-    f1b: 'All 724 story, event, and side sections localized into English, Russian, Latin American Spanish, French, and Brazilian Portuguese with instant switching, on-screen JP bilingual toggle, hold-J peek, V voice replay, and dual-language backlog.',
+    f1t: '7 Languages: JP · EN · RU · ES · FR · PT · VI',
+    f1b: 'All 724 story, event, and side sections localized into English, Russian, Latin American Spanish, French, Brazilian Portuguese, and Vietnamese with instant switching, on-screen JP bilingual toggle, hold-J peek, V voice replay, and dual-language backlog.',
     f2t: 'Redesigned Crystal UI & Reading Controls',
     f2b: 'Dark-crystal stat panel with inline gain/loss animations, compact reading bar, streamlined main menu with autosave preview, pause/save preview cards (F5/F9), diamond sliders, and live Home character & background preview.',
     f3t: 'Overhauled Gallery, Voices & Music Deck',
@@ -572,7 +577,7 @@ const COPY = {
   },
   ru: {
     brandSub: 'Re:Zero Lost in Memories · Офлайн-вьювер',
-    heroSub: 'Фанатский офлайн-вьювер для Windows, Android, macOS и Linux / Steam Deck с полным переводом на русский, английский, испанский (LatAm), французский и бразильский португальский + японский оригинал, обновлённым интерфейсом, 1080p HD-видео и нативными лаунчерами.',
+    heroSub: 'Фанатский офлайн-вьювер для Windows, Android, macOS и Linux / Steam Deck с полным переводом на русский, английский, испанский (LatAm), французский, бразильский португальский и вьетнамский + японский оригинал (база v1.3.0), обновлённым интерфейсом, 1080p HD-видео и единой версией v0.7.0.',
     recommendedFor: 'Рекомендуется для ',
     detected: 'Обнаружено: ',
     chooseBelow: 'Выберите платформу ниже',
@@ -585,8 +590,8 @@ const COPY = {
     thisDevice: 'Ваше устройство',
     download: 'Скачать',
     releasePage: 'Релизы ↗',
-    f1t: '6 языков: JP · EN · RU · ES · FR · PT',
-    f1b: 'Переведены все 724 секции (сюжет, ивенты и побочные истории) на русский, английский, испанский (LatAm), французский и бразильский португальский с мгновенным переключением, кнопкой JP для двуязычных реплик, удержанием J, повтором голоса по V и двуязычным журналом.',
+    f1t: '7 языков: JP · EN · RU · ES · FR · PT · VI',
+    f1b: 'Переведены все 724 секции (сюжет, ивенты и побочные истории) на русский, английский, испанский (LatAm), французский, бразильский португальский и вьетнамский с мгновенным переключением, кнопкой JP для двуязычных реплик, удержанием J, повтором голоса по V и двуязычным журналом.',
     f2t: 'Обновлённый кристальный интерфейс',
     f2b: 'Тёмная панель характеристик с анимацией прибавки, компактная панель чтения, единый блок главного меню, карточки предпросмотра сохранений и паузы (F5/F9), ромбовидные ползунки и предпросмотр персонажа с фоном.',
     f3t: 'Новая галерея, голоса и саундтрек',
@@ -643,7 +648,7 @@ const COPY = {
   },
   ja: {
     brandSub: 'リゼロス · オフラインストーリービューアー',
-    heroSub: 'Windows / Android / macOS / Linux・Steam Deck 対応の非公式オフラインビューアー。日本語・英語・ロシア語・スペイン語（中南米）・フランス語・ポルトガル語（ブラジル）の6言語切替、刷新されたUI、1080p HD動画再生に対応しています。',
+    heroSub: 'Windows / Android / macOS / Linux・Steam Deck 対応の非公式オフラインビューアー（v0.7.0 統一・ベース v1.3.0）。日本語・英語・ロシア語・スペイン語（中南米）・フランス語・ポルトガル語（ブラジル）・ベトナム語の7言語切替、刷新されたUI、1080p HD動画再生に対応しています。',
     recommendedFor: 'お使いの環境向け: ',
     detected: '検出された環境: ',
     chooseBelow: '下のリストからプラットフォームを選択してください',
@@ -656,8 +661,8 @@ const COPY = {
     thisDevice: '現在の端末',
     download: 'ダウンロード',
     releasePage: 'リリース ↗',
-    f1t: '6言語対応: JP · EN · RU · ES · FR · PT',
-    f1b: '全724セクションを英語・ロシア語・スペイン語（中南米）・フランス語・ポルトガル語（ブラジル）に翻訳。画面上のJP切替、Jキー長押し原文表示、Vキー音声再生、2言語バックログに対応。',
+    f1t: '7言語対応: JP · EN · RU · ES · FR · PT · VI',
+    f1b: '全724セクションを英語・ロシア語・スペイン語（中南米）・フランス語・ポルトガル語（ブラジル）・ベトナム語に翻訳。画面上のJP切替、Jキー長押し原文表示、Vキー音声再生、2言語バックログに対応。',
     f2t: '刷新されたクリスタルUI・読書機能',
     f2b: 'ダーククリスタル仕様のステータス表示＆増減アニメ、コンパクトな読書バー、サムネイル付きセーブ/ポーズ画面（F5/F9）、背景・キャラのライブプレビュー。',
     f3t: '新ギャラリー・ボイス・BGMプレイヤー',
@@ -714,7 +719,7 @@ const COPY = {
   },
   es: {
     brandSub: 'Re:Zero Lost in Memories · Visor de historia sin conexión',
-    heroSub: 'Visor de historia hecho por fans para Windows, Android, macOS y Linux / Steam Deck con traducción completa al español (LatAm), inglés, ruso, francés y portugués de Brasil + japonés original, interfaz cristalina renovada, videos 1080p HD y lanzadores nativos.',
+    heroSub: 'Visor de historia hecho por fans para Windows, Android, macOS y Linux / Steam Deck (v0.7.0 unificada, base v1.3.0) con traducción completa al español (LatAm), inglés, ruso, francés, portugués de Brasil y vietnamita + japonés original, interfaz cristalina renovada, videos 1080p HD y lanzadores nativos.',
     recommendedFor: 'Recomendado para ',
     detected: 'Detectado: ',
     chooseBelow: 'Elige tu plataforma abajo',
@@ -727,8 +732,8 @@ const COPY = {
     thisDevice: 'Este dispositivo',
     download: 'Descargar',
     releasePage: 'Lanzamientos ↗',
-    f1t: '6 idiomas: JP · EN · RU · ES · FR · PT',
-    f1b: 'Las 724 secciones de historia, eventos y extras traducidas al español (LatAm), inglés, ruso, francés y portugués de Brasil con cambio instantáneo, botón JP bilingüe, vista rápida con J, repetición de voz con V e historial bilingüe.',
+    f1t: '7 idiomas: JP · EN · RU · ES · FR · PT · VI',
+    f1b: 'Las 724 secciones de historia, eventos y extras traducidas al español (LatAm), inglés, ruso, francés, portugués de Brasil y vietnamita con cambio instantáneo, botón JP bilingüe, vista rápida con J, repetición de voz con V e historial bilingüe.',
     f2t: 'Interfaz cristalina y controles de lectura',
     f2b: 'Panel oscuro de atributos con animaciones de puntos, barra de lectura compacta, menú principal optimizado, tarjetas de vista previa en pausa/guardado (F5/F9) y vista previa de personaje y fondo.',
     f3t: 'Galería renovada, voces y reproductor BGM',
@@ -785,9 +790,9 @@ const COPY = {
   },
   fr: {
     brandSub: 'Re:Zero Lost in Memories · Visionneuse d\'histoire hors ligne',
-    heroSub: 'Visionneuse d\'histoire faite par des fans pour Windows, Android, macOS et Linux / Steam Deck, avec traduction complète en français, anglais, russe, espagnol et portugais du Brésil + japonais original, interface cristalline renouvelée, vidéos 1080p HD et lanceurs natifs.',
-    recommendedFor: 'Recommandé pour',
-    detected: 'Détecté :',
+    heroSub: 'Visionneuse d\'histoire faite par des fans pour Windows, Android, macOS et Linux / Steam Deck (v0.7.0 unifiée, base v1.3.0), avec traduction complète en français, anglais, russe, espagnol, portugais du Brésil et vietnamien + japonais original, interface cristalline renouvelée, vidéos 1080p HD et lanceurs natifs.',
+    recommendedFor: 'Recommandé pour ',
+    detected: 'Détecté : ',
     chooseBelow: 'Choisis ta plateforme ci-dessous',
     openRelease: 'Ouvrir la dernière version',
     allReleases: 'Toutes les versions ↗',
@@ -798,8 +803,8 @@ const COPY = {
     thisDevice: 'Cet appareil',
     download: 'Télécharger',
     releasePage: 'Versions ↗',
-    f1t: '6 langues : JP · EN · RU · ES · FR · PT',
-    f1b: 'Les 724 sections d\'histoire, événements et extras traduites en français, anglais, russe, espagnol et portugais du Brésil avec changement instantané, bouton JP bilingue, aperçu rapide avec J, répétition vocale avec V et historique bilingue.',
+    f1t: '7 langues : JP · EN · RU · ES · FR · PT · VI',
+    f1b: 'Les 724 sections d\'histoire, événements et extras traduites en français, anglais, russe, espagnol, portugais du Brésil et vietnamien avec changement instantané, bouton JP bilingue, aperçu rapide avec J, répétition vocale avec V et historique bilingue.',
     f2t: 'Interface cristalline et contrôles de lecture',
     f2b: 'Panneau d\'attributs sombre avec animations de points, barre de lecture compacte, menu principal optimisé, cartes d\'aperçu en pause/sauvegarde (F5/F9) et aperçu personnage et décor.',
     f3t: 'Galerie renouvelée, voix et lecteur BGM',
@@ -856,8 +861,8 @@ const COPY = {
   },
   pt: {
     brandSub: 'Re:Zero Lost in Memories · Visualizador de história offline',
-    heroSub: 'Visualizador de história feito por fãs para Windows, Android, macOS e Linux / Steam Deck com tradução completa para português (BR), inglês, espanhol, francês e russo + japonês original, interface renovada, vídeos 1080p HD e lançadores nativos.',
-    recommendedFor: 'Recomendado para',
+    heroSub: 'Visualizador de história feito por fãs para Windows, Android, macOS e Linux / Steam Deck (v0.7.0 unificada, base v1.3.0) com tradução completa para português (BR), inglês, espanhol, francês, russo e vietnamita + japonês original, interface renovada, vídeos 1080p HD e lançadores nativos.',
+    recommendedFor: 'Recomendado para ',
     detected: 'Detectado: ',
     chooseBelow: 'Escolha sua plataforma abaixo',
     openRelease: 'Abrir último lançamento',
@@ -869,8 +874,8 @@ const COPY = {
     thisDevice: 'Este dispositivo',
     download: 'Baixar',
     releasePage: 'Lançamentos ↗',
-    f1t: '6 idiomas: JP · EN · RU · ES · FR · PT',
-    f1b: 'Todas as 724 seções de história, eventos e extras traduzidas para português (BR), inglês, espanhol, francês e russo com troca instantânea, botão JP bilíngue, visualização rápida com J, repetição de voz com V e histórico bilíngue.',
+    f1t: '7 idiomas: JP · EN · RU · ES · FR · PT · VI',
+    f1b: 'Todas as 724 seções de história, eventos e extras traduzidas para português (BR), inglês, espanhol, francês, russo e vietnamita com troca instantânea, botão JP bilíngue, visualização rápida com J, repetição de voz com V e histórico bilíngue.',
     f2t: 'Interface cristalina e controles de leitura',
     f2b: 'Painel escuro de atributos com animações, barra de leitura compacta, menu principal otimizado, cartões de pré-visualização em pausa/salvamento (F5/F9) e visualização de personagem e fundo.',
     f3t: 'Galeria renovada, vozes e reprodutor BGM',
@@ -925,6 +930,77 @@ const COPY = {
       },
     },
   },
+  vi: {
+    brandSub: 'Re:Zero Lost in Memories · Trình xem truyện ngoại tuyến',
+    heroSub: 'Trình xem truyện do người hâm mộ thực hiện cho Windows, Android, macOS và Linux / Steam Deck (đồng bộ v0.7.0, nền game v1.3.0), hỗ trợ tiếng Việt, tiếng Anh, Tây Ban Nha, Pháp, Bồ Đào Nha (BR), Nga và tiếng Nhật gốc; giao diện mới, video anime 1080p HD và trình khởi chạy gốc.',
+    recommendedFor: 'Khuyên dùng cho ',
+    detected: 'Đã nhận diện: ',
+    chooseBelow: 'Chọn nền tảng của bạn bên dưới',
+    openRelease: 'Mở bản phát hành mới nhất',
+    allReleases: 'Tất cả bản phát hành ↗',
+    copySha: 'Sao chép SHA-256',
+    copiedSha: 'Đã sao chép SHA-256!',
+    notesSummary: 'Ghi chú phiên bản',
+    allDownloadsTitle: 'Tất cả nền tảng',
+    thisDevice: 'Thiết bị này',
+    download: 'Tải xuống',
+    releasePage: 'Bản phát hành ↗',
+    f1t: '7 ngôn ngữ: JP · EN · RU · ES · FR · PT · VI',
+    f1b: 'Toàn bộ 724 phân đoạn cốt truyện, sự kiện và ngoại truyện (bản tiếng Việt dịch trực tiếp từ tiếng Nhật gốc), chuyển ngôn ngữ tức thì, nút đối chiếu song ngữ JP, nghe lại lồng tiếng (V) và lịch sử song ngữ.',
+    f2t: 'Giao diện sắc nét & điều khiển đọc',
+    f2b: 'Bảng chỉ số tối có hoạt ảnh, thanh đọc gọn gàng, menu chính tối ưu, thẻ xem trước khi tạm dừng/lưu (F5/F9) và chế độ ngắm nhân vật/hình nền.',
+    f3t: 'Thư viện, lồng tiếng & trình phát BGM',
+    f3b: 'Các mục Thẻ bài, Tinh thể, Yêu thích và Nhạc, lọc độ hiếm (★–★★★), bảng giọng nói 2 cột kèm tab Chiến đấu và trình phát nhạc có ảnh bìa.',
+    f4t: 'Video 1080p HD & phụ đề đồng bộ',
+    f4b: 'Tùy chọn phát video anime 1080p HD kèm phụ đề đồng bộ theo truyện (đã có tiếng Việt theo anime gốc) và đoạn phim mở đầu.',
+    f5t: 'Trình khởi chạy gốc & Android 9:16',
+    f5b: 'Ứng dụng gốc cho Windows, macOS (.dmg), Linux / Steam Deck (.AppImage), bản trình duyệt và chế độ màn hình dọc 9:16 trên Android kèm cử chỉ chạm.',
+    f6t: 'Cập nhật trong ứng dụng & tệp lưu di động',
+    f6b: 'Cập nhật bản dịch và launcher/APK ngay trong ứng dụng, chuyển tệp lưu JSON linh hoạt giữa PC, Android và trình duyệt.',
+    legalTitle: 'Bản quyền & dữ liệu cục bộ',
+    legalBody: '<strong>Trang web này và kho GitHub không lưu trữ bất kỳ tài nguyên game có bản quyền nào.</strong> ReCollectioN chỉ chứa mã trình xem, trình khởi chạy, công cụ và bản dịch do fan thực hiện, hoạt động hoàn toàn với dữ liệu gốc cục bộ (<code>viewer/public</code>) do người dùng tự cung cấp.',
+    creditsBody: 'Dựa trên trình xem bảo tồn của <a href="https://github.com/Kumiko7/rezelos-port" target="_blank" rel="noopener">Kumiko7</a>, cùng tham khảo phụ đề từ <a href="https://github.com/fpqc/rezero-lim-en" target="_blank" rel="noopener">fpqc (CC0-1.0)</a>.',
+    footRepo: 'Kho mã',
+    footReleases: 'Phát hành',
+    footThird: 'Thông báo bên thứ ba',
+    footIssues: 'Báo lỗi',
+    platforms: {
+      android: {
+        label: 'Android',
+        sub: 'APK Android 8.0+ · WebView hoặc trình duyệt',
+        btn: 'Tải APK',
+        tip: 'Cài đè APK lên bản hiện tại (không gỡ cài đặt) để giữ nguyên tệp lưu. Vào Khác → Chọn thư mục game rồi trỏ tới viewer/public.',
+      },
+      windows: {
+        label: 'Windows x64',
+        sub: 'Launcher gốc (WebView2)',
+        btn: 'Tải cho Windows',
+        tip: 'Giải nén ZIP vào thư mục ghi được, chạy ReCollectioN.exe, chọn viewer/public rồi nhấn Cài đặt. Launcher chưa ký số — hãy kiểm tra tệp .sha256.',
+      },
+      macos: {
+        label: 'macOS',
+        sub: 'Launcher gốc hoặc bản trình duyệt',
+        btn: 'Tải cho macOS',
+        tip: 'Mở tệp DMG. Với bản trình duyệt, cài Node.js và Chrome/Firefox, giải nén ZIP rồi chạy Play-on-macOS.command và chọn viewer/public.',
+      },
+      linux: {
+        label: 'Linux / Steam Deck',
+        sub: 'AppImage hoặc bản trình duyệt',
+        btn: 'Tải cho Linux',
+        tip: 'Cấp quyền thực thi cho AppImage hoặc chạy ./Play-on-Linux-SteamDeck.sh với Node.js và Chrome/Chromium/Firefox.',
+      },
+      browser: {
+        label: 'Bản trình duyệt',
+        sub: 'Windows · macOS · Linux (Node.js)',
+        btn: 'Tải ZIP',
+        tip: 'Giải nén ZIP và chạy Play-in-browser.bat, Play-on-macOS.command hoặc Play-on-Linux-SteamDeck.sh, sau đó chọn viewer/public.',
+      },
+      ios: {
+        label: 'iOS / iPadOS',
+        tip: 'Chưa có bản gốc cho iOS. Hiện hỗ trợ Windows, Android, macOS và Linux / Steam Deck.',
+      },
+    },
+  },
 };
 
 function detectDevice() {
@@ -949,6 +1025,7 @@ function initialLang() {
   if (nav.startsWith('es')) return 'es';
   if (nav.startsWith('fr')) return 'fr';
   if (nav.startsWith('pt')) return 'pt';
+  if (nav.startsWith('vi')) return 'vi';
   return 'en';
 }
 

@@ -1,0 +1,782 @@
+{
+  "1": {
+    "t": "Bị kéo đi làm bạn đồng hành giải khuây cho Priscilla, Subaru rời khu quý tộc và tìm tới phố thương mại."
+  },
+  "2": {
+    "t": "Phố thương mại Vương đô — Buổi trưa"
+  },
+  "3": {
+    "c": "Subaru",
+    "t": "Muốn giải khuây thì ra phố dạo chơi là nhất rồi còn gì."
+  },
+  "4": {
+    "c": "Subaru",
+    "t": "Mình đi lang thang quanh đây xem sao."
+  },
+  "5": {
+    "c": "Priscilla",
+    "t": "…Hừ, ý kiến nhạt nhẽo thật. Để xem ngươi làm người hộ tống cho ta ra trò trống gì nào."
+  },
+  "6": {
+    "c": "Subaru",
+    "t": "Áp lực nặng nề quá…"
+  },
+  "7": {
+    "c": "Kadomon",
+    "t": "Chào nhóc! Hôm nay lại dẫn theo cô khác à? Khá ghê đấy chứ!",
+    "b": [
+      [
+        "Không phải thế đâu",
+        "Này chú ơi, nói thế phải nhìn xem người đi cùng là ai chứ!"
+      ],
+      [
+        "Đừng nói thế chứ",
+        "Chú đừng nói linh tinh nữa, làm ơn tha cho cháu đi."
+      ]
+    ]
+  },
+  "8": {
+    "c": "Subaru",
+    "t": "Chú nghĩ tình cảnh của cháu đáng ghen tị lắm sao, hả."
+  },
+  "9": {
+    "c": "Subaru",
+    "t": "Vốn dĩ cháu một lòng hướng về Emilia-tan thôi đấy."
+  },
+  "10": {
+    "c": "Kadomon",
+    "t": "Thân vô dụng mà còn kén cá chọn canh. Đi với cô gái xinh đẹp thế này mà còn phàn nàn gì nữa."
+  },
+  "11": {
+    "c": "Priscilla",
+    "t": "Vô lễ quá đấy."
+  },
+  "12": {
+    "c": "Priscilla",
+    "t": "Ngươi dám giương đôi mắt bất kính nhìn ta sao, tên hạ lưu kia?"
+  },
+  "13": {
+    "c": "Kadomon",
+    "t": "H-hạ lưu…?"
+  },
+  "14": {
+    "c": "Subaru",
+    "t": "Miệng cô cũng độc ghê nhỉ! Đúng là mặt chú ấy dữ tợn như thể nghề chính là sơn tặc thật đấy!"
+  },
+  "15": {
+    "c": "Subaru",
+    "t": "Nhưng trông thế thôi chứ chú ấy ngày nào cũng chịu khó đứng bán dù ế khách, tất cả là vì cô con gái đáng yêu chẳng giống bố với bà vợ xinh đẹp!"
+  },
+  "16": {
+    "c": "Subaru",
+    "t": "Cháu xin lỗi chú nhé. Đừng giận cháu."
+  },
+  "17": {
+    "c": "Kadomon",
+    "t": "Giận chứ sao không! Chú đang tức chính cháu đấy!"
+  },
+  "18": {
+    "c": "Kadomon",
+    "t": "Không nhờ cháu khen con gái với vợ chú thì chú đã bóp cổ cháu tại chỗ rồi."
+  },
+  "19": {
+    "c": "Subaru",
+    "t": "Đừng nói thế mà. Hôm nay cháu tới làm khách đàng hoàng đấy. Này, hai quả đáo đổi hai đồng xu đồng nhé."
+  },
+  "20": {
+    "c": "Subaru",
+    "t": "Này, phần đáo của cô đây."
+  },
+  "21": {
+    "c": "Priscilla",
+    "t": "Hừm… đem làm lễ vật dâng lên ta thì hơi xoàng đấy."
+  },
+  "22": {
+    "c": "Priscilla",
+    "t": "Nhưng thôi cũng được. Hãy biết ơn sự rộng lượng của ta khi chịu nhận cống phẩm từ đám hạ dân đi."
+  },
+  "23": {
+    "c": "Subaru",
+    "t": "Tôi lại là người phải biết ơn á?"
+  },
+  "24": {
+    "c": "Subaru",
+    "t": "Bao cô ăn chẳng bõ chút nào… Không nói nổi một câu cảm ơn tử tế sao."
+  },
+  "25": {
+    "c": "Priscilla",
+    "t": "Dẫu chỉ làm tên hề, được vinh dự hầu hạ bên cạnh ta nên ngươi dâng cống phẩm đáp lễ —"
+  },
+  "26": {
+    "c": "Priscilla",
+    "t": "Ta đáp lại bằng câu “vất vả rồi” cũng đã là quá lắm rồi."
+  },
+  "27": {
+    "c": "Subaru",
+    "t": "Vâng ạ, hiểu rồi ạ…"
+  },
+  "28": {
+    "c": "Priscilla",
+    "t": "Hơn nữa, xem ra ngươi đang xem nhẹ ta, nghĩ rằng “cứ quăng cho con nhỏ này quả đáo ăn là xong” chứ gì."
+  },
+  "29": {
+    "c": "Subaru",
+    "t": "Giật mình! Kh-không có chuyện đó đâu."
+  },
+  "30": {
+    "c": "Subaru",
+    "t": "Thôi nào, lại đằng này đi. Vừa đi vừa ăn."
+  },
+  "31": {
+    "c": "Priscilla",
+    "t": "Ồ, vừa đi vừa ăn cơ đấy. Đám phàm tục đúng là chẳng biết lễ nghi là gì."
+  },
+  "32": {
+    "c": "Subaru",
+    "t": "Ồn quá. Mặt thì tươi như hoa mà miệng cứ cằn nhằn mãi."
+  },
+  "33": {
+    "c": "Subaru",
+    "t": "Nhớ không lầm thì đi hướng này —"
+  },
+  "34": {
+    "t": "Tiếng náo nhiệt vang lên rộn ràng."
+  },
+  "35": {
+    "c": "Subaru",
+    "t": "Ồ, đang diễn rồi kia kìa."
+  },
+  "36": {
+    "c": "Priscilla",
+    "t": "Đây là ồn ào chuyện gì thế?"
+  },
+  "37": {
+    "c": "Subaru",
+    "t": "Xiếc đường phố đấy. Hồi trước tình cờ thấy qua nên tôi cũng tò mò lắm."
+  },
+  "38": {
+    "t": "Giữa đám đông vây quanh, một nhóm người mặc trang phục sặc sỡ đang biểu diễn đủ trò theo điệu nhạc."
+  },
+  "39": {
+    "c": "Cậu bé khán giả",
+    "t": "Nhìn kìa, nhìn kìa, tung hứng! Giỏi quá, bao nhiêu quả luôn!"
+  },
+  "40": {
+    "c": "Cô bé khán giả",
+    "t": "Chú kia phun ra lửa từ miệng luôn kìa!"
+  },
+  "41": {
+    "c": "Subaru",
+    "t": "Thế nào? Giết thời gian ổn quá chứ?"
+  },
+  "42": {
+    "c": "Priscilla",
+    "t": "Bằng mấy trò xiếc vụng về nghèo nàn này á?"
+  },
+  "43": {
+    "c": "Priscilla",
+    "t": "Trong mắt ta chỉ toàn sự nhạt nhẽo. Đi chỗ khác thôi, tốn thời gian."
+  },
+  "44": {
+    "c": "Subaru",
+    "t": "Ơ… nhưng tôi muốn xem thêm mà."
+  },
+  "45": {
+    "c": "Priscilla",
+    "t": "Hồ đồ. Ta việc gì phải bận tâm chuyện tên phàm phu. Làm ta vui mới là nhiệm vụ tối thượng của ngươi hôm nay chứ."
+  },
+  "46": {
+    "c": "Subaru",
+    "t": "Rồi rồi, biết rồi! Thế thì —"
+  },
+  "47": {
+    "c": "Gã phun lửa",
+    "t": "Khoan đã, hai người đằng kia."
+  },
+  "48": {
+    "c": "Subaru",
+    "t": "Hả, gọi bọn tôi à?"
+  },
+  "49": {
+    "c": "Gã phun lửa",
+    "t": "Nghe nãy giờ cứ buông lời khó nghe mãi. Tính chê bai màn diễn của bọn tôi đấy à?"
+  },
+  "50": {
+    "c": "Subaru",
+    "t": "Kh-không, tôi vô can mà. Kẻ chê bai chỉ có mỗi cô ta thôi. Đừng gộp chung tôi vào chứ."
+  },
+  "51": {
+    "c": "Subaru",
+    "t": "Đấy, bị mắng rồi kìa. Priscilla, mau xin lỗi người ta đi."
+  },
+  "52": {
+    "c": "Priscilla",
+    "t": "Xin lỗi? Ta ấy à? Quả là phàm phu nên mới nói điều ngu xuẩn. Ngu tới mức ngược lại còn khiến ta thấy buồn cười đấy."
+  },
+  "53": {
+    "c": "Priscilla",
+    "t": "Ít ra cũng làm ta vui hơn lũ nghệ sĩ vớ vẩn ở quảng trường này nhiều."
+  },
+  "54": {
+    "c": "Gã phun lửa",
+    "t": "Cô nói cái gì!?"
+  },
+  "55": {
+    "c": "Priscilla",
+    "t": "Mắt ta rất tinh trong chuyện nghệ thuật. Nói cho hay, đám đàn ông ở Vương đô muốn lấy lòng ta nên ngày nào cũng —"
+  },
+  "56": {
+    "c": "Priscilla",
+    "t": "dẫn theo hề, nghệ sĩ xiếc hay thú hiếm tới dinh thự. Chính ta nhận xét thì làm sao sai được."
+  },
+  "57": {
+    "c": "Priscilla",
+    "t": "Trò của các ngươi thật nhàm chán."
+  },
+  "58": {
+    "c": "Gã phun lửa",
+    "t": "Con nhỏ kia, dám —!!"
+  },
+  "59": {
+    "c": "Cô bé khán giả",
+    "t": "Đừng có nói xấu chú phun lửa!"
+  },
+  "60": {
+    "c": "Cậu bé khán giả",
+    "t": "Đúng thế, đúng thế! Bọn cháu đang xem vui lắm mà!"
+  },
+  "61": {
+    "c": "Subaru",
+    "t": "Thôi xong, chọc giận đám trẻ con rồi! Kiểu này bên mình thành kẻ phản diện chính hiệu mất!"
+  },
+  "62": {
+    "c": "Subaru",
+    "t": "Không phải đâu mọi người ơi. Người có lỗi chỉ có cô ta thôi mà."
+  },
+  "63": {
+    "c": "Cậu bé khán giả",
+    "t": "Mọi người đang vui mà lại dám chê bai! Đã nói thế thì giỏi biểu diễn trò gì hay hơn xem nào!"
+  },
+  "64": {
+    "c": "Đám đông",
+    "t": "Đúng đấy, đúng đấy! Thằng bé nói chí phải!"
+  },
+  "65": {
+    "c": "Đám đông",
+    "t": "Trổ tài tiết mục làm vị quý tộc mắt tinh kia hài lòng cho bọn tôi xem đi!"
+  },
+  "66": {
+    "c": "Gã phun lửa",
+    "t": "Sao nào, khán giả nói thế đấy? Muốn xin lỗi thì tranh thủ ngay đi?"
+  },
+  "67": {
+    "c": "Subaru",
+    "t": "Tôi cũng nghĩ vậy đấy. Với tiểu thư chảnh chọe thì hơi khó thật, nhưng đôi khi cũng phải biết cúi đầu chứ."
+  },
+  "68": {
+    "c": "Priscilla",
+    "t": "Được thôi. Nếu đã đòi thế, ta sẽ cho đám dân thường mở mang tầm mắt xem màn trình diễn thượng hạng."
+  },
+  "69": {
+    "c": "Subaru",
+    "t": "N-này, thật á…?"
+  },
+  "70": {
+    "c": "Priscilla",
+    "t": "Của tên hề này đây."
+  },
+  "71": {
+    "c": "Subaru",
+    "t": "…Dạ?"
+  },
+  "72": {
+    "c": "Gã phun lửa",
+    "t": "Ồ, vậy là cậu trai này sẽ diễn trò thượng hạng chuẩn quý tộc cho xem nhỉ? Làm luôn đi chứ còn chờ gì nữa!"
+  },
+  "73": {
+    "c": "Đám đông",
+    "t": "Diễn đi! Diễn đi! Diễn đi! Diễn đi!"
+  },
+  "74": {
+    "c": "Subaru",
+    "t": "Kh-không, đã bảo tôi vô can mà mọi người, thật đấy!"
+  },
+  "75": {
+    "c": "Subaru",
+    "t": "Ở quê tôi cấm ép nhân viên mới diễn văn nghệ trong tiệc cuối năm rồi nhé! Chấm dứt bắt nạt nơi công sở! Ngừng ép diễn!"
+  },
+  "76": {
+    "c": "Gã phun lửa",
+    "t": "Đừng bảo tính chuồn nhé? Nói tới nước này rồi mà chạy thì kỳ lắm đấy!"
+  },
+  "77": {
+    "c": "Priscilla",
+    "t": "Hỏi thừa. Tên hề của ta đời nào bỏ chạy. Hắn chắc chắn sẽ khiến cả quảng trường vỡ òa trong tiếng vỗ tay."
+  },
+  "78": {
+    "c": "Subaru",
+    "t": "Cô có nghe tôi nói không thế? Alô alô? Đừng có tự tiện đẩy chuyện rồi nâng kỳ vọng cao ngất nữa!"
+  },
+  "79": {
+    "c": "Priscilla",
+    "t": "Nào tên phàm phu, mau biểu diễn ngay đi. Hay là ta chặt đầu ngươi thay cho màn mua vui nhé?"
+  },
+  "80": {
+    "c": "Subaru",
+    "t": "Cái tiết mục bạo lực biến thái gì thế hả!? Ôi trời, biết rồi! Tôi làm là được chứ gì!"
+  },
+  "81": {
+    "c": "Subaru",
+    "t": "Cơ mà giữa bầu không khí này biết diễn cái gì…"
+  },
+  "82": {
+    "c": "Subaru",
+    "t": "Khán giả khó ở hết cỡ! Làm gì chắc cũng chẳng ai cười nổi, vả lại tôi có nghĩ ra trò gì đâu!"
+  },
+  "83": {
+    "c": "Subaru",
+    "t": "Nguy rồi, run thật sự rồi đấy… Tới nước này thì —"
+  },
+  "84": {
+    "c": "Subaru",
+    "t": "À thì, thưa mọi người…"
+  },
+  "85": {
+    "c": "Subaru",
+    "t": "Ngón cái của tôi… rời ra được này."
+  },
+  "86": {
+    "c": "Subaru",
+    "t": "…Và dính lại này. Thấy chưa."
+  },
+  "87": {
+    "t": "Khán giả im phăng phắc một thoáng, rồi chẳng mấy chốc…"
+  },
+  "88": {
+    "c": "Cô bé khán giả",
+    "t": "A ha ha ha, buồn cười ghê!"
+  },
+  "89": {
+    "c": "Đám đông",
+    "t": "HA HA HA HA HA HA HA!"
+  },
+  "90": {
+    "t": "Bắt đầu từ tiếng cười của cô bé, cả quảng trường vỡ òa trong trận cười nghiêng ngả."
+  },
+  "91": {
+    "c": "Subaru",
+    "t": "Thành công rồi, khán giả cười ầm luôn! Sao hả, tôi mà làm diễn viên hài ở thế giới này chắc sống khỏe đấy."
+  },
+  "92": {
+    "c": "Cô bé khán giả",
+    "t": "Nhạt nhẽo quá nên ngược lại thành buồn cười!"
+  },
+  "93": {
+    "c": "Cậu bé khán giả",
+    "t": "Trò xịt quá nên lại gây cười ghê!"
+  },
+  "94": {
+    "c": "Subaru",
+    "t": "…Sao nghe chẳng xuôi tai chút nào nhỉ. Thôi kệ, cười được là ổn rồi."
+  },
+  "95": {
+    "c": "Gã phun lửa",
+    "t": "Tôi chịu thua cô nương rồi… Tiết mục liều mạng bất chấp bỏng tay thế kia, cô còn xứng danh gã phun lửa hơn cả tôi."
+  },
+  "96": {
+    "c": "Priscilla",
+    "t": "Ừm. Hãy ghi nhớ nỗi cay cú ấy. Chăm chỉ rèn luyện mỗi ngày, khi nào khá hơn thì cứ tới dinh thự biểu diễn cho ta xem."
+  },
+  "97": {
+    "c": "Subaru",
+    "t": "Sao Priscilla lại cuỗm hết công thế? Người liều thân là tôi mà!"
+  },
+  "98": {
+    "c": "Gã phun lửa",
+    "t": "Quý vị ơi, hãy vỗ tay cho tiểu thư đây nào!"
+  },
+  "99": {
+    "c": "Đám đông",
+    "t": "Hay lắm! Cho chúng tôi xem màn đã mắt ghê!"
+  },
+  "100": {
+    "c": "Subaru",
+    "t": "Bất mãn quá đi mất… Cô ta vơ hết sạch hào quang thật luôn."
+  },
+  "101": {
+    "c": "Priscilla",
+    "t": "Có gì mà bất mãn? Kẻ tối cao như ta thâu tóm tất cả là lẽ đương nhiên."
+  },
+  "102": {
+    "t": "Khổ sở vượt qua vụ xiếc đường phố, song có vẻ Priscilla vẫn chưa hết hứng rong chơi…"
+  },
+  "103": {
+    "t": "Phố thương mại Vương đô — Buổi trưa"
+  },
+  "104": {
+    "t": "Sau đó, Subaru kéo Priscilla rời quảng trường như chạy trốn —"
+  },
+  "105": {
+    "t": "Bị Priscilla bảo vẫn chưa hết chán, Subaru nửa như hiếu thắng, dẫn cô đi khắp hang cùng ngõ hẻm Vương đô."
+  },
+  "106": {
+    "t": "Dù bị chê hết lời nào là chất lượng kém, không thú vị, mặt xấu, truyện cười nhạt nhẽo —"
+  },
+  "107": {
+    "t": "cậu vẫn quyết tâm lần sau sẽ khá hơn rồi bước qua những con phố lạ. Bản thân Subaru cũng chẳng ghét cảm giác đó."
+  },
+  "108": {
+    "t": "Cảm nhận bầu không khí Vương đô bằng chính da thịt mình, cậu hăm hở bước tiếp —"
+  },
+  "109": {
+    "c": "Subaru",
+    "t": "Cũng đi dạo được kha khá rồi đấy. Sao hả? Khu dân thường cũng đâu đến nỗi nào nhỉ."
+  },
+  "110": {
+    "c": "Priscilla",
+    "t": "Dẫn đường tới cỡ này mà vẫn dám nói thế cơ à. Quả nhiên là chẳng đến nỗi chán ngắt…"
+  },
+  "111": {
+    "c": "Priscilla",
+    "t": "Nhưng chẳng qua mới lạ lấn át thôi. Chưa thể gọi là làm ta vui thích được."
+  },
+  "112": {
+    "c": "Priscilla",
+    "t": "Cơ mà dẫu có được tung hô là Vương đô đi nữa, bản chất ở đâu cũng vậy cả. Mắt đám dân đen quen sống yên phận chẳng có lấy một tia sáng."
+  },
+  "113": {
+    "c": "Subaru",
+    "t": "Lại nói chuyện tày trời nữa rồi! Ai nấy đều đang sống hết mình mỗi ngày đấy!"
+  },
+  "114": {
+    "c": "Priscilla",
+    "t": "Giữ nguyên hiện trạng chỉ là lời biện hộ cho sự an phận. Nước không chảy rồi cũng thối rữa thôi. Ngươi biết điều đó chứ?"
+  },
+  "115": {
+    "c": "Subaru",
+    "t": "Nói thế cũng không sai, nhưng cũng có những người cố hết sức chỉ để giữ nguyên hiện trạng thôi mà."
+  },
+  "116": {
+    "c": "Subaru",
+    "t": "Nói lời cao siêu thế, chứ tiểu thư Priscilla mỗi ngày nỗ lực thế nào?"
+  },
+  "117": {
+    "c": "Priscilla",
+    "t": "Ta mà phải nỗ lực với vất vả á? Đừng có nói mớ giữa ban ngày."
+  },
+  "118": {
+    "c": "Subaru",
+    "t": "Không làm gì luôn à!? Thế sao nãy nói oai như cóc thế!?"
+  },
+  "119": {
+    "c": "Priscilla",
+    "t": "Vì ta vốn vĩ đại sẵn rồi thì biết sao được. Sinh ra ta đã mang nhan sắc tựa thiên thần,"
+  },
+  "120": {
+    "c": "Priscilla",
+    "t": "vốn đã ở đỉnh cao nên chẳng còn chốn nào cao hơn để hướng tới, cũng chẳng cần nỗ lực hay chịu khổ. Thật sự là số phận trớ trêu."
+  },
+  "121": {
+    "c": "Subaru",
+    "t": "Tinh thần cô kiểu gì thế hả! Bất bại à!?"
+  },
+  "122": {
+    "c": "Priscilla",
+    "t": "Không phải bất bại. Là hoàn hảo."
+  },
+  "123": {
+    "c": "Subaru",
+    "t": "Lên hẳn một bậc nữa! …Nhưng bảo hoàn hảo thì hơi quá lời rồi đấy."
+  },
+  "124": {
+    "c": "Priscilla",
+    "t": "Hử?"
+  },
+  "125": {
+    "c": "Subaru",
+    "t": "Cô còn chẳng biết quả đáo màu đỏ nữa là. Thế mà nhận hoàn hảo thì quá đáng quá rồi?"
+  },
+  "126": {
+    "c": "Priscilla",
+    "t": "Hừm, nói thế cũng có lý."
+  },
+  "127": {
+    "c": "Subaru",
+    "t": "Cô chịu thừa nhận rồi à."
+  },
+  "128": {
+    "c": "Priscilla",
+    "t": "Tức là giờ biết quả đáo màu đỏ rồi, ta mới thực sự hoàn hảo không tì vết đấy."
+  },
+  "129": {
+    "c": "Subaru",
+    "t": "Khuyết điểm duy nhất của cô chỉ là vụ quả đáo thôi sao?"
+  },
+  "130": {
+    "c": "Priscilla",
+    "t": "Mà kẻ phàm tục cứ bám mãi chuyện đã qua thật dai dẳng. Thế nhưng —"
+  },
+  "131": {
+    "c": "Priscilla",
+    "t": "nhờ thế ta mới nảy ra một trò hay ho."
+  },
+  "132": {
+    "c": "Subaru",
+    "t": "…Sao tôi thấy linh cảm chẳng lành thế này."
+  },
+  "133": {
+    "t": "Đại lộ Vương đô — Buổi trưa"
+  },
+  "134": {
+    "c": "Priscilla",
+    "t": "Đi theo ta. Lần này tới lượt ta dẫn ngươi đi xem."
+  },
+  "135": {
+    "c": "Subaru",
+    "t": "Nghe đáng sợ theo nhiều nghĩa ghê… Cô lại tính bày trò gì thế…?"
+  },
+  "136": {
+    "c": "Priscilla",
+    "t": "Này, trước hết là chỗ này."
+  },
+  "137": {
+    "c": "Subaru",
+    "t": "Chỗ này là… tiệm may à?"
+  },
+  "138": {
+    "t": "Tiệm may cao cấp — Buổi trưa"
+  },
+  "139": {
+    "c": "Subaru",
+    "t": "Chẳng lẽ đây là cửa tiệm xa xỉ? Tiệm may cao cấp hay cửa hiệu sang trọng gì đó à."
+  },
+  "140": {
+    "c": "Priscilla",
+    "t": "Hừ, đừng có làm bộ coi thường bản thân thế. Ngươi sợ hãi cái gì chứ?"
+  },
+  "141": {
+    "c": "Subaru",
+    "t": "Không, vào quán kiểu này ai chẳng căng thẳng."
+  },
+  "142": {
+    "c": "Chủ tiệm",
+    "t": "Ồ, thật vinh hạnh quá, tiểu thư Priscilla. Không ngờ ngài lại đích thân ghé qua."
+  },
+  "143": {
+    "c": "Subaru",
+    "t": "Nhân viên bắt chuyện rồi kìa!!"
+  },
+  "144": {
+    "c": "Priscilla",
+    "t": "Chủ tiệm nghe đây. Buổi tiệc tối nay ta nhắc hồi trước, ta quyết định ghé mặt một chút rồi."
+  },
+  "145": {
+    "c": "Priscilla",
+    "t": "Vinh dự được lo liệu trang phục cho ta, ngươi hãy ghi lòng tạc dạ tới muôn đời sau đi."
+  },
+  "146": {
+    "c": "Chủ tiệm",
+    "t": "Tuân lệnh ạ."
+  },
+  "147": {
+    "c": "Subaru",
+    "t": "Buổi tiệc tối nay…?"
+  },
+  "148": {
+    "c": "Chủ tiệm",
+    "t": "Phòng khi ngài đổi ý, bộ váy mới đã được may sẵn hoàn chỉnh rồi ạ."
+  },
+  "149": {
+    "c": "Priscilla",
+    "t": "Hừ, làm việc cũng nhanh nhạy đấy. Khá khen."
+  },
+  "150": {
+    "c": "Priscilla",
+    "t": "À thêm một việc nữa. Chỉnh trang lại cho tên đàn ông này sao cho tạm nhìn được chút đi."
+  },
+  "151": {
+    "c": "Subaru",
+    "t": "Hả, tôi á!? Khoan đã! Sao lại kéo cả tôi vào!?"
+  },
+  "152": {
+    "c": "Chủ tiệm",
+    "t": "Tuân lệnh. Nhưng nếu cần ngay lúc này thì tôi khó làm được gì thật cầu kỳ…"
+  },
+  "153": {
+    "c": "Priscilla",
+    "t": "Không sao. Vốn dĩ nguyên liệu đã hết thuốc chữa rồi nên ta cũng chẳng kỳ vọng quá cao vào tay nghề ngươi đâu."
+  },
+  "154": {
+    "c": "Subaru",
+    "t": "Tôi hiểu cô đang chê tôi thậm tệ đấy! Mà khoan, đợi chút đã!"
+  },
+  "155": {
+    "c": "Subaru",
+    "t": "Nghe thế này tức là tính mua quần áo á? Lại còn cho tôi nữa? Để làm gì?"
+  },
+  "156": {
+    "c": "Priscilla",
+    "t": "Xem như ta bao ngươi đi. Quà đáp lễ cho quả đáo."
+  },
+  "157": {
+    "c": "Priscilla",
+    "t": "Mau cởi bộ đồ nghèo nàn đó ra ngay. Dưới khu dân thường thì không nói, chứ dắt theo kẻ ăn mặc xoàng xĩnh thế ta không chịu nổi."
+  },
+  "158": {
+    "c": "Subaru",
+    "t": "Nghèo nàn á!? Đừng có nói bậy, bộ này cũng đàng hoàng lắm đấy. Đồng phục nhà biên hầu Roswaal hẳn hoi."
+  },
+  "159": {
+    "c": "Priscilla",
+    "t": "Đáng ra ngươi nên im lặng thì hơn. Làm mất hết thể diện chủ nhân trước mặt thợ may rồi đấy. Đúng không, chủ tiệm?"
+  },
+  "160": {
+    "c": "Chủ tiệm",
+    "t": "Kh-không có chuyện đó đâu ạ. Bộ đồ đó cũng có nét đẹp riêng của…"
+  },
+  "161": {
+    "c": "Subaru",
+    "t": "Chú chủ tiệm chữa cháy gượng gạo quá! Ơ, đùa à? Bộ này tệ tới mức đó thật sao?"
+  },
+  "162": {
+    "c": "Chủ tiệm",
+    "t": "Đâu có đâu… nhưng vì đi cùng tiểu thư Priscilla nên quả thật khó để nguyên bộ đó được ạ."
+  },
+  "163": {
+    "c": "Chủ tiệm",
+    "t": "Cậu thấy bộ này thế nào? Đường cắt ở vai và eo đang rất thịnh hành dạo gần đây đấy ạ."
+  },
+  "164": {
+    "c": "Subaru",
+    "t": "T-tôi chẳng biết mốt miếc gì đâu, này Priscilla, cô định làm thật à!?"
+  },
+  "165": {
+    "c": "Priscilla",
+    "t": "Ta sang phòng bên thay đồ đây, ngươi mau sửa soạn xong xuôi đi."
+  },
+  "166": {
+    "c": "Priscilla",
+    "t": "Người hầu đâu, mau ra. Ta ban cho ngươi vinh dự hầu ta thay đồ."
+  },
+  "167": {
+    "c": "Subaru",
+    "t": "Mở miệng câu nào cũng kiêu căng thấy ớn…"
+  },
+  "168": {
+    "t": "Chờ bóng Priscilla khuất đi —"
+  },
+  "169": {
+    "t": "Subaru nhân cơ hội hỏi nhỏ chủ tiệm giá bộ đồ."
+  },
+  "170": {
+    "c": "Subaru",
+    "t": "Nhân tiện, bộ này giá bao nhiêu tiền thế chú?"
+  },
+  "171": {
+    "c": "Chủ tiệm",
+    "t": "Giá cả ấy ạ? Ha ha, khách của tiệm tôi hiếm khi hỏi câu đó lắm —"
+  },
+  "172": {
+    "c": "Chủ tiệm",
+    "t": "đại khái là chừng này ạ."
+  },
+  "173": {
+    "t": "Chủ tiệm may đưa tờ giấy ghi giá cho cậu xem…"
+  },
+  "174": {
+    "c": "Subaru",
+    "t": "Xem nào… Hả!? M-một, chục, trăm, nghìn…"
+  },
+  "175": {
+    "c": "Priscilla",
+    "t": "Hừ, cũng tạm. Đủ tầm để tô điểm cho ta tối nay đấy."
+  },
+  "176": {
+    "c": "Chủ tiệm",
+    "t": "Thật quá vinh hạnh cho tôi ạ."
+  },
+  "177": {
+    "c": "Priscilla",
+    "t": "Hừm… Ngươi đứng đực ra đó làm gì thế. Ta đã dặn mau thay đồ rồi mà."
+  },
+  "178": {
+    "c": "Subaru",
+    "t": "Th-thôi được rồi! Đây mới là bộ chiến bào của tôi!"
+  },
+  "179": {
+    "c": "Priscilla",
+    "t": "Chắc thấy giá tiền rồi sợ rụt vòi chứ gì. Đã bảo ta trả tiền cho rồi mà."
+  },
+  "180": {
+    "c": "Subaru",
+    "t": "Dù cô trả cũng ai dám nhận bộ đồ đắt cắt cổ thế kia chứ!!"
+  },
+  "181": {
+    "c": "Priscilla",
+    "t": "Hừ, công nhận là phàm tục tận xương tủy. Cứ liều lĩnh thế rồi ngươi sẽ hối hận đấy."
+  },
+  "182": {
+    "c": "Subaru",
+    "t": "Hối hận…? Sao tự dưng tôi lại thấy bất an thêm thế này…"
+  },
+  "183": {
+    "c": "Subaru",
+    "t": "Vốn đã đứng ngồi không yên rồi, lỡ Emilia-tan nghe thấy rồi hiểu lầm thì tính sao đây!"
+  },
+  "184": {
+    "c": "Kadomon",
+    "t": "Hiểu lầm gì chứ? Rõ ràng cô này khác với cô gái hôm nọ cháu dẫn tới còn gì."
+  },
+  "185": {
+    "c": "Kadomon",
+    "t": "À mà, sao chú chẳng nhớ rõ lắm mặt cô gái hôm trước nhỉ."
+  },
+  "186": {
+    "c": "Subaru",
+    "t": "Là do chiếc áo choàng thôi…"
+  },
+  "187": {
+    "c": "Kadomon",
+    "t": "Không nhớ nổi tức là cô đó nhạt nhòa lắm. Cô gái đi cùng cháu hôm nay xinh hơn rồi chứ gì?"
+  },
+  "188": {
+    "c": "Subaru",
+    "t": "Nói cái gì đấy chú kia, đính chính lại ngay theo cả hai nghĩa cho cháu!"
+  },
+  "189": {
+    "c": "Kadomon",
+    "t": "Chú cũng khuyên thật cô nương nhé. Mau bỏ gã nhóc mắt hung dữ này đi. Đi theo hắn chỉ có khổ thôi."
+  },
+  "190": {
+    "c": "Priscilla",
+    "t": "Ngay cả giả thiết cũng chẳng bao giờ có chuyện đó."
+  },
+  "191": {
+    "c": "Priscilla",
+    "t": "Với ta, người rực rỡ tựa mặt trời, đừng mang thước đo tầm thường kiểu bất hạnh ra áp đặt. Biết xấu hổ đi, tên thất học này."
+  },
+  "192": {
+    "c": "Kadomon",
+    "t": "…Ờ, ừ."
+  },
+  "193": {
+    "c": "Đám đông",
+    "t": "Diễn đi! Diễn đi! Diễn đi! Diễn đi!"
+  },
+  "194": {
+    "c": "Đám đông",
+    "t": "Diễn đi! Diễn đi! Diễn đi! Diễn đi!"
+  },
+  "23471": {
+    "c": "Đám đông",
+    "t": "……"
+  },
+  "87900": {
+    "c": "Đám đông",
+    "t": "……"
+  },
+  "88117": {
+    "c": "Cô bé khán giả",
+    "t": "…Phụt."
+  }
+}

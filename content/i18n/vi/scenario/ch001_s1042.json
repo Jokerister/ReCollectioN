@@ -1,0 +1,637 @@
+{
+  "1": {
+    "t": "Dù vẫn run sợ vì Elsa đã có mặt trong khu ổ chuột, Subaru vẫn cố lần tới được chỗ ở của Felt."
+  },
+  "2": {
+    "t": "Chỗ ở của Felt — Chiều tối"
+  },
+  "3": {
+    "c": "Subaru",
+    "t": "Đây… là chỗ ở của người à? Sống ở nơi thế này thảo nào muốn làm nghề trộm cắp kiếm sống… tội nghiệp quá."
+  },
+  "4": {
+    "c": "???",
+    "t": "Này, tên kia. Đã nhòm ngó nhà người khác lại còn tự ý thương hại à."
+  },
+  "5": {
+    "c": "Felt",
+    "t": "Tiếc quá, nhà tôi chẳng có gì để trộm đâu. Mau biến đi!"
+  },
+  "6": {
+    "c": "Subaru",
+    "t": "Khoan khoan khoan! Không phải! Hiểu lầm rồi! Nghe tôi nói đã, Felt!"
+  },
+  "7": {
+    "c": "Felt",
+    "t": "Ồn ào quá! Miễn bàn! Đã bảo mau biến đi mà!"
+  },
+  "8": {
+    "c": "Felt",
+    "t": "Mà sao anh lại biết tên tôi? Tìm tôi có chuyện gì?",
+    "b": [
+      [
+        "Bàn làm ăn",
+        "Thật ra tôi có chuyện muốn thương lượng nghiêm túc với em."
+      ],
+      [
+        "Mua lại",
+        "Tôi chỉ có một mục đích! Tôi muốn mua lại huy hiệu em đã trộm!"
+      ]
+    ]
+  },
+  "9": {
+    "c": "Felt",
+    "t": "Hả? Thương lượng cái gì? Chuyện đáng để nghe đấy chứ?"
+  },
+  "10": {
+    "c": "Subaru",
+    "t": "Nghe đi, tôi không để em thiệt đâu. Nhượng lại huy hiệu em đang giữ cho tôi đi. Ta thương lượng mua bán ngay tại đây luôn."
+  },
+  "11": {
+    "c": "Felt",
+    "t": "Anh với chị gái chủ thuê kia là hai mối khác nhau nhỉ. Đối thủ làm ăn à?",
+    "b": [
+      [
+        "Kẻ thù của mọi người",
+        "Không hẳn đối thủ làm ăn, phải gọi là kẻ thù giết cha, à không, kẻ thù của tôi thì đúng hơn?"
+      ],
+      [
+        "Một kiểu thiên tai",
+        "Nói sao nhỉ, tôi chỉ muốn cả đời không phải gặp lại ả nữa. Chẳng muốn dây dưa tí nào."
+      ]
+    ]
+  },
+  "12": {
+    "c": "Felt",
+    "t": "Chẳng hiểu gì sất, tư thù à? Tôi ngại dính vào rắc rối lắm đấy?"
+  },
+  "13": {
+    "c": "Subaru",
+    "t": "Tôi cũng ngại lắm chứ bộ. Nói chung, tôi muốn chốt giao dịch trước khi trời tối."
+  },
+  "14": {
+    "c": "Felt",
+    "t": "Vội thế… Thôi kệ. Rồi sao? Anh trai định trả bao nhiêu?",
+    "b": [
+      [
+        "Gây ấn tượng",
+        "Thứ tôi đưa ra không phải tiền. Nghe cho choáng, nhìn cho mê đi, đây là “Metia” đang gây sốt khắp phố phường đấy!"
+      ],
+      [
+        "Đưa ra giá trị",
+        "Của tôi là thứ này! Hàng xịn đáng giá hơn hai mươi đồng thánh kim đấy nhé!"
+      ]
+    ]
+  },
+  "15": {
+    "c": "Felt",
+    "t": "“Metia” á? Lần đầu tôi thấy đấy, thứ này ghê gớm lắm à?"
+  },
+  "16": {
+    "c": "Felt",
+    "t": "Sâu trong khu ổ chuột có cái kho đồ trộm. Đem tới cho lão Rom lập dị ở đó thẩm định là công bằng nhất."
+  },
+  "17": {
+    "c": "Subaru",
+    "t": "Kh-không, kho đồ trộm thì hơi…"
+  },
+  "18": {
+    "c": "Felt",
+    "t": "Gì thế? Anh có lý do gì không tới kho đồ trộm được à?"
+  },
+  "19": {
+    "c": "Felt",
+    "t": "Đừng nói là anh không muốn đem thứ này đi thẩm định nhé?"
+  },
+  "20": {
+    "c": "Subaru",
+    "t": "Phì! Đâu có đâu! …Thôi hết cách rồi."
+  },
+  "21": {
+    "c": "Subaru",
+    "t": "Được rồi, hiểu rồi. Đi thôi. Đi ngay, đi lẹ, làm cho nhanh gọn nào!"
+  },
+  "22": {
+    "c": "Subaru",
+    "t": "Nhưng nhớ đấy, chỉ nhờ ông ta xem qua một chút, chốt xoẹt rồi té lẹ!"
+  },
+  "23": {
+    "t": "Khu ổ chuột — Chiều tối"
+  },
+  "24": {
+    "c": "Felt",
+    "t": "Anh trai làm gì mà vội dữ vậy. Mồ hôi nhễ nhại kìa, sống mạnh mẽ lên chứ.",
+    "b": [
+      [
+        "Đáp vế đầu",
+        "Kệ tôi đi. Nói chung đừng có rẽ ngang rẽ dọc trên đường tới chỗ lão Rom nhé?"
+      ],
+      [
+        "Để ý vế sau",
+        "Ai ở khu ổ chuột cũng nói câu đó hết, nó là khẩu hiệu ở đây à!?"
+      ]
+    ]
+  },
+  "25": {
+    "c": "Felt",
+    "t": "Biết rồi, biết rồi. Có chuyện gì cứ đẩy hết cho lão Rom là xong."
+  },
+  "26": {
+    "c": "Subaru",
+    "t": "Trông cậy người khác dứt khoát gớm… Cơ mà cuối cùng vẫn phải tới kho đồ trộm à…"
+  },
+  "27": {
+    "c": "Felt",
+    "t": "Anh trai cũng đừng cứ cúi gằm mặt mà đi nữa. Lây cái tính hèn mọn bây giờ đấy?"
+  },
+  "28": {
+    "c": "Subaru",
+    "t": "Hèn mọn á?"
+  },
+  "29": {
+    "c": "Felt",
+    "t": "Còn gì nữa, đám thất bại của cuộc đời đang sống chui rúc ở đây chứ đâu."
+  },
+  "30": {
+    "c": "Subaru",
+    "t": "Dù gì cũng nói quá lời rồi đấy."
+  },
+  "31": {
+    "c": "Felt",
+    "t": "Tôi khác bọn người ở đây. Tôi không hề muốn kết thúc cả đời trong con hẻm này đâu."
+  },
+  "32": {
+    "c": "Subaru",
+    "t": "…Rồi sao? Tiền bán huy hiệu có đủ cho em thực hiện giấc mơ đó không?"
+  },
+  "33": {
+    "c": "Felt",
+    "t": "…Chắc chắn sẽ tiến gần mục tiêu hơn. Nếu chỉ có mình tôi thì cố một chút cũng chẳng sao đâu."
+  },
+  "34": {
+    "c": "Subaru",
+    "t": "Chỉ có một mình á?"
+  },
+  "35": {
+    "c": "Felt",
+    "t": "…Chậc. Không có gì đâu."
+  },
+  "36": {
+    "c": "Subaru",
+    "t": "(Không lẽ em ấy nghĩ tới lão Rom…)"
+  },
+  "37": {
+    "c": "Subaru",
+    "t": "……"
+  },
+  "38": {
+    "c": "Felt",
+    "t": "Gì thế, cái mặt cười tủm tỉm đó! Ngứa mắt quá đi!"
+  },
+  "39": {
+    "c": "Subaru",
+    "t": "Đừng bận tâm. Mau đi tiếp thôi."
+  },
+  "40": {
+    "c": "Felt",
+    "t": "Này, đừng xoa đầu tôi! Gì vậy, bỏ ra mau!"
+  },
+  "41": {
+    "c": "Subaru",
+    "t": "Mình phải làm cho thật tốt. Đây là chuyện chỉ có mình làm được thôi…"
+  },
+  "42": {
+    "c": "Felt",
+    "t": "Đừng có nói mấy câu khó hiểu rồi tự đắc nữa! Tôi cắn đấy!"
+  },
+  "43": {
+    "c": "Subaru",
+    "t": "Không chỉ vì cô ấy đâu. Cái vận mệnh đang chờ phía trước, tôi sẽ thay đổi nó. Vì vậy nên tôi—"
+  },
+  "44": {
+    "c": "Felt",
+    "t": "Vừa phải thôi chứ!!"
+  },
+  "45": {
+    "c": "Subaru",
+    "t": "Áaaaa!!"
+  },
+  "46": {
+    "t": "Vì Felt khăng khăng đòi thế, cuối cùng cả nhóm Subaru vẫn phải đặt chân tới kho đồ trộm. Giờ hẹn càng lúc càng gần khiến cậu sốt ruột, nhưng…"
+  },
+  "47": {
+    "t": "Kho đồ trộm — Chiều tối"
+  },
+  "48": {
+    "c": "Lão Rom",
+    "t": "Hừm… Đây là “Metia” à."
+  },
+  "49": {
+    "c": "Subaru",
+    "t": "Máy này khá nhạy cảm nên ông nhẹ tay chút nhé?"
+  },
+  "50": {
+    "c": "Lão Rom",
+    "t": "Quả thật là mở mang tầm mắt."
+  },
+  "51": {
+    "c": "Lão Rom",
+    "t": "Nếu để ta bán thì không dưới hai mươi đồng thánh kim đâu. Nó đáng giá bấy nhiêu đấy."
+  },
+  "52": {
+    "c": "Subaru",
+    "t": "Ngon quá! Vậy coi như giao dịch thành công nhé!"
+  },
+  "53": {
+    "c": "Subaru",
+    "t": "Thôi xong chuyện rồi, giờ cả đám kéo nhau đi làm một chầu ăn mừng đi!"
+  },
+  "54": {
+    "c": "Felt",
+    "t": "Khoan đã. Sao anh vội vàng thế?",
+    "b": [
+      [
+        "Muốn lấy sớm",
+        "Hả? Thì đương nhiên là tôi muốn lấy nhanh cho chắc ăn rồi."
+      ],
+      [
+        "Muốn chạy sớm",
+        "Chỗ này nguy hiểm lắm. Chốt nhanh rồi rời đi sớm thì hơn."
+      ]
+    ]
+  },
+  "55": {
+    "c": "Felt",
+    "t": "Nghe cũng không giống nói dối. Nhưng anh trai trông đâu chỉ có mỗi lý do đó."
+  },
+  "56": {
+    "c": "Lão Rom",
+    "t": "Kể ra thằng nhóc này chỗ nào cũng đáng ngờ thật, nhưng ai chẳng có một hai góc khuất trong lòng."
+  },
+  "57": {
+    "c": "Subaru",
+    "t": "Bình luận chuẩn lắm, lão Rom!"
+  },
+  "58": {
+    "c": "Felt",
+    "t": "Mà vốn dĩ sao anh trai lại muốn cái huy hiệu này thế?"
+  },
+  "59": {
+    "c": "Felt",
+    "t": "Cái huy hiệu này là thứ gì vậy? Thật ra nó còn có giá trị hơn vẻ bề ngoài đúng không?",
+    "b": [
+      [
+        "Đánh trống lảng",
+        "Giá trị thật của nó tôi cũng không biết. Tôi chỉ chắc chắn muốn có nó thôi!"
+      ],
+      [
+        "Nói thật",
+        "Tôi… muốn trả lại nó cho chủ cũ. Chỉ vậy thôi!"
+      ]
+    ]
+  },
+  "60": {
+    "c": "Felt",
+    "t": "Lý lẽ thế ai mà tin nổi chứ. Không biết giá trị mà vẫn muốn à?"
+  },
+  "61": {
+    "c": "Felt",
+    "t": "Không biết giá trị thật của huy hiệu thì tôi không thể chốt ngay tại đây được đâu."
+  },
+  "62": {
+    "c": "Subaru",
+    "t": "Kh…! Không còn thời gian đâu! Làm ơn đi, Felt!"
+  },
+  "63": {
+    "c": "Felt",
+    "t": "Nãy giờ cứ thời gian với chả thời gian. Bên này còn có chủ thuê nữa đấy, phải nói chuyện với bên đó mới đúng luật chứ.",
+    "b": [
+      [
+        "Cảnh báo gắt",
+        "Đ-đừng làm thế! Chốt ngay ở đây đi!"
+      ],
+      [
+        "Dùng thông tin phản bác",
+        "Có cò kè kiểu gì thì bên kia tối đa cũng chỉ trả được hai mươi đồng thánh kim thôi! Chốt ở đây luôn đi!"
+      ]
+    ]
+  },
+  "64": {
+    "c": "Felt",
+    "t": "Không biết anh sợ cái gì, nhưng người quyết định không phải anh trai đâu. Tôi không rảnh nghe anh nói dối nữa."
+  },
+  "65": {
+    "c": "Subaru",
+    "t": "Tóm lại tôi không hề nói dối! Làm ơn… tin tôi đi!"
+  },
+  "66": {
+    "c": "Lão Rom",
+    "t": "…Felt. Nhìn thế nào thì thằng nhóc này cũng không giống đang nói dối đâu."
+  },
+  "67": {
+    "c": "Felt",
+    "t": "Đến cả lão Rom cũng bị xiêu lòng à. Tôi không dễ bị lừa thế đâu."
+  },
+  "68": {
+    "t": "Trong lúc cuộc thương lượng ở kho đồ trộm còn đang bế tắc, bỗng có ai đó ghé thăm. Còn quá sớm để là Elsa, nhưng…"
+  },
+  "69": {
+    "t": "Kho đồ trộm — Chiều tối"
+  },
+  "70": {
+    "c": "Lão Rom",
+    "t": "…Ai đấy?"
+  },
+  "71": {
+    "c": "Felt",
+    "t": "Chắc là khách của cháu. Dù cảm giác vẫn còn hơi sớm."
+  },
+  "72": {
+    "c": "Subaru",
+    "t": "Đừng mở! Bị giết mất đấy!!"
+  },
+  "74": {
+    "c": "Mọi người",
+    "t": "…!!"
+  },
+  "75": {
+    "c": "Cô gái tóc bạc",
+    "t": "May quá, vẫn còn ở đây. Lần này tôi sẽ không để thoát đâu."
+  },
+  "76": {
+    "c": "Subaru",
+    "t": "S-sao cô ấy lại ở đây? Trời vẫn còn sáng mà…"
+  },
+  "77": {
+    "c": "Subaru",
+    "t": "Chẳng lẽ nếu không có tôi thì cô ấy tìm tới nhanh đến vậy sao?"
+  },
+  "78": {
+    "c": "Felt",
+    "t": "Biết trước chủ cũ sẽ tới nghĩa là anh trai… đã gài bẫy tôi rồi phải không!",
+    "b": [
+      [
+        "Bất ngờ",
+        "Hả? Tôi cũng có ngờ đâu! Nhất là về mặt thời gian đấy!"
+      ],
+      [
+        "Bị oan",
+        "Oan quá đi mất! Chẳng phải tôi đã nói từ đầu là chỉ muốn giao dịch đàng hoàng sao!"
+      ]
+    ]
+  },
+  "79": {
+    "c": "Felt",
+    "t": "Nãy giờ cứ thời gian với thời gian… ý là lịch hẹn bị lệch rồi chứ gì!"
+  },
+  "80": {
+    "c": "Felt",
+    "t": "Vốn dĩ cứ lảm nhảm chuyện trả cho chủ cũ là tôi đã thấy đáng ngờ lắm rồi!"
+  },
+  "81": {
+    "c": "Cô gái tóc bạc",
+    "t": "Trả lại… là sao? Hai người không phải đồng bọn à?",
+    "b": [
+      [
+        "Rất bức xúc",
+        "Nhìn là biết có phải đồng bọn đâu. Tôi còn đang bị nghi là nội gián hết cỡ đây này."
+      ],
+      [
+        "Cũng dễ hiểu",
+        "Bị nghi thế cũng chẳng trách được, nhưng không phải đâu, hãy tin tôi đi!"
+      ]
+    ]
+  },
+  "82": {
+    "c": "Cô gái tóc bạc",
+    "t": "Nghe cách nói chuyện thì giống thật… Nhưng nếu thế thì anh là ai?"
+  },
+  "83": {
+    "c": "Subaru",
+    "t": "Dù sao thì cũng vừa lúc lắm rồi nhỉ? Felt, em trả huy hiệu lại cho cô ấy đi. Rồi Sate… cậu mau rời khỏi đây thôi."
+  },
+  "84": {
+    "t": "Cô gái tóc bạc đã xuất hiện trước cả Elsa. Dù bị Felt nhìn đầy nghi hoặc, Subaru vẫn cố thúc giục xong việc thật nhanh, nhưng…"
+  },
+  "85": {
+    "t": "Kho đồ trộm — Chiều tối"
+  },
+  "86": {
+    "c": "Cô gái tóc bạc",
+    "t": "Nói chung là tôi vẫn chẳng hiểu nổi chuyện gì…"
+  },
+  "87": {
+    "c": "Felt",
+    "t": "Người không hiểu cũng có cả tôi nữa đây! Anh trai rốt cuộc là ai thế hả!"
+  },
+  "88": {
+    "c": "Subaru",
+    "t": "Chuyện đó khó giải thích lắm—"
+  },
+  "89": {
+    "c": "Subaru",
+    "t": "…! Puck! Chặn lại đi!!"
+  },
+  "90": {
+    "c": "Cô gái tóc bạc",
+    "t": "…!?"
+  },
+  "91": {
+    "c": "Puck",
+    "t": "Nói sao nhỉ, đúng là sát nút trong gang tấc. Cảm ơn cậu nhé.",
+    "b": [
+      [
+        "Về pha phòng thủ",
+        "Đỉnh lắm, Puck. Vẫn chưa tới năm giờ, còn trong giờ làm nên may quá. Cảm ơn nhé."
+      ],
+      [
+        "Về đòn tấn công",
+        "Không ngờ ả lại đánh úp bất ngờ thế! Lại còn sớm hơn tôi tưởng nhiều!"
+      ]
+    ]
+  },
+  "92": {
+    "c": "Puck",
+    "t": "Không có gì. Bố cũng mừng vì bảo vệ được con gái mình mà."
+  },
+  "93": {
+    "c": "Elsa",
+    "t": "Tinh Linh… là Tinh Linh nhỉ. Tuyệt thật. Tôi vẫn chưa từng mổ bụng Tinh Linh bao giờ."
+  },
+  "94": {
+    "c": "Felt",
+    "t": "Này! Chuyện gì thế hả!? Sao tự dưng lại xông vào chém người!"
+  },
+  "95": {
+    "c": "Elsa",
+    "t": "Đến cả chủ cũ cũng có mặt thế này thì bàn bạc sao nổi nữa… Thế nên tôi quyết định đổi kế hoạch rồi."
+  },
+  "96": {
+    "c": "Elsa",
+    "t": "Giết sạch tất cả những người liên quan ở đây nhé.",
+    "b": [
+      [
+        "Mắng chửi",
+        "Đằng nào từ đầu cô cũng định thế chứ gì! Con mụ biến thái mê ruột!"
+      ],
+      [
+        "Than thở",
+        "Bởi vậy tôi mới muốn chốt giao dịch trước khi ả tới…"
+      ]
+    ]
+  },
+  "97": {
+    "c": "Elsa",
+    "t": "Ồ? Đứa nhóc hồi nãy sợ sệt đây mà? Sao cậu lại biết được thế?"
+  },
+  "98": {
+    "c": "Subaru",
+    "t": "…Chết tiệt, tôi đã cố hết sức chỉ để tránh đúng cái cảnh này mà…"
+  },
+  "99": {
+    "c": "Elsa",
+    "t": "Chuyện này đâu liên quan gì tới cậu? Sao người ngoài lại xía vào thế?",
+    "b": [
+      [
+        "Không phải người ngoài",
+        "Với cô có thể là người ngoài, nhưng với tôi từ lâu đã chẳng phải thế nữa rồi!"
+      ],
+      [
+        "Muốn làm người ngoài",
+        "Nếu được thì tôi cũng muốn tiếp tục làm người ngoài lắm chứ…"
+      ]
+    ]
+  },
+  "100": {
+    "c": "Elsa",
+    "t": "Ra thế… phải nhỉ. Đã lỡ dính vào rồi thì hết cách thôi."
+  },
+  "101": {
+    "c": "Felt",
+    "t": "Kh-khoan đã nào!"
+  },
+  "102": {
+    "c": "Elsa",
+    "t": "Thế à… nói cách khác là đồ ngốc nhỉ."
+  },
+  "103": {
+    "c": "Felt",
+    "t": "Kh-khoan đã nào!"
+  },
+  "104": {
+    "c": "Elsa",
+    "t": "Em đã không làm trọn công việc. Chỉ giỏi mồm mép chứ làm ăn tệ hại quá."
+  },
+  "105": {
+    "c": "Elsa",
+    "t": "Tôi sẽ dọn dẹp em luôn một thể nhé."
+  },
+  "106": {
+    "c": "Felt",
+    "t": "Cái…!"
+  },
+  "107": {
+    "c": "Felt",
+    "t": "Kh…!!"
+  },
+  "108": {
+    "c": "Subaru",
+    "t": "Con khốn này, đừng có giỡn mặt!!"
+  },
+  "109": {
+    "c": "Subaru",
+    "t": "Đừng có lấy chuyện bắt nạt đứa nhóc nhỏ xíu này ra làm thú vui!"
+  },
+  "110": {
+    "c": "Felt",
+    "t": "……"
+  },
+  "111": {
+    "c": "Subaru",
+    "t": "Hỏng kế hoạch là lật bàn phá sạch tất cả, cô là con nít à!"
+  },
+  "112": {
+    "c": "Subaru",
+    "t": "Quý trọng mạng sống chút đi! Cô có biết bị rạch bụng đau đến mức nào không? Tôi biết đấy!"
+  },
+  "113": {
+    "c": "Elsa",
+    "t": "…Cậu đang nói gì thế."
+  },
+  "114": {
+    "c": "Subaru",
+    "t": "Tôi đang thả cho cái tinh thần chính nghĩa với nghĩa hiệp bất ngờ trỗi dậy trong lòng lên án sự vô lý của thế giới này đấy!"
+  },
+  "115": {
+    "c": "Subaru",
+    "t": "Sự vô lý đối với tôi chính là cô và cái tình cảnh này."
+  },
+  "116": {
+    "c": "Subaru",
+    "t": "Chơi game một ngày chỉ được một tiếng thôi đấy!"
+  },
+  "117": {
+    "c": "Subaru",
+    "t": "Xong! Hết giờ câu kéo. Xử ả đi, Puck—!"
+  },
+  "118": {
+    "c": "Puck",
+    "t": "Đúng là một màn diễn thảm hại xứng đáng lưu danh hậu thế. Tôi sẽ đáp lại kỳ vọng của cậu nhé."
+  },
+  "119": {
+    "c": "Elsa",
+    "t": "…!"
+  },
+  "120": {
+    "c": "Puck",
+    "t": "Tôi vẫn chưa tự giới thiệu nhỉ, cô gái. Tên tôi là Puck."
+  },
+  "121": {
+    "c": "Puck",
+    "t": "Nhớ lấy mỗi cái tên thôi… rồi chết đi nhé!"
+  },
+  "123": {
+    "c": "Elsa",
+    "t": "Xem ra với cậu là ngoài ý muốn, nhưng ta vẫn gặp lại nhau thật nhỉ."
+  },
+  "124": {
+    "c": "Puck",
+    "t": "Nhận ra được cú đánh úp vừa rồi thì nhạy bén phết đấy. Đáng khen, đáng khen."
+  },
+  "125": {
+    "c": "Cô gái tóc bạc",
+    "t": "Anh bảo tin nhưng mà… biết cả về huy hiệu lại còn đi cùng đứa ăn trộm, bảo tôi tin sao nổi chứ."
+  },
+  "126": {
+    "c": "Felt",
+    "t": "Biết đâu được! Nếu muốn đường đường chính chính thì cứ đấu giá với chủ thuê của tôi mới đúng chứ?"
+  },
+  "127": {
+    "c": "Felt",
+    "t": "Sao anh trai lại biết chuyện đó? Nếu anh là người liên quan thì giá trị thật của huy hiệu càng đáng ngờ hơn đấy."
+  },
+  "128": {
+    "c": "Felt",
+    "t": "Hả? Trả cho chủ cũ? Có bịa cũng bịa lời nói dối nào khéo hơn đi."
+  },
+  "129": {
+    "c": "Felt",
+    "t": "Hả? Nguy hiểm cái gì cơ? …Từ đầu tôi đã thấy cấn cấn rồi. Lão Rom, anh trai này có đáng ngờ không?"
+  },
+  "130": {
+    "c": "Felt",
+    "t": "Đừng đánh đồng tôi với lũ đó."
+  },
+  "131": {
+    "c": "Felt",
+    "t": "Hơn hai mươi đồng thánh kim? Cái này á? Nói thật, nghe mỗi vậy thì tôi không tin nổi đâu."
+  },
+  "132": {
+    "c": "Felt",
+    "t": "Nghe cách anh trai nói cứ như bị chủ thuê của tôi làm gì rồi ấy. Tôi cũng ngại rắc rối lắm đấy?"
+  },
+  "133": {
+    "c": "Felt",
+    "t": "Này, sao anh trai lại biết về huy hiệu thế."
+  }
+}

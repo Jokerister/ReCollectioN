@@ -1,0 +1,606 @@
+{
+  "1": {
+    "t": "Trận chung kết cuối cùng cũng sắp bắt đầu. Thế nhưng, ở phía nhóm Subaru lại xảy ra một sự cố đáng sợ…"
+  },
+  "2": {
+    "t": "Hội trường lễ hội · Buổi trưa"
+  },
+  "3": {
+    "c": "Mimi",
+    "t": "Yahoo! Cuối cùng cũng tới chung kết rồi! Hồi hộp quá đi mất!"
+  },
+  "4": {
+    "c": "Mimi",
+    "t": "Ai vô địch!? “Tiệm đồ ngọt Ngọt Ngào ~Ngọt Lịm~” 4 năm liền à!?"
+  },
+  "5": {
+    "c": "Mimi",
+    "t": "Hay là đối thủ “Tiệm đồ ngọt của Churro”!?"
+  },
+  "6": {
+    "c": "Mimi",
+    "t": "Xin mời các thợ làm bánh tiến vào sân!"
+  },
+  "7": {
+    "t": "Tại sân khấu chung kết, khán giả đã ngồi chật kín mọi hàng ghế."
+  },
+  "8": {
+    "t": "Giữa lối đi tách đôi khu khán đài — con đường chỉ dành cho những kẻ tiến tới chung kết — hai phe hiên ngang sải bước tiến vào."
+  },
+  "9": {
+    "c": "Người đàn ông đeo mặt nạ",
+    "t": "Không ngờ nghe những lời đó xong mà ngươi vẫn dám thách đấu ta."
+  },
+  "10": {
+    "c": "Churro",
+    "t": "Chính vì bị nói như thế nên tôi càng có khí thế muốn thách đấu đấy."
+  },
+  "11": {
+    "c": "Người đàn ông đeo mặt nạ",
+    "t": "Ra vậy, gan dạ lắm."
+  },
+  "12": {
+    "c": "Người đàn ông đeo mặt nạ",
+    "t": "Nhưng hãy nghĩ tới lúc thua cuộc đi. Ngươi không thấy sợ sao?"
+  },
+  "13": {
+    "c": "Churro",
+    "t": "Sợ chứ. Nhưng không phải vì ánh mắt của người xung quanh đâu."
+  },
+  "14": {
+    "c": "Churro",
+    "t": "Điều duy nhất khiến tôi sợ là không giành được chức vô địch. Chỉ thế thôi."
+  },
+  "15": {
+    "c": "Người đàn ông đeo mặt nạ",
+    "t": "Thách đấu ta và giành ngôi vô địch. Đó là nguyện vọng của ngươi sao?"
+  },
+  "16": {
+    "c": "Churro",
+    "t": "Vâng, vì tôi có một lời hứa rất quan trọng."
+  },
+  "17": {
+    "c": "Người đàn ông đeo mặt nạ",
+    "t": "…Lời hứa sao?"
+  },
+  "18": {
+    "c": "Churro",
+    "t": "Phải, một lời hứa. Chưa một ngày, chưa một giây phút nào tôi quên cả."
+  },
+  "19": {
+    "c": "Churro",
+    "t": "Nếu tôi vô địch lễ hội này, nhất định, nhất định…"
+  },
+  "20": {
+    "c": "Người đàn ông đeo mặt nạ",
+    "t": "…Ra thế. Nhưng ta cũng không thể thua được."
+  },
+  "21": {
+    "c": "Người đàn ông đeo mặt nạ",
+    "t": "Với tư cách thợ làm bánh của “Tiệm đồ ngọt Ngọt Ngào ~Ngọt Lịm~” thuộc thương hội Bitter, ta sẽ nghiền nát ngươi."
+  },
+  "22": {
+    "c": "Churro",
+    "t": "Tôi cũng thế! Là thợ làm bánh của “Tiệm đồ ngọt của Churro”, tôi sẽ cùng sức mạnh của mọi người đánh bại anh cho xem!"
+  },
+  "23": {
+    "c": "Anastasia",
+    "t": "Đáng mong chờ ghê ha. Không biết đấu với thương hội Bitter kia thì Churro-san sẽ tung ra món gì đây."
+  },
+  "24": {
+    "c": "Julius",
+    "t": "Vâng, điểm đáng chú ý nhất hẳn là ở đó. Chỉ là về phần tôi, tôi cũng có chút bận tâm đến thương hội Bitter."
+  },
+  "25": {
+    "c": "Julius",
+    "t": "Nhân tiện, Anastasia-sama. Sau lần đó, hình như tiểu thư vẫn tiếp tục cho người dò la về vị thợ đeo mặt nạ kia…"
+  },
+  "26": {
+    "c": "Anastasia",
+    "t": "Chẳng có gì to tát đâu. Điều tra ra được cũng chỉ có đúng một chuyện à."
+  },
+  "27": {
+    "c": "Anastasia",
+    "t": "Người thợ đó có lòng kiêu hãnh lớn lắm. Ít nhất thì hắn chắc chắn nghĩ rằng có thua ai cũng tuyệt đối không được thua Churro-san đâu."
+  },
+  "28": {
+    "c": "Tivey",
+    "t": "Tiểu thư, có báo cáo khẩn ạ."
+  },
+  "29": {
+    "c": "Anastasia",
+    "t": "Có chuyện gì thế?"
+  },
+  "30": {
+    "c": "Tivey",
+    "t": "Chuyện là…"
+  },
+  "31": {
+    "c": "Bitter",
+    "t": "Namon, nhất định phải thắng đấy! Đây là thời khắc quan trọng nhất!"
+  },
+  "32": {
+    "c": "Người đàn ông đeo mặt nạ",
+    "t": "Tối qua ngươi đã nói mãi rồi. Đừng lặp đi lặp lại một chuyện nữa."
+  },
+  "33": {
+    "c": "Người đàn ông đeo mặt nạ",
+    "t": "Ngươi cứ ngồi ghế hạng nhất mà xem đi. Chẳng phải chúng ta sẽ dùng đồ ngọt của mình để đoạt lấy thiên hạ sao?"
+  },
+  "35": {
+    "c": "Bitter",
+    "t": "Phải, chính thế! Ta sẽ dùng món ngọt của ngươi để đoạt lấy vương miện ngọt ngào kia!"
+  },
+  "36": {
+    "c": "Người đàn ông đeo mặt nạ",
+    "t": "Cứ giao cho ta."
+  },
+  "37": {
+    "c": "Mimi",
+    "t": "Đến giờ rồi! Mọi người chuẩn bị tinh thần xong chưa nào!? Bắt đầu nhé!"
+  },
+  "38": {
+    "c": "Mimi",
+    "t": "Trận chung kết, bắt đầu!"
+  },
+  "39": {
+    "c": "Mimi",
+    "t": "Ồ! “Tiệm đồ ngọt Ngọt Ngào ~Ngọt Lịm~” làm nhanh kinh khủng!"
+  },
+  "40": {
+    "c": "Mimi",
+    "t": "Món họ đang làm giống hệt món ở vòng bán kết hay sao ấy!?"
+  },
+  "41": {
+    "c": "Mimi",
+    "t": "Còn bên kia thì sao! “Tiệm đồ ngọt của Churro” thế nào rồi?"
+  },
+  "42": {
+    "c": "Mimi",
+    "t": "Hở? Gì thế gì thế? Vẫn chưa bắt đầu làm bánh luôn! Sao vậy? Có chuyện gì xảy ra à!?"
+  },
+  "43": {
+    "c": "Churro",
+    "t": "…Không thấy đâu cả. Hả? Sao lại…!?"
+  },
+  "44": {
+    "c": "Subaru",
+    "t": "Sao thế, Churro!"
+  },
+  "45": {
+    "c": "Churro",
+    "t": "Nguyên liệu làm “bánh ngọt” tìm khắp nơi cũng không thấy đâu hết!"
+  },
+  "46": {
+    "c": "Subaru",
+    "t": "Cái gì cơ!?"
+  },
+  "47": {
+    "c": "Rem",
+    "t": "Sáng nay lúc mang nguyên liệu tới rõ ràng vẫn còn ở đây mà. Nếu có chuyện thì chỉ có thể là sau lúc đó…"
+  },
+  "48": {
+    "c": "Churro",
+    "t": "…Cứ thế này thì không làm được món gì mất."
+  },
+  "49": {
+    "c": "Con trai chủ quầy",
+    "t": "Bố ơi, chỗ này cấm người không phận sự vào đấy!"
+  },
+  "50": {
+    "c": "Ông chủ quầy hàng",
+    "t": "Cậu em đang gặp nguy kìa! Tôi đích thị là người không phận sự chứ còn ai nữa!"
+  },
+  "51": {
+    "c": "Ông chủ quầy hàng",
+    "t": "Ấy, xin phép chen ngang chút nhé! Cậu em, đừng nói là mất sạch nguyên liệu rồi nhé?"
+  },
+  "52": {
+    "c": "Subaru",
+    "t": "Chú! Chú cũng tới hội trường à?"
+  },
+  "53": {
+    "c": "Ông chủ quầy hàng",
+    "t": "Ừ. Tính chờ chung kết xong thì mở quầy quanh hội trường gỡ gạc một mẻ… mà thôi, chuyện đó bỏ qua đi!"
+  },
+  "54": {
+    "c": "Ông chủ quầy hàng",
+    "t": "Tôi trông thấy rồi, trước giờ mở cửa có tên bên thương hội Bitter lén lút khả nghi quanh bàn làm bánh của mấy đứa."
+  },
+  "55": {
+    "c": "Subaru",
+    "t": "Cái gì cơ!?"
+  },
+  "56": {
+    "c": "Rem",
+    "t": "Sao chú lại biết chuyện đó ạ? Lúc ấy còn chưa mở cửa cơ mà?"
+  },
+  "57": {
+    "c": "Ông chủ quầy hàng",
+    "t": "Tôi lẻn vào xem nguyên liệu của mấy đứa để học lỏm bí quyết bán đắt hàng ấy mà."
+  },
+  "58": {
+    "c": "Subaru",
+    "t": "Chú làm cái trò gì thế!? Nghiêm túc đấy, chú làm gì thế hả!?"
+  },
+  "59": {
+    "c": "Ông chủ quầy hàng",
+    "t": "Tôi chỉ nhìn thôi chứ có táy máy gì đâu! Cơ mà lúc quay ra tôi thấy rõ một gã gầy nhom của thương hội Bitter lẻn vào đây."
+  },
+  "60": {
+    "c": "Subaru",
+    "t": "…Vậy là hắn cuỗm sạch lúc đó sao. Dám giở trò hèn hạ thế à."
+  },
+  "61": {
+    "c": "Bitter",
+    "t": "Gì đây, mấy đứa làm trò gì thế? Hay là chùn bước rồi định bỏ không làm bánh nữa?"
+  },
+  "62": {
+    "c": "Subaru",
+    "t": "Bitter!!"
+  },
+  "63": {
+    "c": "Bitter",
+    "t": "À không, chẳng có nguyên liệu sao. Trận chung kết quan trọng thế này mà ra nông nỗi gì đây."
+  },
+  "64": {
+    "c": "Bitter",
+    "t": "Đến quản lý nguyên liệu cũng không xong thì chưa đủ tư cách bàn chuyện làm thợ bánh đâu."
+  },
+  "65": {
+    "c": "Subaru",
+    "t": "Lão khốn này!"
+  },
+  "66": {
+    "c": "Bitter",
+    "t": "Cái, cái gì thế…!?"
+  },
+  "67": {
+    "c": "Subaru",
+    "t": "Là bên ông ăn trộm chứ gì nữa! Dám giở cái trò bẩn thỉu này à!"
+  },
+  "68": {
+    "c": "Bitter",
+    "t": "—!?"
+  },
+  "69": {
+    "c": "Bitter",
+    "t": "Nói cái gì thế? Ta không biết gì cả!"
+  },
+  "70": {
+    "c": "Subaru",
+    "t": "Đừng có chối, có nhân chứng thấy rành rành rồi!"
+  },
+  "71": {
+    "c": "Bitter",
+    "t": "Nói nhảm! Ta không bao giờ làm trò bẩn thỉu như thế! Ăn cắp nguyên liệu lại càng không đời nào!"
+  },
+  "72": {
+    "c": "Subaru",
+    "t": "Hôm trước cũng bày trò chặn trạm kiểm soát rồi gom sạch hàng, trước giờ toàn phá bĩnh còn gì!"
+  },
+  "73": {
+    "c": "Bitter",
+    "t": "Chuyện đó là để hỗ trợ cho thợ làm bánh của ta!"
+  },
+  "74": {
+    "c": "Bitter",
+    "t": "Cả tối qua cũng thế! Ta bàn bạc với Chiếc Lưỡi Thần Thánh của mình, rồi hết lòng khích lệ thợ làm bánh! Khích lệ hết mình luôn!!"
+  },
+  "75": {
+    "c": "Bitter",
+    "t": "Hơn nữa, chính thương hội Bitter của ta mới là kẻ đã dẹp tan những thương hội dùng thủ đoạn bẩn thỉu như vậy."
+  },
+  "76": {
+    "c": "Bitter",
+    "t": "Lấy danh dự của thương hội Bitter — kẻ dẫn đầu giới đồ ngọt — ra thề, tuyệt đối không có chuyện đó!"
+  },
+  "77": {
+    "c": "Subaru",
+    "t": "Thế thì ai làm chuyện này mới được chứ!"
+  },
+  "78": {
+    "c": "Bitter",
+    "t": "Đã bảo là ta không biết rồi mà!"
+  },
+  "79": {
+    "c": "Anastasia",
+    "t": "Mimi, tạm dừng trận đấu chút đi em."
+  },
+  "80": {
+    "c": "Mimi",
+    "t": "Hả? Ừ, rõ rồi tiểu thư!"
+  },
+  "81": {
+    "c": "Mimi",
+    "t": "Tạm dừng lại nào! Chờ một chút nhé!"
+  },
+  "82": {
+    "c": "Anastasia",
+    "t": "Natsuki-kun, có chuyện gì thế?"
+  },
+  "83": {
+    "c": "Subaru",
+    "t": "Bọn họ ăn trộm nguyên liệu của bên tôi. Có người trông thấy rồi!"
+  },
+  "84": {
+    "c": "Bitter",
+    "t": "Ta đã nói là vu oan rồi cơ mà!"
+  },
+  "85": {
+    "c": "Anastasia",
+    "t": "Phá hoại đối thủ là không ổn đâu nha. Bitter-san, ông không làm thật chứ?"
+  },
+  "86": {
+    "c": "Bitter",
+    "t": "Đương nhiên! Đời nào ta lại phá hỏng một cuộc so tài nghiêm túc cơ chứ!"
+  },
+  "87": {
+    "c": "Anastasia",
+    "t": "Vậy à. Thế thì Julius ơi, đưa người tới đi."
+  },
+  "88": {
+    "c": "Julius",
+    "t": "Vâng, đây ạ."
+  },
+  "89": {
+    "c": "Bitter",
+    "t": "Sours!? Ngươi, không lẽ nào…"
+  },
+  "90": {
+    "c": "Bitter",
+    "t": "…Đồ ngu, sao ngươi lại làm chuyện đó?"
+  },
+  "91": {
+    "c": "Sours",
+    "t": "…Vô cùng xin lỗi, Bitter-sama."
+  },
+  "92": {
+    "c": "Anastasia",
+    "t": "Có người trình báo đó. Bên tui bắt gặp anh ta đang định phi tang nguyên liệu ngoài hội trường nên giải về đây."
+  },
+  "93": {
+    "c": "Anastasia",
+    "t": "Bitter-san, ông còn gì muốn nói không?"
+  },
+  "94": {
+    "c": "Bitter",
+    "t": "Phải rồi. Chính ta sai hắn làm đấy!"
+  },
+  "95": {
+    "c": "Sours",
+    "t": "Bitter-sama!? Không phải đâu, chuyện này là do tôi tự ý…"
+  },
+  "96": {
+    "c": "Bitter",
+    "t": "Im miệng đi, Sours! Đây là việc ta ra lệnh cho ngươi làm!"
+  },
+  "97": {
+    "c": "Subaru",
+    "t": "Bitter, ông…"
+  },
+  "98": {
+    "c": "Anastasia",
+    "t": "Chà, bất ngờ ghê nha. Không ngờ ngay trận chung kết lại xảy ra gian lận thế này."
+  },
+  "99": {
+    "c": "Bitter",
+    "t": "…Phải, ta đã làm chuyện không được phép. Là ta gian lận. Chịu hình phạt nào ta cũng cam lòng!"
+  },
+  "100": {
+    "c": "Bitter",
+    "t": "Nhưng người đàn ông kia, người đeo mặt nạ hoàn toàn vô can. Chỉ riêng chuyện đó, xin cô, làm ơn…"
+  },
+  "101": {
+    "c": "Người đàn ông đeo mặt nạ",
+    "t": "Không, tội đó ta cũng phải chịu chung."
+  },
+  "102": {
+    "c": "Bitter",
+    "t": "Cái, ngươi…!?"
+  },
+  "103": {
+    "c": "Anastasia",
+    "t": "Nghe nãy giờ thì hình như anh mặt nạ chẳng liên quan gì mà?"
+  },
+  "104": {
+    "c": "Người đàn ông đeo mặt nạ",
+    "t": "Không có chuyện đó. Ba người chúng ta là một tiệm. Xưa nay vẫn luôn như thế."
+  },
+  "105": {
+    "c": "Bitter",
+    "t": "Khoan đã, dừng lại! Ta đã bảo là do một mình ta làm rồi mà!"
+  },
+  "106": {
+    "c": "Người đàn ông đeo mặt nạ",
+    "t": "Đã gian lận thì đó là lỗi của ta. Kẻ làm trò ấy không còn tư cách xưng là thợ làm bánh nữa."
+  },
+  "107": {
+    "c": "Người đàn ông đeo mặt nạ",
+    "t": "Bởi vậy, xin hãy xử phạt… xử phạt thật nghiêm khắc…"
+  },
+  "108": {
+    "c": "Anastasia",
+    "t": "Ừm, lễ hội bị phá ngang thế này mà. Tính luôn phần xử lý hậu quả thì quyết định thắng thua trận này ngay bây giờ cũng được đó."
+  },
+  "109": {
+    "c": "Anastasia",
+    "t": "Churro-san, cô thấy sao?"
+  },
+  "110": {
+    "c": "Churro",
+    "t": "Ủa, tôi sao…?"
+  },
+  "111": {
+    "c": "Anastasia",
+    "t": "Ừ, người chịu thiệt là Churro-san mà. Nếu cô muốn thì xử họ bị loại luôn cũng được."
+  },
+  "112": {
+    "c": "Churro",
+    "t": "…Bị, bị loại sao!?"
+  },
+  "113": {
+    "c": "Anastasia",
+    "t": "Lúc đó “Tiệm đồ ngọt của Churro” sẽ vô địch. Phía Bitter-san cũng chẳng có lý do gì để phàn nàn đâu."
+  },
+  "114": {
+    "c": "Subaru",
+    "t": "…Churro."
+  },
+  "115": {
+    "c": "Churro",
+    "t": "Tôi muốn so tài với người này."
+  },
+  "116": {
+    "c": "Người đàn ông đeo mặt nạ",
+    "t": "Ngươi có hiểu mình đang nói gì không?"
+  },
+  "117": {
+    "c": "Churro",
+    "t": "Hả? Vậy để tôi nhắc lại lần nữa nhé!? Tôi sẽ đấu với anh!"
+  },
+  "118": {
+    "c": "Người đàn ông đeo mặt nạ",
+    "t": "Ta sẽ không nương tay đâu?"
+  },
+  "119": {
+    "c": "Churro",
+    "t": "Đương nhiên rồi. Đấu nghiêm túc mà anh dám nương tay thì tôi đấm bay anh luôn đấy!"
+  },
+  "120": {
+    "c": "Churro",
+    "t": "Tóm lại! Có vô địch theo kiểu này tôi cũng chẳng thấy vui chút nào."
+  },
+  "121": {
+    "c": "Churro",
+    "t": "Chỉ cần trả lại nguyên liệu cho tôi là đủ rồi, tôi không cần gì thêm nữa."
+  },
+  "122": {
+    "c": "Anastasia",
+    "t": "Vậy hả, vậy hả, tui hiểu rồi."
+  },
+  "123": {
+    "c": "Anastasia",
+    "t": "Mà chung kết lại khép màn bằng một vụ truất quyền thi đấu thì cũng chán ngắt ha."
+  },
+  "124": {
+    "c": "Anastasia",
+    "t": "Thế nên chỉnh lại phần nguyên liệu xong ta sẽ tiếp tục trận đấu. Bitter-san cũng đồng ý chứ?"
+  },
+  "125": {
+    "c": "Bitter",
+    "t": "Đa tạ cô, Churro."
+  },
+  "126": {
+    "c": "Anastasia",
+    "t": "Được rồi, làm lại từ đầu nha! Trận chung kết, chính thức bắt đầu lại!"
+  },
+  "127": {
+    "c": "Namon",
+    "t": "Ta đã dặn rồi cơ mà. Cứ ngồi yên mà xem đi."
+  },
+  "128": {
+    "c": "Sours",
+    "t": "…Tôi không còn mặt mũi nào nữa. Vô cùng xin lỗi."
+  },
+  "129": {
+    "c": "Namon",
+    "t": "Người ngươi cần xin lỗi không phải là ta. Đương nhiên cũng không phải Bitter."
+  },
+  "130": {
+    "c": "Sours",
+    "t": "…Là Churro-san, đúng không ạ."
+  },
+  "131": {
+    "c": "Namon",
+    "t": "Hiểu được là tốt. Ta đi đây."
+  },
+  "132": {
+    "c": "Sours",
+    "t": "…Bitter-sama, vì sao ngài lại che chở cho tôi? Thực chất đó là lỗi của một mình tôi…"
+  },
+  "133": {
+    "c": "Bitter",
+    "t": "Kẻ dưới gây ra chuyện dở hơi thì người đứng đầu phải gánh trách nhiệm, lẽ đương nhiên còn gì."
+  },
+  "134": {
+    "c": "Sours",
+    "t": "…Bitter-sama."
+  },
+  "135": {
+    "c": "Bitter",
+    "t": "Này, Sours. Ta biết ngươi lo nghĩ cho bọn ta."
+  },
+  "136": {
+    "c": "Bitter",
+    "t": "Nhưng làm trò đó là xúc phạm Namon."
+  },
+  "137": {
+    "c": "Sours",
+    "t": "…Vâng."
+  },
+  "138": {
+    "c": "Bitter",
+    "t": "Nghe cho rõ, chúng ta là thương hội Bitter. Là những thương nhân đã dùng đồ ngọt đánh bại lũ lấy tiền đè người, bày trò cay đắng."
+  },
+  "139": {
+    "c": "Bitter",
+    "t": "Đừng bao giờ làm trò đó thêm lần nào nữa."
+  },
+  "140": {
+    "c": "Sours",
+    "t": "…Vâng!"
+  },
+  "141": {
+    "c": "Bitter",
+    "t": "Tốt, vậy thì ngẩng mặt lên đi. Chúng ta vẫn còn nhiệm vụ cổ vũ cho Namon đấy!"
+  },
+  "142": {
+    "c": "Subaru",
+    "t": "Churro, nói hay lắm. Nghe đã tai thật."
+  },
+  "143": {
+    "c": "Churro",
+    "t": "Tại kết thúc theo kiểu đó thì khó chịu lắm chứ sao."
+  },
+  "144": {
+    "c": "Churro",
+    "t": "Tôi sẽ so tài bằng đồ ngọt rồi thắng người đó."
+  },
+  "145": {
+    "c": "Subaru",
+    "t": "Ừ, phải khí thế thế chứ!"
+  },
+  "146": {
+    "c": "Rem",
+    "t": "Nguyên liệu cũng quay về rồi! Cùng cố gắng nhé, Churro-san!"
+  },
+  "147": {
+    "c": "Churro",
+    "t": "Vâng, chúng ta bắt đầu lại nào! Trận chung kết của riêng chúng ta!"
+  },
+  "22680": {
+    "c": "Người đàn ông đeo mặt nạ",
+    "t": "……"
+  },
+  "60431": {
+    "c": "Subaru",
+    "t": "……"
+  },
+  "87901": {
+    "c": "Sours",
+    "t": "……"
+  },
+  "12682": {
+    "c": "Churro",
+    "t": "……"
+  },
+  "41978": {
+    "c": "Người đàn ông đeo mặt nạ",
+    "t": "—!"
+  },
+  "42004": {
+    "c": "Người đàn ông đeo mặt nạ",
+    "t": "……"
+  }
+}

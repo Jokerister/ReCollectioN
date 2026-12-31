@@ -1,0 +1,948 @@
+{
+  "1": {
+    "t": "Đã ngỏ lời vượt ngục với Otto, nhưng nếu chưa rửa sạch án oan thì cũng vô ích, Subaru liền bắt đầu tìm kiếm thông tin mới."
+  },
+  "2": {
+    "t": "Phòng thăm nuôi Ngục Gilmore — Ban trưa"
+  },
+  "3": {
+    "c": "Subaru",
+    "t": "Nên là tôi trông cậy cả vào chị hai đấy."
+  },
+  "4": {
+    "c": "Ram",
+    "t": "Ram chẳng hiểu “nên là” nghĩa gì. Nhưng được thôi, Ram sẽ đáp ứng kỳ vọng của cậu. Biết điều mà kính trọng đi."
+  },
+  "5": {
+    "c": "Subaru",
+    "t": "Kính trọng, kính trọng! Thế nào? Có tin gì mới không?"
+  },
+  "6": {
+    "c": "Ram",
+    "t": "Hà, thực dụng thật. …Ram đã nhắm được kẻ hưởng lợi khi giết Bá tước Keor để làm loạn phe ôn hòa rồi."
+  },
+  "7": {
+    "c": "Subaru",
+    "t": "…! Thật sao! Quá đỉnh luôn!"
+  },
+  "8": {
+    "c": "Ram",
+    "t": "Mới chỉ là nghi vấn thôi, chưa có chứng cứ chắc chắn. Chỉ là nhìn động tĩnh ở Vương đô mấy hôm nay, xung quanh Công tước Iglesia có nhiều điểm rất đáng ngờ."
+  },
+  "9": {
+    "c": "Subaru",
+    "t": "Công tước Iglesia…?"
+  },
+  "10": {
+    "c": "Rem",
+    "t": "Một trong những kẻ cầm đầu phe cứng rắn bảo thủ phản đối Vương tuyển… nghe nói trước giờ luôn đối đầu với Bá tước Keor ôn hòa."
+  },
+  "11": {
+    "c": "Ram",
+    "t": "Cùng phe còn có quý tộc khác nữa, nhưng mấy hôm nay tất bật nhất vẫn là Công tước Iglesia."
+  },
+  "12": {
+    "c": "Subaru",
+    "t": "Nhưng chừng đó chưa đủ kết luận—"
+  },
+  "13": {
+    "c": "Ram",
+    "t": "Kể cả khi Công tước Iglesia đó thân thiết với giám ngục trưởng Ngục Gilmore qua các buổi họp định kỳ của phe bảo thủ sao?"
+  },
+  "14": {
+    "c": "Subaru",
+    "t": "Ra vậy… nghe thế thì quả thực đáng nghi lắm rồi. Công tước Iglesia đó là người thế nào?"
+  },
+  "15": {
+    "c": "Ram",
+    "t": "Thuộc phe phản đối tổ chức Vương tuyển nên Ram thấy chướng mắt lắm."
+  },
+  "16": {
+    "c": "Subaru",
+    "t": "Không, tôi không hỏi cảm nhận của chị hai."
+  },
+  "17": {
+    "c": "Rem",
+    "t": "Nghe đồn Công tước Iglesia… ngài Rudal Iglesia dù nóng tính nhưng lại cai trị rất vững vàng, nhân từ."
+  },
+  "18": {
+    "c": "Subaru",
+    "t": "Cai trị nhân từ… là quý tộc đàng hoàng sao?"
+  },
+  "19": {
+    "c": "Rem",
+    "t": "Ít nhất trong mắt dân chúng lãnh địa không tệ. Trái lại cũng có lời đồn trái ngược."
+  },
+  "20": {
+    "c": "Subaru",
+    "t": "Mặt khác?"
+  },
+  "21": {
+    "c": "Ram",
+    "t": "Nghe bảo ông ta cực kỳ tàn nhẫn với kẻ thù. Hồi chỉ huy dẹp băng cướp trong lãnh địa, đám bị bắt chịu kết cục thê thảm lắm."
+  },
+  "22": {
+    "c": "Ram",
+    "t": "Tra tấn rồi xử tử, dù nói là để răn đe nhưng cách làm tàn bạo tới cực điểm."
+  },
+  "23": {
+    "c": "Subaru",
+    "t": "Vậy à… dù làm lãnh chúa chắc phải cứng rắn, nhưng sao lại tới mức đó?"
+  },
+  "24": {
+    "c": "Rem",
+    "t": "Chi tiết thì… chỉ biết lãnh địa Iglesia đổi lãnh chúa liên tục trong thời gian ngắn, có lẽ vì thế chăng."
+  },
+  "25": {
+    "c": "Subaru",
+    "t": "Màn thị uy để dẹp loạn vùng đất rối ren à. …Thế còn động tĩnh tất bật ở Vương đô là gì?"
+  },
+  "26": {
+    "c": "Rem",
+    "t": "Ông ta viện cớ nghe có lý để rút đội quân tư binh từng phái ra biên giới phía Bắc về lại Vương đô."
+  },
+  "27": {
+    "c": "Ram",
+    "t": "Nhìn từng việc riêng thì không lạ lắm… nhưng nhìn toàn cảnh lại thấy rất mờ ám."
+  },
+  "28": {
+    "c": "Subaru",
+    "t": "…Phải. Chắc chắn là nghi phạm số một rồi."
+  },
+  "29": {
+    "c": "Subaru",
+    "t": "Giả sử Công tước Iglesia đó là hung thủ, có bắt giữ ông ta được không?"
+  },
+  "30": {
+    "c": "Ram",
+    "t": "Hiện giờ mọi thứ chỉ là suy đoán nên khó lắm."
+  },
+  "31": {
+    "c": "Rem",
+    "t": "Để Subaru-kun sớm được thả, Roswaal-sama cũng đang thương lượng xin điều tra lại cái chết của Bá tước Keor."
+  },
+  "32": {
+    "c": "Rem",
+    "t": "Chỉ là người phụ trách vụ án làm việc rất chậm chạp, ngài ấy cũng thấy hơi lạ…"
+  },
+  "33": {
+    "c": "Ram",
+    "t": "Người phụ trách vụ án đó chắc cũng là khách quen ở các buổi họp phe bảo thủ thôi."
+  },
+  "34": {
+    "c": "Subaru",
+    "t": "Móc nối chằng chịt hết rồi à… tất cả đều là bạn của tên Iglesia đó hết sao."
+  },
+  "35": {
+    "c": "Subaru",
+    "t": "Dù đã đoán trước phần nào, nhưng vẫn lòi ra thứ rắc rối kinh khủng…"
+  },
+  "36": {
+    "c": "Rem",
+    "t": "Subaru-kun… giá mà Rem được ở cạnh Subaru-kun, Rem đã dùng vũ lực phá ngục đưa Subaru-kun ra…"
+  },
+  "37": {
+    "c": "Subaru",
+    "t": "Làm thế chỉ tổ vào tù nữ thôi, đừng có nghĩ dại nhé!"
+  },
+  "38": {
+    "c": "Subaru",
+    "t": "Dù sao cũng khoanh vùng được hung thủ rồi. Chừng đó thôi đã là thu hoạch lớn."
+  },
+  "39": {
+    "c": "Ram",
+    "t": "Cậu có tính toán gì rồi à? Nếu Công tước Iglesia định bịt miệng Barusu thì chẳng buồn cười chút nào đâu."
+  },
+  "40": {
+    "c": "Subaru",
+    "t": "Càng không thể ngồi bi quan được. Ở trong ngục tôi sẽ làm hết sức mình. Còn chuyện bên ngoài thì—"
+  },
+  "41": {
+    "c": "Rem",
+    "t": "Cứ giao cho Rem và chị hai đi! Cả Roswaal-sama lẫn Emilia-sama đều đang nỗ lực hết mình!"
+  },
+  "42": {
+    "c": "Ram",
+    "t": "…Vì Barusu thì Ram chẳng thích đâu, nhưng vì Rem nên đành giúp một tay vậy."
+  },
+  "43": {
+    "c": "Subaru",
+    "t": "Ừ, cảm ơn hai người nhiều lắm! Tôi trông cậy vào mọi người đấy."
+  },
+  "44": {
+    "c": "Subaru",
+    "t": "Dù phải dùng cách nào tôi cũng nhất định sống sót…!"
+  },
+  "45": {
+    "c": "Subaru",
+    "t": "Nên là Rem, cho tôi nhận túi đồ tiếp tế trên tay em nhé?"
+  },
+  "46": {
+    "c": "Rem",
+    "t": "Vâng! Em nướng sẵn cho Subaru-kun mà, đương nhiên rồi ạ!"
+  },
+  "47": {
+    "t": "Để chia sẻ kế hoạch vượt ngục với đồng đội, Subaru đi xuống nhà ăn."
+  },
+  "48": {
+    "t": "Nhà ăn Ngục Gilmore — Ban đêm"
+  },
+  "49": {
+    "c": "Tivey",
+    "t": "Vượt ngục sao ạ."
+  },
+  "50": {
+    "c": "Subaru",
+    "t": "Ừ, lý do đúng như tôi vừa kể."
+  },
+  "51": {
+    "c": "Subaru",
+    "t": "Tôi tin những gì nhóm Ram điều tra được."
+  },
+  "52": {
+    "c": "Hetaro",
+    "t": "Đ, để bịt miệng mà bốn ngày nữa định thảm sát toàn bộ tù nhân…"
+  },
+  "53": {
+    "c": "Tivey",
+    "t": "Tuy nghe hoang đường thật…"
+  },
+  "54": {
+    "c": "Ricardo",
+    "t": "Tôi theo cậu em đấy! Tiểu thư vào thăm cũng bảo tình hình đang mờ ám lắm!"
+  },
+  "55": {
+    "c": "Tivey",
+    "t": "Đoàn trưởng, anh nói to quá ạ."
+  },
+  "56": {
+    "c": "Ricardo",
+    "t": "Ờ xin lỗi xin lỗi!"
+  },
+  "57": {
+    "c": "Hetaro",
+    "t": "Tụi em cũng đi theo đoàn trưởng ạ. Chị hai chắc cũng đang lo lắm."
+  },
+  "58": {
+    "c": "Subaru",
+    "t": "Quyết nhanh đỡ tốn lời. Thế bên Otto sao rồi?"
+  },
+  "59": {
+    "c": "Otto",
+    "t": "Vâng, tới giờ mọi thứ đều suôn sẻ."
+  },
+  "60": {
+    "c": "Otto",
+    "t": "Tôi hỏi đám chuột nắm rõ đường ngắn nhất tới ống cống ngầm rồi, giờ chỉ còn đào thôi."
+  },
+  "61": {
+    "c": "Ricardo",
+    "t": "Đào hầm nối xuống cống ngầm vượt ngục à… Người quen tôi cũng trốn bằng đúng cách đó!"
+  },
+  "62": {
+    "c": "Ricardo",
+    "t": "Cách đó hay phết đấy!"
+  },
+  "63": {
+    "c": "Subaru",
+    "t": "Nghe thế yên tâm hẳn."
+  },
+  "64": {
+    "c": "Tivey",
+    "t": "Mà chỉ giúp tận chỗ đặt ống cống ngầm luôn, mấy bạn chuột tài thật ạ."
+  },
+  "65": {
+    "c": "Otto",
+    "t": "À thì cũng không tới mức đó đâu.",
+    "b": [
+      [
+        "Nhắc khéo",
+        "Này này, người ta đang khen lũ chuột chứ có khen Otto đâu?"
+      ],
+      [
+        "Hùa theo",
+        "Đúng là lũ chuột tài quá trời! Đúng bạn chuột Otto tìm được có khác."
+      ]
+    ]
+  },
+  "66": {
+    "c": "Otto",
+    "t": "Không đâu, người thương lượng với đám chuột là tôi mà, nhờ tài đàm phán của lái buôn cả đấy."
+  },
+  "67": {
+    "c": "Subaru",
+    "t": "Đương nhiên rồi! Không có Otto thì kế hoạch này bắt đầu sao nổi!"
+  },
+  "68": {
+    "c": "Ricardo",
+    "t": "Phải đấy, xứng đáng được thưởng huân chương nỗ lực!"
+  },
+  "69": {
+    "c": "Otto",
+    "t": "Th, thế à? Hì hì—"
+  },
+  "70": {
+    "c": "Tivey",
+    "t": "Dễ dỗ thật đấy ạ."
+  },
+  "71": {
+    "c": "Hetaro",
+    "t": "Có nghĩ thế cũng đừng nói to ra chứ…"
+  },
+  "72": {
+    "c": "Otto",
+    "t": "Hì hì hì—"
+  },
+  "73": {
+    "c": "Subaru",
+    "t": "Này Otto, tỉnh lại đi nào."
+  },
+  "74": {
+    "c": "Otto",
+    "t": "À! Nhân tiện còn một chuyện nữa tôi thấy nên báo trước cho mọi người."
+  },
+  "75": {
+    "c": "Subaru",
+    "t": "Ồ, hoàn hồn rồi à. Chuyện gì thế?"
+  },
+  "76": {
+    "c": "Otto",
+    "t": "Vâng, đám chuột kể lại một chuyện hơi đáng ngờ."
+  },
+  "77": {
+    "c": "Hetaro",
+    "t": "Đáng ngờ sao ạ?"
+  },
+  "78": {
+    "c": "Otto",
+    "t": "Nghe bảo nhà ngục này dự trữ lượng lương thực vượt xa số người đang bị giam giữ."
+  },
+  "79": {
+    "c": "Ricardo",
+    "t": "Thì còn cả đám cai ngục nữa, cũng phải tích trữ kha khá chứ?"
+  },
+  "80": {
+    "c": "Otto",
+    "t": "Không, tính luôn đám đó vẫn nhiều bất thường lắm."
+  },
+  "81": {
+    "c": "Otto",
+    "t": "Ước chừng phải đủ cho khoảng bốn trăm người… gấp đôi sức chứa của nhà ngục này."
+  },
+  "82": {
+    "c": "Otto",
+    "t": "Trong đó còn có cả đồ tươi không để lâu được, rõ ràng là rất lạ."
+  },
+  "83": {
+    "c": "Ricardo",
+    "t": "Ra vậy… nghe bất thường thật."
+  },
+  "84": {
+    "c": "Otto",
+    "t": "Lại còn một góc kho lương thực đó có ghi thứ gì giống tên riêng nữa…"
+  },
+  "85": {
+    "c": "Subaru",
+    "t": "Chuột mà đọc được cả chữ á?"
+  },
+  "86": {
+    "c": "Otto",
+    "t": "À không. Đám chuột vẽ lại hình nét chữ cho tôi tự đọc…"
+  },
+  "87": {
+    "c": "Otto",
+    "t": "Hình như ghi là… Françoise."
+  },
+  "88": {
+    "c": "Subaru",
+    "t": "Françoise á?"
+  },
+  "89": {
+    "c": "Ricardo",
+    "t": "Gì mà tên dễ thương dữ vậy. Tên tù nhân nào à?"
+  },
+  "90": {
+    "c": "Otto",
+    "t": "Ai biết đâu… tới đó thì chịu."
+  },
+  "91": {
+    "c": "Ricardo",
+    "t": "Ối, tới giờ về buồng giam rồi! Mai bàn tiếp nhé."
+  },
+  "92": {
+    "c": "Subaru",
+    "t": "Ừ, tạm chốt hướng chui cống ngầm, phần sau phải bàn kỹ thêm. Đêm nay mỗi người tự nghĩ phương án nhé."
+  },
+  "93": {
+    "t": "Buồng giam của Subaru — Ban đêm"
+  },
+  "94": {
+    "c": "Subaru",
+    "t": "(Nói thế thôi chứ ý tưởng vượt ngục đâu dễ nghĩ ra vậy…)"
+  },
+  "95": {
+    "c": "Đại ca buồng giam",
+    "t": "Này."
+  },
+  "96": {
+    "c": "Subaru",
+    "t": "(Otto tìm ra rồi. Chẳng lý nào không dùng cái cống ngầm thông ra ngoài đó.)"
+  },
+  "97": {
+    "c": "Đại ca buồng giam",
+    "t": "Số 459."
+  },
+  "98": {
+    "c": "Subaru",
+    "t": "(Nếu vậy trước hết phải làm sao đào tới—)"
+  },
+  "99": {
+    "c": "Đại ca buồng giam",
+    "t": "Này, số 459!"
+  },
+  "100": {
+    "c": "Subaru",
+    "t": "Hả?"
+  },
+  "101": {
+    "c": "Đại ca buồng giam",
+    "t": "Trông mày mải nghĩ kế tới mức chẳng nghe thấy xung quanh nói gì nữa nhỉ."
+  },
+  "102": {
+    "c": "Đại ca buồng giam",
+    "t": "Mày định vượt ngục à?"
+  },
+  "103": {
+    "c": "Subaru",
+    "t": "(Chết rồi! Đừng bảo chuyện ở nhà ăn bị nghe thấy rồi nhé?)"
+  },
+  "104": {
+    "c": "Subaru",
+    "t": "Kh, không không, làm gì có chuyện đó…"
+  },
+  "105": {
+    "c": "Đại ca buồng giam",
+    "t": "Ta báo cai ngục luôn đấy nhé."
+  },
+  "106": {
+    "c": "Subaru",
+    "t": "Hự… đằng nào ông cũng định báo rồi còn gì."
+  },
+  "107": {
+    "c": "Đại ca buồng giam",
+    "t": "Ta không làm trò mách lẻo trước khi nghe đầu đuôi."
+  },
+  "108": {
+    "c": "Đại ca buồng giam",
+    "t": "Dĩ nhiên, tùy nội dung ra sao mà ta có thể sẽ báo."
+  },
+  "109": {
+    "c": "Subaru",
+    "t": "Cuối cùng vẫn bắt tôi phải nói hết chứ gì."
+  },
+  "110": {
+    "c": "Subaru",
+    "t": "Được rồi, tôi nói! Tin từ cô hầu gái cực giỏi đồng nghiệp của tôi đấy."
+  },
+  "111": {
+    "c": "Subaru",
+    "t": "Đêm bốn ngày nữa, theo lệnh tên Công tước Iglesia, toàn bộ tù nhân trong ngục này sẽ bị thảm sát."
+  },
+  "112": {
+    "c": "Đại ca buồng giam",
+    "t": "Cái…!?"
+  },
+  "113": {
+    "c": "Subaru",
+    "t": "Không vượt ngục là tụi tôi chết sạch."
+  },
+  "114": {
+    "c": "Đại ca buồng giam",
+    "t": "Hóa ra… là thế à…"
+  },
+  "115": {
+    "c": "Subaru",
+    "t": "…Ông tin chuyện hoang đường này sao?"
+  },
+  "116": {
+    "c": "Đại ca buồng giam",
+    "t": "Ta có manh mối riêng… Ta coi như chưa nghe gì hết. Vượt ngục hay làm gì cứ tùy tụi mày."
+  },
+  "117": {
+    "c": "Subaru",
+    "t": "Khoan đã! Nếu ông biết gì thì nói cho tôi đi. Bên tôi còn thiếu nhiều thông tin lắm!"
+  },
+  "118": {
+    "c": "Subaru",
+    "t": "Chắc ông có tâm sự riêng… nhưng không chỉ tụi tôi, tất cả tù nhân ở đây đều sắp mất mạng…"
+  },
+  "119": {
+    "c": "Subaru",
+    "t": "Làm ơn, giúp tôi một tay đi…!"
+  },
+  "120": {
+    "c": "Đại ca buồng giam",
+    "t": "Ta sẽ giúp… Ta hợp tác cho vụ vượt ngục của tụi mày."
+  },
+  "121": {
+    "c": "Subaru",
+    "t": "Ông chú…"
+  },
+  "122": {
+    "c": "Đại ca buồng giam",
+    "t": "Coi như xin lỗi vụ đấm mày hôm đầu. Nhưng cấm dò hỏi thân phận của ta."
+  },
+  "123": {
+    "c": "Đại ca buồng giam",
+    "t": "Nếu không tin thì thôi… ta không mách lẻo đâu. Ta chỉ im lặng tiễn tụi mày đi thôi."
+  },
+  "124": {
+    "c": "Subaru",
+    "t": "Ông chịu giúp là quý lắm rồi… giờ tới tay chuột tôi cũng mượn rồi đây."
+  },
+  "125": {
+    "c": "Subaru",
+    "t": "Chỉ là…"
+  },
+  "126": {
+    "c": "Đại ca buồng giam",
+    "t": "Đừng tò mò nữa. Ta phải tự giải quyết chuyện của mình…"
+  },
+  "127": {
+    "c": "Subaru",
+    "t": "Chẳng hiểu ông đang nói cái gì nữa…"
+  },
+  "128": {
+    "c": "Đại ca buồng giam",
+    "t": "Tại ta cố tình nói không cho mày hiểu đấy."
+  },
+  "129": {
+    "c": "Subaru",
+    "t": "Ông cố chấp tới mức này thì tôi chịu chẳng thuyết phục nổi."
+  },
+  "130": {
+    "c": "Đại ca buồng giam",
+    "t": "Đừng bận tâm… một nửa cũng chỉ để ta tự mãn thôi…"
+  },
+  "131": {
+    "c": "Subaru",
+    "t": "Được rồi. Đổi ý thì cứ bảo tôi."
+  },
+  "132": {
+    "t": "Buồng giam của Subaru — Buổi sáng"
+  },
+  "133": {
+    "c": "Đại ca buồng giam",
+    "t": "Chuyện vượt ngục ta đã báo cho đám kín miệng rồi. Đứa nào cũng chịu giúp cả."
+  },
+  "134": {
+    "c": "Đại ca buồng giam",
+    "t": "Từ tụi đó sẽ rỉ tai thêm những đứa đáng tin nữa."
+  },
+  "135": {
+    "c": "Đại ca buồng giam",
+    "t": "Tuy không kéo hết toàn bộ tù nhân đi được, nhưng đã thành vượt ngục quy mô lớn thì tụi cai ngục sẽ rối loạn ngay."
+  },
+  "136": {
+    "c": "Đại ca buồng giam",
+    "t": "Ta dặn kỹ tụi nó phải nghe lệnh mày rồi. Làm cho tốt vào."
+  },
+  "137": {
+    "c": "Subaru",
+    "t": "Ông xử lý nhanh quá lại còn giúp cực mạnh… Đông người thì kế hoạch dễ xoay xở hơn nhiều."
+  },
+  "138": {
+    "c": "Subaru",
+    "t": "Tự dưng thấy có hy vọng thoát thật rồi đấy."
+  },
+  "139": {
+    "c": "Đại ca buồng giam",
+    "t": "Chỉ “thấy” thôi thì không ổn đâu. Mạng sống cả nhà ngục này đang đặt lên quyết định của mày đấy."
+  },
+  "140": {
+    "c": "Subaru",
+    "t": "Ha ha… nghe ông nói thế tôi thấy trách nhiệm nặng tới đau dạ dày luôn."
+  },
+  "141": {
+    "c": "Subaru",
+    "t": "Dù sao cũng cảm ơn ông đã thu xếp ổn thỏa."
+  },
+  "142": {
+    "c": "Subaru",
+    "t": "Ống cống thông ra ngoài tường… thời gian gấp nhưng chơi chiến thuật biển người thì chắc chắn đào kịp—"
+  },
+  "143": {
+    "c": "Subaru",
+    "t": "Không, phải tin là làm được…"
+  },
+  "144": {
+    "c": "Subaru",
+    "t": "Vấn đề là cách ngụy trang miệng hầm lúc đào và xử lý đống đất moi lên…"
+  },
+  "145": {
+    "c": "Subaru",
+    "t": "Ngụy trang thì ra tận nơi xem rồi tính, còn vụ đất…"
+  },
+  "146": {
+    "t": "Buồng giam tập thể — Ban trưa"
+  },
+  "147": {
+    "c": "Đại ca buồng giam",
+    "t": "Cai ngục sắp tới đấy. Đừng lẩm bẩm một mình kẻo bị để ý."
+  },
+  "148": {
+    "c": "Subaru",
+    "t": "Ừ, biết rồi… Hửm? Để ý à…"
+  },
+  "149": {
+    "c": "Subaru",
+    "t": "Phải rồi… nếu mình cố tình thu hút sự chú ý của tụi nó thì…"
+  },
+  "150": {
+    "t": "Có được sự giúp đỡ của đồng đội, Subaru bắt đầu chuẩn bị vượt ngục để chặn cuộc thảm sát ba ngày nữa."
+  },
+  "151": {
+    "t": "Sân tập Ngục Gilmore — Ban trưa"
+  },
+  "152": {
+    "c": "Cai ngục gầy",
+    "t": "Phía Bắc… bình thường. Phía Nam… bình thường. Tây, Đông… đều bình thường."
+  },
+  "153": {
+    "c": "Cai ngục gầy",
+    "t": "Hôm nay nắng đẹp thật… ấm áp buồn ngủ quá… oáp… không được không được."
+  },
+  "154": {
+    "c": "Cai ngục gầy",
+    "t": "Ồ? Ngoài sân tập, đám tù nhân… đang làm cái trò gì thế kia…?"
+  },
+  "155": {
+    "c": "Subaru",
+    "t": "Được rồi, tiếp theo giơ hai tay lên, động tác vươn vai—!"
+  },
+  "156": {
+    "c": "Otto",
+    "t": "Một, hai, ba bốn—!"
+  },
+  "157": {
+    "c": "Ricardo",
+    "t": "Hai hai, ba bốn—!"
+  },
+  "158": {
+    "c": "Tù nhân đầu trọc",
+    "t": "Năm sáu—!"
+  },
+  "159": {
+    "c": "Tù nhân gầy gò",
+    "t": "Bảy tám—!"
+  },
+  "160": {
+    "c": "Godorov",
+    "t": "Đám kia đang làm cái trò quái gì thế?"
+  },
+  "161": {
+    "c": "Cai ngục béo",
+    "t": "D, dạ, hình như… đang tập thể dục ạ?"
+  },
+  "162": {
+    "c": "Cai ngục béo",
+    "t": "Thân là tù nhân mà cũng bày đặt lo giữ gìn sức khỏe sao ạ?"
+  },
+  "163": {
+    "c": "Godorov",
+    "t": "Động tác yếu ớt quá… cỡ đó làm sao cơ bắp cất tiếng reo vui được."
+  },
+  "164": {
+    "c": "Godorov",
+    "t": "…Mà sao tự dưng bụi đất bay mù mịt thế nhỉ. Hôm nay gió mạnh à?"
+  },
+  "165": {
+    "c": "Subaru",
+    "t": "Được rồi, tốt lắm mọi người! Cứ thế truyền năng lượng giãn cơ khắp toàn thân đi nào!"
+  },
+  "166": {
+    "c": "Otto & Ricardo",
+    "t": "Ô—!"
+  },
+  "167": {
+    "c": "Tù nhân đầu trọc",
+    "t": "M, mắc gì tụi em phải làm trò này chứ… Đại ca! Sao lại nghe lời tụi nó!"
+  },
+  "168": {
+    "c": "Tù nhân gầy gò",
+    "t": "Đúng đấy ạ! Điệu nhảy quê mùa thế này ai mà chịu tập!"
+  },
+  "169": {
+    "c": "Đại ca buồng giam",
+    "t": "Lũ ngu. Tụi bay không hiểu à?"
+  },
+  "170": {
+    "c": "Tù nhân đầu trọc",
+    "t": "Đ, đại ca…?"
+  },
+  "171": {
+    "c": "Đại ca buồng giam",
+    "t": "Tập theo nhịp thế này vừa không phô trương vừa tránh chấn thương. Người già hay thương binh đều tập được cả."
+  },
+  "172": {
+    "c": "Đại ca buồng giam",
+    "t": "Nhìn đi."
+  },
+  "173": {
+    "c": "Tù nhân đầu trọc",
+    "t": "A! Đến cả lão Moberi cũng…!"
+  },
+  "174": {
+    "c": "Tù nhân gầy gò",
+    "t": "Lâu lắm rồi mới thấy cụ già nhất trại này ra sân cử động…"
+  },
+  "175": {
+    "c": "Đại ca buồng giam",
+    "t": "Ít vận động sẽ sinh bệnh lạ, tinh thần suy sụp. Đây là cuộc nổi loạn chống lại điều đó. Tụi bay thích nổi loạn lắm cơ mà."
+  },
+  "176": {
+    "c": "Tù nhân gầy gò",
+    "t": "Đại ca…! Không ngờ anh nghĩ xa tới vậy…!"
+  },
+  "177": {
+    "c": "Đại ca buồng giam",
+    "t": "Hừ. Hiểu rồi thì hô to lên! Đứa nào làm qua loa ta không tha đâu!"
+  },
+  "178": {
+    "c": "Tù nhân đầu trọc",
+    "t": "R, rõ—!! Một hai, ba bốn—!!"
+  },
+  "179": {
+    "c": "Tù nhân gầy gò",
+    "t": "Năm sáu, bảy tám—!!"
+  },
+  "180": {
+    "c": "Đại ca buồng giam",
+    "t": "Hừ."
+  },
+  "181": {
+    "c": "Subaru",
+    "t": "Hì hì, đúng là đỉnh thật!"
+  },
+  "182": {
+    "t": "Nhà ăn Ngục Gilmore — Ban đêm"
+  },
+  "183": {
+    "c": "Subaru",
+    "t": "Thế là nhờ ông chú đại ca giúp sức, màn ngụy trang thành công mỹ mãn."
+  },
+  "184": {
+    "c": "Subaru",
+    "t": "Hetaro, Tivey. Tiến độ bên hai cậu sao rồi?"
+  },
+  "185": {
+    "c": "Tivey",
+    "t": "Ngày đầu như vậy là thuận lợi lắm ạ."
+  },
+  "186": {
+    "c": "Hetaro",
+    "t": "Phía sau kho Tây Otto-san chỉ có sẵn gạch lát nền rất khéo,"
+  },
+  "187": {
+    "c": "Hetaro",
+    "t": "Đậy lên lại thì dù có đào hầm cũng chẳng ai phát hiện ra đâu."
+  },
+  "188": {
+    "c": "Tivey",
+    "t": "Lại nhờ cả bạn chuột chũi phụ giúp nữa nên hai ngày nữa là thông tới ống cống ngầm thôi ạ."
+  },
+  "189": {
+    "c": "Subaru",
+    "t": "Tới giờ mọi thứ đúng kế hoạch hết à. Quả không hổ danh “Gia Hộ Ngôn Linh”."
+  },
+  "190": {
+    "c": "Otto",
+    "t": "À không… cũng bình thường thôi."
+  },
+  "191": {
+    "c": "Ricardo",
+    "t": "Cậu em cũng tài thật, nghĩ ra trò giấu đất đào hầm trong ống quần."
+  },
+  "192": {
+    "c": "Subaru",
+    "t": "Thì có người bày cho… mỗi người rải không nhiều nhưng nhờ đông người nên mới làm được đấy."
+  },
+  "193": {
+    "c": "Tivey",
+    "t": "Chỉ cần cẩn thận đừng để bị thấy lúc mọi người tới chỗ miệng hầm là ổn ạ."
+  },
+  "194": {
+    "c": "Hetaro",
+    "t": "Hôm nay em cứ thấp thỏm sợ cai ngục bất ngờ đi ngang qua… phù."
+  },
+  "195": {
+    "c": "Subaru",
+    "t": "Vì thế mới cần tập thể dục radio đấy. Bên này lo thu hút sự chú ý của cai ngục."
+  },
+  "196": {
+    "c": "Otto",
+    "t": "Mà rốt cuộc mấy động tác đó có ý nghĩa gì thế, tôi tò mò mãi.",
+    "b": [
+      [
+        "Đáp hăng hái",
+        "Người ì ạch thì lúc cần chạy kiểu gì nổi! Phải vận động vừa phải chứ!"
+      ],
+      [
+        "Đáp thật",
+        "Không có ý nghĩa gì đâu. Tự dưng nảy ra đúng trò đó thôi."
+      ]
+    ]
+  },
+  "197": {
+    "c": "Ricardo",
+    "t": "Ra vậy! Đúng như lời cậu em nói!"
+  },
+  "198": {
+    "c": "Otto",
+    "t": "Nhưng nếu chỉ để thu hút chú ý thì thiếu gì cách khác?"
+  },
+  "199": {
+    "c": "Subaru",
+    "t": "Lộ liễu quá chỉ khiến chúng nghi ngờ thôi chứ gì?"
+  },
+  "200": {
+    "c": "Subaru",
+    "t": "Vừa kéo ánh nhìn vừa không quá khả nghi thì thể dục radio là chuẩn nhất."
+  },
+  "201": {
+    "c": "Subaru",
+    "t": "Còn hợp lý hóa được cái cớ vận động nâng cao sức khỏe nữa."
+  },
+  "202": {
+    "c": "Ricardo",
+    "t": "Cậu tính tới tận mức đó à? Giỏi phết đấy cậu em."
+  },
+  "203": {
+    "c": "Subaru",
+    "t": "Không, cái cớ vận động đó là do ông chú đại ca bày cho đấy."
+  },
+  "204": {
+    "c": "Tivey",
+    "t": "Nghe thuyết phục lắm ạ."
+  },
+  "205": {
+    "c": "Subaru",
+    "t": "Vấn đề còn lại là tối ngày kia làm sao thoát khỏi buồng giam chạy ra miệng hầm…"
+  },
+  "206": {
+    "c": "Subaru",
+    "t": "Bằng cách nào đó phải mở được cánh cửa sắt."
+  },
+  "207": {
+    "c": "Tivey",
+    "t": "Chìa khóa buồng giam cốt lõi đấy ạ."
+  },
+  "208": {
+    "c": "Hetaro",
+    "t": "Tính sao đây ạ? Đánh ngất cai ngục rồi cướp chìa khóa chắc không khó, nhưng…"
+  },
+  "209": {
+    "c": "Ricardo",
+    "t": "Ngốc ạ, đó là khi không vướng cái vòng cổ này thôi. Cỡ tôi với mấy cậu mà dính điện cũng nằm bẹp ngay."
+  },
+  "210": {
+    "c": "Hetaro",
+    "t": "Á, đúng ha…"
+  },
+  "211": {
+    "c": "Tivey",
+    "t": "Ngoài chìa cai ngục mang theo chắc vẫn còn chìa dự phòng, nhưng trộm mất là lộ ngay đấy ạ."
+  },
+  "212": {
+    "c": "Ricardo",
+    "t": "Thế tính sao đây?"
+  },
+  "213": {
+    "c": "Subaru",
+    "t": "Otto này, cho tôi hỏi chút, cậu nhờ chuột trộm chìa khóa được không?"
+  },
+  "214": {
+    "c": "Otto",
+    "t": "Từ phòng trực cai ngục à? Chỉ trộm thôi thì tùy cách thương lượng vẫn làm được."
+  },
+  "215": {
+    "c": "Otto",
+    "t": "Nhưng đúng như Tivey-san nói, mang đi lâu quá là lộ ngay. Đừng mong đám kia ngốc tới mức đó."
+  },
+  "216": {
+    "c": "Subaru",
+    "t": "Biết rồi. Chỉ cần một lần thôi. Một lần đó đủ để tôi lấy khuôn chìa."
+  },
+  "217": {
+    "c": "Otto",
+    "t": "Lấy khuôn… chẳng lẽ anh định đánh chìa khóa giả!?"
+  },
+  "218": {
+    "c": "Subaru",
+    "t": "Không phải không làm được. Lại là kế sách dựa vào kiến thức phim ảnh thôi."
+  },
+  "219": {
+    "c": "Ricardo",
+    "t": "Nhưng lấy gì mà làm giả? Có vật liệu nào đâu…"
+  },
+  "220": {
+    "c": "Subaru",
+    "t": "Có đấy, ngay trong phòng mấy người luôn. Lát tôi cũng phải nhờ ông chú gom từ các tù nhân khác nữa."
+  },
+  "221": {
+    "c": "Otto",
+    "t": "Dùng thứ gì thế?"
+  },
+  "222": {
+    "c": "Subaru",
+    "t": "Từ giờ chịu khó tắm nước lã một thời gian đi nhé."
+  },
+  "223": {
+    "c": "Hetaro",
+    "t": "Đừng bảo là…"
+  },
+  "224": {
+    "c": "Subaru",
+    "t": "Ừ, chính nó đấy."
+  },
+  "225": {
+    "c": "Subaru",
+    "t": "Xà phòng."
+  },
+  "226": {
+    "c": "Ricardo",
+    "t": "Thế sao không tập bài nào hăng hơn nữa cho dễ thu hút?"
+  },
+  "227": {
+    "c": "Otto",
+    "t": "Đúng đấy, nổi bật hơn khéo lại dễ kéo ánh nhìn hơn."
+  },
+  "228": {
+    "c": "Otto",
+    "t": "Vốn dĩ tụi nó đã thông minh sẵn rồi. Nhưng kế hoạch dò đường cũng nhờ có tôi cả đấy nhé."
+  },
+  "53895": {
+    "c": "Subaru",
+    "t": "…!"
+  },
+  "71023": {
+    "c": "Đại ca buồng giam",
+    "t": "…"
+  },
+  "14101": {
+    "c": "Đại ca buồng giam",
+    "t": "…"
+  },
+  "55912": {
+    "c": "Đại ca buồng giam",
+    "t": "…"
+  },
+  "30715": {
+    "c": "Cai ngục béo",
+    "t": "…"
+  },
+  "27800": {
+    "c": "Subaru",
+    "t": "…"
+  }
+}

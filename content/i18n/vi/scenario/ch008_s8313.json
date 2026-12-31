@@ -1,0 +1,983 @@
+{
+  "1": {
+    "t": "Đáp lại nước cờ của Madara, Melio đứng dậy. Trận chiến cuối cùng tại Cao nguyên Lobos ảo ảnh mở màn…"
+  },
+  "2": {
+    "t": "Pháo đài đỉnh Cao nguyên Lobos · Buổi sáng"
+  },
+  "3": {
+    "c": "Melio",
+    "t": "Chưa tới mười phút nữa là “Kiếm Quỷ” giả tập kích. Mau chuyển đạn pháo ma thạch đi!"
+  },
+  "4": {
+    "c": "Binh sĩ Thú Nhân",
+    "t": "Rõ!"
+  },
+  "5": {
+    "c": "Subaru",
+    "t": "Melio, cái này xử lý sao?"
+  },
+  "6": {
+    "c": "Melio",
+    "t": "Đồ nghề để tháo pháo ma thạch đó, cậu cầm đi."
+  },
+  "7": {
+    "c": "Subaru",
+    "t": "Rõ! À phải rồi, Melio!"
+  },
+  "8": {
+    "c": "Melio",
+    "t": "Gì?",
+    "b": [
+      [
+        "Hẹn ước",
+        "Đánh xong bình an về được thế giới bên ngoài thì chỉ tôi cách chơi Shatranj nhé."
+      ],
+      [
+        "Nói lời mừng",
+        "Chẳng hiểu rõ lắm, nhưng thấy anh ngẩng đầu lên được là tôi mừng rồi."
+      ]
+    ]
+  },
+  "9": {
+    "c": "Melio",
+    "t": "…Này, cậu không biết hẹn ước kiểu đó trước trận lớn là xui lắm à?"
+  },
+  "10": {
+    "c": "Subaru",
+    "t": "Biết chứ. Chính vì thế mới hẹn."
+  },
+  "11": {
+    "c": "Subaru",
+    "t": "Cả đám sống sót về hết rồi cùng cười khẩy vào cái điềm gở vớ vẩn đó đi!"
+  },
+  "12": {
+    "c": "Rem",
+    "t": "Vâng, đúng là Subaru-kun mà!"
+  },
+  "13": {
+    "c": "Melio",
+    "t": "Thiệt tình. Đừng hớn quá mà quên mất nhiệm vụ đấy."
+  },
+  "14": {
+    "c": "Tarco",
+    "t": "Thanh kiếm ổn chứ? Đồ trong kho dùng tạm được không?"
+  },
+  "15": {
+    "c": "Wilhelm",
+    "t": "Vâng. Chắc cầm cự hết trận này vẫn ổn."
+  },
+  "16": {
+    "c": "Tarco",
+    "t": "Cảm giác kỳ lạ thật."
+  },
+  "17": {
+    "c": "Tarco",
+    "t": "Kẻ nhái “Kiếm Quỷ” từng do nỗi hận ông mà tạo nên và khiến bọn ta thua mãi, nay lại cùng ông chung tay đánh bại."
+  },
+  "18": {
+    "c": "Wilhelm",
+    "t": "Bản nhái của tôi mạnh lắm sao?"
+  },
+  "19": {
+    "c": "Tarco",
+    "t": "Chắc không làm ông thất vọng đâu."
+  },
+  "20": {
+    "c": "Wilhelm",
+    "t": "…Gay rồi đây."
+  },
+  "21": {
+    "c": "Tarco",
+    "t": "Hử?"
+  },
+  "22": {
+    "c": "Wilhelm",
+    "t": "Trước giờ xuất trận mà tôi lại háo hức chẳng giống người già chút nào."
+  },
+  "23": {
+    "c": "Tarco",
+    "t": "Ta cũng vậy thôi."
+  },
+  "24": {
+    "c": "Tarco",
+    "t": "Ta đã chờ ngày ông tới từ lâu lắm rồi. Khoảnh khắc này, được lần nữa sát cánh vung kiếm cùng “Kiếm Quỷ”."
+  },
+  "25": {
+    "c": "Wilhelm",
+    "t": "Xin lỗi đã để anh phải chờ lâu."
+  },
+  "26": {
+    "c": "Tarco",
+    "t": "Lạc vào chốn này là lỗi của ta. Chẳng hiểu duyên trời thế nào đưa ông tới đây—"
+  },
+  "27": {
+    "c": "Tarco",
+    "t": "Giờ cứ mừng ngày tái ngộ trước đã."
+  },
+  "28": {
+    "t": "Hai người cùng nâng lưỡi kiếm chạm vào nhau kêu “keng” một tiếng."
+  },
+  "29": {
+    "t": "Như thể đó là hiệu lệnh, sau lưng họ vang lên tiếng pháo ma thạch nổ tung."
+  },
+  "30": {
+    "t": "Trận chiến bắt đầu."
+  },
+  "31": {
+    "c": "Melio",
+    "t": "Cứ nã pháo ma thạch hết cỡ đi! Khỏi cần ngắm! Đằng nào có thấy gì đâu!"
+  },
+  "32": {
+    "c": "Các binh sĩ Thú Nhân",
+    "t": "Rõ!"
+  },
+  "33": {
+    "c": "Emilia",
+    "t": "Bắt đầu rồi nhỉ."
+  },
+  "34": {
+    "c": "Subaru",
+    "t": "Hình như thế… chả hiểu dựa vào đâu mà khai hỏa nữa."
+  },
+  "35": {
+    "c": "Melio",
+    "t": "Hắn luôn tập kích đúng 12 giờ sau khi đập nát sở chỉ huy quân Vương quốc."
+  },
+  "36": {
+    "c": "Melio",
+    "t": "Với bọn tôi thì chẳng còn là tập kích bất ngờ nữa, nhưng tạm cho qua đi."
+  },
+  "37": {
+    "c": "Rem",
+    "t": "Bình thường đi tập kích mà bị nã pháo thế kia chắc phải rút lui rồi nhỉ…"
+  },
+  "38": {
+    "c": "Melio",
+    "t": "Chuyện đó khó nói lắm."
+  },
+  "39": {
+    "c": "Melio",
+    "t": "Cỡ này khéo ngoài đời cũng chẳng đủ khiến gã dừng tay đâu."
+  },
+  "40": {
+    "t": "Từ màn khói nổ phủ kín vách đá phía tây, một bóng đen lao vọt ra."
+  },
+  "41": {
+    "c": "Melio",
+    "t": "Ra rồi — đội cung thủ! Bắn!"
+  },
+  "42": {
+    "t": "Vô số mũi tên bắn về phía kẻ trùm mũ."
+  },
+  "43": {
+    "t": "Đối phương vung một nhát kiếm chém tan cả cơn mưa tên rồi đáp gọn xuống sân pháo đài đỉnh."
+  },
+  "44": {
+    "c": "Emilia",
+    "t": "Haa!"
+  },
+  "45": {
+    "c": "Rem",
+    "t": "El Huma!"
+  },
+  "46": {
+    "t": "Ma Pháp băng của Emilia và Rem bắn thẳng về điểm đáp."
+  },
+  "47": {
+    "t": "Nhưng kẻ né gọn cả đòn đó bằng phản xạ phi thường lại bị—"
+  },
+  "48": {
+    "c": "Tarco",
+    "t": "Ồ ồ ồ ồ!"
+  },
+  "49": {
+    "c": "Wilhelm",
+    "t": "Hừ!"
+  },
+  "50": {
+    "t": "Đòn liên kích của “Kiếm Quỷ” và “Khuyển Quỷ” ập xuống!"
+  },
+  "51": {
+    "t": "Vì cả hai đều mang thương tích, đánh nhanh thắng nhanh là cách tốt nhất. Thế nhưng—"
+  },
+  "52": {
+    "t": "Né nhát kiếm của Tarco trong gang tấc và đỡ gọn kiếm của Wilhelm, kẻ địch vẫn đứng vững."
+  },
+  "53": {
+    "t": "Đường kiếm Tarco cắt đứt dây buộc áo choàng, để lộ gương mặt “Kiếm Quỷ” trẻ."
+  },
+  "55": {
+    "c": "Melio",
+    "t": "Gặp đối thủ mạnh là gã lại cười."
+  },
+  "56": {
+    "c": "Melio",
+    "t": "Đợt đầu xịt rồi! Chuyển sang giai đoạn hai!"
+  },
+  "57": {
+    "c": "Tarco",
+    "t": "Haa!"
+  },
+  "58": {
+    "t": "Chỉ trong chốc lát, Wilhelm và Tarco đã phối hợp ăn ý hoàn hảo."
+  },
+  "59": {
+    "t": "Trước đòn liên hoàn hoa mắt của hai người, ngay cả “Kiếm Quỷ” trẻ cũng phải co cụm phòng thủ."
+  },
+  "60": {
+    "c": "Subaru",
+    "t": "Cứ thế lùa được vào bãi mìn thì—"
+  },
+  "61": {
+    "t": "Giai đoạn hai mà Melio nhắc tới là dồn địch vào khu tây quảng trường pháo đài đỉnh,"
+  },
+  "62": {
+    "t": "rồi kích nổ ma thạch lửa chôn sẵn để giáng đòn trí mạng."
+  },
+  "63": {
+    "c": "Melio",
+    "t": "Subaru, bên kia giao cho cậu đấy."
+  },
+  "64": {
+    "c": "Subaru",
+    "t": "Ừ!"
+  },
+  "65": {
+    "t": "Nhiệm vụ của nhóm Subaru là tháo pháo ma thạch hướng tây rồi lắp lại quay về hướng bắc,"
+  },
+  "66": {
+    "t": "để chặn bước quân Vương quốc đang tiến lên phối hợp đợt tập kích của Wilhelm trẻ."
+  },
+  "67": {
+    "c": "Subaru",
+    "t": "Nói thật bên mình cảm giác hơi thừa lực. Kệ tôi đi, nhưng cỡ Emilia-tan với Rem—"
+  },
+  "68": {
+    "c": "Melio",
+    "t": "Thông cảm cho họ đi."
+  },
+  "69": {
+    "t": "Melio liếc mắt về phía Wilhelm và Tarco đang luân phiên tung đòn."
+  },
+  "70": {
+    "c": "Melio",
+    "t": "Hãy tin vào “Kiếm Quỷ” và “Khuyển Quỷ” — hai con quỷ ấy."
+  },
+  "71": {
+    "c": "Tarco",
+    "t": "Gừ aaa!"
+  },
+  "72": {
+    "c": "Wilhelm",
+    "t": "Haa!"
+  },
+  "73": {
+    "c": "Wilhelm thời trẻ",
+    "t": "…!?"
+  },
+  "74": {
+    "c": "Emilia",
+    "t": "Đúng là giữa hai người lúc này hơi khó chen vào thật."
+  },
+  "75": {
+    "c": "Subaru",
+    "t": "Rồi, vậy nhường sân khấu cho họ, tụi mình đi câu giờ thôi! Lên nào anh em!"
+  },
+  "76": {
+    "c": "Các binh sĩ Thú Nhân",
+    "t": "Rõ!"
+  },
+  "77": {
+    "c": "Rem",
+    "t": "Quả là Subaru-kun! Trong chớp mắt đã thu phục được lòng quân Liên minh Á Nhân!"
+  },
+  "78": {
+    "c": "Subaru",
+    "t": "Không, tôi mới nhờ Melio giới thiệu lúc nãy thôi mà!!"
+  },
+  "79": {
+    "t": "Quảng trường pháo đài đỉnh · Buổi sáng"
+  },
+  "80": {
+    "c": "Tarco",
+    "t": "Ồ ồ ồ!"
+  },
+  "81": {
+    "t": "Giữa pha phối hợp của Wilhelm và Tarco, Kẻ Tái Hiện lao vào tung một đường kiếm."
+  },
+  "82": {
+    "t": "Wilhelm kịp kìm bước tránh được vết thương chí mạng, nhưng áo bị xé rách và máu rỉ ra nơi ngực."
+  },
+  "83": {
+    "c": "Tarco",
+    "t": "Hắn đã nhìn thấu đòn phối hợp rồi sao…!?"
+  },
+  "84": {
+    "c": "Wilhelm",
+    "t": "Nói “không hổ danh”… có bị coi là tự phụ không nhỉ?"
+  },
+  "85": {
+    "c": "Tarco",
+    "t": "Vết thương ngực không sâu, may quá."
+  },
+  "86": {
+    "c": "Wilhelm",
+    "t": "Tôi vẫn còn vài chiêu muốn thử nữa mà."
+  },
+  "87": {
+    "t": "Wilhelm thủ kiếm bước lên. Hướng về phía lưng ông—"
+  },
+  "88": {
+    "c": "Tarco",
+    "t": "El Fula!"
+  },
+  "89": {
+    "c": "Wilhelm",
+    "t": "Hừ!"
+  },
+  "90": {
+    "t": "Đón lấy luồng gió Ma Pháp từ phía sau tăng tốc vượt bậc, lưỡi kiếm Wilhelm lao thẳng tập kích địch."
+  },
+  "91": {
+    "c": "Wilhelm thời trẻ",
+    "t": "…!?"
+  },
+  "92": {
+    "c": "Wilhelm",
+    "t": "Đòn này… vẫn đỡ nổi sao!?"
+  },
+  "93": {
+    "c": "Tarco",
+    "t": "Nhưng sau lưng trống hoác rồi!"
+  },
+  "94": {
+    "c": "Wilhelm",
+    "t": "Nguy rồi! Tarco!?"
+  },
+  "95": {
+    "t": "“Kiếm Quỷ” trẻ tung cú đá trúng thẳng Tarco vừa dùng Ma Pháp gió vòng ra sau."
+  },
+  "96": {
+    "t": "Thừa lúc Tarco hở sườn vì trúng đòn vào chấn thủy, Kẻ Tái Hiện quay sang trừng mắt nhìn Wilhelm."
+  },
+  "97": {
+    "c": "Wilhelm",
+    "t": "(Tuy thoáng bất ngờ trước đòn tăng tốc Ma Pháp gió, nhưng lập tức lấy lại thế đứng rồi sao…!?)"
+  },
+  "98": {
+    "c": "Wilhelm",
+    "t": "(Dụ Tarco lại rồi hạ gục trong tích tắc để tạo thế một đấu một rồi bẻ gãy từng người—)"
+  },
+  "99": {
+    "c": "Wilhelm",
+    "t": "Phán đoán đáng sợ thật. Nhưng—"
+  },
+  "100": {
+    "t": "Trước pha phản công thần tốc của Kẻ Tái Hiện, Wilhelm lùi một bước chuyên tâm phòng thủ."
+  },
+  "101": {
+    "t": "Dẫu vậy, sức mạnh quái vật của địch vẫn ép Wilhelm chỉ dùng một tay phải khuỵu gối."
+  },
+  "102": {
+    "c": "Wilhelm thời trẻ",
+    "t": "Hừ!"
+  },
+  "103": {
+    "c": "Wilhelm",
+    "t": "Khực!?"
+  },
+  "104": {
+    "c": "Tarco",
+    "t": "Fula!"
+  },
+  "105": {
+    "t": "Đúng lúc Wilhelm sắp bị chém đôi, Ma Pháp gió ập tới buộc địch bật lùi."
+  },
+  "106": {
+    "c": "Tarco",
+    "t": "Ổn chứ?"
+  },
+  "107": {
+    "c": "Wilhelm",
+    "t": "Cảm ơn anh. Tôi vẫn ổn. Còn anh—"
+  },
+  "108": {
+    "c": "Tarco",
+    "t": "Nếu hắn cầm song kiếm thì chắc ta xong đời rồi."
+  },
+  "109": {
+    "c": "Wilhelm",
+    "t": "Vốn tính đánh nhanh thắng nhanh, nhưng xem chừng không dễ thế."
+  },
+  "110": {
+    "c": "Tarco",
+    "t": "Nhưng vẫn đang đấu được."
+  },
+  "111": {
+    "c": "Tarco",
+    "t": "Trong thâm tâm, ta luôn nghĩ không bao giờ thắng nổi hắn."
+  },
+  "112": {
+    "c": "Tarco",
+    "t": "“Kiếm Quỷ” Wilhelm là biểu tượng sức mạnh bất khả xâm phạm… việc dựng hắn làm rào cản cuối cùng"
+  },
+  "113": {
+    "c": "Tarco",
+    "t": "cũng để ta ngoảnh mặt khỏi chuyện phải quay về thực tại…"
+  },
+  "114": {
+    "c": "Tarco",
+    "t": "Nhưng hôm nay ngay tại đây, ta sẽ đập tan thần tượng mang tên “Kiếm Quỷ”…!"
+  },
+  "115": {
+    "c": "Tarco",
+    "t": "Đây không còn là trận chiến để trốn chạy hay tìm chỗ chết nữa!"
+  },
+  "116": {
+    "c": "Wilhelm",
+    "t": "Là trận chiến để bạn tôi bước tới và sống tiếp ngày mai—!"
+  },
+  "117": {
+    "t": "Bữa tiệc cuối cùng của hai con quỷ mở màn—"
+  },
+  "118": {
+    "t": "Phía bắc pháo đài đỉnh · Buổi sáng"
+  },
+  "119": {
+    "c": "Binh sĩ Vương quốc",
+    "t": "Ồ ồ ồ ồ ồ!"
+  },
+  "120": {
+    "c": "Subaru",
+    "t": "Khỏi cần ngắm! Cứ bắn hết cỡ đúng như Melio dặn đi!"
+  },
+  "121": {
+    "c": "Rem",
+    "t": "Giao tranh bắt đầu mất rồi…"
+  },
+  "122": {
+    "c": "Emilia",
+    "t": "Không biết nhóm chú Wilhelm có gặp khó khăn không…"
+  },
+  "123": {
+    "c": "Subaru",
+    "t": "Đối thủ đâu có dễ xơi… Dù sao việc tụi mình làm được chỉ là câu giờ ở đây thôi."
+  },
+  "124": {
+    "c": "Subaru",
+    "t": "Ít nhất làm thật chuẩn khoản này để hai người đỡ phải lo sau lưng."
+  },
+  "125": {
+    "c": "Rem",
+    "t": "Nếu nguy cấp, Rem sẽ ra trực tiếp chặn địch lại!"
+  },
+  "126": {
+    "c": "Subaru",
+    "t": "Nguy hiểm lắm. Thế bên mình hết bắn pháo ma thạch được mất!"
+  },
+  "127": {
+    "c": "Subaru",
+    "t": "Nhưng hình như còn cách chặn bước địch triệt để hơn cơ—"
+  },
+  "128": {
+    "c": "Subaru",
+    "t": "Đúng rồi, Emilia-tan quả nhiên là nữ thần chiến thắng!"
+  },
+  "129": {
+    "c": "Emilia",
+    "t": "Hả—?"
+  },
+  "130": {
+    "c": "Melio",
+    "t": "Nhóm Tarco thật sự là đang chật vật thật."
+  },
+  "131": {
+    "c": "Melio",
+    "t": "Lẽ ra nên nghe lời Subaru nhờ Emilia hay Rem tới tiếp viện chăng…?"
+  },
+  "132": {
+    "t": "Nhưng trong mắt Melio, không gian kia vẫn là nơi thiêng liêng đối với Tarco."
+  },
+  "133": {
+    "t": "Dẫu biết mong muốn hơi quá phận trước trận khổ chiến, gã vẫn muốn chính Tarco kết liễu “Kiếm Quỷ” trẻ."
+  },
+  "134": {
+    "c": "Melio",
+    "t": "Đó là điều cần thiết để cậu ấy bước tiếp—"
+  },
+  "135": {
+    "c": "Melio",
+    "t": "Mà mấy lời đó đâu phải để kẻ từng ích kỷ xin cậu ấy giết mình nói ra — hử?"
+  },
+  "136": {
+    "t": "Melio chợt nhận ra màn sương trắng bao phủ tầm mắt."
+  },
+  "137": {
+    "c": "Melio",
+    "t": "Sương mù?"
+  },
+  "138": {
+    "c": "Melio",
+    "t": "Thời tiết thế này trước nay chưa từng—"
+  },
+  "139": {
+    "c": "Melio",
+    "t": "Subaru à? Dùng Ma Pháp của hai cô gái kia để dừng trận đánh…"
+  },
+  "140": {
+    "c": "Melio",
+    "t": "Ý tưởng không tệ đâu, nhưng Kẻ Tái Hiện “Kiếm Quỷ” đó—"
+  },
+  "141": {
+    "c": "Melio",
+    "t": "Quả nhiên không chịu dừng lại đâu…"
+  },
+  "142": {
+    "c": "Wilhelm",
+    "t": "Đây là—"
+  },
+  "143": {
+    "c": "Tarco",
+    "t": "Sương mù?"
+  },
+  "144": {
+    "c": "Wilhelm",
+    "t": "Chắc là Ma Pháp của tiểu thư Emilia. Kế sách của Subaru-dono chăng?"
+  },
+  "145": {
+    "c": "Wilhelm",
+    "t": "Thấy trời tối là tự ngừng đánh nên cậu ấy đoán bị sương che mắt thì Kẻ Tái Hiện cũng sẽ ngừng—"
+  },
+  "146": {
+    "c": "Tarco",
+    "t": "Lính khác thì không rõ, nhưng riêng hắn thì không dễ vậy đâu."
+  },
+  "147": {
+    "t": "Tarco thầm mỉm cười. Phải vậy mới được."
+  },
+  "148": {
+    "t": "Không dùng thực lực đánh bại gã đó thì bản thân mãi chẳng tiến lên nổi."
+  },
+  "149": {
+    "c": "Tarco",
+    "t": "Wilhelm, dùng chiêu đó đi."
+  },
+  "150": {
+    "c": "Wilhelm",
+    "t": "Rõ—"
+  },
+  "151": {
+    "t": "Wilhelm bước lên chặn đánh Kẻ Tái Hiện."
+  },
+  "152": {
+    "t": "Che chở cho tay phải, ông chuyên tâm phòng thủ thu hút địch để câu giờ."
+  },
+  "153": {
+    "t": "Nhân lúc ấy, Tarco—"
+  },
+  "154": {
+    "c": "Tarco",
+    "t": "A a… aaaa, aaaa ồ ồ ồ!!"
+  },
+  "155": {
+    "t": "Làm rung chuyển bầu không khí đầy sương, Tarco “Thú Hóa”."
+  },
+  "156": {
+    "t": "Thân hình khổng lồ hóa, mặt biến thành chó dữ, móng vuốt tay phải mọc dài đâm xuyên mu bàn tay rỉ máu."
+  },
+  "157": {
+    "c": "Tarco",
+    "t": "Trước nay sợ không theo kịp tốc độ ngươi nên ta chưa từng dùng hình dạng này—"
+  },
+  "158": {
+    "c": "Tarco",
+    "t": "Nhưng ta luôn muốn thử một lần!!"
+  },
+  "159": {
+    "t": "Phối hợp đòn vung mạnh của Tarco, Wilhelm khom người né."
+  },
+  "160": {
+    "t": "Trước cú vung tay đầy uy lực bất ngờ, “Kiếm Quỷ” trẻ gượng gạo đỡ kịp nhưng bị hất văng."
+  },
+  "161": {
+    "c": "Wilhelm thời trẻ",
+    "t": "Hừm!!"
+  },
+  "162": {
+    "t": "Đế giày cày xới mặt đất, hắn cắm kiếm xuống để kìm lại phản lực."
+  },
+  "163": {
+    "c": "Wilhelm",
+    "t": "Hừ!"
+  },
+  "164": {
+    "c": "Tarco",
+    "t": "Ồ ồ ồ a!"
+  },
+  "165": {
+    "t": "“Kiếm Quỷ” và “Khuyển Quỷ” đã áp sát ngay trước mắt để truy kích."
+  },
+  "166": {
+    "t": "Hắn cố đỡ hai nhát chém bằng kiếm—"
+  },
+  "167": {
+    "c": "Tarco",
+    "t": "Haaa!"
+  },
+  "168": {
+    "t": "Cuối cùng cú đánh của Tarco đã hất văng thế phòng thủ của “Kiếm Quỷ” trẻ."
+  },
+  "169": {
+    "c": "Wilhelm thời trẻ",
+    "t": "Gự!"
+  },
+  "170": {
+    "t": "Lưỡi kiếm Wilhelm chém trúng bụng Kẻ Tái Hiện—"
+  },
+  "171": {
+    "t": "Máu tươi bắn lên má, Wilhelm khẽ rên. Vì ưu tiên tốc độ nên bước dấn hơi nông."
+  },
+  "172": {
+    "c": "Wilhelm",
+    "t": "Non nớt!"
+  },
+  "173": {
+    "c": "Wilhelm thời trẻ",
+    "t": "Gừ aaa!"
+  },
+  "174": {
+    "t": "Lưỡi kiếm hung ác của Kẻ Tái Hiện vung ngược lại Wilhelm đang hở sườn."
+  },
+  "175": {
+    "c": "Tarco",
+    "t": "Đừng hòng!"
+  },
+  "176": {
+    "c": "Wilhelm",
+    "t": "Tarco!?"
+  },
+  "177": {
+    "t": "Tarco lao chen vào giữa hai người, lấy thân đỡ trọn nhát chém."
+  },
+  "178": {
+    "t": "Đường kiếm chém chéo nhuộm đỏ lớp lông xám trên người Tarco thú hóa, nhưng “Khuyển Quỷ” không gục ngã."
+  },
+  "179": {
+    "t": "Wilhelm nhận ra ngực Tarco phồng to, gió đang cuộn xoáy quanh cậu ta."
+  },
+  "180": {
+    "c": "Tarco",
+    "t": "A a — GÀOOOOOOOO!!"
+  },
+  "181": {
+    "t": "Sóng xung kích âm thanh cuộn thành lốc xoáy phụt ra từ miệng Tarco."
+  },
+  "182": {
+    "t": "Cơn cuồng phong thổi bay “Kiếm Quỷ” trẻ lẫn màn sương dày xung quanh."
+  },
+  "183": {
+    "c": "Wilhelm thời trẻ",
+    "t": "Gự, ư…!"
+  },
+  "184": {
+    "c": "Wilhelm",
+    "t": "…!? Melio-dono, ngay bây giờ!"
+  },
+  "185": {
+    "c": "Melio",
+    "t": "Biết rồi!"
+  },
+  "186": {
+    "t": "Melio gạt cần, mặt đất nơi Kẻ Tái Hiện đang quỳ rực sáng đỏ, cột lửa khổng lồ nuốt chửng hắn bốc cao tận trời."
+  },
+  "187": {
+    "c": "Tarco",
+    "t": "…A gự."
+  },
+  "188": {
+    "t": "Đầm đìa máu, Tarco cũng khuỵu gối xuống. Dạng thú hóa tan dần, cơ thể trở lại bình thường."
+  },
+  "189": {
+    "c": "Tarco",
+    "t": "Rốt cuộc bằng kiếm vẫn không thắng nổi—"
+  },
+  "190": {
+    "c": "Wilhelm",
+    "t": "Không phải vậy. Chính anh là một thanh kiếm. Thanh kiếm độc nhất mang tên “Khuyển Quỷ”—"
+  },
+  "191": {
+    "c": "Wilhelm",
+    "t": "Tứ chi rắn chắc, móng vuốt, răng nanh, và cả dòng máu chảy trong người anh—"
+  },
+  "192": {
+    "c": "Tarco",
+    "t": "Vậy à — ta cứ là chính ta thôi cũng được. Dáng vẻ này chính là ta."
+  },
+  "193": {
+    "c": "Wilhelm thời trẻ",
+    "t": "Gự!"
+  },
+  "194": {
+    "t": "Từ giữa biển lửa, Wilhelm Trias đầy thương tích lết ra chậm như bò."
+  },
+  "195": {
+    "c": "Tarco",
+    "t": "Cú kết liễu cứ để ta."
+  },
+  "196": {
+    "t": "Cầm kiếm đứng dậy, Tarco bước lại gần Kẻ Tái Hiện đang lảo đảo như bóng ma rồi cất tiếng."
+  },
+  "197": {
+    "c": "Tarco",
+    "t": "Ông là một người đàn ông phi thường."
+  },
+  "198": {
+    "c": "Tarco",
+    "t": "Cô độc, liều lĩnh, bồng bột, rực rỡ tựa ánh sáng — với ta ông thực sự chỉ là một thanh kiếm duy nhất."
+  },
+  "199": {
+    "c": "Tarco",
+    "t": "Có lẽ so với chuyện ông không tới hôm đó, việc nghĩ ông đã thay đổi còn làm ta đau lòng hơn."
+  },
+  "200": {
+    "c": "Tarco",
+    "t": "Chấm dứt những ảo tưởng ích kỷ thôi. Ta sẽ hướng về ngày mai."
+  },
+  "201": {
+    "c": "Tarco",
+    "t": "Cảm ơn nhé, vì đã bầu bạn tới tận giờ."
+  },
+  "202": {
+    "t": "Lưỡi kiếm Tarco kết liễu Wilhelm Trias."
+  },
+  "203": {
+    "t": "“Kiếm Quỷ” trẻ tan thành những hạt sáng, thế giới chậm rãi chìm vào ánh sáng trắng mờ dần đường nét."
+  },
+  "204": {
+    "c": "Tarco",
+    "t": "Kết thúc rồi à…"
+  },
+  "205": {
+    "t": "Thì thầm xong, Tarco cũng chậm rãi đổ gục xuống đất."
+  },
+  "206": {
+    "c": "Melio & Wilhelm",
+    "t": "Tarco!"
+  },
+  "207": {
+    "t": "Wilhelm và Melio vội lao tới bên Tarco đẫm máu."
+  },
+  "208": {
+    "c": "Melio",
+    "t": "Cái— vết thương nặng thế này! Cậu làm trò gì vậy hả!"
+  },
+  "209": {
+    "c": "Melio",
+    "t": "Cậu phải cùng tôi ra khỏi đây chứ! Chết ở cái xó này là tôi không tha đâu!"
+  },
+  "210": {
+    "c": "Tarco",
+    "t": "Mel… io."
+  },
+  "211": {
+    "c": "Melio",
+    "t": "Đồ ngốc, đừng nói nữa!"
+  },
+  "212": {
+    "c": "Subaru",
+    "t": "Chú Wilhelm!"
+  },
+  "213": {
+    "c": "Emilia",
+    "t": "Xong rồi— anh Tarco!?"
+  },
+  "214": {
+    "c": "Melio",
+    "t": "Aaa! Làm ơn! Xin hai người! Cứu Tarco với!"
+  },
+  "215": {
+    "t": "Cảm nhận trận đánh kết thúc, Emilia và Rem chạy tới cùng Subaru liền vội thi triển Ma Pháp trị liệu."
+  },
+  "216": {
+    "c": "Rem",
+    "t": "Mất nhiều máu quá… thế này thì…"
+  },
+  "217": {
+    "c": "Emilia",
+    "t": "Phải cứu được… nhất định phải làm gì đó…!"
+  },
+  "218": {
+    "t": "Bên cạnh họ đang chữa cho Tarco, thế giới bị sắc trắng nuốt chửng, Cao nguyên Lobos ảo ảnh tan biến dần."
+  },
+  "219": {
+    "t": "Nơi ấy chẳng còn trên dưới, mặt đất dưới chân cũng trở nên mơ hồ."
+  },
+  "220": {
+    "c": "Tarco",
+    "t": "Làm xong hết cả rồi. Chẳng còn gì vướng bận nữa…"
+  },
+  "221": {
+    "c": "Wilhelm",
+    "t": "Tôi vẫn chưa được nghe anh hát mà."
+  },
+  "222": {
+    "c": "Wilhelm",
+    "t": "Hãy hát cho tôi nghe đi."
+  },
+  "223": {
+    "c": "Wilhelm",
+    "t": "Ngoài làm một thanh kiếm ra, hẳn anh còn những cách sống khác nữa—"
+  },
+  "224": {
+    "c": "Wilhelm",
+    "t": "Và tôi tin đó là điều tuyệt vời lắm."
+  },
+  "225": {
+    "c": "Tarco",
+    "t": "Ta—"
+  },
+  "226": {
+    "c": "Tarco",
+    "t": "Ta…"
+  },
+  "227": {
+    "t": "Tarco khẽ khép đôi mắt lại, ý thức dần chìm vào bóng tối sâu thẳm…"
+  },
+  "232": {
+    "c": "Subaru",
+    "t": "Anh ấy cười rồi—"
+  },
+  "233": {
+    "c": "Melio",
+    "t": "Không cười sao được khi mọi chuyện thành ra thế này cơ chứ."
+  },
+  "234": {
+    "c": "Melio",
+    "t": "Giá nhận ra sớm hơn thì tốt, nhưng giờ đã ăn một cú phản đòn to đến mức chẳng còn hơi đâu bận tâm nữa…"
+  },
+  "235": {
+    "c": "Melio",
+    "t": "Nên đừng lo nữa. Việc còn lại chỉ là để Tarco hoàn thành tâm nguyện cuối cùng thôi."
+  },
+  "15350": {
+    "c": "Tarco",
+    "t": "…"
+  },
+  "41857": {
+    "c": "Wilhelm",
+    "t": "…"
+  },
+  "87102": {
+    "c": "Wilhelm thời trẻ",
+    "t": "…"
+  },
+  "23466": {
+    "c": "Wilhelm",
+    "t": "…!?"
+  },
+  "69864": {
+    "c": "Emilia",
+    "t": "…"
+  },
+  "18270": {
+    "c": "Subaru",
+    "t": "A—"
+  },
+  "66586": {
+    "c": "Tarco",
+    "t": "…"
+  },
+  "48251": {
+    "c": "Wilhelm",
+    "t": "…"
+  },
+  "11390": {
+    "c": "Binh sĩ Thú Nhân",
+    "t": "…"
+  },
+  "83249": {
+    "c": "Người đàn ông trùm mũ",
+    "t": "…!?"
+  },
+  "65542": {
+    "c": "Người đàn ông trùm mũ",
+    "t": "…"
+  },
+  "44382": {
+    "c": "Wilhelm",
+    "t": "…!"
+  },
+  "18239": {
+    "c": "Wilhelm thời trẻ",
+    "t": "…!!"
+  },
+  "48381": {
+    "c": "Wilhelm thời trẻ",
+    "t": "…!!"
+  },
+  "42228": {
+    "c": "Wilhelm thời trẻ",
+    "t": "…!"
+  },
+  "17445": {
+    "c": "Wilhelm thời trẻ",
+    "t": "…!?"
+  },
+  "70285": {
+    "c": "Wilhelm thời trẻ",
+    "t": "…!!"
+  },
+  "60073": {
+    "c": "Wilhelm thời trẻ",
+    "t": "…!"
+  },
+  "33715": {
+    "c": "Wilhelm",
+    "t": "…!"
+  },
+  "17507": {
+    "c": "Wilhelm thời trẻ",
+    "t": "…!?"
+  },
+  "22414": {
+    "c": "Wilhelm thời trẻ",
+    "t": "…!"
+  },
+  "73399": {
+    "c": "Wilhelm thời trẻ",
+    "t": "…!?"
+  },
+  "77506": {
+    "c": "Wilhelm",
+    "t": "…!"
+  },
+  "11807": {
+    "c": "Wilhelm",
+    "t": "…!?"
+  },
+  "23492": {
+    "c": "Tarco",
+    "t": "…"
+  },
+  "57269": {
+    "c": "Wilhelm thời trẻ",
+    "t": "…"
+  },
+  "23827": {
+    "c": "Tarco",
+    "t": "…"
+  },
+  "20584": {
+    "c": "Wilhelm thời trẻ",
+    "t": "…Hừ."
+  },
+  "88797": {
+    "c": "Wilhelm thời trẻ",
+    "t": "…"
+  },
+  "80097": {
+    "c": "Wilhelm thời trẻ",
+    "t": "…"
+  }
+}

@@ -1,0 +1,544 @@
+{
+  "1": {
+    "t": "Để lấy lại huy hiệu, Subaru đứng bên ngoài kho đồ trộm chờ Felt tới. Một lát sau…"
+  },
+  "2": {
+    "t": "Trước kho đồ trộm — Chiều tà"
+  },
+  "3": {
+    "c": "Subaru",
+    "t": "Chà chà, trời sắp tối tới nơi rồi. Nhỏ Felt vẫn chưa tới à? Mau tới giùm cái đi chứ—"
+  },
+  "4": {
+    "c": "???",
+    "t": "Anh trai, đứng đây làm gì thế?"
+  },
+  "5": {
+    "c": "Felt",
+    "t": "Đứng chắn ngay đấy vướng đường quá."
+  },
+  "6": {
+    "c": "Subaru",
+    "t": "Felt!"
+  },
+  "7": {
+    "c": "Felt",
+    "t": "Hả? Ai thế. Anh biết tôi à?"
+  },
+  "8": {
+    "c": "Subaru",
+    "t": "Biết quá đi chứ, tôi đang chờ em đấy!"
+  },
+  "9": {
+    "c": "Subaru",
+    "t": "Mà khoan, không lẽ em không nhớ tôi là ai à?"
+  },
+  "10": {
+    "c": "Felt",
+    "t": "…Hử? Gặp nhau ở đâu rồi à? Mà thôi, không phải kiểu gặp gây chấn động thì tôi bận lắm, nhớ sao nổi."
+  },
+  "11": {
+    "c": "Subaru",
+    "t": "Chấn động thì có chấn động thật, nhưng thôi chuyện đó gác lại đi."
+  },
+  "12": {
+    "c": "Subaru",
+    "t": "Quan trọng hơn là tôi có chuyện muốn bàn. Về huy hiệu em trộm đấy. Nếu được thì tôi muốn mua lại."
+  },
+  "13": {
+    "c": "Felt",
+    "t": "…Ồ, huy hiệu à? Thế thì được đấy. Tôi nghe anh nói."
+  },
+  "14": {
+    "t": "Kho đồ trộm — Chiều tà"
+  },
+  "15": {
+    "t": "Vừa cùng Felt bước vào trong tiệm, ông lão liền mang ra hai ly sữa cho Subaru và Felt."
+  },
+  "16": {
+    "c": "Subaru",
+    "t": "Hồi tôi vào một mình thì đến cốc nước lọc ông cũng chẳng cho…"
+  },
+  "17": {
+    "c": "Felt",
+    "t": "Tính keo kiệt của lão Rom đâu phải mới đây, anh cứ chấp nhận đi."
+  },
+  "18": {
+    "c": "Felt",
+    "t": "Rồi, anh muốn huy hiệu này đúng không? Trả được bao nhiêu đây?",
+    "b": [
+      [
+        "Không có tiền",
+        "Nói thật, tôi không có tiền. Nhưng tôi có thứ quy đổi ra tiền được!"
+      ],
+      [
+        "Có đồ trao đổi",
+        "Tiếc là tôi trắng tay rồi. Hay mình đổi hàng lấy hàng đi!"
+      ]
+    ]
+  },
+  "19": {
+    "c": "Felt",
+    "t": "Hả? Thế là sao?"
+  },
+  "20": {
+    "c": "Subaru",
+    "t": "Khoan chờ chút, chờ chút, bình tĩnh chờ chút nào."
+  },
+  "21": {
+    "c": "Subaru",
+    "t": "Thứ tôi lấy ra đây là ma cụ có thể đóng băng thời gian của vạn vật. Chính là “điện thoại”!"
+  },
+  "22": {
+    "c": "Felt",
+    "t": "Cái quái gì thế…?"
+  },
+  "23": {
+    "c": "Lão Rom",
+    "t": "Thời gian của vạn vật… Lại nói mấy chuyện kỳ quái nữa rồi.",
+    "b": [
+      [
+        "Đánh úp bất ngờ",
+        "Xem đây! Chụp liên thanh 9 tấm một giây!"
+      ],
+      [
+        "Báo trước",
+        "Tôi sẽ cắt lấy khoảnh khắc của hai người, nhìn kỹ nhé! Cười lên nào!"
+      ]
+    ]
+  },
+  "24": {
+    "c": "Felt",
+    "t": "G-gì thế hả! Đừng làm trò khả nghi!"
+  },
+  "25": {
+    "c": "Lão Rom",
+    "t": "Thằng kia, định giết ta à! Đừng coi thường lão già này!"
+  },
+  "26": {
+    "c": "Subaru",
+    "t": "Xin lỗi, xin lỗi, làm hai người hết hồn rồi. Vô hại thôi, hít thở sâu bình tĩnh lại rồi nhìn xem nào."
+  },
+  "27": {
+    "c": "Lão Rom",
+    "t": "Đây là… mặt ta với Felt nhỉ. Trò ảo thuật gì thế?"
+  },
+  "28": {
+    "c": "Subaru",
+    "t": "Đã bảo rồi mà? Tôi dùng món này cắt khoảnh khắc của hai người rồi nhốt vào bên trong đấy."
+  },
+  "29": {
+    "c": "Lão Rom",
+    "t": "Lần đầu ta thấy… đây có phải thứ gọi là “Metia” trong lời đồn không?",
+    "b": [
+      [
+        "Xác nhận lại",
+        "…“Metia”? Thứ này được gọi thế à?"
+      ],
+      [
+        "Nương theo luôn",
+        "Lời đồn ấy hả! Đúng, chính nó! Sao nào, bán được giá lắm đúng không?"
+      ]
+    ]
+  },
+  "30": {
+    "c": "Lão Rom",
+    "t": "Ta cũng không rõ lắm, nhưng đây là món quý không phải lúc nào cũng được thấy đâu."
+  },
+  "31": {
+    "c": "Felt",
+    "t": "Lão Rom, “Metia” là thứ đó sao?"
+  },
+  "32": {
+    "c": "Lão Rom",
+    "t": "Ừm, là đạo cụ giúp người không phải pháp sư — tức người chưa mở Cổng Ma Pháp — cũng dùng được Ma Pháp."
+  },
+  "33": {
+    "t": "Felt xuất hiện, và “điện thoại” bị xem là “Metia” quý hiếm nên cuộc trao đổi tưởng chừng sẽ suôn sẻ, nhưng…"
+  },
+  "34": {
+    "t": "Kho đồ trộm — Chiều tà"
+  },
+  "35": {
+    "c": "Lão Rom",
+    "t": "Cỡ lão già này cũng mới cầm tới “Metia” lần đầu…"
+  },
+  "36": {
+    "c": "Lão Rom",
+    "t": "Nói thẳng thì không thể so sánh được. Huy hiệu này cũng ra tiền lắm, nhưng “Metia” chắc chắn được giá cao hơn hẳn."
+  },
+  "37": {
+    "c": "Felt",
+    "t": "Thật đấy à!?"
+  },
+  "38": {
+    "c": "Subaru",
+    "t": "Vậy chốt nhé. Đổi “điện thoại” này lấy huy hiệu! Xong! Thỏa thuận thành công!"
+  },
+  "39": {
+    "c": "Felt",
+    "t": "Không, chưa xong đâu.",
+    "b": [
+      [
+        "Tham lam quá đấy",
+        "Cô vẫn còn định vắt kiệt tôi nữa à? Dốc ngược người lên cũng chẳng rơi thêm xu nào đâu."
+      ],
+      [
+        "Không thành thật",
+        "Này này, không lẽ cô định nghi ngờ mắt nhìn của lão Rom à?"
+      ]
+    ]
+  },
+  "40": {
+    "c": "Felt",
+    "t": "Tôi cũng không tham tới mức đó đâu. Chuyện nào ra chuyện đó, đơn giản thôi."
+  },
+  "41": {
+    "c": "Felt",
+    "t": "Tóm lại là người thương lượng với tôi đâu chỉ có mỗi anh trai."
+  },
+  "42": {
+    "c": "Subaru",
+    "t": "Người thương lượng không chỉ có mình tôi…?"
+  },
+  "43": {
+    "c": "Felt",
+    "t": "Vốn dĩ tôi chôm huy hiệu này là vì có người đặt hàng đấy.",
+    "b": [
+      [
+        "Ngạc nhiên",
+        "Thật à. Có đơn đặt trộm trước rồi cơ à…"
+      ],
+      [
+        "Xúi giục",
+        "Đơn hàng… không hủy được sao? Kiểu bịa lý do khéo khéo chút ấy."
+      ]
+    ]
+  },
+  "44": {
+    "c": "Felt",
+    "t": "Thế đấy. Về phía tôi thì có thêm một người mua nữa."
+  },
+  "45": {
+    "c": "Subaru",
+    "t": "Tóm lại là bán cho bên nào trả cao hơn chứ gì? Máu buôn bán ghê. …Thế lão Rom, cửa thắng của tôi thế nào?"
+  },
+  "46": {
+    "c": "Lão Rom",
+    "t": "Còn tùy xem Felt nhận lời vị khách kia với giá bao nhiêu nữa."
+  },
+  "47": {
+    "c": "Felt",
+    "t": "Thật ra chuyện là đổi món này lấy mười đồng thánh kim đấy.",
+    "b": [
+      [
+        "Giá trị thánh kim",
+        "Mười đồng thánh kim à, tôi chẳng rõ giá thị trường bên này lắm…"
+      ],
+      [
+        "Giá trị huy hiệu",
+        "So với giá bán của huy hiệu này thì thế là sao?"
+      ]
+    ]
+  },
+  "48": {
+    "c": "Lão Rom",
+    "t": "Khác với đồng vàng ngoài chợ, thánh kim được đúc từ kim loại quý hiếm. Giá trị phải gấp đôi đồng vàng đấy."
+  },
+  "49": {
+    "c": "Subaru",
+    "t": "Hự, bằng hai mươi đồng vàng à… Nhân tiện giá bán của huy hiệu này là…"
+  },
+  "50": {
+    "c": "Lão Rom",
+    "t": "Nếu là ta thì bốn, năm đồng vàng, bị ép giá có khi chỉ còn ba đồng."
+  },
+  "51": {
+    "c": "Subaru",
+    "t": "Hơn gấp bốn lần cơ à?"
+  },
+  "52": {
+    "c": "Lão Rom",
+    "t": "Xem nào, ta khéo đẩy đi thì bốn, năm đồng vàng. Bị ép giá có khi chỉ còn ba đồng."
+  },
+  "53": {
+    "c": "Subaru",
+    "t": "Vậy đơn giản là giá mua cao gấp đôi à. Bên kia cũng chịu chi phết nhỉ."
+  },
+  "54": {
+    "c": "Lão Rom",
+    "t": "Không, thánh kim được đúc từ kim loại quý hiếm, mười đồng thánh kim trị giá gần hai mươi đồng vàng đấy."
+  },
+  "55": {
+    "c": "Subaru",
+    "t": "Hơn gấp bốn lần cơ à!"
+  },
+  "56": {
+    "c": "Lão Rom",
+    "t": "Ngạc nhiên gì chứ. Cái “Metia” của chú mày ít nhất cũng đáng hai mươi đồng thánh kim. Thậm chí có tay sưu tầm chịu trả cao hơn nữa."
+  },
+  "57": {
+    "c": "Subaru",
+    "t": "Th-thật sao?"
+  },
+  "58": {
+    "c": "Felt",
+    "t": "Thôi, đừng lo quá thế, anh trai."
+  },
+  "59": {
+    "c": "Felt",
+    "t": "Chỗ hẹn thương lượng với khách là ngay đây. Nếu để mỗi anh trai bị ép giá thì tiền lãi của tôi cũng giảm mất."
+  },
+  "60": {
+    "c": "Subaru",
+    "t": "Nghĩa là em cho tôi ngồi chung bàn thương lượng luôn nhỉ?"
+  },
+  "61": {
+    "c": "Felt",
+    "t": "Tất nhiên rồi."
+  },
+  "62": {
+    "c": "Felt",
+    "t": "…Ồ. Chắc khách của tôi tới rồi đấy. Để tôi ra xem."
+  },
+  "63": {
+    "t": "Subaru đành đấu giá huy hiệu với kẻ đã thuê Felt đi trộm. Và người xuất hiện là…"
+  },
+  "64": {
+    "t": "Kho đồ trộm — Chiều tà"
+  },
+  "65": {
+    "c": "Người phụ nữ mặc đồ đen",
+    "t": "Nhìn qua thì ở đây hơi nhiều người ngoài thì phải?",
+    "b": [
+      [
+        "Ngẩn ngơ vì sắc đẹp",
+        "Mỹ nhân cực phẩm xuất hiện. Tự dưng tôi thấy mình lạc quẻ quá trời…"
+      ],
+      [
+        "Lên tiếng trước",
+        "À không, tôi không phải người ngoài đâu…"
+      ]
+    ]
+  },
+  "66": {
+    "c": "Người phụ nữ mặc đồ đen",
+    "t": "Ồ, khéo mồm đấy. Nhưng sắp tới chúng ta có một cuộc giao dịch quan trọng mà nhỉ?"
+  },
+  "67": {
+    "c": "Felt",
+    "t": "Đề phòng bị quỵt tiền thôi mà. Khôn lỏi kiểu kẻ yếu bọn tôi đấy."
+  },
+  "68": {
+    "c": "Người phụ nữ mặc đồ đen",
+    "t": "Ông lão kia thì tôi hiểu rồi, còn anh bạn này là ai?"
+  },
+  "69": {
+    "c": "Lão Rom",
+    "t": "Thằng nhóc này là đối tác thương lượng của Felt. Tức là đối thủ cạnh tranh của cô đấy.",
+    "b": [
+      [
+        "Xin công bằng",
+        "Ông lão, nhớ xử công bằng đấy nhé!"
+      ],
+      [
+        "Xin thiên vị",
+        "Ông lão, ông sẽ đứng về phe tôi chứ?"
+      ]
+    ]
+  },
+  "70": {
+    "c": "Lão Rom",
+    "t": "Tất nhiên rồi. Nghề này uy tín là trên hết mà."
+  },
+  "71": {
+    "c": "Người phụ nữ mặc đồ đen",
+    "t": "…Ra là vậy, tôi hiểu tình hình rồi."
+  },
+  "72": {
+    "c": "Felt",
+    "t": "Thôi, thế thì bắt đầu đấu giá đi. Ai trả cao hơn tôi bán cho người đó, cứ mạnh tay chi tiền nhé!",
+    "b": [
+      [
+        "Nài nỉ",
+        "Làm ơn đừng tham quá đi mà. Chốt đúng giá thị trường đi. Giá thị trường nhé."
+      ],
+      [
+        "Cảnh báo",
+        "Cô không nương tay chút nào nhỉ… có ngày bị đâm đấy!"
+      ]
+    ]
+  },
+  "73": {
+    "c": "Felt",
+    "t": "Đừng có run chứ! Tôi cũng phải lo cơm áo gạo tiền. Cũng vất vả lắm mới sống được đấy!"
+  },
+  "74": {
+    "c": "Người phụ nữ mặc đồ đen",
+    "t": "Tính cách thú vị đấy, tôi không ghét đâu. Vậy chúng ta bắt đầu thương lượng nhé?"
+  },
+  "75": {
+    "t": "Subaru bước vào cuộc đấu giá huy hiệu với người phụ nữ áo đen tự xưng là Elsa. Hai bên lần lượt ngửa bài…"
+  },
+  "76": {
+    "t": "Kho đồ trộm — Chiều tà"
+  },
+  "77": {
+    "c": "Elsa",
+    "t": "Vậy cậu trả được bao nhiêu?",
+    "b": [
+      [
+        "Xác nhận lại",
+        "Nghe Felt kể thì Elsa-san trả mười đồng thánh kim nhỉ?"
+      ],
+      [
+        "Báo trước",
+        "Nói thật nhé, thứ tôi đưa ra không phải tiền đâu."
+      ]
+    ]
+  },
+  "78": {
+    "c": "Elsa",
+    "t": "Đúng vậy. Tôi không nghĩ số tiền đó dễ dàng bỏ ra được đâu nhỉ?"
+  },
+  "79": {
+    "c": "Subaru",
+    "t": "Thứ tôi đưa ra là “Metia” này. Ông lão khổng lồ kia bảo đảm giá không dưới hai mươi đồng thánh kim đâu."
+  },
+  "80": {
+    "c": "Subaru",
+    "t": "So với giá cô đưa ra thì tôi thắng áp đảo rồi, cô bỏ cuộc đi nhé?"
+  },
+  "81": {
+    "c": "Elsa",
+    "t": "“Metia”… cậu thú vị thật. Lại mang cả thứ như thế ra."
+  },
+  "82": {
+    "c": "Elsa",
+    "t": "Thật ra tôi cũng được người thuê giao cho một khoản tiền dư để trả thêm chút đỉnh.",
+    "b": [
+      [
+        "Cảnh giác",
+        "Không lẽ cô định nâng giá theo à!?"
+      ],
+      [
+        "Lạc quan",
+        "Thì bình thường cũng thế mà. Nhưng chắc không trả nổi gấp đôi đâu nhỉ?"
+      ]
+    ]
+  },
+  "83": {
+    "c": "Elsa",
+    "t": "Hihi… chính cái “không lẽ” đó."
+  },
+  "84": {
+    "c": "Elsa",
+    "t": "Tất cả số đồng thánh kim người thuê giao cho tôi chỉ có ngần này. Hơi căng nhỉ?"
+  },
+  "85": {
+    "c": "Lão Rom",
+    "t": "…Vừa tròn hai mươi đồng sao.",
+    "b": [
+      [
+        "Bi quan",
+        "Hả? Lão Rom, không lẽ…?"
+      ],
+      [
+        "Lạc quan",
+        "Đó là giới hạn thì đúng là hơi căng thật! …cho cô ta ấy."
+      ]
+    ]
+  },
+  "86": {
+    "c": "Lão Rom",
+    "t": "Thân làm đàn ông mà đừng bày ra bộ mặt thảm hại thế chứ."
+  },
+  "87": {
+    "c": "Lão Rom",
+    "t": "Cái “Metia” này ít nhất cũng đáng hai mươi đồng thánh kim. Theo mắt nhìn của ta thì phần thắng nghiêng về thằng nhóc này."
+  },
+  "88": {
+    "c": "Lão Rom",
+    "t": "Thật ngại với cô và người thuê, nhưng cô hãy cất tiền lại vào túi mà về đi."
+  },
+  "89": {
+    "c": "Subaru",
+    "t": "Tuyệt quá!"
+  },
+  "90": {
+    "c": "Felt",
+    "t": "……"
+  },
+  "91": {
+    "c": "Subaru",
+    "t": "G-gì thế! Ăn mừng chút cũng không được à! Tôi vui quá mà!"
+  },
+  "92": {
+    "c": "Felt",
+    "t": "Tôi có nói gì đâu. Cứ nhảy cẫng lên thoải mái đi. Miễn tôi có lời là được rồi."
+  },
+  "93": {
+    "c": "Elsa",
+    "t": "Phải rồi. Cậu thắng rồi, chúc mừng nhé. Vậy tôi xin phép rút lui đây."
+  },
+  "94": {
+    "c": "Subaru",
+    "t": "À, ngại quá Elsa-san. Chắc cô sẽ bị mắng mất nhỉ…"
+  },
+  "95": {
+    "c": "Elsa",
+    "t": "Đành chịu thôi. Lỗi tại người thuê tính trả ít tiền mà xong việc thôi."
+  },
+  "96": {
+    "c": "Lão Rom",
+    "t": "Chuẩn bị sẵn hai mươi đồng thánh kim mà vẫn bị gọi là keo kiệt thì người thuê cũng tội thật."
+  },
+  "97": {
+    "c": "Lão Rom",
+    "t": "Thằng nhóc… không ngờ gan lì phết đấy."
+  },
+  "98": {
+    "c": "Elsa",
+    "t": "Không đâu. Tôi có thể trả đúng hai mươi đồng thánh kim."
+  },
+  "99": {
+    "c": "Elsa",
+    "t": "Thế là có ý gì? Chẳng phải còn chưa tới bước thương lượng sao?"
+  },
+  "100": {
+    "c": "Felt",
+    "t": "Hứ! Tôi đâu có làm trò này cho vui! Vả lại đời nào tôi sơ hở tới mức bị đâm chứ."
+  },
+  "101": {
+    "c": "Lão Rom",
+    "t": "Đừng có non nớt như thế. Thôi, cứ tin mắt nhìn của ta mà đường hoàng thương lượng đi."
+  },
+  "102": {
+    "c": "Người phụ nữ mặc đồ đen",
+    "t": "Không phải người ngoài? Thế là có ý gì nhỉ?"
+  },
+  "103": {
+    "c": "Felt",
+    "t": "Làm gì cũng phải rõ ràng chứ. Riêng tôi thì nếu cái “Metia” kia bán cao hơn huy hiệu này thì mừng quá đi mất."
+  },
+  "104": {
+    "c": "Felt",
+    "t": "Đời nào tôi nghi ngờ lão Rom chứ. Tôi công nhận cái “Metia” đó ra tiền. Nhưng chuyện không phải thế."
+  },
+  "105": {
+    "c": "Lão Rom",
+    "t": "Hừm, đúng là món hiếm thấy thật. Chắc chắn bán được giá cao lắm."
+  },
+  "106": {
+    "c": "Lão Rom",
+    "t": "Ô-ối!?"
+  },
+  "107": {
+    "c": "Felt",
+    "t": "Oái! Tiếng gì thế! Chói mắt quá đi!"
+  },
+  "108": {
+    "c": "Felt",
+    "t": "Đổi hàng á? Không phải tiền thì tôi không nhận đâu."
+  }
+}

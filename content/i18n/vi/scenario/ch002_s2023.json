@@ -1,0 +1,567 @@
+{
+  "1": {
+    "t": "Cùng Rem ra làng Arlam gần Dinh thự Roswaal, Subaru hăm hở coi đây là buổi tiền trạm cho cuộc hẹn với Emilia, nhưng…"
+  },
+  "2": {
+    "t": "Chợ làng Arlam — Ban trưa"
+  },
+  "3": {
+    "c": "Subaru",
+    "t": "…Cơ mà được khảo sát trước khi hẹn hò thế này cũng tiện thật."
+  },
+  "4": {
+    "c": "Subaru",
+    "t": "Chỗ ngắm cảnh đẹp với cánh đồng hoa đều khảo sát xong! Giờ chỉ còn vụ kia thôi…"
+  },
+  "5": {
+    "c": "Dine",
+    "t": "Subaru ơi!"
+  },
+  "6": {
+    "c": "Mild",
+    "t": "Lại gặp nữa rồi!"
+  },
+  "7": {
+    "c": "Lucas",
+    "t": "Lại cái mặt kỳ cục!"
+  },
+  "8": {
+    "c": "Subaru",
+    "t": "Phải tránh đừng để đám nhóc này phát hiện ra mới được…"
+  },
+  "9": {
+    "c": "Dine",
+    "t": "Tránh để không bị phát hiện là sao?"
+  },
+  "10": {
+    "c": "Mild",
+    "t": "Chơi trốn tìm à?"
+  },
+  "11": {
+    "c": "Lucas",
+    "t": "Anh đái dầm à?"
+  },
+  "12": {
+    "c": "Subaru",
+    "t": "Trời ạ! Bình tĩnh nào đám nhóc! Nãy anh chơi với tụi em rồi còn gì!"
+  },
+  "13": {
+    "c": "Dine",
+    "t": "Chơi nữa đi!"
+  },
+  "14": {
+    "c": "Mild",
+    "t": "Chơi đi, chơi đi!"
+  },
+  "15": {
+    "c": "Lucas",
+    "t": "Thay quần lót đi!"
+  },
+  "16": {
+    "c": "Subaru",
+    "t": "Nghe cho rõ này tụi bay. Lần tới anh tới đây là để hẹn hò. Lúc đó làm ơn biết điều chút."
+  },
+  "17": {
+    "c": "Subaru",
+    "t": "À nhưng riêng con thú nhỏ này thì đặc cách cho phép chơi với Emilia-tan."
+  },
+  "18": {
+    "c": "Chó con",
+    "t": "Phập!"
+  },
+  "19": {
+    "c": "Subaru",
+    "t": "Áaaa! Lại nữa rồi!!"
+  },
+  "20": {
+    "c": "Rem",
+    "t": "Xin lỗi để Subaru-kun phải chờ. Subaru-kun không sao chứ?"
+  },
+  "21": {
+    "c": "Subaru",
+    "t": "À, ổn mà, ổn mà. Rem-rin cũng mua sắm xong rồi hả?"
+  },
+  "22": {
+    "c": "Rem",
+    "t": "Vâng, mọi thứ suôn sẻ ạ."
+  },
+  "23": {
+    "c": "Subaru",
+    "t": "Vậy nhé đám nhóc. Hẹn gặp lại!"
+  },
+  "24": {
+    "c": "Dine",
+    "t": "Ơ, về rồi à?"
+  },
+  "25": {
+    "c": "Mild",
+    "t": "Đừng về mà!"
+  },
+  "26": {
+    "c": "Lucas",
+    "t": "Anh có chỗ để về à?"
+  },
+  "27": {
+    "c": "Rem",
+    "t": "Subaru-kun được quý mến ghê nhỉ."
+  },
+  "28": {
+    "c": "Subaru",
+    "t": "Từ xưa chẳng hiểu sao tôi cứ có duyên được đám trẻ con thích."
+  },
+  "29": {
+    "c": "Rem",
+    "t": "Trẻ con cũng giống động vật, luôn xếp hạng nhân cách người khác. Theo bản năng chúng biết ai có thể coi thường được.",
+    "b": [
+      [
+        "Tức giận",
+        "Mấy đứa nhóc đó… thiếu lòng tôn trọng quá rồi!"
+      ],
+      [
+        "Biện minh",
+        "Không có đâu, tụi nó quý tôi thật mà. Đều bị sự chân thành tỏa ra từ tôi chinh phục hết rồi!"
+      ]
+    ]
+  },
+  "30": {
+    "c": "Rem",
+    "t": "Thế Subaru-kun đã cho tụi nhỏ thấy thứ gì đáng để tôn trọng chưa?"
+  },
+  "31": {
+    "c": "Subaru",
+    "t": "Nói chí lý quá không cãi được! Nhưng bị khinh ngay từ đầu cũng hơi sai sai…"
+  },
+  "32": {
+    "c": "Subaru",
+    "t": "Khoản đó chắc Ram xử lý khéo lắm nhỉ."
+  },
+  "33": {
+    "c": "Rem",
+    "t": "Chị hai tuyệt vời mà."
+  },
+  "34": {
+    "c": "Rem",
+    "t": "Xin lỗi, Rem chẳng hiểu anh đang nói gì cả."
+  },
+  "35": {
+    "c": "Subaru",
+    "t": "Phũ phàng thật đấy!"
+  },
+  "36": {
+    "c": "Subaru",
+    "t": "Thì tôi cũng hơi tự nhận thức được. Khoản đó chắc Ram làm ngon ơ nhỉ."
+  },
+  "37": {
+    "c": "Rem",
+    "t": "Chị hai tuyệt vời mà."
+  },
+  "38": {
+    "c": "Subaru",
+    "t": "Nói thật lòng, với tính cách của Ram chắc dễ gây xích mích lắm."
+  },
+  "39": {
+    "c": "Rem",
+    "t": "Chẳng biết sợ ai cũng là nét quyến rũ của chị hai."
+  },
+  "40": {
+    "c": "Rem",
+    "t": "Rem thì chịu, không làm được đâu."
+  },
+  "41": {
+    "c": "Rem",
+    "t": "Mà chuyện học hành của Subaru-kun tiến triển sao rồi?"
+  },
+  "42": {
+    "c": "Subaru",
+    "t": "Cứ cho là đang đều đặn đi. Ram bất ngờ lại dạy tử tế phết."
+  },
+  "43": {
+    "c": "Subaru",
+    "t": "Chỉ mong đừng lăn ra giường ngủ giữa chừng làm tụt hết cả hứng thôi."
+  },
+  "44": {
+    "c": "Rem",
+    "t": "Chị hai cố tình làm vậy để khích lệ tinh thần Subaru-kun đấy."
+  },
+  "45": {
+    "c": "Subaru",
+    "t": "Cái niềm tin tuyệt đối dành cho chị hai này đâu phải dạng vừa."
+  },
+  "46": {
+    "c": "Subaru",
+    "t": "Đúng kiểu quỷ nhập luôn rồi."
+  },
+  "47": {
+    "c": "Rem",
+    "t": "Quỷ… nhập?"
+  },
+  "48": {
+    "c": "Subaru",
+    "t": "Phiên bản quỷ của “thần nhập” ấy mà. Nghe cũng ngầu đúng không?"
+  },
+  "49": {
+    "c": "Rem",
+    "t": "Anh thích quỷ à?"
+  },
+  "50": {
+    "c": "Subaru",
+    "t": "Chắc thích hơn cả thần. Tại thần linh nói gọn là chẳng giúp gì cả,"
+  },
+  "51": {
+    "c": "Subaru",
+    "t": "còn quỷ nghe nói hễ kể chuyện tương lai là nó cười cùng mình đấy."
+  },
+  "52": {
+    "c": "Subaru",
+    "t": "Nhất là chuyện sang năm, nghe bảo quỷ còn cười sặc sụa luôn…"
+  },
+  "53": {
+    "c": "Rem",
+    "t": "Hì hì.",
+    "b": [
+      [
+        "Tính bằng đô la",
+        "Nụ cười đó sánh ngang cảnh đêm triệu đô luôn."
+      ],
+      [
+        "Tính bằng điện áp",
+        "Nụ cười đó cỡ triệu vôn luôn rồi!"
+      ]
+    ]
+  },
+  "54": {
+    "c": "Rem",
+    "t": "Rem méc Emilia-sama đấy."
+  },
+  "55": {
+    "c": "Subaru",
+    "t": "Tôi đâu có tán tỉnh em đâu!?"
+  },
+  "56": {
+    "t": "Đêm thứ tư kể từ khi Subaru bắt đầu làm việc. Người kèm cậu học chữ lại là một nhân vật bất ngờ…"
+  },
+  "57": {
+    "t": "Phòng của Subaru — Ban đêm"
+  },
+  "58": {
+    "c": "Subaru",
+    "t": "Bình tĩnh, bình tĩnh nào trái tim ơi…!"
+  },
+  "59": {
+    "c": "Emilia",
+    "t": "…Thế là tối nay cả Ram lẫn Rem đều không ghé chỗ Subaru được,"
+  },
+  "60": {
+    "c": "Emilia",
+    "t": "nên mình nhận kèm cậu học thay. Dù chẳng giúp được gì nhiều đâu."
+  },
+  "61": {
+    "c": "Subaru",
+    "t": "Gi-giờ tôi đang tập viết để nhớ bộ chữ I cơ bản…"
+  },
+  "62": {
+    "c": "Emilia",
+    "t": "Ồ. Subaru học tập trung hơn mình tưởng đấy."
+  },
+  "63": {
+    "c": "Subaru",
+    "t": "T-tập truyện cổ tích này viết cho trẻ con nên toàn chữ I,"
+  },
+  "64": {
+    "c": "Subaru",
+    "t": "mục tiêu trước mắt của tôi là đọc thông được nó."
+  },
+  "65": {
+    "c": "Subaru",
+    "t": "M-mà khoan, chuyện đó…!"
+  },
+  "66": {
+    "c": "Emilia",
+    "t": "Hửm?"
+  },
+  "67": {
+    "c": "Subaru",
+    "t": "…Tr-trăng đêm nay đẹp thật."
+  },
+  "68": {
+    "c": "Emilia",
+    "t": "Hả?"
+  },
+  "69": {
+    "c": "Subaru",
+    "t": "—Không phải câu đó!"
+  },
+  "70": {
+    "c": "Subaru",
+    "t": "À thì. Tôi có chuyện muốn nhờ Emilia-tan, cậu nghe được không?"
+  },
+  "71": {
+    "c": "Subaru",
+    "t": "Tới hôm nay tôi đã làm việc chăm chỉ, mai cũng sẽ cố gắng tiếp, nên tôi muốn có chút phần thưởng. Thế nên là…"
+  },
+  "72": {
+    "c": "Subaru",
+    "t": "Mình hẹn hò nhé!"
+  },
+  "73": {
+    "c": "Emilia",
+    "t": "…Hẹn hò là làm gì thế?"
+  },
+  "74": {
+    "c": "Subaru",
+    "t": "Hừ. Chỉ cần nam nữ đi riêng với nhau thì đã là hẹn hò rồi."
+  },
+  "75": {
+    "c": "Subaru",
+    "t": "Trong lúc đó có chuyện gì xảy ra thì chỉ nữ thần tình yêu mới biết thôi."
+  },
+  "76": {
+    "c": "Emilia",
+    "t": "Vậy thì hôm nay Subaru đã hẹn hò với Rem rồi nhỉ."
+  },
+  "77": {
+    "c": "Subaru",
+    "t": "Ối giời, pha phản đòn bất ngờ quá! Không tính! Xin cho không tính!"
+  },
+  "78": {
+    "c": "Emilia",
+    "t": "Mình hiểu là cậu muốn đi cùng rồi, nhưng đi đâu mới được?"
+  },
+  "79": {
+    "c": "Subaru",
+    "t": "Thật ra ở ngôi làng gần đây có một con chó cưng siêu đáng yêu. Còn có cả cánh đồng hoa nữa."
+  },
+  "80": {
+    "c": "Subaru",
+    "t": "Khoảnh khắc Emilia-tan đọ sắc cùng hoa nở rộ, tôi muốn dùng “Metia” của mình lưu giữ mãi mãi."
+  },
+  "81": {
+    "c": "Emilia",
+    "t": "Ừm… ngôi làng à."
+  },
+  "82": {
+    "c": "Subaru",
+    "t": "Con cún siêu đáng yêu luôn, đi nhé!"
+  },
+  "83": {
+    "c": "Emilia",
+    "t": "Nhưng khéo lại gây phiền cho Subaru. Cả dân làng nữa…",
+    "b": [
+      [
+        "Lũ trẻ con",
+        "Đám trẻ con cũng ngây thơ như cả đội quân thiên thần, đi nhé!"
+      ],
+      [
+        "Cánh đồng hoa",
+        "Cánh đồng hoa cũng rực rỡ sắc màu tuyệt vời lắm!"
+      ]
+    ]
+  },
+  "84": {
+    "c": "Emilia",
+    "t": "…Thôi được rồi. Đành chịu vậy. Mình đi cùng cậu."
+  },
+  "85": {
+    "c": "Subaru",
+    "t": "—Thật hả!?"
+  },
+  "86": {
+    "c": "Emilia",
+    "t": "Mình chẳng hiểu cậu đang nói gì lắm, nhưng đồng ý rồi. Đành chịu vậy. Mình đi cùng cậu."
+  },
+  "87": {
+    "c": "Subaru",
+    "t": "—Thật hả!?"
+  },
+  "88": {
+    "c": "Emilia",
+    "t": "Nếu chỉ cần thế mà từ mai Subaru có động lực hơn thì mình đi cùng."
+  },
+  "89": {
+    "c": "Subaru",
+    "t": "…Tuyệt vời ông mặt trời!"
+  },
+  "90": {
+    "c": "Emilia",
+    "t": "Chắc ngày mai trời sẽ đẹp lắm."
+  },
+  "91": {
+    "c": "Subaru",
+    "t": "Ừ. Và sẽ là một ngày không thể nào quên."
+  },
+  "92": {
+    "c": "Emilia",
+    "t": "Subaru lại nói kiểu đó nữa rồi…"
+  },
+  "93": {
+    "c": "Subaru",
+    "t": "Hửm?"
+  },
+  "94": {
+    "c": "Emilia",
+    "t": "Vừa nãy Subaru…"
+  },
+  "95": {
+    "c": "Emilia",
+    "t": "…Không. Có gì đâu."
+  },
+  "96": {
+    "c": "Subaru",
+    "t": "Cứ nói nửa chừng rồi thôi thế này khiến tim con trai bất an lắm đấy."
+  },
+  "97": {
+    "c": "Emilia",
+    "t": "Thế thì, quản gia Subaru-kun. Cố gắng lên nhé."
+  },
+  "98": {
+    "c": "Emilia",
+    "t": "Vì phần thưởng chỉ dành cho người cố gắng thôi mà."
+  },
+  "99": {
+    "t": "Phòng của Subaru — Nửa đêm"
+  },
+  "100": {
+    "c": "Subaru",
+    "t": "Nào, đấu một trận đi, thần định mệnh. Đêm nay tôi nhất quyết không ngủ."
+  },
+  "101": {
+    "c": "Subaru",
+    "t": "Tôi sẽ thức thẳng tới sáng mai cho cuộc hẹn—"
+  },
+  "102": {
+    "c": "Subaru",
+    "t": "(Tim đập thình thịch cỡ này thì ai mà ngủ nổi chứ. Mong chờ buổi hẹn với Emilia tới mức này luôn à.)"
+  },
+  "103": {
+    "c": "Subaru",
+    "t": "Ôi trời, mình như học sinh tiểu học nôn nao trước buổi dã ngoại không ngủ nổi ấy. Nhớ hồi đi du lịch trường ngủ quên ghê…"
+  },
+  "104": {
+    "c": "Subaru",
+    "t": "Cuối cùng thì vòng lặp này chẳng bám theo được mấy diễn biến cũ,"
+  },
+  "105": {
+    "c": "Subaru",
+    "t": "nhưng vẫn thân thiết được với Ram và Rem, thậm chí còn ngon lành hơn lần trước…"
+  },
+  "106": {
+    "c": "Subaru",
+    "t": "…Nếu còn gì nuối tiếc thì chắc là lần này chưa chào chúc ngủ ngon với Beatrice."
+  },
+  "107": {
+    "c": "Subaru",
+    "t": "Dù gặp nhau toàn đấu khẩu qua lại, lẽ ra mình cũng nên nói một lời cảm ơn."
+  },
+  "108": {
+    "c": "Subaru",
+    "t": "…C-cái gì thế này?"
+  },
+  "109": {
+    "t": "Nhịp tim đập càng lúc càng dữ dội. Da nổi gai ốc toàn thân, răng đánh lập cập. Cơ thể lạnh toát từ bên trong, run lên bần bật."
+  },
+  "110": {
+    "c": "Subaru",
+    "t": "L-lạnh quá…"
+  },
+  "111": {
+    "c": "Subaru",
+    "t": "Nguy rồi, chuyện gì thế này."
+  },
+  "112": {
+    "c": "Subaru",
+    "t": "…Ọe!"
+  },
+  "113": {
+    "c": "Subaru",
+    "t": "Hự… ọc, ọe…! Áa…!"
+  },
+  "114": {
+    "t": "Cơn buồn nôn bất chợt khiến Subaru nôn thốc tháo, nhưng cảm giác rã rời ập đến toàn thân chỉ ngày càng nặng nề hơn."
+  },
+  "115": {
+    "c": "Subaru",
+    "t": "A-ai đó…!"
+  },
+  "116": {
+    "t": "Chuyện gì đang xảy ra thế này? Subaru gượng ép cơ thể run rẩy lê bước ra khỏi phòng để cầu cứu."
+  },
+  "117": {
+    "t": "Hành lang Dinh thự Roswaal — Nửa đêm"
+  },
+  "118": {
+    "c": "Subaru",
+    "t": "Ư… a, hộc… hộc…!!"
+  },
+  "119": {
+    "c": "Subaru",
+    "t": "Ai đó… cứu…!"
+  },
+  "120": {
+    "c": "Subaru",
+    "t": "Ọe…!"
+  },
+  "121": {
+    "t": "Vừa nôn mửa liên tục, Subaru vừa bò lê về phía trước."
+  },
+  "122": {
+    "t": "Không còn suy nghĩ tỉnh táo được nữa, trong tâm trí cậu chỉ còn hiện lên hình bóng của một cô gái duy nhất."
+  },
+  "123": {
+    "c": "Subaru",
+    "t": "Emi… lia…!"
+  },
+  "124": {
+    "c": "Subaru",
+    "t": "Emilia…"
+  },
+  "125": {
+    "t": "Phải tới chỗ Emilia. Sứ mệnh, trách nhiệm, và cả cảm xúc không thể gọi tên đang thúc đẩy Subaru tiến lên."
+  },
+  "126": {
+    "c": "Subaru",
+    "t": "—? Xích… à?"
+  },
+  "127": {
+    "c": "Subaru",
+    "t": "Ư áaaa!"
+  },
+  "128": {
+    "t": "Ngay khoảnh khắc nghe thấy tiếng kim loại chói tai, cơ thể Subaru đã bị một thứ gì đó hất văng đi."
+  },
+  "129": {
+    "c": "Subaru",
+    "t": "Chuyện… gì… thế…?"
+  },
+  "130": {
+    "c": "Subaru",
+    "t": "—Hả?"
+  },
+  "131": {
+    "c": "Subaru",
+    "t": "Áaaaa!"
+  },
+  "132": {
+    "c": "Subaru",
+    "t": "(Đau, đau quá đau quá… Không muốn, chết mất, chết mất, không muốn chết, không muốn—)"
+  },
+  "50075": {
+    "c": "Meili",
+    "t": "…"
+  },
+  "56107": {
+    "c": "Subaru",
+    "t": "…?"
+  },
+  "84386": {
+    "c": "Subaru",
+    "t": "Ồ…"
+  },
+  "17273": {
+    "c": "Emilia",
+    "t": "—"
+  },
+  "33107": {
+    "c": "Subaru",
+    "t": "—?"
+  }
+}

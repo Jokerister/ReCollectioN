@@ -44,7 +44,7 @@ func TestVersionComparison(t *testing.T) {
 
 func TestLocateBase(t *testing.T) {
 	tmp := t.TempDir()
-	pub := filepath.Join(tmp, "rezelos-port-1.2", "viewer", "public")
+	pub := filepath.Join(tmp, "rezelos-port-1.3", "viewer", "public")
 	for _, rel := range baseMarkers {
 		p := filepath.Join(pub, filepath.FromSlash(rel))
 		if err := os.MkdirAll(filepath.Dir(p), 0o755); err != nil {
@@ -95,7 +95,7 @@ func TestDownloadAndFeedParsing(t *testing.T) {
 	srv = httptest.NewServer(http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
 		if r.URL.Path == "/feed.json" {
 			feedJSON := `{
-				"base": {"version": "1.2.0", "parts": []},
+				"base": {"version": "1.3.0", "parts": []},
 				"addOn": {"version": "0.4.19", "archive": {"name": "ReCollectioN-AddOn-0.4.19.zip", "url": "http://` + r.Host + `/addon.zip", "size": 18, "sha256": "` + hexSum + `"}},
 				"notice": {"id": "n1", "platform": "all", "en": "Hello", "ru": "Привет"}
 			}`
@@ -182,5 +182,89 @@ func TestRangeServingAndActionCSRF(t *testing.T) {
 	}
 	if !strings.Contains(bodyL, "connect-src 'self'") || strings.Contains(bodyL, "img-src https://recollection.invalid") {
 		t.Fatalf("expected localhost CSP rewrite in /launcher")
+	}
+}
+
+func makeFakeBase(t *testing.T, pub string) {
+	t.Helper()
+	for _, rel := range baseMarkers {
+		p := filepath.Join(pub, filepath.FromSlash(rel))
+		if err := os.MkdirAll(filepath.Dir(p), 0o755); err != nil {
+			t.Fatal(err)
+		}
+		if err := os.WriteFile(p, []byte("{}"), 0o644); err != nil {
+			t.Fatal(err)
+		}
+	}
+}
+
+func makeFakeAddOn(t *testing.T, dir string) {
+	t.Helper()
+	for _, rel := range []string{"viewer/dist/index.html", "Update/i18n/manifest.json"} {
+		p := filepath.Join(dir, filepath.FromSlash(rel))
+		if err := os.MkdirAll(filepath.Dir(p), 0o755); err != nil {
+			t.Fatal(err)
+		}
+		if err := os.WriteFile(p, []byte("{}"), 0o644); err != nil {
+			t.Fatal(err)
+		}
+	}
+}
+
+func TestBaseUpgradeDetection(t *testing.T) {
+	dataDir := t.TempDir()
+	pub := filepath.Join(dataDir, "Base", "1.2.0", "viewer", "public")
+	makeFakeBase(t, pub)
+	makeFakeAddOn(t, filepath.Join(dataDir, "AddOn", "0.6.0"))
+
+	s := newAppState(dataDir, dataDir, "")
+	s.state.BaseAssets = pub
+	s.state.BaseVersion = "1.2.0"
+	s.state.AddOnVersion = "0.6.0"
+	s.feed = &Feed{
+		Base: BaseRelease{
+			Version: "1.3.0",
+			Parts: []Artifact{
+				{Name: "rezelos.7z.001", Size: 100},
+				{Name: "rezelos.7z.002", Size: 250},
+			},
+		},
+		AddOn: AddOnRelease{
+			Version: "0.6.0",
+			Archive: Artifact{Name: "ReCollectioN-AddOn-0.6.0.zip", Size: 50},
+		},
+	}
+
+	var snap map[string]interface{}
+	if err := json.Unmarshal(s.snapshotJSON(), &snap); err != nil {
+		t.Fatal(err)
+	}
+	if snap["canInstall"] != true {
+		t.Fatalf("expected canInstall=true for 1.2.0 -> 1.3.0 upgrade, got %v", snap["canInstall"])
+	}
+	if int64(snap["packageBytes"].(float64)) != 350 {
+		t.Fatalf("expected packageBytes=350 (sum of base parts), got %v", snap["packageBytes"])
+	}
+
+	s.state.BaseVersion = "1.3.0"
+	snap = nil
+	if err := json.Unmarshal(s.snapshotJSON(), &snap); err != nil {
+		t.Fatal(err)
+	}
+	if snap["canInstall"] != false {
+		t.Fatalf("expected canInstall=false when already at 1.3.0, got %v", snap["canInstall"])
+	}
+}
+
+func TestNewAppStatePrefersHighestBaseVersion(t *testing.T) {
+	dataDir := t.TempDir()
+	pub12 := filepath.Join(dataDir, "Base", "1.2.0", "rezelos", "viewer", "public")
+	pub13 := filepath.Join(dataDir, "Base", "1.3.0", "rezelos", "viewer", "public")
+	makeFakeBase(t, pub12)
+	makeFakeBase(t, pub13)
+
+	s := newAppState(dataDir, dataDir, "")
+	if s.state.BaseAssets != pub13 {
+		t.Fatalf("expected BaseAssets=%q, got %q", pub13, s.state.BaseAssets)
 	}
 }

@@ -61,7 +61,7 @@ static class Program
 sealed class SetupWindow : Form
 {
     private static readonly JsonSerializerOptions PacketOptions = new(JsonSerializerDefaults.Web);
-    private static readonly string[] Languages = ["en", "ru", "ja", "es", "fr", "pt"];
+    private static readonly string[] Languages = ["en", "ru", "ja", "es", "fr", "pt", "vi"];
     private const string SetupOrigin = "https://recollection.invalid/startup.html";
     private const string SetupBgOrigin = "https://recollection.invalid/bg.jpg";
     private const string SetupBgmOrigin = "https://recollection.invalid/bgm.ogg";
@@ -361,6 +361,7 @@ sealed class SetupWindow : Form
                 "es" => "No se pudo abrir la pantalla de inicio. Verifica que Microsoft Edge WebView2 Runtime esté instalado.",
                 "fr" => "Impossible d'ouvrir l'écran de lancement. Vérifiez que Microsoft Edge WebView2 Runtime est installé.",
                 "pt" => "Não foi possível abrir a tela de inicialização. Verifique se o Microsoft Edge WebView2 Runtime está instalado.",
+                "vi" => "Không thể mở màn hình khởi động. Vui lòng kiểm tra xem Microsoft Edge WebView2 Runtime đã được cài đặt chưa.",
                 _ => "The launch screen could not open. Check that Microsoft Edge WebView2 Runtime is installed.",
             };
             MessageBox.Show(this, message + "\n\n" + cause.Message, Program.Title, MessageBoxButtons.OK, MessageBoxIcon.Error);
@@ -399,6 +400,7 @@ sealed class SetupWindow : Form
             case "lang:es":
             case "lang:fr":
             case "lang:pt":
+            case "lang:vi":
             case "lang:ja": SetLanguage(action[5..]); break;
         }
     }
@@ -553,7 +555,7 @@ sealed class SetupWindow : Form
                   try {
                     const key = 'rezelos.settings';
                     const settings = JSON.parse(localStorage.getItem(key) || '{}') || {};
-                    if (!['en', 'ru', 'ja', 'es', 'fr', 'pt'].includes(settings.lang))
+                    if (!['en', 'ru', 'ja', 'es', 'fr', 'pt', 'vi'].includes(settings.lang))
                       localStorage.setItem(key, JSON.stringify({ ...settings, lang: {{preferred}} }));
                   } catch {}
                 }

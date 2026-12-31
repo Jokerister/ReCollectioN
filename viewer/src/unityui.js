@@ -7,6 +7,7 @@
 // Each node becomes a Container whose origin is its rect's top-left (Pixi y down).
 import * as PIXI from 'pixi.js';
 import { skipping } from './clock.js';
+import { getLang } from './i18n.js';
 
 const FONT_MAP = {
   'FOT-NewRodinProN-DB SDF': 'FOT-NewRodinProN-DB',
@@ -54,9 +55,24 @@ export async function loadUI() {
       const cp = ch.codePointAt(0);
       if (latin.chars[cp]) font.chars[cp] ??= latin.chars[cp];
     }
+    for (const cp of [0x0102, 0x0103, 0x0110, 0x0111, 0x0128, 0x0129, 0x0168, 0x0169, 0x01A0, 0x01A1, 0x01AF, 0x01B0, 0x20AB]) {
+      if (latin.chars[cp]) font.chars[cp] ??= latin.chars[cp];
+    }
+    for (let cp = 0x1EA0; cp <= 0x1EF9; cp++) {
+      if (latin.chars[cp]) font.chars[cp] ??= latin.chars[cp];
+    }
     font.chars[0x00a0] ??= font.chars[32];
     font.chars[0x202f] ??= font.chars[32];
     font.chars[0x2011] ??= font.chars[45];
+    latin.chars[0x00a0] ??= latin.chars[32];
+    latin.chars[0x202f] ??= latin.chars[32];
+    latin.chars[0x2011] ??= latin.chars[45];
+    latin.chars[0x2015] ??= latin.chars[0x2014] || font.chars[0x2015];
+    latin.chars[0x2500] ??= latin.chars[0x2014] || font.chars[0x2500];
+    for (const ch of '！。？（）《》〈〉『』【】「」①②〜～※') {
+      const cp = ch.codePointAt(0);
+      if (font.chars[cp]) latin.chars[cp] ??= font.chars[cp];
+    }
   }
 }
 
@@ -197,9 +213,9 @@ export class TMPText {
 
   resolveFont(text) {
     const cyr = CYR_FONT_MAP[this.font];
-    if (cyr && PIXI.BitmapFont.available[cyr]
-        && /[\u0400-\u04FF]/.test(text)
-        && !/[\u3040-\u30FF\u4E00-\u9FFF]/.test(text)) {
+    if (cyr && PIXI.BitmapFont.available[cyr] && !/[\u3040-\u30FF\u4E00-\u9FFF]/.test(text)
+        && (getLang() === 'vi'
+          || /[\u0400-\u04FF\u0102\u0103\u0110\u0111\u0128\u0129\u0168\u0169\u01A0\u01A1\u01AF\u01B0\u1EA0-\u1EF9]/.test(text))) {
       return cyr;
     }
     return this.font;

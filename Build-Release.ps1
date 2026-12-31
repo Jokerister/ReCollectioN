@@ -1,6 +1,6 @@
 param(
     [ValidatePattern('^[0-9]+\.[0-9]+\.[0-9]+$')]
-    [string]$Version = '0.3.0',
+    [string]$Version = '0.7.0',
     [string]$SevenZip,
     [switch]$SkipBuild,
     [string]$UpdateUrl,

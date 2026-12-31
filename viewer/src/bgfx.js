@@ -101,8 +101,10 @@ function spawn(shape) {
   if (type === 17) {                                                  // donut: a ring tube, outward from the tube's centre line
     const a = Math.random() * 2 * Math.PI * (shape.arc?.value ?? 360) / 360, ph = Math.random() * 2 * Math.PI;
     const r = (shape.donutRadius ?? 0.2) * (1 - (shape.radiusThickness ?? 1) * Math.random());
-    const out = [Math.cos(a), Math.sin(a)], dir = [out[0] * Math.cos(ph), out[1] * Math.cos(ph), Math.sin(ph)];
-    return { pos: [out[0] * radius + dir[0] * r, out[1] * radius + dir[1] * r, dir[2] * r], dir };
+    const out = [Math.cos(a), Math.sin(a)];
+    const flat = shape.m_Scale?.z === 0;
+    const dir = flat ? [out[0], out[1], 0] : [out[0] * Math.cos(ph), out[1] * Math.cos(ph), Math.sin(ph)];
+    return { pos: [out[0] * radius + out[0] * Math.cos(ph) * r, out[1] * radius + out[1] * Math.cos(ph) * r, Math.sin(ph) * r], dir };
   }
   if (type === 5) {                                                   // box
     const s = shape.m_Scale || { x: 1, y: 1, z: 1 };
@@ -332,6 +334,10 @@ export class BackgroundFx {
       if (!s.active || !s.emission || !s.renderer?.texture) continue;
       const tex = PIXI.Texture.from(`/bgfx/tex/${s.renderer.texture}.png`);
       const sys = new System(s, def.quad, px, origin, tex);
+      if ((state === 'a' || state === 'b') && !s.prewarm && s.looping && sys.rate > 0) {
+        const dur = Math.max(s.length, s.main?.startLifetime?.scalar || 0);
+        for (let t = 0; t < dur; t += 1 / 30) sys.update(1 / 30, false);
+      }
       this.systems.push(sys);
       this.view.addChild(sys.container);
     }

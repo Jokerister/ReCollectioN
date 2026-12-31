@@ -1,0 +1,958 @@
+{
+  "74": {
+    "c": "Lữ khách",
+    "t": "————"
+  },
+  "75": {
+    "c": "Lữ khách Thú Nhân",
+    "t": "————"
+  },
+  "77": {
+    "c": "Felt",
+    "t": "————"
+  },
+  "104": {
+    "c": "Felt",
+    "t": "————"
+  },
+  "126": {
+    "c": "Felt",
+    "t": "…"
+  },
+  "197": {
+    "c": "Felt",
+    "t": "…"
+  },
+  "208": {
+    "c": "Kỵ sĩ tóc đỏ",
+    "t": "…"
+  },
+  "215": {
+    "c": "Kỵ sĩ tóc đỏ",
+    "t": "————"
+  },
+  "75517": {
+    "c": "Kỵ sĩ tóc đỏ",
+    "t": "————"
+  },
+  "105": {
+    "c": "Người canh gác",
+    "t": "…Hừ, là Á Nhân à. Làm tốn công vô ích."
+  },
+  "106": {
+    "c": "Người canh gác",
+    "t": "Được rồi, ai cũng không có vấn đề gì. Cảm ơn đã hợp tác. Cho xe rồng đi được rồi đấy."
+  },
+  "108": {
+    "c": "Felt",
+    "t": "Cảm ơn nhiều nhé."
+  },
+  "109": {
+    "c": "Subaru",
+    "t": "Qua rồi sao… Không có vấn đề gì cái nỗi gì. Hú hồn hú vía…"
+  },
+  "110": {
+    "c": "Felt",
+    "t": "Xin lỗi rồi mà! Nhưng đâu phải lỗi tại tôi chứ."
+  },
+  "111": {
+    "c": "Subaru",
+    "t": "Tim tôi suýt ngừng đập luôn rồi đây…"
+  },
+  "112": {
+    "c": "Felt",
+    "t": "Thôi dù sao cũng qua trót lọt rồi, tốt quá còn gì.",
+    "b": [
+      [
+        "Hài lòng",
+        "Thấy sao, đại chiến dịch tai mèo. Đeo vào chuẩn quá còn gì?"
+      ],
+      [
+        "Bất mãn",
+        "Hỏi han người đánh xe cái gì chứ. Người ta dựng cả chốt kiểm tra kỹ thế kia mà."
+      ]
+    ]
+  },
+  "113": {
+    "c": "Felt",
+    "t": "Nói trước nhé, tới mức phải dùng cả thứ này là chúng ta bị dồn vào chân tường lắm rồi đấy."
+  },
+  "114": {
+    "c": "Subaru",
+    "t": "Ừ, chặng đường phía trước chắc cũng chẳng lơ là được đâu."
+  },
+  "115": {
+    "c": "Felt",
+    "t": "Làm gì có chuyện xui xẻo xảy ra liên tục thế được. Trước mắt cứ cầu không còn trạm kiểm soát nào nữa đi."
+  },
+  "116": {
+    "c": "Subaru",
+    "t": "Ha ha… Cái đó tôi đồng ý."
+  },
+  "117": {
+    "t": "Vượt qua trạm kiểm soát và đổi nhiều chuyến xe rồng, Subaru và Felt đặt chân tới một thị trấn cảng cách xa Vương đô."
+  },
+  "118": {
+    "t": "Đại lộ thị trấn cảng · Ban ngày"
+  },
+  "119": {
+    "c": "Subaru",
+    "t": "Cuối cùng cũng được giải thoát!"
+  },
+  "120": {
+    "c": "Subaru",
+    "t": "Cuối cùng cũng xuống khỏi xe rồng. Cả người đau nhức hết rồi."
+  },
+  "121": {
+    "c": "Felt",
+    "t": "Còn tôi cuối cùng cũng cởi được cái áo choàng ẩm mốc ra, nhẹ cả người."
+  },
+  "122": {
+    "c": "Subaru",
+    "t": "Ở trong phố mà trùm thứ đó lên thì càng dễ gây chú ý hơn mà."
+  },
+  "123": {
+    "c": "Subaru",
+    "t": "Nhưng trông đúng kiểu khách du lịch, nên chẳng bị ai nghi ngờ phải không?"
+  },
+  "124": {
+    "c": "Felt",
+    "t": "Mặt trông như lập công lớn lắm, nhưng cái này cũng là đồ ăn cắp ở chỗ lão Rom đúng không? Tôi nhớ mang máng mình từng chôm nó về."
+  },
+  "125": {
+    "c": "Subaru",
+    "t": "Nghề nuôi thân… hả. Tuy chẳng phải nghề đáng tự hào gì, nhưng giờ đâu phải lúc bắt bẻ chuyện đó."
+  },
+  "127": {
+    "c": "Subaru",
+    "t": "Felt?"
+  },
+  "128": {
+    "c": "Felt",
+    "t": "…Tôi luôn định một ngày nào đó sẽ rời khỏi khu ổ chuột. Nhưng không phải theo kiểu này."
+  },
+  "129": {
+    "c": "Felt",
+    "t": "Tôi còn định đi cùng lão Rom nữa, sao lại thành ra thế này cơ chứ…"
+  },
+  "130": {
+    "c": "Felt",
+    "t": "Mong là lão Rom vẫn bình yên vô sự. Đừng có đánh nhau với kỵ sĩ đuổi theo tôi là được."
+  },
+  "131": {
+    "c": "Subaru",
+    "t": "Felt…"
+  },
+  "132": {
+    "c": "Subaru",
+    "t": "Lo lắng mãi cũng đâu giải quyết được gì. Lão Rom sẽ xoay xở ổn thôi."
+  },
+  "133": {
+    "c": "Subaru",
+    "t": "Lão Rom cũng bảo rồi mà? Đợi ít lâu chuyện lắng xuống thì tụi mình quay về."
+  },
+  "134": {
+    "c": "Felt",
+    "t": "…Xin lỗi vì đã lôi cả anh trai vào chuyện này nhé."
+  },
+  "135": {
+    "c": "Subaru",
+    "t": "Hả…?"
+  },
+  "136": {
+    "c": "Felt",
+    "t": "Anh không cần phải đi theo tôi nữa đâu. Chia tay nhau ở đây đi.",
+    "b": [
+      [
+        "Ngạc nhiên",
+        "—!? Nhóc nói cái gì thế, Felt."
+      ],
+      [
+        "Tức giận",
+        "…Nhóc nói thật lòng đấy à?"
+      ]
+    ]
+  },
+  "137": {
+    "c": "Felt",
+    "t": "Gì chứ, đương nhiên rồi. Vốn dĩ chuyện này đâu có liên quan đến anh trai."
+  },
+  "138": {
+    "c": "Subaru",
+    "t": "Đâu có chuyện đó! Tôi cũng nhận lời nhờ vả của lão Rom mà!"
+  },
+  "139": {
+    "c": "Felt",
+    "t": "Công nhận là vậy. Nhưng chạy tới tận chỗ xa thế này rồi, trả ơn một bữa ăn chỗ ngủ cũng dư sức rồi chứ."
+  },
+  "140": {
+    "c": "Subaru",
+    "t": "Chuyện đó… chuyện đó là do tôi tự quyết định."
+  },
+  "141": {
+    "c": "Subaru",
+    "t": "Dù nhóc có ghét đi nữa, cho tới khi tôi thấy mình trả hết ơn rồi thì tôi vẫn bám theo nhóc tới cùng!"
+  },
+  "142": {
+    "c": "Felt",
+    "t": "Hả."
+  },
+  "143": {
+    "c": "Felt",
+    "t": "Hầy… thôi mặc kệ. Muốn làm gì thì làm."
+  },
+  "144": {
+    "c": "Felt",
+    "t": "Ư…!"
+  },
+  "145": {
+    "c": "Subaru",
+    "t": "Hì hì. Tự dưng cãi nhau xong thấy đói bụng ghê."
+  },
+  "146": {
+    "c": "Subaru",
+    "t": "Đợi chút nhé, tôi chạy qua quán kia mua gì đó ăn!"
+  },
+  "147": {
+    "c": "Felt",
+    "t": "Ừ, ừm…"
+  },
+  "148": {
+    "c": "Felt",
+    "t": "…Thật hết nói nổi. Không sợ tôi nhân cơ hội chuồn mất à."
+  },
+  "149": {
+    "c": "Subaru",
+    "t": "Xin lỗi, để đợi lâu rồi! Này, phần của Felt đây."
+  },
+  "150": {
+    "c": "Felt",
+    "t": "Gì vậy, lại chia đôi nữa à. Anh trai keo kiệt thế."
+  },
+  "151": {
+    "c": "Subaru",
+    "t": "Phía trước còn phải tốn nhiều thứ lắm. Phải tiết kiệm chút chứ."
+  },
+  "152": {
+    "c": "Felt",
+    "t": "Hừm. Ra là anh trai cũng có chút đầu óc biết tính đường dài đấy."
+  },
+  "153": {
+    "c": "Subaru",
+    "t": "‘Cũng có chút’ là sao! Tôi có thừa nhé!"
+  },
+  "154": {
+    "c": "Felt",
+    "t": "Ồ, đỉnh quá! Quả đáo này còn to hơn cả ở Vương đô nữa!"
+  },
+  "155": {
+    "c": "Subaru",
+    "t": "Nghe tôi nói đi chứ!"
+  },
+  "156": {
+    "t": "Subaru tính ẩn náu tại thị trấn cảng vừa tới. Trong khi đó, Felt không giấu nổi sự bối rối khi lần đầu rời khỏi Vương đô…"
+  },
+  "157": {
+    "t": "Gần bến cảng · Ban ngày"
+  },
+  "158": {
+    "c": "Subaru",
+    "t": "Tạm thời lót dạ xong rồi. Giờ phải tính xem bước tiếp theo làm gì."
+  },
+  "159": {
+    "c": "Felt",
+    "t": "Hử? Ừ…"
+  },
+  "160": {
+    "c": "Subaru",
+    "t": "Trước mắt phải tìm chỗ trọ đã. Không ở chỗ đắt quá được, nhưng trọ rẻ quá thì cũng không an tâm."
+  },
+  "161": {
+    "c": "Felt",
+    "t": "Ừ, đúng là vậy…"
+  },
+  "162": {
+    "c": "Subaru",
+    "t": "Này, sao cứ ngẩn người ra thế? Tỉnh táo lại chút đi."
+  },
+  "163": {
+    "c": "Subaru",
+    "t": "Lại lo cho lão Rom à? Biết là lo thật đấy, nhưng mà…"
+  },
+  "164": {
+    "c": "Felt",
+    "t": "Cũng có chuyện đó. Nhưng không chỉ có mỗi chuyện đó đâu."
+  },
+  "165": {
+    "c": "Felt",
+    "t": "Lúc nãy tôi nói rồi đúng không? Bấy lâu nay tôi luôn sống với mục tiêu thoát khỏi khu ổ chuột."
+  },
+  "166": {
+    "c": "Felt",
+    "t": "Thế mà đến lúc thật sự bước chân ra ngoài thế này thì sao? Tôi chẳng biết phải làm gì, mù tịt phương hướng."
+  },
+  "167": {
+    "c": "Felt",
+    "t": "Thật là vớ vẩn hết sức… Tôi chỉ có thế này thôi sao? Tự thấy mình thảm hại thật."
+  },
+  "168": {
+    "c": "Subaru",
+    "t": "Felt…"
+  },
+  "169": {
+    "c": "Subaru",
+    "t": "Tôi hiểu cảm giác của nhóc. Nhưng hiện giờ tụi mình đang bị truy nã, nên chẳng còn cách nào khác ngoài trốn chạy thôi."
+  },
+  "170": {
+    "c": "Subaru",
+    "t": "Giờ cứ tập trung vào việc trước mắt đi. Coi như lần rời khỏi khu ổ chuột này chỉ là chạy sớm… không tính."
+  },
+  "171": {
+    "c": "Felt",
+    "t": "Không tính…?"
+  },
+  "172": {
+    "c": "Subaru",
+    "t": "Nghĩa là không cần tính vào kết quả. Hoặc coi như buổi tổng duyệt trước màn chính đi."
+  },
+  "173": {
+    "c": "Subaru",
+    "t": "Bao giờ cùng lão Rom rời khu ổ chuột mới là màn chính, còn lần này cứ coi là đi tiền trạm thôi."
+  },
+  "174": {
+    "c": "Felt",
+    "t": "…Đi tiền trạm ư. Ha ha, ha ha ha ha ha!"
+  },
+  "175": {
+    "c": "Subaru",
+    "t": "C-cái gì thế. Tôi nói gì kỳ lạ à?"
+  },
+  "176": {
+    "c": "Felt",
+    "t": "Thôi đi ông tướng. Có lúc nào anh trai nói chuyện không kỳ lạ đâu chứ."
+  },
+  "177": {
+    "c": "Subaru",
+    "t": "Bình thường tôi kỳ cục tới mức nào hả!?"
+  },
+  "178": {
+    "c": "Felt",
+    "t": "À, cười đã quá. Đúng là anh trai… hử?"
+  },
+  "179": {
+    "c": "Felt",
+    "t": "C-cái gì kia…!?"
+  },
+  "180": {
+    "c": "Subaru",
+    "t": "—! Sao thế!? Chẳng lẽ người truy bắt tới rồi…"
+  },
+  "181": {
+    "c": "Felt",
+    "t": "Ở-ở đằng sau tòa nhà kia… Có thứ gì to khủng khiếp đang di chuyển…"
+  },
+  "182": {
+    "c": "Subaru",
+    "t": "…Gì chứ, tàu thủy thôi mà. Công nhận to thật đấy, nhưng đâu phải thứ gì hiếm lạ đâu."
+  },
+  "183": {
+    "c": "Felt",
+    "t": "Tàu? Thứ đó là tàu á? Khác hẳn mấy con thuyền trôi trên sông ở Vương đô!"
+  },
+  "184": {
+    "c": "Felt",
+    "t": "Thứ đó mà là tàu á… Này! Ra xem gần chút đi!"
+  },
+  "185": {
+    "c": "Subaru",
+    "t": "Hả? Ừ, ừ! Biết rồi! Biết rồi nên đừng có kéo nữa!"
+  },
+  "186": {
+    "t": "Bến cảng · Ban ngày"
+  },
+  "187": {
+    "c": "Felt",
+    "t": "Đỉnh quá! Cái gì thế này!"
+  },
+  "188": {
+    "c": "Felt",
+    "t": "Thứ to thế này mà thật sự nổi trên mặt nước được sao…!"
+  },
+  "189": {
+    "c": "Felt",
+    "t": "Làm sao hay thế? Nhờ ma pháp à? Hay còn mánh gì khác? Đỉnh quá! Ghê thật! To quá đi!"
+  },
+  "190": {
+    "c": "Subaru",
+    "t": "(Cười tủm tỉm)"
+  },
+  "191": {
+    "c": "Felt",
+    "t": "—!? G-gì đấy! Đừng có cười tủm tỉm chứ!"
+  },
+  "192": {
+    "c": "Felt",
+    "t": "Biết làm sao được! Tôi mới thấy thứ này lần đầu mà!"
+  },
+  "193": {
+    "c": "Felt",
+    "t": "Đã bảo bao nhiêu lần rồi. Đây là lần đầu tôi rời Vương đô, nên mấy thứ thế này cũng mới thấy lần đầu thôi."
+  },
+  "194": {
+    "c": "Subaru",
+    "t": "Nhóc có nói lần nào đâu. …Nhưng thế là tốt rồi."
+  },
+  "195": {
+    "c": "Subaru",
+    "t": "Còn hơn nhiều so với cứ ủ rũ rồi luẩn quẩn chẳng biết nên làm gì."
+  },
+  "196": {
+    "c": "Subaru",
+    "t": "Nhóc để mắt sáng rực lên thế này trông hợp hơn hẳn đấy."
+  },
+  "198": {
+    "c": "Felt",
+    "t": "…‘Sáng rực’ gì chứ, không còn cách nào nói hay hơn à. Có ai nói với thiếu nữ ngây thơ thế không?"
+  },
+  "199": {
+    "c": "Subaru",
+    "t": "Thiếu nữ? Ngây thơ? Ở đâu cơ?"
+  },
+  "200": {
+    "c": "Felt",
+    "t": "Chết đi! Hầy, biết rồi. Tôi sẽ nghĩ tích cực như lời anh trai nói!"
+  },
+  "201": {
+    "c": "Felt",
+    "t": "Lần này là đi tiền trạm cho mai sau. Nhờ vậy mai mốt khỏi lo bị lão Rom cười vì hào hứng trước cái tàu to đùng này nữa."
+  },
+  "202": {
+    "c": "Felt",
+    "t": "Đúng không nào?",
+    "b": [
+      [
+        "Đồng tình",
+        "Ừ, đúng thế đấy."
+      ],
+      [
+        "Phủ nhận",
+        "Không đâu, thế giới bên ngoài vẫn còn nhiều điều bất ngờ lắm đấy?"
+      ]
+    ]
+  },
+  "203": {
+    "c": "Felt",
+    "t": "Nhưng chắc trên đời này vẫn còn nhiều thứ tuyệt vời lắm nhỉ."
+  },
+  "204": {
+    "c": "Felt",
+    "t": "Không thể đứng yên mãi được. Đi xem thêm nhiều chỗ nữa đi!"
+  },
+  "205": {
+    "c": "Subaru",
+    "t": "Ừ, biết rồi. …Khoan đã, đợi chút nào Felt! Đừng có vội thế chứ!"
+  },
+  "206": {
+    "c": "Felt",
+    "t": "Chẳng phải anh trai bảo tôi phấn chấn lên sao? Nói được thì lo chịu trách nhiệm đi chứ!"
+  },
+  "207": {
+    "c": "Subaru",
+    "t": "Thì cũng đúng, nhưng—"
+  },
+  "51": {
+    "c": "Lão Rom",
+    "t": "Tuy chẳng nhiều nhưng cầm lấy làm lộ phí trước mắt. Không cần nghĩ chuyện trả lại, cứ dùng thoải mái đi."
+  },
+  "52": {
+    "c": "Felt",
+    "t": "Gì thế, đống tiền này…? Làm sao tôi nhận được chứ…!"
+  },
+  "53": {
+    "c": "Subaru",
+    "t": "Vậy để tôi giữ hộ cho. Giờ không phải lúc khách sáo đâu."
+  },
+  "54": {
+    "c": "Lão Rom",
+    "t": "Thằng nhóc, lần này trông cậy vào chú mày đấy. Thay ta chăm sóc Felt nhé."
+  },
+  "55": {
+    "c": "Subaru",
+    "t": "Hôm qua tôi làm hỏng bét rồi. Để rửa sạch nỗi nhục đó, lần này tôi sẽ làm cho đàng hoàng."
+  },
+  "56": {
+    "c": "Felt",
+    "t": "Lão Rom… Rốt cuộc tôi đã làm gì cơ chứ?"
+  },
+  "57": {
+    "c": "Lão Rom",
+    "t": "Cháu không có lỗi. Thằng nhóc hay ai cũng vậy…"
+  },
+  "58": {
+    "c": "Felt",
+    "t": "Lão Rom…"
+  },
+  "59": {
+    "c": "Lão Rom",
+    "t": "…Ráng nhịn đi, Felt. Chỉ còn cách này thôi."
+  },
+  "60": {
+    "c": "Felt",
+    "t": "…Tôi chẳng hiểu gì cả. Tôi chẳng hiểu chuyện quái gì đang xảy ra hết!"
+  },
+  "61": {
+    "c": "Felt",
+    "t": "Khốn kiếp!"
+  },
+  "62": {
+    "c": "Subaru",
+    "t": "Felt, sắp tới giờ rồi…"
+  },
+  "63": {
+    "c": "Felt",
+    "t": "Tôi biết rồi! À, chết tiệt! Đã vậy thì tôi chấp nhận liều một phen!"
+  },
+  "64": {
+    "c": "Felt",
+    "t": "Nhưng nghe rõ đây, tôi nhất định sẽ quay lại! Nên lão Rom nhớ lấy đấy!"
+  },
+  "65": {
+    "c": "Felt",
+    "t": "Khi về, ông phải khai tuốt tuồn tuột mọi chuyện cho tôi nghe!"
+  },
+  "66": {
+    "c": "Lão Rom",
+    "t": "…Ừ, ta biết rồi. Muốn thế thì lo mà trốn cho kỹ đi."
+  },
+  "67": {
+    "c": "Felt",
+    "t": "Được rồi!"
+  },
+  "68": {
+    "c": "Subaru",
+    "t": "Khí thế gớm nhỉ… Lão Rom, trong tiệm có gì hữu dụng tôi nhặt đại mấy thứ nhé!"
+  },
+  "69": {
+    "c": "Lão Rom",
+    "t": "Cứ tự nhiên. Lấy vừa phải thôi kẻo vướng víu."
+  },
+  "70": {
+    "c": "Felt",
+    "t": "Xong rồi… Đi thôi, anh trai!"
+  },
+  "71": {
+    "c": "Subaru",
+    "t": "Ừ! Đại đào tẩu thôi!"
+  },
+  "72": {
+    "t": "Để trốn tránh truy lùng, Subaru và Felt rời khỏi Vương đô. Chiếc xe rồng chở hai người dần tiến tới trạm kiểm soát."
+  },
+  "73": {
+    "t": "Bên trong xe rồng · Ban ngày"
+  },
+  "76": {
+    "c": "Subaru",
+    "t": "(Cũng lén chui lên được xe rồng rồi… Nếu đây là chuyến du lịch thong thả thì chắc tôi đã hào hứng vì lần đầu đi xe rồng rồi…)"
+  },
+  "78": {
+    "c": "Subaru",
+    "t": "(Nhưng đang chạy trốn cùng người đồng hành thế này thì đâu còn tâm trí mà vui vẻ… Dù sao thì cứ thế này—)"
+  },
+  "79": {
+    "c": "Felt",
+    "t": "…Này, anh trai. Cái này tôi phải đội tới bao giờ thế? Mùi ẩm mốc khó chịu chết đi được."
+  },
+  "80": {
+    "c": "Subaru",
+    "t": "Ẩm mốc gì chứ, nhóc à… Ráng chịu chút đi. Nhóc có ý thức được mình đang bị truy nã không đấy?"
+  },
+  "81": {
+    "c": "Subaru",
+    "t": "Làm rầm rộ cứ như tội phạm đặc biệt nguy hiểm vậy. Còn cái lệnh đó thì ra khỏi Vương đô… không, đi xa hơn nữa hãy tháo."
+  },
+  "82": {
+    "c": "Felt",
+    "t": "Chậc, còn xa lắc nữa. Sao tôi lại rơi vào cảnh này chứ…"
+  },
+  "83": {
+    "c": "Subaru",
+    "t": "Tôi cũng thắc mắc y hệt đây. Cuối cùng lão Rom vẫn chưa nói hết mọi chuyện…"
+  },
+  "84": {
+    "c": "Felt",
+    "t": "…Lão Rom có ổn không nhỉ."
+  },
+  "85": {
+    "c": "Subaru",
+    "t": "Dù có lục tung kho đồ ăn cắp cũng đâu có thấy nhóc. Lão Rom không gặp nguy hiểm gì đâu."
+  },
+  "86": {
+    "c": "Felt",
+    "t": "Mong là vậy…"
+  },
+  "87": {
+    "c": "Subaru",
+    "t": "—? Sao thế? Xe rồng chậm lại rồi… Định dừng ở đâu à?"
+  },
+  "88": {
+    "c": "Felt",
+    "t": "Ở đâu gì chứ… À, chắc tới trạm kiểm soát rồi."
+  },
+  "89": {
+    "c": "Subaru",
+    "t": "Trạm kiểm soát, có cả thứ đó sao. Có ổn không đấy?"
+  },
+  "90": {
+    "c": "Felt",
+    "t": "Đừng có nhát thế, anh trai. Xe rồng này cũng chỉ đi trong nước thôi mà. Không làm lớn chuyện đến mức đó đâu."
+  },
+  "91": {
+    "c": "Felt",
+    "t": "Chắc chỉ hỏi han người đánh xe chút thôi, chứ chẳng ai xét lai lịch từng khách một…"
+  },
+  "92": {
+    "c": "Subaru",
+    "t": "…Không, chắc vậy không? Bên ngoài tự dưng ồn ào lên rồi…"
+  },
+  "93": {
+    "c": "Người canh gác",
+    "t": "Tất cả xuống khỏi xe rồng! Xếp thành một hàng!"
+  },
+  "94": {
+    "c": "Subaru",
+    "t": "Này này này…!?"
+  },
+  "95": {
+    "c": "Felt",
+    "t": "Gì thế này…"
+  },
+  "96": {
+    "c": "Người canh gác",
+    "t": "Được rồi, đủ cả rồi nhé."
+  },
+  "97": {
+    "c": "Người canh gác",
+    "t": "Sáng nay có lệnh từ Vương đô ban xuống. Đang có lệnh truy nã lưu hành, mọi người xếp hàng cho kiểm tra mặt hết!"
+  },
+  "98": {
+    "c": "Subaru",
+    "t": "Hả!?"
+  },
+  "99": {
+    "c": "Người canh gác",
+    "t": "Được, được. Được, người tiếp. Được, người tiếp… hử?"
+  },
+  "100": {
+    "c": "Người canh gác",
+    "t": "…Gì thế này, ngươi. Cứ thế thì sao kiểm tra được, lộ mặt ra cho đàng hoàng nào."
+  },
+  "101": {
+    "c": "Felt",
+    "t": "—!"
+  },
+  "102": {
+    "c": "Người canh gác",
+    "t": "Nhanh lên! Bọn ta không rảnh đâu. Chẳng lẽ ngươi là kẻ trên lệnh truy nã—"
+  },
+  "103": {
+    "c": "Felt",
+    "t": "Biết rồi, biết rồi mà. Này—"
+  },
+  "1": {
+    "t": "Ở phố thương mại, chẳng hiểu sao nhóm Subaru lại bị một kỵ sĩ bắt chuyện. Một đêm trôi qua, cứ tưởng ngày thường lại tiếp diễn như mọi khi, nhưng…"
+  },
+  "2": {
+    "t": "Kho đồ ăn cắp · Buổi sáng"
+  },
+  "3": {
+    "c": "Subaru",
+    "t": "Hôm nay trời vẫn quang đãng đến đáng ghét! Định bụng là sẽ cố gắng hết sức đấy, nhưng…"
+  },
+  "4": {
+    "c": "Subaru",
+    "t": "(Vì chuyện hôm qua nữa mà. Mong là linh cảm xấu này không thành sự thật.)"
+  },
+  "5": {
+    "c": "Lão Rom",
+    "t": "Sáng sớm đã sung sức thế nhỉ. Bộ rảnh rỗi lắm hả?",
+    "b": [
+      [
+        "Nhắc lại cho rõ",
+        "Này này, ông nhìn kiểu gì thế. Nãy giờ tôi đang thể hiện quyết tâm làm việc đấy chứ."
+      ],
+      [
+        "Phủ nhận",
+        "Đâu ra mà rảnh. Làm việc cả ngày trong chỗ chỉ có hai ông cháu với ông lão to xác thế này bận tối mắt tối mũi đây."
+      ]
+    ]
+  },
+  "6": {
+    "c": "Lão Rom",
+    "t": "Là cái màn đứng lẩm bẩm với bầu trời nãy giờ đó à? Trông rợn đến mức ta còn ngại chẳng dám gọi."
+  },
+  "7": {
+    "c": "Lão Rom",
+    "t": "À phải rồi, hôm qua Felt có mang về một cái vòng cổ đấy. Nhớ đánh bóng luôn đi đừng quên."
+  },
+  "8": {
+    "c": "Subaru",
+    "t": "Cái đó tôi làm từ tối qua rồi. Mà ông cũng chiều Felt thật đấy, tính bán giúp nhóc ấy được giá hơn chút chứ gì."
+  },
+  "9": {
+    "c": "Lão Rom",
+    "t": "Hừ. Muốn nói sao thì nói."
+  },
+  "10": {
+    "c": "Subaru",
+    "t": "Rồi rồi. Vậy hôm nay tôi dọn đống đồng nát trong cái thùng này nhé."
+  },
+  "11": {
+    "c": "Lão Rom",
+    "t": "Đồng nát hả? Nói bậy nào, thứ nào cũng là hàng xịn cả đấy. Phải nâng niu hơn cả cái mạng của chú mày nghe chưa."
+  },
+  "12": {
+    "c": "Subaru",
+    "t": "Chẳng biết do mạng tôi rẻ hay đống này đắt nữa… Mà khoan, cái gì đây? Bẩn quá, giẻ lau à?"
+  },
+  "13": {
+    "c": "Lão Rom",
+    "t": "Đồ ngốc, áo choàng da thượng hạng đấy. Che mưa chắn gió thì hết ý."
+  },
+  "14": {
+    "c": "Subaru",
+    "t": "Còn bên này là… đ-đùa tôi à!?"
+  },
+  "15": {
+    "c": "Subaru",
+    "t": "B-bờm tai mèo sao!? Ở thế giới này cũng có người chuộng tai mèo à!?"
+  },
+  "16": {
+    "c": "Lão Rom",
+    "t": "Chuộng…? Ta không hiểu chú mày đang sốc chuyện gì, nhưng đó là hàng hiếm đấy. Đeo lên rồi thì trông chẳng khác gì Thú Nhân đâu."
+  },
+  "17": {
+    "c": "Subaru",
+    "t": "Khoan đã, ông ơi! Nghĩ tới tuổi tác chút đi! Lão Rom mà đeo tai mèo thì ai thèm xem chứ! Nghĩ lại đi! Ông điên à! Điên à!!"
+  },
+  "18": {
+    "c": "Lão Rom",
+    "t": "S-sao tự dưng nổi nóng thế… Có cần nặng lời vậy không."
+  },
+  "19": {
+    "c": "Felt",
+    "t": "Lão Rom, có ở nhà không!?"
+  },
+  "20": {
+    "c": "Subaru",
+    "t": "Ồ! Felt, về đúng lúc lắm! Mắt tôi vừa bị lão Rom làm vẩn đục xong. Nhóc đeo cái này vào gột rửa mắt giúp tôi đi."
+  },
+  "21": {
+    "c": "Felt",
+    "t": "Hả? Cái quái gì đây, tai Thú Nhân à? Thôi dẹp đi, giờ không phải lúc đùa đâu!"
+  },
+  "22": {
+    "c": "Lão Rom",
+    "t": "Bình tĩnh nào, Felt. Cuống cuồng thế là có chuyện gì?"
+  },
+  "23": {
+    "c": "Felt",
+    "t": "Chuyện gì cái nỗi gì… Ông xem cái này đi!"
+  },
+  "24": {
+    "c": "Subaru",
+    "t": "Hả? Cái gì thế này. Tranh vẽ mặt Felt… Lệnh truy nã sao!?"
+  },
+  "25": {
+    "c": "Felt",
+    "t": "Thứ này bị dán khắp nơi… Không chỉ khu ổ chuột đâu, mà cả Vương đô đều có!"
+  },
+  "26": {
+    "c": "Lão Rom",
+    "t": "Lệnh truy nã Felt ư? Chẳng lẽ…"
+  },
+  "27": {
+    "c": "Felt",
+    "t": "—? Lão Rom biết gì à?"
+  },
+  "28": {
+    "c": "Lão Rom",
+    "t": "…Thằng nhóc, chú mày còn nhớ chuyện ta kể trước đây không?"
+  },
+  "29": {
+    "c": "Subaru",
+    "t": "Chuyện kể trước đây… Chẳng lẽ là về chiếc huy hiệu…?"
+  },
+  "30": {
+    "c": "Lão Rom",
+    "t": "Đúng vậy. Thứ đó giờ ở đâu?"
+  },
+  "31": {
+    "c": "Felt",
+    "t": "Huy hiệu? À, cái đó thì tôi vẫn giữ đây."
+  },
+  "32": {
+    "c": "Lão Rom",
+    "t": "Quả nhiên là vậy…"
+  },
+  "33": {
+    "c": "Felt",
+    "t": "C-cái gì chứ! Thứ này có vấn đề gì sao?"
+  },
+  "34": {
+    "c": "Subaru",
+    "t": "Kh… Xin lỗi nhé, lão Rom. Ông đã dặn trước rồi mà tôi vẫn làm hỏng chuyện."
+  },
+  "35": {
+    "c": "Subaru",
+    "t": "Thật ra hôm qua ở phố thương mại—"
+  },
+  "36": {
+    "c": "Lão Rom",
+    "t": "…Ra thế. Lại có chuyện đó."
+  },
+  "37": {
+    "c": "Lão Rom",
+    "t": "Thật xui xẻo. Cũng đâu chỉ tại mình chú mày. Đừng tự trách quá.",
+    "b": [
+      [
+        "Ngạc nhiên",
+        "Ông đã cảnh báo rồi mà tôi đâu ngờ lại thành chuyện lớn thế này…"
+      ],
+      [
+        "Nghi ngờ",
+        "Dù vậy thì chuyện mới từ hôm qua tới hôm nay thôi mà. Làm gì mà ra tay nhanh thế chứ?"
+      ]
+    ]
+  },
+  "38": {
+    "c": "Lão Rom",
+    "t": "Đã bảo đừng bận tâm rồi mà. Ta không nhắc kỹ hơn nên cũng có phần lỗi."
+  },
+  "39": {
+    "c": "Felt",
+    "t": "Này, rốt cuộc là sao chứ! Hai người giấu tôi nói chuyện gì thế!"
+  },
+  "40": {
+    "c": "Lão Rom",
+    "t": "Đã ra nông nỗi này thì hết cách rồi."
+  },
+  "41": {
+    "c": "Lão Rom",
+    "t": "Felt này. Thu dọn đồ đạc rồi rời khỏi khu ổ chuột ngay đi."
+  },
+  "42": {
+    "c": "Felt",
+    "t": "…Hả!?"
+  },
+  "43": {
+    "c": "Lão Rom",
+    "t": "Chẳng mấy chốc vệ binh cũng sẽ lần tới đây thôi. Lúc đó thì muộn rồi. Tranh thủ lúc này trốn ra ngoài Vương đô đi."
+  },
+  "44": {
+    "c": "Felt",
+    "t": "Đ-đùa dai vừa thôi. Sao tôi lại phải bỏ trốn chứ. Chuyện đó tôi không đời nào chịu…"
+  },
+  "45": {
+    "c": "Lão Rom",
+    "t": "Ta cũng muốn đi cùng lắm, nhưng vóc dáng ta quá dễ bị chú ý. Thế nên…"
+  },
+  "46": {
+    "c": "Subaru",
+    "t": "Hử?"
+  },
+  "47": {
+    "c": "Lão Rom",
+    "t": "Thằng nhóc, đi cùng với Felt giùm ta. Giao phó cho chú mày được không?"
+  },
+  "48": {
+    "c": "Subaru",
+    "t": "T-tôi ư…? Thì chuyện này cũng có phần lỗi của tôi. Nếu được chuộc lỗi thì…"
+  },
+  "49": {
+    "c": "Felt",
+    "t": "Này, đừng tự quyết định thế chứ! Lôi cả anh trai vào cuộc nữa, giải thích rõ ràng cho tôi đi!!"
+  },
+  "50": {
+    "c": "Lão Rom",
+    "t": "Không có thời gian kể chi tiết đâu. Có gì to tát đâu, ráng chịu đến khi chuyện lắng xuống thôi."
+  },
+  "209": {
+    "c": "Felt",
+    "t": "—!? Chậc! Đi lối này, anh trai!"
+  },
+  "210": {
+    "c": "Subaru",
+    "t": "Hả!? S-sao tự dưng lại…!?"
+  },
+  "211": {
+    "t": "Con hẻm ở thị trấn cảng · Ban ngày"
+  },
+  "212": {
+    "c": "Subaru",
+    "t": "Này, Felt! Tự dưng làm gì thế… ưm!"
+  },
+  "213": {
+    "c": "Felt",
+    "t": "Suỵt! Im lặng nào. Nghe rõ chưa? Đừng có làm ầm lên đấy."
+  },
+  "214": {
+    "c": "Felt",
+    "t": "Từ đây nhìn ra đằng kia xem. Đừng thò đầu ra quá nhé."
+  },
+  "216": {
+    "c": "Subaru",
+    "t": "Bộ đồ đó…! Chẳng lẽ kỵ sĩ tìm tới tận đây sao…?"
+  },
+  "217": {
+    "c": "Felt",
+    "t": "Ừ, xem ra là thế rồi. Chăm chỉ làm việc ghê nhỉ."
+  },
+  "218": {
+    "c": "Felt",
+    "t": "Tệ hơn nữa, gã tóc đỏ đó nổi tiếng lắm ở Vương đô đấy."
+  },
+  "219": {
+    "c": "Felt",
+    "t": "Chắc là “Kiếm Thánh” rồi."
+  },
+  "220": {
+    "c": "Subaru",
+    "t": "K-“Kiếm Thánh” á… Nghe cái danh hiệu thôi đã thấy nguy hiểm rồi."
+  },
+  "221": {
+    "c": "Subaru",
+    "t": "Thứ gã đó cầm là lệnh truy nã Felt à… Hết hy vọng chuyện gã đi công tác khác rồi."
+  },
+  "222": {
+    "c": "Felt",
+    "t": "Cất công trốn khỏi Vương đô mà tới tận đây lại đụng ngay “Kiếm Thánh” sao…?"
+  },
+  "223": {
+    "c": "Felt",
+    "t": "Chết tiệt! Thật sự tôi đã làm cái quái gì cơ chứ!"
+  },
+  "224": {
+    "c": "Felt",
+    "t": "Nghe đã đấy chứ. Có thứ gì làm tôi ngạc nhiên được thì cứ tới hết đi."
+  },
+  "225": {
+    "c": "Felt",
+    "t": "Đương nhiên rồi. Anh trai đâu cần phải đi theo tôi nữa."
+  },
+  "226": {
+    "c": "Felt",
+    "t": "Tôi biết thế quái nào được… Dù sao thì cũng không thể chủ quan."
+  },
+  "227": {
+    "c": "Lão Rom",
+    "t": "Không, nghĩ tới tầm quan trọng của chuyện này thì chẳng có gì lạ đâu."
+  },
+  "228": {
+    "c": "Lão Rom",
+    "t": "Nói nghe như thể ta bóc lột chú mày vậy. Nếu không thích thì cứ đi chỗ khác cũng được."
+  },
+  "12596": {
+    "c": "Subaru",
+    "t": "Hả? Thứ gì to…?"
+  }
+}

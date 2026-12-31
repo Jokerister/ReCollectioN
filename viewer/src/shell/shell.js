@@ -1110,7 +1110,7 @@ export class Shell {
       const primaryBtns = [
         menuBtn(t('shell_home_chapters'), 'book', () => this.show('story')),
         menuBtn(t('shell_load'), 'load', () => this.openSaves('load')),
-        menuBtn(localLabel('Персонаж', 'Character', 'キャラ', 'Personaje','Personnage','Personagem'), 'chara', () => this.show('chara')),
+        menuBtn(localLabel('Персонаж', 'Character', 'キャラ', 'Personaje','Personnage','Personagem','Nhân vật'), 'chara', () => this.show('chara')),
       ];
       let exitBtn = null;
       if (desktopWindow) {
@@ -1431,7 +1431,7 @@ export class Shell {
   }
   chapterLabel(ch) {
     if (ch.id === 0) return t('shell_prologue_short');
-    if (['fr', 'pt'].includes(getLang()) && ch.name && tr(ch.name) !== ch.name) {
+    if (getLang() !== 'ja' && ch.name && tr(ch.name) !== ch.name) {
       const title = tr(ch.name).replace(/\s*\([^)]*\)$/, '');
       return this.isEvent(ch) ? title : title.split(/\s*:\s*/)[0];
     }
@@ -1441,7 +1441,7 @@ export class Shell {
   // the chapter's full title: 第N章 and its name, or the name as it is for chapters that are not numbered (新章4 名探偵スバル)
   chapterTitle(ch) {
     if (ch.id === 0) return t('shell_prologue');
-    if (['fr', 'pt'].includes(getLang()) && tr(ch.name) !== ch.name) return tr(ch.name);
+    if (getLang() !== 'ja' && tr(ch.name) !== ch.name) return tr(ch.name);
     return /^第\d+章/.test(ch.name) ? `${this.chapterLabel(ch)}  ${tr(ch.name.replace(/^第\d+章\s*/, ''))}` : tr(ch.name);
   }
   sectionLabel(s) {
@@ -1646,9 +1646,11 @@ export class Shell {
         if (parts.length) {
           const b = new PIXI.Container();
           b.position.set(0, -108);
-          const pill = new PIXI.Graphics().beginFill(0x281e46, 0.88).lineStyle(2, 0xb8a2ff, 0.85).drawRoundedRect(-110, -16, 220, 32, 16).endFill();
-          b.addChild(pill);
-          labelAt(b, parts.join('  '), 0, -1, { size: 20, color: '#f0eaff', w: 212, font: 'B' });
+          const lbl = labelAt(b, parts.join('  '), 0, -1, { size: 20, color: '#f0eaff', w: 358, min: 14, font: 'B' });
+          const textW = lbl.tmp.rows.reduce((m, r) => Math.max(m, r.width || 0), 0);
+          const pw = Math.min(390, Math.max(220, Math.ceil(textW + 32)));
+          const pill = new PIXI.Graphics().beginFill(0x281e46, 0.88).lineStyle(2, 0xb8a2ff, 0.85).drawRoundedRect(-pw / 2, -16, pw, 32, 16).endFill();
+          b.addChildAt(pill, 0);
           face.addChild(b);
         }
       }
@@ -1878,9 +1880,9 @@ export class Shell {
     labelAt(head, this.chapterTitle(ch), 0, -50, { size: 40, color: '#eff4f6', w: wide ? 1060 : 920 });
     // each count with a crown once it is full (ic_complete)
     const row = (title, n, max, y) => {
-      labelAt(head, title, -449 + 150, y, { size: 32, color: '#b6adbc', w: 300, align: 'left', font: 'DB' });
-      labelAt(head, `${n}/${max}`, -139.3 + 136, y, { size: 32, color: n === max && max ? '#34ffdb' : '#b6adbc', w: 272, align: 'left', font: 'DB' });
-      if (max && n === max) head.addChild(imgAt('ic_complete', 30, y - 2, 42, 29));
+      labelAt(head, title, -449 + 180, y, { size: 32, color: '#b6adbc', w: 360, align: 'left', font: 'DB' });
+      labelAt(head, `${n}/${max}`, -72 + 90, y, { size: 32, color: n === max && max ? '#34ffdb' : '#b6adbc', w: 180, align: 'left', font: 'DB' });
+      if (max && n === max) head.addChild(imgAt('ic_complete', 120, y - 2, 42, 29));
     };
     row(t('adv_section_chart_txt_chapter_end'), ends.filter(cleared).length, ends.length, 22);
     row(t('adv_section_chart_txt_complete_num'), secs.filter(cleared).length, secs.length, 61);
@@ -2433,7 +2435,7 @@ export class Shell {
     stateTag.position.set(x0+252,PREVIEW_TOP+PREVIEW_H-57)
     f.addChild(stateTag)
     let draftBg=null
-    const apply=commonButton(localLabel('Применить','Apply','適用','Aplicar','Appliquer','Aplicar'),()=>{
+    const apply=commonButton(localLabel('Применить','Apply','適用','Aplicar','Appliquer','Aplicar','Áp dụng'),()=>{
       if(draftBg==null)return
       settings.homeBg=draftBg;saveSettings();draftBg=null;apply.visible=false
     },{kind:'purple',w:220,h:80,size:31})
@@ -2447,7 +2449,7 @@ export class Shell {
     const setPreview = async (id, react = false, voice = false) => {
       previewId = id;
       stateTag.removeChildren().forEach(c=>c.destroy({children:true}))
-      crystal(stateTag,436,72,current===id?t('menu_home_character_setting'):localLabel('Предпросмотр','Preview','プレビュー','Vista previa','Aperçu','Visualizar'),32,current===id)
+      crystal(stateTag,436,72,current===id?t('menu_home_character_setting'):localLabel('Предпросмотр','Preview','プレビュー','Vista previa','Aperçu','Visualizar','Xem trước'),32,current===id)
       if (voice) this.stopHomeVoice();
       const chara = getCharacter(id);
       const models = await this.homeModels(chara);
@@ -2698,10 +2700,10 @@ export class Shell {
     const GX_FULL = x0 + 44, GW_FULL = w - 88 - 26;
 
     const tabs = [
-      { id: 'cards', label: localLabel('Карты', 'Cards', 'カード', 'Cartas','Cartes','Cartas') },
-      { id: 'memory', label: localLabel('Кристаллы', 'Crystals', '記憶結晶', 'Cristales','Cristaux','Cristais') },
-      { id: 'favs', label: localLabel('Избранное', 'Favorites', 'お気に入り', 'Favoritas','Favoris','Favoritos') },
-      { id: 'bgm', label: '♫ ' + localLabel('Музыка', 'Music', 'BGM', 'Música','Musique','Música') },
+      { id: 'cards', label: localLabel('Карты', 'Cards', 'カード', 'Cartas','Cartes','Cartas','Thẻ bài') },
+      { id: 'memory', label: localLabel('Кристаллы', 'Crystals', '記憶結晶', 'Cristales','Cristaux','Cristais','Tinh thể') },
+      { id: 'favs', label: localLabel('Избранное', 'Favorites', 'お気に入り', 'Favoritas','Favoris','Favoritos','Yêu thích') },
+      { id: 'bgm', label: '♫ ' + localLabel('Музыка', 'Music', 'BGM', 'Música','Musique','Música','Nhạc') },
     ];
     const tabBar = new PIXI.Container();
     f.addChild(tabBar);
@@ -2837,7 +2839,7 @@ export class Shell {
           : allPictures.filter(it => this.favs.has(it.kind + it.id));
 
       const pills = [
-        { r: 0, label: localLabel('Все', 'All', 'すべて', 'Todas','Tout','Todos') },
+        { r: 0, label: localLabel('Все', 'All', 'すべて', 'Todas','Tout','Todos','Tất cả') },
         { r: 1, label: '★' },
         { r: 2, label: '★★' },
         { r: 3, label: '★★★' },
@@ -2860,8 +2862,8 @@ export class Shell {
       const items = sourceItems.filter(it => !rare || it.rarity === rare);
       if (!items.length) {
         const emptyMsg = tab === 'favs' && !sourceItems.length
-          ? localLabel('Пока нет избранных карт (нажмите ♡ при просмотре)', 'No favorites yet (tap ♡ when viewing a card)', 'お気に入りはまだありません', 'Aún no hay favoritas (pulsa ♡ al ver una carta)','Aucun favori pour l\'instant (appuie sur ♡ en voyant une carte)','Nenhum favorito ainda (toque em ♡ ao visualizar uma carta)')
-          : localLabel('Нет совпадений', 'No matches', '該当なし', 'Sin resultados','Aucun résultat','Nenhum resultado');
+          ? localLabel('Пока нет избранных карт (нажмите ♡ при просмотре)', 'No favorites yet (tap ♡ when viewing a card)', 'お気に入りはまだありません', 'Aún no hay favoritas (pulsa ♡ al ver una carta)','Aucun favori pour l\'instant (appuie sur ♡ en voyant une carte)','Nenhum favorito ainda (toque em ♡ ao visualizar uma carta)','Chưa có thẻ yêu thích (chạm ♡ khi xem thẻ)')
+          : localLabel('Нет совпадений', 'No matches', '該当なし', 'Sin resultados','Aucun résultat','Nenhum resultado','Không có kết quả');
         labelAt(filters, emptyMsg, GW / 2, 220, { size: 32, color: '#605373', w: GW - 40, wrap: true });
       }
       const COLS = isCards ? 3 : (wide ? 5 : narrow ? 3 : 4);
@@ -2962,7 +2964,7 @@ export class Shell {
     const $ = q => el.querySelector(q);
     const imgEl = $('img');
     const fav=document.createElement('button')
-    fav.className='pv-fav';fav.title=localLabel('Избранное','Favorites','お気に入り','Favoritas','Favoris','Favoritos')
+    fav.className='pv-fav';fav.title=localLabel('Избранное','Favorites','お気に入り','Favoritas','Favoris','Favoritos','Yêu thích')
     $('.pv-bar').prepend(fav)
     this.favs??=new Set(settings.favPictures||[])
     const mark=()=>{const it=items[k];fav.textContent=this.favs.has(it.kind+it.id)?'♥':'♡'}
@@ -3255,7 +3257,8 @@ export class Shell {
       }, { kind: active ? 'purple' : 'white', w: 236, h: 66, size: 28 });
       const col = i % 3;
       const row = Math.floor(i / 3);
-      b.position.set((col - 1) * 254, y + 34 + row * 78);
+      const rowCount = Math.min(3, LANGS.length - row * 3);
+      b.position.set((col - (rowCount - 1) / 2) * 254, y + 34 + row * 78);
       body.addChild(b);
     });
     y += Math.ceil(LANGS.length / 3) * 78 + 26;
@@ -3989,7 +3992,7 @@ function crystal(face,w,h,text,size=34,on=false){
   l.view.position.set(10-w/2,3-h/2);face.addChild(l.view)
   return face
 }
-function localLabel(ru,en,ja,es,fr,pt){return ({ru,en,ja,es,fr,pt})[getLang()]||en}
+function localLabel(ru,en,ja,es,fr,pt,vi){return ({ru,en,ja,es,fr,pt,vi})[getLang()]||en}
 
 function diamond(x,y,r){
  const g=new PIXI.Graphics().lineStyle(3,0xe4ceff).beginFill(0x684899).drawPolygon([-r,0,0,-r,r,0,0,r]).endFill()

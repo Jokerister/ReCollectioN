@@ -1,0 +1,676 @@
+{
+  "1": {
+    "t": "Thắng Elsa — người đã đưa ra hai mươi đồng thánh kim — trong cuộc thương lượng, Subaru giành được quyền mua huy hiệu. Với cậu, Elsa liền…"
+  },
+  "2": {
+    "t": "Kho đồ trộm — Chiều tà"
+  },
+  "3": {
+    "c": "Subaru",
+    "t": "Nhắc mới nhớ, người đặt hàng… nghĩa là Elsa-san cũng chỉ làm theo lời nhờ thôi à?"
+  },
+  "4": {
+    "c": "Elsa",
+    "t": "Đúng là vậy. Người muốn có nó là vị khách đặt hàng kia. …Chẳng lẽ cậu cũng làm cùng nghề?",
+    "b": [
+      [
+        "Đùa cợt",
+        "Cùng nghề với tôi thì nghĩa là thất nghiệp đấy!"
+      ],
+      [
+        "Khuyên nhủ",
+        "Không phải, nhưng tôi khuyên thật lòng. Cô nên cắt đứt với gã thuê người đi trộm đồ đi."
+      ]
+    ]
+  },
+  "5": {
+    "c": "Elsa",
+    "t": "Hừm, thất nghiệp à… Vậy sao cậu lại có trong tay thứ đắt giá tới thế?"
+  },
+  "6": {
+    "c": "Subaru",
+    "t": "Ch-chuyện của tôi thì quan trọng gì chứ…"
+  },
+  "7": {
+    "c": "Elsa",
+    "t": "……"
+  },
+  "8": {
+    "c": "Lão Rom",
+    "t": "Dù sao thì thương lượng xong rồi. Hôm nay đóng cửa ở đây thôi.",
+    "b": [
+      [
+        "Hùa theo",
+        "Ừ! Cảm ơn đã làm trung gian nhé, lão Rom!"
+      ],
+      [
+        "Bắt bẻ",
+        "Hả? Ông mới mở cửa lúc nãy thôi mà?"
+      ]
+    ]
+  },
+  "9": {
+    "c": "Lão Rom",
+    "t": "Khỏi cảm ơn. Nào, mau về cả đi."
+  },
+  "10": {
+    "c": "Elsa",
+    "t": "Ông lão đã nói vậy rồi thì tôi cũng xin phép về đây. Mọi người vất vả rồi."
+  },
+  "11": {
+    "c": "Felt",
+    "t": "Xin lỗi chị nhé, nhưng vận may của tôi đang lên đỉnh quá! Thời của tôi cuối cùng cũng tới rồi chăng?"
+  },
+  "12": {
+    "c": "Elsa",
+    "t": "…Phải rồi, cậu lấy được huy hiệu đó rồi thì định làm gì?",
+    "b": [
+      [
+        "Trả ơn",
+        "Nếu phải nói thì… chắc kiểu như để trả ơn?"
+      ],
+      [
+        "Không phải cho mình",
+        "Thật ra tôi cũng chẳng phải muốn giữ nó cho riêng mình đâu."
+      ]
+    ]
+  },
+  "13": {
+    "c": "Elsa",
+    "t": "…Trả ơn à? Tôi muốn nghe kỹ thêm chút nữa."
+  },
+  "14": {
+    "c": "Subaru",
+    "t": "Chẳng có gì to tát đâu."
+  },
+  "15": {
+    "c": "Subaru",
+    "t": "Tôi chỉ muốn tìm chủ nhân cũ rồi trả lại thôi. Đơn giản vậy."
+  },
+  "16": {
+    "c": "Elsa",
+    "t": "…Vậy à. Ra là thế."
+  },
+  "17": {
+    "t": "Ngay khi Subaru nói muốn trả lại huy hiệu cho chủ cũ, bầu không khí quanh Elsa thay đổi hẳn…"
+  },
+  "18": {
+    "t": "Kho đồ trộm — Chiều tà"
+  },
+  "19": {
+    "c": "Elsa",
+    "t": "…Cậu có liên quan tới họ nhỉ."
+  },
+  "20": {
+    "c": "???",
+    "t": "Hyaaaaa!!"
+  },
+  "21": {
+    "c": "Subaru",
+    "t": "Hự!"
+  },
+  "22": {
+    "c": "Subaru",
+    "t": "C-cái gì? Có chuyện gì thế? Như vừa bị thứ gì húc văng đi…"
+  },
+  "23": {
+    "c": "Mimi",
+    "t": "Anh trai ơi, nguy quá trời! Ngàn cân treo sợi tóc! Mười sợi tóc luôn!"
+  },
+  "24": {
+    "c": "Subaru",
+    "t": "Mimi? Sao em lại ở đây? Không phải về rồi à…"
+  },
+  "25": {
+    "c": "Elsa",
+    "t": "Ồ, có kẻ phá đám mất rồi."
+  },
+  "26": {
+    "c": "Subaru",
+    "t": "Hả? Dao…? Ngàn cân treo sợi tóc, là sao? Hả?"
+  },
+  "27": {
+    "c": "Ricardo",
+    "t": "Đã bảo đừng có ngẩn người ra thế nữa, anh bạn! Muốn chết hả đồ ngốc!"
+  },
+  "28": {
+    "c": "Subaru",
+    "t": "Cả Ricardo nữa? L-là sao vậy!"
+  },
+  "29": {
+    "c": "Mimi",
+    "t": "Anh trai mà để Mimi tới chậm chút nữa là bị cắt đôi! Chia nửa người luôn đó!"
+  },
+  "30": {
+    "c": "Elsa",
+    "t": "Tôi đâu làm chuyện thô bạo thế. Chỉ rạch mở bụng chút thôi…"
+  },
+  "31": {
+    "c": "Subaru",
+    "t": "…!?"
+  },
+  "32": {
+    "c": "Felt",
+    "t": "Con kia! Tự dưng cô định làm gì thế hả!!"
+  },
+  "33": {
+    "c": "Elsa",
+    "t": "Định làm gì à, nhìn là biết rồi mà."
+  },
+  "34": {
+    "c": "Lão Rom",
+    "t": "Dừng lại đi Felt! Ả ta không phải người thường đâu!"
+  },
+  "35": {
+    "c": "Ricardo",
+    "t": "Ông lão nói đúng đấy! Cô nhóc đừng chen vào linh tinh, cứ giao cho tụi ta!"
+  },
+  "36": {
+    "c": "Ricardo",
+    "t": "Mà công nhận trực giác của Mimi vẫn chuẩn ghê!"
+  },
+  "37": {
+    "c": "Ricardo",
+    "t": "Nếu chỉ có mình tôi thì đã không quay lại rồi. Chị gái à, gặp phải Mimi đúng là xui cho chị rồi đấy!"
+  },
+  "38": {
+    "c": "Mimi",
+    "t": "Hừm, oai chưa!"
+  },
+  "39": {
+    "c": "Ricardo",
+    "t": "Thế đấy! Tuy chẳng hiểu rõ lắm nhưng thấy anh bạn gặp nguy nên tụi tôi tới giúp một tay đây!!"
+  },
+  "40": {
+    "c": "Mimi",
+    "t": "Mimi tới cứu đây! Trả ơn vụ đồ ăn luôn!!"
+  },
+  "41": {
+    "c": "Subaru",
+    "t": "Kh-khoan đã! Được giúp thì tôi mừng lắm nhưng mà! Ả ta—"
+  },
+  "42": {
+    "c": "Ricardo",
+    "t": "Khỏi lo. Cả tôi lẫn Mimi đều từng xông pha sinh tử nhiều rồi!"
+  },
+  "43": {
+    "c": "Elsa",
+    "t": "…Hư hư, thu hoạch bất ngờ."
+  },
+  "44": {
+    "c": "Elsa",
+    "t": "Một người chó to lớn và một người mèo nhỏ bé. Ruột gan bên trong ai cũng thú vị lắm đây."
+  },
+  "45": {
+    "c": "Ricardo",
+    "t": "Nghe hay đấy! Lên thôi Mimi!!"
+  },
+  "46": {
+    "c": "Mimi",
+    "t": "Rõ luôn!"
+  },
+  "48": {
+    "c": "Elsa",
+    "t": "Khự!!"
+  },
+  "49": {
+    "c": "Ricardo",
+    "t": "Hự!!"
+  },
+  "50": {
+    "c": "Ricardo",
+    "t": "Chỗ này để tụi tôi lo! Mấy người mau chạy đi!!"
+  },
+  "51": {
+    "t": "Subaru bị Elsa tập kích. Cảm nhận được biến cố, Mimi và Ricardo vội lao tới trực diện đối đầu với ả."
+  },
+  "52": {
+    "t": "Kho đồ trộm — Chiều tà"
+  },
+  "53": {
+    "c": "Lão Rom",
+    "t": "Felt! Cháu còn đứng đó làm gì! Chạy mau đi!"
+  },
+  "54": {
+    "c": "Felt",
+    "t": "Nhưng lão Rom! Sao bỏ mặc mỗi hai người kia ở lại được…"
+  },
+  "55": {
+    "c": "Lão Rom",
+    "t": "Bọn ta làm được gì chứ! Ở đây chỉ tổ vướng chân thôi!"
+  },
+  "56": {
+    "c": "Lão Rom",
+    "t": "Họ phải che chắn cho bọn ta nên không đánh hết sức được! Rời khỏi đây mới là cách khôn ngoan!"
+  },
+  "57": {
+    "c": "Felt",
+    "t": "Khự…! Khốn kiếp! Con nhỏ áo đen kia! Tao tuyệt đối không tha đâu!"
+  },
+  "58": {
+    "c": "Felt",
+    "t": "Hai người cũng đừng có chết đấy!"
+  },
+  "59": {
+    "c": "Ricardo",
+    "t": "Ừ! Khỏi khách sáo, mau chạy đi!"
+  },
+  "60": {
+    "c": "Elsa",
+    "t": "Nghĩ tôi để yên cho chạy à?"
+  },
+  "61": {
+    "c": "Ricardo",
+    "t": "Đó là câu của bên này đấy!"
+  },
+  "62": {
+    "c": "Elsa",
+    "t": "Ôi chao, khỏe ghê nhỉ."
+  },
+  "63": {
+    "c": "Ricardo",
+    "t": "Anh bạn nữa! Đừng đứng đực ra đó, mau chạy đi!!"
+  },
+  "64": {
+    "c": "Subaru",
+    "t": "Ừ-ừ! Đương nhiên— hả?"
+  },
+  "65": {
+    "c": "Subaru",
+    "t": "Chân mình, đầu gối cứ run bần bật…"
+  },
+  "66": {
+    "c": "Elsa",
+    "t": "Hự—!"
+  },
+  "67": {
+    "c": "Subaru",
+    "t": "Oáiii!!"
+  },
+  "68": {
+    "c": "Mimi",
+    "t": "Anh trai ơi, nguy quá trời ơi!!"
+  },
+  "69": {
+    "c": "Subaru",
+    "t": "Su-suýt chết…! Vừa rồi mà không ngã thì…!"
+  },
+  "70": {
+    "c": "Ricardo",
+    "t": "Gặp may thoát chết rồi đấy. Nhưng mà—"
+  },
+  "71": {
+    "c": "Elsa",
+    "t": "Phải. Lần sau tôi không trượt nữa đâu."
+  },
+  "72": {
+    "c": "Ricardo",
+    "t": "Biết ngay mà… vậy tôi không thể để cô ra tay nữa đâu."
+  },
+  "73": {
+    "c": "Mimi",
+    "t": "Đoàn trưởng! Phối hợp rồi cho nổ BÙM luôn nhé?"
+  },
+  "74": {
+    "c": "Ricardo",
+    "t": "Biết rồi! Đùa dai ở chỗ này thì tiểu thư mắng cho tơi bời mất!"
+  },
+  "75": {
+    "c": "Ricardo",
+    "t": "Anh bạn đừng cử động linh tinh, cứ ngoan ngoãn ngồi đó xem đi!"
+  },
+  "76": {
+    "c": "Subaru",
+    "t": "Ừ-ừ…"
+  },
+  "77": {
+    "c": "Ricardo",
+    "t": "Thế thì, Mimi!"
+  },
+  "78": {
+    "c": "Mimi",
+    "t": "Rõ rồi ạ!"
+  },
+  "79": {
+    "c": "Ricardo",
+    "t": "Grrrrr—!!"
+  },
+  "80": {
+    "t": "Đòn đánh kèm tiếng gầm của Ricardo xé gió lao tới, dồn ép Elsa đang uyển chuyển né tránh. Nhưng Elsa lại khẽ mỉm cười."
+  },
+  "81": {
+    "c": "Elsa",
+    "t": "Tuy thô ráp nhưng nhanh nhẹn và không có sơ hở — anh tuyệt vời lắm."
+  },
+  "82": {
+    "c": "Ricardo",
+    "t": "Khen thế tôi cũng chỉ tặng lại được máu me thôi đấy!"
+  },
+  "83": {
+    "c": "Elsa",
+    "t": "Ồ? Chẳng biết là máu của ai nhỉ?"
+  },
+  "84": {
+    "c": "Ricardo",
+    "t": "Còn phải hỏi!!"
+  },
+  "85": {
+    "t": "Kiếm khí cuộn trào, đồ đạc và hàng trộm cắp trong kho liên tục vỡ vụn. Trận chiến càng lúc càng dữ dội—!"
+  },
+  "86": {
+    "c": "Subaru",
+    "t": "…!? Tr-trận chiến gì thế này…! Cứ như bão tố vậy…!"
+  },
+  "87": {
+    "c": "Mimi",
+    "t": "Anh trai đừng thò mặt ra nhiều nhé. Bị cuốn vào là nát vụn luôn đấy!"
+  },
+  "88": {
+    "c": "Subaru",
+    "t": "X-xin lỗi…! Nhưng em ở đây có sao không đấy?"
+  },
+  "89": {
+    "c": "Mimi",
+    "t": "Giờ không cản đường là tốt nhất. Đoàn trưởng đang bận lắm!"
+  },
+  "90": {
+    "c": "Mimi",
+    "t": "Nhưng sắp tới rồi… ưm…"
+  },
+  "91": {
+    "t": "Mimi khẽ gầm gừ, nheo mắt tập trung dõi theo trận chiến giữa Ricardo và Elsa."
+  },
+  "92": {
+    "t": "Và ngay khoảnh khắc đòn đánh của Ricardo đập nát mặt sàn, khiến Elsa bật nhảy lùi lại thật xa."
+  },
+  "93": {
+    "c": "Ricardo",
+    "t": "Ngay lúc này, Mimi! Quất đi!!"
+  },
+  "94": {
+    "c": "Mimi",
+    "t": "Lên nàooo!"
+  },
+  "95": {
+    "t": "Ngay sau tiếng gầm của Ricardo, cây trượng của Mimi bắn ra một tia sáng trắng chói lòa."
+  },
+  "96": {
+    "c": "Elsa",
+    "t": "…!?"
+  },
+  "97": {
+    "t": "Ánh sáng trắng nuốt chửng lấy Elsa. Tiếp theo đó là một vụ nổ dữ dội—"
+  },
+  "98": {
+    "t": "Ricardo giao tranh ác liệt với Elsa. Ngay trước mắt Subaru, Ma Pháp của Mimi nổ tung ngay trên người ả."
+  },
+  "99": {
+    "t": "Kho đồ trộm — Đêm"
+  },
+  "100": {
+    "t": "Khi ánh sáng tan biến, bóng dáng của Elsa đã không còn dấu vết."
+  },
+  "101": {
+    "c": "Subaru",
+    "t": "Đ-đỉnh quá…!"
+  },
+  "102": {
+    "c": "Subaru",
+    "t": "Quá đỉnh luôn! Hai người giỏi khủng khiếp! Giỏi tới mức tôi cạn vốn từ luôn rồi!"
+  },
+  "103": {
+    "c": "Ricardo",
+    "t": "À thì cũng hơi sát nút đấy!"
+  },
+  "104": {
+    "c": "Ricardo",
+    "t": "Nhưng đối thủ ghê thật. Một phần cũng vì phải che cho anh bạn, nguy hiểm phết!"
+  },
+  "105": {
+    "c": "Ricardo",
+    "t": "Định trả ơn giúp Mimi thôi mà chơi lớn thế này đây! Gahahaha!!"
+  },
+  "106": {
+    "c": "Mimi",
+    "t": "Gahahahaha! Mimi cố hết sức luôn! Hoàn thành xuất sắc!"
+  },
+  "107": {
+    "c": "Subaru",
+    "t": "Ừ, nhờ hai người mà tôi giữ được mạng đấy. Không có hai người chẳng biết ra sao nữa."
+  },
+  "108": {
+    "c": "Mimi",
+    "t": "Oa! Mimi giỏi ghê!"
+  },
+  "109": {
+    "c": "Ricardo",
+    "t": "Mà có vẻ quậy hơi quá tay rồi nhỉ. Ngại với hai ông cháu kia thật."
+  },
+  "110": {
+    "c": "Subaru",
+    "t": "Thì cứ nghĩ còn người là còn của thôi…"
+  },
+  "111": {
+    "c": "Subaru",
+    "t": "Cơ mà tan hoang thế này, tìm lại huy hiệu cũng vất vả lắm đây."
+  },
+  "112": {
+    "t": "Đúng khoảnh khắc cậu vừa đưa mắt nhìn quanh."
+  },
+  "113": {
+    "c": "Subaru",
+    "t": "…Á?"
+  },
+  "114": {
+    "t": "Anh trai ơi!!"
+  },
+  "115": {
+    "t": "Trong chớp mắt cậu không hiểu chuyện gì xảy ra. Vừa thấy một cảm giác nóng rực lướt qua bụng, đôi chân đã bủn rủn mất sức."
+  },
+  "116": {
+    "c": "Elsa",
+    "t": "Hihi, tiếc quá nhỉ. Vẫn còn quá sớm để thở phào?"
+  },
+  "117": {
+    "c": "Subaru",
+    "t": "A… E-Elsa…?"
+  },
+  "118": {
+    "c": "Elsa",
+    "t": "Ừ, đúng rồi. Tôi vừa khẽ rạch mở bụng cậu."
+  },
+  "119": {
+    "t": "Ngay khi nghe câu đó, cơn đau tuyệt vọng ập tới."
+  },
+  "120": {
+    "c": "Subaru",
+    "t": "Á, hự, gaaaa—!!"
+  },
+  "121": {
+    "c": "Ricardo",
+    "t": "Anh bạn! Chết tiệt, ngươi là thứ quái gì thế! Trúng trọn một đòn của Mimi rồi cơ mà!"
+  },
+  "122": {
+    "c": "Subaru",
+    "t": "A… aa, a… hự!"
+  },
+  "123": {
+    "c": "Subaru",
+    "t": "(Cái gì thế này? Máu à? Tất cả… đều là máu của mình sao?)"
+  },
+  "124": {
+    "c": "Subaru",
+    "t": "(Không, không ổn đâu? Chảy nhiều thế này thì ch…)"
+  },
+  "125": {
+    "c": "Subaru",
+    "t": "Khụ… ọc, ọc… phụt!!"
+  },
+  "126": {
+    "c": "Elsa",
+    "t": "Ma Pháp vừa rồi à? Ừ, mạnh thật. Nhưng tiếc là áo choàng của tôi có gài thuật thức đỡ được một đòn Ma Pháp."
+  },
+  "127": {
+    "c": "Elsa",
+    "t": "Hơi nặng lại khó cử động chút, nhưng phòng lúc thế này nên mặc theo quả là đúng đắn nhỉ?"
+  },
+  "128": {
+    "c": "Subaru",
+    "t": "Gự, a, ư… ôồ… khụ!!"
+  },
+  "129": {
+    "c": "Elsa",
+    "t": "Ôi chao, trông đau đớn ghê."
+  },
+  "130": {
+    "c": "Subaru",
+    "t": "(Đau, đau, đau quá—)"
+  },
+  "131": {
+    "c": "Elsa",
+    "t": "Đau sao?"
+  },
+  "132": {
+    "c": "Subaru",
+    "t": "(Đau… không, hết đau rồi?)"
+  },
+  "133": {
+    "c": "Elsa",
+    "t": "Khổ sở lắm à? Đớn đau lắm à? Buồn lắm à?"
+  },
+  "134": {
+    "c": "Elsa",
+    "t": "Có muốn chết quách đi không?"
+  },
+  "135": {
+    "c": "Subaru",
+    "t": "(Chết à? Chết rồi sao? Vẫn còn sống? Bao giờ chết? Bao giờ chết—?)"
+  },
+  "136": {
+    "c": "Ricardo",
+    "t": "Anh bạn! Đừng có nghe ả ta nói!"
+  },
+  "137": {
+    "c": "Mimi",
+    "t": "Anh trai ơi!!"
+  },
+  "138": {
+    "c": "Elsa",
+    "t": "Từ từ, từ từ, chậm rãi thôi…"
+  },
+  "139": {
+    "c": "Subaru",
+    "t": "(Sợ quá, sợ quá, sợ quá, sợ quá, sợ quá—)"
+  },
+  "140": {
+    "c": "Elsa",
+    "t": "Đúng rồi, hơi ấm cứ thế mất dần đi…"
+  },
+  "141": {
+    "c": "Subaru",
+    "t": "Chết mất chết mất chết mất chết mất chết mất chết mất chết mất"
+  },
+  "142": {
+    "c": "Elsa",
+    "t": "Dần dần lạnh lẽo đi…"
+  },
+  "143": {
+    "c": "Subaru",
+    "t": "(…A, chết rồi.)"
+  },
+  "144": {
+    "t": "Trước sạp trái cây — Trưa"
+  },
+  "145": {
+    "c": "Chủ sạp đáo",
+    "t": "Sao thế, anh bạn. Tự dưng ngẩn mặt ra thế."
+  },
+  "146": {
+    "c": "Subaru",
+    "t": "……"
+  },
+  "147": {
+    "c": "Chủ sạp đáo",
+    "t": "Này, anh bạn? Ổn không đấy?"
+  },
+  "148": {
+    "c": "Subaru",
+    "t": "Chẳng hiểu cái quái gì nữa…"
+  },
+  "149": {
+    "c": "Subaru",
+    "t": "Hí…!"
+  },
+  "150": {
+    "c": "Chủ sạp đáo",
+    "t": "Ổn không thế, anh bạn. Chú không lấy tiền đâu. Trước hết cầm đi. Nước với quả đáo."
+  },
+  "151": {
+    "c": "Subaru",
+    "t": "……"
+  },
+  "152": {
+    "c": "Subaru",
+    "t": "(Rốt cuộc chuyện gì đang xảy ra thế này…)"
+  },
+  "154": {
+    "c": "Subaru",
+    "t": "Khoan—"
+  },
+  "155": {
+    "c": "Subaru",
+    "t": "Ch-chờ đã… chờ tôi với… làm ơn, chờ chút…"
+  },
+  "156": {
+    "c": "Subaru",
+    "t": "Chờ tôi với, Satella—!"
+  },
+  "157": {
+    "c": "Cô gái tóc bạc",
+    "t": "……"
+  },
+  "158": {
+    "c": "Subaru",
+    "t": "Đừng có lờ tôi đi mà. Tôi sai rồi, lỗi do tôi bỏ đi rồi không nghe lời cô."
+  },
+  "159": {
+    "c": "Subaru",
+    "t": "Nhưng tôi cũng cố hết sức rồi. Sau đó tôi còn tới cả kho đồ trộm. Mà không gặp được…"
+  },
+  "160": {
+    "c": "Subaru",
+    "t": "Xin lỗi vì toàn nói chuyện của mình. …Nhưng thấy cô bình an là tốt rồi, Satella."
+  },
+  "161": {
+    "c": "Cô gái tóc bạc",
+    "t": "Cậu… có ý gì đấy?"
+  },
+  "162": {
+    "c": "Subaru",
+    "t": "…Hả?"
+  },
+  "163": {
+    "c": "Cô gái tóc bạc",
+    "t": "Chẳng biết cậu là ai, nhưng gọi người ta bằng tên “Phù Thủy Ghen Tị” là có ý gì hả!?"
+  },
+  "164": {
+    "c": "Subaru",
+    "t": "…Rốt cuộc chuyện gì thế này."
+  },
+  "165": {
+    "c": "Elsa",
+    "t": "Nghĩa là cậu định đưa huy hiệu mua được cho ai đó à?"
+  },
+  "166": {
+    "c": "Lão Rom",
+    "t": "Nói mãi không hiểu nhỉ… ta bảo là mệt rồi mà."
+  },
+  "167": {
+    "c": "Elsa",
+    "t": "Cậu ngoan thật. Trông mặt đúng kiểu chưa từng nếm trải gian khổ nào."
+  },
+  "13940": {
+    "c": "Subaru",
+    "t": "…Hả?"
+  }
+}

@@ -1,11 +1,8 @@
-﻿"""Build the Latin and Cyrillic atlases used by the viewer from OFL fonts."""
+"""Build the Latin, Cyrillic, and Vietnamese atlases used by the viewer from OFL fonts."""
 import os
 from io import BytesIO
 from pathlib import Path
 from xml.sax.saxutils import quoteattr
-from PIL import Image, ImageDraw, ImageFont
-from fontTools.ttLib import TTFont
-from fontTools.varLib.instancer import instantiateVariableFont
 
 FONT_SIZE = 37
 LINE_HEIGHT = 74.00
@@ -22,9 +19,16 @@ TARGETS = (
 EXTRA_CODEPOINTS = [
     9, 10, 13,
     0x2013, 0x2014, 0x2018, 0x2019, 0x201C, 0x201D, 0x201E,
-    0x2022, 0x2026, 0x2116, 0x266A, 0x2605, 0x2606, 0x2665,
+    0x2022, 0x2026, 0x203A, 0x2116, 0x266A, 0x266B, 0x2605, 0x2606, 0x2661, 0x2665,
     0x2190, 0x2192, 0x25B6, 0x25BC, 0x25B2, 0x21B6, 0x2630, 0x26F6,
     0x3000, 0x0152, 0x0153, 0x0178, 0x014D, 0x016B,
+]
+
+
+VIETNAMESE_EXTRA = [
+    0x0102, 0x0103, 0x0110, 0x0111, 0x0128, 0x0129,
+    0x0168, 0x0169, 0x01A0, 0x01A1, 0x01AF, 0x01B0,
+    0x20AB,
 ]
 
 
@@ -32,11 +36,16 @@ def collect_codepoints():
     cps = set(range(32, 127))
     cps.update(range(160, 256))
     cps.update(range(0x0400, 0x0460))
+    cps.update(range(0x1EA0, 0x1EFA))
+    cps.update(VIETNAMESE_EXTRA)
     cps.update(EXTRA_CODEPOINTS)
     return sorted(cps)
 
 
 def static_font(path, weight=None):
+    from fontTools.ttLib import TTFont
+    from fontTools.varLib.instancer import instantiateVariableFont
+
     with TTFont(path) as font:
         style = {axis.axisTag: weight if axis.axisTag == "wght" else axis.defaultValue
                  for axis in font["fvar"].axes} if weight is not None else {}
@@ -47,7 +56,59 @@ def static_font(path, weight=None):
         return buffer.getvalue(), set(font.getBestCmap())
 
 
+def _draw_fallback_symbol(cp, render_px):
+    """Draw antialiased fallback glyphs for music notes absent from NotoSansSymbols2."""
+    from PIL import Image, ImageDraw
+
+    if cp not in (0x266A, 0x266B):
+        return None
+    scale = 4
+    ox, oy = 50 * scale, 105 * scale
+    h = render_px * scale
+    hi = Image.new("L", (160 * scale, 160 * scale), 0)
+    d = ImageDraw.Draw(hi)
+    stem_w = max(2, round(h * 0.08))
+    if cp == 0x266A:
+        rx, ry = round(h * 0.14), round(h * 0.105)
+        cx, cy = ox + round(h * 0.18), oy - round(h * 0.12)
+        d.ellipse((cx - rx, cy - ry, cx + rx, cy + ry), fill=255)
+        sx = cx + rx - stem_w
+        top_y = oy - round(h * 0.78)
+        d.rectangle((sx, top_y, sx + stem_w, cy), fill=255)
+        d.polygon([
+            (sx, top_y),
+            (sx + round(h * 0.30), top_y + round(h * 0.22)),
+            (sx + round(h * 0.26), top_y + round(h * 0.34)),
+            (sx + stem_w, top_y + round(h * 0.15)),
+        ], fill=255)
+        adv = float(render_px * 0.68)
+    else:
+        rx, ry = round(h * 0.125), round(h * 0.095)
+        c1x, c1y = ox + round(h * 0.15), oy - round(h * 0.11)
+        c2x, c2y = ox + round(h * 0.60), oy - round(h * 0.17)
+        d.ellipse((c1x - rx, c1y - ry, c1x + rx, c1y + ry), fill=255)
+        d.ellipse((c2x - rx, c2y - ry, c2x + rx, c2y + ry), fill=255)
+        s1x = c1x + rx - stem_w
+        s2x = c2x + rx - stem_w
+        t1y = oy - round(h * 0.72)
+        t2y = oy - round(h * 0.79)
+        beam_h = max(3, round(h * 0.12))
+        d.rectangle((s1x, t1y, s1x + stem_w, c1y), fill=255)
+        d.rectangle((s2x, t2y, s2x + stem_w, c2y), fill=255)
+        d.polygon([
+            (s1x, t1y),
+            (s2x + stem_w, t2y),
+            (s2x + stem_w, t2y + beam_h),
+            (s1x, t1y + beam_h),
+        ], fill=255)
+        adv = float(render_px * 0.90)
+    canvas = hi.resize((160, 160), Image.Resampling.LANCZOS)
+    return canvas, adv
+
+
 def build_atlas(face_name, font_path, weight, fallback_path, out_dir):
+    from PIL import Image, ImageDraw, ImageFont
+
     primary, primary_coverage = static_font(font_path, weight)
     symbols, symbols_coverage = static_font(fallback_path)
     font = ImageFont.truetype(BytesIO(primary), FONT_SIZE)
@@ -75,17 +136,22 @@ def build_atlas(face_name, font_path, weight, fallback_path, out_dir):
             glyph_records.append((cp, None, 0.0, BASE - PAD, adv))
             continue
 
-        use_font = fallback_font if cp not in primary_coverage and cp in symbols_coverage else font
-        if cp not in primary_coverage and cp not in symbols_coverage:
-            ch = "?"
-
-        canvas = Image.new("L", (160, 160), 0)
-        draw = ImageDraw.Draw(canvas)
         ox, oy = 50, 105
-        draw.text((ox, oy), ch, fill=255, font=use_font, anchor="ls")
+        custom = None
+        if cp not in primary_coverage and cp not in symbols_coverage:
+            custom = _draw_fallback_symbol(cp, render_px)
+        if custom is not None:
+            canvas, adv = custom
+        else:
+            use_font = fallback_font if cp not in primary_coverage and cp in symbols_coverage else font
+            if cp not in primary_coverage and cp not in symbols_coverage:
+                ch = "?"
+            canvas = Image.new("L", (160, 160), 0)
+            draw = ImageDraw.Draw(canvas)
+            draw.text((ox, oy), ch, fill=255, font=use_font, anchor="ls")
+            adv = float(use_font.getlength(ch))
 
         bbox = canvas.getbbox()
-        adv = float(use_font.getlength(ch))
         if not bbox:
             glyph_records.append((cp, None, 0.0, BASE - PAD, adv))
             continue

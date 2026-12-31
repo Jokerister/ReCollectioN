@@ -1,0 +1,687 @@
+{
+  "1": {
+    "t": "Dù bị nghi ngờ, Subaru vẫn bắt đầu thương lượng về món đồ bị trộm. Tuy nhiên vì có mặt Julius nên câu chuyện lại rẽ sang hướng rắc rối…"
+  },
+  "2": {
+    "c": "Ông lão to lớn",
+    "t": "Hừm… tới rồi nhỉ. Chờ chút đã. “Với chuột cống”"
+  },
+  "3": {
+    "c": "???",
+    "t": "“Thuốc độc”"
+  },
+  "4": {
+    "c": "Ông lão to lớn",
+    "t": "“Với Bạch Kình”"
+  },
+  "5": {
+    "c": "???",
+    "t": "“Lưỡi câu”"
+  },
+  "6": {
+    "c": "Ông lão to lớn",
+    "t": "“Với ngài Rồng cao quý của chúng ta”"
+  },
+  "7": {
+    "c": "???",
+    "t": "“Đồ khốn”"
+  },
+  "8": {
+    "c": "Cô bé tóc vàng nhỏ nhắn",
+    "t": "Yo, xin lỗi vì tới muộn nhé, lão Rom. …Mà mấy anh trai này là ai thế?"
+  },
+  "9": {
+    "c": "Lão Rom",
+    "t": "Hai người này đang tìm một thứ. Có khi lại đúng là chiến lợi phẩm của cháu đấy."
+  },
+  "10": {
+    "c": "Felt",
+    "t": "Chiến lợi phẩm của tôi á…? Các người là ai thế?"
+  },
+  "11": {
+    "c": "Felt",
+    "t": "Nhất là gã đằng kia, tỏa ra cái mùi tôi ghét cay ghét đắng đấy?",
+    "b": [
+      [
+        "Bình tĩnh",
+        "B-bình tĩnh nào. Tụi tôi đâu có tới để ăn thịt cô đâu."
+      ],
+      [
+        "Tôi có mùi à?",
+        "Tôi vẫn tự thấy mình sạch sẽ lắm mà, có mùi nồng thế cơ à?"
+      ]
+    ]
+  },
+  "12": {
+    "c": "Felt",
+    "t": "Không phải ý đó, với lại tôi đang nói thằng cha đứng sau cơ."
+  },
+  "13": {
+    "c": "Julius",
+    "t": "Ý cô là tôi sao? Tôi vốn định im lặng tối đa cho tới khi hiểu rõ tình hình."
+  },
+  "14": {
+    "c": "Felt",
+    "t": "Cảm ơn sự lịch thiệp quý tộc nhé. Nhìn là biết chẳng phải dân ở đây rồi. Chỗ này không dành cho anh đâu."
+  },
+  "15": {
+    "c": "Julius",
+    "t": "Nói vậy nhưng các người đang mua bán đồ trộm ở đây nhỉ. Tôi không thể làm ngơ được.",
+    "b": [
+      [
+        "Nói với Julius",
+        "Khoan đã, Juli. Tụi mình tới đây để giao dịch mà. Kiềm chế chút đi nhé?"
+      ],
+      [
+        "Nói với Felt",
+        "Khoan đã, tuy cô không ưa bạn tôi lắm, nhưng nghe tôi nói chút được không? Chuyện tốt thôi, làm ơn!"
+      ]
+    ]
+  },
+  "16": {
+    "c": "Felt",
+    "t": "Tôi chẳng có gì để nói cả, nhưng nghe anh vẫn dễ chịu hơn gã kia. Thử nói xem nào."
+  },
+  "17": {
+    "c": "Subaru",
+    "t": "Được rồi, tôi vào thẳng vấn đề luôn. Hãy bán cho tôi huy hiệu cô mới mang về."
+  },
+  "18": {
+    "c": "Felt",
+    "t": "Huy hiệu? Đúng là tôi mới cuỗm về thật. Sao anh biết hay vậy?"
+  },
+  "19": {
+    "c": "Subaru",
+    "t": "Lý do không quan trọng đâu. Quan trọng là giá mua bao nhiêu thôi nhỉ?"
+  },
+  "20": {
+    "c": "Felt",
+    "t": "…Ừ cũng phải. Thế anh trai tự tin kia trả bao nhiêu? Nhìn chẳng giống đại gia chút nào."
+  },
+  "21": {
+    "c": "Subaru",
+    "t": "Tinh mắt đấy, tôi quả là kẻ trắng tay! Nên tôi xin đề nghị đổi hàng lấy hàng!"
+  },
+  "22": {
+    "c": "Felt",
+    "t": "Đổi hàng á? Không phải tiền thì tôi không nhận đâu."
+  },
+  "23": {
+    "c": "Subaru",
+    "t": "Thôi nào, bình tĩnh nhìn thử thứ này đã."
+  },
+  "24": {
+    "c": "Subaru",
+    "t": "Thứ tôi lấy ra đây là ma cụ có thể đóng băng thời gian của vạn vật: “điện thoại”!"
+  },
+  "25": {
+    "c": "Felt",
+    "t": "Cái quái gì thế…?"
+  },
+  "26": {
+    "c": "Lão Rom",
+    "t": "Thời gian của vạn vật… Lại nói mấy chuyện kỳ quái nữa rồi."
+  },
+  "27": {
+    "c": "Subaru",
+    "t": "Xem đây! Chụp liên thanh 9 tấm một giây!"
+  },
+  "28": {
+    "c": "Lão Rom",
+    "t": "Ô-ối!?"
+  },
+  "29": {
+    "c": "Felt",
+    "t": "Oái! Tiếng gì thế, chói mắt quá đi!"
+  },
+  "30": {
+    "c": "Subaru",
+    "t": "Xin lỗi, xin lỗi, làm hai người hết hồn rồi. Vô hại thôi, hít thở sâu bình tĩnh lại rồi nhìn xem nào."
+  },
+  "31": {
+    "c": "Lão Rom",
+    "t": "Đây là… mặt ta với Felt nhỉ. Trò ảo thuật gì thế?"
+  },
+  "32": {
+    "c": "Subaru",
+    "t": "Đã bảo rồi mà? Tôi dùng món này cắt khoảnh khắc của hai người rồi nhốt vào bên trong đấy."
+  },
+  "33": {
+    "c": "Julius",
+    "t": "…Chẳng lẽ đó là “Metia” sao?"
+  },
+  "34": {
+    "c": "Subaru",
+    "t": "“Metia”? À phải, chính là “Metia” đấy. Sao nào, đáng giá lắm đúng không?"
+  },
+  "35": {
+    "c": "Julius",
+    "t": "Đâu phải thứ dễ thấy ngoài chợ. Giá cả… còn tùy giới sưu tầm trả thế nào, chẳng dễ mà ước lượng đâu."
+  },
+  "36": {
+    "c": "Felt",
+    "t": "Cảm ơn bài giảng nhé! Thế lão Rom, “Metia” là…"
+  },
+  "37": {
+    "c": "Lão Rom",
+    "t": "Ừm, là đạo cụ giúp người không phải pháp sư — tức người chưa mở Cổng Ma Pháp — cũng dùng được Ma Pháp."
+  },
+  "38": {
+    "c": "Julius",
+    "t": "Xét về giá trị tiền bạc thì huy hiệu cô mang về chẳng thể sánh nổi. Đổi hàng lấy hàng là quá hời rồi."
+  },
+  "39": {
+    "c": "Subaru",
+    "t": "Vậy thì chốt thỏa thuận nhé? Đổi món hàng lấy huy hiệu nào!"
+  },
+  "40": {
+    "c": "Felt",
+    "t": "Không, không được."
+  },
+  "41": {
+    "c": "Subaru",
+    "t": "C-cái gì cơ!?"
+  },
+  "42": {
+    "c": "Felt",
+    "t": "Rốt cuộc các anh là ai thế? Cặp đôi kỳ quặc lại còn giữ “Metia” không rõ nguồn gốc… rõ ràng đáng ngờ quá còn gì."
+  },
+  "43": {
+    "c": "Julius",
+    "t": "Hừ. Xem ra cô ghét tôi lắm nhỉ."
+  },
+  "44": {
+    "c": "Felt",
+    "t": "Tưởng giấu được à. Anh là kỵ sĩ đúng không? Đời nào dân khu ổ chuột chào đón anh chứ."
+  },
+  "45": {
+    "c": "Subaru",
+    "t": "T-tình hình bắt đầu căng rồi…"
+  },
+  "46": {
+    "t": "Nhận ra “mùi” tỏa ra từ Julius, Felt tỏ thái độ cứng rắn. Subaru vất vả mới kéo được vào bàn đàm phán, nhưng…"
+  },
+  "47": {
+    "c": "Lão Rom",
+    "t": "Cũng phải thôi. Ta thấy khả nghi nên mới dè chừng quan sát…"
+  },
+  "48": {
+    "c": "Felt",
+    "t": "Mặt mũi lạ hoắc, cải trang quê mùa. Lại còn đeo thanh kiếm đắt tiền thế kia bên hông nữa."
+  },
+  "49": {
+    "c": "Felt",
+    "t": "Đeo thứ đó đi giữa khu ổ chuột thì chỉ có hạng chưa từng nghĩ tới chuyện bị trộm thôi."
+  },
+  "50": {
+    "c": "Felt",
+    "t": "Cãi được không hả, ngài kỵ sĩ."
+  },
+  "51": {
+    "c": "Julius",
+    "t": "Tôi cũng chẳng mong qua mặt được cô. …Đúng vậy, tôi là kỵ sĩ hoàng gia."
+  },
+  "52": {
+    "c": "Julius",
+    "t": "Nhưng tôi không nghĩ sự thật đó gây bất lợi cho cuộc đàm phán này đâu."
+  },
+  "53": {
+    "c": "Julius",
+    "t": "Xét trên phương diện giao dịch, cô là bên lời to. Chẳng có lý do gì phải hủy kèo cả."
+  },
+  "54": {
+    "c": "Felt",
+    "t": "Lý do thì có đấy. Vì tôi chướng mắt anh."
+  },
+  "55": {
+    "c": "Julius",
+    "t": "…Tôi không hiểu. Tại sao cô lại thù ghét kỵ sĩ tới thế?"
+  },
+  "56": {
+    "c": "Felt",
+    "t": "Hứ! Nực cười quá! Anh tưởng chuyện gì cũng theo ý anh chắc. Tôi sẽ cho anh biết mặt!"
+  },
+  "57": {
+    "c": "Felt",
+    "t": "Biến nhanh đi. Huy hiệu này có người mua khác rồi. Ở đây không hoan nghênh các người."
+  },
+  "58": {
+    "c": "Julius",
+    "t": "Biết tôi là kỵ sĩ mà vẫn định mua bán đồ trộm sao. Nếu vậy thì tôi cũng không thể bỏ qua—"
+  },
+  "59": {
+    "c": "Subaru",
+    "t": "Khoan khoan khoan! Bình tĩnh đi hai người! Sao lại sắp lao vào nhau rồi! Chẳng phải đang nói chuyện sao!"
+  },
+  "60": {
+    "c": "Felt",
+    "t": "Anh trai xui vì chọn nhầm bạn đồng hành đấy. Hết chuyện rồi."
+  },
+  "61": {
+    "c": "Julius",
+    "t": "Chuyện bên này chưa hết đâu. Nếu cô không chịu đàm phán, tôi cũng phải đổi thái độ thôi."
+  },
+  "62": {
+    "c": "Subaru",
+    "t": "Thôi đi! Hai người nghe tôi nói đã!",
+    "b": [
+      [
+        "Hiểu nỗi ghét kỵ sĩ",
+        "Tôi hiểu sao Felt ghét kỵ sĩ mà. Lỗi tại tôi nghĩ chưa thấu đáo. Xin lỗi nhé!"
+      ],
+      [
+        "Phản bác",
+        "Chuyện Felt ghét kỵ sĩ với cá nhân Juli là hai chuyện khác nhau mà. Tách riêng ra đi."
+      ]
+    ]
+  },
+  "63": {
+    "c": "Julius",
+    "t": "…Quả thật Lugunica hiện tại chưa làm trọn vẹn vì toàn thể người dân. Nhìn khu ổ chuột này thì không thể chối cãi."
+  },
+  "64": {
+    "c": "Julius",
+    "t": "Nhưng tôi và rất nhiều kỵ sĩ khác đều không hài lòng với thực trạng này. Mong cô hãy tin điều đó."
+  },
+  "65": {
+    "c": "Felt",
+    "t": "Mồm mép thì nói sao chẳng được. Tóm lại tôi không nghe đâu. Hủy giao dịch. Cút về đi!"
+  },
+  "66": {
+    "c": "Felt",
+    "t": "Huy hiệu này tôi sẽ giao cho người đặt hàng ban đầu. Sắp tới họ cũng tới rồi."
+  },
+  "67": {
+    "c": "Subaru",
+    "t": "Này, khoan đã! Vẫn chưa nói xong…"
+  },
+  "68": {
+    "c": "Julius",
+    "t": "…Lùi lại!"
+  },
+  "69": {
+    "c": "Subaru",
+    "t": "Oái!?"
+  },
+  "70": {
+    "c": "Người phụ nữ mặc đồ đen",
+    "t": "Ồ, tránh được rồi nhỉ. Quả nhiên là kỵ sĩ Vương đô có khác biệt thật."
+  },
+  "71": {
+    "c": "Subaru",
+    "t": "Hự! G-giọng nói này là…!"
+  },
+  "72": {
+    "c": "Julius",
+    "t": "Subaru! Ra sau lưng tôi. Cụ già, tòa nhà này còn lối thoát nào khác không?"
+  },
+  "73": {
+    "c": "Lão Rom",
+    "t": "Trông có giống có cửa khác không hả!?"
+  },
+  "74": {
+    "c": "Felt",
+    "t": "Này! Tự dưng cô định làm gì thế hả!? Có cần thiết phải giết người không chứ!"
+  },
+  "75": {
+    "c": "Người phụ nữ mặc đồ đen",
+    "t": "Đông người ngoài thế này sao yên ổn giao dịch được?"
+  },
+  "76": {
+    "c": "Người phụ nữ mặc đồ đen",
+    "t": "Huy hiệu thì chờ ở đây tĩnh lặng hơn rồi tôi từ từ thu hồi nhé."
+  },
+  "77": {
+    "c": "Subaru",
+    "t": "Juli, chính ả ta…! Kẻ nguy hiểm tôi kể đấy!"
+  },
+  "78": {
+    "c": "Julius",
+    "t": "Không cần nói tôi cũng biết. Chỗ này để tôi lo. Mọi người tranh thủ thoát đi."
+  },
+  "79": {
+    "c": "Felt",
+    "t": "Mọi người á? Tôi không thèm nhờ anh đâu!"
+  },
+  "80": {
+    "c": "Julius",
+    "t": "Thế thì càng đỡ. Tôi chỉ cần bảo vệ mỗi cậu ấy là xong."
+  },
+  "81": {
+    "c": "Felt",
+    "t": "Cái gì cơ!?"
+  },
+  "82": {
+    "c": "Người phụ nữ mặc đồ đen",
+    "t": "Thân thiết ghê nhỉ. Cảm động thật đấy. Vậy hãy làm tôi thấy vui nhé!"
+  },
+  "83": {
+    "t": "Lưỡi dao kẻ sát nhân giao nhau với thanh kiếm của Julius, hai bên giằng co bất phân thắng bại. Subaru tưởng chừng thế trận cân bằng, nhưng…"
+  },
+  "84": {
+    "c": "Người phụ nữ mặc đồ đen",
+    "t": "Hihi…!"
+  },
+  "85": {
+    "c": "Subaru",
+    "t": "Đó là… dao kukri!? Julius! Tránh ra!"
+  },
+  "86": {
+    "c": "Julius",
+    "t": "…!?"
+  },
+  "87": {
+    "c": "Julius",
+    "t": "Tiếc là với đường kiếm đó, tôi không thể thua được."
+  },
+  "88": {
+    "c": "Người phụ nữ mặc đồ đen",
+    "t": "Ồ, vậy sao?"
+  },
+  "89": {
+    "c": "Subaru",
+    "t": "Ch-chuyển động gì thế kia… cả ả ta lẫn Julius…!"
+  },
+  "90": {
+    "c": "Lão Rom",
+    "t": "Bảo chạy nhưng tình cảnh này manh động càng nguy hiểm hơn đấy."
+  },
+  "91": {
+    "c": "Felt",
+    "t": "Lách qua bên cạnh hai người họ đang đánh nhau thì không khả thi chút nào."
+  },
+  "92": {
+    "c": "Subaru",
+    "t": "Ch-chết tiệt, không được. Chân không nhúc nhích nổi…"
+  },
+  "93": {
+    "c": "Julius",
+    "t": "Không có sơ hở…! Kỹ thuật sắc bén tuyệt vời. Chính vì vậy mới thấy tiếc. Sao cô lại làm thế!"
+  },
+  "94": {
+    "c": "Người phụ nữ mặc đồ đen",
+    "t": "Hỏi sao lại làm thế à? Câu hỏi lạ đời nhỉ. Vì muốn nên làm thôi. Lạ lắm sao?"
+  },
+  "95": {
+    "c": "Julius",
+    "t": "Không phải lạ. Tôi chỉ thấy vô cùng đáng tiếc thôi."
+  },
+  "96": {
+    "c": "Người phụ nữ mặc đồ đen",
+    "t": "Anh thật sự là kẻ mơ mộng ngây thơ quá nhỉ. Ruột gan của anh chắc hẳn mang màu sắc tươi đẹp lắm đây."
+  },
+  "97": {
+    "c": "Julius",
+    "t": "Cô định rạch cả bụng tôi sao, “Thợ Săn Moi Ruột” Elsa!"
+  },
+  "98": {
+    "c": "Elsa",
+    "t": "À, anh biết rồi nhỉ. Biết mà vẫn giấu… hư lắm."
+  },
+  "99": {
+    "c": "Julius",
+    "t": "Càng không thể nương tay! Lên đây! Hàaa!!"
+  },
+  "100": {
+    "c": "Elsa",
+    "t": "Tuyệt lắm… tuyệt vời quá!"
+  },
+  "101": {
+    "c": "Subaru",
+    "t": "Đây là thực chiến sao…!? Chết tiệt, chân run quá…!"
+  },
+  "102": {
+    "c": "Julius",
+    "t": "Haaa!"
+  },
+  "103": {
+    "c": "Elsa",
+    "t": "Khự…!?"
+  },
+  "104": {
+    "c": "Julius",
+    "t": "Ngay bây giờ, chạy đi!"
+  },
+  "105": {
+    "c": "Felt",
+    "t": "Chết tiệt! Tôi không cảm ơn đâu đấy!"
+  },
+  "106": {
+    "c": "Lão Rom",
+    "t": "Xin lỗi nhưng phần còn lại nhờ cậu đấy!"
+  },
+  "107": {
+    "c": "Subaru",
+    "t": "T-tôi cũng— gự!?"
+  },
+  "108": {
+    "c": "Julius",
+    "t": "Subaru!?"
+  },
+  "109": {
+    "c": "Elsa",
+    "t": "Không được, không được. Đâu thể để các người trốn dễ dàng thế."
+  },
+  "110": {
+    "c": "Subaru",
+    "t": "Thanh thứ hai!?"
+  },
+  "111": {
+    "c": "Julius",
+    "t": "…Không, không sao. Bên này cũng chuẩn bị xong rồi."
+  },
+  "112": {
+    "c": "Julius",
+    "t": "Hãy tan biến trong tia sáng cầu vồng đi!"
+  },
+  "113": {
+    "c": "Julius",
+    "t": "Al Clauseria!!"
+  },
+  "114": {
+    "c": "Elsa",
+    "t": "Khự— ưưư!?"
+  },
+  "115": {
+    "c": "Subaru",
+    "t": "Khự… đ-đỉnh quá… Cậu mạnh kinh khủng vậy à."
+  },
+  "116": {
+    "c": "Julius",
+    "t": "Dù sao trong đoàn kỵ sĩ tôi cũng được gọi là “Kỵ Sĩ số Một” mà."
+  },
+  "117": {
+    "c": "Julius",
+    "t": "Dù gì cậu bình an là tốt rồi. Không ngờ đối thủ lại là “Thợ Săn Moi Ruột” đó…"
+  },
+  "118": {
+    "c": "Subaru",
+    "t": "Ừ-ừ, phải rồi! Dù sao thì ả ta cũng xong đời rồi. Phải gọi hai người kia quay lại thôi…"
+  },
+  "119": {
+    "c": "Julius",
+    "t": "…!? Khoan đã, Subaru!"
+  },
+  "120": {
+    "c": "Subaru",
+    "t": "…Hả?"
+  },
+  "121": {
+    "c": "Subaru",
+    "t": "—Gự!?"
+  },
+  "122": {
+    "c": "Julius",
+    "t": "Subaru!?"
+  },
+  "124": {
+    "c": "Elsa",
+    "t": "Tiếc quá nhỉ. Tưởng chỉ còn một bước nữa là kết thúc có hậu chứ gì?"
+  },
+  "125": {
+    "c": "Subaru",
+    "t": "T-tại sao…?"
+  },
+  "126": {
+    "c": "Elsa",
+    "t": "Hihi, ngạc nhiên à? Đây là chiếc áo choàng đặc biệt đỡ được một đòn Ma Pháp. Mặc theo quả là đúng đắn."
+  },
+  "127": {
+    "c": "Elsa",
+    "t": "Và cậu thì tới đây là hết."
+  },
+  "128": {
+    "c": "Subaru",
+    "t": "Áaaa!?"
+  },
+  "130": {
+    "c": "Julius",
+    "t": "Subaru—! Khự, dùng Ma Pháp trị liệu ngay… hự!"
+  },
+  "131": {
+    "c": "Elsa",
+    "t": "Ồ, không được đâu. Đối thủ của anh vẫn là tôi cơ mà? Bảo hết là lạnh lùng quá."
+  },
+  "132": {
+    "c": "Subaru",
+    "t": "(Không ổn, không ổn rồi…! Máu chảy không ngừng… đau quá… đau, đau, đau quá…!)"
+  },
+  "133": {
+    "c": "Julius",
+    "t": "Elsa, tránh ra! Nếu không thì…!"
+  },
+  "134": {
+    "c": "Elsa",
+    "t": "Nếu không thì sao nhỉ? Từ từ, chậm rãi, ngọn lửa sinh mệnh cứ thế tắt dần…"
+  },
+  "135": {
+    "c": "Subaru",
+    "t": "(Đau đau đau, chết sao? Mình chết à? Bao giờ chết? Chết là gì? Chết sẽ ra sao…?)"
+  },
+  "136": {
+    "c": "Julius",
+    "t": "Subaru! Tỉnh táo lên! Cậu không được chết ở đây! Phải trả huy hiệu cho chủ nhân nó…"
+  },
+  "137": {
+    "c": "Subaru",
+    "t": "(Chết, huy hiệu, chủ nhân…)"
+  },
+  "138": {
+    "c": "Elsa",
+    "t": "Khẽ tan biến đi là kết thúc."
+  },
+  "140": {
+    "c": "Julius",
+    "t": "Subaru—!!"
+  },
+  "141": {
+    "c": "Subaru",
+    "t": "(…A, chết rồi.)"
+  },
+  "142": {
+    "t": "Trước sạp trái cây — Trưa"
+  },
+  "143": {
+    "c": "Chủ sạp đáo",
+    "t": "Sao thế, anh bạn. Tự dưng ngẩn mặt ra thế."
+  },
+  "144": {
+    "c": "Subaru",
+    "t": "……"
+  },
+  "145": {
+    "c": "Chủ sạp đáo",
+    "t": "Này, anh bạn? Ổn không đấy?"
+  },
+  "146": {
+    "c": "Subaru",
+    "t": "Chẳng hiểu cái quái gì nữa…"
+  },
+  "147": {
+    "t": "Chủ sạp đáo lo lắng cho tình trạng của Subaru, bèn dội nước lên đầu cậu rồi hỏi thăm."
+  },
+  "148": {
+    "c": "Subaru",
+    "t": "Hí…!"
+  },
+  "149": {
+    "c": "Chủ sạp đáo",
+    "t": "Ổn không thế, anh bạn. Chú không lấy tiền đâu. Trước hết cầm đi. Nước với quả đáo."
+  },
+  "150": {
+    "c": "Subaru",
+    "t": "À-à, cảm ơn chú…"
+  },
+  "152": {
+    "c": "Subaru",
+    "t": "Khoan—"
+  },
+  "153": {
+    "c": "Subaru",
+    "t": "Ch-chờ đã… chờ tôi với… làm ơn, chờ chút…"
+  },
+  "154": {
+    "c": "Cô gái tóc bạc",
+    "t": "……"
+  },
+  "155": {
+    "c": "Subaru",
+    "t": "Chờ tôi với. Satella!"
+  },
+  "156": {
+    "c": "Cô gái tóc bạc",
+    "t": "……"
+  },
+  "157": {
+    "c": "Subaru",
+    "t": "Đừng có lờ tôi đi mà. Tôi sai rồi, lỗi do tôi bỏ đi rồi không nghe lời cô."
+  },
+  "158": {
+    "c": "Subaru",
+    "t": "Nhưng tôi cũng cố hết sức rồi. Sau đó tôi còn tới cả kho đồ trộm. Mà không gặp được…"
+  },
+  "159": {
+    "c": "Subaru",
+    "t": "Xin lỗi vì toàn nói chuyện của mình. …Nhưng thấy cô bình an là tốt rồi, Satella."
+  },
+  "160": {
+    "c": "Cô gái tóc bạc",
+    "t": "Cậu… có ý gì đấy?"
+  },
+  "161": {
+    "c": "Subaru",
+    "t": "…Hả?"
+  },
+  "162": {
+    "c": "Cô gái tóc bạc",
+    "t": "Chẳng biết cậu là ai, nhưng gọi người ta bằng tên “Phù Thủy Ghen Tị” là có ý gì hả!?"
+  },
+  "163": {
+    "c": "Julius",
+    "t": "Subaru—!!"
+  },
+  "164": {
+    "c": "Julius",
+    "t": "Đúng như cậu ấy nói. Nếu cô căm ghét kỵ sĩ thì tôi bị ghét cũng đành chịu thôi."
+  },
+  "165": {
+    "c": "Julius",
+    "t": "Nhưng cá nhân Juli đang đứng đây tuyệt đối không muốn làm kẻ thù của cô. Mong cô hiểu cho."
+  },
+  "166": {
+    "c": "Julius",
+    "t": "…Được thôi. Tôi chỉ là người đi cùng cậu. Chỗ này tạm giao cho cậu."
+  },
+  "167": {
+    "c": "Felt",
+    "t": "Không hỏi anh trai đâu. Tôi đang nói thằng cha kia cơ. Cái gã mặt lạnh vẻ quý tộc đằng sau ấy!"
+  },
+  "168": {
+    "c": "???",
+    "t": "“Lưỡi câu”"
+  },
+  "15032": {
+    "c": "Julius",
+    "t": "…!!"
+  }
+}

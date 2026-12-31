@@ -46,7 +46,7 @@ final class BrowserServer implements AutoCloseable {
         ThreadPoolExecutor pool = new ThreadPoolExecutor(16, 64, 15, TimeUnit.SECONDS, new SynchronousQueue<>());
         pool.allowCoreThreadTimeOut(true);
         this.workers = pool;
-        this.language = language.matches("en|ru|ja") ? language : "en";
+        this.language = language.matches("en|ru|ja|es|fr|pt|vi") ? language : "en";
         byte[] bytes = new byte[32];
         new SecureRandom().nextBytes(bytes);
         token = Base64.getUrlEncoder().withoutPadding().encodeToString(bytes);

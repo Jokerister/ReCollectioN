@@ -202,6 +202,7 @@ export class Animator {
     // raw Cubism Core arrays: ids / values / defaultValues
     this.P = this.core._model.parameters;
     this.parts = this.core._model.parts;
+    this.partDefaults = this.parts.opacities.slice();
     this.pIndex = new Map(Array.from(this.P.ids, (id, i) => [id, i]));
     this.partIndex = new Map(Array.from(this.parts.ids, (id, i) => [id, i]));
     im.on('afterMotionUpdate', () => this.applyLayers());
@@ -332,6 +333,7 @@ export class Animator {
     this.last = now;
     this.dt = dt;
     this.P.values.set(this.P.defaultValues);          // un-animated parameters fall back to defaults
+    this.parts.opacities.set(this.partDefaults);      // un-animated parts fall back to defaults
     const apply = vals => {
       for (const c of vals) {
         if (c.target === 'Parameter') {
@@ -366,6 +368,7 @@ export class Animator {
         apply(f.m.sample(f.t));
         const pv = this.P.values.slice(), po = this.parts.opacities.slice();
         this.P.values.set(this.P.defaultValues);
+        this.parts.opacities.set(this.partDefaults);
         apply(this.act.sample(this.actT));
         const w = Math.min(1, f.el / f.dur);
         for (let i = 0; i < pv.length; i++) this.P.values[i] = pv[i] + (this.P.values[i] - pv[i]) * w;

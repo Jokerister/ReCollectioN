@@ -404,7 +404,14 @@ async function promptForBase() {
         throw new Error('Base game not found. Pass --base <folder> or --install.');
     }
     console.log('');
-    console.log('ReCollectioN needs the base game files (Kumiko7 rezelos-port v1.2, ~3.05 GB).');
+    let baseLabel = 'v1.3, ~3.10 GB';
+    try {
+        const manifest = loadBaseManifest();
+        const ver = String(manifest.version || '1.3.0').replace(/\.0$/, '');
+        const total = Array.isArray(manifest.parts) ? manifest.parts.reduce((s, p) => s + (Number(p?.size) || 0), 0) : 0;
+        baseLabel = total > 0 ? `v${ver}, ~${(total / 1e9).toFixed(2)} GB` : `v${ver}`;
+    } catch { /* fallback label */ }
+    console.log(`ReCollectioN needs the base game files (Kumiko7 rezelos-port ${baseLabel}).`);
     console.log(' - Paste the path to an already extracted folder (e.g. viewer/public), OR');
     console.log(' - Press Enter to download and unpack it automatically into ./base.');
     console.log('');

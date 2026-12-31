@@ -1,0 +1,802 @@
+{
+  "1": {
+    "t": "Subaru và Otto bất ngờ hội ngộ nhóm Ricardo. Qua một đêm, ngày thứ hai trong nhà ngục bắt đầu."
+  },
+  "2": {
+    "t": "Phòng thăm nuôi Ngục Gilmore — Ban trưa"
+  },
+  "3": {
+    "c": "Emilia",
+    "t": "Subaru!"
+  },
+  "4": {
+    "c": "Rem",
+    "t": "Subaru-kun!"
+  },
+  "5": {
+    "c": "Subaru",
+    "t": "Emilia-tan, Rem! Cả hai đều tới thăm à!"
+  },
+  "6": {
+    "c": "Emilia",
+    "t": "Đương nhiên rồi. Nghe tin đùng một cái Subaru bị bắt, mình giật hết cả mình."
+  },
+  "7": {
+    "c": "Emilia",
+    "t": "Dù ai có nói gì đi nữa, mình vẫn tin Subaru không đời nào làm chuyện đó!"
+  },
+  "8": {
+    "c": "Subaru",
+    "t": "C-cảm ơn cậu, Emilia-tan…! Hức… chẳng có ai chịu tin tôi cả."
+  },
+  "9": {
+    "c": "Subaru",
+    "t": "Dù cả ngàn vị thẩm phán có tuyên án có tội, chỉ cần câu nói đó của Emilia-tan thôi là tôi được cứu rỗi rồi!"
+  },
+  "10": {
+    "c": "Emilia",
+    "t": "Không được đâu. Phải để mọi người hiểu rõ Subaru hoàn toàn vô tội mới được!"
+  },
+  "11": {
+    "c": "Emilia",
+    "t": "Trên đường tới đây, mình còn phát tờ rơi ghi “Subaru là đứa trẻ ngoan lắm” đấy."
+  },
+  "12": {
+    "c": "Subaru",
+    "t": "Tờ rơi…?"
+  },
+  "13": {
+    "c": "Emilia",
+    "t": "Này. Mình vẽ đẹp lắm đúng không?",
+    "b": [
+      [
+        "Lảng tránh qua loa",
+        "Ừ, ừm…"
+      ],
+      [
+        "Khen bừa cho qua",
+        "Đ-đúng rồi! Đẹp lắm, đẹp lắm! Cái ánh mắt này giống tôi ghê luôn!"
+      ]
+    ]
+  },
+  "14": {
+    "c": "Subaru",
+    "t": "Cậu phát thứ này ra ngoài thật à…"
+  },
+  "15": {
+    "c": "Rem",
+    "t": "Subaru-kun, dù mười năm hay hai mươi năm, Rem vẫn sẽ chờ Subaru-kun!"
+  },
+  "16": {
+    "c": "Subaru",
+    "t": "Không, em cũng phải tin anh vô tội chứ!"
+  },
+  "17": {
+    "c": "Rem",
+    "t": "Vâng, lúc nào Rem cũng tin tưởng Subaru-kun mà!"
+  },
+  "18": {
+    "c": "Subaru",
+    "t": "Nói chuyện chẳng ăn nhập gì với nhau cả vậy!?"
+  },
+  "19": {
+    "c": "Rem",
+    "t": "À! Rem còn nướng ít bánh ngọt mang vào tiếp tế nữa. Anh ăn thử nhé!"
+  },
+  "20": {
+    "c": "Subaru",
+    "t": "Ồ, thật à! Cơm tù nhạt nhẽo muốn chết, anh xin nhận ăn liền đây."
+  },
+  "21": {
+    "c": "Emilia",
+    "t": "…Này, Subaru. Cậu còn gặp khó khăn gì khác không?"
+  },
+  "22": {
+    "c": "Emilia",
+    "t": "Roswaal với Ram đang điều tra vụ án rồi, nhưng xem chừng vẫn phải mất thêm một thời gian nữa."
+  },
+  "23": {
+    "c": "Emilia",
+    "t": "Nên tụi mình mang chút đồ vào tiếp tế mong giúp Subaru phấn chấn hơn…"
+  },
+  "24": {
+    "c": "Subaru",
+    "t": "Emilia-tan… nghe tấm lòng đó thôi là tim tôi ấm rực rồi…!"
+  },
+  "25": {
+    "c": "Emilia",
+    "t": "Thôi đừng nói thế. Cậu có muốn thứ gì không, hay ra ngoài rồi muốn làm gì?"
+  },
+  "26": {
+    "c": "Subaru",
+    "t": "Bị gạt thẳng tay luôn! Cơ mà tôi mới bị tống vào đây thôi, còn chưa rõ đầu cua tai nheo ra sao nữa."
+  },
+  "27": {
+    "c": "Subaru",
+    "t": "Ừ thì đúng là lão giám ngục trưởng ở đây xấu tính thật, tôi cũng muốn ra càng sớm càng tốt…"
+  },
+  "28": {
+    "c": "Rem",
+    "t": "Anh gặp chuyện gì khổ sở sao ạ?"
+  },
+  "29": {
+    "c": "Subaru",
+    "t": "Không, hiện tại vẫn ổn. Cảm ơn hai người đã lo nhé."
+  },
+  "30": {
+    "c": "Subaru",
+    "t": "Không hiểu sao ở đây nhiều người quen quá nên chẳng bị cô lập."
+  },
+  "31": {
+    "c": "Emilia",
+    "t": "May quá… thấy cậu vẫn khỏe hơn mình nghĩ là yên tâm rồi."
+  },
+  "32": {
+    "c": "Subaru",
+    "t": "Vậy thì Natsuki Subaru hôm nay cũng ráng cải tạo tốt đây!"
+  },
+  "33": {
+    "c": "Emilia",
+    "t": "Đừng quá sức nhé. Tụi mình cũng sẽ cố gắng để sớm đưa cậu ra!"
+  },
+  "34": {
+    "c": "Subaru",
+    "t": "Ừ!"
+  },
+  "35": {
+    "t": "Ngày thứ hai trong tù. Bước vào khu lao động, Subaru lại đụng độ một gương mặt quen thuộc."
+  },
+  "36": {
+    "t": "Khu lao động Ngục Gilmore — Ban trưa"
+  },
+  "37": {
+    "c": "Subaru",
+    "t": "Ồ!"
+  },
+  "38": {
+    "c": "Tên du côn gầy gò",
+    "t": "A!"
+  },
+  "39": {
+    "c": "Subaru",
+    "t": "Thôi sống chung một chỗ thì sớm muộn cũng gặp lại thôi, Ton-Chin-Kan số 2 ạ."
+  },
+  "40": {
+    "c": "Tên du côn gầy gò",
+    "t": "Hả? Đừng có gọi cái tên nhảm nhí đó!"
+  },
+  "41": {
+    "c": "Subaru",
+    "t": "Thì tôi có biết tên ông đâu."
+  },
+  "42": {
+    "c": "Tên du côn gầy gò",
+    "t": "…Tao là Rachins. Hôm qua cảm ơn vụ Gaston nhé."
+  },
+  "43": {
+    "c": "Subaru",
+    "t": "Nói trước nhé, vụ đó tôi cũng là nạn nhân đấy."
+  },
+  "44": {
+    "c": "Rachins",
+    "t": "Tao đâu có định gây sự. Gây rắc rối nữa lại dẫm vào vết xe đổ hôm qua thôi."
+  },
+  "45": {
+    "c": "Subaru",
+    "t": "Nếu chịu ngoan ngoãn thì tôi hợp tác. Giờ lo làm việc nhanh kẻo cai ngục để mắt tới."
+  },
+  "46": {
+    "c": "Rachins",
+    "t": "Ừ."
+  },
+  "47": {
+    "c": "Subaru",
+    "t": "Oài! Hết nổi rồi, tay với lưng tôi…"
+  },
+  "48": {
+    "c": "Rachins",
+    "t": "Hứ, đồ yếu ớt. Mới bắt đầu làm có tí mà đã than."
+  },
+  "49": {
+    "c": "Subaru",
+    "t": "Nói thế nhưng trông ông cũng đâu có làm việc tử tế đâu."
+  },
+  "50": {
+    "c": "Rachins",
+    "t": "Ai rảnh mà cắm đầu làm thật thà chứ. Đợi khi cai ngục dòm tới hãy diễn thôi."
+  },
+  "51": {
+    "c": "Rachins",
+    "t": "Rốp, nhai nhai…"
+  },
+  "52": {
+    "c": "Subaru",
+    "t": "Này, đấy chẳng phải quả đáo à! Ông kiếm đâu ra thế?"
+  },
+  "53": {
+    "c": "Rachins",
+    "t": "Hì, tao có mối riêng tuồn mấy thứ này vào."
+  },
+  "54": {
+    "c": "Subaru",
+    "t": "Ồ… kiếm ở đâu vậy? Không ăn trái cây bổ sung vitamin là dễ kiệt sức lắm đấy."
+  },
+  "55": {
+    "c": "Rachins",
+    "t": "Vi-ta-min…? Chẳng hiểu mày lảm nhảm gì, nhưng đời nào tao chỉ cho mày."
+  },
+  "56": {
+    "c": "Subaru",
+    "t": "…Hả? Đâu, tôi có xin quả ông đang ăn đâu. Chỉ hỏi thôi mà, keo thế!?"
+  },
+  "57": {
+    "c": "Rachins",
+    "t": "Rốp… nhai nhai…"
+  },
+  "58": {
+    "c": "Subaru",
+    "t": "Còn cố tình nhai trước mặt nữa… thôi kệ, muốn sao tùy ông, tôi quay lại làm việc đây."
+  },
+  "59": {
+    "c": "Subaru",
+    "t": "Đúng là đồ kẹt xỉ."
+  },
+  "60": {
+    "c": "Subaru",
+    "t": "Chỉ mối kiếm thôi có mất mát gì đâu mà…"
+  },
+  "61": {
+    "c": "???",
+    "t": "Này, thằng kia! Làm trò gì đấy!?"
+  },
+  "62": {
+    "c": "Subaru",
+    "t": "…Hử?"
+  },
+  "63": {
+    "c": "Cai ngục gầy",
+    "t": "Không chịu làm việc mà lén giấu thứ này ở đâu ra hả!?"
+  },
+  "64": {
+    "c": "Rachins",
+    "t": "Không, cái này là… hiểu nhầm…"
+  },
+  "65": {
+    "c": "Cai ngục gầy",
+    "t": "Còn dám cãi à!"
+  },
+  "66": {
+    "c": "Rachins",
+    "t": "Hự! Tôi sai rồi! Là lỗi tại tôi mà…"
+  },
+  "67": {
+    "c": "Cai ngục gầy",
+    "t": "Sai rồi á? Chẳng thấy chút thái độ hối lỗi nào hết!"
+  },
+  "68": {
+    "c": "Subaru",
+    "t": "Này này, mới lười chút thôi mà đánh đập tới mức đó à…"
+  },
+  "69": {
+    "c": "Rachins",
+    "t": "T-tôi sai rồi ạ… đau quá! Chết tiệt, đã xin lỗi rồi còn gì!"
+  },
+  "70": {
+    "c": "Cai ngục gầy",
+    "t": "Chết tiệt? Hứ! Vẫn còn thái độ chống đối à!"
+  },
+  "71": {
+    "c": "Subaru",
+    "t": "Thế này quả là quá đáng rồi… haizz, hết cách thật."
+  },
+  "72": {
+    "c": "Rachins",
+    "t": "Hự…! Thằng khốn… tao đã nhận sai rồi mà!"
+  },
+  "73": {
+    "c": "Cai ngục gầy",
+    "t": "Xem ra phải dạy dỗ lại cho tới nơi tới chốn rồi!",
+    "b": [
+      [
+        "Báo có biến",
+        "Nguy rồi, ngài cai ngục! Đằng kia có ẩu đả…"
+      ],
+      [
+        "Báo nguồn cơn",
+        "Nguy rồi, ngài cai ngục! Đằng kia có kẻ giấu cả đống đáo…!"
+      ]
+    ]
+  },
+  "74": {
+    "c": "Cai ngục gầy",
+    "t": "Cái gì!? Hết chuyện này tới chuyện khác!"
+  },
+  "75": {
+    "c": "Cai ngục gầy",
+    "t": "Thật láo xược. Coi cái Ngục Gilmore này là cái chợ à!"
+  },
+  "76": {
+    "c": "Subaru",
+    "t": "…Đi rồi."
+  },
+  "77": {
+    "c": "Cai ngục gầy",
+    "t": "Cái gì!? Chính gã đó đang tuồn đáo vào phát à?"
+  },
+  "78": {
+    "c": "Cai ngục gầy",
+    "t": "Kẻ cầm đầu đâu! Mau ngoan ngoãn ló mặt ra!"
+  },
+  "79": {
+    "c": "Subaru",
+    "t": "…Đi rồi."
+  },
+  "80": {
+    "c": "Subaru",
+    "t": "Này, ông ổn không đấy?"
+  },
+  "81": {
+    "c": "Rachins",
+    "t": "Suýt… đau…"
+  },
+  "82": {
+    "c": "Rachins",
+    "t": "T-tao không nói cảm ơn đâu nhé."
+  },
+  "83": {
+    "c": "Subaru",
+    "t": "Tôi cũng chẳng mong ông cảm ơn."
+  },
+  "84": {
+    "c": "Rachins",
+    "t": "Hứ, khốn kiếp…"
+  },
+  "85": {
+    "c": "Subaru",
+    "t": "…Thật là, tính tình khó ưa ghê…"
+  },
+  "86": {
+    "t": "Ngày thứ ba trong tù. Emilia và Rem vẫn tiếp tục vào thăm. Việc chứng minh oan ức xem ra còn mất thêm thời gian."
+  },
+  "87": {
+    "t": "Phòng thăm nuôi Ngục Gilmore — Ban trưa"
+  },
+  "88": {
+    "c": "Emilia",
+    "t": "…Đại khái là vậy, xin lỗi cậu nhé, Subaru."
+  },
+  "89": {
+    "c": "Subaru",
+    "t": "Chuyện lại rắc rối tới thế à…"
+  },
+  "90": {
+    "c": "Rem",
+    "t": "Vâng, Roswaal-sama với Chị Hai đã nhiều lần đề nghị điều tra, nhưng phía kia mãi chẳng chịu làm mạnh tay…"
+  },
+  "91": {
+    "c": "Subaru",
+    "t": "Nghe có vẻ rối rắm rồi đây."
+  },
+  "92": {
+    "c": "Emilia",
+    "t": "Mình sẽ vẽ thêm thật nhiều tờ rơi nữa cổ vũ cậu để ai cũng biết Subaru là đứa ngoan."
+  },
+  "93": {
+    "c": "Subaru",
+    "t": "Ừ! Khoan bàn chuyện hiệu quả, tấm lòng Emilia-tan thì tôi nhận đủ rồi!"
+  },
+  "94": {
+    "c": "Rem",
+    "t": "Rem và mọi người sẽ tiếp tục điều tra."
+  },
+  "95": {
+    "c": "Rem",
+    "t": "Subaru-kun đừng nản lòng nhé! Rem luôn tin Subaru-kun!"
+  },
+  "96": {
+    "c": "Subaru",
+    "t": "Ít ra nắm được tình hình thôi cũng tiến thêm bước lớn rồi. Cảm ơn hai người nhiều lắm."
+  },
+  "97": {
+    "c": "Subaru",
+    "t": "Cho tôi gửi lời tới Roswaal với Ram nữa nhé!"
+  },
+  "98": {
+    "t": "Hành lang Ngục Gilmore — Ban trưa"
+  },
+  "99": {
+    "c": "Subaru",
+    "t": "Hừm…"
+  },
+  "100": {
+    "c": "Subaru",
+    "t": "Nói mạnh miệng vậy thôi, chứ tôi bắt đầu thấy lo dần rồi đấy…"
+  },
+  "101": {
+    "c": "Subaru",
+    "t": "Cứ mang tiếng oan ngồi lì trong này thì chẳng biết chuyện gì xảy ra nữa. Đời tù cũng cực quá trời."
+  },
+  "102": {
+    "c": "???",
+    "t": "Này."
+  },
+  "103": {
+    "c": "Subaru",
+    "t": "Hử?"
+  },
+  "104": {
+    "c": "Rachins",
+    "t": "Lại đây. Nhanh lên."
+  },
+  "105": {
+    "c": "Subaru",
+    "t": "Nhanh gì chứ… Ông làm gì ở đây thế?"
+  },
+  "106": {
+    "c": "Rachins",
+    "t": "Vào phòng thăm nuôi này đi."
+  },
+  "107": {
+    "c": "Subaru",
+    "t": "…Hả?"
+  },
+  "108": {
+    "c": "Rachins",
+    "t": "N-nghe cho rõ này. Tao chỉ trả nợ hôm qua thôi đấy… đừng có hiểu nhầm!"
+  },
+  "109": {
+    "c": "Rachins",
+    "t": "Chỉ có thế thôi. Còn lại mặc kệ mày."
+  },
+  "110": {
+    "c": "Subaru",
+    "t": "Tên đó bị gì thế… Có ai tới thăm à?"
+  },
+  "111": {
+    "t": "Phòng thăm nuôi Ngục Gilmore — Ban trưa"
+  },
+  "112": {
+    "c": "Lão Rom",
+    "t": "…Hử? Gì đây chú mày, lâu rồi mới gặp nhỉ."
+  },
+  "113": {
+    "c": "Subaru",
+    "t": "Ồ, lão Rom đấy à! Lâu quá không gặp!"
+  },
+  "114": {
+    "c": "Lão Rom",
+    "t": "Không ngờ lại thấy chú mày trong chỗ này. Lần này lại gây ra chuyện gì nữa thế?"
+  },
+  "115": {
+    "c": "Subaru",
+    "t": "Thôi, đủ chuyện cả… Lão Rom mới là sao lại ở đây?"
+  },
+  "116": {
+    "c": "Lão Rom",
+    "t": "Ta chỉ tới buôn bán với đám tù nhân lẫn cai ngục thôi."
+  },
+  "117": {
+    "c": "Subaru",
+    "t": "Ra vậy… mối làm ăn mà Rachins nhắc chính là lão Rom à."
+  },
+  "118": {
+    "c": "Lão Rom",
+    "t": "Mà chú mày tới tận đây nghĩa là cũng cần mua gì rồi chứ gì?"
+  },
+  "119": {
+    "c": "Lão Rom",
+    "t": "Giá cao hơn thị trường ba phần. Hàng hóa không giới hạn, nhưng tùy món có phụ phí thêm đấy."
+  },
+  "120": {
+    "c": "Subaru",
+    "t": "Hiểu rồi, cỡ quả đáo thì kiếm khá dễ dàng nhỉ."
+  },
+  "121": {
+    "c": "Subaru",
+    "t": "Và thế là cách trả lễ hôm qua… Quả nhiên là kiểu người vụng về."
+  },
+  "122": {
+    "c": "Lão Rom",
+    "t": "Chú mày tự biên tự diễn cái gì đấy? Không đặt hàng gì thì ta đi đây."
+  },
+  "123": {
+    "c": "Subaru",
+    "t": "À, đợi chút đã ông. Khó khăn lắm Rachins mới sắp xếp cho, cháu phải nhờ chút…"
+  },
+  "124": {
+    "c": "Subaru",
+    "t": "…Này, không lẽ ông nhận cả việc móc nối với người bên ngoài à?"
+  },
+  "125": {
+    "c": "Lão Rom",
+    "t": "Gì thế, cứ nói thử xem."
+  },
+  "126": {
+    "c": "Subaru",
+    "t": "Cháu bị oan mới phải ngồi đây, mà ngoài kia hình như mọi chuyện đang rắc rối lắm."
+  },
+  "127": {
+    "c": "Subaru",
+    "t": "Nên cháu định xem có nhờ Reinhard giúp một tay được không."
+  },
+  "128": {
+    "c": "Lão Rom",
+    "t": "Nói nhảm gì đấy. Đời nào ngài “Kiếm Thánh” lại cất công ra tay vì hạng như chú mày."
+  },
+  "129": {
+    "c": "Subaru",
+    "t": "Ấy thế mà có đấy. Cháu là bạn thân của Reinhard nhé!"
+  },
+  "130": {
+    "c": "Lão Rom",
+    "t": "Hồ… cứ cho chuyện đó là thật, nghĩa là chú mày muốn nhờ ta đưa tin à?"
+  },
+  "131": {
+    "c": "Subaru",
+    "t": "Cháu nói thật mà! Tiền công để ra ngoài cháu cúi đầu nhờ Roswaal lo liệu cho!"
+  },
+  "132": {
+    "c": "Lão Rom",
+    "t": "Thôi, ta cũng từng mang ơn chú mày cứu giúp…"
+  },
+  "133": {
+    "c": "Lão Rom",
+    "t": "Được rồi. Ta nhận mối này."
+  },
+  "134": {
+    "c": "Subaru",
+    "t": "Thật sự là hiểu chuyện thật!"
+  },
+  "135": {
+    "c": "Lão Rom",
+    "t": "Thế, chú mày muốn nhờ Kiếm Thánh chuyện gì?",
+    "b": [
+      [
+        "Giải quyết vụ án",
+        "Tìm ra kẻ chủ mưu giúp cháu."
+      ],
+      [
+        "Đưa cháu ra tù",
+        "Đưa cháu ra khỏi đây đi!"
+      ]
+    ]
+  },
+  "136": {
+    "c": "Lão Rom",
+    "t": "Kẻ chủ mưu… tóm lại là nhờ tìm ra hung thủ đổ tội cho chú mày phải không."
+  },
+  "137": {
+    "c": "Subaru",
+    "t": "Đúng vậy. Roswaal với Ram cũng đang xoay xở nhưng xem ra thiếu manh mối quyết định."
+  },
+  "138": {
+    "c": "Subaru",
+    "t": "Hai người họ còn chật vật thì chắc kẻ đứng sau có quyền thế kha khá đang ra tay thật rồi."
+  },
+  "139": {
+    "c": "Subaru",
+    "t": "Nhưng nếu là Reinhard thì kể cả quý tộc quyền lực trung ương cũng chẳng nhằm nhò gì."
+  },
+  "140": {
+    "c": "Lão Rom",
+    "t": "Ra vậy… hiểu rồi. Ta sẽ nhắn lại tên nhóc đó phối hợp với Biên cảnh bá Mathers."
+  },
+  "141": {
+    "c": "Subaru",
+    "t": "Nhờ ông nhé, lão Rom!"
+  },
+  "142": {
+    "c": "Subaru",
+    "t": "Chỉ cần nhắn thế, Reinhard kiểu gì cũng tóm cổ hung thủ hại cháu rồi tới đón ngay thôi!"
+  },
+  "143": {
+    "t": "Nhờ Rachins giới thiệu mà gặp lại lão Rom, Subaru nhận ra lão có mối liên hệ tới Reinhard — thế là cậu ngừng suy nghĩ luôn."
+  },
+  "144": {
+    "t": "Phòng thăm nuôi Ngục Gilmore — Ban trưa"
+  },
+  "145": {
+    "c": "Subaru",
+    "t": "Thế này là mọi chuyện xong xuôi hết rồi!"
+  },
+  "146": {
+    "c": "Lão Rom",
+    "t": "Ra thế. Quả đúng tên nhóc kia kiểu gì cũng xoay xở được, nhưng…"
+  },
+  "147": {
+    "c": "Lão Rom",
+    "t": "Chú mày thấy làm vậy thật ổn à?"
+  },
+  "148": {
+    "c": "Subaru",
+    "t": "Hả?"
+  },
+  "149": {
+    "c": "Lão Rom",
+    "t": "Hễ gặp rắc rối lại gọi cậu bạn “Kiếm Thánh” Reinhard tới giải quyết sạch sẽ…"
+  },
+  "150": {
+    "c": "Lão Rom",
+    "t": "Cứ ỷ lại hết cho người khác thế thì sớm muộn cũng tự hại đời mình đấy."
+  },
+  "151": {
+    "c": "Subaru",
+    "t": "Ơ kìa lão Rom. Sao tự dưng nghiêm túc thế?"
+  },
+  "152": {
+    "c": "Subaru",
+    "t": "Giao cho anh ấy là giải quyết trọn gói. Thế thì có vấn đề gì đâu chứ?"
+  },
+  "153": {
+    "c": "Subaru",
+    "t": "Ừ, tự thấy đây là phương án đỉnh nhất rồi. Có cách nào hay hơn thì ông chỉ giúp cháu xem nào, ha ha ha!"
+  },
+  "154": {
+    "c": "Lão Rom",
+    "t": "Đã nói đến mức đó thì ta chẳng nói thêm nữa… Ráng mà sống cho cứng cáp nhé."
+  },
+  "155": {
+    "c": "Subaru",
+    "t": "Vâng, nhờ ông cả đấy. Lão Rom cũng bảo trọng nhé…!"
+  },
+  "156": {
+    "c": "Subaru",
+    "t": "Hộc, hộc, hộc…!"
+  },
+  "157": {
+    "c": "Subaru",
+    "t": "Sao thế nhỉ? Rõ ràng tôi nói câu chuẩn không thể chê được, mà sao tự dưng ngực lại đau thế này!",
+    "b": [
+      [
+        "Tự trấn an",
+        "Mình đã chọn đúng rồi mà…"
+      ],
+      [
+        "Ngừng suy nghĩ",
+        "Không sao đâu. Thế này mình sẽ được cứu."
+      ]
+    ]
+  },
+  "158": {
+    "c": "Subaru",
+    "t": "Ừ, chắc chắn thế…! Làm hết sức rồi chờ trời định đoạt mà. Dù thấy hơi sai sai…"
+  },
+  "159": {
+    "t": "Cứ thế, Subaru ngừng suy nghĩ."
+  },
+  "160": {
+    "t": "Sân tập thể dục Ngục Gilmore — Ban trưa"
+  },
+  "161": {
+    "c": "Subaru",
+    "t": "Hì hì, a ha ha…"
+  },
+  "162": {
+    "c": "Otto",
+    "t": "N-Natsuki-san!? Anh bị làm sao thế?"
+  },
+  "163": {
+    "c": "Otto",
+    "t": "Sao anh ngồi góc sân tập mà trưng ra vẻ mặt thanh thản không gì sánh bằng thế!?"
+  },
+  "164": {
+    "c": "Subaru",
+    "t": "Gì thế Otto, mặt mày ủ dột thế kia. Nhìn đây này. Có con bọ xinh xắn đang đậu trên bông hoa đáng yêu kìa."
+  },
+  "165": {
+    "c": "Subaru",
+    "t": "Trời xanh không khí trong lành, sống mà cứ phải bận lòng từng chuyện nhỏ chẳng phiền phức quá sao?"
+  },
+  "166": {
+    "c": "Otto",
+    "t": "D-dạ…?"
+  },
+  "167": {
+    "t": "Sáng hôm sau."
+  },
+  "168": {
+    "c": "Subaru",
+    "t": "Khò… khò… hì hì… Emilia-tan…"
+  },
+  "169": {
+    "c": "???",
+    "t": "…baru…"
+  },
+  "170": {
+    "c": "???",
+    "t": "Subaru, đến giờ dậy rồi."
+  },
+  "171": {
+    "c": "Subaru",
+    "t": "…Ưm, hả…?"
+  },
+  "172": {
+    "c": "Reinhard",
+    "t": "Chào buổi sáng, Subaru. Xem ra cậu ngủ trong buồng giam cũng ngon lắm nhỉ."
+  },
+  "173": {
+    "c": "Subaru",
+    "t": "Hả? Ồ, Reinhard… chào buổi sáng…"
+  },
+  "174": {
+    "c": "Reinhard",
+    "t": "Xin lỗi để cậu đợi lâu. Nghe lão Rom kể, tôi tới đón cậu đây.",
+    "b": [
+      [
+        "Khen nhanh nhẹn",
+        "Ồ, nhanh ghê… đúng là Reinhard."
+      ],
+      [
+        "Khen nhân cách",
+        "Đúng là Reinhard, tôi tin anh sẽ tới mà."
+      ]
+    ]
+  },
+  "175": {
+    "c": "Reinhard",
+    "t": "Không đâu, giá như tôi nhận ra sớm hơn thì Subaru đã chẳng phải vào tù. Đây là thiếu sót của chính tôi."
+  },
+  "176": {
+    "c": "Subaru",
+    "t": "Anh nói gì thế, Reinhard có lỗi lầm gì đâu mà phải xin lỗi."
+  },
+  "177": {
+    "c": "Subaru",
+    "t": "Oan ức được rửa sạch, ra ngoài được là quá đủ rồi."
+  },
+  "178": {
+    "c": "Subaru",
+    "t": "Mà người anh đang vác trên vai là ai thế?"
+  },
+  "179": {
+    "c": "Reinhard",
+    "t": "Tôi đến đón người đây, ngài Zelga. Xin mời đồng hành cùng tôi."
+  },
+  "180": {
+    "c": "Đại ca buồng giam",
+    "t": "…Xem ra ta chỉ còn nước đi theo thôi nhỉ."
+  },
+  "181": {
+    "c": "Reinhard",
+    "t": "Thật thất lễ quá."
+  },
+  "182": {
+    "c": "Subaru",
+    "t": "Hử? Gì thế? Hai người quen nhau à? Thôi kệ đi."
+  },
+  "183": {
+    "c": "Subaru",
+    "t": "Quả nhiên lúc khó khăn cứ tìm Reinhard là chuẩn bài!"
+  },
+  "184": {
+    "t": "Khi Subaru bước ra ngoài tường thành, dưới hồ nước bao quanh nhà ngục có cặp mẹ con Thủy Long nép sát nhau thân thiết, còn trên đầu là bầu trời xanh ngắt."
+  },
+  "185": {
+    "c": "Reinhard",
+    "t": "Dù sao cũng là lời nhờ của bạn thân nhất mà. Cơ mà tôi nghĩ dù không có tôi, Subaru vẫn tự minh oan nổi thôi."
+  },
+  "186": {
+    "c": "Subaru",
+    "t": "Làm gì có chuyện đó. Anh đánh giá tôi cao quá rồi."
+  },
+  "187": {
+    "c": "Subaru",
+    "t": "Chẳng cần phải lo lắng gì cả… Chẳng cần phải bận tâm bất cứ điều gì hết…"
+  },
+  "188": {
+    "c": "Emilia",
+    "t": "Chỗ đó là lông mày đấy…"
+  },
+  "16574": {
+    "c": "Subaru",
+    "t": "…"
+  },
+  "84445": {
+    "c": "Subaru",
+    "t": "…"
+  },
+  "35471": {
+    "c": "Subaru",
+    "t": "…"
+  }
+}

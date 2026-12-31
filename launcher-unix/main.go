@@ -22,6 +22,7 @@ import (
 	"path"
 	"path/filepath"
 	"runtime"
+	"sort"
 	"strconv"
 	"strings"
 	"sync"
@@ -29,7 +30,7 @@ import (
 	"time"
 )
 
-var launcherVersion = "0.6.0"
+var launcherVersion = "0.7.0"
 
 const (
 	defaultPort        = 52953
@@ -125,6 +126,7 @@ type FeedNotice struct {
 	Es       string `json:"es,omitempty"`
 	Fr       string `json:"fr,omitempty"`
 	Pt       string `json:"pt,omitempty"`
+	Vi       string `json:"vi,omitempty"`
 }
 
 type Feed struct {
@@ -189,7 +191,7 @@ func newAppState(dataDir, portableRoot, initialBase string) *appState {
 	_ = os.MkdirAll(dataDir, 0o755)
 	_ = readJSONFile(filepath.Join(dataDir, "installed.json"), &s.state)
 	_ = readJSONFile(filepath.Join(dataDir, "launcher.json"), &s.cfg)
-	if s.cfg.Language != "en" && s.cfg.Language != "ru" && s.cfg.Language != "ja" && s.cfg.Language != "es" && s.cfg.Language != "fr" && s.cfg.Language != "pt" {
+	if s.cfg.Language != "en" && s.cfg.Language != "ru" && s.cfg.Language != "ja" && s.cfg.Language != "es" && s.cfg.Language != "fr" && s.cfg.Language != "pt" && s.cfg.Language != "vi" {
 		s.cfg.Language = detectSystemLanguage()
 	}
 	if initialBase != "" {
@@ -199,7 +201,7 @@ func newAppState(dataDir, portableRoot, initialBase string) *appState {
 			_ = writeJSONAtomic(filepath.Join(dataDir, "installed.json"), s.state)
 		}
 	} else if s.state.BaseAssets == "" || !validBase(s.state.BaseAssets) {
-		for _, candidate := range []string{portableRoot, filepath.Join(dataDir, "Base"), filepath.Join(dataDir, "Base", "1.2.0")} {
+		for _, candidate := range baseSearchCandidates(portableRoot, dataDir) {
 			if located := locateBase(candidate); located != "" {
 				s.state.BaseAssets = located
 				break
@@ -207,6 +209,31 @@ func newAppState(dataDir, portableRoot, initialBase string) *appState {
 		}
 	}
 	return s
+}
+
+func baseSearchCandidates(portableRoot, dataDir string) []string {
+	candidates := []string{portableRoot, filepath.Join(dataDir, "Base")}
+	baseRoot := filepath.Join(dataDir, "Base")
+	entries, err := os.ReadDir(baseRoot)
+	if err != nil {
+		return candidates
+	}
+	var versionDirs []string
+	for _, entry := range entries {
+		if !entry.IsDir() {
+			continue
+		}
+		if validateVersion(entry.Name()) {
+			versionDirs = append(versionDirs, entry.Name())
+		}
+	}
+	sort.Slice(versionDirs, func(i, j int) bool {
+		return compareVersions(versionDirs[i], versionDirs[j]) > 0
+	})
+	for _, name := range versionDirs {
+		candidates = append(candidates, filepath.Join(baseRoot, name))
+	}
+	return candidates
 }
 
 func readUpdateURL(portableRoot string) string {
@@ -238,6 +265,9 @@ func detectSystemLanguage() string {
 		}
 		if strings.HasPrefix(v, "pt") {
 			return "pt"
+		}
+		if strings.HasPrefix(v, "vi") {
+			return "vi"
 		}
 	}
 	return "en"
@@ -911,11 +941,14 @@ func (s *appState) runInstall() {
 
 	var installErr error
 	// 1. Check Base
-	if !validBase(currentState.BaseAssets) {
-		// If 7z/7zz/7za is available on PATH and feed has base parts, offer base extraction; otherwise prompt user for Choose game folder.
+	hasValidBase := validBase(currentState.BaseAssets)
+	needBase := !hasValidBase || (currentState.BaseVersion != "" && newerVersion(feed.Base.Version, currentState.BaseVersion))
+	if needBase {
 		sevenZip := findExecutable([]string{"7zz", "7z", "7za"})
 		if sevenZip != "" && len(feed.Base.Parts) > 0 {
 			installErr = s.installBaseParts(ctx, sevenZip, feed.Base, &currentState, emitProgress)
+		} else if hasValidBase {
+			installErr = fmt.Errorf("7-Zip (7zz/7z/7za) is required to update the base game from %s to %s — install 7-Zip or click Choose game folder to select an updated viewer/public directory", currentState.BaseVersion, feed.Base.Version)
 		} else {
 			installErr = fmt.Errorf("local game folder not selected — click Choose game folder and select your extracted viewer/public directory (or install 7-Zip / p7zip)")
 		}
@@ -1023,7 +1056,37 @@ func (s *appState) installBaseParts(ctx context.Context, sevenZip string, base B
 	_ = os.RemoveAll(dlDir)
 	state.BaseAssets = assets
 	state.BaseVersion = base.Version
-	return writeJSONAtomic(filepath.Join(s.dataDir, "installed.json"), state)
+	if err := writeJSONAtomic(filepath.Join(s.dataDir, "installed.json"), state); err != nil {
+		return err
+	}
+	s.cleanupOldManagedBases(base.Version, assets)
+	return nil
+}
+
+func (s *appState) cleanupOldManagedBases(activeVersion, activeAssets string) {
+	baseRoot := filepath.Join(s.dataDir, "Base")
+	entries, err := os.ReadDir(baseRoot)
+	if err != nil {
+		return
+	}
+	absActive := filepath.Clean(activeAssets)
+	if a, err := filepath.Abs(activeAssets); err == nil {
+		absActive = a
+	}
+	for _, entry := range entries {
+		if !entry.IsDir() || entry.Name() == activeVersion {
+			continue
+		}
+		dir := filepath.Join(baseRoot, entry.Name())
+		absDir := filepath.Clean(dir)
+		if a, err := filepath.Abs(dir); err == nil {
+			absDir = a
+		}
+		if absActive == absDir || strings.HasPrefix(absActive, absDir+string(filepath.Separator)) {
+			continue
+		}
+		_ = os.RemoveAll(absDir)
+	}
 }
 
 func (s *appState) runInstallHd() {
@@ -1116,7 +1179,7 @@ func (s *appState) buildBridgeScript() string {
           localStorage.setItem('recollection.lang', lang);
           const key = 'rezelos.settings';
           const cur = JSON.parse(localStorage.getItem(key) || '{}');
-          if (!['en', 'ru', 'ja', 'es', 'fr', 'pt'].includes(cur.lang)) {
+          if (!['en', 'ru', 'ja', 'es', 'fr', 'pt', 'vi'].includes(cur.lang)) {
             localStorage.setItem(key, JSON.stringify({ ...cur, lang }));
           }
         } catch {}
@@ -1408,7 +1471,7 @@ func (s *appState) handleAction(appCtx context.Context, action string) {
 		_ = writeJSONAtomic(filepath.Join(s.dataDir, "launcher.json"), s.cfg)
 		s.mu.Unlock()
 		s.broadcast(nil)
-	case "lang:en", "lang:ru", "lang:ja", "lang:es", "lang:fr", "lang:pt":
+	case "lang:en", "lang:ru", "lang:ja", "lang:es", "lang:fr", "lang:pt", "lang:vi":
 		s.mu.Lock()
 		s.cfg.Language = strings.TrimPrefix(action, "lang:")
 		_ = writeJSONAtomic(filepath.Join(s.dataDir, "launcher.json"), s.cfg)

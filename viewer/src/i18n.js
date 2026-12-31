@@ -1,9 +1,9 @@
-// Non-destructive runtime i18n helper (ja / en / ru / es).
+// Non-destructive runtime i18n helper (ja / en / ru / es / fr / pt / vi).
 // Base Japanese data files and scenario scripts stay untouched; translations are loaded
 // from /i18n/<lang>/ui.json, /i18n/<lang>/data.json, and /i18n/<lang>/scenario/<file>.
 
-export const LANGS = ['ja', 'en', 'ru', 'es', 'fr', 'pt'];
-export const LANG_LABELS = { ja: '日本語', en: 'English', ru: 'Русский', es: 'Español', fr: 'Français', pt: 'Português' };
+export const LANGS = ['ja', 'en', 'ru', 'es', 'fr', 'pt', 'vi'];
+export const LANG_LABELS = { ja: '日本語', en: 'English', ru: 'Русский', es: 'Español', fr: 'Français', pt: 'Português', vi: 'Tiếng Việt' };
 
 const SETTINGS_KEY = 'rezelos.settings';
 const CJK_RE = /[\u3040-\u309F\u30A0-\u30FF\u4E00-\u9FFF]/;
@@ -250,6 +250,30 @@ const BUILTIN_FALLBACKS = {
     movie_hd_skip_hint_mobile: 'Toque de novo para pular',
     movie_hd_fit: '16:9',
     movie_hd_fill: 'Preencher',
+  },
+  vi: {
+    shell_quickload: 'Tải nhanh',
+    shell_quicksave_done_mobile: 'Đã lưu nhanh',
+    shell_mobile_hint: 'Vuốt lên: Nhật ký · Vuốt xuống: Ẩn UI · Quay lại: Menu',
+    shell_render_quality: 'Chất lượng hình ảnh',
+    shell_quality_low: 'Tiết kiệm (0.75×)',
+    shell_quality_std: 'Tiêu chuẩn (1×)',
+    shell_quality_high: 'Cao',
+    shell_opt_immersive: 'Toàn màn hình (ẩn thanh hệ thống)',
+    shell_opt_portrait_fit: 'Vừa màn hình dọc 9:16 trên điện thoại',
+    shell_home_show_ui: 'Hiện UI',
+    shell_home_save_pos: 'Lưu',
+    shell_home_reset_pos: 'Đặt lại',
+    shell_home_pos_saved: 'Đã lưu vị trí nhân vật',
+    shell_home_pos_reset: 'Đã đặt lại vị trí nhân vật',
+    shell_home_pose_hint_pc: 'Kéo chuột phải: Di chuyển · Cuộn: Phóng to/nhỏ · R: Đặt lại',
+    shell_home_pose_hint_mobile: 'Kéo: Di chuyển · Chụm 2 ngón: Phóng to/nhỏ',
+    shell_opt_hd_movies: 'Video anime HD (1080p)',
+    shell_opt_hd_crop: 'Lấp đầy màn hình khi xem HD (tỉ lệ 16:9)',
+    movie_hd_skip_hint: 'Nhấn lần nữa để bỏ qua',
+    movie_hd_skip_hint_mobile: 'Chạm lần nữa để bỏ qua',
+    movie_hd_fit: 'Tỉ lệ 16:9',
+    movie_hd_fill: 'Lấp đầy',
   },
 };
 

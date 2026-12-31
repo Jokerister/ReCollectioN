@@ -1,0 +1,442 @@
+{
+  "1": {
+    "t": "Tìm cách đánh bại kẻ tập kích bí ẩn, Subaru chợt nghĩ tới cái tên “Kiếm Thánh” Reinhard."
+  },
+  "2": {
+    "t": "Đại lộ Vương đô — Ban ngày"
+  },
+  "3": {
+    "c": "Subaru",
+    "t": "Tới được Vương đô an toàn rồi… cơ mà biết đi đâu tìm anh ta bây giờ?"
+  },
+  "4": {
+    "c": "Subaru",
+    "t": "Miệng gọi bạn thân mà ngay cả chỗ ở của anh ta mình còn không biết…"
+  },
+  "5": {
+    "c": "Subaru",
+    "t": "Khéo gọi thử một tiếng lại tới thật không chừng…",
+    "b": [
+      [
+        "Gọi thử xem",
+        "Thử xem sao. Cứu tôi với Rein—"
+      ],
+      [
+        "Không gọi",
+        "Không đời nào, dù anh ta ngoài chuẩn tới đâu thì đâu thể gọi cái là có mặt ngay. Phải đi tìm đàng hoàng—"
+      ]
+    ]
+  },
+  "6": {
+    "c": "Reinhard",
+    "t": "Chào Subaru. Cậu vừa gọi tôi à?"
+  },
+  "7": {
+    "c": "Subaru",
+    "t": "Tôi còn chưa kịp gọi xong mà!?"
+  },
+  "8": {
+    "c": "Subaru",
+    "t": "Khoan, có tới thì cũng nhanh quá mức rồi đấy!?"
+  },
+  "9": {
+    "c": "Reinhard",
+    "t": "Chính tôi cũng không ngờ lại gặp lại Subaru sớm đến vậy."
+  },
+  "10": {
+    "c": "Subaru",
+    "t": "…Thôi kệ đi. Đỡ mất công đi tìm…"
+  },
+  "11": {
+    "c": "Subaru",
+    "t": "Thật ra thế này, Reinhard. Có chuyện gấp—"
+  },
+  "12": {
+    "c": "Reinhard",
+    "t": "Tôi hiểu rồi, tôi sẽ giúp."
+  },
+  "13": {
+    "c": "Subaru",
+    "t": "Tôi còn chưa giải thích gì mà!"
+  },
+  "14": {
+    "c": "Reinhard",
+    "t": "Biết cậu đang gặp rắc rối là quá đủ rồi. Hơn nữa cậu đang vội phải không?"
+  },
+  "15": {
+    "c": "Subaru",
+    "t": "Anh tinh ý quá tôi mừng lắm, nhưng đừng bảo anh biết đọc suy nghĩ nhé?"
+  },
+  "16": {
+    "c": "Reinhard",
+    "t": "Tôi không rõ đọc suy nghĩ là gì, nhưng bạn nhờ thì tôi sẽ dốc hết chút sức mọn."
+  },
+  "17": {
+    "c": "Subaru",
+    "t": "Sức mọn gì chứ… thôi bỏ đi! Cứ bắt bẻ từng câu chắc hết cả ngày!"
+  },
+  "18": {
+    "c": "Subaru",
+    "t": "Chi tiết tôi kể trên đường, trước mắt anh đi cùng tôi về Dinh thự Roswaal được không?"
+  },
+  "19": {
+    "c": "Reinhard",
+    "t": "Tới dinh thự Biên bá Mathers mà đi xe rồng thì lâu lắm. Cậu bám chắc vào tôi nhé?"
+  },
+  "20": {
+    "c": "Subaru",
+    "t": "Hả? Khoan đã. Sao tôi lại bị kẹp nách thế này?"
+  },
+  "21": {
+    "c": "Subaru",
+    "t": "Tình cảnh này làm tôi có dự cảm cực xấu đấy?"
+  },
+  "22": {
+    "c": "Reinhard",
+    "t": "Đi nhé."
+  },
+  "23": {
+    "c": "Subaru",
+    "t": "Đ-đi… chẳng lẽ—"
+  },
+  "24": {
+    "c": "Subaru",
+    "t": "Áaaa!"
+  },
+  "25": {
+    "t": "Bị Reinhard kẹp gọn bên hông lao về lãnh địa Mathers, thứ chờ đợi Subaru ở đó là…"
+  },
+  "26": {
+    "t": "Trong rừng — Ban ngày"
+  },
+  "27": {
+    "c": "Reinhard",
+    "t": "Subaru, sắp vào lãnh địa Mathers rồi."
+  },
+  "28": {
+    "c": "Subaru",
+    "t": "Th-thế à?"
+  },
+  "29": {
+    "c": "Reinhard",
+    "t": "Sao thế Subaru? Trông cậu hoang mang quá."
+  },
+  "30": {
+    "c": "Subaru",
+    "t": "Không hoang mang sao nổi!"
+  },
+  "31": {
+    "c": "Subaru",
+    "t": "Sao chạy bộ mà lại nhanh hơn cả xe rồng thế này!"
+  },
+  "32": {
+    "c": "Reinhard",
+    "t": "Đây là tôi còn kìm sức nhiều lắm cho Subaru mới ốm dậy khỏi bị say."
+  },
+  "33": {
+    "c": "Subaru",
+    "t": "Thế này còn chưa nghiêm túc, nghiêm túc chắc anh dịch chuyển tức thời luôn quá…!?"
+  },
+  "34": {
+    "c": "Subaru",
+    "t": "Ồ, quanh đây quen quen. Hình như gần làng Arlam…"
+  },
+  "35": {
+    "c": "???",
+    "t": "Chuyện này là sao vậy, vị khách quý."
+  },
+  "36": {
+    "c": "Subaru",
+    "t": "Giọng đó là—!?"
+  },
+  "37": {
+    "c": "Rem",
+    "t": "Đã rời đi rồi mà lại quay trở lại ngay… quả nhiên anh là—!",
+    "b": [
+      [
+        "Hiểu lầm rồi!",
+        "K-không phải đâu Rem! Em hiểu lầm gì rồi—"
+      ],
+      [
+        "Tại Reinhard",
+        "Khoan đã! Tôi cũng đâu định về sớm thế, tất cả tại Reinhard chạy nhanh quá—"
+      ]
+    ]
+  },
+  "38": {
+    "c": "Rem",
+    "t": "Miễn bàn! Không thể cho anh qua đây được—"
+  },
+  "39": {
+    "c": "Reinhard",
+    "t": "Xin lỗi cô nhé. Chúng tôi đang hơi vội."
+  },
+  "40": {
+    "c": "Rem",
+    "t": "???"
+  },
+  "41": {
+    "c": "Subaru",
+    "t": "Này, cô ấy ổn không đấy!? Bị ném bay vèo luôn kìa!"
+  },
+  "42": {
+    "c": "Reinhard",
+    "t": "Cô ấy không yếu ớt tới mức khiến Subaru phải lo đâu."
+  },
+  "43": {
+    "c": "Reinhard",
+    "t": "Dù chắc lát nữa cũng cần giải thích rõ mọi chuyện."
+  },
+  "44": {
+    "t": "Tới làng Arlam, Reinhard đặt Subaru xuống rồi cả hai tiến vào khu rừng kề bên làng…"
+  },
+  "45": {
+    "t": "Trong rừng — Ban ngày"
+  },
+  "46": {
+    "c": "Subaru",
+    "t": "A, đứa bé đó… ở làng…! Này, sao em lại ở chỗ này?"
+  },
+  "47": {
+    "c": "Bé gái tết tóc bím",
+    "t": "Hả?"
+  },
+  "48": {
+    "c": "Reinhard",
+    "t": "Đó là kết giới xua Ma Thú. Cháu đừng nghịch ngợm nhé."
+  },
+  "49": {
+    "c": "Bé gái tết tóc bím",
+    "t": "…!? Áaaa!"
+  },
+  "50": {
+    "c": "Subaru",
+    "t": "Con bé sợ xanh mặt bỏ chạy luôn rồi…"
+  },
+  "51": {
+    "c": "Reinhard",
+    "t": "…Hình như tôi lỡ làm cháu bé hoảng sợ rồi…"
+  },
+  "52": {
+    "c": "Subaru",
+    "t": "Đang lén phá mà bị hai gã đàn ông to xác hỏi thăm thì sợ là phải thôi."
+  },
+  "53": {
+    "c": "Reinhard",
+    "t": "Có lẽ vậy… nhân tiện, Subaru lùi lại phía sau tôi được không?"
+  },
+  "54": {
+    "c": "Subaru",
+    "t": "Hả, sao thế…?"
+  },
+  "55": {
+    "c": "Ma Thú chó",
+    "t": "Gừừừ…"
+  },
+  "56": {
+    "c": "Subaru",
+    "t": "Ối… con chó đầy sát khí nhìn là biết chẳng bình thường chút nào…!"
+  },
+  "57": {
+    "c": "Reinhard",
+    "t": "Ma Thú chó… là Ulgarm."
+  },
+  "58": {
+    "c": "Ulgarm",
+    "t": "Ưừừừ…"
+  },
+  "59": {
+    "c": "Ulgarm",
+    "t": "Gừừừ…!"
+  },
+  "60": {
+    "c": "Reinhard",
+    "t": "Đông ghê nhỉ. Nhờ có Subaru mà tôi mới nhận ra kịp.",
+    "b": [
+      [
+        "Cuống lên",
+        "Đâu phải lúc cảm ơn! Bị vây kín rồi kìa!?"
+      ],
+      [
+        "Nhờ vả",
+        "Vậy nhiệm vụ của tôi xong rồi đấy! Nhờ anh cả đấy, Reinhard!"
+      ]
+    ]
+  },
+  "61": {
+    "c": "Reinhard",
+    "t": "Đừng lo. Trừ hại thú cũng là một phần công việc của tôi."
+  },
+  "62": {
+    "c": "Reinhard",
+    "t": "Tôi dùng cái này tiếp đón chúng vậy."
+  },
+  "63": {
+    "c": "Reinhard",
+    "t": "Tất nhiên rồi. Tôi tới đây là vì việc này mà."
+  },
+  "64": {
+    "c": "Reinhard",
+    "t": "Tôi dùng cái này tiếp đón chúng vậy."
+  },
+  "65": {
+    "c": "Subaru",
+    "t": "…!?"
+  },
+  "66": {
+    "c": "Subaru",
+    "t": "R-ra là thế…! Anh định ném cành cây đó ra đánh thức bản năng đuổi mồi của lũ chó để câu sự chú ý chứ gì!"
+  },
+  "67": {
+    "c": "Reinhard",
+    "t": "Subaru hay nghĩ ra mấy ý thú vị thật."
+  },
+  "68": {
+    "c": "Reinhard",
+    "t": "Tôi định dùng nó thế này—"
+  },
+  "69": {
+    "c": "Đám Ulgarm",
+    "t": "Áoôôôô!"
+  },
+  "70": {
+    "t": "Một nhát chém của Kiếm Thánh tạo ra vòng xoáy ánh sáng, quét sạch không còn dấu vết bầy Ma Thú đang vây quanh."
+  },
+  "71": {
+    "c": "Subaru",
+    "t": "Không, đâu bằng anh được…"
+  },
+  "72": {
+    "c": "Reinhard",
+    "t": "Lỡ bắt nó dùng sai công dụng vốn có rồi. Xin lỗi nhé…"
+  },
+  "73": {
+    "t": "Cành cây Reinhard dùng làm vũ khí vỡ vụn, tan biến về với đất."
+  },
+  "74": {
+    "t": "Như để an ủi vị Kiếm Thánh đang áy náy, các vi Tinh Linh ngụ trong cây cối khẽ lấp lánh… Subaru có ảo giác như thế."
+  },
+  "75": {
+    "c": "Subaru",
+    "t": "Chịu luôn, đến tôi cũng chẳng biết nên bắt bẻ từ đâu nữa…"
+  },
+  "76": {
+    "c": "Reinhard",
+    "t": "Subaru, tạm thời thế này chắc ổn rồi."
+  },
+  "77": {
+    "c": "Subaru",
+    "t": "Reinhard đã bảo thế thì chắc là vậy rồi…"
+  },
+  "78": {
+    "c": "Rem",
+    "t": "Hộc, hộc, hộc…"
+  },
+  "79": {
+    "c": "Rem",
+    "t": "C-cảnh này là sao…? Rốt cuộc vừa xảy ra chuyện gì ở đây vậy?"
+  },
+  "80": {
+    "c": "Subaru",
+    "t": "À ừm… biết giải thích thế nào giờ…"
+  },
+  "81": {
+    "c": "Rem",
+    "t": "Vừa cảm thấy khí tức Ma Thú kéo tới cả bầy thì bỗng biến mất sạch… là do các vị sao?"
+  },
+  "82": {
+    "c": "Reinhard",
+    "t": "Subaru báo tin ngôi làng gặp nguy nên tôi mới tới đây."
+  },
+  "83": {
+    "c": "Rem",
+    "t": "A… mái tóc đỏ rực, đôi mắt xanh như bầu trời… cùng thanh kỵ sĩ kiếm khắc vuốt rồng trên vỏ…!"
+  },
+  "84": {
+    "c": "Rem",
+    "t": "Chẳng lẽ… Kiếm Thánh Reinhard-sama?"
+  },
+  "85": {
+    "c": "Rem",
+    "t": "Ch-chuyện lúc nãy tuy đột ngột nhưng thật thất lễ với ngài quá."
+  },
+  "86": {
+    "c": "Reinhard",
+    "t": "Không, chính tôi mới thất lễ khi ném một cô gái đi như vậy."
+  },
+  "87": {
+    "c": "Reinhard",
+    "t": "Tôi thì không hề hấn gì cả, lại bảo vệ được ngôi làng nên rất hài lòng rồi."
+  },
+  "88": {
+    "c": "Rem",
+    "t": "C-cảm ơn ngài đã trừ khử Ma Thú."
+  },
+  "89": {
+    "c": "Rem",
+    "t": "Nhưng… không hay ngài có việc gì khi tới dinh thự chúng tôi?"
+  },
+  "90": {
+    "c": "Reinhard",
+    "t": "Cô đừng cảnh giác quá, tôi không định đánh nhau đâu."
+  },
+  "91": {
+    "c": "Reinhard",
+    "t": "À, nếu nói có điều mong muốn thì — mong cô lắng nghe câu chuyện của bạn thân tôi, Subaru nhé."
+  },
+  "92": {
+    "c": "Reinhard",
+    "t": "Không có Subaru báo tin thì chắc chắn ngôi làng đã lâm nguy rồi."
+  },
+  "93": {
+    "c": "Rem",
+    "t": "Th-thật vậy sao ạ?"
+  },
+  "94": {
+    "c": "Subaru",
+    "t": "Ừ… ch-chắc thế…"
+  },
+  "95": {
+    "c": "Reinhard",
+    "t": "Việc của tôi coi như xong rồi."
+  },
+  "96": {
+    "c": "Reinhard",
+    "t": "Vậy nhé, Subaru. Tôi về Vương đô đây. Cho tôi gửi lời hỏi thăm Emilia-sama."
+  },
+  "97": {
+    "c": "Subaru",
+    "t": "Đến lúc rời đi mà vẫn phong độ ngời ngời quá…"
+  },
+  "98": {
+    "c": "Rem",
+    "t": "À, anh có thể kể rõ chuyện này cho em nghe được không?"
+  },
+  "99": {
+    "c": "Subaru",
+    "t": "À, ừ, đúng rồi. V-vậy tôi vào dinh thự được chứ?"
+  },
+  "100": {
+    "c": "Rem",
+    "t": "V-vâng. Em xin dẫn đường…"
+  },
+  "101": {
+    "t": "Và thế là, sự kiện tập kích Dinh thự Roswaal đã khép lại."
+  },
+  "102": {
+    "c": "Rem",
+    "t": "Dù có gọi viện binh đi nữa, tôi cũng không cho bước qua đây một bước—"
+  },
+  "103": {
+    "c": "Subaru",
+    "t": "Tôi có gọi đâu! Chỉ nghĩ trong đầu thôi mà!?"
+  },
+  "41091": {
+    "c": "Bé gái tết tóc bím",
+    "t": "…"
+  },
+  "84271": {
+    "c": "Subaru",
+    "t": "…"
+  }
+}

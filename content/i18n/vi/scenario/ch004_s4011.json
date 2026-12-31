@@ -1,0 +1,799 @@
+{
+  "1": {
+    "t": "Làng Arlam đã lấy lại sự bình yên. Để vực dậy tinh thần dân làng, Subaru ra sức phổ biến bài thể dục radio. Trên đường trở về…"
+  },
+  "2": {
+    "t": "Quảng trường làng Arlam — Buổi sáng"
+  },
+  "3": {
+    "c": "Subaru",
+    "t": "Rồi, cuối cùng vươn tay lên trời và… kết thúc!"
+  },
+  "4": {
+    "c": "Subaru",
+    "t": "Chiến thắng!"
+  },
+  "5": {
+    "c": "Dân làng",
+    "t": "Chiến thắng!"
+  },
+  "6": {
+    "t": "Kết thúc buổi tập thể dục radio đã thành thông lệ mỗi sáng cùng dân làng, Subaru quệt mồ hôi trên trán."
+  },
+  "7": {
+    "t": "Bài tập này vốn do Subaru đề xuất để giúp ngôi làng còn chưa nguôi ngoai sau vụ Ma Thú…"
+  },
+  "8": {
+    "t": "Ai ngờ lại được đón nhận ngoài sức tưởng tượng, giờ đã thành cả một phong trào lớn trong làng."
+  },
+  "9": {
+    "c": "Subaru",
+    "t": "Nào nào, xếp hàng, xếp hàng! Đóng dấu thôi!"
+  },
+  "10": {
+    "c": "Petra",
+    "t": "Bé mèo dễ thương quá!"
+  },
+  "11": {
+    "c": "Lucas",
+    "t": "Bé mèo tuyệt quá!"
+  },
+  "12": {
+    "c": "Mild",
+    "t": "Bé mèo tội nghiệp quá!"
+  },
+  "13": {
+    "c": "Subaru",
+    "t": "Rồi rồi, mọi người đều được đóng dấu hết rồi ha? Oài, mệt rã rời luôn."
+  },
+  "14": {
+    "c": "Subaru",
+    "t": "Vậy thì Emilia-tan, để cậu đợi rồi."
+  },
+  "15": {
+    "c": "Emilia",
+    "t": "Không đâu, mình không sao. Subaru cũng vất vả rồi."
+  },
+  "16": {
+    "c": "Emilia",
+    "t": "Dân làng trông vui vẻ, khỏe khoắn hẳn lên."
+  },
+  "17": {
+    "c": "Emilia",
+    "t": "Cũng nhờ cả vào Subaru đấy.",
+    "b": [
+      [
+        "Ưỡn ngực tự hào",
+        "Hì hì, thì lần này vì mọi người tôi cũng liều mình cố gắng hết sức mà."
+      ],
+      [
+        "Khiêm tốn",
+        "Thôi thôi, đừng khen quá. Tôi có làm gì to tát đâu."
+      ]
+    ]
+  },
+  "18": {
+    "c": "Subaru",
+    "t": "Vào rừng cứu lũ trẻ rồi bị chó cắn…"
+  },
+  "19": {
+    "c": "Subaru",
+    "t": "Lao vào rừng cứu Rem lại bị chó cắn…"
+  },
+  "20": {
+    "c": "Subaru",
+    "t": "Cuối cùng sắp bị con chó khổng lồ đớp thì được Roswaal cứu…"
+  },
+  "21": {
+    "c": "Subaru",
+    "t": "…Khoan đã? Hình như tôi chẳng làm được gì nhiều như mình tưởng nhỉ?"
+  },
+  "22": {
+    "c": "Emilia",
+    "t": "Thôi nào. Đừng có bận tâm mấy chuyện vặt vãnh thế."
+  },
+  "23": {
+    "c": "Emilia",
+    "t": "Subaru đã cố gắng thế nào, những người cần hiểu đều hiểu rõ cả mà."
+  },
+  "24": {
+    "c": "Emilia",
+    "t": "Cả Roswaal, Ram, nhất là Rem nữa. Và tất nhiên…"
+  },
+  "25": {
+    "c": "Emilia",
+    "t": "…Cả mình nữa."
+  },
+  "26": {
+    "t": "Mười lăm phút sóng bước bên Emilia từ làng về dinh thự."
+  },
+  "27": {
+    "t": "Khoảnh khắc yên bình ngắn ngủi buổi sáng này chính là phần thưởng tuyệt vời nhất đối với Subaru lúc này."
+  },
+  "28": {
+    "c": "Subaru",
+    "t": "Ồ, Long xa à?"
+  },
+  "29": {
+    "c": "Người đánh xe rồng",
+    "t": "Mừng cô đã về."
+  },
+  "30": {
+    "c": "Người đánh xe rồng",
+    "t": "Xin thứ lỗi vì tôi đã đỗ xe trước cổng dinh thự."
+  },
+  "31": {
+    "c": "Emilia",
+    "t": "Ông là…"
+  },
+  "32": {
+    "c": "Người đánh xe rồng",
+    "t": "Tôi đến từ Vương đô. Sứ giả hiện đã vào bên trong rồi ạ."
+  },
+  "33": {
+    "c": "Emilia",
+    "t": "Sứ giả từ Vương đô… Không lẽ nào?"
+  },
+  "34": {
+    "c": "Người đánh xe rồng",
+    "t": "Chuyện này tôi không tiện nói. Xin cô cứ hỏi thẳng sứ giả ạ."
+  },
+  "35": {
+    "c": "Subaru",
+    "t": "(Ông cụ này trông rõ ràng chẳng phải người thường, mà đã là sứ giả từ Vương đô thì…)"
+  },
+  "36": {
+    "c": "Subaru",
+    "t": "Xem ra chuỗi ngày êm đềm này sắp chính thức khép lại rồi."
+  },
+  "37": {
+    "t": "Sứ giả từ Vương đô ghé thăm Dinh thự Roswaal… Tình hình bắt đầu chuyển biến lớn."
+  },
+  "38": {
+    "t": "Sảnh chính Dinh thự Roswaal — Buổi sáng"
+  },
+  "39": {
+    "c": "Ram",
+    "t": "Mừng tiểu thư đã về, Emilia-sama."
+  },
+  "40": {
+    "c": "Ram",
+    "t": "Lúc nãy có sứ giả từ Vương đô đến thăm."
+  },
+  "41": {
+    "c": "Ram",
+    "t": "Roswaal-sama đang tiếp đón rồi, xin Emilia-sama cũng cùng vào dự ạ."
+  },
+  "42": {
+    "c": "Emilia",
+    "t": "Ừ, ngoài kia mình nghe rồi. Đã là sứ giả từ Vương đô thì…"
+  },
+  "43": {
+    "c": "Ram",
+    "t": "Vâng."
+  },
+  "44": {
+    "c": "Ram",
+    "t": "Hẳn là chuyện liên quan đến Vương tuyển."
+  },
+  "45": {
+    "c": "Subaru",
+    "t": "Đúng là cuối cùng cũng tới rồi…!"
+  },
+  "46": {
+    "c": "Subaru",
+    "t": "Được rồi! Chuyện trọng đại thế này đúng là hồi hộp thật, phải cẩn thận đừng làm chuyện ngớ ngẩn mới được."
+  },
+  "47": {
+    "c": "Emilia",
+    "t": "À thì…"
+  },
+  "48": {
+    "c": "Emilia",
+    "t": "Xin lỗi Subaru nhé, nhưng từ đây trở vào là chỗ nói chuyện quan trọng…"
+  },
+  "49": {
+    "c": "Ram",
+    "t": "Emilia-sama, mời lối này ạ."
+  },
+  "50": {
+    "c": "Emilia",
+    "t": "Xin lỗi cậu nhé, Subaru."
+  },
+  "51": {
+    "c": "Subaru",
+    "t": "Không thể nào…"
+  },
+  "52": {
+    "c": "Subaru",
+    "t": "Tôi bị cho ra rìa thật à?"
+  },
+  "53": {
+    "c": "Subaru",
+    "t": "Gì chứ, Emilia-tan lạnh lùng thế."
+  },
+  "54": {
+    "c": "Subaru",
+    "t": "Thì quả là một thằng mù tịt kiến thức dị giới như tôi có mặt cũng chẳng giúp ích được gì…"
+  },
+  "55": {
+    "c": "Subaru",
+    "t": "Nhưng chấp nhận mình thiếu năng lực với cam chịu bỏ cuộc là hai chuyện khác hẳn nhau."
+  },
+  "56": {
+    "c": "Subaru",
+    "t": "Giờ làm sao đây. Nói là thế nhưng lựa chọn của mình ít quá. Thành ra…"
+  },
+  "57": {
+    "c": "Subaru",
+    "t": "Chỉ còn ông cụ đánh xe lúc nãy thôi à…"
+  },
+  "58": {
+    "c": "Subaru",
+    "t": "Nghĩ ra rồi!"
+  },
+  "59": {
+    "c": "Subaru",
+    "t": "Xin lỗi ông cụ, giờ cháu hỏi chuyện một lát được không ạ?"
+  },
+  "60": {
+    "c": "Người đánh xe rồng",
+    "t": "Cậu có việc gì sao?"
+  },
+  "61": {
+    "c": "Subaru",
+    "t": "Chờ ngoài này suốt chắc chán lắm đúng không ạ? Ông làm chén trà nhé?",
+    "b": [
+      [
+        "Trà thượng hạng đấy",
+        "Ông thấy sao ạ?"
+      ],
+      [
+        "Pha cả tấm lòng đấy",
+        "Mời ông, mời ông."
+      ]
+    ]
+  },
+  "62": {
+    "c": "Người đánh xe rồng",
+    "t": "Vậy tôi xin phép nhận lòng tốt của cậu. Quả nhiên là tôi cũng đang hơi khát."
+  },
+  "63": {
+    "c": "Subaru",
+    "t": "Mời ông, mời ông."
+  },
+  "64": {
+    "c": "Người đánh xe rồng",
+    "t": "Hừm… vị trà ngon lắm. Hẳn cậu đã phải mạnh tay chọn loại quý rồi."
+  },
+  "65": {
+    "c": "Subaru",
+    "t": "Hàng thật đấy, trà đắt nhất dinh thự này luôn ạ."
+  },
+  "66": {
+    "c": "Subaru",
+    "t": "Mà để lộ chuyện tự tiện pha uống là cô hầu gái tóc hồng nổi điên lên ngay."
+  },
+  "67": {
+    "c": "Người đánh xe rồng",
+    "t": "Vậy dùng chén trà này làm mồi nhử, cậu muốn moi gì từ thân già này đây?"
+  },
+  "68": {
+    "c": "Subaru",
+    "t": "Cháu muốn biết lý do chuyến ghé thăm hôm nay! Hé lộ sơ sơ thôi cũng được ạ…"
+  },
+  "69": {
+    "c": "Người đánh xe rồng",
+    "t": "Cậu hỏi vậy nhưng…"
+  },
+  "70": {
+    "c": "Người đánh xe rồng",
+    "t": "Tôi chưa rõ vị thế của cậu ở đây ra sao, nên không thể tùy tiện mở lời được."
+  },
+  "71": {
+    "c": "Người đánh xe rồng",
+    "t": "Mong cậu thông cảm."
+  },
+  "72": {
+    "c": "Subaru",
+    "t": "Ư… thế ạ…"
+  },
+  "73": {
+    "c": "Người đánh xe rồng",
+    "t": "Chỉ là… tôi cũng nhận ra cậu khá thân thiết với Emilia-sama."
+  },
+  "74": {
+    "c": "Subaru",
+    "t": "Ồ, ồ, thật hả ông?"
+  },
+  "75": {
+    "c": "Subaru",
+    "t": "Trông cháu với Emilia-tan thân thiết bất thường đến thế cơ ạ?"
+  },
+  "76": {
+    "c": "Người đánh xe rồng",
+    "t": "“-tan”?"
+  },
+  "77": {
+    "c": "Người đánh xe rồng",
+    "t": "Ra là vậy… Nhưng cậu đang chọn một con đường chông gai lắm đấy."
+  },
+  "78": {
+    "c": "Subaru",
+    "t": "Hả?"
+  },
+  "79": {
+    "c": "Người đánh xe rồng",
+    "t": "Đối phương là người có thể trở thành nữ vương kế tiếp của Lugunica cơ mà?",
+    "b": [
+      [
+        "Không liên quan",
+        "Không, không có chuyện đó đâu ạ."
+      ],
+      [
+        "Càng thêm máu lửa",
+        "Người ta chẳng bảo tình yêu càng lắm chông gai thì càng cháy bỏng sao ạ?"
+      ]
+    ]
+  },
+  "80": {
+    "c": "Subaru",
+    "t": "Hiện tại tụi cháu chỉ là một cô gái siêu dễ thương với một gã gia nhân xoàng xĩnh thôi."
+  },
+  "81": {
+    "c": "Subaru",
+    "t": "Chú đánh xe lúc trước hẳn cũng từng nghĩ vợ mình dễ thương nhất trên đời…"
+  },
+  "82": {
+    "c": "Subaru",
+    "t": "Rồi mới ngỏ lời cầu hôn chứ gì ạ?"
+  },
+  "83": {
+    "c": "Người đánh xe rồng",
+    "t": "Vợ tôi…"
+  },
+  "84": {
+    "c": "Người đánh xe rồng",
+    "t": "Phải, đúng như cậu nói. Tôi cũng từng nghĩ vợ mình là người đẹp nhất trên đời."
+  },
+  "85": {
+    "c": "Subaru",
+    "t": "Thấy chưa!"
+  },
+  "86": {
+    "c": "Người đánh xe rồng",
+    "t": "Cậu thú vị thật đấy. Tôi cũng muốn trò chuyện thêm chút nữa, nhưng…"
+  },
+  "87": {
+    "c": "Người đánh xe rồng",
+    "t": "…Xem chừng hết giờ mất rồi."
+  },
+  "88": {
+    "c": "Subaru",
+    "t": "Hết giờ?"
+  },
+  "89": {
+    "c": "Cô gái tai mèo",
+    "t": "Tôi về rồi đây, Lão Wil!"
+  },
+  "90": {
+    "c": "Subaru",
+    "t": "Ối? Nhân vật mới à?"
+  },
+  "91": {
+    "c": "Subaru",
+    "t": "Mỹ nữ tai mèo bí ẩn… Cảm giác thế giới kỳ ảo bỗng ùa về rồi!"
+  },
+  "92": {
+    "c": "Cô gái tai mèo",
+    "t": "Lão Wil, xin lỗi để ông chờ ngoài này nhé. Chắc chán lắm nhỉ?"
+  },
+  "93": {
+    "c": "Người đánh xe rồng",
+    "t": "Không có gì đâu, cậu bạn đây đã trò chuyện cùng lão già này rồi."
+  },
+  "94": {
+    "c": "Cô gái tai mèo",
+    "t": "Meo?"
+  },
+  "95": {
+    "c": "Cô gái tai mèo",
+    "t": "Meo meo? Hửm?"
+  },
+  "96": {
+    "c": "Subaru",
+    "t": "G-gì thế. Tự dưng một mỹ nữ tai mèo cứ nhìn chằm chằm…"
+  },
+  "97": {
+    "c": "Cô gái tai mèo",
+    "t": "À, ra thế, hiểu rồi, hiểu rồi."
+  },
+  "98": {
+    "c": "Cô gái tai mèo",
+    "t": "Cậu là chàng trai mà Emilia-sama nhắc tới nhỉ."
+  },
+  "99": {
+    "c": "Subaru",
+    "t": "Emilia nhắc á?"
+  },
+  "100": {
+    "c": "Cô gái tai mèo",
+    "t": "Trông có vẻ chẳng biết meo gì cả. Ra thế, ra thế."
+  },
+  "101": {
+    "c": "Cô gái tai mèo",
+    "t": "Thôi, vậy cũng được. Ta đi thôi nào, Lão Wil."
+  },
+  "102": {
+    "c": "Người đánh xe rồng",
+    "t": "Vâng, rõ ạ."
+  },
+  "103": {
+    "c": "Cô gái tai mèo",
+    "t": "Tạm biệt nhé, Subaru-kyun. Hẹn gặp lại ở Vương đô."
+  },
+  "104": {
+    "c": "Subaru",
+    "t": "Ở Vương đô? Khoan đã, chuyện gì thế hả?"
+  },
+  "105": {
+    "c": "Cô gái tai mèo",
+    "t": "Muốn biết rõ thì tự đi mà hỏi đi chứ? Bye bye nhé!"
+  },
+  "106": {
+    "c": "Người đánh xe rồng",
+    "t": "Cảm ơn cậu vì chén trà. Bảo trọng nhé."
+  },
+  "107": {
+    "c": "Subaru",
+    "t": "Đ-đi mất tiêu rồi… Chết tiệt, chẳng moi được gì… À không, lúc cuối có nhắc một chuyện đáng để ý!"
+  },
+  "108": {
+    "c": "Subaru",
+    "t": "Phải đi hỏi nhóm Emilia xem câu đó có ý gì mới được!"
+  },
+  "109": {
+    "t": "Nghe tin sắp đi Vương đô, Subaru háo hức ra mặt. Nhưng có điều cậu không hề ngờ tới…"
+  },
+  "110": {
+    "t": "Hành lang Dinh thự Roswaal — Buổi trưa"
+  },
+  "111": {
+    "c": "Subaru",
+    "t": "Emilia-tan, Emilia-tan!"
+  },
+  "112": {
+    "c": "Subaru",
+    "t": "Emilia-tan!"
+  },
+  "113": {
+    "c": "Emilia",
+    "t": "C-có chuyện gì thế, Subaru? Sao lại cuống lên vậy…",
+    "b": [
+      [
+        "Hỏi chuyện Hoàng đô",
+        "Cậu sắp lên Hoàng đô đúng không? Cho tôi đi theo với."
+      ],
+      [
+        "Nài nỉ đi cùng",
+        "Tôi nghe rồi, cậu sắp lên Hoàng đô hả! Thế cho tôi đi cùng đi! Làm ơn dắt tôi theo với!"
+      ]
+    ]
+  },
+  "114": {
+    "c": "Emilia",
+    "t": "Nghe này, mình không đi chơi đâu. Có lệnh triệu tập quan trọng…"
+  },
+  "115": {
+    "c": "Subaru",
+    "t": "Chuyện quan trọng thì càng phải đi chứ. Liên quan tới Vương tuyển đúng không?"
+  },
+  "116": {
+    "c": "Subaru",
+    "t": "Tôi muốn giúp ích cho Emilia-tan mà. Làm ơn đi!"
+  },
+  "117": {
+    "c": "Emilia",
+    "t": "Nhưng mà…"
+  },
+  "118": {
+    "c": "Rem",
+    "t": "Rem thấy như vậy cũng được mà ạ."
+  },
+  "119": {
+    "c": "Rem",
+    "t": "Ở Vương đô cũng có những người từng giúp đỡ Subaru-kun."
+  },
+  "120": {
+    "c": "Rem",
+    "t": "Nhân dịp này ghé qua cảm ơn họ cũng là chuyện nên làm…"
+  },
+  "121": {
+    "c": "Subaru",
+    "t": "Ngon, kiến tạo quá đỉnh, Rem!",
+    "b": [
+      [
+        "Xoa đầu",
+        "Rem, Rem ơi, lại đây nào."
+      ],
+      [
+        "Khen ngợi",
+        "Đúng là Rem! Em là cô hầu gái đáng tin cậy nhất luôn."
+      ]
+    ]
+  },
+  "122": {
+    "c": "Rem",
+    "t": "Hì hì…"
+  },
+  "123": {
+    "c": "Subaru",
+    "t": "Đúng đấy, trên Vương đô bao nhiêu người từng giúp tôi. Phải lên gặp mặt cho họ yên tâm chứ."
+  },
+  "124": {
+    "c": "Emilia",
+    "t": "Nhưng mà, Subaru…"
+  },
+  "125": {
+    "c": "Roswaal",
+    "t": "Chẳng sao đâu chứ? Chuyện này tách riêng khỏi Vương tuyển mà."
+  },
+  "126": {
+    "c": "Roswaal",
+    "t": "Subaru-kun lên Vương đô là để đáp lễ người quen, và còn vì mục đích chữa trị nữa cơ."
+  },
+  "127": {
+    "c": "Subaru",
+    "t": "Hả? Chữa trị? Chữa cái gì của tôi cơ?"
+  },
+  "128": {
+    "c": "Roswaal",
+    "t": "Trận đánh với Ma Thú, cậu dùng quá sức Cổng Ma Pháp đã cạn kiệt rồi còn gì. Nói là để chữa vết thương đó đấy."
+  },
+  "129": {
+    "c": "Roswaal",
+    "t": "Subaru-kun đã gặp sứ giả lúc nãy rồi chứ?"
+  },
+  "130": {
+    "c": "Subaru",
+    "t": "Cô nàng tai mèo làm bộ dễ thương ấy hả?"
+  },
+  "131": {
+    "c": "Roswaal",
+    "t": "Nhìn vậy chứ đó là bậc thầy ma pháp hệ Thủy — ma pháp trị thương — xuất sắc hàng đầu Vương đô đấy."
+  },
+  "132": {
+    "c": "Roswaal",
+    "t": "Vì tính cách hơi kỳ quặc nên Emilia-sama đã vất vả lắm mới nhờ được cậu ấy giúp."
+  },
+  "133": {
+    "c": "Emilia",
+    "t": "Khoan đã, Roswaal! Chuyện đó…"
+  },
+  "134": {
+    "c": "Subaru",
+    "t": "…Emilia-tan, thật hả? Cậu làm thế vì tôi sao?"
+  },
+  "135": {
+    "c": "Emilia",
+    "t": "Th-thì tại người Subaru chưa khỏi cũng có một phần lỗi của mình mà."
+  },
+  "136": {
+    "c": "Emilia",
+    "t": "Nên đây không hẳn là trả ơn, chỉ là bù đắp thỏa đáng cho thiệt hại của cậu thôi!"
+  },
+  "137": {
+    "c": "Subaru",
+    "t": "Sao cái kiểu che giấu ngượng ngùng này đi một vòng rồi nghe lại bớt ấm áp hẳn thế nhỉ?"
+  },
+  "138": {
+    "c": "Roswaal",
+    "t": "Vậy thì thống nhất thế nhé."
+  },
+  "139": {
+    "c": "Roswaal",
+    "t": "Subaru-kun cũng đi cùng tới Vương đô. Sáng ngày kia khởi hành. Thế được chưa?"
+  },
+  "140": {
+    "c": "Subaru",
+    "t": "Không có ý kiến!"
+  },
+  "141": {
+    "c": "Emilia",
+    "t": "Subaru. Đi hoàn toàn là để chữa trị thôi đấy, cậu nhớ chưa?"
+  },
+  "142": {
+    "c": "Subaru",
+    "t": "Biết rồi, biết rồi! Cứ chờ xem tôi thể hiện nhé!"
+  },
+  "143": {
+    "c": "Emilia",
+    "t": "Thật là… trông chẳng có vẻ gì là hiểu cả."
+  },
+  "144": {
+    "t": "Cùng lúc đó."
+  },
+  "145": {
+    "t": "Hai sứ giả hoàn thành nhiệm vụ, lên Long xa quay về Vương đô."
+  },
+  "146": {
+    "c": "Cô gái tai mèo",
+    "t": "Nhưng mà này, thấy Lão Wil bắt chuyện với cậu ta làm tôi bất ngờ lắm luôn."
+  },
+  "147": {
+    "c": "Cô gái tai mèo",
+    "t": "Chẳng phải ông thích chém người ta hơn là nói chuyện sao?"
+  },
+  "148": {
+    "c": "Người đánh xe rồng",
+    "t": "Hiểu lầm tai hại quá đấy."
+  },
+  "149": {
+    "c": "Người đánh xe rồng",
+    "t": "Tôi chỉ hơi để ý tới ánh mắt cậu thiếu niên đó thôi."
+  },
+  "150": {
+    "c": "Cô gái tai mèo",
+    "t": "Hửm? Ánh mắt thì làm sao?"
+  },
+  "151": {
+    "c": "Người đánh xe rồng",
+    "t": "Đó là… ánh mắt của kẻ đã nhiều lần bước chân vào cõi chết."
+  },
+  "152": {
+    "c": "Người đánh xe rồng",
+    "t": "Người mang ánh mắt ấy hiếm lắm. Chẳng biết cậu ta đã trải qua những gì."
+  },
+  "153": {
+    "c": "Cô gái tai mèo",
+    "t": "Hừm, chẳng hiểu meo gì hết. Nhưng mà…"
+  },
+  "154": {
+    "c": "Cô gái tai mèo",
+    "t": "Đã đến mức “Kiếm Quỷ” Wilhelm van Astrea phải nói vậy…"
+  },
+  "155": {
+    "c": "Cô gái tai mèo",
+    "t": "Thì con đường cậu ta đi chắc chẳng thể bằng phẳng đâu…"
+  },
+  "156": {
+    "c": "Rem",
+    "t": "Vâng, sau này cũng cứ giao cho cô hầu gái toàn năng đáng tin cậy — Rem của Subaru-kun nhé ạ."
+  },
+  "157": {
+    "c": "Emilia",
+    "t": "Phải, là chuyện rất quan trọng."
+  },
+  "158": {
+    "c": "Subaru",
+    "t": "Tôi biết. Liên quan đến Vương tuyển đúng không? Biết là đại sự rung chuyển cả đất nước mà."
+  },
+  "159": {
+    "c": "Subaru",
+    "t": "Nhưng vẫn xin cậu đấy! Cho tôi đi cùng đi!"
+  },
+  "160": {
+    "c": "Emilia",
+    "t": "Nhưng mà…"
+  },
+  "161": {
+    "c": "Roswaal",
+    "t": "À, đừng bận tâm tới ta. Cứ tùy ý cô lựa chọn là tốt nhất."
+  },
+  "162": {
+    "c": "Emilia",
+    "t": "Nhưng…"
+  },
+  "163": {
+    "c": "Roswaal",
+    "t": "Thấy chưa nào?"
+  },
+  "164": {
+    "c": "Emilia",
+    "t": "Cũng phải…"
+  },
+  "165": {
+    "c": "Subaru",
+    "t": "Trở thành nữ vương của vương quốc này gian nan đến mức nào…"
+  },
+  "166": {
+    "c": "Subaru",
+    "t": "Chuyện đó cháu không hiểu hết được đâu."
+  },
+  "167": {
+    "c": "Subaru",
+    "t": "Nhưng cháu sẽ chống đỡ cho Emilia. Dù chuyện gì xảy ra, dù bất cứ lúc nào."
+  },
+  "168": {
+    "c": "Subaru",
+    "t": "Chú đánh xe trước khi cưới được vợ hẳn cũng trải qua đủ chuyện khó khăn chứ ạ?"
+  },
+  "169": {
+    "c": "Người đánh xe rồng",
+    "t": "…Phải, nhiều lắm chứ."
+  },
+  "170": {
+    "c": "Người đánh xe rồng",
+    "t": "Cảm ơn cậu đã bận tâm."
+  },
+  "171": {
+    "c": "Người đánh xe rồng",
+    "t": "Nhưng tôi đâu rèn luyện yếu ớt tới mức chừng này đã thấy mệt."
+  },
+  "172": {
+    "c": "Subaru",
+    "t": "Thôi đừng từ chối mà. Cháu tự tay pha dù còn lóng ngóng lắm. Ông uống thử đi!"
+  },
+  "173": {
+    "c": "Người đánh xe rồng",
+    "t": "Ra vậy. Thế thì tôi không nỡ từ chối đâu."
+  },
+  "174": {
+    "c": "Người đánh xe rồng",
+    "t": "Hừm… thật sự là rất ngon."
+  },
+  "175": {
+    "c": "Subaru",
+    "t": "Ồ, thật ạ? Tay nghề pha trà của cháu quỷ nhập luôn rồi hả? Bõ công cháu dồn hết tâm huyết pha!"
+  },
+  "176": {
+    "c": "Subaru",
+    "t": "Tôi chỉ nhờ thể dục radio giúp khí huyết mọi người lưu thông chút thôi mà."
+  },
+  "177": {
+    "c": "Subaru",
+    "t": "Cũng ngại thật khi sáng nào cũng kéo Emilia-tan theo tập cùng."
+  },
+  "178": {
+    "c": "Emilia",
+    "t": "Không sao đâu. Sức khỏe Subaru cũng chưa hồi phục hẳn mà."
+  },
+  "179": {
+    "c": "Emilia",
+    "t": "Vả lại, mình cũng không ghét làm thế đâu."
+  },
+  "180": {
+    "c": "Subaru",
+    "t": "Không ghét nghĩa là thích trải qua buổi sáng bên tôi à?"
+  },
+  "181": {
+    "c": "Emilia",
+    "t": "Xì, không phải thế."
+  },
+  "182": {
+    "c": "Emilia",
+    "t": "Mà là được gần gũi thêm chút với dân làng trước giờ chưa từng tiếp xúc… chắc vậy."
+  },
+  "183": {
+    "c": "Emilia",
+    "t": "Trước nay mình cảm giác cứ tự vạch ra ranh giới với họ."
+  },
+  "184": {
+    "c": "Subaru",
+    "t": "Emilia-tan…"
+  },
+  "185": {
+    "c": "Emilia",
+    "t": "Nghe này, Subaru. Mình không đi chơi đâu. Có lệnh triệu tập quan trọng…"
+  },
+  "84040": {
+    "c": "Subaru",
+    "t": "…"
+  },
+  "72710": {
+    "c": "Subaru",
+    "t": "…?"
+  },
+  "50471": {
+    "c": "Emilia",
+    "t": "Vậy à…"
+  },
+  "48279": {
+    "c": "Subaru",
+    "t": "Ơ."
+  },
+  "63894": {
+    "c": "Người đánh xe rồng",
+    "t": "…"
+  }
+}
